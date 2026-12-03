@@ -590,7 +590,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 <footer><div class="wrap">
   <div class="cols">
     <div><b>Sections</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business</a><a href="#" data-filter-link="houston">Houston</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Tech</a></div>
-    <div><b>YeePost</b><a href="#" data-page="about">About YeePost</a><a href="#" data-page="contact">Contact — Houston, TX</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="editorial">Editorial Policy</a><a href="#">Masthead</a><a href="#">Careers</a><a href="#">Advertise</a></div>
+    <div><b>YeePost</b><a href="#" data-page="about">About YeePost</a><a href="#" data-page="contact">Contact — Houston, TX</a><a href="mailto:info@yeepost.com">info@yeepost.com</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="editorial">Editorial Policy</a><a href="#">Masthead</a><a href="#">Careers</a><a href="#">Advertise</a></div>
     <div><b>Edition</b><a href="#">Wednesday, Dec 2, 2026</a><a href="#">Late Evening Edition</a><a href="#">Updated 11:49 PM CST</a><a href="#">Domain: yeepost.com</a></div>
     <div><b>Fine Print</b><span>Headlines in this first edition summarize reporting from Reuters, Dow Jones / Morningstar, FOX News, FOX 26 Houston and other outlets on Dec 2, 2026, with source links inside each story. Market and weather figures are as reported that day.</span></div>
   </div>
@@ -1227,15 +1227,15 @@ var YP_PAGES = {
     title: "Talk to the Newsroom",
     body:
       "<p>YeePost is based in Houston, Texas. The fastest way to reach the newsroom is email:</p>" +
-      "<p style='font-size:20px'><b>Email:</b> <a href='mailto:yeherve32@gmail.com'>yeherve32@gmail.com</a></p>" +
+      "<p style='font-size:20px'><b>Email:</b> <a href='mailto:info@yeepost.com'>info@yeepost.com</a></p>" +
       "<p>Write to us about a story you want covered, a correction, a subscription question, or advertising. We read everything that comes in.</p>" +
-      "<h3>Send a news tip</h3>" +
-      "<p>Seen something Houston — or the Congolese community — should know about? Send a tip below. The form opens your own email app with the tip addressed to the newsroom, so it comes from your email address and you keep a copy. You can leave your name out if you prefer.</p>" +
+      "<h3>Send a news tip — about anything</h3>" +
+      "<p>Seen something we should know about? Send a tip below — U.S. politics, Houston &amp; Texas, world news, business, sports, Congolese culture, community stories, or anything else you think is news worth covering. The form opens your own email app with the tip addressed to the newsroom, so it comes from your email address and you keep a copy. You can leave your name out if you prefer.</p>" +
       "<form class='tip-form' id='tipForm'>" +
       "<label for='tipName'>Your name (optional)</label>" +
       "<input type='text' id='tipName' autocomplete='name' placeholder='You can stay anonymous'>" +
       "<label for='tipText'>Your tip</label>" +
-      "<textarea id='tipText' required placeholder='What happened, where, and when? Links and details help.'></textarea>" +
+      "<textarea id='tipText' required placeholder='Whatever the story — politics, local, world, business, sports, culture or community — what happened, where, and when? Links and details help.'></textarea>" +
       "<button type='submit'>Send tip by email</button>" +
       "<p class='tip-msg' id='tipMsg' aria-live='polite'></p>" +
       "</form>"
@@ -1257,7 +1257,7 @@ var YP_PAGES = {
       "<h3>Links to other sites</h3>" +
       "<p>Stories link out to the original publishers we summarize. Those sites have their own privacy policies, which apply once you leave yeepost.com.</p>" +
       "<h3>Questions</h3>" +
-      "<p>Anything about this policy — or a request to be removed from the subscriber list — email <a href='mailto:yeherve32@gmail.com'>yeherve32@gmail.com</a> and we will take care of it.</p>"
+      "<p>Anything about this policy — or a request to be removed from the subscriber list — email <a href='mailto:info@yeepost.com'>info@yeepost.com</a> and we will take care of it.</p>"
   },
   editorial: {
     kicker: "Editorial Policy",
@@ -1294,9 +1294,9 @@ function openPage(key) {
       if (!tip) return;
       var subject = encodeURIComponent("News tip for YeePost");
       var body = encodeURIComponent(tip + (name ? "\n\n— " + name : "\n\n— Sent anonymously via yeepost.com"));
-      document.getElementById("tipMsg").textContent = "Opening your email app with the tip addressed to yeherve32@gmail.com…";
+      document.getElementById("tipMsg").textContent = "Opening your email app with the tip addressed to info@yeepost.com…";
       var mailLink = document.createElement("a");
-      mailLink.href = "mailto:yeherve32@gmail.com?subject=" + subject + "&body=" + body;
+      mailLink.href = "mailto:info@yeepost.com?subject=" + subject + "&body=" + body;
       document.body.appendChild(mailLink);
       mailLink.click();
       mailLink.remove();
