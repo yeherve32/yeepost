@@ -18,6 +18,42 @@
    "url2": "https://electionlawblog.org/2026/trump-sgs-office-files-scotus-brief-seeking-reformulation-of-the-anderson-burdick-standard/",
    "url2label": "Election Law Blog"
   },
+  "ramaphosa": {
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 South Africa",
+   "title": "Ramaphosa Tells Democratic Alliance to Decide Whether to Stay in South Africa's Coalition Government",
+   "dek": "President Cyril Ramaphosa said the Democratic Alliance must decide its own future in the coalition, after renewed tensions and the ANC's slide to about 30 percent in November's local elections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Cyril_Ramaphosa_in_2026.jpg/960px-Cyril_Ramaphosa_in_2026.jpg",
+   "alt": "South African President Cyril Ramaphosa in 2026",
+   "cap": "President Cyril Ramaphosa. Photo: Ricardo Stuckert / PR, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 JOHANNESBURG \u00b7 Dec 4, 2026",
+   "body": [
+    "Speaking to reporters on Thursday, President Cyril Ramaphosa said it was for the Democratic Alliance to decide whether it stays in South Africa's coalition government, after the party's leader, Geordin Hill-Lewis, voiced concerns about the coalition's direction and suggested the DA could rethink its place in it over the coming months.",
+    "The African National Congress brought the DA into government in 2024, after the ANC lost the parliamentary majority it had held since the end of apartheid and needed partners in order to govern.",
+    "Ties between the two parties have frayed since the local elections of November 4, in which the ANC took roughly 30 percent of the vote, down from 39.7 percent in the 2024 national elections. Since then, the ANC has struck agreements with other parties that shut the DA out of governing coalitions in Johannesburg and several other major municipalities.",
+    "A DA walkout could destabilize the national government and unsettle investors, who have seen the party's pro-business stance as a support for policy stability. For now, Ramaphosa has left the next move to the DA."
+   ],
+   "src": "Reporting summarized from The African Spectator, Dec. 4, 2026.",
+   "url": "https://spectator.africa/2026/12/04/ramaphosa-says-da-must-decide-whether-to-remain-in-south-africas-coalition-government/"
+  },
+  "drcfighting": {
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "On Washington Accords Anniversary, Kinshasa Accuses Rwanda-Backed Rebels of New Offensive in South Kivu",
+   "dek": "Congo's government said Rwandan forces and their rebel allies launched fresh attacks, including drone strikes and shelling in Minembwe, on the first anniversary of the U.S.-brokered peace deal.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Goma%2C_Province_du_Nord_Kivu%2C_RD_Congo_-_Des_casques_bleus_des_forces_sp%C3%A9ciales_lors_de_l%27embarquement_pour_une_op%C3%A9ration_de_d%C3%A9ploiement_rapide_de_la_Force_de_la_MONUSCO_dans_l%E2%80%99Ituri.jpg/960px-thumbnail.jpg",
+   "alt": "MONUSCO special forces board a flight in Goma, North Kivu",
+   "cap": "MONUSCO special forces board a flight in Goma, North Kivu. Photo: MONUSCO / Abel Kavanagh, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KINSHASA \u00b7 Dec 4, 2026",
+   "body": [
+    "One year after Presidents F\u00e9lix Tshisekedi and Paul Kagame endorsed a peace framework in Washington on Dec. 4, 2025, the war in eastern Democratic Republic of Congo goes on. Marking Friday's anniversary, Kinshasa accused Rwandan forces and their rebel allies of opening a new offensive in South Kivu \u2014 accusations that had not been independently verified.",
+    "According to the Congolese government, the attacks included drone strikes on villages, shelling in Minembwe and the looting of Bunyakiri General Referral Hospital. The rebel coalition previously known as AFC/M23 relaunched itself in October under a new name, the Front for the Refoundation of the Nation.",
+    "The Congolese Interior Ministry recorded more than 354 killings and summary executions in North and South Kivu between September and November, the government said, and 3.8 million people are internally displaced in eastern Congo, according to Refugees International. Foreign Minister Th\u00e9r\u00e8se Kayikwamba Wagner said follow-up meetings had been postponed for two consecutive months at Rwanda's request while its troops remained on Congolese soil, and Kinshasa wants international partners to demand a verifiable Rwandan withdrawal, action against illicit mineral trading and safe humanitarian access. Kigali has previously rejected accusations of supporting the rebels, and no Rwandan response to Friday's statement had been found at the time of writing.",
+    "Mineral deals are moving even as the security bargain lags. Swiss trader Mercuria said 12,000 tonnes of Congolese copper had been delivered in October to Project Vault, the U.S. strategic critical-minerals reserve, and in August the DRC signed a concession with Portugal's Mota-Engil for the Dilolo\u2013Sakania railway, part of the Lobito Corridor."
+   ],
+   "src": "Reporting summarized from Kivu Post, Dec. 4, 2026.",
+   "url": "https://kivupost.com/article/a-year-on-washington-accords-deliver-mineral-deals-not-lasting-peace"
+  },
   "serbia": {
    "cat": "world",
    "kicker": "World \u00b7 Europe \u00b7 Serbia",
@@ -1015,18 +1051,19 @@
   "ebola": {
    "cat": "world",
    "kicker": "World \u00b7 Africa \u00b7 Health",
-   "title": "Congo Ebola Deaths Pass 6,000 as First Vaccine Trial Begins",
-   "dek": "Confirmed Ebola deaths in DR Congo have passed 6,000 \u2014 6,025 deaths among 12,254 confirmed cases \u2014 the country's deadliest outbreak on record. Volunteers in Bunia have received the first doses of a trial vaccine against the Bundibugyo strain.",
+   "title": "Congo Ebola Death Toll Climbs to 6,162 as Cases Top 12,400",
+   "dek": "Confirmed Ebola deaths in DR Congo have climbed to 6,162 among 12,484 confirmed cases, figures to December 1 from the DRC Ministry of Communication and Media \u2014 a case fatality rate of 49.4 percent. Volunteers in Bunia have received the first doses of a trial vaccine against the Bundibugyo strain.",
    "byline": "YEE POST WORLD DESK \u00b7 BUNIA, DR CONGO \u00b7 Dec 2, 2026",
    "body": [
-    "Confirmed Ebola deaths in DR Congo have passed 6,000 \u2014 6,025 deaths among 12,254 confirmed cases \u2014 making this the country's deadliest Ebola outbreak and the second-deadliest on record.",
+    "Confirmed Ebola deaths in DR Congo have climbed to 6,162 among 12,484 confirmed cases, according to figures to December 1 from the DRC Ministry of Communication and Media \u2014 a case fatality rate of 49.4 percent. The new tally adds 230 infections and 137 deaths to the previous update, which covered data to November 27.",
+    "Counting to December 2, the U.S. Centers for Disease Control and Prevention puts the totals slightly higher, at 12,550 cases and 6,209 deaths, and calls it the second-largest Ebola outbreak ever recorded, behind only West Africa in 2014\u20132016. Africa CDC chief Jean Kaseya has cautioned that the disease could reach more of Congo's neighbours if transmission is not brought under control.",
     "On Monday, volunteers in Bunia, Ituri province, received the first doses of a trial vaccine designed against the Bundibugyo strain behind the outbreak, developed by Oxford University and India's Serum Institute; first results on effectiveness are hoped for in January 2027.",
     "Attacks on health centers and fighting in the east continue to hamper the response, and a U.S. entry ban on travelers recently in the region is up for renewal by Dec. 10.",
     "A Dec. 2 Oxfam report, \"When Neglect Turns Deadly,\" argues that years of underinvestment in clean water and sanitation \u2014 compounded by steep cuts in international humanitarian funding \u2014 gave the DRC's deadliest Ebola outbreak a two-month head start: responders needed roughly two months after the Bundibugyo outbreak began in May to restore water, sanitation and hygiene services to the levels of the 2018\u20132020 response.",
-    "Funding for water and sanitation programs in the DRC fell by more than half, from about $81 million in 2024 to $36.5 million in 2025. The outbreak now stands at more than 12,000 confirmed cases and roughly 6,000 deaths."
+    "Funding for water and sanitation programs in the DRC fell by more than half, from about $81 million in 2024 to $36.5 million in 2025. The outbreak now stands at 12,484 confirmed cases and 6,162 deaths."
    ],
-   "src": "Reporting summarized from AFP, Dec. 2, 2026, and Health and Family (reporting Oxfam), Dec. 2026.",
-   "url": "https://medicalxpress.com/news/2026-12-volunteers-ebola-candidate-vaccine-dr.html",
+   "src": "DRC Ministry of Communication and Media; U.S. CDC; reporting summarized from AfricaWire, Dec. 4, 2026.",
+   "url": "https://gccexpress.com/dr-congo-ebola-toll-6162-12484-cases/",
    "url2": "https://healthandfamily.in/aid-cuts-and-neglected-water-systems-gave-congos-deadliest-ebola-outbreak-a-two-month-head-start-oxfam-warns/",
    "url2label": "Health and Family"
   },
@@ -2294,6 +2331,8 @@
  "lists": {
   "top": [
    "votingsc",
+   "ramaphosa",
+   "drcfighting",
    "serbia",
    "jobsreport",
    "arch",
@@ -2410,6 +2449,8 @@
    "foofighters"
   ],
   "world": [
+   "ramaphosa",
+   "drcfighting",
    "serbia",
    "sarov",
    "papua",
@@ -2572,6 +2613,8 @@
   "cpjjournalists": 1,
   "shutdowndeadline": 1,
   "g20imf": 1,
-  "fedwarsh": 1
+  "fedwarsh": 1,
+  "ramaphosa": 1,
+  "drcfighting": 1
  }
 }
