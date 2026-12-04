@@ -23,6 +23,24 @@
       "url3": "https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-senate-grilling-takeaways/93073167007/",
       "url3label": "USA Today — hearing takeaways"
     },
+    "johnson260": {
+      "cat": "politics",
+      "kicker": "U.S. & Politics · Elections · Top Story",
+      "title": "Recount Hands Democrats 260th House Seat as Johnson Wins Minnesota's Last Uncalled Race",
+      "dek": "Democrat Jake Johnson, a high school math teacher running for office for the first time, defeated Republican Rep. Brad Finstad in Minnesota's 1st District after a recount of more than 325,000 ballots upheld his 324-vote lead — giving Democrats their largest House majority since 1990.",
+      "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/United_States_House_of_Representatives_chamber.jpg/960px-United_States_House_of_Representatives_chamber.jpg",
+      "alt": "The U.S. House of Representatives chamber in the Capitol",
+      "cap": "The House chamber in the Capitol. Democrats will hold 260 seats — their largest majority since 1990 — when the new Congress convenes in January. Photo: U.S. House of Representatives, public domain, via Wikimedia Commons.",
+      "byline": "YEE POST STAFF · WASHINGTON · Dec 3, 2026",
+      "body": [
+        "Democrat Jake Johnson won Minnesota's 1st Congressional District after a recount upheld his narrow victory over Republican U.S. Rep. Brad Finstad, NBC News and Decision Desk HQ projected on Dec. 3 — resolving the last uncalled congressional contest of the 2026 election cycle and giving Democrats their 260th House seat.",
+        "Johnson, a high school math teacher running for office for the first time, defeated Finstad in one of the nation's closest House races. The contest stayed unresolved for weeks after the Nov. 3 election because of its razor-thin margin: Johnson led by 324 votes in the official results, prompting Finstad to request a recount of more than 325,000 ballots cast in the district.",
+        "The victory gives Democrats their largest House majority since the 1990 election and punctuates a wave of blue victories in the midterms, in which Democrats also seized the Senate.",
+        "With the Minnesota result, the 2026 House map is now complete: Democrats will hold 260 seats when the new Congress convenes in January, with Rep. Hakeem Jeffries positioned to become the first Black speaker of the House."
+      ],
+      "src": "Reporting summarized from USA Today, Dec. 3, 2026.",
+      "url": "https://www.usatoday.com/story/news/politics/2026/12/03/minnesota-recount-democrat-jake-johnson-victory/93079089007/"
+    },
     "permitting": {
       "cat": "politics",
       "kicker": "U.S. & Politics · Congress · Energy",
@@ -655,18 +673,18 @@
       "cat": "politics",
       "kicker": "America · Election Results",
       "title": "Democrats Seize House and Senate in Sweeping Midterm Win — With Historic Firsts From Georgia to Texas",
-      "dek": "AP counts 259 House seats won by Democrats to 173 for Republicans, and a 56-seat Democratic Senate in 2027. Seven Senate seats flipped, and Texas elected its first Democratic statewide winner in 32 years.",
+      "dek": "Democrats won 260 House seats to 173 for Republicans, and a 56-seat Democratic Senate in 2027. Seven Senate seats flipped, and Texas elected its first Democratic statewide winner in 32 years.",
       "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/United_States_House_of_Representatives_chamber.jpg/960px-United_States_House_of_Representatives_chamber.jpg",
       "alt": "The U.S. House of Representatives chamber in the Capitol",
       "cap": "Congress changes hands in January: Democrats won both chambers on Nov. 3. Photo: U.S. House of Representatives, public domain, via Wikimedia Commons.",
       "byline": "YEE POST STAFF · WASHINGTON · Dec 2, 2026",
       "body": [
-        "Democrats seized control of the House and Senate in commanding fashion in the Nov. 3 midterm elections, flipping seven Senate seats and making history in multiple races in a widespread rebuke of the Trump administration. In AP counts, Democrats have won 259 House seats to Republicans' 173, and the 2027 Senate will hold 56 Democratic seats.",
+        "Democrats seized control of the House and Senate in commanding fashion in the Nov. 3 midterm elections, flipping seven Senate seats and making history in multiple races in a widespread rebuke of the Trump administration. In AP counts, Democrats have won 260 House seats to Republicans' 173, and the 2027 Senate will hold 56 Democratic seats.",
         "The flipped Senate seats were Kansas, Iowa, Texas, Ohio, Maine, North Carolina and South Carolina. In Texas, James Talarico defeated Republican Ken Paxton — a Trump pick — to become the first Democrat to win statewide office there in 32 years, while Gina Hinojosa beat Gov. Greg Abbott to become Texas' first Latina governor and its first Democratic governor since Ann Richards left office in 1995. Roy Cooper flipped North Carolina, Sherrod Brown won in Ohio, and in Maine, Troy Jackson ousted Sen. Susan Collins, ending her nearly 30-year tenure.",
         "The night produced a string of firsts: Keisha Lance Bottoms captured the Georgia governor's office, becoming the nation's first Black woman governor; Chris Pappas won in New Hampshire, becoming the first openly gay man elected to the Senate; Abdul El-Sayed won Michigan's open Senate seat, becoming the first Muslim elected to the Senate; and Hakeem Jeffries' re-election positions him to become the first Black speaker of the House. On the Republican side, Rep. Byron Donalds won Florida's governorship, becoming that state's first Black governor.",
         "Experts caution the wins read more as dissatisfaction with inflation, tariffs and the Iran war than as an endorsement of a Democratic program — Democrats, they note, still have to show how they will improve everyday costs. What is not in doubt is the arithmetic: for the final two years of Trump's term, Congress will be run by the opposition."
       ],
-      "src": "Reporting summarized from Northeastern University's analysis of Associated Press results, Nov. 2026, and AP election counts (House: Democrats 259 won, Republicans 173).",
+      "src": "Reporting summarized from Northeastern University's analysis of Associated Press results, Nov. 2026, and AP election counts (House: Democrats 260 won, Republicans 173).",
       "url": "https://news.northeastern.edu/2026/11/03/midterm-election-results-analysis-2026/"
     },
     "schumer": {
@@ -1732,6 +1750,7 @@
   "lists": {
     "top": [
       "nvidiahearing",
+      "johnson260",
       "permitting",
       "shuaiba",
       "saudistrike",
@@ -1777,6 +1796,7 @@
     ],
     "politics": [
       "nvidiahearing",
+      "johnson260",
       "permitting",
       "rubionotserious",
       "witkoffletter",
@@ -1878,6 +1898,7 @@
     ]
   },
   "newStories": {
+    "johnson260": 1,
     "gaza": 1,
     "bolton": 1,
     "pardons": 1,
