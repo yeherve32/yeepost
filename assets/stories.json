@@ -1,5 +1,86 @@
 {
  "articles": {
+  "sarov": {
+   "cat": "world",
+   "kicker": "World \u00b7 Russia",
+   "title": "Blast at Russia's Main Nuclear Research Center Kills Five; Officials Say No Radiation Leak",
+   "dek": "A gunpowder charge self-detonated at a conventional munitions workshop at the Sarov nuclear weapons research center, Russian officials said Friday. The fire was quickly put out and radiation levels are normal, authorities said.",
+   "byline": "YEE POST WORLD DESK \u00b7 SAROV, RUSSIA \u00b7 Dec 4, 2026",
+   "body": [
+    "Five people were killed Friday in a blast at Russia's main nuclear research center in the secretive closed city of Sarov, about 250 miles east of Moscow, Russian authorities said. The All-Russian Scientific Research Institute of Experimental Physics said a gunpowder charge self-detonated during production of conventional munitions at an experimental workshop.",
+    "The resulting fire was quickly extinguished and did not reach areas where fissile material is stored, the institute and Russia's Emergencies Ministry said. 'There was no threat to people and the environment,' the center said, and laboratory checks showed radiation levels were normal.",
+    "Rosatom, the state nuclear corporation that runs the site, said it was investigating. The International Atomic Energy Agency said it had contacted its Russian counterparts for more information, and Finland's radiation safety authority said it had detected no abnormal radiation levels.",
+    "Sarov, known in Soviet times as Arzamas-16, has been at the heart of Russia's nuclear weapons program since 1946 \u2014 the closed city where the Soviet Union's first atomic bomb was developed. Details of other casualties were still being verified, officials said."
+   ],
+   "src": "The Associated Press; Reuters.",
+   "url": "https://www.reflector.com/news/national/blast-inside-russia-s-main-nuclear-research-center-kills-5-with-officials-saying-no-radiation/article_db8e1b94-0ad4-581c-a055-48f5796f0c17.html",
+   "url2": "https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/",
+   "url2label": "What is the Sarov research centre? \u2014 Reuters"
+  },
+  "transcript": {
+   "cat": "world",
+   "kicker": "World \u00b7 Russia \u00b7 Diplomacy",
+   "title": "Russia Summons British and French Envoys Over Fake Call Transcript; London and Paris Call It a Forgery",
+   "dek": "Moscow insists a purported transcript of a call between Britain's prime minister and France's president is genuine. Both governments call it an obvious fake \u2014 and France summoned a Russian diplomat in return.",
+   "byline": "YEE POST WORLD DESK \u00b7 MOSCOW \u00b7 Dec 4, 2026",
+   "body": [
+    "Russia's diplomatic row with Britain and France over an alleged call transcript escalated on Friday, with Moscow summoning both countries' ambassadors and Britain's envoy telling reporters on arrival at the Russian Foreign Ministry: 'Yes, of course it's a fake. The question is why was it done.'",
+    "The Kremlin says the transcript of a purported Oct. 16 call between British Prime Minister Andy Burnham and French President Emmanuel Macron is genuine and shows Paris and London want to prolong the war in Ukraine and are planning for a nuclear clash with Russia. London and Paris say the call never happened and the document is a crude forgery \u2014 the French Foreign Ministry mocked it on social media, noting it was dated Oct. 16, 2008, when Nicolas Sarkozy was France's president.",
+    "France summoned Russia's charg\u00e9 d'affaires in Paris to protest Moscow's complaints, Foreign Minister Jean-No\u00ebl Barrot said, calling the document a fake that took 'five minutes' to recognize as one.",
+    "The document appears to have first been published in Japanese by an anonymous account on the publishing platform Medium, and Reuters said it could not verify its authenticity or provenance. Analysts see the episode as a Russian tactic to exclude Europe from Ukraine peace negotiations, as European national security advisers meet U.S. officials in Washington."
+   ],
+   "src": "Reuters; The Associated Press.",
+   "url": "https://www.reuters.com/world/europe/russia-trades-barbs-diplomatic-summons-with-uk-france-over-alleged-call-2026-12-04/"
+  },
+  "papua": {
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 Indonesia",
+   "title": "Death Toll Rises to 62 in Unrest Across Indonesia's Papua Region",
+   "dek": "Police say 62 people have been killed and 69 injured in days of rioting that followed the anniversary of Papua's 1961 independence declaration, with the worst toll in the town of Wamena.",
+   "byline": "YEE POST WORLD DESK \u00b7 MIMIKA, INDONESIA \u00b7 Dec 4, 2026",
+   "body": [
+    "The death toll from days of unrest across Indonesia's Papua region has risen to 62, national police said Friday, with 69 people injured and more than 11,000 displaced.",
+    "The violence erupted Wednesday as tensions ran high following the Dec. 1 anniversary of Papua's 1961 independence declaration. Police said the worst toll was in the town of Wamena, where 39 people were killed.",
+    "Police said the unrest followed an attack on a Papuan students' residence in Kendari, Sulawesi, and false reports circulating on social media claiming 18 students had been killed \u2014 a claim police say was a hoax.",
+    "The figures come from the national police; no independent count from hospitals or rights groups has been published. Police said they were working to restore electricity, fuel and health services and to return victims' bodies to their families."
+   ],
+   "src": "The Associated Press; Reuters.",
+   "url": "https://www.reflector.com/news/national/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_3812c715-165a-5760-a066-9de044f4e684.html"
+  },
+  "arch": {
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 The Courts",
+   "title": "Second Federal Judge Blocks Trump's Triumphal Arch, Saying It Likely Needs Congress's Approval",
+   "dek": "Judge Tanya Chutkan issued a preliminary injunction late Thursday against the 250-foot arch near Arlington National Cemetery, the second court to halt the project \u2014 and she denied the administration's request for a stay.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 4, 2026",
+   "body": [
+    "A second federal judge late Thursday blocked construction of President Donald Trump's proposed 250-foot triumphal arch near Arlington National Cemetery, ruling the project likely violates federal laws requiring congressional authorization for memorials in Washington.",
+    "U.S. District Judge Tanya Chutkan granted two preliminary injunctions in a 69-page opinion, finding Congress 'has not enacted any statute authorizing construction of the Arch, nor has it been asked to do so.' She also denied the administration's requests for a stay pending appeal or a 30-day pause, and suspended an Interior Department decision that had authorized construction.",
+    "The ruling follows a similar order last month by U.S. District Judge Leonie Brinkema in Virginia, who blocked the arch indefinitely and called the project a 'rushed job' lacking a legal basis. The administration is appealing that order; Chutkan's ruling serves as a second barrier if the Virginia injunction is paused on appeal.",
+    "The lawsuits were brought by Vietnam War veterans, an architectural historian, the District of Columbia, Virginia and nine Kennedy family members, who argued the arch would block views of family gravesites at Arlington and the memorials of fallen service members."
+   ],
+   "src": "The Associated Press; CNN.",
+   "url": "https://www.reflector.com/news/national/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project/article_11a2641d-b754-5579-ac1f-d7e6bed3b0d9.html",
+   "url2": "https://www.cnn.com/2026/12/04/politics/judge-blocks-trump-triumphal-arch-construction-hnk?cid=external-feeds_iluminar_meta",
+   "url2label": "CNN: Judge extends block on triumphal arch"
+  },
+  "xicerelease": {
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration",
+   "title": "Judge Orders Princeton Ph.D. Student Freed From ICE Custody, Bars Her Re-Arrest While Asylum Case Proceeds",
+   "dek": "A federal judge found ICE violated Eva Yi Xie's rights by detaining her for two weeks without the individualized custody review the law requires, and ordered her immediate release.",
+   "byline": "YEE POST STAFF \u00b7 ALEXANDRIA, VIRGINIA \u00b7 Dec 4, 2026",
+   "body": [
+    "A federal judge on Thursday ordered the immediate release of Eva Yi Xie, a Princeton University neuroscience doctoral student who had been held by U.S. Immigration and Customs Enforcement for two weeks after her arrest at Reagan National Airport.",
+    "U.S. District Judge Anthony J. Trenga granted Xie's habeas petition, ruling that while the arrest warrant was valid, ICE had failed to provide 'the statutorily-required individualized custody determination' before keeping her detained. 'She should be released \u2014 period,' he said from the bench, according to Politico.",
+    "The order also bars ICE from detaining or re-arresting Xie while her asylum application \u2014 first filed by her parents after the family came to the United States from China when she was 14 \u2014 remains pending, including any appeals.",
+    "Xie, 24, a third-year Ph.D. student, was arrested Nov. 19 as she prepared to fly back to New Jersey after presenting research at a neuroscience conference in Washington. Her lawyers said Thursday evening they had not yet confirmed she had physically left custody."
+   ],
+   "src": "CBS News; Politico, via her attorneys.",
+   "url": "https://gands.com/eva-yi-xie-federal-judge-orders-immediate-release/",
+   "url2": "https://www.visaverge.com/f1visa/judge-orders-princeton-ph-d-student-eva-yi-xie-released-ice/",
+   "url2label": "VisaVerge: Judge orders Xie released"
+  },
   "jobsreport": {
    "cat": "business",
    "kicker": "Business \u00b7 Economy",
@@ -2178,6 +2259,11 @@
  },
  "lists": {
   "top": [
+   "jobsreport",
+   "arch",
+   "papua",
+   "transcript",
+   "xicerelease",
    "icetraining",
    "gomaprotest",
    "irist",
@@ -2238,6 +2324,8 @@
    "scotus"
   ],
   "politics": [
+   "arch",
+   "xicerelease",
    "icetraining",
    "shutdowndeadline",
    "witnessletter",
@@ -2285,6 +2373,9 @@
    "foofighters"
   ],
   "world": [
+   "sarov",
+   "papua",
+   "transcript",
    "gomaprotest",
    "irist",
    "burundirefugees",
@@ -2361,6 +2452,11 @@
   ]
  },
  "newStories": {
+  "sarov": 1,
+  "transcript": 1,
+  "papua": 1,
+  "arch": 1,
+  "xicerelease": 1,
   "jobsreport": 1,
   "icetraining": 1,
   "gomaprotest": 1,
