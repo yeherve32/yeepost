@@ -1065,12 +1065,17 @@ var currentShareText = '';
 // own share dialog — https://www.facebook.com/sharer/sharer.php?u=<article
 // URL> — opened in a new tab, where the reader writes a caption in the text
 // box and posts. It never uses the phone's generic share sheet.
-// Facebook Story has no web posting endpoint, so it has its own button: on a
-// phone it opens the phone's native share sheet preloaded with the article
-// link, and the reader picks Facebook, then Story, which opens the story
-// composer with its text/caption field. On desktop it copies the link and
-// shows a note that stories are posted from the Facebook app on the phone.
-// Choosing Story never posts to the feed.
+// Facebook Story uses the same story-card route as Instagram (see below):
+// Facebook's native story sharing needs Meta's pasteboard keys
+// (com.facebook.sharedSticker.backgroundImage) and a registered Meta app
+// ID, which no website can use. So the button builds the same 1080x1920
+// story card and shares ONLY that image file. Sharing the article LINK
+// through the share sheet makes Facebook treat it as a feed link post, so
+// the share call carries no title, text or url; the link is copied to the
+// clipboard instead, and the reader adds it as a link sticker. If file
+// sharing is unavailable, the card is downloaded and the story composer is
+// opened via facebook-stories://share; on desktop the card is downloaded
+// with a note that stories are posted from the phone.
 // Instagram (Apple Music-style story card): a native app like Apple Music
 // shares to Stories by putting a full-screen artwork image in the phone's
 // pasteboard under com.instagram.sharedSticker.backgroundImage and opening
@@ -1123,19 +1128,43 @@ function nativeShare(platform, homeUrl){
   }
 }
 document.getElementById('shareFacebookStory').addEventListener('click', function(){
-  if(isPhoneLike() && navigator.share){
-    // Native share sheet preloaded with the article link: the reader picks
-    // Facebook, then Story, and lands in the story composer — not the feed.
-    navigator.share({title: currentShareText, text: currentShareText, url: currentShareUrl})
-      .then(function(){ shareNote('Pick Facebook, then Story, to add this link to your story.'); })
-      .catch(function(){});
-  } else {
+  var a = ARTICLES[currentArticleId]; if(!a) return;
+  shareNote('Building your story card\u2026');
+  buildStoryCardBlob(a, function(blob){
+    if(!blob){ shareNote('Sorry \u2014 the story card could not be built on this device.'); return; }
+    var filename = 'yeepost-' + (currentArticleId || 'story') + '-story.png';
+    var file = null;
+    try{ file = new File([blob], filename, {type: 'image/png'}); }catch(e){ file = null; }
+    // Copy the article link first, for the link sticker in the story.
     copyShareLink(function(){
-      shareNote('Link copied — stories are posted from the Facebook app on your phone; paste the link there.');
+      if(!isPhoneLike()){
+        downloadStoryCard(blob, filename);
+        shareNote('Story card downloaded \u2014 stories are posted from the Facebook app on your phone. Your link is copied for the link sticker.');
+        return;
+      }
+      var shared = false;
+      if(file && navigator.share && navigator.canShare){
+        try{
+          // Image ONLY — no title, text or url fields: adding a URL makes
+          // Facebook treat the share as a feed link post instead of a story.
+          if(navigator.canShare({files: [file]})){
+            var p = navigator.share({files: [file]});
+            shared = true;
+            shareNote('Pick Facebook, then Story \u2014 your link is copied, add it as a link sticker.');
+            if(p && p.catch) p.catch(function(){});
+          }
+        }catch(e){ shared = false; }
+      }
+      if(!shared){
+        downloadStoryCard(blob, filename);
+        shareNote('Pick Facebook, then Story \u2014 your link is copied, add it as a link sticker.');
+        window.location.href = 'facebook-stories://share';
+      }
     });
-  }
+  });
 });
-// ---- Instagram story card: 1080x1920 PNG drawn on a canvas ----
+// ---- Story card: 1080x1920 PNG drawn on a canvas (one generator, shared
+// by the Instagram and Facebook Story buttons) ----
 // Black YEE POST brand card: blackletter wordmark, masthead-style double
 // rule, section label in small caps, the article photo filling the upper
 // part (cropped to cover), headline in large bold serif, dek in smaller
