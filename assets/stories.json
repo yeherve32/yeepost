@@ -750,8 +750,8 @@
   "epstein": {
    "cat": "politics",
    "kicker": "U.S. & Politics \u00b7 Top Story",
-   "title": "Senate Sends Second Epstein Files Bill to Trump",
-   "dek": "The Senate unanimously passed the Epstein Files Transparency Act II on Wednesday, one day after the House approved it 419\u20134. It now goes to President Trump, who has not said whether he will sign or veto it.",
+   "title": "Trump Won't Say Whether He'll Sign Second Epstein Files Bill",
+   "dek": "The Epstein Files Transparency Act II passed the House 419\u20134 and the Senate unanimously this week. Asked Friday before leaving Washington whether he would sign it, President Trump declined to commit, saying he had only just seen the bill and it had not yet reached his desk.",
    "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/United_States_Senate_Floor.jpg",
    "alt": "The U.S. Senate chamber floor in the Capitol",
    "cap": "The Senate passed the Epstein Files Transparency Act II unanimously on Wednesday, Dec. 2. Photo: U.S. Senate, public domain, via Wikimedia Commons.",
@@ -759,12 +759,14 @@
    "body": [
     "The Senate unanimously passed the Epstein Files Transparency Act II on Wednesday, Dec. 2, one day after the House approved it 419\u20134.",
     "The bill would give Epstein survivors, state attorneys general and members of Congress the power to ask a court to force the Justice Department to release files it has withheld under the first transparency law.",
-    "It now goes to President Trump, who has not said whether he will sign or veto it; the White House said he has \"done more for Epstein's victims than anyone before him.\" If he takes no action, it becomes law after 10 days, excluding Sundays."
+    "On Friday, asked before leaving Washington for a trip to Arizona and California whether he would sign the bill, Trump declined to commit. \"I just saw it today \u2026 It hasn't come to my desk,\" he told reporters. The White House has said he has \"done more for Epstein's victims than anyone before him.\" If he takes no action within 10 days, the bill becomes law without his signature; a veto would send it back to Congress."
    ],
-   "src": "Reporting summarized from CNN and USA Today, Dec. 2, 2026.",
+   "src": "Reporting summarized from CNN and USA Today, Dec. 2, 2026; The Democracy Advocate, Dec. 4, 2026.",
    "url": "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump?cid=external-feeds_iluminar_meta",
    "url2": "https://www.usatoday.com/story/news/politics/2026/12/02/senate-passes-second-epstein-files-transparency-act/93050496007/",
-   "url2label": "USA Today"
+   "url2label": "USA Today",
+   "url3": "https://thedemocracyadvocate.com/current-events/friday-news-roundup/",
+   "url3label": "The Democracy Advocate"
   },
   "hasan": {
    "cat": "politics",
@@ -2405,10 +2407,94 @@
    ],
    "src": "Reporting summarized from IANS, via New Kerala, Dec. 4, 2026.",
    "url": "https://www.newkerala.com/news/a/trump-urges-lower-interest-rates-ahead-fed-meeting-687.htm"
+  },
+  "conroe": {
+   "audio": "assets/audio/conroe.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Montgomery County",
+   "title": "Four Deputies and a Child Hurt as Gunman Holds Family Hostage in Conroe Home; Suspect Killed",
+   "dek": "Buck Caples, 45, barged into a home in the Artavia neighborhood near Conroe on Friday morning and held a woman and three children hostage. Deputies stormed in after hearing a gunshot; four were wounded, two seriously, and the gunman was killed in the shootout.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Downtown_Conroe_1_Wiki.jpg/960px-Downtown_Conroe_1_Wiki.jpg",
+   "alt": "Downtown Conroe, Texas",
+   "cap": "Downtown Conroe, Texas. The shooting took place in the Artavia neighborhood near Conroe on Friday morning. Photo: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 CONROE, TEXAS \u00b7 Dec 4, 2026",
+   "body": [
+    "Four Montgomery County sheriff's deputies and a child were wounded Friday morning when a gunman who had forced his way into a home near Conroe and taken a woman and three children hostage was killed in a shootout with deputies, authorities said.",
+    "Deputies reached the house in the Artavia neighborhood at 6:45 a.m. but held outside for about two hours, entering only after hearing what they believed was a gunshot, Sheriff Wesley Doolittle said at a news conference. As deputies moved in, the woman and the three children \u2014 ages 9, 11 and 18 \u2014 fled the house.",
+    "Gunfire erupted as the suspect, identified as Buck Caples, 45, barricaded himself in a room. Four deputies were wounded \u2014 two seriously enough to require surgery and two with minor injuries \u2014 and a fifth deputy's body armor was struck. A child suffered what appeared to be a superficial, non-life-threatening wound, Doolittle said; he believes the child was hit by the gunshot that sent deputies into the home.",
+    "Caples had a previous relationship with the 34-year-old woman living in the home, Doolittle said. He was on parole at the time, with a violent past: records show he was arrested in 2015 for first-degree felony aggravated kidnapping, pleaded guilty and was sentenced to 15 years, and was released on parole in December 2025.",
+    "\"Violence like this is rare in our community,\" Doolittle said. \"This could have turned out to be an even bigger tragedy.\" County Judge Mark Keough credited the deputies: \"Here in Montgomery County, our guys were ready. They went in and they saved lives.\""
+   ],
+   "src": "Reporting summarized from the New York Post, FOX 26 Houston and KHOU, Dec. 4, 2026.",
+   "url": "https://nypost.com/2026/12/04/us-news/8-people-injured-including-at-least-4-sheriff-deputies-in-texas-mass-shooting-that-left-gunman-dead/"
+  },
+  "gambia": {
+   "audio": "assets/audio/gambia.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 The Gambia \u00b7 Elections",
+   "title": "Gambia Votes Saturday as Barrow Seeks a Third Term",
+   "dek": "More than 1.1 million Gambians are registered to vote in Saturday's presidential election. President Adama Barrow, seeking a third five-year term after once promising to serve only one, faces his former deputy and a younger ex-mayor.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Adama_Barrow%2C_President%2C_Republic_of_the_Gambia_-_2018_%28cropped%29.jpg/960px-Adama_Barrow%2C_President%2C_Republic_of_the_Gambia_-_2018_%28cropped%29.jpg",
+   "alt": "President Adama Barrow of The Gambia",
+   "cap": "President Adama Barrow, who is seeking a third term in Saturday's election. Photo: Chatham House, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BANJUL, THE GAMBIA \u00b7 Dec 4, 2026",
+   "body": [
+    "Gambians vote on Saturday, Dec. 5, in a presidential election that will decide whether President Adama Barrow, in power since he defeated longtime ruler Yahya Jammeh in 2016, wins a third five-year term.",
+    "Seven candidates are running, and the winner needs only a plurality \u2014 no runoff. About 1.15 million people are registered to vote at 1,773 polling stations. Barrow's main challengers are longtime opposition leader Ousainou Darboe of the United Democratic Party and Talib Ahmed Bensouda, 40, the former mayor of Kanifing, running for the Unite party he founded after leaving the UDP. Former vice president Isatou Touray is the only woman in the race, standing as an independent.",
+    "The campaign has been dominated by jobs, the cost of living, rolling blackouts and an unfulfilled promise: Barrow once pledged to serve a single term and deliver a new constitution with presidential term limits, and now says he will renew efforts to deliver that constitution if re-elected.",
+    "ECOWAS has deployed a 66-member observer mission, which said Thursday it expects a peaceful, fair and transparent vote, and the African Union and West African elders have also sent missions. Campaigning closed Thursday."
+   ],
+   "src": "Reporting summarized from France 24, Africanews, AllAfrica and The Point, Dec. 4, 2026.",
+   "url": "https://www.westafricaherald.com/politics/gambias-barrow-seeks-third-term-as-voters-weigh-blackouts-and-high-prices",
+   "url2": "https://thepoint.gm/africa/gambia/headlines/ecowas-observer-mission-expects-peaceful-presidential-election-in-gambia",
+   "url2label": "The Point"
+  },
+  "puting20": {
+   "audio": "assets/audio/puting20.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 G20 Summit",
+   "title": "Trump Says He Doesn't Expect Putin at Florida G20 Summit",
+   "dek": "Speaking to reporters before leaving for Arizona on Friday, President Donald Trump said he does not believe Russian President Vladimir Putin will attend the Dec. 14\u201315 G20 summit at his Doral resort \u2014 and that Moscow will instead send a 'top person.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+   "alt": "Official portrait of President Donald Trump",
+   "cap": "President Donald Trump. He said Friday he does not expect Vladimir Putin at the Dec. 14\u201315 G20 summit in Florida. Photo: Daniel Torok / The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 4, 2026",
+   "body": [
+    "President Donald Trump said Friday he does not expect Russian President Vladimir Putin to attend the Group of 20 summit in Florida this month, despite having invited him to the gathering at his Doral golf club near Miami.",
+    "\"I don't believe so. I believe he's being represented by a top person,\" Trump told reporters as he departed the White House for a day trip to Arizona and California. He did not name the official, and the Kremlin has made no comment.",
+    "Trump said he expects 14 to 15 leaders from countries outside the G20 to attend as well, and Ukrainian President Volodymyr Zelensky is expected to be an extra guest. The summit is scheduled for Dec. 14\u201315, and Trump said he would host the leaders for a dinner at his Mar-a-Lago resort in Palm Beach.",
+    "The invitation to Putin had been controversial: the Russian leader is under an International Criminal Court arrest warrant, and the United States is not a party to the court. Trump said he wanted Putin to attend."
+   ],
+   "src": "Reporting summarized from the Associated Press and the New York Post, Dec. 4, 2026.",
+   "url": "https://nypost.com/2026/12/04/us-news/trump-reveals-i-dont-believe-putin-coming-to-miami-g20-summit-after-controversial-invite/"
+  },
+  "tsmcarizona": {
+   "audio": "assets/audio/tsmcarizona.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Chips & AI",
+   "title": "Trump Breaks Ground on TSMC's Fifth Phoenix Chip Plant, a $265 Billion Bet on U.S. Chips",
+   "dek": "At a ceremony in north Phoenix on Friday, President Donald Trump marked the start of construction on the fifth factory at Taiwan Semiconductor's Arizona campus \u2014 part of a $265 billion investment that will add 40,000 construction jobs and 18,000 direct jobs, a day after Nvidia's chief was grilled in the Senate.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/231105-1_TSMC_Fab_21_construction.jpg/960px-231105-1_TSMC_Fab_21_construction.jpg",
+   "alt": "Construction at TSMC's Fab 21 site in Phoenix, Arizona",
+   "cap": "Construction at TSMC's Fab 21 site in Phoenix. The fifth phase of the campus is part of a $265 billion investment. Photo: Hunter Trick, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 PHOENIX, ARIZONA \u00b7 Dec 4, 2026",
+   "body": [
+    "President Donald Trump broke ground Friday on the fifth phase of Taiwan Semiconductor Manufacturing Co.'s Phoenix campus, a $265 billion expansion that has become the centerpiece of Washington's drive to bring advanced chipmaking back to American soil.",
+    "TSMC chief executive C.C. Wei said the expansion will create 40,000 construction jobs and 18,000 direct jobs at the company. When complete, the Arizona operations will comprise 12 fabrication and advanced packaging facilities plus a research and development center. The Phoenix plant already makes Nvidia's Blackwell AI chip wafers \u2014 the same chips at the center of Thursday's Senate hearing on smuggling to China.",
+    "The ceremony drew the chiefs of AMD, Broadcom and Qualcomm, along with former Apple chief Tim Cook. Nvidia chief executive Jensen Huang did not attend, a day after senators grilled him for three hours; TSMC said he sent his team instead.",
+    "Trump said Friday that TSMC would also \"probably\" create a facility in Texas, without elaborating. He has used the Arizona investment \u2014 first announced under the CHIPS Act \u2014 as a showcase for his push to tie the artificial-intelligence boom to American manufacturing jobs."
+   ],
+   "src": "Reporting summarized from Reuters and the Arizona Republic, Dec. 4, 2026.",
+   "url": "https://www.reuters.com/legal/government/trump-break-ground-tsmc-arizona-expansion-heart-us-chipmaking-push-2026-12-04/",
+   "url2": "https://www.azcentral.com/story/news/politics/arizona/2026/12/04/trump-groundbreaking-tsmc-phoenix/93024628007/",
+   "url2label": "The Arizona Republic"
   }
  },
  "lists": {
   "top": [
+   "conroe",
+   "puting20",
+   "gambia",
    "bolton",
    "ferregola",
    "votingsc",
@@ -2418,6 +2504,7 @@
    "drcfighting",
    "serbia",
    "jobsreport",
+   "tsmcarizona",
    "arch",
    "papua",
    "transcript",
@@ -2425,7 +2512,6 @@
    "icetraining",
    "gomaprotest",
    "irist",
-   "openaifutures",
    "burundirefugees",
    "nvidiahearing",
    "starletter",
@@ -2481,6 +2567,8 @@
    "scotus"
   ],
   "politics": [
+   "puting20",
+   "tsmcarizona",
    "bolton",
    "votingsc",
    "senateleadership",
@@ -2514,6 +2602,7 @@
    "vance"
   ],
   "business": [
+   "tsmcarizona",
    "jobsreport",
    "openaifutures",
    "fedwarsh",
@@ -2524,6 +2613,7 @@
    "ford"
   ],
   "houston": [
+   "conroe",
    "uber",
    "rodeo",
    "weather",
@@ -2532,6 +2622,8 @@
    "foofighters"
   ],
   "world": [
+   "gambia",
+   "puting20",
    "ramaphosa",
    "drcfighting",
    "ethiopia",
@@ -2703,6 +2795,11 @@
   "g20imf": 1,
   "fedwarsh": 1,
   "ramaphosa": 1,
-  "drcfighting": 1
+  "drcfighting": 1,
+  "conroe": 1,
+  "gambia": 1,
+  "puting20": 1,
+  "tsmcarizona": 1,
+  "epstein": 1
  }
 }
