@@ -1,6 +1,7 @@
 {
  "articles": {
   "ferregola": {
+   "audio": "assets/audio/ferregola.mp3",
    "cat": "culture",
    "kicker": "Culture \u00b7 Exclusive \u2014 Paris",
    "title": "Ferre Gola Bets It All on Paris: 45,000 Seats, One Night, and Fally Ipupa's Shadow",
@@ -33,6 +34,7 @@
    "url3label": "Stade de France"
   },
   "votingsc": {
+   "audio": "assets/audio/votingsc.mp3",
    "cat": "politics",
    "kicker": "U.S. & Politics \u00b7 Supreme Court",
    "title": "Justice Department Tells Supreme Court Voting Is Not a 'Constitutionally Protected Right'",
@@ -51,6 +53,7 @@
    "url2label": "Election Law Blog"
   },
   "senateleadership": {
+   "audio": "assets/audio/senateleadership.mp3",
    "cat": "politics",
    "kicker": "U.S. & Politics \u00b7 Senate \u00b7 History",
    "title": "Blunt Rochester and Alsobrooks Become First Black Women in U.S. Senate Leadership",
@@ -69,6 +72,7 @@
    "url": "https://www.essence.com/news/politics/lisa-blunt-rochester-angela-alsobrooks-senate-leadership-history/"
   },
   "ethiopia": {
+   "audio": "assets/audio/ethiopia.mp3",
    "cat": "world",
    "kicker": "World \u00b7 Africa \u00b7 Ethiopia",
    "title": "Ethiopia's Parliament Approves Sweeping Constitutional Overhaul; Abiy Ahmed to Become Executive President",
@@ -643,6 +647,7 @@
    "url2label": "Europe Says"
   },
   "bolton": {
+   "audio": "assets/audio/bolton.mp3",
    "cat": "politics",
    "kicker": "U.S. & Politics \u00b7 Courts \u00b7 Top Story",
    "title": "Bolton Sentenced to Six Months in Prison for Mishandling Classified Information",
