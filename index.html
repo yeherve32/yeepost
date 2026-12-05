@@ -93,10 +93,16 @@ nav.main button.active{border-bottom-color:var(--red);color:var(--red)}
 @media(max-width:900px){.grid{grid-template-columns:1fr}}
 .kicker{font-family:"Inter",sans-serif;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
 .kicker.navy{color:var(--navy)} .kicker.gray{color:var(--muted)}
-.hero h2{font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(30px,4.6vw,46px);line-height:1.02;margin:8px 0 10px;font-weight:700;cursor:pointer}
+.hero h2{font-family:"Libre Baskerville",Georgia,serif;line-height:1.02;margin:8px 0 10px;font-weight:700;cursor:pointer}
 .hero h2:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .dek{font-family:"Inter",sans-serif;font-size:19px;line-height:1.6;color:var(--ink2)}
 .byline{font-family:"Inter",sans-serif;font-size:12px;color:var(--muted);margin:12px 0}
+/* RF1 image-ratio standard (Dec 5, 2026): 16/9 is the default for every story
+   image (lead hero, grid cards, story cards, section rows on phones, article
+   reader, gallery). Featured first grid card (.cards>:first-child, span 2):
+   16/8.2 at 561px and up. Front rotating hero (.front-hero): 21/9 desktop,
+   4/3 on phones (deliberate). Section-row thumbs: fixed 118x92 desktop,
+   16/9 on phones. */
 .hero img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line)}
 .caption{font-family:"Inter",sans-serif;font-size:11.5px;color:var(--muted);margin-top:6px;line-height:1.45}
 .rule{border:none;border-top:1px solid var(--line);margin:20px 0}
@@ -106,7 +112,7 @@ nav.main button.active{border-bottom-color:var(--red);color:var(--red)}
 .story:hover h3{text-decoration:underline;text-underline-offset:3px}
 .story h3{font-family:"Playfair Display",Georgia,serif;font-size:20px;line-height:1.2;margin:4px 0 6px;font-weight:700}
 .story p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.story img{width:118px;height:92px;object-fit:cover;border:1px solid var(--line)}
+.story img{width:118px;height:92px;object-fit:cover;border:1px solid var(--line);transition:transform .5s ease}
 .story.noimg{grid-template-columns:1fr}
 .time{font-family:"Inter",sans-serif;font-size:11px;color:var(--muted)}
 /* sidebar boxes */
@@ -128,7 +134,7 @@ nav.main button.active{border-bottom-color:var(--red);color:var(--red)}
 @media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.cards{grid-template-columns:1fr}}
 .card{cursor:pointer}
-.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border:1px solid var(--line);display:block}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);display:block}
 .card h3{font-family:"Playfair Display",Georgia,serif;font-size:19px;line-height:1.22;margin:10px 0 6px}
 .card:hover h3{text-decoration:underline;text-underline-offset:3px}
 .card p{font-size:14px;line-height:1.5;color:var(--ink2);margin:0}
@@ -188,14 +194,14 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .hero img{transition:transform .6s ease}
 .hero:hover img{transform:scale(1.012)}
 .card img,.storycard img{transition:transform .5s ease}
-.card:hover img,.storycard:hover img{transform:scale(1.02)}
+.card:hover img,.storycard:hover img,.story:hover img{transform:scale(1.02)}
 .wx-live{font-family:"Inter",sans-serif;font-size:12px;color:var(--muted);line-height:1.55;margin-top:10px}
 .wx-search{display:flex;gap:6px;margin-top:10px}
 .wx-search input{flex:1;font-family:"Inter",sans-serif;font-size:13px;padding:8px 10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);min-width:0}
 .wx-search button{font-family:"Inter",sans-serif;font-weight:700;font-size:13px;background:var(--ink);color:var(--paper);border:none;padding:8px 12px;cursor:pointer;min-height:44px}
 .flash{animation:flashbg 1s ease}
 @keyframes flashbg{0%{background:rgba(20,20,20,.10)}100%{background:transparent}}
-@media (prefers-reduced-motion: reduce){ .flash{animation:none !important} .hero img,.card img,.storycard img{transition:none} }
+@media (prefers-reduced-motion: reduce){ .flash{animation:none !important} .hero img,.card img,.storycard img,.story img{transition:none} }
 .reader .body>p:nth-of-type(2)::first-letter{font-family:"Libre Baskerville",Georgia,serif;font-size:3.3em;font-weight:700;float:left;line-height:.82;padding:7px 10px 0 0;color:var(--ink)}
 .hero h2,.card h3,.story h3,.storycard h3{letter-spacing:-.012em}
 .hidden{display:none !important}
@@ -224,7 +230,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .signup-opt input{margin-top:3px;min-height:0;width:17px;height:17px;accent-color:var(--red);flex:none}
 .signup-opt b{font-family:"Inter",sans-serif;font-size:14px;display:block}
 .signup-opt span{font-size:13.5px;color:var(--ink2);line-height:1.45}
-.signup-card button[type="submit"]{width:100%;background:var(--red);color:#fff;border:none;font-family:"Inter",sans-serif;font-weight:800;font-size:15px;padding:13px;cursor:pointer;min-height:48px;margin-top:16px} html[data-theme="dark"] .pricebox button,html[data-theme="dark"] .paywall button,html[data-theme="dark"] .signup-card button[type="submit"],html[data-theme="dark"] .tip-form button{background:var(--ink);color:var(--paper)} html[data-theme="dark"] .breaking{background:#8C2424}
+.signup-card button[type="submit"]{width:100%;background:var(--red);color:#fff;border:none;font-family:"Inter",sans-serif;font-weight:800;font-size:15px;padding:13px;cursor:pointer;min-height:48px;margin-top:16px} html[data-theme="dark"] .pricebox button,html[data-theme="dark"] .signup-card button[type="submit"],html[data-theme="dark"] .tip-form button{background:var(--ink);color:var(--paper)} html[data-theme="dark"] .breaking{background:#8C2424}
 .signup-close{position:absolute;top:8px;right:8px;background:none;border:none;font-size:20px;cursor:pointer;color:var(--ink);padding:8px 10px;line-height:1;min-width:44px;min-height:44px}
 .signup-skip{display:block;margin:12px auto 0;background:none;border:none;font-family:"Inter",sans-serif;font-size:13px;color:var(--muted);text-decoration:underline;cursor:pointer}
 .signup-msg{font-family:"Inter",sans-serif;font-size:13.5px;margin:12px 0 0 !important;line-height:1.5;color:var(--ink2)}
@@ -533,14 +539,17 @@ body.reading .topbar,body.reading .langbar,body.reading .daterow,body.reading .m
 @media(min-width:901px){
   .cards>.card:first-child{grid-column:span 2}
   .cards>.card:first-child img{aspect-ratio:16/8.2}
+  .cards>.storycard:first-child img{aspect-ratio:16/8.2}
   .cards>.card:first-child h3{font-size:27px;line-height:1.15}
   .cards>.card:first-child p{font-size:15.5px}
   .cards>.storycard:first-child{grid-column:span 2}
 }
 @media(min-width:561px) and (max-width:900px){
   .cards>.card:first-child{grid-column:span 2}
+  .cards>.card:first-child img{aspect-ratio:16/8.2}
   .cards>.card:first-child h3{font-size:24px}
   .cards>.storycard:first-child{grid-column:span 2}
+  .cards>.storycard:first-child img{aspect-ratio:16/8.2}
 }
 
 /* ===== Dec 4 NYT front-page remodel ===== */
@@ -605,7 +614,8 @@ nav.main .navitem>button[data-filter].active{border-bottom-color:var(--red);colo
    scrolled to). Let the row wrap instead: one centered row where it
    fits, two centered rows where it does not, so every item is always
    fully visible. Container widened (nav only) and button padding
-   tightened slightly so 1440px still fits one row. */
+   tightened slightly. At 1440px and below the row wraps to two centered
+   rows (verified by render) — the wrap is the intended behaviour. */
 @media(min-width:821px){
   nav.main .wrap{max-width:1440px;width:96%;flex-wrap:wrap;overflow-x:visible;justify-content:center;gap:4px 2px}
   nav.main .navitem>button[data-filter]{padding-left:10px}
@@ -631,7 +641,7 @@ nav.main .navitem>button[data-filter].active{border-bottom-color:var(--red);colo
 .hero .byline{margin:14px 0 0}
 .hero .readtime{color:var(--muted)}
 .hero figure.hero-art{margin:0;cursor:pointer}
-.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border:1px solid var(--line)}
+.hero-art img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--line)}
 .hero-art .caption{border-top:1px solid var(--line);padding-top:7px;margin-top:8px;font-size:12px}
 .hero-art-link{font-family:"Inter",sans-serif;font-weight:700;color:var(--red);white-space:nowrap}
 .hero-art:hover .hero-art-link{text-decoration:underline;text-underline-offset:3px}
@@ -673,7 +683,6 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 .showcase .hero h2{font-size:clamp(34px,4.6vw,54px);margin:12px 0 12px;max-width:none}
 .showcase .hero .dek{font-size:19px}
 .showcase .hero-art{margin:0 0 18px}
-.showcase .hero-art img{aspect-ratio:16/9}
 .hero-readmore{display:inline-block;font-family:"Inter",sans-serif;font-weight:700;font-size:14px;color:var(--red);margin-top:14px}
 .hero:hover .hero-readmore{text-decoration:underline;text-underline-offset:3px}
 .secondary .rail-head{margin-bottom:2px}
@@ -751,7 +760,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div class="searchbox util-search"><input id="searchInput" type="search" placeholder="Search" aria-label="Search stories" autocomplete="off" aria-expanded="false" aria-controls="searchResults"><div class="search-results" id="searchResults" role="listbox" aria-label="Search results" hidden></div></div>
     <a class="util-link" href="#" data-filter-link="all">U.S.</a>
     <a class="util-link" href="#" data-filter-link="world">International</a>
-    <a class="util-link" href="#" data-filter-link="houston">Houston</a>
+    <a class="util-link" href="#" data-filter-link="houston">Houston &amp; Texas</a>
   </div>
   <div class="util-right">
     <button id="themeToggle" class="util-theme" type="button" aria-pressed="false" aria-label="Switch to dark mode">Dark</button>
@@ -823,7 +832,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div class="m-links">
       <button class="active" data-filter="all">Front Page</button>
       <div class="m-item"><button data-filter="politics">U.S. &amp; Politics</button><button class="m-caret" type="button" data-mcaret="politics" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button><div class="m-topics" data-mtopics="politics" hidden><button type="button" data-mtopic="vance">White House</button><button type="button" data-mtopic="schumer">Congress</button><button type="button" data-mtopic="scotusar15">Courts</button><button type="button" data-mtopic="election2026">Elections</button></div></div>
-      <div class="m-item"><button data-filter="business">Business &amp; Economy</button><button class="m-caret" type="button" data-mcaret="business" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button><div class="m-topics" data-mtopics="business" hidden><button type="button" data-mtopic="markets">Markets</button><button type="button" data-mtopic="jobsreport">Jobs</button><button type="button" data-mtopic="energy">Energy</button><button type="button" data-mtopic="huang">Tech</button></div></div>
+      <div class="m-item"><button data-filter="business">Business &amp; Economy</button><button class="m-caret" type="button" data-mcaret="business" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button><div class="m-topics" data-mtopics="business" hidden><button type="button" data-mtopic="markets">Markets</button><button type="button" data-mtopic="jobsreport">Jobs</button><button type="button" data-mtopic="energy">Energy</button><button type="button" data-mtopic="huang">AI &amp; Chips</button></div></div>
       <div class="m-item"><button data-filter="houston">Houston &amp; Texas</button><button class="m-caret" type="button" data-mcaret="houston" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button><div class="m-topics" data-mtopics="houston" hidden><button type="button" data-mtopic="weather">Weather</button><button type="button" data-mtopic="rodeo">Education</button><button type="button" data-mtopic="uber">Public Safety</button><button type="button" data-mtopic="anderson">Texans</button></div></div>
       <div class="m-item"><button data-filter="world">World</button><button class="m-caret" type="button" data-mcaret="world" aria-expanded="false" aria-label="Show World topics">▾</button><div class="m-topics" data-mtopics="world" hidden><button type="button" data-mtopic="uvira">Africa</button><button type="button" data-mtopic="estonia">Europe</button><button type="button" data-mtopic="hormuz2">Middle East</button><button type="button" data-mtopic="nepal">Asia</button></div></div>
       <div class="m-item"><button data-filter="sports">Sports</button><button class="m-caret" type="button" data-mcaret="sports" aria-expanded="false" aria-label="Show Sports topics">▾</button><div class="m-topics" data-mtopics="sports" hidden><button type="button" data-mtopic="leopards">World Cup 2026</button><button type="button" data-mtopic="bakole">Boxing</button><button type="button" data-mtopic="luka">NBA</button><button type="button" data-mtopic="mlblockout">MLB</button><button type="button" data-mtopic="messi">Soccer</button></div></div>
@@ -1095,12 +1104,12 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <div class="foot-mark">YEE POST</div>
   <div class="cols">
     <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a><a href="#" data-filter-link="listen">Listen — Audio Articles</a><a href="#" data-filter-link="podcast">Podcast</a><a href="#" data-filter-link="gallery">Photo Gallery</a></div>
-    <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="culture">Film &amp; Music</a><a href="#" data-filter-link="stories">Stories</a><a href="#" data-filter-link="culture">Congo Culture</a></div>
-    <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a><a href="#" data-filter-link="houston">Education</a><a href="#" data-filter-link="culture">The Arts</a></div>
+    <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="stories">Stories</a></div>
+    <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a></div>
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
     <div><b>More</b><a href="#" data-page="about">About YEE Post</a><a href="#" data-page="contact">Contact — Houston, TX</a><a href="mailto:info@yeepost.com">info@yeepost.com</a><a href="#" data-page="editorial">Editorial Policy</a><a href="#" data-page="careers">Careers</a><a href="#" data-page="advertise">Advertise</a></div>
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a></div>
-    <div><b>Account</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
+    <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
   <p class="fineprint">Saturday, December 5, 2026 · 3:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 5, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
@@ -1368,7 +1377,6 @@ var BIZ = ["nvidiadelay","aiselloff","dieseltanker","lagarde","tsmcarizona","job
 var HOU = ["tornado","thaifraud","conroe","uber","rodeo","weather","upmerger","anderson","foofighters"];
 var WORLD = ["pakistanmine","f16friendly","drcicg","hormuzmines","hormuzterms","venezuela","chinatunnel","madagascar","tunisia","covidvariant","shaheencongo","f16crash","artexhack","hormuzdrone","unchief","drcuganda","cubaplane","gambia","puting20","irantalks","ramaphosa","drcfighting","adfbeni","ethiopia","serbia","sarov","papua","transcript","gomaprotest","irist","burundirefugees","uaesudan","akinchenko","shuaiba","jordansoldiers","gonzalez","washingtonaccords","g20imf","minembwe","cpjjournalists","yoon","gaza","saudistrike","rubionotserious","iranlosses","russiaicbm","syria","hormuz2","famine","nepal","ubliran","uvira","estonia","ukraine3","elnino","eisenkot","spain","nobel","ukraine2","riyadh","mauritania","drc","kinshasa","ebola","hormuz","world1","mosques"];
 
-var NEW_STORIES = {noemdivorce:1,hegsethkasper:1,triumphalarch:1,iranfunding:1,gopleadership:1,maxinewaters:1,pakistanmine:1,hasanexecution:1,hasanexecution:1,mangione:1,f16friendly:1,drcicg:1,tornado:1,zhipu:1,lomick:1,subwayattack:1,measles:1,covidvariant:1,rankindoj:1,mcbride:1,doordash:1,hormuzmines:1,pakistanmine:1,waltz:1,venezuela:1,hormuzterms:1,madagascar:1,tunisia:1,icesanantonio:1,stochbakala:1,chinatunnel:1,refugeeruling:1,johnwayne:1,nvidiadelay:1,aiselloff:1,shaheencongo:1,f16crash:1,reaganspeech:1,huangrecall:1,rubioholler:1,billieholiday:1,artexhack:1,hormuzdrone:1,stockban:1,gatesai:1,unchief:1,thaifraud:1,drcuganda:1,dieseltanker:1,minneapolischief:1,reaganforum:1,kennedycenter:1,cubaplane:1,lagarde:1,adfbeni:1,irantalks:1,conroe:1,gambia:1,puting20:1,tsmcarizona:1,epstein:1,ferregola:1,votingsc:1,senateleadership:1,ethiopia:1,ramaphosa:1,drcfighting:1,serbia:1,sarov:1,transcript:1,papua:1,arch:1,xicerelease:1,jobsreport:1,icetraining:1,gomaprotest:1,irist:1,burundirefugees:1,uaesudan:1,akinchenko:1,openaifutures:1,washingtonaccords:1,cpjjournalists:1,shutdowndeadline:1,g20imf:1,fedwarsh:1,witnessletter:1,minembwe:1,starletter:1,gonzalez:1,yoon:1,jordansoldiers:1,trumpnvidia:1,johnson260:1,saudistrike:1,rubionotserious:1,witkoffletter:1,gaza:1,shuaiba:1,nvidiahearing:1,permitting:1,bolton:1,pardons:1,joelouis:1,saudinuclear:1,dojla:1,envoys:1,schumer:1,iranlosses:1,russiaicbm:1,syria:1,hegseth:1,famine:1,nsabitcoin:1,nepal:1,ubliran:1,trumpenergy:1,mlblockout:1,ukraine3:1,hasan:1,shutdown:1,ukraine2:1,riyadh:1,mauritania:1,drc:1,siri:1,gemini4:1,orbit:1,anthropic:1,rtxspark:1,messi:1,wwc2027:1,sunstrade:1,luka:1,benavidez:1,caine:1,maceo:1,chameleone:1,ramayana:1,rocktree:1,upmerger:1,anderson:1,foofighters:1,hormuz2:1,elnino:1,eisenkot:1,spain:1,nobel:1,pressley:1};
 function stampFor(id){ var a=ARTICLES[id]; return a ? (a.stamp||'') : ''; }
 function timeFor(id){ var a=ARTICLES[id]; return a ? (a.time||'') : ''; }
 function ypStampTail(a){
@@ -1554,7 +1562,6 @@ renderStoryLists();
       if(lists.tech) TECH = lists.tech;
       if(lists.culture) CULTURE = lists.culture;
       if(lists.stories) STORIES = lists.stories;
-      if(data.newStories && typeof data.newStories === 'object') NEW_STORIES = data.newStories;
       renderStoryLists();
       if(window.renderHero) window.renderHero();
       if(window.renderSecondary) window.renderSecondary();
@@ -3977,7 +3984,7 @@ document.getElementById('backBottom').addEventListener('click', closeArticle);
 // ---- Nav section dropdowns: hover on desktop, caret tap/click anywhere ----
 var NAV_TOPICS = {
   politics: [['White House','vance'],['Congress','schumer'],['Courts','scotusar15'],['Elections','election2026']],
-  business: [['Markets','markets'],['Jobs','jobsreport'],['Energy','energy'],['Tech','huang']],
+  business: [['Markets','markets'],['Jobs','jobsreport'],['Energy','energy'],['AI & Chips','huang']],
   houston: [['Weather','weather'],['Education','rodeo'],['Public Safety','uber'],['Texans','anderson']],
   world: [['Africa','uvira'],['Europe','estonia'],['Middle East','hormuz2'],['Asia','nepal']],
   sports: [['World Cup 2026','leopards'],['Boxing','bakole'],['NBA','luka'],['MLB','mlblockout'],['Soccer','messi']],
