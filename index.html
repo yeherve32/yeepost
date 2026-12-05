@@ -1286,6 +1286,24 @@ var WORLD = ["pakistanmine","hormuzmines","hormuzterms","venezuela","chinatunnel
 var NEW_STORIES = {zhipu:1,lomick:1,subwayattack:1,measles:1,covidvariant:1,rankindoj:1,mcbride:1,doordash:1,hormuzmines:1,pakistanmine:1,waltz:1,venezuela:1,hormuzterms:1,madagascar:1,tunisia:1,icesanantonio:1,stochbakala:1,chinatunnel:1,refugeeruling:1,johnwayne:1,nvidiadelay:1,aiselloff:1,shaheencongo:1,f16crash:1,reaganspeech:1,huangrecall:1,rubioholler:1,billieholiday:1,artexhack:1,hormuzdrone:1,stockban:1,gatesai:1,unchief:1,thaifraud:1,drcuganda:1,dieseltanker:1,minneapolischief:1,reaganforum:1,kennedycenter:1,cubaplane:1,lagarde:1,adfbeni:1,irantalks:1,conroe:1,gambia:1,puting20:1,tsmcarizona:1,epstein:1,ferregola:1,votingsc:1,senateleadership:1,ethiopia:1,ramaphosa:1,drcfighting:1,serbia:1,sarov:1,transcript:1,papua:1,arch:1,xicerelease:1,jobsreport:1,icetraining:1,gomaprotest:1,irist:1,burundirefugees:1,uaesudan:1,akinchenko:1,openaifutures:1,washingtonaccords:1,cpjjournalists:1,shutdowndeadline:1,g20imf:1,fedwarsh:1,witnessletter:1,minembwe:1,starletter:1,gonzalez:1,yoon:1,jordansoldiers:1,trumpnvidia:1,johnson260:1,saudistrike:1,rubionotserious:1,witkoffletter:1,gaza:1,shuaiba:1,nvidiahearing:1,permitting:1,bolton:1,pardons:1,joelouis:1,saudinuclear:1,dojla:1,envoys:1,schumer:1,iranlosses:1,russiaicbm:1,syria:1,hegseth:1,famine:1,nsabitcoin:1,nepal:1,ubliran:1,trumpenergy:1,mlblockout:1,ukraine3:1,hasan:1,shutdown:1,ukraine2:1,riyadh:1,mauritania:1,drc:1,siri:1,gemini4:1,orbit:1,anthropic:1,rtxspark:1,messi:1,wwc2027:1,sunstrade:1,luka:1,benavidez:1,caine:1,maceo:1,chameleone:1,ramayana:1,rocktree:1,upmerger:1,anderson:1,foofighters:1,hormuz2:1,elnino:1,eisenkot:1,spain:1,nobel:1,pressley:1};
 function stampFor(id){ var a=ARTICLES[id]; return a ? (a.stamp||'') : ''; }
 function timeFor(id){ var a=ARTICLES[id]; return a ? (a.time||'') : ''; }
+function ypStampTail(a){
+  // Part of a.stamp to print after the byline in a single line: when the
+  // stamp's date already appears in the byline, drop the date (keep the
+  // time); a date-only stamp whose date is in the byline drops to ''.
+  // Never invents a time; callers print the ' · ' only when this is non-empty.
+  if(!a || !a.stamp) return '';
+  var st = a.stamp;
+  var m = st.match(/^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \d{1,2}, \d{4}/);
+  if(!m) return st;
+  if((a.byline || '').indexOf(m[0]) === -1) return st;
+  return st.slice(m[0].length).replace(/^\s*·\s*/, '');
+}
+function ypTimeSep(id){
+  // ' · <time>' for a single-line meta, or '' when the story has no time
+  // field — so a missing time never leaves a dangling separator.
+  var t = (typeof timeFor === 'function') ? timeFor(id) : '';
+  return t ? ' · ' + t : '';
+}
 // ypStampMs — parses a story edition timestamp ("Dec 5, 2026 · 4:00 AM CST"
 // or a bare date) into a sortable millisecond value. Defined here, next to
 // stampFor/timeFor, because the ticker (this block) and the breaking banner
@@ -1402,7 +1420,7 @@ var CULTURE = ["mcbride","stochbakala","billieholiday","ferregola","caine","mace
 var STORIES = ["leopards","jb","boris","story1","story2","story3"];
 function storyCardHTML(id){
   var a = ARTICLES[id];
-  return '<article class="storycard" tabindex="0" data-open="'+id+'" data-cat="stories" data-title="'+a.title.toLowerCase()+'"><img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" decoding="async"><div class="inner"><div class="kicker gray">'+a.kicker+'</div><h3>'+a.title+'</h3><p style="color:var(--ink2);line-height:1.55;margin:0">'+a.dek+'</p><div class="byline">'+a.byline+' &nbsp;·&nbsp; <span class="updated">'+timeFor(id)+'</span></div></div></article>';
+  return '<article class="storycard" tabindex="0" data-open="'+id+'" data-cat="stories" data-title="'+a.title.toLowerCase()+'"><img src="'+a.img+'" alt="'+a.alt+'" loading="lazy" decoding="async"><div class="inner"><div class="kicker gray">'+a.kicker+'</div><h3>'+a.title+'</h3><p style="color:var(--ink2);line-height:1.55;margin:0">'+a.dek+'</p><div class="byline">'+a.byline+(timeFor(id) ? ' &nbsp;·&nbsp; <span class="updated">'+timeFor(id)+'</span>' : '')+'</div></div></article>';
 }
 function renderStoryLists(){
   document.getElementById('storyList').innerHTML = LIST_ORDER.map(storyHTML).join('');
@@ -2294,7 +2312,7 @@ function ypGroupFor(cat, a){
 }
 function ypSvRow(cat, id, withDek){
   var a = ARTICLES[id];
-  var meta = '<span class="k">' + (a.kicker || '') + '</span> · ' + timeFor(id);
+  var meta = '<span class="k">' + (a.kicker || '') + '</span>' + ypTimeSep(id);
   var h = '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div>';
   if(withDek) h += '<div class="sv-row-d">' + a.dek + '</div>';
   return h + '<div class="sv-row-m">' + meta + '</div></article>';
@@ -2385,7 +2403,7 @@ function ypSvFeatureHTML(cat, id){
   var a = ARTICLES[id];
   return '<div class="sv-feature"><div class="sv-feature-t" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '">' + a.title + '</div>'
     + '<div class="sv-feature-d">' + a.dek + '</div>'
-    + '<div class="sv-feature-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + timeFor(id) + '</div></div>';
+    + '<div class="sv-feature-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ypTimeSep(id) + '</div></div>';
 }
 function renderSectionView(cat){
   var sv = document.getElementById('sectionView');
@@ -2410,19 +2428,19 @@ function renderSectionView(cat){
     body += '<div class="sv-group"><h3>The Briefing <span>· the latest, in short</span></h3><div class="sv-brief">'
       + top5.map(function(id, n){
           var a = ARTICLES[id];
-          return '<article class="sv-brief-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-brief-n">' + (n + 1) + '</div><div><div class="sv-brief-t">' + a.title + '</div><div class="sv-brief-d">' + a.dek + '</div><div class="sv-brief-m"><span class="k">' + (a.kicker || '') + '</span> · ' + timeFor(id) + '</div></div></article>';
+          return '<article class="sv-brief-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-brief-n">' + (n + 1) + '</div><div><div class="sv-brief-t">' + a.title + '</div><div class="sv-brief-d">' + a.dek + '</div><div class="sv-brief-m"><span class="k">' + (a.kicker || '') + '</span>' + ypTimeSep(id) + '</div></div></article>';
         }).join('') + '</div></div>';
     body += ypSvGroupsHTML(cat, rest);
   } else if(cat === 'stories'){
     body += '<div class="sv-group">' + ids.map(function(id){
       var a = ARTICLES[id];
       var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
-      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read · ' + timeFor(id) + '</div></article>';
+      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read' + ypTimeSep(id) + '</div></article>';
     }).join('') + '</div>';
   } else if(cat === 'opinion'){
     body += '<div class="sv-group">' + ids.map(function(id){
       var a = ARTICLES[id];
-      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + timeFor(id) + '</div></article>';
+      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ypTimeSep(id) + '</div></article>';
     }).join('') + '</div>';
   } else if(cat === 'culture' || cat === 'houston'){
     body += ypSvFeatureHTML(cat, ids[0]);
@@ -2442,7 +2460,7 @@ function renderSectionView(cat){
     body += '<div class="sv-group">' + ids.map(function(id){
       var a = ARTICLES[id];
       var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
-      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read · ' + timeFor(id) + '</div></article>';
+      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read' + ypTimeSep(id) + '</div></article>';
     }).join('') + '</div>';
   } else if(cat === 'archive'){
     // Archive: date groups, newest first; inside each date, category
@@ -2493,7 +2511,7 @@ function renderSectionView(cat){
     body += '<div class="sv-group"><h3>All recordings <span>· ' + ids.length + ' stories, newest first</span></h3>' + ids.map(function(id){
       var a = ARTICLES[id];
       var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
-      return '<article class="yp-listen-row"><img class="yp-listen-thumb" src="' + a.img + '" alt="' + (a.alt || '') + '" loading="lazy" decoding="async" tabindex="0" data-open="' + id + '"><div class="yp-listen-main"><div class="yp-listen-t" tabindex="0" data-open="' + id + '">' + a.title + '</div><div class="yp-listen-d">' + a.dek + '</div><div class="yp-listen-m"><span class="k">' + (a.kicker || '') + '</span> · ' + timeFor(id) + (mins ? ' · ' + mins + ' min read' : '') + '</div><div class="yp-listen-actions"><button type="button" class="yp-play" data-yp-play="' + id + '">▶ Play</button><button type="button" class="yp-tr-btn" data-yp-transcript="' + id + '" aria-expanded="false">Transcript</button></div><div class="yp-tr" id="yp-tr-' + id + '" hidden></div></div></article>';
+      return '<article class="yp-listen-row"><img class="yp-listen-thumb" src="' + a.img + '" alt="' + (a.alt || '') + '" loading="lazy" decoding="async" tabindex="0" data-open="' + id + '"><div class="yp-listen-main"><div class="yp-listen-t" tabindex="0" data-open="' + id + '">' + a.title + '</div><div class="yp-listen-d">' + a.dek + '</div><div class="yp-listen-m"><span class="k">' + (a.kicker || '') + '</span>' + ypTimeSep(id) + (mins ? ' · ' + mins + ' min read' : '') + '</div><div class="yp-listen-actions"><button type="button" class="yp-play" data-yp-play="' + id + '">▶ Play</button><button type="button" class="yp-tr-btn" data-yp-transcript="' + id + '" aria-expanded="false">Transcript</button></div><div class="yp-tr" id="yp-tr-' + id + '" hidden></div></div></article>';
     }).join('') + '</div>';
     body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="gallery" style="color:var(--red)">Browse the photo gallery &rarr;</a></p>';
   } else if(cat === 'gallery'){
@@ -3800,7 +3818,7 @@ var NAV_TOPICS = {
     slot.setAttribute('data-open', id); slot.setAttribute('tabindex', '0');
     var words = ((a.dek || '') + ' ' + ypBodyText(a)).split(/\s+/).length;
     var mins = Math.max(1, Math.round(words / 200));
-    var st = (typeof stampFor === 'function') ? stampFor(id) : '';
+    var st = (typeof ypStampTail === 'function') ? ypStampTail(a) : '';
     var html = '';
     if(a.img){
       html += '<figure class="hero-art" data-open="' + id + '"><img src="' + a.img + '" alt="' + (a.alt || '') + '" decoding="async"><figcaption class="caption">' + (a.cap || '') + ' <span class="hero-art-link">Read the story →</span></figcaption></figure>';
