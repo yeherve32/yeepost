@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>YEE Post Podcast</title>
+    <link>https://yeepost.com/</link>
+    <language>en-us</language>
+    <description>Commentary and opinion on diverse subjects, from YEE Post in Houston. Hosted by Helio.</description>
+    <itunes:author>YEE Post</itunes:author>
+    <itunes:summary>Commentary and opinion on diverse subjects, from YEE Post in Houston. Hosted by Helio.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>YEE Post</itunes:name>
+      <itunes:email>info@yeepost.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://yeepost.com/apple-touch-icon.png" />
+    <itunes:category text="News">
+      <itunes:category text="News Commentary" />
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://yeepost.com/assets/podcast.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Welcome to the YEE Post Podcast</title>
+      <description>A short introduction to the show: commentary and opinion on diverse subjects, from YEE Post in Houston. Hosted by Helio.</description>
+      <guid isPermaLink="true">https://yeepost.com/assets/audio/podcast/ep0-intro.mp3</guid>
+      <enclosure url="https://yeepost.com/assets/audio/podcast/ep0-intro.mp3" length="559230" type="audio/mpeg" />
+      <pubDate>Sat, 05 Dec 2026 13:55:22 -0600</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>trailer</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
