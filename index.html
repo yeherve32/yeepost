@@ -528,6 +528,18 @@ nav.main .wrap{justify-content:center}
 nav.main .navitem>button[data-filter]{font-family:"Inter",sans-serif;font-weight:600;font-size:15.5px;color:var(--ink);padding-top:11px;padding-bottom:11px}
 nav.main .navitem>button[data-filter].active{border-bottom-color:var(--red);color:var(--red)}
 .caretbtn{font-family:"Inter",sans-serif}
+/* Nav fix-up Dec 5, 2026: the centered single row clipped both ends once
+   the longer E2 labels made it wider than its container (justify-content:
+   center + overflow-x:auto hides the left overflow where it cannot be
+   scrolled to). Let the row wrap instead: one centered row where it
+   fits, two centered rows where it does not, so every item is always
+   fully visible. Container widened (nav only) and button padding
+   tightened slightly so 1440px still fits one row. */
+@media(min-width:821px){
+  nav.main .wrap{max-width:1440px;width:96%;flex-wrap:wrap;overflow-x:visible;justify-content:center;gap:4px 2px}
+  nav.main .navitem>button[data-filter]{padding-left:10px}
+  .caretbtn{padding-right:6px}
+}
 @media(max-width:820px){ .m-links button{font-family:"Inter",sans-serif} .m-links .m-topics button{font-family:"Inter",sans-serif} }
 /* live / breaking labels */
 .live-label{display:inline-flex;align-items:center;gap:6px;color:#d0021b;font-family:"Inter",sans-serif;font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
