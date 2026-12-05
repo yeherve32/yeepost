@@ -198,7 +198,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .flash{animation:flashbg 1s ease}
 @keyframes flashbg{0%{background:rgba(20,20,20,.10)}100%{background:transparent}}
 @media (prefers-reduced-motion: reduce){ .flash{animation:none !important} .hero img,.card img,.storycard img{transition:none} }
-.reader .body>p:first-of-type::first-letter{font-family:"Libre Baskerville",Georgia,serif;font-size:3.3em;font-weight:700;float:left;line-height:.82;padding:7px 10px 0 0;color:var(--ink)}
+.reader .body>p:nth-of-type(2)::first-letter{font-family:"Libre Baskerville",Georgia,serif;font-size:3.3em;font-weight:700;float:left;line-height:.82;padding:7px 10px 0 0;color:var(--ink)}
 .hero h2,.card h3,.story h3,.storycard h3{letter-spacing:-.012em}
 .hidden{display:none !important}
 .noresults{font-family:"Inter",sans-serif;color:var(--muted);padding:20px 0}
@@ -372,8 +372,20 @@ footer a{display:block;padding:3px 0;min-height:28px}
 /* 4 — article page (full page view, not a modal box) */
 .article-page{display:none}
 .article-page.open{display:block;position:fixed;inset:0;overflow-y:auto;background:var(--paper);z-index:60}
-.article-page .reader{max-width:820px;margin:0 auto;padding:26px 26px 44px;border:none;box-shadow:none;background:transparent;width:auto}
-.article-page .reader h2{font-size:clamp(32px,5.4vw,46px)}
+.article-page .reader{max-width:760px;margin:0 auto;padding:26px 26px 44px;border:none;box-shadow:none;background:transparent;width:auto}
+.article-page .reader h2{font-size:clamp(38px,5vw,52px);line-height:1.08}
+/* Stage 4 — article template: body 19px/1.75 in the 680-760px column, the
+   dek as its own standout (the drop cap belongs to the first body
+   paragraph, not the dek), subheads in Inter SemiBold. */
+.article-page .reader .body{font-size:19px;line-height:1.75;max-width:none}
+.reader .body>p.dek{font-size:20px;line-height:1.5;font-weight:700;color:var(--ink);margin-bottom:18px}
+.reader .body h3{font-family:"Inter",sans-serif;font-weight:700;font-size:19px;margin:28px 0 10px;color:var(--ink)}
+/* reading progress: a thin red bar pinned to the top of the article view */
+.yp-progress{position:sticky;top:0;z-index:5;height:3px;background:transparent}
+.yp-progress>span{display:block;height:100%;width:0;background:var(--red)}
+/* the Back row sticks just under the progress bar, so the way back is
+   always reachable on a long article */
+.article-page .backrow{position:sticky;top:3px;z-index:4;background:var(--paper)}
 .backrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:12px}
 .backbtn{font-family:"Inter",sans-serif;font-weight:700;font-size:13.5px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);padding:10px 16px;cursor:pointer;min-height:42px}
 .backbtn:hover{background:var(--ink);color:var(--paper)}
@@ -887,12 +899,13 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <!-- ARTICLE PAGE — opens as a full page view in place of the front page -->
 <div class="article-page" id="overlay">
+  <div class="yp-progress" id="ypProgress" aria-hidden="true"><span id="ypProgressFill"></span></div>
   <div class="reader">
     <div class="backrow"><button class="backbtn" id="closeReader" type="button">← Back to the front page</button><span class="sans" style="font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--muted)">YEE POST</span></div>
     <div class="kicker" id="rKicker"></div>
     <h2 id="rTitle"></h2>
     <div class="byline" id="rByline"></div>
-    <div class="byline" style="margin-top:-6px"><span class="updated" id="rPosted">Dec 2, 2026 · 11:49 PM CST</span></div>
+    <div class="byline" style="margin-top:-6px"><span class="updated" id="rPosted">Dec 2, 2026 · 11:49 PM CST</span><span id="rReadTime"></span></div>
     <div class="listen-bar" id="listenBar" hidden>
       <button type="button" class="listen-btn" id="listenToggle" aria-label="Listen to this article"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16.2 8.6a4.6 4.6 0 010 6.8M18.6 5.8a8.2 8.2 0 010 12.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span id="listenLabel">Listen</span></button>
       <button type="button" class="listen-btn" id="listenStop" hidden>Stop</button>
@@ -1599,16 +1612,39 @@ function ypLandOnHeadline(token){
     if(token !== ypLandToken || !overlay.classList.contains('open')) return;
     var orc = overlay.getBoundingClientRect();
     var kr = kick.getBoundingClientRect();
-    overlay.scrollTop = Math.max(0, overlay.scrollTop + (kr.top - orc.top) - 12);
+    /* land the kicker just below the sticky Back row + progress bar, so
+       the headline is the first thing on screen and the way back stays visible */
+    var br = document.querySelector('.article-page .backrow');
+    var off = (br ? br.getBoundingClientRect().height : 0) + 15;
+    overlay.scrollTop = Math.max(0, overlay.scrollTop + (kr.top - orc.top) - off);
   };
   land();
   requestAnimationFrame(land);
   setTimeout(land, 140);
   setTimeout(land, 380);
 }
+/* ---- Reading progress: a thin red bar pinned to the top of the article
+   view, filled in proportion to how far through the article the reader
+   has scrolled. It lives inside the overlay, so it only exists while an
+   article is open. ---- */
+function ypUpdateProgress(){
+  var fill = document.getElementById('ypProgressFill');
+  if(!fill || !overlay.classList.contains('open')) return;
+  var max = overlay.scrollHeight - overlay.clientHeight;
+  var pct = max > 0 ? (overlay.scrollTop / max) * 100 : 0;
+  fill.style.width = Math.min(100, Math.max(0, pct)) + '%';
+}
+overlay.addEventListener('scroll', ypUpdateProgress, {passive:true});
+window.addEventListener('resize', ypUpdateProgress);
 // a reader who starts scrolling the article right away takes over at once
 overlay.addEventListener('wheel', function(){ ypLandToken++; }, {passive:true});
 overlay.addEventListener('touchmove', function(){ ypLandToken++; }, {passive:true});
+/* reading time, same formula as the front-page hero: words in the dek +
+   body at 200 words a minute, rounded, at least 1 minute */
+function ypReadMins(a){
+  var words = ((a.dek || '') + ' ' + (a.body ? a.body.join(' ') : '')).split(/\s+/).length;
+  return Math.max(1, Math.round(words / 200));
+}
 function openArticle(id){
   var a = ARTICLES[id]; if(!a) return;
   if(window.ypListenStop) window.ypListenStop();
@@ -1616,17 +1652,18 @@ function openArticle(id){
   document.getElementById('rTitle').textContent = a.title;
   document.getElementById('rByline').textContent = a.byline;
   document.getElementById('rPosted').textContent = stampFor(id);
+  document.getElementById('rReadTime').textContent = ' \u00b7 ' + ypReadMins(a) + ' min read';
   var img = document.getElementById('rImg');
   if(a.img){ img.src=a.img; img.alt=a.alt; img.style.display='block'; } else { img.style.display='none'; }
   document.getElementById('rCap').textContent = a.cap || '';
   if(a.locked){
     var freeParas = a.body.slice(0,2).map(function(p){return '<p>'+p+'</p>'}).join('');
-    document.getElementById('rBody').innerHTML = '<p style="font-size:18px"><b>'+a.dek+'</b></p>' + freeParas +
+    document.getElementById('rBody').innerHTML = '<p class="dek">'+a.dek+'</p>' + freeParas +
       '<div class="paywall"><h4>Subscribe to continue reading</h4><p style="margin:0 0 12px">Subscribe to read the rest of this story — plus the full archive and the morning briefing. Cancel anytime.</p><select id="paywallPlan" class="plan-select" aria-label="Choose your subscription plan" style="max-width:420px;margin:0 auto 14px;display:block"><option value="Weekly — $0.99/week" selected>Weekly — $0.99 / week</option><option value="Monthly — $3.99/month">Monthly — $3.99 / month</option><option value="3 Months — $10.99">3 Months — $10.99</option><option value="6 Months — $19.99">6 Months — $19.99</option><option value="Yearly — $39.99/year">Yearly — $39.99 / year (best value)</option></select><button type="button" id="paywallSub">Subscribe — from $0.99/week</button></div>';
     var pb = document.getElementById('paywallSub');
     if(pb){ pb.addEventListener('click', function(){ var sel = document.getElementById('paywallPlan'); openStripeCheckout(sel ? sel.value : 'Weekly — $0.99/week'); }); }
   } else {
-    document.getElementById('rBody').innerHTML = '<p style="font-size:18px"><b>'+a.dek+'</b></p>' + a.body.map(function(p){return '<p>'+p+'</p>'}).join('');
+    document.getElementById('rBody').innerHTML = '<p class="dek">'+a.dek+'</p>' + a.body.map(function(p){return '<p>'+p+'</p>'}).join('');
   }
   document.getElementById('rSrc').innerHTML = '<b>Source:</b> ' + a.src + (a.url ? ' &nbsp;<a href="'+a.url+'" target="_blank" rel="noopener">Read the original at the source →</a>' : '') + (a.url2 ? ' &nbsp;<a href="'+a.url2+'" target="_blank" rel="noopener">Also at '+(a.url2label||'the second source')+' →</a>' : '') + (a.url3 ? ' &nbsp;<a href="'+a.url3+'" target="_blank" rel="noopener">Also at '+(a.url3label||'the third source')+' →</a>' : '') + (a.url4 ? ' &nbsp;<a href="'+a.url4+'" target="_blank" rel="noopener">Also at '+(a.url4label||'the fourth source')+' →</a>' : '') + (a.url5 ? ' &nbsp;<a href="'+a.url5+'" target="_blank" rel="noopener">Also at '+(a.url5label||'the fifth source')+' →</a>' : '') + (a.url6 ? ' &nbsp;<a href="'+a.url6+'" target="_blank" rel="noopener">Also at '+(a.url6label||'the sixth source')+' →</a>' : '');
   // share buttons — this story's own yeepost.com URL (?story=<id>), with its headline
@@ -1668,6 +1705,7 @@ function openArticle(id){
   ypLandOnHeadline(ypLandToken);
   try{ if(window.history && history.pushState){ if(ypStoryIdFromUrl() !== id) history.pushState({ypStory:id}, '', location.pathname + '?story=' + encodeURIComponent(id)); } }catch(e){}
   if(window.ypListenRefresh) window.ypListenRefresh();
+  ypUpdateProgress();
 }
 function closeArticle(){
   if(window.ypListenStop) window.ypListenStop();
@@ -1676,6 +1714,7 @@ function closeArticle(){
   overlay.classList.remove('fx');
   ypLandToken++;
   overlay.scrollTop = 0;
+  var pf = document.getElementById('ypProgressFill'); if(pf) pf.style.width = '0%';
   document.body.classList.remove('reading');
   var fm = document.getElementById('frontMain'); if(fm) fm.classList.remove('hidden');
   var ft = document.querySelector('footer'); if(ft) ft.classList.remove('hidden');
