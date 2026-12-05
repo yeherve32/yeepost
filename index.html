@@ -391,6 +391,10 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .backbtn{font-family:"Inter",sans-serif;font-weight:700;font-size:13.5px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);padding:10px 16px;cursor:pointer;min-height:44px}
 .backbtn:hover{background:var(--ink);color:var(--paper)}
 .more-stories .section-head{margin-top:34px}
+/* related stories: the 3 most recent other stories in the same category,
+   inside the article view, between the sources and the share row */
+.related-stories .section-head{margin-top:34px}
+.rel-time{font-family:"Inter",sans-serif;font-size:11px;font-weight:700;color:var(--muted);margin-top:6px}
 @media(max-width:820px){ .article-page .reader{padding:20px 18px 34px} }
 /* while an article is open, the front-page chrome (util bar, language bar,
    date row, masthead, ticker, nav) is removed entirely, so
@@ -954,6 +958,11 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div class="caption" id="rCap"></div>
     <hr class="rule">
     <div class="body" id="rBody"></div>
+    <div class="src" id="rSrc"></div>
+    <div class="related-stories" id="relatedStories">
+      <div class="section-head"><h2>Related stories</h2><span class="sans" style="font-size:12px;color:var(--muted)" id="relatedSub">More from this section</span></div>
+      <div class="cards" id="relatedCards"></div>
+    </div>
     <div class="share-row" id="rShare">
       <span class="share-label">Share this story</span>
       <a class="share-btn" id="shareFacebook" href="#" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.4 21.5v-7.2h2.42l.36-2.8h-2.78V9.7c0-.8.22-1.35 1.37-1.35h1.48V5.85c-.26-.03-1.14-.11-2.16-.11-2.14 0-3.6 1.3-3.6 3.7v2.06H8v2.8h2.49v7.2h2.91z"/></svg></a>
@@ -967,7 +976,6 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button type="button" class="share-btn" id="shareCopy" aria-label="Copy link" title="Copy link"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
       <span class="share-copied" id="shareNote" role="status" aria-live="polite"></span>
     </div>
-    <div class="src" id="rSrc"></div>
     <div class="more-stories" id="moreStories">
       <div class="section-head"><h2>More Stories</h2><span class="sans" style="font-size:12px;color:var(--muted)">Keep reading — more from across YEE Post</span></div>
       <div class="cards" id="moreCards"></div>
@@ -1719,12 +1727,12 @@ function openArticle(id){
   // renderMoreStories lives in a later script block: on a ?story= deep link
   // openArticle runs before it exists, so retry briefly instead of throwing
   // (a throw here would stop the article from opening at all).
-  if(typeof renderMoreStories === 'function'){ renderMoreStories(id); }
+  if(typeof renderMoreStories === 'function'){ renderMoreStories(id); if(typeof renderRelatedStories === 'function') renderRelatedStories(id); }
   else {
     var ypMoreTries = 0;
     var ypMoreTimer = setInterval(function(){
       ypMoreTries++;
-      if(typeof renderMoreStories === 'function'){ clearInterval(ypMoreTimer); if(currentArticleId === id && overlay.classList.contains('open')) renderMoreStories(id); }
+      if(typeof renderMoreStories === 'function'){ clearInterval(ypMoreTimer); if(currentArticleId === id && overlay.classList.contains('open')){ renderMoreStories(id); if(typeof renderRelatedStories === 'function') renderRelatedStories(id); } }
       else if(ypMoreTries >= 40){ clearInterval(ypMoreTimer); }
     }, 50);
   }
@@ -2869,6 +2877,39 @@ document.querySelectorAll(".seclabel[data-secp]").forEach(function (el) {
 function moreCardHTML(id){
   var a = ARTICLES[id]; if(!a) return '';
   return '<article class="card" tabindex="0" data-open="' + id + '">' + (a.img ? '<img src="' + a.img + '" alt="' + a.alt + '" loading="lazy" decoding="async">' : '') + '<div class="kicker gray" style="margin-top:10px">' + a.kicker + '</div><h3>' + a.title + '</h3><p>' + a.dek + '</p></article>';
+}
+// ---- Article page: "Related stories" — the 3 most recent OTHER stories
+// in the same category, newest first by the story's own edition timestamp
+// (stampFor). Same-category only: every category has at least 3 other
+// stories, so the block never pads with other categories and never
+// invents anything. Each card reuses the story's own picture, headline,
+// kicker (category) and timestamp, and opens through the existing
+// data-open mechanism (click + Enter/Space, like every other card). ----
+function ypStampMs(s){
+  var mm={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
+  var g=(s||'').match(/([A-Za-z]+) (\d+), (\d+)(?: · (\d+):(\d+) (AM|PM))?/);
+  if(!g) return 0;
+  var h=0, mi=0;
+  if(g[4]){ h=+g[4]; mi=+g[5]; if(g[6]==='PM'&&h!==12)h+=12; if(g[6]==='AM'&&h===12)h=0; }
+  return Date.UTC(+g[3], mm[g[1]], +g[2], h, mi);
+}
+var YP_CAT_LABEL = {politics:'U.S. & Politics',business:'Business',houston:'Houston',world:'World',sports:'Sports',tech:'Tech',culture:'Culture',stories:'Stories',opinion:'Opinions'};
+function relatedCardHTML(id){
+  var a = ARTICLES[id]; if(!a) return '';
+  return '<article class="card" tabindex="0" data-open="' + id + '">' + (a.img ? '<img src="' + a.img + '" alt="' + a.alt + '" loading="lazy" decoding="async">' : '') + '<div class="kicker gray" style="margin-top:10px">' + a.kicker + '</div><h3>' + a.title + '</h3><p>' + a.dek + '</p><div class="rel-time">' + stampFor(id) + '</div></article>';
+}
+function renderRelatedStories(currentId){
+  var box = document.getElementById('relatedCards'); if(!box) return;
+  var wrap = document.getElementById('relatedStories');
+  var cur = ARTICLES[currentId];
+  if(!cur){ box.innerHTML=''; if(wrap) wrap.style.display='none'; return; }
+  var cands = Object.keys(ARTICLES).filter(function(id){ return id!==currentId && ARTICLES[id].cat===cur.cat; });
+  cands.sort(function(x,y){ return ypStampMs(stampFor(y)) - ypStampMs(stampFor(x)); });
+  var picks = cands.slice(0,3);
+  var lab = document.getElementById('relatedSub');
+  if(lab) lab.textContent = 'More from ' + (YP_CAT_LABEL[cur.cat] || cur.cat);
+  box.innerHTML = picks.map(relatedCardHTML).join('');
+  if(wrap) wrap.style.display = picks.length ? '' : 'none';
 }
 function renderMoreStories(currentId){
   var box = document.getElementById('moreCards'); if(!box) return;
