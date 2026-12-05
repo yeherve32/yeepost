@@ -586,6 +586,12 @@ html[data-theme="dark"] .up{color:#5CB87F}
 .masthead h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:clamp(62px,10.5vw,108px);line-height:1.02;letter-spacing:.01em}
 #mastheadHome{display:block;color:inherit;text-decoration:none;cursor:pointer}
 #mastheadHome:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+/* Article-view wordmark: the same YEE POST text, now a home link. The
+   44px line-height + side padding make the whole wordmark a real touch
+   target; the negative side margins keep its on-screen position exactly
+   where the plain text was. */
+#readerHome{display:inline-block;color:inherit;text-decoration:none;cursor:pointer;min-height:44px;line-height:44px;padding:0 10px;margin:0 -10px}
+#readerHome:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .masthead .tag{border:none;padding:0;margin:6px auto 0;font-family:"Inter",sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
 /* nav — one centered serif row, sticky */
 nav.main{border-bottom:1px solid var(--line2)}
@@ -802,6 +808,11 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button data-page="contact">Contact</button>
       <button data-page="privacy">Privacy</button>
       <button data-page="editorial">Editorial Policy</button>
+      <button data-page="standards">Editorial Standards</button>
+      <button data-page="corrections">Corrections Policy</button>
+      <button data-page="factcheck">Fact-Checking Policy</button>
+      <button data-page="aitransparency">AI Transparency</button>
+      <button data-page="ownership">Ownership &amp; Funding</button>
       <button data-page="terms">Terms</button>
       <button data-page="careers">Careers</button>
       <button data-page="advertise">Advertise</button>
@@ -1014,6 +1025,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a><a href="#" data-filter-link="houston">Education</a><a href="#" data-filter-link="culture">The Arts</a></div>
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
     <div><b>More</b><a href="#" data-page="about">About YEE Post</a><a href="#" data-page="contact">Contact — Houston, TX</a><a href="mailto:info@yeepost.com">info@yeepost.com</a><a href="#" data-page="editorial">Editorial Policy</a><a href="#" data-page="careers">Careers</a><a href="#" data-page="advertise">Advertise</a></div>
+    <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a></div>
     <div><b>Account</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
   <p class="fineprint">Saturday, December 5, 2026 · 4:00 AM CST edition. Headlines in this edition summarize reporting from Reuters, Dow Jones / Morningstar, FOX News, FOX 26 Houston and other outlets on Dec 2, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
@@ -1025,7 +1037,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 <div class="article-page" id="overlay" role="dialog" aria-modal="true" aria-label="Article">
   <div class="yp-progress" id="ypProgress" aria-hidden="true"><span id="ypProgressFill"></span></div>
   <div class="reader">
-    <div class="backrow"><button class="backbtn" id="closeReader" type="button">← Back to the front page</button><span class="sans" style="font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--muted)">YEE POST</span><span class="textsize-ctl" role="group" aria-label="Text size"><button type="button" id="textSmaller" aria-label="Decrease text size">A−</button><button type="button" id="textLarger" aria-label="Increase text size">A+</button></span></div>
+    <div class="backrow"><button class="backbtn" id="closeReader" type="button">← Back to the front page</button><a class="sans" id="readerHome" href="./" aria-label="YEE Post — back to the front page" style="font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--muted)">YEE POST</a><span class="textsize-ctl" role="group" aria-label="Text size"><button type="button" id="textSmaller" aria-label="Decrease text size">A−</button><button type="button" id="textLarger" aria-label="Increase text size">A+</button></span></div>
     <div class="kicker" id="rKicker"></div>
     <h2 id="rTitle"></h2>
     <div class="byline" id="rByline"></div>
@@ -2064,7 +2076,63 @@ window.addEventListener('hashchange', function(){
   if(hid && ARTICLES[hid]){ if(!overlay.classList.contains('open') || currentArticleId !== hid) openArticle(hid); }
   else if(!hid && overlay.classList.contains('open') && !ypStoryIdFromUrl()){ closeArticle(); }
 });
-(function(){ var qid = ypStoryIdFromUrl(); if(qid && ARTICLES[qid]){ openArticle(qid); return; } var rid = (location.hash || '').replace(/^#/, ''); if(rid && ARTICLES[rid]) openArticle(rid); })();
+// ---- Refresh rule while reading an article: the FIRST refresh on an
+// article keeps the reader on that same article; a SECOND refresh on the
+// same article sends the reader home instead. Each article gets its own
+// first refresh, tracked per story id in sessionStorage (gone when the tab
+// closes). The visibilitychange auto-refresh (reload after being away
+// 60s+) never counts: it is marked before the reload and skipped here. A
+// fresh (non-reload) navigation to an article clears its flag, so a later
+// refresh counts as the first again. ----
+function ypNavType(){
+  try{
+    var e = performance.getEntriesByType && performance.getEntriesByType('navigation');
+    if(e && e[0] && e[0].type) return e[0].type;
+  }catch(err){}
+  try{ if(performance.navigation && performance.navigation.type === 1) return 'reload'; }catch(err2){}
+  return 'navigate';
+}
+function ypReloadFlagKey(id){ return 'ypReloadOnce:' + id; }
+function ypReloadFlagGet(id){
+  try{ return !!(window.sessionStorage && sessionStorage.getItem(ypReloadFlagKey(id))); }catch(e){ return false; }
+}
+function ypReloadFlagSet(id){
+  try{ if(window.sessionStorage) sessionStorage.setItem(ypReloadFlagKey(id), '1'); }catch(e){}
+}
+function ypReloadFlagClear(id){
+  try{ if(window.sessionStorage) sessionStorage.removeItem(ypReloadFlagKey(id)); }catch(e){}
+}
+/* Pure decision for the refresh rule — no browser side effects, so it can
+   be unit-tested directly. Returns {action:'stay'|'home', setFlag, clearFlag}. */
+function ypRefreshDecision(id, navType, hasFlag, autoFlag){
+  if(autoFlag) return {action:'stay', setFlag:false, clearFlag:false};
+  if(navType !== 'reload') return {action:'stay', setFlag:false, clearFlag:true};
+  if(hasFlag) return {action:'home', setFlag:false, clearFlag:true};
+  return {action:'stay', setFlag:true, clearFlag:false};
+}
+(function(){
+  /* consume the auto-refresh marker on every load, even when no article is
+     open — otherwise a later manual refresh would be mistaken for one */
+  var autoReloaded = false;
+  try{ if(window.sessionStorage){ autoReloaded = !!sessionStorage.getItem('ypAutoReload'); if(autoReloaded) sessionStorage.removeItem('ypAutoReload'); } }catch(e){}
+  var qid = ypStoryIdFromUrl();
+  var target = (qid && ARTICLES[qid]) ? qid : '';
+  if(!target){
+    var rid = (location.hash || '').replace(/^#/, '');
+    if(rid && ARTICLES[rid]) target = rid;
+  }
+  if(!target) return;
+  var d = ypRefreshDecision(target, ypNavType(), ypReloadFlagGet(target), autoReloaded);
+  if(d.clearFlag) ypReloadFlagClear(target);
+  if(d.setFlag) ypReloadFlagSet(target);
+  if(d.action === 'home'){
+    /* second refresh on this article: strip ?story= (and any #hash) with
+       replaceState, so the Back button does not loop back to the article */
+    try{ if(window.history && history.replaceState) history.replaceState(null, '', location.pathname); }catch(e){}
+    return;
+  }
+  openArticle(target);
+})();
 
 // ---- Auto-refresh on return: when the reader comes back after the page
 // was hidden (another window, tab or app) for 60 seconds or more, reload so
@@ -2083,6 +2151,8 @@ document.addEventListener('visibilitychange', function(){
   var listenState = (typeof window.ypListenState === 'function') ? window.ypListenState() : 'idle';
   var listenViewState = (typeof window.ypListenViewState === 'function') ? window.ypListenViewState() : 'idle';
   if(listenState === 'playing' || listenState === 'paused' || listenViewState === 'playing' || listenViewState === 'paused') return;
+  /* mark this reload so the article refresh rule below does not count it */
+  try{ if(window.sessionStorage) sessionStorage.setItem('ypAutoReload', '1'); }catch(e){}
   location.reload();
 });
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeArticle(); });
@@ -3194,6 +3264,101 @@ var YP_PAGES = {
       "<p>When something needs fixing, we fix it openly. If a story contains an error, YEE Post corrects it and makes the correction clear to readers, rather than quietly changing the record. Accuracy matters more to us than never being wrong.</p>" +
       "<p>Questions about this policy — or a correction you think we should make — are welcome. See our <a href='#' data-page='contact'>Contact page</a>.</p>"
   },
+  standards: {
+    kicker: "Editorial Standards",
+    title: "The Standards Behind Every YEE Post Story",
+    body:
+      "<p><i>Last updated December 5, 2026.</i></p>" +
+      "<p>These are the standards every YEE Post story is held to, written down so readers can hold us to them.</p>" +
+      "<h3>What we publish</h3>" +
+      "<p>YEE Post publishes news summaries, original reporting, analysis and opinion \u2014 and labels each one for what it is. Most stories are news summaries: reporting from established news organizations, rewritten in YEE Post's own words. A small number are YEE Post's own reporting or analysis, and those are labelled as such. Opinion is always marked as opinion and kept separate from news.</p>" +
+      "<h3>Sources, named and linked</h3>" +
+      "<p>Every news story names the news organization whose reporting it draws on and links to the original reporting, so you can check our work against the source it came from. Where a story draws on more than one source, it names them all. Opinion pieces and original features name the reporting or facts they are based on in the source line at the end of the story.</p>" +
+      "<h3>Nothing invented</h3>" +
+      "<p>YEE Post does not invent stories, authors, sources, quotations or dates. If a claim belongs to one side of a dispute, the story says whose claim it is. If the facts are still coming in, the story attributes them to the reporting they rest on.</p>" +
+      "<h3>Reviewed before publication</h3>" +
+      "<p>No story goes up unchecked. Every story is reviewed before it is published \u2014 for accuracy, clarity and fairness. The Publisher has the final say on what is published, what is held back, and what is changed after publication.</p>" +
+      "<h3>News and opinion, kept apart</h3>" +
+      "<p>Opinion pieces carry the author's name and a note that they are opinion, in the author's own voice, separate from YEE Post news reporting. The news pages do not take editorial positions.</p>" +
+      "<h3>Free to read</h3>" +
+      "<p>Every story on YEE Post is free to read in full. There is no paywall and no subscriber-only story. A subscription is a voluntary way to support the paper \u2014 it does not unlock anything readers cannot already read.</p>" +
+      "<h3>Who does the work</h3>" +
+      "<p>YEE Post is a small newsroom in Houston, and it names only the people and desks that are real: the Publisher, Herve Yemey; the desks whose bylines appear on our stories \u2014 World, Washington, Houston, Business, Technology, Culture, Sports, Stories and Staff; and the YEE Post Editorial Board, which signs editorials. There is no invented roster of journalists.</p>" +
+      "<p>How we check facts: see our <a href='#' data-page='factcheck'>Fact-Checking Policy</a>. When we get something wrong: see our <a href='#' data-page='corrections'>Corrections Policy</a>.</p>"
+  },
+  corrections: {
+    kicker: "Corrections Policy",
+    title: "When We Get Something Wrong",
+    body:
+      "<p><i>Last updated December 5, 2026.</i></p>" +
+      "<p>YEE Post corrects its mistakes openly. When a story contains an error, we fix it and we show the fix \u2014 we do not quietly change the record.</p>" +
+      "<h3>How to report an error</h3>" +
+      "<p>Every article on YEE Post carries a 'Report a correction' link at the end of the story. It opens an email to the newsroom \u2014 contact@yeepost.com \u2014 with the story's title and link already filled in. Tell us what is wrong, and what the correct information is; a source helps if you have one. You can also write to us directly at <a href='mailto:contact@yeepost.com'>contact@yeepost.com</a>.</p>" +
+      "<h3>What happens next</h3>" +
+      "<p>The newsroom checks the report against the story's sources. If the story is wrong, we correct it and add a visible correction note to the story itself, so anyone who reads it later can see what changed. If the report concerns a story that is still developing, the story is updated and the update is noted the same way.</p>" +
+      "<h3>What we correct</h3>" +
+      "<p>Errors of fact \u2014 a wrong name, number, date, place or quotation \u2014 and anything else that changes what a reader takes away from a story. Small typographical errors are fixed as they are found; factual errors get a correction note.</p>" +
+      "<h3>What we do not do</h3>" +
+      "<p>We do not delete a story because it is inconvenient, and we do not rewrite history: a corrected story keeps its correction note attached.</p>" +
+      "<p>Questions about this policy \u2014 email <a href='mailto:info@yeepost.com'>info@yeepost.com</a>.</p>"
+  },
+  factcheck: {
+    kicker: "Fact-Checking Policy",
+    title: "How YEE Post Checks the Facts",
+    body:
+      "<p><i>Last updated December 5, 2026.</i></p>" +
+      "<p>Before a YEE Post story is published, its facts are checked against the sources it is based on. This page explains what that means in practice.</p>" +
+      "<h3>Checked against named sources</h3>" +
+      "<p>Every story is built from reporting by named news organizations, and every story names those organizations. The facts in a story are checked against those sources before publication \u2014 not after.</p>" +
+      "<h3>What 'checked' means here</h3>" +
+      "<ul>" +
+      "<li>Names, dates, places and numbers are checked against the source reporting.</li>" +
+      "<li>Quotations are checked against the source that published them. YEE Post does not invent quotations, and it does not present a paraphrase as a direct quote.</li>" +
+      "<li>Where sources disagree, or a claim comes from one side only, the story says so.</li>" +
+      "<li>Where the facts are still coming in, the story attributes them to the reporting they rest on, so readers can see how firm they are.</li>" +
+      "</ul>" +
+      "<h3>Original reporting and analysis</h3>" +
+      "<p>A small number of stories are YEE Post's own reporting or analysis, and they are labelled as such on the story. They are checked the same way \u2014 against the reporting, documents or data they are based on.</p>" +
+      "<h3>What we do not claim</h3>" +
+      "<p>YEE Post does not claim certification, partnership or endorsement from any outside fact-checking organization, and it does not present its stories as the work of a wire service or a large newsroom. We are a small Houston newsroom, and we say so.</p>" +
+      "<h3>If you think we got a fact wrong</h3>" +
+      "<p>Use the 'Report a correction' link at the end of any article, or write to <a href='mailto:contact@yeepost.com'>contact@yeepost.com</a>. Our corrections process is on the <a href='#' data-page='corrections'>Corrections Policy</a> page.</p>"
+  },
+  aitransparency: {
+    kicker: "AI Transparency",
+    title: "How AI Is \u2014 and Isn't \u2014 Used at YEE Post",
+    body:
+      "<p><i>Last updated December 5, 2026.</i></p>" +
+      "<p>YEE Post uses artificial intelligence in two places: to help draft stories, and to read them aloud. This page says exactly where \u2014 and where it is not used.</p>" +
+      "<h3>The voice you hear</h3>" +
+      "<p>Every YEE Post story can be listened to. The voice you hear is Aria, a synthetic text-to-speech voice. The recordings are prepared in advance as audio files: each one reads the story's headline, then its summary, then the full story, word for word \u2014 in English, or in French when the site is set to French. No words are added and none are taken away. If a story ever has no recording, Listen falls back to the voices built into your own device.</p>" +
+      "<h3>How stories are written</h3>" +
+      "<p>YEE Post's news stories are summaries of reporting by named news organizations, rewritten in YEE Post's own words. They are prepared with the help of an AI assistant that drafts from those named sources. Every story is reviewed before publication, and the Publisher has the final say on what is published. No story is presented as the work of a human reporter when it was not, and no story is presented as original reporting when it is a summary.</p>" +
+      "<h3>What AI is not used for</h3>" +
+      "<ul>" +
+      "<li>AI does not invent stories, sources, quotations or people.</li>" +
+      "<li>Nothing on the front page is invented to fill it: every story on the site is a real story, with a named source.</li>" +
+      "<li>The photographs on YEE Post are real photographs from free picture libraries, not images generated by AI.</li>" +
+      "<li>No article carries a byline for a person who does not exist.</li>" +
+      "</ul>" +
+      "<p>Questions about how YEE Post uses AI \u2014 email <a href='mailto:info@yeepost.com'>info@yeepost.com</a>.</p>"
+  },
+  ownership: {
+    kicker: "Ownership & Funding",
+    title: "Who Owns YEE Post, and How It Is Paid For",
+    body:
+      "<p><i>Last updated December 5, 2026.</i></p>" +
+      "<p>YEE Post is an independent news magazine. This page says who owns it and how it is paid for.</p>" +
+      "<h3>Ownership</h3>" +
+      "<p>YEE Post is published in Houston, Texas, at yeepost.com. It was founded in December 2026. The Publisher is Herve Yemey. YEE Post has no outside investors and no outside owners.</p>" +
+      "<h3>How it is funded</h3>" +
+      "<p>YEE Post is funded by its readers. Subscriptions are voluntary: every story is free to read, and a subscription does not unlock anything readers cannot already read. The plans are Weekly $0.99, Monthly $3.99, 3 Months $10.99, 6 Months $19.99 and Yearly $39.99 \u2014 first-year prices, as listed in the Terms of Service. YEE Post runs no advertising on the site today and carries no sponsored content.</p>" +
+      "<h3>Editorial independence</h3>" +
+      "<p>YEE Post's coverage is decided in the newsroom, by news importance \u2014 not by any funder, advertiser or sponsor.</p>" +
+      "<h3>The newsroom</h3>" +
+      "<p>The newsroom is small and based in Houston. Stories carry desk bylines \u2014 World, Washington, Houston, Business, Technology, Culture, Sports, Stories and Staff \u2014 and the YEE Post Editorial Board signs editorials. Opinion carries the author's name.</p>" +
+      "<p>Questions about ownership or funding \u2014 email <a href='mailto:info@yeepost.com'>info@yeepost.com</a>.</p>"
+  },
   terms: {
     kicker: "Terms of Service",
     title: "The Terms for Reading and Subscribing to YEE Post",
@@ -3690,7 +3855,7 @@ var NAV_TOPICS = {
 </script>
 <script>
 /* ===== Listen: play the open article aloud. Articles with a
-   pre-recorded human voice play that recording (an MP3 file): Aria is
+   pre-recorded synthetic text-to-speech voice play that recording (an MP3 file): Aria is
    the only voice offered in the picker, and the default. Articles with
    no recording yet fall back to the reader's own device voices (Web
    Speech API), chosen automatically — device voices are never listed
@@ -3984,36 +4149,45 @@ var NAV_TOPICS = {
 })();
 </script>
 <script>
-/* ===== Masthead: clicking the YEE POST title stops any Listen reading,
-   then makes a real fresh load of the home page (site root), scrolled to
-   the top — never just closing the article view in place. ===== */
+/* ===== Home links: clicking the YEE POST title in the masthead — or the
+   YEE POST wordmark in the article view's Back row — stops any Listen
+   reading, then makes a real fresh load of the home page (site root),
+   scrolled to the top — never just closing the article view in place. ===== */
+function ypGoHome(e){
+  if(e && e.preventDefault) e.preventDefault();
+  /* stop the read-aloud first, if it is playing or paused */
+  try{
+    if(typeof window.ypListenStop === 'function'){ window.ypListenStop(); }
+    else if('speechSynthesis' in window){ window.speechSynthesis.cancel(); }
+  }catch(err){}
+  /* land at the top of the freshly loaded front page, not at the
+     scroll position the reader left behind */
+  try{ if('scrollRestoration' in history) history.scrollRestoration = 'manual'; }catch(err){}
+  var home, here;
+  try{
+    home = new URL('./', window.location.href); home.search = ''; home.hash = '';
+    /* keep the full current URL (query included) for the comparison: an
+       open article's ?story= link is NOT the home page. The old code
+       stripped the query here, so from an article home.href === here.href
+       and it reloaded the article in place instead of going home — the
+       masthead never showed that bug because it is hidden while reading,
+       but the article-view wordmark is clicked from an article. */
+    here = new URL(window.location.href);
+  }catch(err){
+    window.location.reload();
+    return;
+  }
+  if(home.href === here.href){
+    window.location.reload();
+  } else {
+    window.location.href = home.href;
+  }
+}
 (function(){
-  var link = document.getElementById('mastheadHome');
-  if(!link) return;
-  link.addEventListener('click', function(e){
-    e.preventDefault();
-    /* stop the read-aloud first, if it is playing or paused */
-    try{
-      if(typeof window.ypListenStop === 'function'){ window.ypListenStop(); }
-      else if('speechSynthesis' in window){ window.speechSynthesis.cancel(); }
-    }catch(err){}
-    /* land at the top of the freshly loaded front page, not at the
-       scroll position the reader left behind */
-    try{ if('scrollRestoration' in history) history.scrollRestoration = 'manual'; }catch(err){}
-    var home, here;
-    try{
-      home = new URL('./', window.location.href); home.search = ''; home.hash = '';
-      here = new URL(window.location.href); here.search = ''; here.hash = '';
-    }catch(err){
-      window.location.reload();
-      return;
-    }
-    if(home.href === here.href){
-      window.location.reload();
-    } else {
-      window.location.href = home.href;
-    }
-  });
+  var m = document.getElementById('mastheadHome');
+  if(m) m.addEventListener('click', ypGoHome);
+  var r = document.getElementById('readerHome');
+  if(r) r.addEventListener('click', ypGoHome);
 })();
 </script>
 <script>
