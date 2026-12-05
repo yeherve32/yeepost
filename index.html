@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://yeepost.com/assets/apple-touch-icon.png"/>
 <meta name="theme-color" content="#F5F2EA"/>
 <meta name="description" content="YEE Post is Houston's independent news source — breaking U.S. and world news, politics, sports, tech, culture and local Texas coverage, updated hourly."/>
-<link rel="canonical" href="https://yeepost.com/"/>
+<link id="ypCanonical" rel="canonical" href="https://yeepost.com/"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"NewsMediaOrganization","name":"YEE Post","url":"https://yeepost.com/","logo":"https://yeepost.com/assets/logo.png"}
 </script>
@@ -429,6 +429,17 @@ footer a{display:block;padding:3px 0;min-height:28px}
    always reachable on a long article */
 .article-page .backrow{position:sticky;top:3px;z-index:4;background:var(--paper)}
 .backrow{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;border-bottom:1px solid var(--line);padding-bottom:12px}
+/* RF2 — breadcrumbs (R1, Dec 5, 2026): Home / Section / Story on article
+   pages, Home / Section on section views. Inter labels, muted separators,
+   current page in ink — wayfinding, not a headline, so no red. */
+.yp-crumbs{font-family:"Inter",sans-serif;font-size:13px;line-height:1.5;color:var(--muted);margin:0 0 14px}
+.yp-crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.yp-crumbs li{display:flex;gap:8px;align-items:baseline}
+.yp-crumbs li+li::before{content:"/";color:var(--muted)}
+.yp-crumbs a{color:var(--muted);text-decoration:none;font-weight:600}
+.yp-crumbs a:hover{color:var(--red);text-decoration:underline}
+.yp-crumbs a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.yp-crumbs [aria-current="page"]{color:var(--ink);font-weight:700}
 .backbtn{font-family:"Inter",sans-serif;font-weight:700;font-size:13.5px;border:1px solid var(--line2);background:var(--paper);color:var(--ink);padding:10px 16px;cursor:pointer;min-height:44px}
 .backbtn:hover{background:var(--ink);color:var(--paper)}
 .more-stories .section-head{margin-top:34px}
@@ -1121,6 +1132,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <div class="yp-progress" id="ypProgress" aria-hidden="true"><span id="ypProgressFill"></span></div>
   <div class="reader">
     <div class="backrow"><button class="backbtn" id="closeReader" type="button">← Back to the front page</button><a class="sans" id="readerHome" href="./" aria-label="YEE Post — back to the front page" style="font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--muted)">YEE POST</a><span class="textsize-ctl" role="group" aria-label="Text size"><button type="button" id="textSmaller" aria-label="Decrease text size">A−</button><button type="button" id="textLarger" aria-label="Increase text size">A+</button></span></div>
+    <nav class="yp-crumbs" id="rCrumbs" aria-label="Breadcrumb" hidden></nav>
     <div class="kicker" id="rKicker"></div>
     <h2 id="rTitle"></h2>
     <div class="byline" id="rByline"></div>
@@ -1945,19 +1957,53 @@ function ypBylineDateISO(byline){
   if(!mm) return '';
   return mm[3] + '-' + months[mm[1]] + '-' + ('0' + mm[2]).slice(-2);
 }
-function ypApplyStorySeo(a){
+/* RF2 — BreadcrumbList JSON-LD (R1). items: [{name, url?}] — the section
+   step is name-only: section views are client-rendered on the homepage and
+   have no separate URL, so none is invented. Pass null/[] to remove it. */
+function ypSetCrumbLd(items){
+  var old = document.getElementById('ypCrumbLd');
+  if(old && old.parentNode) old.parentNode.removeChild(old);
+  if(!items || !items.length) return;
+  var ld = {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': items.map(function(it, i){
+    var li = {'@type': 'ListItem', 'position': i + 1, 'name': it.name};
+    if(it.url) li.item = it.url;
+    return li;
+  })};
+  var s = document.createElement('script');
+  s.type = 'application/ld+json';
+  s.id = 'ypCrumbLd';
+  s.textContent = JSON.stringify(ld);
+  document.head.appendChild(s);
+}
+/* RF2 — article breadcrumb trail (R1): Home / Section / Story. Home and the
+   section are links that navigate through the existing global
+   data-filter-link handler (it closes the article first via goToFilter);
+   the story title is the current page, not a link. */
+function ypRenderCrumbs(a, id){
+  var c = document.getElementById('rCrumbs');
+  if(!c) return;
+  var sec = (typeof YP_CAT_LABEL !== 'undefined' && YP_CAT_LABEL[a.cat]) ? YP_CAT_LABEL[a.cat] : (a.cat || 'News');
+  c.innerHTML = '<ol><li><a href="#" data-filter-link="all">Home</a></li>'
+    + '<li><a href="#" data-filter-link="' + a.cat + '">' + sec + '</a></li>'
+    + '<li aria-current="page"><span>' + a.title + '</span></li></ol>';
+  c.hidden = false;
+}
+function ypApplyStorySeo(a, id){
   if(!a) return;
   document.title = a.title;
   ypSetMetaDesc(a.meta || a.dek || '');
   var old = document.getElementById('ypStoryLd');
   if(old && old.parentNode) old.parentNode.removeChild(old);
+  /* RF2 author check: the first byline segment IS the author as shown on the
+     page (desk, staff, or a named person). op1's "THE YEE POST EDITORIAL
+     BOARD" was typed as a Person — it is an Organization, like the desks. */
   var authorName = (a.byline || 'YEE Post').split('·')[0].trim() || 'YEE Post';
   var ld = {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
     headline: a.title,
     description: a.meta || a.dek || '',
-    author: { '@type': (/DESK|STAFF/i.test(authorName) ? 'Organization' : 'Person'), name: authorName },
+    author: { '@type': (/DESK|STAFF|BOARD/i.test(authorName) ? 'Organization' : 'Person'), name: authorName },
     publisher: { '@type': 'NewsMediaOrganization', name: 'YEE Post', url: 'https://yeepost.com/', logo: { '@type': 'ImageObject', url: 'https://yeepost.com/assets/logo.png' } }
   };
   if(a.img){
@@ -1973,12 +2019,34 @@ function ypApplyStorySeo(a){
   s.id = 'ypStoryLd';
   s.textContent = JSON.stringify(ld);
   document.head.appendChild(s);
+  /* RF2 — per-story canonical + breadcrumb trail (R1). The canonical lives
+     only while this article is open; ypRestoreHomeSeo puts the homepage
+     canonical back. */
+  if(id){
+    var can = document.querySelector('link[rel="canonical"]');
+    if(can){ can.href = 'https://yeepost.com/?story=' + encodeURIComponent(id); }
+    ypSetCrumbLd([
+      {name: 'Home', url: 'https://yeepost.com/'},
+      {name: (typeof YP_CAT_LABEL !== 'undefined' && YP_CAT_LABEL[a.cat]) ? YP_CAT_LABEL[a.cat] : (a.cat || 'News')},
+      {name: a.title, url: 'https://yeepost.com/?story=' + encodeURIComponent(id)}
+    ]);
+  }
 }
 function ypRestoreHomeSeo(){
   document.title = YP_HOME_TITLE;
   ypSetMetaDesc(YP_HOME_META);
   var old = document.getElementById('ypStoryLd');
   if(old && old.parentNode) old.parentNode.removeChild(old);
+  /* RF2 — back to the homepage canonical, and the crumb trail follows the
+     view underneath: the section trail when the reader came from a section
+     view, none on the front page. */
+  var can = document.querySelector('link[rel="canonical"]');
+  if(can){ can.href = 'https://yeepost.com/'; }
+  if(typeof currentFilter !== 'undefined' && currentFilter && currentFilter !== 'all' && typeof YP_SECTION_META !== 'undefined' && YP_SECTION_META[currentFilter]){
+    ypSetCrumbLd([{name: 'Home', url: 'https://yeepost.com/'}, {name: YP_SECTION_META[currentFilter].title}]);
+  } else {
+    ypSetCrumbLd(null);
+  }
 }
 // ---- Landing on the headline: when an article opens, the reader view is
 // scrolled so the kicker and headline are the first thing on screen — never
@@ -1996,7 +2064,10 @@ function ypLandOnHeadline(token){
     /* land the kicker just below the sticky Back row + progress bar, so
        the headline is the first thing on screen and the way back stays visible */
     var br = document.querySelector('.article-page .backrow');
-    var off = (br ? br.getBoundingClientRect().height : 0) + 15;
+    /* RF2 — the breadcrumb row sits between the Back row and the kicker;
+       include its height so the trail stays visible when the article lands. */
+    var cr = document.getElementById('rCrumbs');
+    var off = (br ? br.getBoundingClientRect().height : 0) + ((cr && !cr.hidden) ? cr.getBoundingClientRect().height : 0) + 15;
     overlay.scrollTop = Math.max(0, overlay.scrollTop + (kr.top - orc.top) - off);
   };
   land();
@@ -2115,7 +2186,8 @@ function openArticle(id){
   document.getElementById('rSrc').innerHTML = '<b>Source:</b> ' + a.src + (a.url ? ' &nbsp;<a href="'+a.url+'" target="_blank" rel="noopener">Read the original at the source →</a>' : '') + (a.url2 ? ' &nbsp;<a href="'+a.url2+'" target="_blank" rel="noopener">Also at '+(a.url2label||'the second source')+' →</a>' : '') + (a.url3 ? ' &nbsp;<a href="'+a.url3+'" target="_blank" rel="noopener">Also at '+(a.url3label||'the third source')+' →</a>' : '') + (a.url4 ? ' &nbsp;<a href="'+a.url4+'" target="_blank" rel="noopener">Also at '+(a.url4label||'the fourth source')+' →</a>' : '') + (a.url5 ? ' &nbsp;<a href="'+a.url5+'" target="_blank" rel="noopener">Also at '+(a.url5label||'the fifth source')+' →</a>' : '') + (a.url6 ? ' &nbsp;<a href="'+a.url6+'" target="_blank" rel="noopener">Also at '+(a.url6label||'the sixth source')+' →</a>' : '');
   // share buttons — this story's own yeepost.com URL (?story=<id>), with its headline
   currentArticleId = id;
-  ypApplyStorySeo(a);
+  ypApplyStorySeo(a, id);
+  ypRenderCrumbs(a, id);
   var shareUrl = 'https://yeepost.com/?story=' + encodeURIComponent(id);
   currentShareUrl = shareUrl;
   var shareText = a.title + ' — via YEE Post';
@@ -2157,6 +2229,7 @@ function openArticle(id){
 function closeArticle(){
   if(window.ypListenStop) window.ypListenStop();
   ypRestoreHomeSeo();
+  var rc = document.getElementById('rCrumbs'); if(rc) rc.hidden = true;
   overlay.classList.remove('open');
   overlay.classList.remove('fx');
   ypLandToken++;
@@ -2508,7 +2581,10 @@ function renderSectionView(cat){
   var meta = YP_SECTION_META[cat] || {title: cat, dek: ''}; sv.setAttribute('aria-label', meta.title + ' section');
   var ids = ypSectionIds(cat);
   var countTxt = (cat === 'topics') ? (Object.keys(YP_TOPICS).length + ' topics') : (cat === 'gallery') ? (ids.length + ' photographs') : (cat === 'podcast') ? (ids.length + ' episode' + (ids.length === 1 ? '' : 's')) : (ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies'));
-  var head = '<div class="sv-top"><button type="button" class="sv-back" data-sv-home>← Front Page</button>'
+  /* RF2 — breadcrumb trail (R1): Home / Section. The ← Front Page button
+     stays as the prominent way back. */
+  var head = '<div class="sv-top"><nav class="yp-crumbs" aria-label="Breadcrumb"><ol><li><a href="#" data-filter-link="all">Home</a></li><li aria-current="page"><span>' + meta.title + '</span></li></ol></nav>'
+    + '<button type="button" class="sv-back" data-sv-home>← Front Page</button>'
     + '<div class="sv-eyebrow">Section</div>'
     + '<h1 class="sv-title" tabindex="-1" id="svTitle">' + meta.title + '</h1>'
     + '<p class="sv-dek">' + meta.dek + '</p>'
@@ -2519,6 +2595,9 @@ function renderSectionView(cat){
     + '<div class="fh-dots" id="svDots" aria-label="Choose a story"></div></figcaption></figure>'
     + '<div class="sv-body" id="svBody"></div>';
   sv.innerHTML = head;
+  /* RF2 — BreadcrumbList for the section trail; the section step is
+     name-only (no separate section URL exists to point at). */
+  ypSetCrumbLd([{name: 'Home', url: 'https://yeepost.com/'}, {name: meta.title}]);
   var body = '';
   if(cat === 'politics'){
     var top5 = ids.slice(0, 5), rest = ids.slice(5);
@@ -2733,6 +2812,7 @@ function goToFilter(f){
   currentFilter = f;
   if(f === 'all'){
     applyFilter(YP_SECTIONS[f]);
+    ypSetCrumbLd(null); /* RF2 — the front page has no breadcrumb trail */
   } else {
     renderSectionView(f);
     applyFilter(YP_SECTIONS[f]);
