@@ -184,6 +184,28 @@
    "url2": "https://www.cnn.com/2026/12/04/politics/mike-waltz-press-secretary-trump",
    "url2label": "CNN"
   },
+  "venezuela": {
+   "audio": "assets/audio/venezuela.mp3",
+   "audio_fr": "assets/audio/fr/venezuela.mp3",
+   "cat": "politics",
+   "kicker": "Politics \u00b7 Foreign Policy",
+   "title": "Trump Says U.S. Is 'Running Venezuela' and Its Oil Belongs to America",
+   "dek": "Speaking at the Reagan Library, the president said the United States took over Venezuela in January's raid, claimed 65 billion barrels of its oil, and said Cuba 'will likewise be free.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg",
+   "alt": "Caracas seen from Mount \u00c1vila",
+   "cap": "Caracas seen from Mount \u00c1vila. Photo: Olga Berrios, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 SIMI VALLEY, CALIF. \u00b7 Dec 4, 2026",
+   "body": [
+    "President Donald Trump said Friday night that the United States is 'running Venezuela' after the January military operation that seized Nicol\u00e1s Maduro, telling the Reagan National Defense Forum that 65 billion barrels of Venezuelan oil now belong to the United States.",
+    "'Joe Biden sent special envoys to meet with Maduro. I sent special forces \u2014 much more effective,' Trump said at the Ronald Reagan Presidential Library in Simi Valley, California, describing the Jan. 3 operation as a 48-minute war and 'just the beginning' of a wider push to drive out what he called the enemies of peace and stability in the region.",
+    "Trump said the takeover had effectively doubled America's oil reserves. Analysts noted the 65-billion-barrel figure matches 17 oil fields granted to a U.S.-backed company in August \u2014 a commercial arrangement, not U.S. state property \u2014 and that Venezuela is formally governed by interim President Delcy Rodr\u00edguez, Maduro's former vice president, whom Washington recognized as head of state in March.",
+    "Turning to Cuba, Trump said that as the United States cleans up its own neighborhood, 'we also look forward to the day coming soon when Cuba will likewise be free,' adding that its leaders want to make a deal. He also pointed to more than 70 strikes on suspected drug boats in the Caribbean and the eastern Pacific under Operation Southern Spear, and noted that the Supreme Court had cleared Saturday's firing-squad execution of Fort Hood shooter Nidal Hasan."
+   ],
+   "src": "Reporting summarized from The New York Post and the Associated Press, Dec. 4, 2026.",
+   "url": "https://nypost.com/2026/12/04/us-news/trump-touts-taking-over-venezuela-says-he-sent-special-forces-while-biden-sent-envoys/",
+   "url2": "https://www.reflector.com/news/national/trump-uses-reagan-library-speech-to-defend-a-foreign-policy-thats-caused-him-electoral-headaches/article_92968003-adce-54b5-a497-cf7ab81f8061.html",
+   "url2label": "Associated Press"
+  },
   "hormuzterms": {
    "audio": "assets/audio/hormuzterms.mp3",
    "audio_fr": "assets/audio/fr/hormuzterms.mp3",
@@ -3830,6 +3852,7 @@
    "pakistanmine",
    "hormuzmines",
    "waltz",
+   "venezuela",
    "zhipu",
    "rankindoj",
    "lomick",
@@ -3944,6 +3967,7 @@
   ],
   "politics": [
    "waltz",
+   "venezuela",
    "rankindoj",
    "lomick",
    "refugeeruling",
@@ -4023,6 +4047,7 @@
    "pakistanmine",
    "hormuzmines",
    "hormuzterms",
+   "venezuela",
    "chinatunnel",
    "madagascar",
    "tunisia",
@@ -4139,6 +4164,7 @@
   "hormuzmines": 1,
   "pakistanmine": 1,
   "waltz": 1,
+  "venezuela": 1,
   "hormuzterms": 1,
   "madagascar": 1,
   "tunisia": 1,
