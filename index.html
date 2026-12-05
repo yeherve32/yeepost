@@ -249,7 +249,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .breaking a{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:17px;line-height:1.3}
 .breaking a:hover{text-decoration:underline;text-underline-offset:3px}
 /* header search results */
-.search-results{position:fixed;width:min(430px,86vw);background:var(--card);border:1px solid var(--line2);box-shadow:0 14px 34px rgba(0,0,0,.22);z-index:90;text-align:left}
+.search-results{position:fixed;width:min(430px,86vw);background:var(--card);border:1px solid var(--line2);box-shadow:0 14px 34px rgba(0,0,0,.22);z-index:90;text-align:left;max-height:min(72vh,620px);overflow-y:auto}
 .search-results[hidden]{display:none}
 .sr-item{display:block;width:100%;text-align:left;background:none;border:none;border-bottom:1px solid var(--line);padding:11px 14px;cursor:pointer;font-family:inherit;color:var(--ink)}
 .sr-item:last-child{border-bottom:none}
@@ -257,6 +257,13 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .sr-kicker{font-family:"Inter",sans-serif;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);display:block;margin-bottom:2px}
 .sr-title{font-family:"Playfair Display",Georgia,serif;font-size:16.5px;font-weight:700;line-height:1.25;display:block}
 .sr-none{font-family:"Inter",sans-serif;font-size:13.5px;color:var(--muted);padding:13px 14px;margin:0}
+.sr-count{font-family:"Inter",sans-serif;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--muted);padding:11px 14px 4px;margin:0}
+.sr-chips{display:flex;flex-wrap:wrap;gap:6px;padding:6px 14px 10px}
+.sr-chip{font-family:"Inter",sans-serif;font-size:11.5px;font-weight:700;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 10px;cursor:pointer;min-height:28px}
+.sr-chip[aria-pressed="true"]{border-color:var(--red);color:var(--red)}
+.sr-topic{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:var(--paper2);border:none;border-bottom:1px solid var(--line);padding:11px 14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+.sr-topic b{font-family:"Playfair Display",Georgia,serif;font-size:16.5px;line-height:1.25}
+.sr-topic span{font-family:"Inter",sans-serif;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--red);white-space:nowrap}
 /* freshness stamps */
 .updated{font-family:"Inter",sans-serif;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--red)}
 /* reader share row */
@@ -322,7 +329,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
   .mobile-menu{display:block;border-top:1px solid var(--line);background:var(--paper);max-height:calc(100dvh - 64px);overflow-y:auto;padding:16px 20px 20px}
   .mobile-menu[hidden]{display:none}
   .m-searchbox input{width:100%;font-family:"Inter",sans-serif;font-size:16px;padding:13px 14px;border:1px solid var(--line2);border-radius:8px;background:var(--card);color:var(--ink);min-height:52px}
-  .m-search-results{margin-top:8px;border:1px solid var(--line);background:var(--card)}
+  .m-search-results{margin-top:8px;border:1px solid var(--line);background:var(--card);max-height:60vh;overflow-y:auto}
   .m-search-results[hidden]{display:none}
   .m-search-results .sr-item{padding:13px 14px}
   .m-links{display:flex;flex-direction:column;margin-top:8px}
@@ -460,6 +467,8 @@ body.reading .topbar,body.reading .langbar,body.reading .daterow,body.reading .m
 .sv-group{margin:0 0 30px}
 .sv-group>h3{font-family:"Inter",sans-serif;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);border-top:2px solid var(--ink);padding-top:10px;margin:0 0 4px}
 .sv-group>h3 span{color:var(--muted);font-weight:600;letter-spacing:.02em;text-transform:none}
+.sv-sub{font-family:"Inter",sans-serif;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:16px 0 2px}
+.sv-sub span{color:var(--muted);font-weight:600;letter-spacing:.02em;text-transform:none}
 .sv-row{display:block;padding:13px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .sv-row:hover .sv-row-t{color:var(--red)}
 .sv-row-t{font-family:"Libre Baskerville",Georgia,serif;font-size:19px;line-height:1.3;font-weight:700}
@@ -675,7 +684,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="topbar utilbar"><div class="wrap">
   <div class="util-left">
-    <div class="searchbox util-search"><input id="searchInput" type="search" placeholder="Search" aria-label="Search headlines" autocomplete="off" aria-expanded="false" aria-controls="searchResults"><div class="search-results" id="searchResults" role="listbox" aria-label="Search results" hidden></div></div>
+    <div class="searchbox util-search"><input id="searchInput" type="search" placeholder="Search" aria-label="Search stories" autocomplete="off" aria-expanded="false" aria-controls="searchResults"><div class="search-results" id="searchResults" role="listbox" aria-label="Search results" hidden></div></div>
     <a class="util-link" href="#" data-filter-link="all">U.S.</a>
     <a class="util-link" href="#" data-filter-link="world">International</a>
     <a class="util-link" href="#" data-filter-link="houston">Houston</a>
@@ -745,7 +754,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <div class="navitem has-drop" data-dropkey="opinion"><button data-filter="opinion">Opinion</button><button class="caretbtn" type="button" data-drop="opinion" aria-haspopup="true" aria-expanded="false" aria-label="Show Opinion topics">▾</button></div>
 </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
-    <div class="m-searchbox"><input id="mobileSearchInput" type="search" placeholder="Search headlines…" aria-label="Search headlines" autocomplete="off" aria-expanded="false" aria-controls="mobileSearchResults"><div class="m-search-results" id="mobileSearchResults" role="listbox" aria-label="Search results" hidden></div></div>
+    <div class="m-searchbox"><input id="mobileSearchInput" type="search" placeholder="Search stories…" aria-label="Search stories" autocomplete="off" aria-expanded="false" aria-controls="mobileSearchResults"><div class="m-search-results" id="mobileSearchResults" role="listbox" aria-label="Search results" hidden></div></div>
     <div class="m-links">
       <button class="active" data-filter="all">Front Page</button>
       <div class="m-item"><button data-filter="politics">U.S. &amp; Politics</button><button class="m-caret" type="button" data-mcaret="politics" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button><div class="m-topics" data-mtopics="politics" hidden><button type="button" data-mtopic="vance">White House</button><button type="button" data-mtopic="schumer">Congress</button><button type="button" data-mtopic="scotusar15">Courts</button><button type="button" data-mtopic="election2026">Elections</button></div></div>
@@ -969,7 +978,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 <footer><div class="wrap">
   <div class="foot-mark">YEE POST</div>
   <div class="cols">
-    <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a></div>
+    <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a></div>
     <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="culture">Film &amp; Music</a><a href="#" data-filter-link="stories">Stories</a><a href="#" data-filter-link="culture">Congo Culture</a></div>
     <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a><a href="#" data-filter-link="houston">Education</a><a href="#" data-filter-link="culture">The Arts</a></div>
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
@@ -1288,6 +1297,61 @@ function ypFeatureIds(){
     return (pos[a] === undefined ? 10000 : pos[a]) - (pos[b] === undefined ? 10000 : pos[b]);
   });
   return ids;
+}
+// ---- E4: Topic pages — hand-verified matchers against the live data
+// (Dec 5, 2026). Counts verified story by story; each matcher is a real
+// keyword/kicker rule, and the two named exclusions are stories whose
+// election mention is background context, not the subject: cubaplane (the
+// leaflets call for free elections, but the story is the plane incident)
+// and ramaphosa (November's local elections are the cause of the coalition
+// tension, not the story). Verified counts: Trump 35, DR Congo & the
+// Leopards 14 (the plan said 13 — it missed shaheencongo, whose kicker
+// reads "World · Africa · Congo"), Energy & Oil 13, Elections 13,
+// Nvidia & AI Chips 12, Strait of Hormuz 6, Supreme Court 6. Topics with
+// 1–2 stories get no page.
+var YP_TOPICS = {
+  trump:{key:'trump', title:'Donald Trump', match:function(a){ return (a.title+' '+a.dek+' '+a.kicker).toLowerCase().indexOf('trump') > -1; }, related:['topic-elections','topic-scotus','topic-nvidia']},
+  drc:{key:'congo', title:'DR Congo & the Leopards', match:function(a){ return /DR Congo|Great Lakes/.test(a.kicker||'') || (a.cat==='world' && (a.title||'').indexOf('Congo') > -1) || /DR Congo|Leopards/.test(a.title||''); }, related:['africa','topic-energy']},
+  energy:{key:'energy', title:'Energy & Oil', match:function(a){ return /\b(energy|oil|gas|opec|petroleum|crude)\b/i.test(a.title+' '+a.dek+' '+a.kicker); }, related:['topic-hormuz','topic-trump']},
+  elections:{key:'election', title:'Elections', match:function(a){ return /\b(elections?|midterms?|ballot|voters?|recount)\b/i.test(a.title+' '+a.dek+' '+a.kicker); }, exclude:['cubaplane','ramaphosa'], related:['topic-trump','topic-scotus']},
+  nvidia:{key:'nvidia', title:'Nvidia & AI Chips', match:function(a){ return (a.title+' '+a.dek+' '+a.kicker).toLowerCase().indexOf('nvidia') > -1 || /\bchip\b/i.test(a.title+' '+a.kicker); }, related:['topic-trump','tech']},
+  hormuz:{key:'hormuz', title:'Strait of Hormuz', match:function(a){ return (a.title+' '+a.dek+' '+a.kicker).toLowerCase().indexOf('hormuz') > -1; }, related:['topic-energy','topic-trump']},
+  scotus:{key:'supreme court', title:'Supreme Court', match:function(a){ return /\b(supreme court|scotus)\b/i.test(a.title+' '+a.dek+' '+a.kicker); }, related:['topic-elections','topic-trump']}
+};
+// Sort ids newest-first by the story's own edition timestamp, LIST_ORDER
+// as the tiebreak — the same order the section views use.
+function ypSortByStamp(ids){
+  var pos = {};
+  if(typeof LIST_ORDER !== 'undefined') LIST_ORDER.forEach(function(id, i){ pos[id] = i; });
+  ids.sort(function(a, b){
+    var ta = ypStampTime(a), tb = ypStampTime(b);
+    if(tb !== ta) return tb - ta;
+    return (pos[a] === undefined ? 10000 : pos[a]) - (pos[b] === undefined ? 10000 : pos[b]);
+  });
+  return ids;
+}
+function ypTopicIds(name){
+  var t = YP_TOPICS[name]; if(!t) return [];
+  var ex = t.exclude || [];
+  return ypSortByStamp(Object.keys(ARTICLES).filter(function(id){
+    return t.match(ARTICLES[id]) && ex.indexOf(id) === -1;
+  }));
+}
+// Shared search haystack (E4): headline, dek, kicker, full body text,
+// byline (author/desk) and location — so a search can find a story by a
+// word that only appears in its body, its author or its place.
+function ypSearchHay(a){
+  return (a.title + ' ' + a.dek + ' ' + a.kicker + ' ' + (a.byline||'') + ' ' + (a.loc||'') + ' ' + ypBodyText(a)).toLowerCase();
+}
+function ypSearchHits(q){
+  var hits = [];
+  Object.keys(ARTICLES).forEach(function(id){ if(ypSearchHay(ARTICLES[id]).indexOf(q) > -1) hits.push(id); });
+  return ypSortByStamp(hits);
+}
+// The date part of a story's stamp ("Dec 5, 2026"), for the Archive.
+function ypStoryDate(id){
+  var s = stampFor(id) || '';
+  return s.split(' · ')[0];
 }
 var SPORTS = ["mlblockout","bakole","leopards","messi","wwc2027","sunstrade","luka","benavidez"];
 var TECH = ["zhipu","doordash","gatesai","siri","gemini4","orbit","anthropic","rtxspark","nvidia"];
@@ -2018,7 +2082,16 @@ var YP_SECTION_META = {
   latest:{title:'Latest News', dek:'Every story, newest first — the full chronological feed.'},
   breaking:{title:'Breaking News', dek:'The stories we are following right now. A story is designated breaking only when a major story is developing.'},
   africa:{title:'Africa & International Affairs', dek:'DR Congo, the Great Lakes and the wider continent — Africa, reported in depth.'},
-  features:{title:'Features & Human Stories', dek:'Long reads and human stories — the people behind the headlines, explored in depth.'}
+  features:{title:'Features & Human Stories', dek:'Long reads and human stories — the people behind the headlines, explored in depth.'},
+  archive:{title:'Archive', dek:'Every YEE Post story, organized by date and then by section — the full record, newest first.'},
+  topics:{title:'Topics', dek:'The stories we keep following — every topic, with all its coverage in one place.'},
+  'topic-trump':{title:'Donald Trump', dek:'The second Trump presidency — the White House, the courts, Congress and the world.'},
+  'topic-drc':{title:'DR Congo & the Leopards', dek:'Eastern Congo, the Great Lakes and the Washington Accords — and the Leopards’ road to the World Cup.'},
+  'topic-energy':{title:'Energy & Oil', dek:'Oil, gas, power and the energy transition — from the Strait of Hormuz to the Ship Channel.'},
+  'topic-elections':{title:'Elections', dek:'Elections in the U.S. and around the world — results, recounts and the races that decide them.'},
+  'topic-nvidia':{title:'Nvidia & AI Chips', dek:'Nvidia, the AI chip race and the factories, hearings and markets around them.'},
+  'topic-hormuz':{title:'Strait of Hormuz', dek:'The strait at the center of the world’s oil trade — mines, tankers and the standoff.'},
+  'topic-scotus':{title:'Supreme Court', dek:'The U.S. Supreme Court and the state high courts — the cases and the rulings.'}
 };
 var YP_SECTION_GROUPS = {
   politics:['Congress','The White House','Courts','Immigration','Elections','Defense','More in Politics'],
@@ -2044,6 +2117,9 @@ function ypSectionIds(cat){
     b.sort(function(x,y){ return ypStampMs(stampFor(y)) - ypStampMs(stampFor(x)); });
     return b;
   }
+  if(cat === 'archive'){ return ypSortByStamp(Object.keys(ARTICLES)); }
+  if(cat === 'topics'){ return []; }
+  if(cat.indexOf('topic-') === 0){ return ypTopicIds(cat.slice(6)); }
   if(cat === 'stories' && typeof STORIES !== 'undefined'){ ids = STORIES.slice(); }
   else {
     Object.keys(ARTICLES).forEach(function(id){ if(ARTICLES[id].cat === cat) ids.push(id); });
@@ -2209,11 +2285,12 @@ function renderSectionView(cat){
   if(!sv) return;
   var meta = YP_SECTION_META[cat] || {title: cat, dek: ''}; sv.setAttribute('aria-label', meta.title + ' section');
   var ids = ypSectionIds(cat);
+  var countTxt = (cat === 'topics') ? (Object.keys(YP_TOPICS).length + ' topics') : (ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies'));
   var head = '<div class="sv-top"><button type="button" class="sv-back" data-sv-home>← Front Page</button>'
     + '<div class="sv-eyebrow">Section</div>'
     + '<h1 class="sv-title" tabindex="-1" id="svTitle">' + meta.title + '</h1>'
     + '<p class="sv-dek">' + meta.dek + '</p>'
-    + '<div class="sv-count">' + ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies') + '</div></div>'
+    + '<div class="sv-count">' + countTxt + '</div></div>'
     + '<figure class="front-hero sv-hero" id="svHero" aria-label="' + meta.title + ' in pictures — a rotating gallery; tap a photograph to read the story">'
     + '<div id="svSlides"></div>'
     + '<figcaption class="fh-shade"><div><div class="fh-kicker" id="svKick"></div><div class="fh-head" id="svHead"></div><div class="fh-credit" id="svCredit"></div></div>'
@@ -2246,6 +2323,7 @@ function renderSectionView(cat){
     else { body += '<div class="sv-group"><h3>Houston &amp; Texas <span>· all ' + ids.length + ' stories</span></h3>' + ids.slice(1).map(function(id){ return ypSvRow(cat, id, false); }).join('') + '</div>'; }
   } else if(cat === 'latest'){
     body += '<div class="sv-group"><h3>Latest News <span>· all ' + ids.length + ' stories, newest first</span></h3>' + ids.map(function(id){ return ypSvRow(cat, id, true); }).join('') + '</div>';
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="archive" style="color:var(--red)">Browse the full archive, organized by date &rarr;</a></p>';
   } else if(cat === 'breaking'){
     if(!ids.length){
       body += '<div class="sv-empty"><h3>No breaking news at this time</h3><p>Nothing is designated breaking right now. Breaking news is reserved for major developing stories — when one is designated, it appears here first.</p><p><a href="#" data-filter-link="latest">See the latest news &rarr;</a></p></div>';
@@ -2259,6 +2337,46 @@ function renderSectionView(cat){
       var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
       return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read · ' + timeFor(id) + '</div></article>';
     }).join('') + '</div>';
+  } else if(cat === 'archive'){
+    // Archive: date groups, newest first; inside each date, category
+    // sub-groups in section order; every row links to the real story.
+    var byDate = {};
+    ids.forEach(function(id){ var d = ypStoryDate(id); (byDate[d] = byDate[d] || []).push(id); });
+    var dates = Object.keys(byDate).sort(function(a, b){ return ypStampMs(b) - ypStampMs(a); });
+    var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+    dates.forEach(function(d){
+      var dayIds = byDate[d];
+      var groups = {};
+      dayIds.forEach(function(id){ var c = ARTICLES[id].cat || 'world'; (groups[c] = groups[c] || []).push(id); });
+      body += '<div class="sv-group"><h3>' + d + ' <span>· ' + dayIds.length + ' stor' + (dayIds.length === 1 ? 'y' : 'ies') + '</span></h3>';
+      catOrder.forEach(function(c){
+        if(!groups[c]) return;
+        body += '<h4 class="sv-sub">' + (YP_CAT_LABEL[c] || c) + ' <span>· ' + groups[c].length + '</span></h4>';
+        body += groups[c].map(function(id){ return ypSvRow(cat, id, false); }).join('');
+      });
+      body += '</div>';
+    });
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:18px 0 0"><a href="#" data-filter-link="topics" style="color:var(--red)">Browse by topic &rarr;</a></p>';
+  } else if(cat === 'topics'){
+    // Topics index: every topic page with its real story count.
+    body += '<div class="sv-group">' + Object.keys(YP_TOPICS).map(function(name){
+      var t = YP_TOPICS[name];
+      var n = ypTopicIds(name).length;
+      var meta = YP_SECTION_META['topic-' + name] || {title: t.title, dek: ''};
+      return '<button type="button" class="sr-item" data-filter-link="topic-' + name + '" style="border:1px solid var(--line2);margin-bottom:10px;padding:14px"><span class="sr-kicker">Topic · ' + n + (n === 1 ? ' story' : ' stories') + '</span><span class="sr-title">' + t.title + '</span><span style="font-family:Inter,sans-serif;font-size:13.5px;color:var(--muted);line-height:1.5;display:block;margin-top:4px">' + meta.dek + '</span></button>';
+    }).join('') + '</div>';
+  } else if(cat.indexOf('topic-') === 0){
+    // Topic page: the newest story featured, then every story, newest
+    // first, then links to the related coverage.
+    var topic = YP_TOPICS[cat.slice(6)];
+    body += ypSvFeatureHTML(cat, ids[0]);
+    if(ids.length > 1) body += '<div class="sv-group"><h3>All coverage <span>· ' + ids.length + ' stories, newest first</span></h3>' + ids.slice(1).map(function(id){ return ypSvRow(cat, id, true); }).join('') + '</div>';
+    if(topic && topic.related && topic.related.length){
+      body += '<div class="sv-group"><h3>More coverage</h3><p class="sans" style="font-size:14px;line-height:1.9;margin:6px 0 0">' + topic.related.map(function(r){
+        var label = (r.indexOf('topic-') === 0) ? (YP_TOPICS[r.slice(6)] ? YP_TOPICS[r.slice(6)].title : r) : (YP_SECTION_META[r] ? YP_SECTION_META[r].title : r);
+        return '<a href="#" data-filter-link="' + r + '" style="color:var(--red);font-weight:700">' + label + ' &rarr;</a>';
+      }).join('<br>') + '</p></div>';
+    }
   } else {
     body += ypSvFeatureHTML(cat, ids[0]);
     body += ypSvGroupsHTML(cat, ids.slice(1));
@@ -2282,7 +2400,7 @@ function applyFilter(targetId){
   var items = document.querySelectorAll('[data-cat]');
   var visible = 0;
   items.forEach(function(it){
-    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='features');
+    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='features' || currentFilter==='archive' || currentFilter==='topics' || currentFilter.indexOf('topic-')===0);
     var catOk = (currentFilter==='all' || virtualView || it.getAttribute('data-cat')===currentFilter);
     var qOk = (!q || (it.getAttribute('data-title')||'').indexOf(q)>-1 || it.textContent.toLowerCase().indexOf(q)>-1);
     var show = catOk && qOk;
@@ -2309,6 +2427,11 @@ function applyFilter(targetId){
 // Tab click: mark the tab active in both the desktop bar and the phone menu,
 // apply its filter, then scroll straight to the top of that section.
 function goToFilter(f){
+  // Navigating to a view ends any search in progress: otherwise
+  // applyFilter would read the still-filled search box and hide the
+  // section view just rendered (inSection is false while a query is typed).
+  var si = document.getElementById('searchInput'); if(si) si.value = '';
+  var mi = document.getElementById('mobileSearchInput'); if(mi) mi.value = '';
   if(overlay.classList.contains('open')) closeArticle();
   document.querySelectorAll('nav.main button').forEach(function(x){x.classList.remove('active')});
   document.querySelectorAll('nav.main button[data-filter]').forEach(function(x){ if(x.getAttribute('data-filter')===f) x.classList.add('active'); });
@@ -2342,29 +2465,67 @@ document.getElementById('searchInput').addEventListener('input', applyFilter);
   }
   window.addEventListener('scroll', position, {passive:true});
   window.addEventListener('resize', position);
+  var fCat = 'all', fDate = 'all', lastQ = '';
   function hide(){ panel.hidden = true; panel.innerHTML = ''; input.setAttribute('aria-expanded','false'); }
   function render(){
     var q = input.value.trim().toLowerCase();
     if(q.length < 2){ hide(); return; }
-    var hits = [];
-    Object.keys(ARTICLES).forEach(function(id){
+    // A new query resets the filters; tapping a chip re-renders with the
+    // same query, so the filter the user just picked survives.
+    if(q !== lastQ){ fCat = 'all'; fDate = 'all'; lastQ = q; }
+    var hits = ypSearchHits(q);
+    var topics = Object.keys(YP_TOPICS).filter(function(name){
+      var t = YP_TOPICS[name];
+      return t.title.toLowerCase().indexOf(q) > -1 || q.indexOf(t.key) > -1;
+    }).slice(0,2);
+    var cats = {}, dates = {};
+    hits.forEach(function(id){ var a = ARTICLES[id]; cats[a.cat] = (cats[a.cat]||0)+1; var d = ypStoryDate(id); dates[d] = (dates[d]||0)+1; });
+    var shown = hits.filter(function(id){
       var a = ARTICLES[id];
-      var hay = (a.title + ' ' + a.dek + ' ' + a.kicker).toLowerCase();
-      if(hay.indexOf(q) > -1) hits.push(id);
+      if(fCat !== 'all' && a.cat !== fCat) return false;
+      if(fDate !== 'all' && ypStoryDate(id) !== fDate) return false;
+      return true;
     });
-    if(!hits.length){
-      panel.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
+    var html = '<p class="sr-count">' + hits.length + (hits.length === 1 ? ' story' : ' stories') + ' for &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;</p>';
+    if(topics.length){
+      html += topics.map(function(name){
+        var t = YP_TOPICS[name]; var n = ypTopicIds(name).length;
+        return '<button type="button" class="sr-topic" data-topic-go="topic-' + name + '"><b>' + t.title + '</b><span>Topic · ' + n + ' stories &rarr;</span></button>';
+      }).join('');
+    }
+    var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+    var catChips = catOrder.filter(function(c){ return cats[c]; });
+    var dateChips = Object.keys(dates).sort(function(a,b){ return ypStampMs(b) - ypStampMs(a); });
+    if(catChips.length > 1 || dateChips.length > 1){
+      html += '<div class="sr-chips" role="group" aria-label="Filter results">';
+      html += '<button type="button" class="sr-chip" data-fcat="all" aria-pressed="' + (fCat==='all') + '">All sections</button>';
+      catChips.forEach(function(c){ html += '<button type="button" class="sr-chip" data-fcat="' + c + '" aria-pressed="' + (fCat===c) + '">' + (YP_CAT_LABEL[c] || c) + ' (' + cats[c] + ')</button>'; });
+      html += '<button type="button" class="sr-chip" data-fdate="all" aria-pressed="' + (fDate==='all') + '">All dates</button>';
+      dateChips.forEach(function(d){ html += '<button type="button" class="sr-chip" data-fdate="' + d + '" aria-pressed="' + (fDate===d) + '">' + d + ' (' + dates[d] + ')</button>'; });
+      html += '</div>';
+    }
+    if(!shown.length){
+      html += '<p class="sr-none">No stories match the selected filters. Try clearing a filter.</p>';
     } else {
-      panel.innerHTML = hits.slice(0,8).map(function(id){
+      html += shown.slice(0,12).map(function(id){
         var a = ARTICLES[id];
         return '<button type="button" class="sr-item" role="option" data-sr="' + id + '"><span class="sr-kicker">' + a.kicker + '</span><span class="sr-title">' + a.title + '</span></button>';
       }).join('');
+      if(shown.length > 12) html += '<p class="sr-count">' + (shown.length - 12) + ' more — refine your search or pick a filter to see them.</p>';
+    }
+    if(!hits.length){
+      panel.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
+    } else {
+      panel.innerHTML = html;
     }
     panel.hidden = false; input.setAttribute('aria-expanded','true'); position();
   }
   input.addEventListener('input', render);
   input.addEventListener('focus', render);
   panel.addEventListener('click', function(e){
+    var tg = e.target.closest('[data-topic-go]'); if(tg){ hide(); goToFilter(tg.getAttribute('data-topic-go')); return; }
+    var fc = e.target.closest('[data-fcat]'); if(fc){ fCat = fc.getAttribute('data-fcat'); render(); return; }
+    var fd = e.target.closest('[data-fdate]'); if(fd){ fDate = fd.getAttribute('data-fdate'); render(); return; }
     var b = e.target.closest('[data-sr]'); if(!b) return;
     hide(); openArticle(b.getAttribute('data-sr'));
   });
@@ -3061,28 +3222,64 @@ document.querySelectorAll(".seclabel[data-secp]").forEach(function (el) {
   var msub = document.getElementById('mobileSubscribe');
   if(msub) msub.addEventListener('click', function(){ setOpen(false); goSubscribe(); });
   if(input && results){
+    var mfCat = 'all', mfDate = 'all', mlastQ = '';
     function render(){
       var q = input.value.trim().toLowerCase();
       if(desk) desk.value = input.value;
       applyFilter();
       if(q.length < 2){ hideMResults(); return; }
-      var hits = [];
-      Object.keys(ARTICLES).forEach(function(id){
+      if(q !== mlastQ){ mfCat = 'all'; mfDate = 'all'; mlastQ = q; }
+      var hits = ypSearchHits(q);
+      var topics = Object.keys(YP_TOPICS).filter(function(name){
+        var t = YP_TOPICS[name];
+        return t.title.toLowerCase().indexOf(q) > -1 || q.indexOf(t.key) > -1;
+      }).slice(0,2);
+      var cats = {}, dates = {};
+      hits.forEach(function(id){ var a = ARTICLES[id]; cats[a.cat] = (cats[a.cat]||0)+1; var d = ypStoryDate(id); dates[d] = (dates[d]||0)+1; });
+      var shown = hits.filter(function(id){
         var a = ARTICLES[id];
-        if((a.title + ' ' + a.dek + ' ' + a.kicker).toLowerCase().indexOf(q) > -1) hits.push(id);
+        if(mfCat !== 'all' && a.cat !== mfCat) return false;
+        if(mfDate !== 'all' && ypStoryDate(id) !== mfDate) return false;
+        return true;
       });
-      if(!hits.length){
-        results.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
+      var html = '<p class="sr-count">' + hits.length + (hits.length === 1 ? ' story' : ' stories') + '</p>';
+      if(topics.length){
+        html += topics.map(function(name){
+          var t = YP_TOPICS[name]; var n = ypTopicIds(name).length;
+          return '<button type="button" class="sr-topic" data-topic-go="topic-' + name + '"><b>' + t.title + '</b><span>Topic · ' + n + ' stories &rarr;</span></button>';
+        }).join('');
+      }
+      var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+      var catChips = catOrder.filter(function(c){ return cats[c]; });
+      var dateChips = Object.keys(dates).sort(function(a,b){ return ypStampMs(b) - ypStampMs(a); });
+      if(catChips.length > 1 || dateChips.length > 1){
+        html += '<div class="sr-chips" role="group" aria-label="Filter results">';
+        html += '<button type="button" class="sr-chip" data-fcat="all" aria-pressed="' + (mfCat==='all') + '">All</button>';
+        catChips.forEach(function(c){ html += '<button type="button" class="sr-chip" data-fcat="' + c + '" aria-pressed="' + (mfCat===c) + '">' + (YP_CAT_LABEL[c] || c) + ' (' + cats[c] + ')</button>'; });
+        html += '<button type="button" class="sr-chip" data-fdate="all" aria-pressed="' + (mfDate==='all') + '">All dates</button>';
+        dateChips.forEach(function(d){ html += '<button type="button" class="sr-chip" data-fdate="' + d + '" aria-pressed="' + (mfDate===d) + '">' + d.replace(', 2026','') + ' (' + dates[d] + ')</button>'; });
+        html += '</div>';
+      }
+      if(!shown.length){
+        html += '<p class="sr-none">No stories match the selected filters. Try clearing a filter.</p>';
       } else {
-        results.innerHTML = hits.slice(0,8).map(function(id){
+        html += shown.slice(0,12).map(function(id){
           var a = ARTICLES[id];
           return '<button type="button" class="sr-item" role="option" data-msr="' + id + '"><span class="sr-kicker">' + a.kicker + '</span><span class="sr-title">' + a.title + '</span></button>';
         }).join('');
+      }
+      if(!hits.length){
+        results.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
+      } else {
+        results.innerHTML = html;
       }
       results.hidden = false; input.setAttribute('aria-expanded','true');
     }
     input.addEventListener('input', render);
     results.addEventListener('click', function(e){
+      var tg = e.target.closest('[data-topic-go]'); if(tg){ input.value=''; if(desk) desk.value=''; hideMResults(); setOpen(false); goToFilter(tg.getAttribute('data-topic-go')); return; }
+      var fc = e.target.closest('[data-fcat]'); if(fc){ mfCat = fc.getAttribute('data-fcat'); render(); return; }
+      var fd = e.target.closest('[data-fdate]'); if(fd){ mfDate = fd.getAttribute('data-fdate'); render(); return; }
       var b = e.target.closest('[data-msr]'); if(!b) return;
       var id = b.getAttribute('data-msr');
       input.value = ''; if(desk) desk.value = '';
