@@ -264,6 +264,37 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .sr-topic{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;text-align:left;background:var(--paper2);border:none;border-bottom:1px solid var(--line);padding:11px 14px;cursor:pointer;font-family:inherit;color:var(--ink)}
 .sr-topic b{font-family:"Playfair Display",Georgia,serif;font-size:16.5px;line-height:1.25}
 .sr-topic span{font-family:"Inter",sans-serif;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--red);white-space:nowrap}
+/* E7 — Listen landing + photo gallery */
+.yp-listen-player{border:1px solid var(--line2);background:var(--card);padding:16px;margin:6px 0 22px}
+.yp-listen-player audio{width:100%;display:block}
+.yp-now{font-family:"Inter",sans-serif;font-size:13.5px;font-weight:700;margin-top:10px}
+.yp-listen-note{font-family:"Inter",sans-serif;font-size:13px;color:var(--muted);line-height:1.55;margin:8px 0 0}
+.yp-listen-row{display:flex;gap:14px;padding:14px 2px;border-bottom:1px solid var(--line)}
+.yp-listen-thumb{width:120px;height:80px;object-fit:cover;flex:none;cursor:pointer;background:var(--paper2)}
+.yp-listen-main{flex:1;min-width:0}
+.yp-listen-t{font-family:"Libre Baskerville",Georgia,serif;font-size:18px;line-height:1.3;font-weight:700;cursor:pointer}
+.yp-listen-t:hover{color:var(--red)}
+.yp-listen-d{font-family:"Source Serif 4",Georgia,serif;font-size:15px;line-height:1.5;color:var(--ink2);margin-top:4px}
+.yp-listen-m{font-family:"Inter",sans-serif;font-size:12px;color:var(--muted);margin-top:5px}
+.yp-listen-m .k{font-weight:700;color:var(--ink2)}
+.yp-listen-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.yp-play,.yp-tr-btn{font-family:"Inter",sans-serif;font-size:12.5px;font-weight:700;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer;min-height:44px}
+.yp-play{background:var(--red);border-color:var(--red);color:#fff}
+.yp-tr{border-left:3px solid var(--red);background:var(--paper2);padding:14px 16px;margin-top:12px}
+.yp-tr-h{font-family:"Inter",sans-serif;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:0 0 4px}
+.yp-tr-note{font-family:"Inter",sans-serif;font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.yp-tr-title{font-family:"Libre Baskerville",Georgia,serif;font-size:19px;font-weight:700;line-height:1.3;margin:0 0 6px}
+.yp-tr .dek{font-family:"Source Serif 4",Georgia,serif;font-size:16px;font-weight:700;line-height:1.55;margin:0 0 10px}
+.yp-tr p{font-family:"Source Serif 4",Georgia,serif;font-size:16px;line-height:1.65;margin:0 0 10px}
+.yp-gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.yp-gal-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.yp-gal-grid{grid-template-columns:1fr}}
+.yp-gal-item{margin:0;cursor:pointer}
+.yp-gal-item img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--paper2)}
+.yp-gal-item:hover .yp-gal-t{color:var(--red)}
+.yp-gal-t{font-family:"Libre Baskerville",Georgia,serif;font-size:15.5px;font-weight:700;line-height:1.3;display:block;margin-top:8px}
+.yp-gal-c{font-family:"Inter",sans-serif;font-size:12px;color:var(--muted);line-height:1.5;display:block;margin-top:3px}
+@media(max-width:700px){.yp-listen-thumb{width:96px;height:64px}}
 /* freshness stamps */
 .updated{font-family:"Inter",sans-serif;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--red)}
 /* reader share row */
@@ -978,7 +1009,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 <footer><div class="wrap">
   <div class="foot-mark">YEE POST</div>
   <div class="cols">
-    <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a></div>
+    <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a><a href="#" data-filter-link="listen">Listen — Audio Articles</a><a href="#" data-filter-link="gallery">Photo Gallery</a></div>
     <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="culture">Film &amp; Music</a><a href="#" data-filter-link="stories">Stories</a><a href="#" data-filter-link="culture">Congo Culture</a></div>
     <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a><a href="#" data-filter-link="houston">Education</a><a href="#" data-filter-link="culture">The Arts</a></div>
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
@@ -1938,6 +1969,7 @@ function ypReadMins(a){
 function openArticle(id){
   var a = ARTICLES[id]; if(!a) return;
   if(window.ypListenStop) window.ypListenStop();
+  if(window.ypListenViewStop) window.ypListenViewStop();
   document.getElementById('rKicker').innerHTML = a.kicker;
   document.getElementById('rTitle').textContent = a.title; document.getElementById('overlay').setAttribute('aria-label', a.title);
   document.getElementById('rByline').textContent = a.byline;
@@ -2049,7 +2081,8 @@ document.addEventListener('visibilitychange', function(){
   ypHiddenAt = 0;
   if(awayMs < 60000) return;
   var listenState = (typeof window.ypListenState === 'function') ? window.ypListenState() : 'idle';
-  if(listenState === 'playing' || listenState === 'paused') return;
+  var listenViewState = (typeof window.ypListenViewState === 'function') ? window.ypListenViewState() : 'idle';
+  if(listenState === 'playing' || listenState === 'paused' || listenViewState === 'playing' || listenViewState === 'paused') return;
   location.reload();
 });
 document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeArticle(); });
@@ -2085,6 +2118,8 @@ var YP_SECTION_META = {
   features:{title:'Features & Human Stories', dek:'Long reads and human stories — the people behind the headlines, explored in depth.'},
   archive:{title:'Archive', dek:'Every YEE Post story, organized by date and then by section — the full record, newest first.'},
   topics:{title:'Topics', dek:'The stories we keep following — every topic, with all its coverage in one place.'},
+  listen:{title:'Listen', dek:'Every YEE Post story, read aloud by Aria — in English, or in French when the site language is French. Tap play on any story; the transcript is the words Aria reads aloud.'},
+  gallery:{title:'Photo Gallery', dek:'The photography of YEE Post — every story picture, grouped by topic. Tap any photograph to read the story.'},
   'topic-trump':{title:'Donald Trump', dek:'The second Trump presidency — the White House, the courts, Congress and the world.'},
   'topic-drc':{title:'DR Congo & the Leopards', dek:'Eastern Congo, the Great Lakes and the Washington Accords — and the Leopards’ road to the World Cup.'},
   'topic-energy':{title:'Energy & Oil', dek:'Oil, gas, power and the energy transition — from the Strait of Hormuz to the Ship Channel.'},
@@ -2119,6 +2154,8 @@ function ypSectionIds(cat){
   }
   if(cat === 'archive'){ return ypSortByStamp(Object.keys(ARTICLES)); }
   if(cat === 'topics'){ return []; }
+  if(cat === 'listen'){ return ypSortByStamp(Object.keys(ARTICLES).filter(function(id){ return ARTICLES[id] && ARTICLES[id].audio; })); }
+  if(cat === 'gallery'){ return ypSortByStamp(Object.keys(ARTICLES).filter(function(id){ return ARTICLES[id] && ARTICLES[id].img; })); }
   if(cat.indexOf('topic-') === 0){ return ypTopicIds(cat.slice(6)); }
   if(cat === 'stories' && typeof STORIES !== 'undefined'){ ids = STORIES.slice(); }
   else {
@@ -2285,7 +2322,7 @@ function renderSectionView(cat){
   if(!sv) return;
   var meta = YP_SECTION_META[cat] || {title: cat, dek: ''}; sv.setAttribute('aria-label', meta.title + ' section');
   var ids = ypSectionIds(cat);
-  var countTxt = (cat === 'topics') ? (Object.keys(YP_TOPICS).length + ' topics') : (ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies'));
+  var countTxt = (cat === 'topics') ? (Object.keys(YP_TOPICS).length + ' topics') : (cat === 'gallery') ? (ids.length + ' photographs') : (ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies'));
   var head = '<div class="sv-top"><button type="button" class="sv-back" data-sv-home>← Front Page</button>'
     + '<div class="sv-eyebrow">Section</div>'
     + '<h1 class="sv-title" tabindex="-1" id="svTitle">' + meta.title + '</h1>'
@@ -2377,18 +2414,56 @@ function renderSectionView(cat){
         return '<a href="#" data-filter-link="' + r + '" style="color:var(--red);font-weight:700">' + label + ' &rarr;</a>';
       }).join('<br>') + '</p></div>';
     }
+  } else if(cat === 'listen'){
+    // Listen: every story with an Aria recording, newest first. One
+    // shared player at the top; each row plays its own recording and
+    // can show the transcript (headline + dek + body — the words Aria
+    // reads aloud, verbatim, no WYNK summary and nothing invented).
+    body += '<div class="yp-listen-player"><audio id="ypListenPlayer" controls preload="none"></audio><div class="yp-now" id="ypListenNow">Nothing playing yet — tap Play on any story below.</div><p class="yp-listen-note">Read by Aria. The recording follows the site language — English, or French when the site is in French.</p></div>';
+    body += '<div class="sv-group"><h3>All recordings <span>· ' + ids.length + ' stories, newest first</span></h3>' + ids.map(function(id){
+      var a = ARTICLES[id];
+      var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
+      return '<article class="yp-listen-row"><img class="yp-listen-thumb" src="' + a.img + '" alt="' + (a.alt || '') + '" loading="lazy" decoding="async" tabindex="0" data-open="' + id + '"><div class="yp-listen-main"><div class="yp-listen-t" tabindex="0" data-open="' + id + '">' + a.title + '</div><div class="yp-listen-d">' + a.dek + '</div><div class="yp-listen-m"><span class="k">' + (a.kicker || '') + '</span> · ' + timeFor(id) + (mins ? ' · ' + mins + ' min read' : '') + '</div><div class="yp-listen-actions"><button type="button" class="yp-play" data-yp-play="' + id + '">▶ Play</button><button type="button" class="yp-tr-btn" data-yp-transcript="' + id + '" aria-expanded="false">Transcript</button></div><div class="yp-tr" id="yp-tr-' + id + '" hidden></div></div></article>';
+    }).join('') + '</div>';
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="gallery" style="color:var(--red)">Browse the photo gallery &rarr;</a></p>';
+  } else if(cat === 'gallery'){
+    // Photo gallery: every story picture, grouped by topic (the 7 E4
+    // topics, then the stories in no topic, grouped by section). A
+    // story in two topics appears in both groups — the same story's
+    // own photograph, not two articles sharing one picture.
+    body += '<p class="sans" style="font-size:13.5px;color:var(--muted);line-height:1.6;margin:0 0 18px">Photographs are grouped by topic. A story that belongs to two topics appears in both groups — the same photograph, not two articles sharing one picture.</p>';
+    var groups = ypGalleryGroups();
+    groups.forEach(function(g){
+      body += '<div class="sv-group"><h3>' + g.title + ' <span>· ' + g.ids.length + ' photograph' + (g.ids.length === 1 ? '' : 's') + '</span></h3><div class="yp-gal-grid">' + g.ids.map(function(id){
+        var a = ARTICLES[id];
+        return '<figure class="yp-gal-item" tabindex="0" data-open="' + id + '"><img src="' + a.img + '" alt="' + (a.alt || '') + '" loading="lazy" decoding="async"><figcaption><span class="yp-gal-t">' + a.title + '</span><span class="yp-gal-c">' + (a.cap || '') + '</span></figcaption></figure>';
+      }).join('') + '</div></div>';
+    });
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="listen" style="color:var(--red)">Listen to every story &rarr;</a></p>';
   } else {
     body += ypSvFeatureHTML(cat, ids[0]);
     body += ypSvGroupsHTML(cat, ids.slice(1));
   }
   document.getElementById('svBody').innerHTML = body;
+  if(cat === 'listen') ypWireListenView();
   ypBuildSvRotator(ids);
   var t = document.getElementById('svTitle');
   if(t && typeof t.focus === 'function') t.focus({preventScroll: true});
 }
 document.getElementById('sectionView').addEventListener('click', function(e){
   var b = e.target.closest('[data-sv-home]');
-  if(b) goToFilter('all');
+  if(b){ goToFilter('all'); return; }
+  var pl = e.target.closest('[data-yp-play]');
+  if(pl){ ypListenViewPlay(pl.getAttribute('data-yp-play')); return; }
+  var tr = e.target.closest('[data-yp-transcript]');
+  if(tr){
+    var tid = tr.getAttribute('data-yp-transcript');
+    ypListenViewTranscript(tid);
+    var box = document.getElementById('yp-tr-' + tid);
+    var open = box && !box.hidden;
+    tr.setAttribute('aria-expanded', open ? 'true' : 'false');
+    tr.textContent = open ? 'Hide transcript' : 'Transcript';
+  }
 });
 
 function applyFilter(targetId){
@@ -2400,7 +2475,7 @@ function applyFilter(targetId){
   var items = document.querySelectorAll('[data-cat]');
   var visible = 0;
   items.forEach(function(it){
-    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='features' || currentFilter==='archive' || currentFilter==='topics' || currentFilter.indexOf('topic-')===0);
+    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='features' || currentFilter==='archive' || currentFilter==='topics' || currentFilter==='listen' || currentFilter==='gallery' || currentFilter.indexOf('topic-')===0);
     var catOk = (currentFilter==='all' || virtualView || it.getAttribute('data-cat')===currentFilter);
     var qOk = (!q || (it.getAttribute('data-title')||'').indexOf(q)>-1 || it.textContent.toLowerCase().indexOf(q)>-1);
     var show = catOk && qOk;
@@ -2427,6 +2502,9 @@ function applyFilter(targetId){
 // Tab click: mark the tab active in both the desktop bar and the phone menu,
 // apply its filter, then scroll straight to the top of that section.
 function goToFilter(f){
+  // E7 — navigating away from a view stops the Listen-view player, so
+  // a recording never keeps playing while the reader browses elsewhere.
+  if(typeof ypListenViewStop === 'function') ypListenViewStop();
   // Navigating to a view ends any search in progress: otherwise
   // applyFilter would read the still-filled search box and hide the
   // section view just rendered (inSection is false while a query is typed).
@@ -2674,6 +2752,119 @@ openArticle = function(id){
   }
 };
 document.getElementById("langSelect").addEventListener("change", function(){ applyLanguage(this.value); });
+
+/* ---- E7: Listen landing + photo gallery ---- */
+// Photo gallery groups: the 7 E4 topics in order (a story in two
+// topics appears in both groups — the same story's own photograph,
+// not two articles sharing one picture), then the stories in no
+// topic, grouped by section. Topic-group counts match the topic
+// pages exactly (Trump 35, DR Congo 14, Energy & Oil 13, Elections
+// 13, Nvidia & AI Chips 12, Strait of Hormuz 6, Supreme Court 6).
+function ypGalleryGroups(){
+  var groups = [];
+  Object.keys(YP_TOPICS).forEach(function(name){
+    var ids = ypTopicIds(name);
+    if(ids.length) groups.push({title: YP_TOPICS[name].title, ids: ids});
+  });
+  var inTopic = {};
+  Object.keys(YP_TOPICS).forEach(function(name){
+    ypTopicIds(name).forEach(function(id){ inTopic[id] = 1; });
+  });
+  var rest = ypSortByStamp(Object.keys(ARTICLES).filter(function(id){ return !inTopic[id]; }));
+  var byCat = {};
+  rest.forEach(function(id){ var c = ARTICLES[id].cat || 'world'; (byCat[c] = byCat[c] || []).push(id); });
+  var catOrder = ['politics','world','business','houston','tech','culture','sports','stories','opinion'];
+  catOrder.forEach(function(c){
+    if(byCat[c] && byCat[c].length) groups.push({title: 'More photography — ' + (YP_CAT_LABEL[c] || c), ids: byCat[c]});
+  });
+  return groups;
+}
+// The Listen view's shared player. One <audio> element lives in the
+// Listen view body (#ypListenPlayer); this code drives it. The
+// recording follows the site language, exactly like the article
+// Listen bar: French -> the article's audio_fr recording, otherwise
+// the English audio recording. (In Lingala the article bar falls
+// back to the reader's device voice; this view is the Aria
+// recordings, so it plays the English recording there.)
+var ypListenAudio = null;
+var ypListenCurrentId = '';
+var ypListenLoadedSrc = '';
+var ypListenState = 'idle'; /* idle | playing | paused */
+function ypListenLang(){ return (typeof YP_LANG !== 'undefined' && YP_LANG) ? String(YP_LANG) : 'en'; }
+function ypListenAudioSrc(a){
+  if(!a) return '';
+  if(ypListenLang() === 'fr' && a.audio_fr) return a.audio_fr;
+  return a.audio || '';
+}
+function ypListenNow(text){
+  var n = document.getElementById('ypListenNow');
+  if(n) n.textContent = text;
+}
+function ypListenViewState(){ return ypListenState; }
+// Row Play buttons show the state: the playing story's button reads
+// "Pause", every other row reads "Play". (querySelectorAll is empty
+// when the Listen view is not rendered, so this is a no-op there.)
+function ypListenSyncBtns(){
+  var btns = document.querySelectorAll('[data-yp-play]');
+  for(var i = 0; i < btns.length; i++){
+    var b = btns[i];
+    b.textContent = (b.getAttribute('data-yp-play') === ypListenCurrentId && ypListenState === 'playing') ? '❚❚ Pause' : '▶ Play';
+  }
+}
+function ypListenViewStop(){
+  ypListenState = 'idle'; ypListenCurrentId = '';
+  var el = ypListenAudio || document.getElementById('ypListenPlayer');
+  if(el){ try{ el.pause(); }catch(e){} }
+  ypListenNow('Nothing playing yet — tap Play on any story below.');
+  ypListenSyncBtns();
+}
+function ypListenViewPlay(id){
+  var a = (typeof ARTICLES !== 'undefined') ? ARTICLES[id] : null;
+  if(!a) return;
+  var el = document.getElementById('ypListenPlayer');
+  if(!el) return;
+  ypListenAudio = el;
+  if(ypListenCurrentId === id && ypListenState === 'playing'){ el.pause(); return; }
+  if(ypListenCurrentId === id && ypListenState === 'paused'){ try{ el.play(); }catch(e){} return; }
+  var src = ypListenAudioSrc(a);
+  if(!src){ ypListenNow('No recording for this story yet.'); return; }
+  if(ypListenLoadedSrc !== src){ try{ el.src = src; }catch(e){} ypListenLoadedSrc = src; }
+  ypListenCurrentId = id;
+  ypListenNow('Now playing: ' + a.title);
+  try{ var p = el.play(); if(p && p.catch) p.catch(function(){}); }catch(e){}
+  ypListenSyncBtns();
+}
+function ypListenViewTranscript(id){
+  var a = (typeof ARTICLES !== 'undefined') ? ARTICLES[id] : null;
+  if(!a) return;
+  var box = document.getElementById('yp-tr-' + id);
+  if(!box) return;
+  if(!box.innerHTML){
+    box.innerHTML = '<h4 class="yp-tr-h">Transcript</h4><p class="yp-tr-note">The words Aria reads aloud — headline, summary, then the full story.</p><p class="yp-tr-title">' + a.title + '</p><p class="dek">' + a.dek + '</p>' + ypBodyHtml(a);
+  }
+  box.hidden = !box.hidden;
+}
+function ypWireListenView(){
+  var el = document.getElementById('ypListenPlayer');
+  if(!el) return;
+  ypListenAudio = el;
+  el.addEventListener('play', function(){ ypListenState = 'playing'; ypListenSyncBtns(); });
+  el.addEventListener('pause', function(){
+    if(ypListenState === 'playing'){
+      ypListenState = 'paused';
+      var a = ARTICLES[ypListenCurrentId];
+      if(a) ypListenNow('Paused: ' + a.title);
+      ypListenSyncBtns();
+    }
+  });
+  el.addEventListener('ended', function(){
+    ypListenState = 'idle';
+    var a = ARTICLES[ypListenCurrentId];
+    ypListenNow(a ? ('Finished: ' + a.title + ' — tap Play on another story.') : 'Nothing playing yet — tap Play on any story below.');
+    ypListenCurrentId = '';
+    ypListenSyncBtns();
+  });
+}
 
 </script>
 
