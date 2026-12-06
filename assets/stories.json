@@ -136,6 +136,32 @@
    "src": "Reporting summarized from The New York Times, TechCrunch and The Washington Post, Dec. 6, 2026.",
    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
   },
+  "stonebwoy": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "audio": "assets/audio/stonebwoy.mp3",
+   "audio_fr": "assets/audio/fr/stonebwoy.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Diaspora",
+   "title": "Stonebwoy Joins Morgan Heritage on Stage at Legon for a Surprise \u2018Africa Jamaica\u2019 Reunion",
+   "dek": "The Ghanaian dancehall star was not on the bill, but he still turned up at the Ghana Jamaica Homecoming Festival on Saturday night \u2014 and closed the night with the 2018 song he recorded with the reggae family.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Legon_Tower.JPG/960px-Legon_Tower.JPG",
+   "alt": "Legon Tower at the University of Ghana",
+   "cap": "Legon Tower at the University of Ghana in Legon, Accra. Photo: Rtevels, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 ACCRA, GHANA \u00b7 Dec 6, 2026",
+   "body": [
+    "Stonebwoy was not on the poster, but he still found his way onto the stage. The Ghanaian dancehall star joined Morgan Heritage at the Ghana Jamaica Homecoming Festival at the University of Ghana Sports Stadium in Legon on Saturday night, performing \u201cAfrica Jamaica,\u201d the song the reggae family recorded with him eight years ago.",
+    "He performed his own songs \u201cPeople Dey\u201d and \u201cRun Go\u201d before joining the band for the collaboration, which also features Tanzanian star Diamond Platnumz. The song was put together in 2018 as a bridge between East Africa, West Africa and the Caribbean, and its video was shot in Ghana that September.",
+    "The appearance came a day after Stonebwoy answered a fan on X who asked what Ghana had gained from his bringing Morgan Heritage to the country \u2014 replying \u201cJust ask @grok\u201d \u2014 and it turned into one of the night\u2019s headline moments at the festival\u2019s first edition. Morgan Heritage headlined, with Jemere Morgan \u2014 son of Gramps Morgan \u2014 leading the family band after the death of longtime lead singer Peter \u201cPeetah\u201d Morgan in February 2024.",
+    "The festival, launched in 2018, opened on Friday with a trade, investment and business summit at the Labadi Beach Hotel before Saturday\u2019s carnival and concert. Stonebwoy returns to the same Legon stadium in less than three weeks, for the 11th BHIM Festival on Christmas Eve, Thursday, Dec. 24."
+   ],
+   "src": "Reporting summarized from AfroYard, Dec. 6, 2026.",
+   "url": "https://afroyard.net/stonebwoy-morgan-heritage-africa-jamaica-legon/"
+  },
   "schumersuccessor": {
    "time": "4:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 4:00 PM CST",
@@ -5999,6 +6025,7 @@
    "nigeriaplateau",
    "stocktrading235",
    "huangblanche",
+   "stonebwoy",
    "schumersuccessor",
    "hamaschief",
    "senegalfaye",
@@ -6362,6 +6389,7 @@
    "rtxspark"
   ],
   "culture": [
+   "stonebwoy",
    "grampsmorgan",
    "yfnlucci",
    "dontoliver",
@@ -6564,6 +6592,7 @@
   "nigeriaplateau": 1,
   "stocktrading235": 1,
   "huangblanche": 1,
-  "schumersuccessor": 1
+  "schumersuccessor": 1,
+  "stonebwoy": 1
  }
 }
