@@ -2,6 +2,149 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ratcliffe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>CIA Chief Says Iran Will Lose All Oil Revenue by Year’s End as U.S. Blockade Bites</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasplant</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>Tests Find Cancer-Causing Chemicals Pouring From Texas Plant Trump Exempted From Pollution Rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mstornado</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>Tornadoes Confirmed Across Mississippi as Storm System Sweeps South</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icewitnesses</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>Witnesses Say ICE Officer Fired at Fleeing Man in San Antonio, Contradicting Official Account</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cfpbracket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>Texas and Texas Tech Earn Spots in 12-Team College Football Playoff</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=yfnlucci</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
+      <news:title>YFN Lucci Lands First No. 1 Rap Album After a 12-Year Climb</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=schumerretires</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Schumer Says He Will Not Seek Re-Election in 2028, Ending Nearly 50 Years in Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=riyadhdrone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Drone Strikes Riyadh’s Faisaliah Tower a Day After Houthis Named It a Target</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=eboladrivers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Two Ebola Supply Drivers Killed in Congo Attack as Fighting Derails Outbreak Response, WHO Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gambiacount</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Barrow Wins Third Term in Gambia as Final Count Gives Him 39.31% of the Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=arkansastornado</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Arkansas Governor Declares Emergency After Tornado Tears Through Siloam Springs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kyivmissiles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Russia Pummels Kyiv With Ballistic Missiles, Killing 2 and Wounding 17</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dontoliver</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
+      <news:title>Houston’s Don Toliver Makes His ‘Saturday Night Live’ Debut Ahead of Free Kia Forum Show</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=noemdivorce</loc>
     <news:news>
       <news:publication>
@@ -670,413 +813,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T13:00:00-06:00</news:publication_date>
       <news:title>Bolton Sentenced to Six Months in Prison for Mishandling Classified Information</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ferregola</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:00:00-06:00</news:publication_date>
-      <news:title>Ferre Gola Bets It All on Paris: 45,000 Seats, One Night, and Fally Ipupa&#x27;s Shadow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=senateleadership</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:00:00-06:00</news:publication_date>
-      <news:title>Blunt Rochester and Alsobrooks Become First Black Women in U.S. Senate Leadership</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ethiopia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T12:00:00-06:00</news:publication_date>
-      <news:title>Ethiopia&#x27;s Parliament Approves Sweeping Constitutional Overhaul; Abiy Ahmed to Become Executive President</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ramaphosa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:00:00-06:00</news:publication_date>
-      <news:title>Ramaphosa Tells Democratic Alliance to Decide Whether to Stay in South Africa&#x27;s Coalition Government</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drcfighting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T11:00:00-06:00</news:publication_date>
-      <news:title>On Washington Accords Anniversary, Kinshasa Accuses Rwanda-Backed Rebels of New Offensive in South Kivu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=votingsc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T10:00:00-06:00</news:publication_date>
-      <news:title>Justice Department Tells Supreme Court Voting Is Not a &#x27;Constitutionally Protected Right&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=serbia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T10:00:00-06:00</news:publication_date>
-      <news:title>Vučić&#x27;s Party Boycotts Serbia&#x27;s Presidential Election, Clearing Way for Student Movement&#x27;s Candidate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sarov</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:00:00-06:00</news:publication_date>
-      <news:title>Blast at Russia&#x27;s Main Nuclear Research Center Kills Five; Officials Say No Radiation Leak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=transcript</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:00:00-06:00</news:publication_date>
-      <news:title>Russia Summons British and French Envoys Over Fake Call Transcript; London and Paris Call It a Forgery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=papua</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:00:00-06:00</news:publication_date>
-      <news:title>Death Toll Rises to 62 in Unrest Across Indonesia&#x27;s Papua Region</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=arch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:00:00-06:00</news:publication_date>
-      <news:title>Second Federal Judge Blocks Trump&#x27;s Triumphal Arch, Saying It Likely Needs Congress&#x27;s Approval</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=xicerelease</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:00:00-06:00</news:publication_date>
-      <news:title>Judge Orders Princeton Ph.D. Student Freed From ICE Custody, Bars Her Re-Arrest While Asylum Case Proceeds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=jobsreport</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:00-06:00</news:publication_date>
-      <news:title>U.S. Economy Unexpectedly Sheds 6,000 Jobs in November; Unemployment Falls to 4.0%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icetraining</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:00-06:00</news:publication_date>
-      <news:title>Watchdog: ICE Cut Training by Up to 45% in Hiring Surge, Weakening Officer Readiness</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gomaprotest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:00-06:00</news:publication_date>
-      <news:title>Goma Residents March to Demand a Humanitarian Corridor to Besieged Minembwe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=irist</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T08:00:00-06:00</news:publication_date>
-      <news:title>Germany Rushes Air-Defense Missiles to Ukraine From Its Own Stocks After Embassy Drone Strike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=burundirefugees</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:00:00-06:00</news:publication_date>
-      <news:title>Thousands Flee Renewed Fighting in South Kivu Into Burundi as UNICEF Warns Aid Is Running Out</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uaesudan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:00:00-06:00</news:publication_date>
-      <news:title>UAE Quits Sudan Peace Quad, Leaving U.S.-Led Mediation in Doubt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=akinchenko</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:00:00-06:00</news:publication_date>
-      <news:title>Moscow Warns of Reciprocal Action After U.S. Detains Russian State TV Correspondent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=openaifutures</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:00:00-06:00</news:publication_date>
-      <news:title>OpenAI Revenue Report Sinks Tech Futures Ahead of November Jobs Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=washingtonaccords</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
-      <news:title>One Year On, U.S. and Congo Mark Washington Accords With Investment Pledges Kept, Kinshasa Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cpjjournalists</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
-      <news:title>Rebels Threaten Six Journalists and Target Radio Stations as They Advance in Eastern Congo, Press Group Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdowndeadline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
-      <news:title>Government Shutdown Deadline Dec. 11: What Happens If Congress Misses the Funding Date</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=g20imf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
-      <news:title>U.S. Leaves IMF and World Bank Chiefs Off Guest List for Trump-Hosted G20 Summit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fedwarsh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
-      <news:title>Trump Says Fed Chair Warsh Called to Praise Economy as He Renews Push for Rate Cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=witnessletter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T05:00:00-06:00</news:publication_date>
-      <news:title>Democrats Warn Trump Against Witness Tampering as New Congress Prepares Investigations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=minembwe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T05:00:00-06:00</news:publication_date>
-      <news:title>Rebels Demand Humanitarian Truce for Besieged Minembwe as Fighting Grinds On in South Kivu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=starletter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T04:00:00-06:00</news:publication_date>
-      <news:title>Top Generals Urge Congress to Fund Trump&#x27;s $1.5 Trillion Defense Budget</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gonzalez</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T04:00:00-06:00</news:publication_date>
-      <news:title>Venezuela&#x27;s Exiled Opposition Leader Returns Home After Two Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=yoon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T03:00:00-06:00</news:publication_date>
-      <news:title>South Korean Court Cuts Ex-President Yoon&#x27;s Drone-Case Sentence to 23 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=jordansoldiers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T01:00:00-06:00</news:publication_date>
-      <news:title>Two U.S. Soldiers Killed in Vehicle Accident While Deployed in Jordan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpnvidia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T01:00:00-06:00</news:publication_date>
-      <news:title>Trump Says He Is Fine With Republicans Investigating Huang and Nvidia: &#x27;I Want the Total Truth to Come Out&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=op4</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:32:00-06:00</news:publication_date>
-      <news:title>Two counties, one family, and charges that allegedly came home before any verdict: the questions facing Galveston and Chambers Counties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=saudistrike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T23:00:00-06:00</news:publication_date>
-      <news:title>Houthi Strike Kills Syria&#x27;s Navy Commander at Saudi Base, Officials Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rubionotserious</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T23:00:00-06:00</news:publication_date>
-      <news:title>Rubio Tells NATO Allies Russia Is Not Serious About a Ukraine Peace Deal, Sources Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=witkoffletter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T23:00:00-06:00</news:publication_date>
-      <news:title>38 Lawmakers Urge Trump to Remove Witkoff From Ukraine Peace Talks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gaza</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T22:00:00-06:00</news:publication_date>
-      <news:title>Foreign Peacekeepers to Deploy to Gaza Within 60 Days, Commander Says</news:title>
     </news:news>
   </url>
 </urlset>
