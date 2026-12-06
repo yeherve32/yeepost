@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://yeepost.com/sitemap.xml
+Sitemap: https://yeepost.com/news-sitemap.xml
