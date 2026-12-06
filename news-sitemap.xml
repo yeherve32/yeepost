@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hezbollahbeirut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Hezbollah Vows Indefinite Protests as Beirut Clashes Leave 80 Security Officers Hurt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranfunddeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Republicans Weigh Deal to Fence Off Iran War Funding in Exchange for Pentagon Money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=grampsmorgan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Gramps Morgan Urges the Diaspora to ‘Come Home’ at Ghana-Jamaica Homecoming Summit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=libyaghana</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Libya Frees Four Ghanaian Community Leaders After Foreign Minister’s Appeal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=joshuavan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Harris County Declares Joshua Van Day to Honor Houston’s First UFC Champion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriatownhall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Nigerian Diaspora Coalition Calls ‘Mother of All Town Halls’ for December 9</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=henderson</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
+      <news:title>Houston QB Keisean Henderson Says He’s Staying: ‘I’m Not Going Anywhere’</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ratcliffe</loc>
     <news:news>
       <news:publication>
@@ -791,28 +868,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
       <news:title>Trump Won&#x27;t Say Whether He&#x27;ll Sign Second Epstein Files Bill</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nvidiahearing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:00:00-06:00</news:publication_date>
-      <news:title>Senators Grill Nvidia Chief Huang Over Chips Reaching China; Lutnick Agrees to Dec. 17 Hearing as Trump Calls Subpoena &#x27;Somewhat Insulting&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bolton</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:00:00-06:00</news:publication_date>
-      <news:title>Bolton Sentenced to Six Months in Prison for Mishandling Classified Information</news:title>
     </news:news>
   </url>
 </urlset>
