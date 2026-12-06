@@ -886,6 +886,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button type="button" data-filter-link="archive">Archive</button>
       <button type="button" data-filter-link="topics">Topics</button>
       <button id="mobileSubscribe" style="color:var(--red)">Subscribe · $0.99/wk</button>
+      <button data-page="subscribe">Subscription plans</button>
       <button data-page="about">About</button>
       <button data-page="newsroom">Our Newsroom</button>
       <button data-page="masthead">Masthead</button>
@@ -939,6 +940,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button type="button" data-page="aitransparency">AI Transparency</button>
       <button type="button" data-page="ownership">Ownership &amp; Funding</button>
       <button type="button" data-menu-action="subscribe">Subscribe · $0.99/wk</button>
+      <button type="button" data-page="subscribe">Subscription plans</button>
     </div>
     <div class="sm-group"><h3>Newsroom</h3>
       <button type="button" data-page="newsroom">Our Newsroom</button>
@@ -1174,7 +1176,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
     <div><b>More</b><a href="#" data-page="about">About YEE Post</a><a href="#" data-page="newsroom">Our Newsroom</a><a href="#" data-page="masthead">Masthead</a><a href="#" data-page="leadership">Editorial Leadership</a><a href="#" data-page="contact">Contact — Houston, TX</a><a href="mailto:info@yeepost.com">info@yeepost.com</a><a href="#" data-page="editorial">Editorial Policy</a><a href="#" data-page="careers">Careers</a><a href="#" data-page="advertise">Advertise</a></div>
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a></div>
-    <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
+    <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
   <p class="fineprint">Saturday, December 5, 2026 · 3:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 5, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
@@ -3178,16 +3180,32 @@ document.getElementById('subForm').addEventListener('submit', function(e){
   var em = document.getElementById('subEmail').value.trim();
   var planEl = document.getElementById('subPlan');
   var plan = planEl ? planEl.value : 'Weekly — $0.99/week';
+  var nm = document.getElementById('subName');
+  ypSaveSignup(nm ? nm.value.trim() : "", em, "Subscription (" + plan + ")", "Subscribe band");
   openStripeCheckout(plan);
   document.getElementById('subMsg').textContent = 'Thanks — secure Stripe checkout for the ' + plan + ' plan opened in a new tab. Finish there to start your YEE Post Full Access subscription for ' + em + '.';
   this.reset();
 });
 
-// newsletter (no signup endpoint is connected yet, so do not claim a signup)
+// newsletter (RF6): posts to the subscriber endpoint when one is wired
+// in; until then, say so plainly and record nothing. A successful
+// signup stops the pop-ups (rule (e)); a failed one does not.
 document.getElementById('newsForm').addEventListener('submit', function(e){
   e.preventDefault();
-  document.getElementById('newsMsg').textContent = 'Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.';
-  this.reset();
+  var form = this;
+  var em = form.querySelector('input[type="email"]');
+  var email = em ? em.value.trim() : "";
+  var msgEl = document.getElementById('newsMsg');
+  if (!YP_NEWSLETTER_ENDPOINT) {
+    if (msgEl) msgEl.textContent = 'Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.';
+    form.reset();
+    return;
+  }
+  if (!email) return;
+  ypSaveSignup("", email, "Newsletter", "Briefing form").then(function (ok) {
+    if (msgEl) msgEl.textContent = ok ? 'You’re on the list — welcome to YEE Post. The Morning Briefing arrives every morning.' : 'We couldn’t save your email just now — please try again.';
+    if (ok) { form.reset(); if (window.ypSuppressPopups) window.ypSuppressPopups(); }
+  });
 });
 
 // ---- Language switcher: interface + headlines (built-in) & full articles (Google Translate) ----
@@ -3525,7 +3543,7 @@ function googleTranslateElementInit(){ try{ new google.translate.TranslateElemen
   <div class="signup-card news-pop">
     <button class="signup-close" id="newsClose" type="button" aria-label="Close newsletter pop-up">✕</button>
     <h3 id="newsPopTitle">The YEE Post Morning Briefing</h3>
-    <p>The day’s top stories from Houston and around the world, in your inbox every morning — free.</p>
+    <p>The day’s top stories from Houston and around the world, in your inbox every morning — free. No card needed, ever.</p>
     <form id="newsPopupForm">
       <label class="flabel" for="newsPopupEmail">Email</label>
       <input type="email" id="newsPopupEmail" required autocomplete="email" placeholder="you@example.com">
@@ -3536,12 +3554,14 @@ function googleTranslateElementInit(){ try{ new google.translate.TranslateElemen
 </div>
 
 <script>
-/* YEE POST SIGNUPS — this static page has no signup endpoint wired up:
-   the pop-up and the on-page forms show their confirmation message only,
-   and nothing a visitor types is sent anywhere. (Removed the dormant
-   external-endpoint POST sink and analytics beacon injection per the
-   security review — visitor data must not ship to a third-party
-   endpoint from client code.) */
+/* YEE POST SIGNUPS (RF6) — signups POST to the YEE Post subscriber
+   endpoint (a Google Apps Script web app writing to the YEE Post
+   subscriber Sheet) when YP_NEWSLETTER_ENDPOINT is set; while it is
+   empty, nothing a visitor types is sent anywhere and the forms say so
+   plainly. (Removed the dormant external-endpoint POST sink and
+   analytics beacon injection per the security review — visitor data
+   must not ship to a third-party endpoint from client code; the Apps
+   Script endpoint is first-party, not third-party.) */
 
 /* Small functional flag cookies only (banner dismissal / pop-up seen). */
 function ypSetFlag(name) {
@@ -3551,29 +3571,32 @@ function ypHasFlag(name) {
   try { return ("; " + document.cookie).indexOf("; " + name + "=1") !== -1; } catch (e) { return false; }
 }
 
+/* RF6 — one submission path for every signup surface (subscribe band,
+   briefing form, newsletter pop-up, subscribe page). POSTs the signup
+   as JSON to the subscriber endpoint when YP_NEWSLETTER_ENDPOINT is
+   set; while it is empty, nothing is sent and the honest warning
+   below is the only record. Returns a Promise<boolean>: true when
+   the POST was accepted for delivery, false otherwise. */
 function ypSaveSignup(name, email, type, source) {
-  var payload = { date: new Date().toISOString(), name: name || "", email: email || "", type: type, source: source };
-  if (window.console) console.warn("YEE Post signup — no endpoint connected, nothing was sent or saved:", payload);
+  var payload = { date: new Date().toISOString(), name: name || "", email: email || "", phone: "", type: type, source: source };
+  if (!YP_NEWSLETTER_ENDPOINT) {
+    if (window.console) console.warn("YEE Post signup — no endpoint connected, nothing was sent or saved:", payload);
+    return Promise.resolve(false);
+  }
+  if (!payload.email) return Promise.resolve(false);
+  try {
+    return fetch(YP_NEWSLETTER_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }).then(function () { return true; }, function () { return false; });
+  } catch (err) {
+    return Promise.resolve(false);
+  }
 }
 
-/* Observe the existing on-page forms (capture phase, so values are read
-   before those forms reset themselves); kept local-only per above. */
-document.addEventListener("submit", function (e) {
-  var f = e.target;
-  if (!f || !f.id) return;
-  if (f.id === "subForm") {
-    var sn = document.getElementById("subName");
-    var se = document.getElementById("subEmail");
-    var sp = document.getElementById("subPlan");
-    ypSaveSignup(sn ? sn.value.trim() : "", se ? se.value.trim() : "", "Subscription (" + (sp ? sp.value : "Weekly — $0.99/week") + ")", "Subscribe band");
-    if (window.ypSuppressPopups) window.ypSuppressPopups();
-  } else if (f.id === "newsForm") {
-    var ne = f.querySelector('input[type="email"]');
-    ypSaveSignup("", ne ? ne.value.trim() : "", "Newsletter", "Briefing form");
-    /* No suppress flag here: newsletter sign-up is not connected yet,
-       so a form submit must not mark the visitor as subscribed. */
-  }
-}, true);
+/* RF6 — the capture-phase observer is gone: each form submits through
+   its own handler below (subForm records the signup, then opens
+   Stripe checkout; newsForm posts to the subscriber endpoint), so a
+   signup is recorded exactly once. Suppression of the pop-ups still
+   happens via openStripeCheckout (subForm) and on a successful
+   newsletter signup (newsForm / pop-up), never on a failed one. */
 
 /* ---- Cookie notice bar: show until dismissed once ---- */
 (function () {
@@ -3597,7 +3620,7 @@ document.addEventListener("submit", function (e) {
    in a visit once it has been closed twice. (e) Subscribing to any
    tier or joining the newsletter sets a persistent localStorage flag
    that stops both pop-ups for good, on every later visit too. */
-var YP_NEWSLETTER_ENDPOINT = ""; /* subscriber endpoint gets wired in here later; while empty, sign-up shows a "not available yet" notice and records nothing */
+var YP_NEWSLETTER_ENDPOINT = ""; /* RF6: paste the deployed Apps Script web app URL here (see hidden_files/rf6-endpoint/DEPLOY.md — the endpoint could not be deployed from the VM, the CLI blocks the script API). While empty, sign-up shows a "not available yet" notice and records nothing. */
 (function () {
   var SUPPRESS_KEY = "yp_popups_done";
   function suppressed() { try { return localStorage.getItem(SUPPRESS_KEY) === "1"; } catch (e) { return false; } }
@@ -3677,12 +3700,11 @@ var YP_NEWSLETTER_ENDPOINT = ""; /* subscriber endpoint gets wired in here later
       if (state.openKind === "sub") state.openKind = null;
     });
   });
-  /* Newsletter form: no signup endpoint is connected yet, so a submit
-     must NOT claim the reader subscribed — nothing is recorded anywhere.
-     Until a real endpoint is wired in, say so plainly and leave the
-     pop-up open (no stop flag, no auto-close). If an endpoint is
-     configured later, the signup is posted there fire-and-forget and
-     only then is the confirmation shown. */
+  /* RF6 — newsletter form: posts through ypSaveSignup when an endpoint
+     is configured, and only then is the confirmation shown. While no
+     endpoint is wired in, say so plainly and leave the pop-up open
+     (no stop flag, no auto-close). A failed POST shows an honest
+     error and also leaves the pop-up open. */
   var nform = document.getElementById("newsPopupForm");
   if (nform) nform.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -3693,17 +3715,16 @@ var YP_NEWSLETTER_ENDPOINT = ""; /* subscriber endpoint gets wired in here later
       if (msg) msg.textContent = "Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.";
       return;
     }
-    if (email) {
-      try {
-        fetch(YP_NEWSLETTER_ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email, source: "Newsletter popup", date: new Date().toISOString() }) }).catch(function () {});
-      } catch (err) {}
-    }
-    setSuppressed();
-    if (msg) msg.textContent = "You’re on the list — welcome to YEE Post.";
-    setTimeout(function () {
-      if (newsOverlay) newsOverlay.classList.remove("open");
-      if (state.openKind === "news") state.openKind = null;
-    }, 1800);
+    if (!email) return;
+    ypSaveSignup("", email, "Newsletter", "Newsletter popup").then(function (ok) {
+      if (!ok) { if (msg) msg.textContent = "We couldn’t save your email just now — please try again."; return; }
+      setSuppressed();
+      if (msg) msg.textContent = "You’re on the list — welcome to YEE Post.";
+      setTimeout(function () {
+        if (newsOverlay) newsOverlay.classList.remove("open");
+        if (state.openKind === "news") state.openKind = null;
+      }, 1800);
+    });
   });
   if (suppressed()) return;
   /* (a) subscription pop-up on arrival */
@@ -4112,6 +4133,48 @@ var YP_PAGES = {
       "<h3>Editorial Board</h3>" +
       "<p>The <b>YEE Post Editorial Board</b> signs the paper\u2019s editorials \u2014 its official positions, labelled as editorials so no reader mistakes them for news. <a href='#' data-desk='board'>See the Board\u2019s published editorials &rarr;</a></p>" +
       "<p>How the paper is owned and funded: see <a href='#' data-page='ownership'>Ownership &amp; Funding</a>. The standards the leadership holds stories to: see <a href='#' data-page='standards'>Editorial Standards</a>.</p>"
+  },
+  /* RF6/E8 — Subscription comparison page SHELL. Only verified facts
+     already published on the site (the 5 plans + first-year prices
+     from the subscribe band and pop-up; the renewal note verbatim
+     from the subscribe band). NO benefits column — what a paid
+     subscription unlocks waits on D3 (decide later) — and no invented
+     perks. Plan buttons open the existing Stripe TEST checkout. */
+  subscribe: {
+    kicker: "Subscribe",
+    title: "Subscribe to YEE Post",
+    body:
+      "<p><b>YEE Post is free to read.</b> Every story, the complete archive and the morning briefing cost nothing. A subscription is how readers support the paper and keep it that way.</p>" +
+      "<h3>The Morning Briefing \u2014 free</h3>" +
+      "<p>The day\u2019s top stories from Houston and around the world, in your inbox every morning. Free \u2014 no card needed, ever.</p>" +
+      "<form id=\"subPageBriefForm\">" +
+      "<label class=\"flabel\" for=\"subPageBriefEmail\">Email</label>" +
+      "<input type=\"email\" id=\"subPageBriefEmail\" required autocomplete=\"email\" placeholder=\"you@example.com\">" +
+      "<button type=\"submit\">Get the Briefing</button>" +
+      "<p class=\"signup-msg\" id=\"subPageBriefMsg\" aria-live=\"polite\"></p>" +
+      "</form>" +
+      "<h3>Subscription plans \u2014 first-year prices</h3>" +
+      "<p>Five plans. Longer plans save more. Payments are processed securely by <b>Stripe</b>; YEE Post does not see or store your card number.</p>" +
+      "<ul>" +
+      "<li><b>Weekly</b> \u2014 $0.99/week</li>" +
+      "<li><b>Monthly</b> \u2014 $3.99/month</li>" +
+      "<li><b>3 Months</b> \u2014 $10.99</li>" +
+      "<li><b>6 Months</b> \u2014 $19.99</li>" +
+      "<li><b>Yearly</b> \u2014 $39.99/year \u2014 best value, about $11.50 less than paying weekly ($51.48 a year)</li>" +
+      "</ul>" +
+      "<p>Choose a plan to open secure Stripe checkout:</p>" +
+      "<p>" +
+      "<button type=\"button\" class=\"subpage-tier\" data-plan=\"Weekly — $0.99/week\">Weekly \u2014 $0.99/week</button> " +
+      "<button type=\"button\" class=\"subpage-tier\" data-plan=\"Monthly — $3.99/month\">Monthly \u2014 $3.99/month</button> " +
+      "<button type=\"button\" class=\"subpage-tier\" data-plan=\"3 Months — $10.99\">3 Months \u2014 $10.99</button> " +
+      "<button type=\"button\" class=\"subpage-tier\" data-plan=\"6 Months — $19.99\">6 Months \u2014 $19.99</button> " +
+      "<button type=\"button\" class=\"subpage-tier\" data-plan=\"Yearly — $39.99/year\">Yearly \u2014 $39.99/year</button>" +
+      "</p>" +
+      "<h3>Renewal note</h3>" +
+      "<p>First-year price. After the first year, the yearly price rises gradually \u2014 Year 2: $99.99/year, Year 3: $149.99/year, then capped at $179.99/year \u2014 always below The New York Times\u2019 news-only price (~$221/year) and All Access price (~$325/year). We will never charge more than the Times.</p>" +
+      "<h3>Free vs paid \u2014 what a subscription unlocks</h3>" +
+      "<p>Every story is free to read today, and there is no paywall and no subscriber-only story. What a paid subscription will unlock beyond the free offering has not been decided yet \u2014 when it is, this page will say so before anything changes.</p>" +
+      "<p>You can <b>cancel anytime</b>: cancelling stops the next renewal, and you keep your access until the end of the period you have already paid for.</p>"
   }
 };
 var infoOverlay = document.getElementById("infoOverlay");
@@ -4170,6 +4233,29 @@ function openPage(key) {
       document.body.appendChild(mailLink);
       mailLink.click();
       mailLink.remove();
+    });
+  }
+  if (key === "subscribe") {
+    var bf = document.getElementById("subPageBriefForm");
+    if (bf) bf.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var be = document.getElementById("subPageBriefEmail");
+      var email = be ? be.value.trim() : "";
+      var bm = document.getElementById("subPageBriefMsg");
+      if (!YP_NEWSLETTER_ENDPOINT) {
+        if (bm) bm.textContent = "Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.";
+        return;
+      }
+      if (!email) return;
+      ypSaveSignup("", email, "Newsletter", "Subscribe page").then(function (ok) {
+        if (bm) bm.textContent = ok ? "You’re on the list — welcome to YEE Post. The Morning Briefing arrives every morning." : "We couldn’t save your email just now — please try again.";
+      });
+    });
+    var tiers = document.getElementById("iBody").querySelectorAll(".subpage-tier");
+    Array.prototype.forEach.call(tiers, function (btn) {
+      btn.addEventListener("click", function () {
+        openStripeCheckout(btn.getAttribute("data-plan") || "Weekly — $0.99/week");
+      });
     });
   }
 }
