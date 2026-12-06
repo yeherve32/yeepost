@@ -3747,7 +3747,7 @@ function ypSaveSignup(name, email, type, source) {
    in a visit once it has been closed twice. (e) Subscribing to any
    tier or joining the newsletter sets a persistent localStorage flag
    that stops both pop-ups for good, on every later visit too. */
-var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq7LLtDZkl3oocJDiqiwTugo4MQd-wnNMrqgm4yyPYrnMdnQEhyC6DHjSFX/exec"; /* RF6: paste the deployed Apps Script web app URL here (see hidden_files/rf6-endpoint/DEPLOY.md — the endpoint could not be deployed from the VM, the CLI blocks the script API). While empty, sign-up shows a "not available yet" notice and records nothing. */
+var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq7LLtDZkl3oocJDiqiwTugo4MQd-wnNMrqgm4yyPYrnMdnQEhyC6DHjSFX/exec"; /* RF6: deployed Apps Script web app URL (see hidden_files/rf6-endpoint/DEPLOY.md). Live since Dec 5, 2026 — sign-ups POST to the subscriber Sheet; verified end to end Dec 5, 2026. */
 (function () {
   var SUPPRESS_KEY = "yp_popups_done";
   function suppressed() { try { return localStorage.getItem(SUPPRESS_KEY) === "1"; } catch (e) { return false; } }
