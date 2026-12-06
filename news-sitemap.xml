@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=eisenkotgovt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Eisenkot Forms Government to Oust Netanyahu, With Knesset Vote Days Away</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hamaschief</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Israel Kills Hamas Military Chief Nafiz Sobaih in Gaza Strike</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senegalfaye</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Senegal’s President Visits Bargny Families After Boat Tragedy, Promises Flights Home for the Stranded</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusdeport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court to Weigh Trump Third-Country Deportations, Including to Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mancity</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Full Man City Ruling Published: Executives Found to Have Lied to Inquiry</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=verstappen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>Verstappen Snatches Abu Dhabi Win on Penultimate Lap to Close F1 Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mi6ai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
+      <news:title>MI6 Chief Warns AI Poses ‘Potentially Catastrophic Risks’ at Doha Forum</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hezbollahbeirut</loc>
     <news:news>
       <news:publication>
@@ -813,61 +890,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
       <news:title>Iran Says It Is Ready for Dialogue With the U.S. as Pakistan Offers to Host Talks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=conroe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
-      <news:title>Four Deputies and a Child Hurt as Gunman Holds Family Hostage in Conroe Home; Suspect Killed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gambia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
-      <news:title>Gambia Votes Saturday as Barrow Seeks a Third Term</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=puting20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
-      <news:title>Trump Says He Doesn&#x27;t Expect Putin at Florida G20 Summit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tsmcarizona</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
-      <news:title>Trump Breaks Ground on TSMC&#x27;s Fifth Phoenix Chip Plant, a $265 Billion Bet on U.S. Chips</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=epstein</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:00:00-06:00</news:publication_date>
-      <news:title>Trump Won&#x27;t Say Whether He&#x27;ll Sign Second Epstein Files Bill</news:title>
     </news:news>
   </url>
 </urlset>
