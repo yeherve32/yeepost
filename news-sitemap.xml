@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=chinaspace</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
+      <news:title>China Tested a Space Weapon That Intercepted a Missile, U.S. Admiral Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriaplateau</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
+      <news:title>Death Toll Rises to 80 in Attacks on Villages in Nigeria&#x27;s Plateau State</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=stocktrading235</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
+      <news:title>U.S. Stock Markets Go Nearly Round-the-Clock Tonight as 23/5 Trading Begins</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=huangblanche</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
+      <news:title>Attorney General Says Justice Dept. Has No Evidence Nvidia or Huang Broke the Law</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=schumersuccessor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
+      <news:title>Schumer Declines to Name a Successor, Leaving the Race to Replace Him Wide Open</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=eisenkotgovt</loc>
     <news:news>
       <news:publication>
@@ -813,83 +868,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
       <news:title>Last Russian Diesel Tanker Turns Away, Leaving Trump-Putin Fuel Deal With Zero Deliveries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=minneapolischief</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:00-06:00</news:publication_date>
-      <news:title>Off-Duty Minnesota Police Chief Shot and Killed in Minneapolis; Suspect at Large</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=reaganforum</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:00-06:00</news:publication_date>
-      <news:title>Trump to Keynote Reagan National Defense Forum, the First Sitting President to Address It</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kennedycenter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
-      <news:title>Judge Lets Trump Close Kennedy Center for Two Years of Renovations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cubaplane</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
-      <news:title>Mystery Plane Drops Pro-Freedom Leaflets Over Havana; Cuba Scrambles Jet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lagarde</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
-      <news:title>Christine Lagarde Elected Next Chair of the World Economic Forum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=adfbeni</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
-      <news:title>Rights Group Says Islamist Rebels&#x27; Killings Around Beni Amount to War Crimes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=irantalks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:00:00-06:00</news:publication_date>
-      <news:title>Iran Says It Is Ready for Dialogue With the U.S. as Pakistan Offers to Host Talks</news:title>
     </news:news>
   </url>
 </urlset>
