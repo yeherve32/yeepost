@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=mh370search</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
+      <news:title>Search for Missing Flight MH370 Resumes in the Indian Ocean, Families Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hegsethbudget</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
+      <news:title>Hegseth Presses Congress to Pass $1.5 Trillion Defense Budget, Calling It an &#x27;Absolute Requirement&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metaaustralia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
+      <news:title>Meta Says It Has Removed 1.5 Million Under-16 Accounts in Australia&#x27;s First Year of Social Media Ban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bitcoincrash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
+      <news:title>Bitcoin Crashes Below $44,000 in Its Worst Week Since the FTX Collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=alabamastorms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
+      <news:title>Storms Push Into Alabama and Georgia After Tornadoes Rake Mississippi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=chinaspace</loc>
     <news:news>
       <news:publication>
@@ -824,61 +879,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T18:00:00-06:00</news:publication_date>
       <news:title>House Republicans Split Over Dueling Stock-Trading Bans as Floor Vote Looms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gatesai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
-      <news:title>Bill Gates Urges Incoming Congress to Make AI Its Top Priority</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=unchief</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
-      <news:title>With Guterres Leaving in 27 Days, Latin America Urges UN to Pick a New Chief Quickly</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thaifraud</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
-      <news:title>FBI Returns &#x27;Most Wanted Fraudster&#x27; to Houston in $142 Million Medicare Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drcuganda</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
-      <news:title>Uganda&#x27;s Army Chief Rebukes His Own Foreign Minister, Deepening Rift With Congo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dieseltanker</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:00:00-06:00</news:publication_date>
-      <news:title>Last Russian Diesel Tanker Turns Away, Leaving Trump-Putin Fuel Deal With Zero Deliveries</news:title>
     </news:news>
   </url>
 </urlset>
