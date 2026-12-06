@@ -795,6 +795,29 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   .sm-head .sm-mark{font-size:22px}
 }
 </style>
+<style>
+/* Dec 6 redesign — front-page editor's judgment, Africa & Diaspora rail,
+   mobile lead order, Support button. Design tokens unchanged. */
+@media(max-width:820px){
+  .showcase .hero{display:flex;flex-direction:column}
+  .showcase .hero .hero-text{order:1}
+  .showcase .hero .hero-art{order:2}
+}
+@media(max-width:900px){
+  .rail-right{display:contents}
+  #railAfrica{order:1}
+  .grid .well{order:2}
+  .rail-left{order:3}
+  #railWeather{order:4}
+  #railPicks{order:5}
+  #railBriefing{order:6}
+}
+#railAfricaList .latest-item{margin-bottom:12px}
+#railAfricaList .latest-item:last-child{margin-bottom:0}
+#railBriefingForm input[type="email"]{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line2);border-radius:4px;font:inherit;margin-bottom:10px;background:var(--card);color:var(--ink)}
+#railBriefingForm button[type="submit"]{width:100%;padding:11px 14px;border:0;border-radius:4px;background:var(--red);color:#fff;font-family:"Inter",sans-serif;font-weight:700;font-size:14px;cursor:pointer}
+.linklike{background:none;border:0;padding:0;font:inherit;color:var(--red);font-weight:700;text-decoration:underline;cursor:pointer}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#frontMain">Skip to content</a>
@@ -808,21 +831,22 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   </div>
   <div class="util-right">
     <button id="themeToggle" class="util-theme" type="button" aria-pressed="false" aria-label="Switch to dark mode">Dark</button>
-    <button id="navSubscribe" class="util-sub" type="button">Subscribe · $0.99/wk</button>
+    <button id="navSubscribe" class="util-sub" type="button">Support YEE Post</button>
   </div>
 </div></div>
 <div class="langbar" role="region" aria-label="Language / Langue">
   <div class="wrap">
     <span class="lang-label" id="langLabel">🌐 LANGUAGE — Read YEE Post in your language:</span>
+    <!-- Dec 6 redesign — French, Lingala and Swahili are pinned at the top of the list, right after English. -->
     <select id="langSelect" aria-label="Choose your language / Choisissez votre langue">
       <option value="en" selected>English</option>
       <option value="fr">Français — French</option>
+      <option value="ln">Lingala</option>
+      <option value="sw">Kiswahili — Swahili</option>
       <option value="de">Deutsch — German</option>
       <option value="it">Italiano — Italian</option>
       <option value="es">Español — Spanish</option>
       <option value="pt">Português — Portuguese</option>
-      <option value="ln">Lingala</option>
-      <option value="sw">Kiswahili — Swahili</option>
       <option value="ar">العربية — Arabic</option>
       <option value="zh-CN">中文 — Chinese</option>
       <option value="hi">हिन्दी — Hindi</option>
@@ -853,7 +877,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <header class="masthead">
   <h1><a id="mastheadHome" href="./" aria-label="YEE Post — back to the front page">YEE <span>POST</span></a></h1>
-  <div class="tag">Independent · National · Houston</div>
+  <div class="tag">Independent news from Houston</div>
 </header>
 
 
@@ -861,40 +885,38 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <button class="nav-menubtn" id="siteMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><span>Menu</span></button>
   <button class="menubtn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></button>
   <div class="navitem"><button class="active" data-filter="all">Front Page</button></div>
-  <div class="navitem has-drop" data-dropkey="politics"><button data-filter="politics">U.S. &amp; Politics</button><button class="caretbtn" type="button" data-drop="politics" aria-haspopup="true" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="business"><button data-filter="business">Business &amp; Economy</button><button class="caretbtn" type="button" data-drop="business" aria-haspopup="true" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button></div>
   <div class="navitem has-drop" data-dropkey="houston"><button data-filter="houston">Houston &amp; Texas</button><button class="caretbtn" type="button" data-drop="houston" aria-haspopup="true" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button></div>
+  <div class="navitem has-drop" data-dropkey="politics"><button data-filter="politics">U.S. Politics</button><button class="caretbtn" type="button" data-drop="politics" aria-haspopup="true" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button></div>
+  <div class="navitem"><button data-filter="africa">Africa &amp; Diaspora</button></div>
   <div class="navitem has-drop" data-dropkey="world"><button data-filter="world">World</button><button class="caretbtn" type="button" data-drop="world" aria-haspopup="true" aria-expanded="false" aria-label="Show World topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="sports"><button data-filter="sports">Sports</button><button class="caretbtn" type="button" data-drop="sports" aria-haspopup="true" aria-expanded="false" aria-label="Show Sports topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="tech"><button data-filter="tech">Technology &amp; Science</button><button class="caretbtn" type="button" data-drop="tech" aria-haspopup="true" aria-expanded="false" aria-label="Show Technology &amp; Science topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="culture"><button data-filter="culture">Culture &amp; Entertainment</button><button class="caretbtn" type="button" data-drop="culture" aria-haspopup="true" aria-expanded="false" aria-label="Show Culture &amp; Entertainment topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="stories"><button data-filter="stories">Stories</button><button class="caretbtn" type="button" data-drop="stories" aria-haspopup="true" aria-expanded="false" aria-label="Show Stories topics">▾</button></div>
-  <div class="navitem has-drop" data-dropkey="opinion"><button data-filter="opinion">Opinion</button><button class="caretbtn" type="button" data-drop="opinion" aria-haspopup="true" aria-expanded="false" aria-label="Show Opinion topics">▾</button></div>
+  <div class="navitem has-drop" data-dropkey="culture"><button data-filter="culture">Culture</button><button class="caretbtn" type="button" data-drop="culture" aria-haspopup="true" aria-expanded="false" aria-label="Show Culture &amp; Entertainment topics">▾</button></div>
 </div>
   <div class="mobile-menu" id="mobileMenu" hidden>
     <div class="m-searchbox"><input id="mobileSearchInput" type="search" placeholder="Search stories…" aria-label="Search stories" autocomplete="off" aria-expanded="false" aria-controls="mobileSearchResults"><div class="m-search-results" id="mobileSearchResults" role="listbox" aria-label="Search results" hidden></div></div>
     <div class="m-links">
       <button class="active" data-filter="all">Front Page</button>
-      <div class="m-item"><button data-filter="politics">U.S. &amp; Politics</button><button class="m-caret" type="button" data-mcaret="politics" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button><div class="m-topics" data-mtopics="politics" hidden><button type="button" data-mtopic="vance">White House</button><button type="button" data-mtopic="schumer">Congress</button><button type="button" data-mtopic="scotusar15">Courts</button><button type="button" data-mtopic="election2026">Elections</button></div></div>
+      <button type="button" data-filter="africa">Africa &amp; Diaspora</button>
       <div class="m-item"><button data-filter="business">Business &amp; Economy</button><button class="m-caret" type="button" data-mcaret="business" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button><div class="m-topics" data-mtopics="business" hidden><button type="button" data-mtopic="markets">Markets</button><button type="button" data-mtopic="jobsreport">Jobs</button><button type="button" data-mtopic="energy">Energy</button><button type="button" data-mtopic="huang">AI &amp; Chips</button></div></div>
+      <div class="m-item"><button data-filter="culture">Culture</button><button class="m-caret" type="button" data-mcaret="culture" aria-expanded="false" aria-label="Show Culture &amp; Entertainment topics">▾</button><div class="m-topics" data-mtopics="culture" hidden><button type="button" data-mtopic="spotify">Music</button><button type="button" data-mtopic="caine">Film</button><button type="button" data-mtopic="fally">Congo Music</button><button type="button" data-mtopic="rocktree">Holidays</button></div></div>
       <div class="m-item"><button data-filter="houston">Houston &amp; Texas</button><button class="m-caret" type="button" data-mcaret="houston" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button><div class="m-topics" data-mtopics="houston" hidden><button type="button" data-mtopic="weather">Weather</button><button type="button" data-mtopic="rodeo">Education</button><button type="button" data-mtopic="uber">Public Safety</button><button type="button" data-mtopic="anderson">Texans</button></div></div>
+      <div class="m-item"><button data-filter="politics">U.S. Politics</button><button class="m-caret" type="button" data-mcaret="politics" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button><div class="m-topics" data-mtopics="politics" hidden><button type="button" data-mtopic="vance">White House</button><button type="button" data-mtopic="schumer">Congress</button><button type="button" data-mtopic="scotusar15">Courts</button><button type="button" data-mtopic="election2026">Elections</button></div></div>
       <div class="m-item"><button data-filter="world">World</button><button class="m-caret" type="button" data-mcaret="world" aria-expanded="false" aria-label="Show World topics">▾</button><div class="m-topics" data-mtopics="world" hidden><button type="button" data-mtopic="uvira">Africa</button><button type="button" data-mtopic="estonia">Europe</button><button type="button" data-mtopic="hormuz2">Middle East</button><button type="button" data-mtopic="nepal">Asia</button></div></div>
+      <div class="m-item"><button data-filter="stories">Stories</button><button class="m-caret" type="button" data-mcaret="stories" aria-expanded="false" aria-label="Show Stories topics">▾</button><div class="m-topics" data-mtopics="stories" hidden><button type="button" data-mtopic="story1">Features</button><button type="button" data-mtopic="jb">Congo Music</button><button type="button" data-mtopic="boris">People</button><button type="button" data-mtopic="story2">Night Shift</button></div></div>
       <div class="m-item"><button data-filter="sports">Sports</button><button class="m-caret" type="button" data-mcaret="sports" aria-expanded="false" aria-label="Show Sports topics">▾</button><div class="m-topics" data-mtopics="sports" hidden><button type="button" data-mtopic="leopards">World Cup 2026</button><button type="button" data-mtopic="bakole">Boxing</button><button type="button" data-mtopic="luka">NBA</button><button type="button" data-mtopic="mlblockout">MLB</button><button type="button" data-mtopic="messi">Soccer</button></div></div>
       <div class="m-item"><button data-filter="tech">Technology &amp; Science</button><button class="m-caret" type="button" data-mcaret="tech" aria-expanded="false" aria-label="Show Technology &amp; Science topics">▾</button><div class="m-topics" data-mtopics="tech" hidden><button type="button" data-mtopic="anthropic">AI</button><button type="button" data-mtopic="nvidia">Chips</button><button type="button" data-mtopic="orbit">Space</button><button type="button" data-mtopic="siri">Siri &amp; Assistants</button></div></div>
-      <div class="m-item"><button data-filter="culture">Culture &amp; Entertainment</button><button class="m-caret" type="button" data-mcaret="culture" aria-expanded="false" aria-label="Show Culture &amp; Entertainment topics">▾</button><div class="m-topics" data-mtopics="culture" hidden><button type="button" data-mtopic="spotify">Music</button><button type="button" data-mtopic="caine">Film</button><button type="button" data-mtopic="fally">Congo Music</button><button type="button" data-mtopic="rocktree">Holidays</button></div></div>
-      <div class="m-item"><button data-filter="stories">Stories</button><button class="m-caret" type="button" data-mcaret="stories" aria-expanded="false" aria-label="Show Stories topics">▾</button><div class="m-topics" data-mtopics="stories" hidden><button type="button" data-mtopic="story1">Features</button><button type="button" data-mtopic="jb">Congo Music</button><button type="button" data-mtopic="boris">People</button><button type="button" data-mtopic="story2">Night Shift</button></div></div>
       <div class="m-item"><button data-filter="opinion">Opinion</button><button class="m-caret" type="button" data-mcaret="opinion" aria-expanded="false" aria-label="Show Opinion topics">▾</button><div class="m-topics" data-mtopics="opinion" hidden><button type="button" data-mtopic="op1">Editorial</button><button type="button" data-mtopic="op2">Commentary</button><button type="button" data-mtopic="op3">Houston Voice</button></div></div>
       <button type="button" data-filter-link="latest">Latest News</button>
       <button type="button" data-filter-link="breaking">Breaking News</button>
-      <button type="button" data-filter-link="africa">Africa &amp; International Affairs</button>
       <button type="button" data-filter-link="features">Features &amp; Human Stories</button>
+      <button type="button" data-filter-link="afterdark">Houston After Dark</button>
+      <button type="button" data-filter-link="congobriefing">Congo Briefing</button>
       <button type="button" data-filter-link="investigations">Investigations</button>
       <button type="button" data-filter-link="listen">Listen — Audio Articles</button>
       <button type="button" data-filter-link="podcast">Podcast</button>
       <button type="button" data-filter-link="gallery">Photo Gallery</button>
       <button type="button" data-filter-link="archive">Archive</button>
       <button type="button" data-filter-link="topics">Topics</button>
-      <button id="mobileSubscribe" style="color:var(--red)">Subscribe · $0.99/wk</button>
+      <button id="mobileSubscribe" style="color:var(--red)">Support YEE Post</button>
       <button data-page="subscribe">Subscription plans</button>
       <button data-page="about">About</button>
       <button data-page="newsroom">Our Newsroom</button>
@@ -919,21 +941,23 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <div class="sm-groups">
     <div class="sm-group"><h3>Sections</h3>
       <a href="#" data-filter-link="all">Front Page</a>
-      <a href="#" data-filter-link="politics">U.S. &amp; Politics</a>
+      <a href="#" data-filter-link="africa">Africa &amp; Diaspora</a>
       <a href="#" data-filter-link="business">Business &amp; Economy</a>
+      <a href="#" data-filter-link="culture">Culture &amp; Entertainment</a>
       <a href="#" data-filter-link="houston">Houston &amp; Texas</a>
+      <a href="#" data-filter-link="politics">U.S. &amp; Politics</a>
       <a href="#" data-filter-link="world">World</a>
+      <a href="#" data-filter-link="stories">Stories</a>
       <a href="#" data-filter-link="sports">Sports</a>
       <a href="#" data-filter-link="tech">Technology &amp; Science</a>
-      <a href="#" data-filter-link="culture">Culture &amp; Entertainment</a>
-      <a href="#" data-filter-link="stories">Stories</a>
       <a href="#" data-filter-link="opinion">Opinion</a>
     </div>
     <div class="sm-group"><h3>More from YEE Post</h3>
       <a href="#" data-filter-link="latest">Latest News</a>
       <a href="#" data-filter-link="breaking">Breaking News</a>
-      <a href="#" data-filter-link="africa">Africa &amp; International Affairs</a>
       <a href="#" data-filter-link="features">Features &amp; Human Stories</a>
+      <a href="#" data-filter-link="afterdark">Houston After Dark</a>
+      <a href="#" data-filter-link="congobriefing">Congo Briefing</a>
       <a href="#" data-filter-link="investigations">Investigations</a>
       <a href="#" data-filter-link="listen">Listen — Audio Articles</a>
       <a href="#" data-filter-link="podcast">Podcast</a>
@@ -948,7 +972,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button type="button" data-page="factcheck">Fact-Checking Policy</button>
       <button type="button" data-page="aitransparency">AI Transparency</button>
       <button type="button" data-page="ownership">Ownership &amp; Funding</button>
-      <button type="button" data-menu-action="subscribe">Subscribe · $0.99/wk</button>
+      <button type="button" data-menu-action="subscribe">Support YEE Post</button>
       <button type="button" data-page="subscribe">Subscription plans</button>
     </div>
     <div class="sm-group"><h3>Newsroom</h3>
@@ -1025,7 +1049,23 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     </div>
 
     <aside class="rail rail-right">
-      <div class="box">
+      <div class="box" id="railAfrica">
+        <div class="box-head"><span>Africa &amp; Diaspora</span></div>
+        <div id="railAfricaList"></div>
+        <p class="sans" style="font-size:13px;font-weight:700;margin:12px 0 0"><a href="#" data-filter-link="africa" style="color:var(--red)">See all Africa &amp; Diaspora &rarr;</a> <span style="color:var(--muted)">·</span> <a href="#" data-filter-link="congobriefing" style="color:var(--red)">Congo Briefing &rarr;</a></p>
+      </div>
+      <div class="box" id="railBriefing">
+        <div class="box-head"><span>The Morning Briefing</span></div>
+        <p style="font-size:14px;line-height:1.55;margin:0 0 12px">Houston, Washington and the world in one email — free. No card needed, ever.</p>
+        <form id="railBriefingForm">
+          <label class="flabel" for="railBriefingEmail">Email</label>
+          <input type="email" id="railBriefingEmail" required autocomplete="email" placeholder="you@example.com">
+          <button type="submit">Get the free briefing</button>
+          <p class="signup-msg" id="railBriefingMsg" aria-live="polite"></p>
+        </form>
+        <p class="sans" style="font-size:13px;margin:10px 0 0;text-align:center">Want to support independent journalism from Houston? <a href="#" data-filter-link="subscribe" style="color:var(--red);font-weight:700">Support YEE Post</a></p>
+      </div>
+      <div class="box" id="railWeather">
         <div class="box-head"><span>Houston Weather</span><span>SE Texas</span></div>
         <div class="box-body">
           <div class="wx">
@@ -1041,7 +1081,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
           <div class="wx-live" id="wxCityResult"></div>
         </div>
       </div>
-      <div class="box">
+      <div class="box" id="railPicks">
         <div class="box-head"><span>Editors' Picks</span></div>
         <div class="box-body">
           <ol class="most picks" id="editorsPicks"></ol>
@@ -1052,34 +1092,14 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     </aside>
   </div>
 
-  <!-- SECTIONS UNDERNEATH: POLITICS, LOCAL, WORLD — as requested -->
-  <div class="section-head" id="sec-politics"><h2>U.S. &amp; Politics — Trump &amp; The Election</h2><span class="sans" style="font-size:12px;color:var(--muted)">Midterm fallout · Congress · Courts · The White House</span></div>
-  <div class="cards" id="polCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="politics" style="color:var(--red)">See all U.S. &amp; Politics &rarr;</a></p>
-
-  <div class="section-head" id="sec-houston"><h2>Local — Houston &amp; Texas</h2><span class="sans" style="font-size:12px;color:var(--muted)">Local first</span></div>
-  <div class="cards" id="houCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="houston" style="color:var(--red)">See all Houston &amp; Texas &rarr;</a></p>
-
-  <div class="section-head" id="sec-world"><h2>World News</h2><span class="sans" style="font-size:12px;color:var(--muted)">What else matters today</span></div>
-  <div class="cards" id="worldCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="world" style="color:var(--red)">See all World News &rarr;</a></p>
-
-  <div class="section-head" id="sec-africa"><h2>Africa &amp; International Affairs</h2><span class="sans" style="font-size:12px;color:var(--muted)">DR Congo · The Great Lakes · The continent</span></div>
+  <!-- SECTIONS UNDERNEATH — Dec 6 focus order: Africa, Business, Culture, Houston, Politics, World, Stories, Sports, Tech -->
+  <div class="section-head" id="sec-africa"><h2>Africa &amp; Diaspora</h2><span class="sans" style="font-size:12px;color:var(--muted)">DR Congo · The Great Lakes · The continent</span></div>
   <div class="cards" id="africaCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="africa" style="color:var(--red)">See all Africa &amp; International Affairs &rarr;</a></p>
-
-  <div class="section-head" id="sec-sports"><h2>Sports — World Cup 2026</h2><span class="sans" style="font-size:12px;color:var(--muted)">The Leopards' road back</span></div>
-  <div class="cards" id="sportsCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="sports" style="color:var(--red)">See all Sports &rarr;</a></p>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="africa" style="color:var(--red)">See all Africa &amp; Diaspora &rarr;</a> <span style="color:var(--muted)">·</span> <a href="#" data-filter-link="congobriefing" style="color:var(--red)">Congo Briefing &rarr;</a></p>
 
   <div class="section-head" id="sec-business"><h2>Business &amp; Economy</h2><span class="sans" style="font-size:12px;color:var(--muted)">Markets · Jobs · Energy</span></div>
   <div class="cards" id="bizCards"></div>
   <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="business" style="color:var(--red)">See all Business &amp; Economy &rarr;</a></p>
-
-  <div class="section-head" id="sec-tech"><h2>Technology &amp; Science</h2><span class="sans" style="font-size:12px;color:var(--muted)">AI · Chips · The industry</span></div>
-  <div class="cards" id="techCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="tech" style="color:var(--red)">See all Technology &amp; Science &rarr;</a></p>
 
   <div class="section-head" id="sec-culture"><h2>Culture &amp; Entertainment</h2><span class="sans" style="font-size:12px;color:var(--muted)">Film · Music · The arts</span></div>
   <figure class="front-hero culture-hero" id="cultureHero" aria-label="Culture in pictures — a rotating gallery of the arts; tap a photograph to jump to the Culture section">
@@ -1096,13 +1116,6 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <div class="cards" id="cultureCards"></div>
   <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="culture" style="color:var(--red)">See all Culture &amp; Entertainment &rarr;</a></p>
 
-  <!-- STORIES — separate from the news sections -->
-  <div class="section-eyebrow">Featured Reporting</div>
-  <div class="section-head" id="sec-stories"><h2>Features &amp; Human Stories</h2><span class="sans" style="font-size:12px;color:var(--muted)">Long reads · Features</span></div>
-  <p style="color:var(--ink2);line-height:1.55;max-width:720px">Features &amp; Human Stories is YEE Post's home for longer reads about people, places, and culture — the human stories behind the headlines, explored in depth.</p>
-  <div class="cards" id="storyCards"></div>
-  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="features" style="color:var(--red)">See all Features &amp; Human Stories &rarr;</a></p>
-
   <!-- CONGO CULTURE -->
   <div class="section-head" id="sec-congo"><h2>YEE Post — Congo Culture</h2><span class="sans" style="font-size:12px;color:var(--muted)">Kinshasa to Paris</span></div>
   <article class="excl" tabindex="0" data-open="fally" data-cat="culture" data-title="two nights, one king: how fally ipupa conquered the stade de france">
@@ -1115,6 +1128,33 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <p class="sans" style="font-size:13px;font-weight:700;color:var(--red)">Read the story →</p>
     </div>
   </article>
+
+  <div class="section-head" id="sec-houston"><h2>Local — Houston &amp; Texas</h2><span class="sans" style="font-size:12px;color:var(--muted)">Local first</span></div>
+  <div class="cards" id="houCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="houston" style="color:var(--red)">See all Houston &amp; Texas &rarr;</a> <span style="color:var(--muted)">·</span> <a href="#" data-filter-link="afterdark" style="color:var(--red)">Houston After Dark &rarr;</a></p>
+
+  <div class="section-head" id="sec-politics"><h2>U.S. &amp; Politics — Trump &amp; The Election</h2><span class="sans" style="font-size:12px;color:var(--muted)">Midterm fallout · Congress · Courts · The White House</span></div>
+  <div class="cards" id="polCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="politics" style="color:var(--red)">See all U.S. &amp; Politics &rarr;</a></p>
+
+  <div class="section-head" id="sec-world"><h2>World News</h2><span class="sans" style="font-size:12px;color:var(--muted)">What else matters today</span></div>
+  <div class="cards" id="worldCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="world" style="color:var(--red)">See all World News &rarr;</a></p>
+
+  <!-- STORIES — separate from the news sections -->
+  <div class="section-eyebrow">Featured Reporting</div>
+  <div class="section-head" id="sec-stories"><h2>Features &amp; Human Stories</h2><span class="sans" style="font-size:12px;color:var(--muted)">Long reads · Features</span></div>
+  <p style="color:var(--ink2);line-height:1.55;max-width:720px">Features &amp; Human Stories is YEE Post's home for longer reads about people, places, and culture — the human stories behind the headlines, explored in depth.</p>
+  <div class="cards" id="storyCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="features" style="color:var(--red)">See all Features &amp; Human Stories &rarr;</a></p>
+
+  <div class="section-head" id="sec-sports"><h2>Sports — World Cup 2026</h2><span class="sans" style="font-size:12px;color:var(--muted)">The Leopards' road back</span></div>
+  <div class="cards" id="sportsCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="sports" style="color:var(--red)">See all Sports &rarr;</a></p>
+
+  <div class="section-head" id="sec-tech"><h2>Technology &amp; Science</h2><span class="sans" style="font-size:12px;color:var(--muted)">AI · Chips · The industry</span></div>
+  <div class="cards" id="techCards"></div>
+  <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="tech" style="color:var(--red)">See all Technology &amp; Science &rarr;</a></p>
 
   <!-- SUBSCRIPTION -->
   <div class="subband" id="subscribe">
@@ -1179,7 +1219,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 <footer><div class="wrap">
   <div class="foot-mark">YEE POST</div>
   <div class="cols">
-    <div><b>News</b><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="africa">Africa &amp; International Affairs</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="investigations">Investigations</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a><a href="#" data-filter-link="listen">Listen — Audio Articles</a><a href="#" data-filter-link="podcast">Podcast</a><a href="#" data-filter-link="gallery">Photo Gallery</a></div>
+    <div><b>News</b><a href="#" data-filter-link="africa">Africa &amp; Diaspora</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="afterdark">Houston After Dark</a><a href="#" data-filter-link="congobriefing">Congo Briefing</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="investigations">Investigations</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a><a href="#" data-filter-link="listen">Listen — Audio Articles</a><a href="#" data-filter-link="podcast">Podcast</a><a href="#" data-filter-link="gallery">Photo Gallery</a></div>
     <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="stories">Stories</a></div>
     <div><b>Lifestyle</b><a href="#" data-filter-link="houston">Houston Life</a><a href="#" data-open="weather">Houston Weather</a></div>
     <div><b>Opinion</b><a href="#" data-page="opinion">Opinion</a><a href="#" data-page="editorials">Editorials</a><a href="#" data-page="commentary">Commentary</a><a href="#" data-page="houstonvoice">Houston Voice</a></div>
@@ -1617,6 +1657,47 @@ function ypAfricaIds(){
   });
   return ids;
 }
+// Dec 6 redesign — Houston After Dark: the night-shift series. Real
+// Houston/Stories-desk stories whose title or dek is about the night
+// shift (or overnight work with a crew/ride/shift) — currently story2,
+// "Night Shift on the Ship Channel". New night-shift stories flow in
+// automatically; nothing here is invented.
+function ypAfterDarkIds(){
+  var ids = [];
+  Object.keys(ARTICLES).forEach(function(id){
+    var a = ARTICLES[id];
+    if(!a) return;
+    if(a.cat !== 'houston' && a.cat !== 'stories') return;
+    var t = ((a.title || '') + ' ' + (a.dek || '')).toLowerCase();
+    if(/night shift|after dark|night-shift/.test(t)) ids.push(id);
+    else if(/overnight/.test(t) && /shift|crew|ride|work/.test(t)) ids.push(id);
+  });
+  var pos = {};
+  if(typeof LIST_ORDER !== 'undefined') LIST_ORDER.forEach(function(id, i){ pos[id] = i; });
+  ids.sort(function(a, b){
+    var ta = ypStampMs(stampFor(a)), tb = ypStampMs(stampFor(b));
+    if(tb !== ta) return tb - ta;
+    return (pos[a] === undefined ? 10000 : pos[a]) - (pos[b] === undefined ? 10000 : pos[b]);
+  });
+  return ids;
+}
+// Dec 6 redesign — Congo Briefing: the Congo peace process, followed
+// over time. Africa stories (world/politics) about the Congo context
+// AND the peace process — the Washington Accords, ceasefire, fighting,
+// mediation. Health, referendum and culture/sports stories are excluded
+// (ebola, drc, fally, leopards). New matching stories flow in automatically.
+function ypCongoBriefingIds(){
+  var ids = (typeof ypAfricaIds === 'function') ? ypAfricaIds() : [];
+  var congo = /Congo|Kinshasa|Uvira|Goma|Minembwe|Ruzizi|Beni|Kivu|Great Lakes/i; // case-insensitive: headlines capitalize these words
+  var peace = /Washington Accords|peace|ceasefire|rebel|fighting|truce|corridor|refugee|killings|Rwanda|Uganda|M23|FRN|mediation/i;
+  return ids.filter(function(id){
+    var a = ARTICLES[id];
+    if(!a) return false;
+    if(a.cat !== 'world' && a.cat !== 'politics') return false;
+    var t = (a.title || '') + ' ' + (a.dek || '');
+    return congo.test(t) && peace.test(t);
+  });
+}
 // Features view: the Stories-desk long-form pieces (STORIES) plus the
 // kind='original' human stories that live in other sections (Stoch Bakala).
 function ypFeatureIds(){
@@ -1725,6 +1806,56 @@ function storyCardHTML(id){
 // front-page Top Headlines order, and it still comes from the data.
 // Rebuilt at startup (before the first renderStoryLists) and again
 // whenever fresh story data lands.
+/* Dec 6 editorial focus (owner, Dec 6, 2026 ~10:36 AM CST): African and
+   diaspora news on all subjects; business, economy and culture — heavy
+   focus, especially music — in Houston, the USA and around the world;
+   breaking news and stories; US breaking news that also impacts the
+   diaspora; national US news; world news; Houston news and stories.
+   ypFocusScore ranks a story by that focus (Africa 4, breaking 3,
+   business/culture/Houston/stories 2, music +1 on culture, US politics
+   and world 1). ypFocusIds takes the `pool` newest stories by stamp,
+   orders them by score then stamp, and returns the first `n` — so the
+   Latest feed stays recent AND weighted. The ticker (renderTicker) keeps
+   pure newest-first: it is a chronology strip, not the Latest feed. */
+var YP_MUSIC_RE = /\b(music|song|album|concert|rumba|singer|rapper|band|tour|arena|festival|playlist|gospel|afrobeats|makossa|soukous|ndombolo|hip-hop|jazz|orchestra|choir|artist|mc|saxophon|guitarist|pianist|vocalist|dj|drummer)\b/i;
+function ypIsMusic(a){
+  if(!a) return false;
+  if(/music/i.test(a.kicker || '')) return true;
+  return YP_MUSIC_RE.test((a.title || '') + ' ' + (a.dek || ''));
+}
+function ypFocusIds(n, pool){
+  var af = {};
+  if(typeof ypAfricaIds === 'function') ypAfricaIds().forEach(function(id){ af[id] = true; });
+  function score(a, id){
+    var s = 0;
+    if(a.breaking) s += 3;
+    if(af[id]) s += 4;
+    var c = a.cat;
+    if(c === 'business' || c === 'culture' || c === 'houston' || c === 'stories') s += 2;
+    else if(c === 'politics' || c === 'world') s += 1;
+    if(c === 'culture' && ypIsMusic(a)) s += 1;
+    return s;
+  }
+  var ids = Object.keys(ARTICLES).filter(function(id){ return ARTICLES[id] && ARTICLES[id].stamp; });
+  ids.sort(function(x, y){ return ypStampMs(stampFor(y)) - ypStampMs(stampFor(x)); });
+  if(pool && pool > 0) ids = ids.slice(0, pool);
+  ids.sort(function(x, y){
+    var sx = score(ARTICLES[x], x), sy = score(ARTICLES[y], y);
+    if(sy !== sx) return sy - sx;
+    return ypStampMs(stampFor(y)) - ypStampMs(stampFor(x));
+  });
+  return ids.slice(0, n);
+}
+/* Culture, music first: the music stories (ypIsMusic) newest first, then
+   the rest newest first. Used for the front-page Culture block and the
+   Culture section view's featured story — ypSectionIds('culture') stays
+   newest-first (RF3/RF5 pin it). */
+function ypCultureIds(){
+  var ids = (typeof ypCatIds === 'function') ? ypCatIds('culture') : [];
+  var mus = ids.filter(function(id){ return ypIsMusic(ARTICLES[id]); });
+  var rest = ids.filter(function(id){ return !ypIsMusic(ARTICLES[id]); });
+  return mus.concat(rest);
+}
 function ypCatIds(cat){
   var ids = [];
   Object.keys(ARTICLES).forEach(function(id){ if(ARTICLES[id].cat === cat) ids.push(id); });
@@ -1750,7 +1881,9 @@ function ypRebuildFrontLists(){
   STORIES = ypCatIds('stories'); /* ypSectionIds('stories') returns the STORIES var itself, so the plain cat-filter is used here */
 }
 function renderStoryLists(){
-  document.getElementById('storyList').innerHTML = LIST_ORDER.map(storyHTML).join('');
+  /* Dec 6 redesign — the lead appears once: the story list skips the lead
+     story (LIST_ORDER[0]); it already has the hero slot. */
+  document.getElementById('storyList').innerHTML = LIST_ORDER.filter(function(id){ return id !== LIST_ORDER[0]; }).map(storyHTML).join('');
   document.getElementById('polCards').innerHTML = POL.map(cardHTML).join('');
   document.getElementById('bizCards').innerHTML = BIZ.map(cardHTML).join('');
   document.getElementById('houCards').innerHTML = HOU.map(cardHTML).join('');
@@ -1758,7 +1891,7 @@ function renderStoryLists(){
   document.getElementById('africaCards').innerHTML = ypAfricaIds().map(cardHTML).join('');
   document.getElementById('sportsCards').innerHTML = SPORTS.map(cardHTML).join('');
   document.getElementById('techCards').innerHTML = TECH.map(cardHTML).join('');
-  document.getElementById('cultureCards').innerHTML = CULTURE.map(cardHTML).join('');
+  document.getElementById('cultureCards').innerHTML = ((typeof ypCultureIds === 'function') ? ypCultureIds() : CULTURE).map(cardHTML).join('');
   document.getElementById('storyCards').innerHTML = STORIES.map(storyCardHTML).join('');
 }
 ypRebuildFrontLists();
@@ -1800,6 +1933,7 @@ renderStoryLists();
       if(window.renderSecondary) window.renderSecondary();
       if(window.renderEditorsPicks) window.renderEditorsPicks();
       if(window.renderFrontGallery) window.renderFrontGallery();
+      if(window.renderRailAfrica) window.renderRailAfrica();
       if(typeof ypApplyBreaking === 'function') ypApplyBreaking();
     })
     .catch(function(){ /* embedded fallback already rendered */ });
@@ -2689,9 +2823,11 @@ var YP_SECTION_META = {
   culture:{title:'Culture & Entertainment', dek:'Music, film and the arts — Kinshasa to Paris, and everywhere in between.'},
   stories:{title:'Stories', dek:'Long reads about people, places and culture — the human stories behind the headlines, explored in depth.'},
   opinion:{title:'Opinion', dek:'Editorials, commentary and Houston voices.'},
-  latest:{title:'Latest News', dek:'Every story, newest first — the full chronological feed.'},
+  latest:{title:'Latest News', dek:'Every story — focus first, then newest.'},
   breaking:{title:'Breaking News', dek:'The stories we are following right now. A story is designated breaking only when a major story is developing.'},
-  africa:{title:'Africa & International Affairs', dek:'DR Congo, the Great Lakes and the wider continent — Africa, reported in depth.'},
+  africa:{title:'Africa & Diaspora', dek:'DR Congo, the Great Lakes and the wider continent — Africa and the diaspora, reported in depth.'},
+  afterdark:{title:'Houston After Dark', dek:'The night shift on the Ship Channel and the overnight work that keeps Houston moving.'},
+  congobriefing:{title:'Congo Briefing', dek:'The Congo peace process, followed over time — the Washington Accords, the fighting in the east, and the diplomacy around them.'},
   features:{title:'Features & Human Stories', dek:'Long reads and human stories — the people behind the headlines, explored in depth.'},
   investigations:{title:'Investigations', dek:'YEE Post investigations — original reporting that digs deeper, labelled Special Report. Published only when the reporting is ready.'},
   archive:{title:'Archive', dek:'Every YEE Post story, organized by date and then by section — the full record, newest first.'},
@@ -2724,8 +2860,10 @@ function ypStampTime(id){
 function ypSectionIds(cat){
   var ids = [];
   if(cat === 'africa' && typeof ypAfricaIds === 'function'){ return ypAfricaIds(); }
+  if(cat === 'afterdark' && typeof ypAfterDarkIds === 'function'){ return ypAfterDarkIds(); }
+  if(cat === 'congobriefing' && typeof ypCongoBriefingIds === 'function'){ return ypCongoBriefingIds(); }
   if(cat === 'features' && typeof ypFeatureIds === 'function'){ return ypFeatureIds(); }
-  if(cat === 'latest' && typeof ypNewestIds === 'function'){ return ypNewestIds(Object.keys(ARTICLES).length); }
+  if(cat === 'latest' && typeof ypFocusIds === 'function'){ return ypFocusIds(Object.keys(ARTICLES).length, 0); }
   if(cat === 'breaking'){
     var b = Object.keys(ARTICLES).filter(function(id){ return ARTICLES[id] && ARTICLES[id].breaking; });
     b.sort(function(x,y){ return ypStampMs(stampFor(y)) - ypStampMs(stampFor(x)); });
@@ -2795,7 +2933,10 @@ function ypGroupFor(cat, a){
     return 'More in Tech';
   }
   if(cat === 'culture'){
-    if(/Music/.test(k)) return 'Music';
+    /* Dec 6 focus — music is the kicker OR the story itself (a music
+       story whose kicker does not say so, e.g. the Fally concert piece
+       or the Gabonese MC, still belongs in Music). */
+    if(/Music/.test(k) || (typeof ypIsMusic === 'function' && ypIsMusic(a))) return 'Music';
     if(/Film|Television/.test(k)) return 'Film & TV';
     return 'Arts & More';
   }
@@ -2944,11 +3085,17 @@ function renderSectionView(cat){
       return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ypTimeSep(id) + '</div></article>';
     }).join('') + '</div>';
   } else if(cat === 'culture' || cat === 'houston'){
-    body += ypSvFeatureHTML(cat, ids[0]);
-    if(cat === 'culture'){ body += ypSvGroupsHTML(cat, ids.slice(1)); }
+    /* Dec 6 focus — Culture leads with music: the featured story is the
+       newest music story (ypCultureIds()[0]); the groups list the rest,
+       so the feature never repeats below. Houston keeps its newest. */
+    var featId = (cat === 'culture' && typeof ypCultureIds === 'function') ? ypCultureIds()[0] : ids[0];
+    body += ypSvFeatureHTML(cat, featId);
+    if(cat === 'culture'){ body += ypSvGroupsHTML(cat, ids.filter(function(id){ return id !== featId; })); }
     else { body += '<div class="sv-group"><h3>Houston &amp; Texas <span>· all ' + ids.length + ' stories</span></h3>' + ids.slice(1).map(function(id){ return ypSvRow(cat, id, false); }).join('') + '</div>'; }
+    /* Dec 6 redesign — Houston After Dark lives here too: the night-shift series, from the front page and the Houston section. */
+    if(cat === 'houston'){ body += '<p class="sans" style="font-size:13px;font-weight:700;margin:18px 0 0"><a href="#" data-filter-link="afterdark" style="color:var(--red)">Houston After Dark — the night shift, after dark &rarr;</a></p>'; }
   } else if(cat === 'latest'){
-    body += '<div class="sv-group"><h3>Latest News <span>· all ' + ids.length + ' stories, newest first</span></h3>' + ids.map(function(id){ return ypSvRow(cat, id, true); }).join('') + '</div>';
+    body += '<div class="sv-group"><h3>Latest News <span>· all ' + ids.length + ' stories — focus first, then newest</span></h3>' + ids.map(function(id){ return ypSvRow(cat, id, true); }).join('') + '</div>';
     body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="archive" style="color:var(--red)">Browse the full archive, organized by date &rarr;</a></p>';
   } else if(cat === 'breaking'){
     if(!ids.length){
@@ -2979,7 +3126,7 @@ function renderSectionView(cat){
     var byDate = {};
     ids.forEach(function(id){ var d = ypStoryDate(id); (byDate[d] = byDate[d] || []).push(id); });
     var dates = Object.keys(byDate).sort(function(a, b){ return ypStampMs(b) - ypStampMs(a); });
-    var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+    var catOrder = ['business','culture','houston','politics','world','stories','sports','tech','opinion'];
     dates.forEach(function(d){
       var dayIds = byDate[d];
       var groups = {};
@@ -3064,6 +3211,30 @@ function renderSectionView(cat){
       }).join('') + '</div></div>';
     });
     body += '<p class="sans" style="font-size:13px;font-weight:700;margin:6px 0 0"><a href="#" data-filter-link="listen" style="color:var(--red)">Listen to every story &rarr;</a></p>';
+  } else if(cat === 'africa'){
+    /* Dec 6 redesign — Africa & Diaspora: the Africa section, renamed; the Congo Briefing link sits at the top. */
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:0 0 18px"><a href="#" data-filter-link="congobriefing" style="color:var(--red)">Congo Briefing — the peace process, followed over time &rarr;</a></p>';
+    body += ypSvFeatureHTML(cat, ids[0]);
+    body += ypSvGroupsHTML(cat, ids.slice(1));
+  } else if(cat === 'afterdark'){
+    /* Dec 6 redesign — Houston After Dark: the night-shift series, newest first. Real stories only; new night-shift stories join automatically. */
+    body += '<p class="sans" style="font-size:14px;line-height:1.6;color:var(--ink2);margin:0 0 18px">Houston After Dark follows the people who keep Houston moving at night — the night shift on the Ship Channel, the overnight crews, the work that happens while the city sleeps. New night-shift stories join the series as they are published.</p>';
+    body += '<div class="sv-group">' + ids.map(function(id){
+      var a = ARTICLES[id];
+      var mins = (typeof ypReadMins === 'function') ? ypReadMins(a) : '';
+      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + a.byline + ' · ' + mins + ' min read' + ypTimeSep(id) + '</div></article>';
+    }).join('') + '</div>';
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:18px 0 0"><a href="#" data-filter-link="houston" style="color:var(--red)">More from Houston &amp; Texas &rarr;</a></p>';
+  } else if(cat === 'congobriefing'){
+    /* Dec 6 redesign — Congo Briefing: the peace process as a timeline, oldest first. Every entry is a published YEE Post story with its real date and its real source links — never padded, never invented. */
+    body += '<p class="sans" style="font-size:14px;line-height:1.6;color:var(--ink2);margin:0 0 18px">The Congo Briefing follows the Congo peace process over time — the Washington Accords, the fighting in the east, and the diplomacy around them. Every entry is a published YEE Post story, in order, with its sources linked.</p>';
+    var tl = ids.slice().sort(function(x, y){ return ypStampMs(stampFor(x)) - ypStampMs(stampFor(y)); });
+    body += '<div class="sv-group"><h3>The timeline <span>· ' + tl.length + ' stories, oldest first</span></h3>' + tl.map(function(id){
+      var a = ARTICLES[id];
+      var src = '<div class="sv-row-s" style="font-family:Inter,sans-serif;font-size:13px;color:var(--muted);line-height:1.6;margin-top:6px"><b>Source:</b> ' + (a.src || '') + (a.url ? ' &nbsp;<a href="' + a.url + '" target="_blank" rel="noopener">Read the original at the source →</a>' : '') + (a.url2 ? ' &nbsp;<a href="' + a.url2 + '" target="_blank" rel="noopener">Also at ' + (a.url2label || 'the second source') + ' →</a>' : '') + (a.url3 ? ' &nbsp;<a href="' + a.url3 + '" target="_blank" rel="noopener">Also at ' + (a.url3label || 'the third source') + ' →</a>' : '') + '</div>';
+      return '<article class="sv-row" tabindex="0" data-open="' + id + '" data-cat="' + cat + '" data-title="' + a.title.toLowerCase() + '"><div class="sv-row-t">' + a.title + '</div><div class="sv-row-d">' + a.dek + '</div><div class="sv-row-m"><span class="k">' + (a.kicker || '') + '</span> · ' + stampFor(id) + '</div>' + src + '</article>';
+    }).join('') + '</div>';
+    body += '<p class="sans" style="font-size:13px;font-weight:700;margin:18px 0 0"><a href="#" data-filter-link="africa" style="color:var(--red)">See all Africa &amp; Diaspora &rarr;</a></p>';
   } else {
     body += ypSvFeatureHTML(cat, ids[0]);
     body += ypSvGroupsHTML(cat, ids.slice(1));
@@ -3111,7 +3282,7 @@ function applyFilter(targetId){
   var items = document.querySelectorAll('[data-cat]');
   var visible = 0;
   items.forEach(function(it){
-    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='features' || currentFilter==='investigations' || currentFilter==='archive' || currentFilter==='topics' || currentFilter==='listen' || currentFilter==='gallery' || currentFilter==='podcast' || currentFilter.indexOf('topic-')===0);
+    var virtualView = (currentFilter==='latest' || currentFilter==='breaking' || currentFilter==='africa' || currentFilter==='afterdark' || currentFilter==='congobriefing' || currentFilter==='features' || currentFilter==='investigations' || currentFilter==='archive' || currentFilter==='topics' || currentFilter==='listen' || currentFilter==='gallery' || currentFilter==='podcast' || currentFilter.indexOf('topic-')===0);
     var catOk = (currentFilter==='all' || virtualView || it.getAttribute('data-cat')===currentFilter);
     var qOk = (!q || (it.getAttribute('data-title')||'').indexOf(q)>-1 || it.textContent.toLowerCase().indexOf(q)>-1);
     var show = catOk && qOk;
@@ -3210,7 +3381,7 @@ document.getElementById('searchInput').addEventListener('input', applyFilter);
         return '<button type="button" class="sr-topic" data-topic-go="topic-' + name + '"><b>' + t.title + '</b><span>Topic · ' + n + ' stories &rarr;</span></button>';
       }).join('');
     }
-    var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+    var catOrder = ['business','culture','houston','politics','world','stories','sports','tech','opinion'];
     var catChips = catOrder.filter(function(c){ return cats[c]; });
     var dateChips = Object.keys(dates).sort(function(a,b){ return ypStampMs(b) - ypStampMs(a); });
     if(catChips.length > 1 || dateChips.length > 1){
@@ -3334,24 +3505,44 @@ document.getElementById('newsForm').addEventListener('submit', function(e){
     if (ok) { form.reset(); if (window.ypSuppressPopups) window.ypSuppressPopups(); }
   });
 });
+// Dec 6 redesign — the Morning Briefing box in the front-page right rail:
+// same endpoint, same path as the briefing form below the fold.
+var railForm = document.getElementById('railBriefingForm');
+if (railForm) railForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  var form = this;
+  var em = form.querySelector('input[type="email"]');
+  var email = em ? em.value.trim() : "";
+  var msgEl = document.getElementById('railBriefingMsg');
+  if (!YP_NEWSLETTER_ENDPOINT) {
+    if (msgEl) msgEl.textContent = 'Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.';
+    form.reset();
+    return;
+  }
+  if (!email) return;
+  ypSaveSignup("", email, "Newsletter", "Right rail").then(function (ok) {
+    if (msgEl) msgEl.textContent = ok ? 'You’re on the list — welcome to YEE Post. The Morning Briefing arrives every morning.' : 'We couldn’t save your email just now — please try again.';
+    if (ok) { form.reset(); if (window.ypSuppressPopups) window.ypSuppressPopups(); }
+  });
+});
 
 // ---- Language switcher: interface + headlines (built-in) & full articles (Google Translate) ----
 var YP_LANG = 'en';
 var UI_I18N = {
- en:{label:"🌐 LANGUAGE — Read YEE Post in your language:",front:"Front Page",politics:"U.S. & Politics",business:"Business & Economy",houston:"Houston & Texas",world:"World",sports:"Sports",tech:"Technology & Science",culture:"Culture & Entertainment",stories:"Stories",opinion:"Opinion",subscribe:"Subscribe · $0.99/wk",search:"Search headlines…",latest:"LATEST",tag:"Independent · National · Houston",top:"Top Headlines — America: Trump & The Election",markets:"Markets",weather:"Houston Weather",status:"English selected. Pick a language and the headlines, menus and articles translate."},
- fr:{label:"🌐 LANGUE — Lisez YEE Post dans votre langue :",front:"Une",politics:"États-Unis & Politique",business:"Affaires & Économie",houston:"Houston & Texas",world:"Monde",sports:"Sports",tech:"Technologie & Science",culture:"Culture & Divertissement",stories:"Récits",opinion:"Opinion",subscribe:"S'abonner · 0,99 $/sem.",search:"Rechercher des titres…",latest:"DERNIÈRES",tag:"Indépendant · National · Houston",top:"Grands titres — Amérique : Trump et l'élection",markets:"Marchés",weather:"Météo de Houston",status:"Français sélectionné — menus, titres et articles sont traduits."},
- de:{label:"🌐 SPRACHE — Lesen Sie YEE Post in Ihrer Sprache:",front:"Startseite",politics:"USA & Politik",business:"Wirtschaft & Finanzen",houston:"Houston & Texas",world:"Welt",sports:"Sport",tech:"Technik & Wissenschaft",culture:"Kultur & Unterhaltung",stories:"Geschichten",opinion:"Meinung",subscribe:"Abonnieren · 0,99 $/Woche",search:"Schlagzeilen suchen…",latest:"AKTUELL",tag:"Unabhängig · National · Houston",top:"Top-Schlagzeilen — Amerika: Trump & die Wahl",markets:"Märkte",weather:"Wetter in Houston",status:"Deutsch ausgewählt — Menüs, Schlagzeilen und Artikel werden übersetzt."},
- it:{label:"🌐 LINGUA — Leggi YEE Post nella tua lingua:",front:"Prima pagina",politics:"USA e Politica",business:"Affari & Economia",houston:"Houston & Texas",world:"Mondo",sports:"Sport",tech:"Tecnologia & Scienza",culture:"Cultura & Spettacolo",stories:"Storie",opinion:"Opinione",subscribe:"Abbonati · 0,99 $/sett.",search:"Cerca titoli…",latest:"ULTIME",tag:"Indipendente · Nazionale · Houston",top:"Titoli principali — America: Trump e le elezioni",markets:"Mercati",weather:"Meteo di Houston",status:"Italiano selezionato — menu, titoli e articoli sono tradotti."},
- es:{label:"🌐 IDIOMA — Lee YEE Post en tu idioma:",front:"Portada",politics:"EE. UU. y Política",business:"Negocios & Economía",houston:"Houston & Texas",world:"Mundo",sports:"Deportes",tech:"Tecnología & Ciencia",culture:"Cultura & Entretenimiento",stories:"Historias",opinion:"Opinión",subscribe:"Suscribirse · 0,99 $/sem.",search:"Buscar titulares…",latest:"ÚLTIMO",tag:"Independiente · Nacional · Houston",top:"Titulares — América: Trump y las elecciones",markets:"Mercados",weather:"Clima de Houston",status:"Español seleccionado — menús, titulares y artículos traducidos."},
- pt:{label:"🌐 IDIOMA — Leia o YEE Post no seu idioma:",front:"Capa",politics:"EUA e Política",business:"Negócios & Economia",houston:"Houston & Texas",world:"Mundo",sports:"Esportes",tech:"Tecnologia & Ciência",culture:"Cultura & Entretenimento",stories:"Histórias",opinion:"Opinião",subscribe:"Assinar · US$ 0,99/sem.",search:"Buscar manchetes…",latest:"ÚLTIMAS",tag:"Independente · Nacional · Houston",top:"Manchetes — América: Trump e a eleição",markets:"Mercados",weather:"Clima de Houston",status:"Português selecionado — menus, manchetes e artigos traduzidos."},
- ln:{label:"🌐 LOKÓTÁ — Tángá YEE Post na lokótá na yo:",front:"Libosó",politics:"Amerika & Politiki",business:"Mombongo & Économie",houston:"Houston & Texas",world:"Mokili",sports:"Masano",tech:"Tekinoloji & Sayansi",culture:"Kultura & Lisano",stories:"Lisolo",opinion:"Makanisi",subscribe:"Kozwa · $0,99/pɔ́sɔ",search:"Koluka ba sango…",latest:"YA SIKA",tag:"Ya lipanda · Ya ekólo · Houston",top:"Ba sango ya libosó — Amerika: Trump mpe maponami",markets:"Bazando",weather:"Mpo na Houston",status:"Lingala eponami — ba menu, ba titre mpe ba lisolo ebalolami."},
- sw:{label:"🌐 LUGHA — Soma YEE Post kwa lugha yako:",front:"Ukurasa wa Mbele",politics:"Marekani na Siasa",business:"Biashara & Uchumi",houston:"Houston & Texas",world:"Dunia",sports:"Michezo",tech:"Teknolojia & Sayansi",culture:"Utamaduni & Burudani",stories:"Hadithi",opinion:"Maoni",subscribe:"Jisajili · $0.99/wiki",search:"Tafuta vichwa vya habari…",latest:"MPYA",tag:"Huru · Kitaifa · Houston",top:"Vichwa Vikuu — Marekani: Trump na Uchaguzi",markets:"Masoko",weather:"Hali ya Hewa ya Houston",status:"Kiswahili kimechaguliwa — menyu, vichwa na makala yametafsiriwa."},
- ar:{label:"🌐 اللغة — اقرأ YEE Post بلغتك:",front:"الصفحة الرئيسية",politics:"أمريكا والسياسة",business:"الأعمال والاقتصاد",houston:"هيوستن وتكساس",world:"العالم",sports:"الرياضة",tech:"التكنولوجيا والعلوم",culture:"الثقافة والترفيه",stories:"القصص",opinion:"الرأي",subscribe:"اشترك · 0.99$/أسبوع",search:"ابحث في العناوين…",latest:"الأحدث",tag:"مستقل · وطني · هيوستن",top:"أهم العناوين — أمريكا: ترامب والانتخابات",markets:"الأسواق",weather:"طقس هيوستن",status:"تم اختيار العربية — القوائم والعناوين والمقالات مترجمة."},
- "zh-CN":{label:"🌐 语言 — 用您的语言阅读 YEE Post：",front:"首页",politics:"美国与政治",business:"商业与经济",houston:"休斯顿与德州",world:"世界",sports:"体育",tech:"科技与科学",culture:"文化与娱乐",stories:"故事",opinion:"观点",subscribe:"订阅 · $0.99/周",search:"搜索标题…",latest:"最新",tag:"独立 · 全国 · 休斯顿",top:"头条 — 美国：特朗普与选举",markets:"市场",weather:"休斯顿天气",status:"已选择中文 — 菜单、标题和文章已翻译。"},
- hi:{label:"🌐 भाषा — YEE Post अपनी भाषा में पढ़ें:",front:"मुखपृष्ठ",politics:"अमेरिका और राजनीति",business:"व्यापार और अर्थव्यवस्था",houston:"ह्यूस्टन और टेक्सास",world:"विश्व",sports:"खेल",tech:"प्रौद्योगिकी और विज्ञान",culture:"संस्कृति और मनोरंजन",stories:"कहानियाँ",opinion:"राय",subscribe:"सदस्यता · $0.99/सप्ताह",search:"शीर्षक खोजें…",latest:"ताज़ा",tag:"स्वतंत्र · राष्ट्रीय · ह्यूस्टन",top:"मुख्य शीर्षक — अमेरिका: ट्रम्प और चुनाव",markets:"बाज़ार",weather:"ह्यूस्टन मौसम",status:"हिन्दी चुनी गई — मेनू, शीर्षक और लेख अनुवादित हैं।"},
- ru:{label:"🌐 ЯЗЫК — Читайте YEE Post на вашем языке:",front:"Главная",politics:"США и политика",business:"Бизнес и экономика",houston:"Хьюстон и Техас",world:"Мир",sports:"Спорт",tech:"Технологии и наука",culture:"Культура и развлечения",stories:"Истории",opinion:"Мнение",subscribe:"Подписаться · $0.99/нед.",search:"Поиск заголовков…",latest:"ПОСЛЕДНИЕ",tag:"Независимый · Национальный · Хьюстон",top:"Главные заголовки — Америка: Трамп и выборы",markets:"Рынки",weather:"Погода в Хьюстоне",status:"Выбран русский — меню, заголовки и статьи переведены."},
- ja:{label:"🌐 言語 — あなたの言語で YEE Post を読む:",front:"トップ",politics:"米国と政治",business:"ビジネスと経済",houston:"ヒューストンとテキサス",world:"世界",sports:"スポーツ",tech:"テクノロジーと科学",culture:"文化とエンターテインメント",stories:"ストーリー",opinion:"意見",subscribe:"購読 · $0.99/週",search:"見出しを検索…",latest:"最新",tag:"独立 · 全国 · ヒューストン",top:"トップニュース — アメリカ：トランプと選挙",markets:"市場",weather:"ヒューストンの天気",status:"日本語が選択されました — メニュー、見出し、記事が翻訳されます。"},
- ko:{label:"🌐 언어 — 당신의 언어로 YEE Post 읽기:",front:"프론트 페이지",politics:"미국 및 정치",business:"비즈니스 및 경제",houston:"휴스턴과 텍사스",world:"세계",sports:"스포츠",tech:"기술과 과학",culture:"문화와 엔터테인먼트",stories:"스토리",opinion:"오피니언",subscribe:"구독 · $0.99/주",search:"헤드라인 검색…",latest:"최신",tag:"독립 · 전국 · 휴스턴",top:"주요 헤드라인 — 미국: 트럼프와 선거",markets:"시장",weather:"휴스턴 날씨",status:"한국어가 선택되었습니다 — 메뉴, 헤드라인, 기사가 번역됩니다."}
+ en:{label:"🌐 LANGUAGE — Read YEE Post in your language:",front:"Front Page",politics:"U.S. Politics",business:"Business & Economy",houston:"Houston & Texas",world:"World",sports:"Sports",tech:"Technology & Science",culture:"Culture",stories:"Stories",opinion:"Opinion",subscribe:"Subscribe · $0.99/wk",search:"Search headlines…",latest:"LATEST",tag:"Independent · National · Houston",top:"Top Headlines — America: Trump & The Election",markets:"Markets",weather:"Houston Weather",status:"English selected. Pick a language and the headlines, menus and articles translate."},
+ fr:{label:"🌐 LANGUE — Lisez YEE Post dans votre langue :",front:"Une",politics:"États-Unis Politique",business:"Affaires & Économie",houston:"Houston & Texas",world:"Monde",sports:"Sports",tech:"Technologie & Science",culture:"Culture",stories:"Récits",opinion:"Opinion",subscribe:"S'abonner · 0,99 $/sem.",search:"Rechercher des titres…",latest:"DERNIÈRES",tag:"Indépendant · National · Houston",top:"Grands titres — Amérique : Trump et l'élection",markets:"Marchés",weather:"Météo de Houston",status:"Français sélectionné — menus, titres et articles sont traduits."},
+ de:{label:"🌐 SPRACHE — Lesen Sie YEE Post in Ihrer Sprache:",front:"Startseite",politics:"USA Politik",business:"Wirtschaft & Finanzen",houston:"Houston & Texas",world:"Welt",sports:"Sport",tech:"Technik & Wissenschaft",culture:"Kultur",stories:"Geschichten",opinion:"Meinung",subscribe:"Abonnieren · 0,99 $/Woche",search:"Schlagzeilen suchen…",latest:"AKTUELL",tag:"Unabhängig · National · Houston",top:"Top-Schlagzeilen — Amerika: Trump & die Wahl",markets:"Märkte",weather:"Wetter in Houston",status:"Deutsch ausgewählt — Menüs, Schlagzeilen und Artikel werden übersetzt."},
+ it:{label:"🌐 LINGUA — Leggi YEE Post nella tua lingua:",front:"Prima pagina",politics:"USA Politica",business:"Affari & Economia",houston:"Houston & Texas",world:"Mondo",sports:"Sport",tech:"Tecnologia & Scienza",culture:"Cultura",stories:"Storie",opinion:"Opinione",subscribe:"Abbonati · 0,99 $/sett.",search:"Cerca titoli…",latest:"ULTIME",tag:"Indipendente · Nazionale · Houston",top:"Titoli principali — America: Trump e le elezioni",markets:"Mercati",weather:"Meteo di Houston",status:"Italiano selezionato — menu, titoli e articoli sono tradotti."},
+ es:{label:"🌐 IDIOMA — Lee YEE Post en tu idioma:",front:"Portada",politics:"EE. UU. Política",business:"Negocios & Economía",houston:"Houston & Texas",world:"Mundo",sports:"Deportes",tech:"Tecnología & Ciencia",culture:"Cultura",stories:"Historias",opinion:"Opinión",subscribe:"Suscribirse · 0,99 $/sem.",search:"Buscar titulares…",latest:"ÚLTIMO",tag:"Independiente · Nacional · Houston",top:"Titulares — América: Trump y las elecciones",markets:"Mercados",weather:"Clima de Houston",status:"Español seleccionado — menús, titulares y artículos traducidos."},
+ pt:{label:"🌐 IDIOMA — Leia o YEE Post no seu idioma:",front:"Capa",politics:"EUA Política",business:"Negócios & Economia",houston:"Houston & Texas",world:"Mundo",sports:"Esportes",tech:"Tecnologia & Ciência",culture:"Cultura",stories:"Histórias",opinion:"Opinião",subscribe:"Assinar · US$ 0,99/sem.",search:"Buscar manchetes…",latest:"ÚLTIMAS",tag:"Independente · Nacional · Houston",top:"Manchetes — América: Trump e a eleição",markets:"Mercados",weather:"Clima de Houston",status:"Português selecionado — menus, manchetes e artigos traduzidos."},
+ ln:{label:"🌐 LOKÓTÁ — Tángá YEE Post na lokótá na yo:",front:"Libosó",politics:"Amerika Politiki",business:"Mombongo & Économie",houston:"Houston & Texas",world:"Mokili",sports:"Masano",tech:"Tekinoloji & Sayansi",culture:"Kultura",stories:"Lisolo",opinion:"Makanisi",subscribe:"Kozwa · $0,99/pɔ́sɔ",search:"Koluka ba sango…",latest:"YA SIKA",tag:"Ya lipanda · Ya ekólo · Houston",top:"Ba sango ya libosó — Amerika: Trump mpe maponami",markets:"Bazando",weather:"Mpo na Houston",status:"Lingala eponami — ba menu, ba titre mpe ba lisolo ebalolami."},
+ sw:{label:"🌐 LUGHA — Soma YEE Post kwa lugha yako:",front:"Ukurasa wa Mbele",politics:"Marekani Siasa",business:"Biashara & Uchumi",houston:"Houston & Texas",world:"Dunia",sports:"Michezo",tech:"Teknolojia & Sayansi",culture:"Utamaduni",stories:"Hadithi",opinion:"Maoni",subscribe:"Jisajili · $0.99/wiki",search:"Tafuta vichwa vya habari…",latest:"MPYA",tag:"Huru · Kitaifa · Houston",top:"Vichwa Vikuu — Marekani: Trump na Uchaguzi",markets:"Masoko",weather:"Hali ya Hewa ya Houston",status:"Kiswahili kimechaguliwa — menyu, vichwa na makala yametafsiriwa."},
+ ar:{label:"🌐 اللغة — اقرأ YEE Post بلغتك:",front:"الصفحة الرئيسية",politics:"أمريكا السياسة",business:"الأعمال والاقتصاد",houston:"هيوستن وتكساس",world:"العالم",sports:"الرياضة",tech:"التكنولوجيا والعلوم",culture:"الثقافة",stories:"القصص",opinion:"الرأي",subscribe:"اشترك · 0.99$/أسبوع",search:"ابحث في العناوين…",latest:"الأحدث",tag:"مستقل · وطني · هيوستن",top:"أهم العناوين — أمريكا: ترامب والانتخابات",markets:"الأسواق",weather:"طقس هيوستن",status:"تم اختيار العربية — القوائم والعناوين والمقالات مترجمة."},
+ "zh-CN":{label:"🌐 语言 — 用您的语言阅读 YEE Post：",front:"首页",politics:"美国政治",business:"商业与经济",houston:"休斯顿与德州",world:"世界",sports:"体育",tech:"科技与科学",culture:"文化",stories:"故事",opinion:"观点",subscribe:"订阅 · $0.99/周",search:"搜索标题…",latest:"最新",tag:"独立 · 全国 · 休斯顿",top:"头条 — 美国：特朗普与选举",markets:"市场",weather:"休斯顿天气",status:"已选择中文 — 菜单、标题和文章已翻译。"},
+ hi:{label:"🌐 भाषा — YEE Post अपनी भाषा में पढ़ें:",front:"मुखपृष्ठ",politics:"अमेरिका राजनीति",business:"व्यापार और अर्थव्यवस्था",houston:"ह्यूस्टन और टेक्सास",world:"विश्व",sports:"खेल",tech:"प्रौद्योगिकी और विज्ञान",culture:"संस्कृति",stories:"कहानियाँ",opinion:"राय",subscribe:"सदस्यता · $0.99/सप्ताह",search:"शीर्षक खोजें…",latest:"ताज़ा",tag:"स्वतंत्र · राष्ट्रीय · ह्यूस्टन",top:"मुख्य शीर्षक — अमेरिका: ट्रम्प और चुनाव",markets:"बाज़ार",weather:"ह्यूस्टन मौसम",status:"हिन्दी चुनी गई — मेनू, शीर्षक और लेख अनुवादित हैं।"},
+ ru:{label:"🌐 ЯЗЫК — Читайте YEE Post на вашем языке:",front:"Главная",politics:"США политика",business:"Бизнес и экономика",houston:"Хьюстон и Техас",world:"Мир",sports:"Спорт",tech:"Технологии и наука",culture:"Культура",stories:"Истории",opinion:"Мнение",subscribe:"Подписаться · $0.99/нед.",search:"Поиск заголовков…",latest:"ПОСЛЕДНИЕ",tag:"Независимый · Национальный · Хьюстон",top:"Главные заголовки — Америка: Трамп и выборы",markets:"Рынки",weather:"Погода в Хьюстоне",status:"Выбран русский — меню, заголовки и статьи переведены."},
+ ja:{label:"🌐 言語 — あなたの言語で YEE Post を読む:",front:"トップ",politics:"米国政治",business:"ビジネスと経済",houston:"ヒューストンとテキサス",world:"世界",sports:"スポーツ",tech:"テクノロジーと科学",culture:"文化",stories:"ストーリー",opinion:"意見",subscribe:"購読 · $0.99/週",search:"見出しを検索…",latest:"最新",tag:"独立 · 全国 · ヒューストン",top:"トップニュース — アメリカ：トランプと選挙",markets:"市場",weather:"ヒューストンの天気",status:"日本語が選択されました — メニュー、見出し、記事が翻訳されます。"},
+ ko:{label:"🌐 언어 — 당신의 언어로 YEE Post 읽기:",front:"프론트 페이지",politics:"미국 정치",business:"비즈니스 및 경제",houston:"휴스턴과 텍사스",world:"세계",sports:"스포츠",tech:"기술과 과학",culture:"문화",stories:"스토리",opinion:"오피니언",subscribe:"구독 · $0.99/주",search:"헤드라인 검색…",latest:"최신",tag:"독립 · 전국 · 휴스턴",top:"주요 헤드라인 — 미국: 트럼프와 선거",markets:"시장",weather:"휴스턴 날씨",status:"한국어가 선택되었습니다 — 메뉴, 헤드라인, 기사가 번역됩니다."}
 };
 var TITLE_I18N = {
  trumpfallout:{fr:"Après la déroute des mi-mandat, Trump accuse les démocrates et l'Iran alors que les démocrates prennent le Congrès",de:"Nach der Midterm-Niederlage beschuldigt Trump Demokraten und Iran, während die Demokraten den Kongress übernehmen",it:"Dopo la sconfitta di metà mandato, Trump accusa democratici e Iran mentre i democratici conquistano il Congresso",es:"Tras la derrota en las intermedias, Trump culpa a demócratas e Irán mientras los demócratas toman el Congreso",pt:"Após a derrota nas eleições de meio de mandato, Trump culpa democratas e Irã enquanto os democratas assumem o Congresso",ln:"Nsima ya kokweya na maponami, Trump afundi ba-Démocrates na Iran ntango ba-Démocrates bazwi Congrès",sw:"Baada ya kushindwa katika uchaguzi wa katikati, Trump awalaumu Democrats na Iran huku Democrats wakitwaa Congress"},
@@ -3385,10 +3576,10 @@ function applyLanguage(lang){
     var key = (f === "all") ? "front" : f;
     if(dict[key]) b.textContent = dict[key];
   });
-  var sub = document.getElementById("navSubscribe"); if(sub && dict.subscribe) sub.textContent = dict.subscribe;
+  /* Dec 6 redesign — the masthead "Support YEE Post" button is a brand string: it stays in English in every language (dict.subscribe is dormant). */
   var si = document.getElementById("searchInput"); if(si && dict.search) si.placeholder = dict.search;
   var tl = document.querySelector(".ticker-label"); if(tl && dict.latest) tl.textContent = dict.latest;
-  var tag = document.querySelector(".masthead .tag"); if(tag && dict.tag) tag.textContent = dict.tag;
+  /* Dec 6 redesign — the masthead tagline is a brand string: it stays in English in every language (dict.tag is dormant). */
   var th = document.querySelector(".tophead h2"); if(th && dict.top) th.textContent = dict.top;
   // sidebar box heads (first span)
   document.querySelectorAll(".box-head").forEach(function(h){
@@ -3440,7 +3631,7 @@ function ypGalleryGroups(){
   var rest = ypSortByStamp(Object.keys(ARTICLES).filter(function(id){ return !inTopic[id]; }));
   var byCat = {};
   rest.forEach(function(id){ var c = ARTICLES[id].cat || 'world'; (byCat[c] = byCat[c] || []).push(id); });
-  var catOrder = ['politics','world','business','houston','tech','culture','sports','stories','opinion'];
+  var catOrder = ['business','culture','houston','politics','world','stories','sports','tech','opinion'];
   catOrder.forEach(function(c){
     if(byCat[c] && byCat[c].length) groups.push({title: 'More photography — ' + (YP_CAT_LABEL[c] || c), ids: byCat[c]});
   });
@@ -3650,18 +3841,19 @@ function googleTranslateElementInit(){ try{ new google.translate.TranslateElemen
   </div>
 </div>
 
-<!-- SUBSCRIPTION POP-UP — tiers only, shown on arrival (timing in the pop-up manager script below) -->
+<!-- MORNING BRIEFING POP-UP — Dec 6 redesign: the entry pop-up leads with the free Morning Briefing; paid support sits behind the "Support YEE Post" button (timing in the pop-up manager script below) -->
 <div class="signup-overlay" id="signupOverlay" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
   <div class="signup-card sub-pop">
     <button class="signup-close" id="signupClose" type="button" aria-label="Close subscription pop-up">✕</button>
-    <h3 id="signupTitle">Subscribe to YEE Post</h3>
-    <div class="pop-tiers">
-      <button type="button" class="pop-tier" data-plan="Weekly — $0.99/week"><span class="pop-tier-name">Weekly</span><span class="pop-tier-price">$0.99/week</span></button>
-      <button type="button" class="pop-tier" data-plan="Monthly — $3.99/month"><span class="pop-tier-name">Monthly</span><span class="pop-tier-price">$3.99/month</span></button>
-      <button type="button" class="pop-tier" data-plan="3 Months — $10.99"><span class="pop-tier-name">3 Months</span><span class="pop-tier-price">$10.99</span></button>
-      <button type="button" class="pop-tier" data-plan="6 Months — $19.99"><span class="pop-tier-name">6 Months</span><span class="pop-tier-price">$19.99</span></button>
-      <button type="button" class="pop-tier" data-plan="Yearly — $39.99/year"><span class="pop-tier-name">Yearly</span><span class="pop-tier-price">$39.99/year</span></button>
-    </div>
+    <h3 id="signupTitle">The Morning Briefing</h3>
+    <p>Houston, Washington and the world in one email — free. No card needed, ever.</p>
+    <form id="subPopupForm">
+      <label class="flabel" for="subPopupEmail">Email</label>
+      <input type="email" id="subPopupEmail" required autocomplete="email" placeholder="you@example.com">
+      <button type="submit">Get the free briefing</button>
+      <p class="signup-msg" id="subPopupMsg" aria-live="polite"></p>
+    </form>
+    <p class="sans" style="font-size:13px;margin:14px 0 0;text-align:center">Want to support independent journalism from Houston? <button type="button" id="subPopupSupport" class="linklike">Support YEE Post</button></p>
   </div>
 </div>
 
@@ -3736,16 +3928,16 @@ function ypSaveSignup(name, email, type, source) {
   });
 })();
 
-/* ---- Pop-ups: subscription on arrival + timed newsletter ----
-   Owner's rules: (a) the subscription pop-up shows once on arrival.
+/* ---- Pop-ups: Morning Briefing on arrival + timed newsletter ----
+   Owner's rules: (a) the Morning Briefing pop-up shows once on arrival.
    (b) The newsletter pop-up shows at ~90 seconds, only if it has not
    been shown yet this visit. (c) At 5 minutes, if the visitor is still
    here and has not signed up, the newsletter pop-up shows once more,
-   and the subscription pop-up shows again only if it was never closed
+   and the briefing pop-up shows again only if it was never closed
    this visit. (d) Caps: each pop-up shows at most twice per visit,
    never less than 2 minutes after the previous pop-up, and never again
-   in a visit once it has been closed twice. (e) Subscribing to any
-   tier or joining the newsletter sets a persistent localStorage flag
+   in a visit once it has been closed twice. (e) Joining the newsletter
+   sets a persistent localStorage flag
    that stops both pop-ups for good, on every later visit too. */
 var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq7LLtDZkl3oocJDiqiwTugo4MQd-wnNMrqgm4yyPYrnMdnQEhyC6DHjSFX/exec"; /* RF6: deployed Apps Script web app URL (see hidden_files/rf6-endpoint/DEPLOY.md). Live since Dec 5, 2026 — sign-ups POST to the subscriber Sheet; verified end to end Dec 5, 2026. */
 (function () {
@@ -3820,12 +4012,31 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
   });
   /* Tier buttons: open that plan's Stripe checkout (openStripeCheckout
      sets the stop flag) and dismiss the pop-up. */
-  var tiers = subOverlay ? subOverlay.querySelectorAll(".pop-tier") : [];
-  Array.prototype.forEach.call(tiers, function (btn) {
-    btn.addEventListener("click", function () {
-      openStripeCheckout(btn.getAttribute("data-plan") || "Weekly — $0.99/week");
-      if (state.openKind === "sub") state.openKind = null;
+  /* Dec 6 redesign — the entry pop-up leads with the free Morning
+     Briefing (same endpoint, same path as the briefing form). Paid
+     support is one deliberate click away: "Support YEE Post" closes the
+     pop-up and scrolls to the subscription band. */
+  var subPopupForm = document.getElementById('subPopupForm');
+  if(subPopupForm) subPopupForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var form = this;
+    var em = form.querySelector('input[type="email"]');
+    var email = em ? em.value.trim() : "";
+    var msgEl = document.getElementById('subPopupMsg');
+    if(!YP_NEWSLETTER_ENDPOINT){
+      if(msgEl) msgEl.textContent = 'Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.';
+      return;
+    }
+    if(!email) return;
+    ypSaveSignup("", email, "Newsletter", "Entry pop-up").then(function(ok){
+      if(msgEl) msgEl.textContent = ok ? 'You’re on the list — welcome to YEE Post. The Morning Briefing arrives every morning.' : 'We couldn’t save your email just now — please try again.';
+      if(ok){ setTimeout(function(){ closePopup('sub'); }, 1800); }
     });
+  });
+  var subPopupSupport = document.getElementById('subPopupSupport');
+  if(subPopupSupport) subPopupSupport.addEventListener('click', function(){
+    closePopup('sub');
+    if(typeof goSubscribe === 'function') goSubscribe();
   });
   /* RF6 — newsletter form: posts through ypSaveSignup when an endpoint
      is configured, and only then is the confirmation shown. While no
@@ -3854,11 +4065,11 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
     });
   });
   if (suppressed()) return;
-  /* (a) subscription pop-up on arrival */
+  /* (a) Morning Briefing pop-up on arrival */
   setTimeout(function () { requestShow("sub"); }, 1400);
   /* (b) newsletter pop-up at ~90 seconds, first show only */
   setTimeout(function () { if (state.news.shown === 0) requestShow("news"); }, 90000);
-  /* (c) 5 minutes: newsletter again; subscription again only if never closed this visit */
+  /* (c) 5 minutes: newsletter again; briefing pop-up again only if never closed this visit */
   setTimeout(function () {
     requestShow("news");
     if (state.sub.closed === 0) requestShow("sub");
@@ -4485,7 +4696,7 @@ document.querySelectorAll(".seclabel[data-secp]").forEach(function (el) {
           return '<button type="button" class="sr-topic" data-topic-go="topic-' + name + '"><b>' + t.title + '</b><span>Topic · ' + n + ' stories &rarr;</span></button>';
         }).join('');
       }
-      var catOrder = ['politics','business','houston','world','sports','tech','culture','stories','opinion'];
+      var catOrder = ['business','culture','houston','politics','world','stories','sports','tech','opinion'];
       var catChips = catOrder.filter(function(c){ return cats[c]; });
       var dateChips = Object.keys(dates).sort(function(a,b){ return ypStampMs(b) - ypStampMs(a); });
       if(catChips.length > 1 || dateChips.length > 1){
@@ -4702,9 +4913,27 @@ var NAV_TOPICS = {
   function renderLatest(){
     var box = document.getElementById('latestList');
     if(!box || typeof LIST_ORDER === 'undefined' || typeof ARTICLES === 'undefined') return;
-    box.innerHTML = (typeof ypNewestIds === 'function' ? ypNewestIds(9) : LIST_ORDER.slice(0, 9)).map(function(id){
+    /* Dec 6 redesign — the lead appears once: the Latest feed skips the
+       lead story (LIST_ORDER[0]). Dec 6 focus: the feed is the 30 newest
+       stories ordered by the newsroom's focus score, then by stamp. */
+    var leadId = (typeof LIST_ORDER !== 'undefined' && LIST_ORDER.length) ? LIST_ORDER[0] : null;
+    var latestIds = (typeof ypFocusIds === 'function' ? ypFocusIds(10, 30) : LIST_ORDER.slice(0, 10)).filter(function(id){ return id !== leadId; }).slice(0, 9);
+    box.innerHTML = latestIds.map(function(id){
       var a = ARTICLES[id]; if(!a) return '';
       var t = (typeof timeFor === 'function') ? timeFor(id) : '';
+      return '<article class="latest-item" data-open="' + id + '" data-cat="' + a.cat + '" data-title="' + a.title.toLowerCase().replace(/"/g, '&quot;') + '">' + (a.img ? '<img class="lt-thumb" src="' + a.img + '" alt=""' + ypImgAttrs(a, YP_IMG_SIZES.thumb64) + ' loading="lazy" decoding="async">' : '') + '<div>' + (t ? '<div class="lt-time">' + t + '</div>' : '') + '<div class="lt-kicker">' + a.kicker + '</div><h4>' + a.title + '</h4>' + (a.dek ? '<p class="lt-dek">' + a.dek + '</p>' : '') + '</div></article>';
+    }).join('');
+  }
+  /* Dec 6 redesign — the Africa & Diaspora box in the front-page right
+     rail: the top 2 Africa stories (same set as the Africa section),
+     newest first, each a data-open row. Re-rendered on fresh data. */
+  function renderRailAfrica(){
+    var box = document.getElementById('railAfricaList');
+    if(!box) return;
+    var ids = (typeof ypAfricaIds === 'function') ? ypAfricaIds().slice(0, 2) : [];
+    box.innerHTML = ids.map(function(id){
+      var a = ARTICLES[id];
+      var t = stampFor(id);
       return '<article class="latest-item" data-open="' + id + '" data-cat="' + a.cat + '" data-title="' + a.title.toLowerCase().replace(/"/g, '&quot;') + '">' + (a.img ? '<img class="lt-thumb" src="' + a.img + '" alt=""' + ypImgAttrs(a, YP_IMG_SIZES.thumb64) + ' loading="lazy" decoding="async">' : '') + '<div>' + (t ? '<div class="lt-time">' + t + '</div>' : '') + '<div class="lt-kicker">' + a.kicker + '</div><h4>' + a.title + '</h4>' + (a.dek ? '<p class="lt-dek">' + a.dek + '</p>' : '') + '</div></article>';
     }).join('');
   }
@@ -4749,7 +4978,9 @@ var NAV_TOPICS = {
   }
   window.renderSecondary = renderSecondary;
   window.renderEditorsPicks = renderEditorsPicks;
+  window.renderRailAfrica = renderRailAfrica;
   renderLatest();
+  renderRailAfrica();
   renderHero();
   renderSecondary();
   renderEditorsPicks();
@@ -5140,7 +5371,10 @@ function ypGoHome(e){
     slidesBox.innerHTML = ''; dotsWrap.innerHTML = '';
     if(typeof LIST_ORDER === 'undefined' || typeof ARTICLES === 'undefined'){ hero.style.display = 'none'; return; }
     var cands = [];
+    /* Dec 6 redesign — the lead appears once: the rotating gallery skips
+       the lead story (LIST_ORDER[0]) and rotates the next newest. */
     for(var i = 0; i < LIST_ORDER.length; i++){
+      if(LIST_ORDER[i] === LIST_ORDER[0]) continue;
       var a = ARTICLES[LIST_ORDER[i]];
       if(a && a.img) cands.push({ id: LIST_ORDER[i], pos: i, t: stampTime(LIST_ORDER[i]) });
     }
