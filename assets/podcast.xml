@@ -11,7 +11,7 @@
       <itunes:name>YEE Post</itunes:name>
       <itunes:email>info@yeepost.com</itunes:email>
     </itunes:owner>
-    <itunes:image href="https://yeepost.com/apple-touch-icon.png" />
+    <itunes:image href="https://yeepost.com/assets/podcast-cover.png" />
     <itunes:category text="News">
       <itunes:category text="News Commentary" />
     </itunes:category>
