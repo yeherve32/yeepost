@@ -1,5 +1,188 @@
 {
  "articles": {
+  "hezbollahbeirut": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BEIRUT, LEBANON",
+   "audio": "assets/audio/hezbollahbeirut.mp3",
+   "audio_fr": "assets/audio/fr/hezbollahbeirut.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Lebanon \u00b7 Hezbollah",
+   "title": "Hezbollah Vows Indefinite Protests as Beirut Clashes Leave 80 Security Officers Hurt",
+   "dek": "The group\u2019s leader says street action will continue until the government drops a weapons case against its fighters; Lebanon\u2019s president urged all sides to step back from escalation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Beirut_skyline%2C_Beirut%2C_Lebanon.jpg/960px-Beirut_skyline%2C_Beirut%2C_Lebanon.jpg",
+   "alt": "The Beirut skyline",
+   "cap": "Beirut, Lebanon. Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BEIRUT, LEBANON \u00b7 Dec 6, 2026",
+   "body": [
+    "Hezbollah leader Naim Qassem vowed on Saturday that protests against Lebanon\u2019s government will continue indefinitely, after a week of street clashes over a seized explosives shipment.",
+    "Supporters have blocked roads, burned tires and thrown stones and fireworks at security forces for a fifth consecutive day. Prime Minister Nawaf Salam said at least 80 soldiers and security personnel have been injured since Tuesday, the army arrested 13 people overnight, and riot police were wounded when a grenade was thrown in downtown Beirut, Al Jazeera reported.",
+    "The dispute turns on the government\u2019s decision to refer the case of 780 kilograms of explosives seized in October on a road leading to Beirut to the Judicial Council, the court that handles crimes against state security. Thirteen men have been charged and two have been detained since October. Hezbollah has admitted the truck belonged to it and says the explosives were meant for use against Israeli forces in southern Lebanon. Salam said C-4 was among the explosives, while stressing there was no evidence they were intended for assassinations.",
+    "President Joseph Aoun urged all sides on Sunday to stop actions that could escalate tensions, saying the right to express an opinion \u201ccannot come at the expense of the nation\u2019s security and stability.\u201d",
+    "Qassem accused the government of serving Israeli interests and of \u201cpolitical and judicial hostility that pushes the country into the unknown.\u201d Senior Hezbollah official Wafiq Safa told supporters \u201cthere is no turning back.\u201d Salam rejected calls to reverse the March 2 decision banning Hezbollah\u2019s military activities, saying the state would keep implementing its policy."
+   ],
+   "src": "Reporting summarized from the New York Post, The News, Al Jazeera and the Associated Press, Dec. 5-6, 2026.",
+   "url": "https://nypost.com/2026/12/05/world-news/hezbollah-chief-says-riots-will-continue-indefinitely-as-terrorist-group-battles-with-lebanese-government/"
+  },
+  "iranfunddeal": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/iranfunddeal.mp3",
+   "audio_fr": "assets/audio/fr/iranfunddeal.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Iran",
+   "title": "Republicans Weigh Deal to Fence Off Iran War Funding in Exchange for Pentagon Money",
+   "dek": "Top Republicans are in serious talks with Democrats and the White House on limits for offensive operations in Iran, with a government funding deadline looming Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/United_States_Capitol_-_west_front.jpg/960px-United_States_Capitol_-_west_front.jpg",
+   "alt": "The west front of the United States Capitol",
+   "cap": "The west front of the United States Capitol. Photo: Architect of the Capitol (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "Republicans\u2019 final act before Democrats take over Congress could be a deal to rein in U.S. military operations in Iran, with top Republicans in serious discussions with Democrats and White House officials, CNN reported on Sunday.",
+    "The emerging deal would \u201cfence off\u201d funding for offensive operations against Iran \u2014 in the words of Senate Majority Leader John Thune \u2014 in exchange for tens of billions of dollars more for the Pentagon. Both sides are pushing to reach an agreement by this weekend, aiming to put it on the floor in the coming days.",
+    "Without new restrictions, Democrats are reluctant to support government funding bills ahead of the December 11 deadline. \u201cIt\u2019s got to end as quickly as possible, and we wish we had more Republican support to do that,\u201d Sen. Bernie Sanders, an independent who caucuses with Democrats, told CNN.",
+    "What is being discussed is limits on \u201coffensive capabilities,\u201d GOP Sen. Katie Britt of Alabama told CNN. House Majority Leader Steve Scalise cautioned there is \u201cno agreement\u201d yet on a Pentagon supplemental, while Rep. Mike Rogers said: \u201cIf the White House can agree to it, and the Democrats can agree to it, I\u2019m going to be fine with it.\u201d",
+    "President Donald Trump has demanded complete fealty from the GOP-controlled Congress on his war with Iran. The deal under discussion would follow Democrats\u2019 push last week to bar money for offensive operations against Iran unless Congress authorizes them."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 6, 2026.",
+   "url": "https://www.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal"
+  },
+  "grampsmorgan": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "audio": "assets/audio/grampsmorgan.mp3",
+   "audio_fr": "assets/audio/fr/grampsmorgan.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Diaspora",
+   "title": "Gramps Morgan Urges the Diaspora to \u2018Come Home\u2019 at Ghana-Jamaica Homecoming Summit",
+   "dek": "The Grammy-winning reggae star told a packed Accra summit that too many Caribbean people still see Africa \u2018like going to the moon\u2019 \u2014 and that trade, tourism and citizenship can close the distance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Jamestown%2C_Accra_%28P1100253%29.jpg/960px-Jamestown%2C_Accra_%28P1100253%29.jpg",
+   "alt": "Jamestown in Accra, Ghana",
+   "cap": "Jamestown, Accra, Ghana. Photo: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 ACCRA, GHANA \u00b7 Dec 6, 2026",
+   "body": [
+    "Gramps Morgan, a three-time Grammy winner and founding member of Morgan Heritage, delivered the keynote address at the Ghana-Jamaica Trade, Investment and Business Summit at the Labadi Beach Hotel in Accra on Friday, December 4, opening the two-day Ghana-Jamaica Homecoming Festival he co-founded.",
+    "\u201cFor too long, they felt like going to Africa is going to Mars,\u201d Morgan said. \u201cIt\u2019s time for our brothers and sisters to come home,\u201d he added, pushing stakeholders to find new ways to deepen the bond between the two countries and framing the trip as a reconnection rather than a holiday.",
+    "Government officials, business leaders, cultural figures and diaspora members turned up to talk about turning shared history into actual economic partnerships, covering trade, investment, tourism and Ghana\u2019s pitch as a gateway to the African market. Historian and lawyer Dr. Yaw Anokye Frimpong spoke on the role history can play in driving trade, Eunice Baidoo-Amponsah, Director of the Diaspora Bureau at the Ministry of Foreign Affairs, brought the government\u2019s side of diaspora engagement, and Gilbert Kobina Bouhairie of The God Box Foundation and Tours added a tourism perspective.",
+    "IG-Smart Ltd founder and CEO Michael Abtar and Ghana Caribbean Association President Kevoy Burton discussed citizenship and integration. Burton spoke for a Caribbean community in Ghana that now counts over 300 registered members.",
+    "The main event moved to the University of Ghana Sports Stadium in Legon on Saturday, December 5, with a carnival and concert. Morgan Heritage headlined alongside Ghanaian heavyweights Samini, Edem, Rocky Dawuni and Blakk Rasta."
+   ],
+   "src": "Reporting summarized from DancehallMag, Dec. 6, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/06/features/interviews/gramps-morgan-urges-diaspora-to-come-home-at-ghana-jamaica-homecoming-festival-summit.html"
+  },
+  "libyaghana": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TRIPOLI, LIBYA",
+   "audio": "assets/audio/libyaghana.mp3",
+   "audio_fr": "assets/audio/fr/libyaghana.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Diaspora",
+   "title": "Libya Frees Four Ghanaian Community Leaders After Foreign Minister\u2019s Appeal",
+   "dek": "The men, arrested November 27 and held at the Bir Ganim detention centre, were released unconditionally on Sunday afternoon.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Tripoli_Skyline_edit.jpg/960px-Tripoli_Skyline_edit.jpg",
+   "alt": "The Tripoli skyline",
+   "cap": "Tripoli, Libya. Photo: hakeem.gadi, GFDL 1.2, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 TRIPOLI, LIBYA \u00b7 Dec 6, 2026",
+   "body": [
+    "Libyan authorities have unconditionally released four Ghanaians held in detention, following a special appeal by Ghana\u2019s Foreign Affairs Minister, Samuel Okudzeto Ablakwa, NewsFile GH reported.",
+    "The four \u2014 Foster Armah, Abdul Marlick Adam, Akwasi Agyei and Shaibu Alhassan \u2014 form part of the leadership of the Ghanaian community in Libya. They were released on Sunday afternoon.",
+    "They were arrested on November 27, 2026, and held at the Bir Ganim Detention Centre."
+   ],
+   "src": "Reporting summarized from NewsFile GH, Dec. 6, 2026.",
+   "url": "https://newsfilegh.com/libya-releases-four-ghanaian-association-leaders-following-ablakwas-appeal/"
+  },
+  "joshuavan": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "audio": "assets/audio/joshuavan.mp3",
+   "audio_fr": "assets/audio/fr/joshuavan.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 UFC \u00b7 Joshua Van",
+   "title": "Harris County Declares Joshua Van Day to Honor Houston\u2019s First UFC Champion",
+   "dek": "County Judge Lina Hidalgo signed a proclamation marking December 6 for the Myanmar-born flyweight, who won the title a year ago today and has defended it twice since.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/UFC-Octagon-USMCPhoto.jpg/960px-UFC-Octagon-USMCPhoto.jpg",
+   "alt": "The UFC octagon",
+   "cap": "The UFC octagon. Photo: U.S. Marine Corps (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON, TEXAS \u00b7 Dec 6, 2026",
+   "body": [
+    "UFC men\u2019s flyweight champion Joshua Van has been honored with a day in his name in Houston, after Harris County Judge Lina Hidalgo signed a proclamation designating December 6, 2026, as Joshua Van Day in Harris County.",
+    "The proclamation notes that Harris County \u201cis strengthened by the determination, discipline, and dedication of individuals whose achievements bring distinction to our community and inspire young people to pursue their dreams.\u201d",
+    "On December 6, 2025, Van won the UFC Flyweight Championship, becoming the first fighter from Houston and Harris County to earn a UFC championship. He has successfully defended his title twice in 2026, against Tatsuro Taira and Alexandre Pantoja.",
+    "Van (18-2 MMA, 11-1 UFC), born in Myanmar, won the belt a year ago today, and the county chose the first anniversary of that historic victory to celebrate his accomplishments and the example he sets for future generations of athletes."
+   ],
+   "src": "Reporting summarized from MMA Junkie / USA Today, Dec. 6, 2026.",
+   "url": "https://mmajunkie.usatoday.com/story/sports/mma/blue-corner/2026/12/06/joshua-van-day-houston-dec-6-harris-county/93116234007/"
+  },
+  "nigeriatownhall": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/nigeriatownhall.mp3",
+   "audio_fr": "assets/audio/fr/nigeriatownhall.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Diaspora",
+   "title": "Nigerian Diaspora Coalition Calls \u2018Mother of All Town Halls\u2019 for December 9",
+   "dek": "The global virtual gathering will bring Nigerians abroad together with three candidates for office in Delta State and beyond, ahead of the 2027 polls.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lagos_skyline_with_marina.jpg/960px-Lagos_skyline_with_marina.jpg",
+   "alt": "The Lagos skyline",
+   "cap": "Lagos, Nigeria. Photo: kopee15 (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 Dec 6, 2026",
+   "body": [
+    "The Nigeria Diaspora Coalition for Change has announced \u201cThe Mother of All Town Halls,\u201d a special global virtual engagement scheduled for Wednesday, December 9, 2026, at 2:00 p.m. Eastern Standard Time.",
+    "The event is dedicated to the Nigerian diaspora community worldwide and seeks to strengthen the relationship between Nigerians abroad and the political conversations shaping their homeland \u2014 professional contributions, entrepreneurship, investments, intellectual engagement, community development and advocacy.",
+    "The gathering will feature three candidates: Madam Patience Ndidi Key, vice-presidential candidate of the Young Progressives Party; Honorable Dr. Kenneth Gbandi, deputy governorship candidate of the African Democratic Congress in Delta State; and Olorogun Mrs. Onome B. Dema, senatorial candidate of the Labour Party for Delta Central.",
+    "The coalition welcomes participation from Nigerian diaspora organizations, community associations, professionals, business leaders, academics, students, youth groups and civic advocates."
+   ],
+   "src": "Reporting summarized from TheSightNews, Dec. 6, 2026.",
+   "url": "https://thesightnews.com/2026/12/06/mega-town-hall-sets-to-bring-nigerian-diaspora-voices-political-leadership-together/"
+  },
+  "henderson": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "audio": "assets/audio/henderson.mp3",
+   "audio_fr": "assets/audio/fr/henderson.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Cougars \u00b7 Football",
+   "title": "Houston QB Keisean Henderson Says He\u2019s Staying: \u2018I\u2019m Not Going Anywhere\u2019",
+   "dek": "The former five-star recruit, the highest-ranked signee in Cougars history, signed a new deal and ended weeks of transfer speculation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/TDECU_Stadium_skyline_view.jpg/960px-TDECU_Stadium_skyline_view.jpg",
+   "alt": "TDECU Stadium in Houston",
+   "cap": "TDECU Stadium, home of the Houston Cougars. Photo: Brian Reading, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON, TEXAS \u00b7 Dec 6, 2026",
+   "body": [
+    "Houston Cougars quarterback Keisean Henderson announced on Saturday that he is staying in Houston, ending speculation about a possible entry into the transfer portal.",
+    "ESPN\u2019s Pete Thamel reported that the former five-star recruit has signed a new deal with the Cougars. Henderson confirmed the report, quoting Thamel\u2019s post and adding, \u201cI\u2019m not going anywhere.\u201d",
+    "In a video message played during Saturday\u2019s men\u2019s basketball game against Texas State, Henderson told fans: \u201cI know y\u2019all been hearing a lot of rumors and things like that. But I ain\u2019t going nowhere. I\u2019m 1,000% for the Coogs and for the city.\u201d",
+    "Henderson arrived as the highest-ranked recruit in program history and the No. 1 player in the 2026 class. With Conner Weigman exhausting his collegiate eligibility this season, Henderson is projected to take over as Houston\u2019s starting quarterback next year. The Cougars finished the regular season at 9-3, ranked No. 18 in the latest College Football Playoff rankings."
+   ],
+   "src": "Reporting summarized from Athlon Sports and ESPN, Dec. 6, 2026.",
+   "url": "https://athlonsports.com/college-football/houston-keisean-henderson-transfer-portal-decision-return-2027"
+  },
   "ratcliffe": {
    "time": "1:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 1:00 PM CST",
@@ -5483,6 +5666,13 @@
  "lists": {
   "top": [
    "schumerretires",
+   "hezbollahbeirut",
+   "iranfunddeal",
+   "grampsmorgan",
+   "libyaghana",
+   "joshuavan",
+   "nigeriatownhall",
+   "henderson",
    "ratcliffe",
    "texasplant",
    "mstornado",
@@ -5624,6 +5814,7 @@
   ],
   "politics": [
    "schumerretires",
+   "iranfunddeal",
    "mstornado",
    "icewitnesses",
    "arkansastornado",
@@ -5709,6 +5900,8 @@
    "ford"
   ],
   "houston": [
+   "joshuavan",
+   "henderson",
    "texasplant",
    "tornado",
    "thaifraud",
@@ -5722,6 +5915,9 @@
    "foofighters"
   ],
   "world": [
+   "hezbollahbeirut",
+   "libyaghana",
+   "nigeriatownhall",
    "ratcliffe",
    "riyadhdrone",
    "eboladrivers",
@@ -5813,6 +6009,7 @@
    "rtxspark"
   ],
   "culture": [
+   "grampsmorgan",
    "yfnlucci",
    "dontoliver",
    "mcbride",
@@ -5995,6 +6192,13 @@
   "mstornado": 1,
   "icewitnesses": 1,
   "cfpbracket": 1,
-  "yfnlucci": 1
+  "yfnlucci": 1,
+  "hezbollahbeirut": 1,
+  "iranfunddeal": 1,
+  "grampsmorgan": 1,
+  "libyaghana": 1,
+  "joshuavan": 1,
+  "nigeriatownhall": 1,
+  "henderson": 1
  }
 }
