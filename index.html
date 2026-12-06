@@ -794,44 +794,6 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   .sm-groups{grid-template-columns:1fr;gap:22px;padding-top:20px}
   .sm-head .sm-mark{font-size:22px}
 }
-
-/* Front-page edition */
-.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.utilbar .util-link,.ticker,#frontHero{display:none!important}
-.utilbar .wrap{flex-wrap:wrap}
-.util-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-#langSelect{max-width:140px;padding:7px;background:var(--card);color:var(--ink);border:1px solid var(--line2);border-radius:4px;font:inherit}
-.daterow-in{padding-top:5px;padding-bottom:5px}
-.date-left .date-sub{display:none}
-.masthead{padding:12px max(16px,calc((100% - 1136px)/2)) 15px;text-align:start;border-bottom:1px solid var(--line2)}
-.masthead h1{font-size:clamp(54px,8.5vw,94px);font-weight:700;letter-spacing:-.055em}
-.masthead h1 span{font-style:italic}
-.masthead .tag{font-family:Georgia,serif;text-align:start;margin-inline:0;font-size:17px;letter-spacing:0;text-transform:none}
-#navWrap > .navitem:is([data-dropkey="business"],[data-dropkey="sports"],[data-dropkey="tech"],[data-dropkey="stories"]){display:none}
-.showcase{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px;padding-top:12px}
-.showcase .hero-art img{aspect-ratio:2.04;object-fit:cover;width:100%;display:block}
-.showcase .hero h2{font-size:clamp(30px,4.2vw,50px);line-height:1.06}
-.showcase .secondary{border-inline-start:1px solid var(--line2);padding-inline-start:20px}
-.secondary h2{font:700 clamp(25px,3vw,36px)/1.1 Georgia,serif;margin:0 0 14px;letter-spacing:-.04em}
-.secondary-item{display:block}
-.secondary-item:first-child img{width:100%;height:auto;aspect-ratio:2.2;object-fit:cover;margin-bottom:10px}
-.secondary-item:not(:first-child) img,.secondary-item .lt-dek{display:none}
-.secondary-item h4{font-size:clamp(18px,2vw,24px);line-height:1.16}
-.briefing-card{margin-top:18px;padding:18px;background:color-mix(in srgb,var(--card) 78%,#7ba8ca);color:var(--ink)}
-.briefing-card h2{font-size:27px;margin-bottom:8px;font-style:italic}
-.briefing-card p{margin:0 0 12px;line-height:1.4}
-.briefing-card a{display:inline-block;padding:9px 12px;border-radius:4px;background:var(--ink);color:var(--paper);font:700 14px Inter,sans-serif}
-#briefing{scroll-margin-top:85px}
-@media(max-width:700px){
-  .showcase{grid-template-columns:minmax(0,1fr);gap:18px}
-  .showcase .hero{display:flex;flex-direction:column}
-  .showcase .hero-art{order:1;margin:14px 0 0}
-  .showcase .secondary{border-inline-start:0;border-top:1px solid var(--line2);padding:16px 0 0}
-  .utilbar .wrap{gap:6px}
-  .breaking .wrap{align-items:flex-start}
-  .breaking .blabel{margin-top:3px}
-  #langSelect{max-width:110px}
-}
 </style>
 </head>
 <body>
@@ -845,15 +807,22 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <a class="util-link" href="#" data-filter-link="houston">Houston &amp; Texas</a>
   </div>
   <div class="util-right">
+    <button id="themeToggle" class="util-theme" type="button" aria-pressed="false" aria-label="Switch to dark mode">Dark</button>
+    <button id="navSubscribe" class="util-sub" type="button">Subscribe · $0.99/wk</button>
+  </div>
+</div></div>
+<div class="langbar" role="region" aria-label="Language / Langue">
+  <div class="wrap">
+    <span class="lang-label" id="langLabel">🌐 LANGUAGE — Read YEE Post in your language:</span>
     <select id="langSelect" aria-label="Choose your language / Choisissez votre langue">
       <option value="en" selected>English</option>
       <option value="fr">Français — French</option>
-      <option value="sw">Kiswahili — Swahili</option>
-      <option value="ln">Lingala</option>
       <option value="de">Deutsch — German</option>
       <option value="it">Italiano — Italian</option>
       <option value="es">Español — Spanish</option>
       <option value="pt">Português — Portuguese</option>
+      <option value="ln">Lingala</option>
+      <option value="sw">Kiswahili — Swahili</option>
       <option value="ar">العربية — Arabic</option>
       <option value="zh-CN">中文 — Chinese</option>
       <option value="hi">हिन्दी — Hindi</option>
@@ -868,12 +837,9 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <option value="ha">Hausa</option>
       <option value="am">አማርኛ — Amharic</option>
     </select>
-    <span class="visually-hidden" id="langLabel">Language</span>
-    <span class="visually-hidden" id="langStatus" aria-live="polite"></span>
-    <button id="themeToggle" class="util-theme" type="button" aria-pressed="false" aria-label="Switch to dark mode">Dark</button>
-    <button id="navSubscribe" class="util-sub" type="button">Support YEE Post</button>
+    <span class="lang-status" id="langStatus" aria-live="polite">English selected. Pick a language and the headlines, menus and articles translate.</span>
   </div>
-</div></div>
+</div>
 <div id="google_translate_element" aria-hidden="true"></div>
 
 
@@ -886,8 +852,8 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 </div></div>
 
 <header class="masthead">
-  <h1><a id="mastheadHome" href="./" aria-label="YEE Post — back to the front page">YEE <span>Post</span></a></h1>
-  <div class="tag">Independent news from Houston</div>
+  <h1><a id="mastheadHome" href="./" aria-label="YEE Post — back to the front page">YEE <span>POST</span></a></h1>
+  <div class="tag">Independent · National · Houston</div>
 </header>
 
 
@@ -895,10 +861,9 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   <button class="nav-menubtn" id="siteMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><span>Menu</span></button>
   <button class="menubtn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg><svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></button>
   <div class="navitem"><button class="active" data-filter="all">Front Page</button></div>
-  <div class="navitem has-drop" data-dropkey="houston"><button data-filter="houston">Houston &amp; Texas</button><button class="caretbtn" type="button" data-drop="houston" aria-haspopup="true" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button></div>
-  <div class="navitem"><button data-filter="africa">Africa &amp; Diaspora</button></div>
   <div class="navitem has-drop" data-dropkey="politics"><button data-filter="politics">U.S. &amp; Politics</button><button class="caretbtn" type="button" data-drop="politics" aria-haspopup="true" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button></div>
   <div class="navitem has-drop" data-dropkey="business"><button data-filter="business">Business &amp; Economy</button><button class="caretbtn" type="button" data-drop="business" aria-haspopup="true" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button></div>
+  <div class="navitem has-drop" data-dropkey="houston"><button data-filter="houston">Houston &amp; Texas</button><button class="caretbtn" type="button" data-drop="houston" aria-haspopup="true" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button></div>
   <div class="navitem has-drop" data-dropkey="world"><button data-filter="world">World</button><button class="caretbtn" type="button" data-drop="world" aria-haspopup="true" aria-expanded="false" aria-label="Show World topics">▾</button></div>
   <div class="navitem has-drop" data-dropkey="sports"><button data-filter="sports">Sports</button><button class="caretbtn" type="button" data-drop="sports" aria-haspopup="true" aria-expanded="false" aria-label="Show Sports topics">▾</button></div>
   <div class="navitem has-drop" data-dropkey="tech"><button data-filter="tech">Technology &amp; Science</button><button class="caretbtn" type="button" data-drop="tech" aria-haspopup="true" aria-expanded="false" aria-label="Show Technology &amp; Science topics">▾</button></div>
@@ -912,7 +877,6 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
       <button class="active" data-filter="all">Front Page</button>
       <div class="m-item"><button data-filter="politics">U.S. &amp; Politics</button><button class="m-caret" type="button" data-mcaret="politics" aria-expanded="false" aria-label="Show U.S. &amp; Politics topics">▾</button><div class="m-topics" data-mtopics="politics" hidden><button type="button" data-mtopic="vance">White House</button><button type="button" data-mtopic="schumer">Congress</button><button type="button" data-mtopic="scotusar15">Courts</button><button type="button" data-mtopic="election2026">Elections</button></div></div>
       <div class="m-item"><button data-filter="business">Business &amp; Economy</button><button class="m-caret" type="button" data-mcaret="business" aria-expanded="false" aria-label="Show Business &amp; Economy topics">▾</button><div class="m-topics" data-mtopics="business" hidden><button type="button" data-mtopic="markets">Markets</button><button type="button" data-mtopic="jobsreport">Jobs</button><button type="button" data-mtopic="energy">Energy</button><button type="button" data-mtopic="huang">AI &amp; Chips</button></div></div>
-      <div class="m-item"><button data-filter="africa">Africa &amp; Diaspora</button></div>
       <div class="m-item"><button data-filter="houston">Houston &amp; Texas</button><button class="m-caret" type="button" data-mcaret="houston" aria-expanded="false" aria-label="Show Houston &amp; Texas topics">▾</button><div class="m-topics" data-mtopics="houston" hidden><button type="button" data-mtopic="weather">Weather</button><button type="button" data-mtopic="rodeo">Education</button><button type="button" data-mtopic="uber">Public Safety</button><button type="button" data-mtopic="anderson">Texans</button></div></div>
       <div class="m-item"><button data-filter="world">World</button><button class="m-caret" type="button" data-mcaret="world" aria-expanded="false" aria-label="Show World topics">▾</button><div class="m-topics" data-mtopics="world" hidden><button type="button" data-mtopic="uvira">Africa</button><button type="button" data-mtopic="estonia">Europe</button><button type="button" data-mtopic="hormuz2">Middle East</button><button type="button" data-mtopic="nepal">Asia</button></div></div>
       <div class="m-item"><button data-filter="sports">Sports</button><button class="m-caret" type="button" data-mcaret="sports" aria-expanded="false" aria-label="Show Sports topics">▾</button><div class="m-topics" data-mtopics="sports" hidden><button type="button" data-mtopic="leopards">World Cup 2026</button><button type="button" data-mtopic="bakole">Boxing</button><button type="button" data-mtopic="luka">NBA</button><button type="button" data-mtopic="mlblockout">MLB</button><button type="button" data-mtopic="messi">Soccer</button></div></div>
@@ -1020,17 +984,23 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <main class="wrap" id="frontMain">
   <!-- TOP: GENERAL NEWS HEADLINES -->
-  <div class="tophead" id="sec-top" style="margin-top:20px"><h2>Top stories</h2><span class="sans tophead-note"><span id="topheadDate">Saturday, Dec. 5, 2026</span></span></div>
+  <div class="tophead" id="sec-top" style="margin-top:20px"><h2>Top Headlines — America: Trump &amp; The Election</h2><span class="sans tophead-note">The latest U.S. news, up top · <span id="topheadDate">Saturday, Dec. 5, 2026</span></span></div>
+  <figure class="front-hero" id="frontHero" aria-label="The latest news in pictures — a rotating gallery of the newest stories; tap a photograph to read the story">
+    <div id="fhSlides"><img class="fh-slide on" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg" alt="Caracas seen from Mount Ávila" data-id="venezuela"></div>
+    <figcaption class="fh-shade">
+      <div>
+        <div class="fh-kicker" id="fhKick">Politics · Foreign Policy</div>
+        <div class="fh-head" id="fhHead">Trump Says U.S. Is 'Running Venezuela' and Its Oil Belongs to America</div>
+        <div class="fh-credit" id="fhCredit">Photo: Olga Berrios, CC BY 2.0, via Wikimedia Commons.</div>
+      </div>
+      <div class="fh-dots" id="fhDots" aria-label="Choose a story"></div>
+    </figcaption>
+  </figure>
   <section class="showcase" id="showcase" aria-label="Top stories">
     <article class="hero hero-lead" id="heroSlot"></article>
-    <aside class="secondary" aria-labelledby="diasporaHeading">
-      <h2 id="diasporaHeading">Africa &amp; Diaspora</h2>
+    <aside class="secondary" aria-label="More top stories">
+      <div class="rail-head"><span>More Top Stories</span></div>
       <div id="secondaryList"></div>
-      <div class="briefing-card">
-        <h2>The Morning Briefing</h2>
-        <p>Houston, Washington and the world in one email.</p>
-        <a href="#briefing">Get the free briefing</a>
-      </div>
     </aside>
   </section>
 
@@ -1198,7 +1168,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   </div>
   <p class="sans" style="font-size:13px;font-weight:700;margin:2px 0 0"><a href="#" data-filter-link="opinion" style="color:var(--red)">See all Opinion &rarr;</a></p>
 
-  <div class="cta" id="briefing">
+  <div class="cta">
     <h3>The YEE Post — Live on yeepost.com</h3>
     <p>Welcome to <b>yeepost.com</b> — YEE Post is live from Houston, Texas. This edition is <span id="ctaEditionDate">Saturday, December 5, 2026</span>. Sign up below for the morning briefing and follow the paper as it grows into a daily.</p>
     <form id="newsForm"><input type="email" required placeholder="Your email for the morning briefing" aria-label="Email for newsletter"><button type="submit">Get the Briefing</button></form>
@@ -1402,7 +1372,7 @@ var ARTICLES = {
   hasanexecution:{time:"3:00 PM CST",stamp:"Dec 5, 2026 · 3:00 PM CST",breaking:true,status:"complete",kind:"news-summary",loc:"FORT HOOD, TEXAS","audio":"assets/audio/hasanexecution.mp3","audio_fr":"assets/audio/fr/hasanexecution.mp3",cat:"politics",kicker:"U.S. & Politics · Courts · Top Story",title:"Fort Hood Shooter Nidal Hasan Executed by Firing Squad After Supreme Court Rejects Final Appeal",dek:"Hasan, 56, was pronounced dead at 1:17 p.m. at Fort Hood, Texas, in the military's first execution by firing squad since World War II.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Flickr_-_The_U.S._Army_-_Standing_guard_at_Fort_Hood%2C_following_attack.jpg/960px-Flickr_-_The_U.S._Army_-_Standing_guard_at_Fort_Hood%2C_following_attack.jpg",alt:"A soldier stands guard at Fort Hood after the 2009 attack",cap:"A soldier stands guard at Fort Hood on Nov. 5, 2009, after the attack that killed 13 people. Photo: U.S. Army (public domain), via Wikimedia Commons.",byline:"YEE POST STAFF · FORT HOOD, TEXAS · Dec 5, 2026",body:["Nidal Hasan, the former Army major who killed 13 people and wounded dozens in the 2009 shooting at Fort Hood, was executed by a firing squad of 14 soldiers on Saturday afternoon. He was pronounced dead at 1:17 p.m. Central time at Fort Hood, Texas, the Army said.", "The execution came less than an hour after the Supreme Court rejected Hasan's second emergency request to halt it, and after a federal judge in Kansas early Saturday denied his bid for a stay while a habeas corpus petition challenging his conviction was considered. The judge said Hasan \"has not shown a significant possibility of success on any ground in his petition.\"", "The firing squad consisted of four soldiers firing live rounds, nine firing blanks and one officer in charge, and included one woman, according to the Army. The execution was witnessed by authorized military personnel, legal representatives, 55 victims and family members, and members of the media pool.", "Hasan, 56, was originally scheduled to be executed Thursday before a federal judge paused it Monday to give his lawyers time to assemble the habeas petition. A panel of three appeals court judges ruled Wednesday that the execution could proceed, and the Supreme Court affirmed that decision Friday.", "President Donald Trump had called Hasan \"one of the most evil killers in modern times\" and touted the execution in a speech at the Reagan National Defense Forum on Thursday. The administration had initially planned to livestream the execution; that plan was later canceled. The Trump administration told the courts on Saturday that Hasan's last-minute appeals were a \"gross abuse of process.\"", "Hasan opened fire with a semiautomatic pistol at the base's Soldier Readiness Processing Center on Nov. 5, 2009, killing 13 soldiers and civilians. It was the first military execution by firing squad since World War II.", "Media witnesses said the execution happened very quickly. Reporters stationed in a warehouse inside a black box described the process moving swiftly, and Hasan uttered no words before he was executed, according to USA Today's live coverage.", "His attorney, John G. Baker, said after the execution: 'I am sad and angry.' Members of the firing squad used semiautomatic sniper rifles, including the M110 SASS rifle made by Knights Armament, according to USA Today."],src:"Reporting summarized from CNN and USA Today, Dec. 5, 2026.",url:"https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling?cid=external-feeds_iluminar_meta",url2:"https://www.usatoday.com/story/news/nation/2026/12/05/fort-hood-shooter-nidal-hasan-execution-live-updates--live/93059279007/",url2label:"USA Today"},
   mangione:{time:"2:00 PM CST",stamp:"Dec 5, 2026 · 2:00 PM CST",breaking:false,status:"complete",kind:"news-summary",loc:"NEW YORK","audio":"assets/audio/mangione.mp3","audio_fr":"assets/audio/fr/mangione.mp3",cat:"politics",kicker:"U.S. & Politics · Courts",title:"Mangione Apologizes and Says He Is 'Not a Hero' in Letter Asking Judge for No More Than 25 Years",dek:"In a letter to the federal judge who will sentence him Dec. 18, Luigi Mangione apologized to Brian Thompson's family and said the admiration he has drawn is 'unwarranted and misplaced.'",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg/960px-Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg",alt:"The Daniel Patrick Moynihan U.S. Courthouse in Manhattan",cap:"The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, where Mangione pleaded guilty in federal court. Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",byline:"YEE POST STAFF · NEW YORK · Dec 5, 2026",body:["Luigi Mangione, who pleaded guilty in Manhattan federal court to stalking and confessed to killing UnitedHealthcare chief executive Brian Thompson, has asked a federal judge to sentence him to no more than 25 years in prison, apologizing to Thompson's family and telling supporters they are wrong to celebrate him.", "\"I am certainly not a hero,\" Mangione, 28, wrote in a letter to U.S. District Judge Margaret Garnett, attached to his lawyers' sentencing memorandum filed Saturday. \"Any admiration people have directed towards me is both unwarranted and misplaced.\"", "Mangione shot Thompson on a Manhattan sidewalk in December 2024, a killing that drew condemnation from public officials and became a flashpoint in the national debate over health insurance. At his guilty plea in August, he said he had used a 3D printer to make part of a gun and had traveled to New York with the intent to kill Thompson while he was in the city for a UnitedHealth Group investor conference.", "Prosecutors with the Manhattan U.S. Attorney's Office are due to submit their sentencing recommendation by Dec. 11. U.S. Attorney Jamie McDonald has said the government will seek a life sentence. Mangione is due to be sentenced Dec. 18. The judge previously threw out murder and weapons charges against him on legal technicalities, removing the possibility of the death penalty.", "The filing offers the fullest account yet of Mangione's life before the killing. His lawyers wrote that he suffered \"debilitating brain fog\" while at the University of Pennsylvania from 2016 to 2020, injured his back surfing after moving to Hawaii in 2022, and believed his insurer — which they did not name — had designed delays into his care when it denied authorization for studies ordered by a spine surgeon. UnitedHealthcare was not Mangione's insurer, his lawyers wrote.", "In letters to the judge, Mangione's parents wrote that he had suffered mental health conditions that neither they nor psychologists fully understood. \"We continue to struggle to answer the question 'What happened to Luigi?'\" his mother, Kathleen Zannino Mangione, wrote. \"We struggle daily with the knowledge that we were not able to help Luigi during his darkest hours.\" In a separate state murder case in Manhattan, a judge is expected to decide Thursday whether that case can go forward in light of his federal guilty plea."],src:"Reporting summarized from CNN, Dec. 5, 2026.",url:"https://www.cnn.com/2026/12/05/us/luigi-mangione-court-sentence-letter?cid=external-feeds_iluminar_meta"},
   f16friendly:{time:"2:00 PM CST",stamp:"Dec 5, 2026 · 2:00 PM CST",breaking:false,status:"developing",kind:"news-summary",loc:"WASHINGTON","audio":"assets/audio/f16friendly.mp3","audio_fr":"assets/audio/fr/f16friendly.mp3",cat:"world",kicker:"World · Middle East",title:"Iran Now Blames American Friendly Fire for Downed F-16, Withdrawing Claim Its Defenses Shot It Down",dek:"Tehran's military command says another U.S. jet mistakenly fired on the F-16 near the Strait of Hormuz; Washington has not disclosed a cause, and a U.S. official told CBS the jet was likely hit by a surface-to-air missile.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fighting_Falcons_Take_Off_From_Aviano_%286251835%29.jpg/960px-Fighting_Falcons_Take_Off_From_Aviano_%286251835%29.jpg",alt:"A U.S. Air Force F-16 Fighting Falcon in flight",cap:"A U.S. Air Force F-16 Fighting Falcon in flight (file photo). Photo: Airman 1st Class Thomas S. Keisler IV, U.S. Air Force (public domain), via Wikimedia Commons.",byline:"YEE POST WORLD DESK · WASHINGTON · Dec 5, 2026",body:["Iran's military headquarters said Saturday that the U.S. F-16 fighter jet that went down near the Strait of Hormuz on Friday was mistakenly shot down by another American F-16, reversing its earlier claim that Iranian air defenses had brought the jet down.", "A spokesman for Khatam al-Anbiya Central Headquarters, Iran's joint military command, said the crash was caused by an operational error and misidentification by U.S. Central Command, citing information from Iranian air defense systems. Iran's semi-official Mehr news agency withdrew its earlier report that Iranian defenses had downed the aircraft, saying the information was inaccurate.", "Iranian state broadcaster IRIB quoted the spokesman as saying the jet was hit by \"a missile fired by another U.S. F-16 fighter jet.\" The spokesman offered no evidence for the claim, and CNN said it could not verify any of the accounts.", "The U.S. military has not disclosed what brought the jet down. A U.S. official told CBS News the plane is believed to have been hit by a surface-to-air missile, while another U.S. official had told the Washington Post on Friday night that the Pentagon believed an Iranian surface-to-air missile most likely downed it. U.S. Central Command said the cause was under investigation and that \"the pilot remains in good condition.\"", "The pilot ejected near the coast of Oman on Friday and was rescued by an unmanned U.S. Navy vessel. Iran's foreign minister, Abbas Araghchi, speaking at the Doha Forum in Qatar, did not say what caused the crash but said \"perhaps the hands of God were involved.\""],src:"Reporting summarized from Reuters, CNN and the New York Post, Dec. 5, 2026.",url:"https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",url2:"https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta",url2label:"CNN"},
-  drcicg:{time:"2:00 PM CST",stamp:"Dec 5, 2026 · 2:00 PM CST",breaking:false,status:"complete",kind:"news-summary",loc:"UVIRA, DR CONGO","audio":"assets/audio/drcicg.mp3","audio_fr":"assets/audio/fr/drcicg.mp3",cat:"world",kicker:"World · Africa · DR Congo",title:"World Powers Condemn Rebel Offensive in Eastern Congo as Peace Deal Marks One Year",dek:"Eleven governments and the EU demanded Rwanda stop backing the FRN rebels and withdraw its forces, as fighting around Minembwe and the Ruzizi plain drives thousands toward Burundi.",img:"assets/front-uvira.jpg",alt:"An aerial view of Uvira on the shore of Lake Tanganyika",cap:"Uvira, on the shore of Lake Tanganyika in South Kivu, the city toward which rebels are advancing. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",byline:"YEE POST WORLD DESK · UVIRA, DR CONGO · Dec 5, 2026",body:["The United States, the European Union and nine other governments condemned the intensifying fighting in eastern Democratic Republic of Congo on Saturday, demanding that the FRN rebel coalition halt its advance toward the city of Uvira and that Rwanda immediately end its military support for the rebels and withdraw its forces from Congolese territory.", "In a joint statement, the International Contact Group for the Great Lakes region — chaired by France and including Belgium, Canada, Denmark, Germany, the Netherlands, Sweden, Switzerland and the United Kingdom — condemned the FRN offensive in the Ruzizi plain and the escalation of combat around Minembwe and the Hauts Plateaux, and called for humanitarian corridors and a pause in fighting so aid can reach civilians.", "The statement came on the first anniversary of the Washington Accords, the U.S.-brokered peace deal President Donald Trump signed with Congolese President Félix Tshisekedi and Rwandan President Paul Kagame on Dec. 4, 2025. A year on, Rwanda-backed rebels have seized the town of Luvungi in South Kivu on the road to Uvira, and at least 6,000 Congolese refugees have crossed into Burundi through the Gatumba border post, local officials said.", "Congolese Foreign Minister Thérèse Kayikwamba Wagner said follow-up meetings on the accords had been postponed for two consecutive months at Rwanda's request while its troops remained on Congolese soil. Analysts put implementation of the accords at 35 percent, with only 3 of 30 tasks completed, and the Congolese Interior Ministry recorded more than 354 killings and summary executions in North and South Kivu between September and November.", "The contact group also warned that the Ebola epidemic in the country — 12,550 confirmed cases and 6,209 deaths as of Dec. 2, according to the World Health Organization — remains a public health emergency, and that forced displacement and disrupted health services are hampering detection, treatment and contact tracing.", "The group urged the parties to resume negotiations in good faith under the Doha process and reaffirmed its commitment to Congo's sovereignty, unity and territorial integrity, citing U.N. Security Council resolutions 2773 and 2808."],src:"Reporting summarized from the U.S. Department of State, the Associated Press and the World Health Organization, Dec. 5, 2026.",url:"https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",url2:"https://political.org/2026/12/05/a-year-after-trump-touted-congo-rwanda-peace-accords-rebels-advance-on-uvira-and-thousands-flee/",url2label:"Political.org",url3:"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",url3label:"World Health Organization"},
+  drcicg:{time:"2:00 PM CST",stamp:"Dec 5, 2026 · 2:00 PM CST",breaking:false,status:"complete",kind:"news-summary",loc:"UVIRA, DR CONGO","audio":"assets/audio/drcicg.mp3","audio_fr":"assets/audio/fr/drcicg.mp3",cat:"world",kicker:"World · Africa · DR Congo",title:"World Powers Condemn Rebel Offensive in Eastern Congo as Peace Deal Marks One Year",dek:"Eleven governments and the EU demanded Rwanda stop backing the FRN rebels and withdraw its forces, as fighting around Minembwe and the Ruzizi plain drives thousands toward Burundi.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Uvira%2C_South_Kivu%2C_DR_Congo_%28DRC%29.jpg/960px-Uvira%2C_South_Kivu%2C_DR_Congo_%28DRC%29.jpg",alt:"An aerial view of Uvira on the shore of Lake Tanganyika",cap:"Uvira, on the shore of Lake Tanganyika in South Kivu, the city toward which rebels are advancing. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",byline:"YEE POST WORLD DESK · UVIRA, DR CONGO · Dec 5, 2026",body:["The United States, the European Union and nine other governments condemned the intensifying fighting in eastern Democratic Republic of Congo on Saturday, demanding that the FRN rebel coalition halt its advance toward the city of Uvira and that Rwanda immediately end its military support for the rebels and withdraw its forces from Congolese territory.", "In a joint statement, the International Contact Group for the Great Lakes region — chaired by France and including Belgium, Canada, Denmark, Germany, the Netherlands, Sweden, Switzerland and the United Kingdom — condemned the FRN offensive in the Ruzizi plain and the escalation of combat around Minembwe and the Hauts Plateaux, and called for humanitarian corridors and a pause in fighting so aid can reach civilians.", "The statement came on the first anniversary of the Washington Accords, the U.S.-brokered peace deal President Donald Trump signed with Congolese President Félix Tshisekedi and Rwandan President Paul Kagame on Dec. 4, 2025. A year on, Rwanda-backed rebels have seized the town of Luvungi in South Kivu on the road to Uvira, and at least 6,000 Congolese refugees have crossed into Burundi through the Gatumba border post, local officials said.", "Congolese Foreign Minister Thérèse Kayikwamba Wagner said follow-up meetings on the accords had been postponed for two consecutive months at Rwanda's request while its troops remained on Congolese soil. Analysts put implementation of the accords at 35 percent, with only 3 of 30 tasks completed, and the Congolese Interior Ministry recorded more than 354 killings and summary executions in North and South Kivu between September and November.", "The contact group also warned that the Ebola epidemic in the country — 12,550 confirmed cases and 6,209 deaths as of Dec. 2, according to the World Health Organization — remains a public health emergency, and that forced displacement and disrupted health services are hampering detection, treatment and contact tracing.", "The group urged the parties to resume negotiations in good faith under the Doha process and reaffirmed its commitment to Congo's sovereignty, unity and territorial integrity, citing U.N. Security Council resolutions 2773 and 2808."],src:"Reporting summarized from the U.S. Department of State, the Associated Press and the World Health Organization, Dec. 5, 2026.",url:"https://www.state.gov/releases/office-of-the-spokesman/2026/12/joint-statement-from-the-international-contact-group-for-the-great-lakes-region/",url2:"https://political.org/2026/12/05/a-year-after-trump-touted-congo-rwanda-peace-accords-rebels-advance-on-uvira-and-thousands-flee/",url2label:"Political.org",url3:"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",url3label:"World Health Organization"},
   tornado:{time:"2:00 PM CST",stamp:"Dec 5, 2026 · 2:00 PM CST",breaking:false,status:"complete",kind:"news-summary",loc:"DALLAS","audio":"assets/audio/tornado.mp3","audio_fr":"assets/audio/fr/tornado.mp3",cat:"houston",kicker:"Texas · Weather",title:"Tornadoes, Large Hail and Damaging Wind Likely Tonight From North Texas Into Arkansas",dek:"The Storm Prediction Center kept an enhanced risk over North and Northeast Texas, southern Oklahoma and Arkansas, with the tornado threat peaking after sunset as a low-level jet strengthens.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dusty_Cone_Tornado_near_Yuma%2C_CO.jpg/960px-Dusty_Cone_Tornado_near_Yuma%2C_CO.jpg",alt:"A large tornado churns under a wall cloud",cap:"A tornado churns near Yuma, Colorado (file photo). Photo: Stefan Klein, CC BY-SA 4.0, via Wikimedia Commons.",byline:"YEE POST STAFF · DALLAS · Dec 5, 2026",body:["Severe thunderstorms with tornadoes, large hail and damaging wind are likely late Saturday afternoon into the night from the southern Plains into the Ark-La-Tex and the lower Mississippi Valley, the National Weather Service's Storm Prediction Center said in its outlook issued Saturday morning.", "The center kept an enhanced risk — level 3 of 5 — over North and Northeast Texas, south-central and southeast Oklahoma, and southwest and central Arkansas, including the Dallas-Fort Worth area. The greatest potential for a strong tornado is in northeast Texas, far southern Oklahoma or southwest Arkansas, along the nose of a strengthening low-level jet.", "Storms are expected to develop in the late afternoon, with supercells bringing large hail from northwest Texas into southwestern Oklahoma. By early evening, the low-level jet over the Red River Valley is expected to strengthen rapidly, making conditions increasingly favorable for tornadoes along a corridor from near Wichita Falls, Texas, to Little Rock, Arkansas.", "The Fort Worth weather office said all modes of severe weather are possible, including tornadoes, particularly across North Texas on Saturday evening, and that the tornado threat may increase as the low-level jet strengthens, especially with storms that stay separate. The threat is expected to continue through the night and end from west to east overnight.", "On the center's probability maps, Dallas-Fort Worth sits in a 10 percent area for a tornado within 25 miles of any point, with 15 percent areas for large hail and damaging wind. A 30 percent wind area stretches farther northeast, from near Sherman toward Texarkana and Little Rock. As of midday Saturday, no tornado or severe thunderstorm watch was yet in effect for the area."],src:"Reporting summarized from the National Weather Service Storm Prediction Center, Dec. 5, 2026.",url:"https://www.spc.noaa.gov/products/outlook/day1otlk.html"},
   zhipu:{time:"2:00 AM CST",stamp:"Dec 5, 2026 · 2:00 AM CST",breaking:false,status:"complete",kind:"news-summary",loc:"WASHINGTON","audio":"assets/audio/zhipu.mp3","audio_fr":"assets/audio/fr/zhipu.mp3","cat":"tech","kicker":"Tech · Artificial Intelligence","title":"Blacklisted Chinese AI Firm Zhipu Trained Models on Nvidia-Powered Cloud, Researchers Say","dek":"New research shared with CNN traces the blacklisted Chinese AI developer to a cloud provider that lists Nvidia as the supplier of most of its chips — raising fresh questions about export controls days after Nvidia's chief was grilled in Congress.","img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Grafica_Nvidia_B200.jpg/960px-Grafica_Nvidia_B200.jpg","alt":"An Nvidia B200 graphics processor","cap":"An Nvidia B200 graphics processor. Photo: Javi, CC0, via Wikimedia Commons.","byline":"YEE POST TECH DESK · WASHINGTON · Dec 4, 2026","body":["A Chinese artificial-intelligence firm blacklisted by the U.S. Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN.","The firm, Zhipu, has played a central role in China's AI boom and is under growing U.S. scrutiny over accusations it contributes to China's hacking capabilities. Intelligence firm Tesari traced an extensive relationship between Zhipu and a Chinese cloud provider, Capital Online, using Chinese business records; Capital Online lists Nvidia as the supplier of the majority of its computing chips. CNN said it corroborated the findings through its own review of Chinese business records and media reports.","Zhipu's AI model is one of several that form part of a hacking tool U.S. officials suspect was used in a recent string of cyberattacks on federal agencies, including the CIA, CNN reported. The Commerce Department added Zhipu and its subsidiaries to its trade blacklist last year, barring it from buying advanced American chips or other technology without a U.S. government license.","The research does not identify the specific chip models Zhipu used, where they were located or when they were used, and it does not establish that any export-control rule was broken. Zhipu said in its December 2025 Hong Kong stock-market prospectus that it had not bought any Nvidia chips subject to U.S. export controls since August 2023. 'I don't see a legal pathway for someone like Zhipu to either use or hold American technology like the Nvidia chips that we're talking about,' Brian Andersen, Tesari's chief intelligence officer, told CNN.","The findings land days after Nvidia chief executive Jensen Huang was grilled for hours by senators over how the company's advanced chips reached China, and as U.S. officials accused several Chinese AI firms in September of industrial-scale theft of American AI trade secrets."],"src":"Reporting summarized from CNN, Dec. 4, 2026.","url":"https://www.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm?cid=external-feeds_iluminar_meta","url2":"https://www.newsmadeclear.com/en/news/blacklisted-zhipu-linked-to-cloud-provider-reliant-on-nvidia-chips-resea--1976a3fa-e2a5-483d-befd-a3d6be9de5e3","url2label":"NewsMadeClear"},
   lomick:{time:"2:00 AM CST",stamp:"Dec 5, 2026 · 2:00 AM CST",breaking:false,status:"complete",kind:"news-summary",loc:"AUSTIN, TEXAS","audio":"assets/audio/lomick.mp3","audio_fr":"assets/audio/fr/lomick.mp3","cat":"politics","kicker":"Politics · Texas","title":"Texas Bars Election Winner Lomick From State House Over 2011 Felony Convictions","dek":"Secretary of State Robert Howden ruled Democrat Ericka Lomick ineligible to serve the Fort Worth-area seat she won in November, a day after the Texas Supreme Court affirmed his authority to decide.","img":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg/960px-Texas_State_Capitol_-_Austin%2C_Texas_-_DSC07601.jpg","alt":"The Texas State Capitol in Austin","cap":"The Texas State Capitol in Austin. Photo: Daderot, CC0, via Wikimedia Commons.","byline":"YEE POST STAFF · AUSTIN, TEXAS · Dec 4, 2026","body":["Texas Secretary of State Robert Howden on Friday declared Democrat Ericka Lomick ineligible to serve in the Texas House of Representatives, blocking the winner of a Fort Worth-area seat from taking office because of federal felony convictions from 2011.","Lomick defeated Republican Alan Blaylock on Nov. 3 in both a special election to finish the term of former Rep. Nate Schatzline and the general election for the next two-year term in House District 93, which covers parts of Fort Worth, Saginaw and Haslet. She had suspended her campaign in late September after her criminal history surfaced, but her name stayed on the ballot and she won the most votes.","Court records show Lomick pleaded guilty in North Carolina in 2011 to three federal felonies — conspiracy to defraud the United States in a mortgage fraud scheme, bank fraud and conspiracy to commit money laundering — and was sentenced to 63 months in federal prison and ordered to pay $300,000 in restitution.","Howden acted a day after the Texas Supreme Court ruled that he had the authority to determine Lomick's eligibility. The court said completing a prison sentence and supervised release does not by itself remove the legal disabilities of a felony conviction, and that under Texas law convicted felons generally cannot hold public office unless they have been pardoned or otherwise had their rights restored. Blaylock had challenged her eligibility on Nov. 13.","Howden notified Lomick of the decision Friday and sent a separate letter to Gov. Greg Abbott certifying her ineligibility in both elections. The future of the seat is now uncertain weeks before the 2027 legislative session, and Abbott had not yet issued Lomick a certificate of election."],"src":"Reporting summarized from The New York Times, Fox 4 News and the Associated Press, Dec. 4, 2026.","url":"https://fox4news.com/news/texas-house-district-93-winner-ruled-ineligible-serve-over-past-felony-conviction","url2":"https://fox4news.com/news/democrat-who-won-texas-house-district-93-can-be-blocked-from-serving-over-past-felony-conviction-court-rules","url2label":"Fox 4"},
@@ -1536,7 +1506,7 @@ var ARTICLES = {
   world1:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"news-summary",audio:"assets/audio/world1.mp3",audio_fr:"assets/audio/fr/world1.mp3",cat:"world",kicker:"World · Ukraine",title:"Deadly Russian Strikes Hit Ukraine as NATO Debates Air Defense",dek:"Kharkiv's mayor said at least six people were killed in a strike on a bus station; Ukraine said Russia attacked with 77 drones overnight.",img:"https://yeepost.com/assets/zelenskyyaf.jpg",alt:"Ukrainian Air Force personnel in dress uniform beside their unit colors",cap:"Ukrainian Air Force personnel beside their unit's colors at a state awards ceremony in August 2025. NATO allies continue to debate intercepting threats over Ukraine. Photo: Office of the President of Ukraine, CC0, via Wikimedia Commons.",byline:"YEE POST WORLD DESK · Dec 2, 2026",body:["A deadly Russian attack wave hit Ukraine as NATO allies debated air defense, according to Dec. 2 reporting. Kharkiv Mayor Ihor Terekhov said at least six people were killed and another 12 injured in a Russian strike on a bus station in the city.","Ukraine's Air Force said Russia attacked with 77 drones overnight, and that air defenses downed 57 of them.","The strikes coincided with Polish proposals to intercept threats over Ukraine — an idea NATO has not agreed on — and with intensive U.S. involvement with Russia, Ukraine and Europe to secure a settlement.","The day's other global headlines included the UAE pulling out of a four-country group brokering an end to Sudan's civil war, and Pope Leo XIV condemning settler attacks on Catholic churches in the West Bank."],src:"Reporting summarized from Daily Fox News Early Edition and Russell Record headlines, Dec 2, 2026.",url:"https://dailyfoxnews.com/news/89597/early-edition-december-2-2026"},
   ford:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"news-summary",audio:"assets/audio/ford.mp3",audio_fr:"assets/audio/fr/ford.mp3",cat:"business",kicker:"Business · Autos",title:"Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",dek:"The recall leads a busy company-news day: Salesforce slumps, Snowflake raises its outlook, and Halliburton names a new CEO.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ford_F-150_%28fourteenth_generation%29_Rutesheimer_Autoschau_2025_DSC_9217.jpg/960px-Ford_F-150_%28fourteenth_generation%29_Rutesheimer_Autoschau_2025_DSC_9217.jpg",alt:"A gray Ford F-150 pickup truck",cap:"Company headlines from Dow Jones Newswires, Dec. 2. Photo: Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons.",byline:"YEE POST BUSINESS DESK · Dec 2, 2026",body:["Ford is recalling over 700,000 cars after two deaths from carbon monoxide poisoning, according to Dow Jones company headlines on Dec. 2 — the most urgent item in a packed day of corporate news.","Elsewhere, Salesforce stock slumped as a stronger dollar weighed on results; Snowflake raised its full-year view as AI demand boosted revenue; and American Eagle shares fell after third-quarter results missed expectations.","In Houston's backyard, Halliburton named Shannon Slocum to succeed Jeff Miller as president and CEO — a leadership change at one of the city's signature energy companies.","Owners affected by the Ford recall should watch for official notices and follow the manufacturer's remedy instructions."],src:"Reporting summarized from Dow Jones / Morningstar top company headlines, Dec 2, 2026.",url:"https://www.morningstar.com/news/dow-jones/202612029108/dow-jones-top-company-headlines-at-7-pm-et-salesforce-stock-slumps-as-stronger-dollar-will-weigh-on-results-flock"},
   story1:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"original",loc:"HOUSTON",audio:"assets/audio/story1.mp3",audio_fr:"assets/audio/fr/story1.mp3",cat:"stories",kicker:"Stories",title:"The Scholarship That Rode Into Town: How One Rodeo Check Changes a Texas Family",dek:"Behind the Rodeo's record $34.3 million education commitment is a simple machine — tickets in, tuition out — and generations of families it has carried.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/U.S._Naval_Academy_graduates_throw_their_caps_in_the_air_during_the_class_of_2013_graduation_and_commissioning_ceremony_May_24%2C_2013%2C_in_Annapolis%2C_Md_130524-N-AC887-010.jpg/960px-thumbnail.jpg",alt:"Graduates throwing their caps into the air",cap:"Caps in the air — the Rodeo's scholarship machine has run for generations in Houston. Photo: U.S. Navy / MCC Sam Shavers, public domain, via Wikimedia Commons.",byline:"YEE POST STORIES DESK · HOUSTON · Dec 2, 2026",body:["Every spring, Houston throws its biggest party — and quietly writes one of the biggest education checks in Texas. This year the number became official: a record $34.3 million committed to Texas education in 2027.","The machine behind it is disarmingly simple. Concert tickets, carnival rides, livestock auctions and corporate suites all feed the same pipeline, and out the other end come scholarships, grants and youth programs spread across the state.","For the families who receive them, a Rodeo scholarship is rarely just money. It is often the difference between a first-generation student enrolling or waiting — between a plan and a hope. Counselors in Harris County describe Rodeo awards arriving alongside school acceptances, turning both into a single decision a family can actually say yes to.","The Rodeo was named alongside another honor this week — Houston landing at No. 7 on a list of America's most fun cities. Locals tend to shrug at the ranking and point at the check instead. Fun is a weekend, they will tell you. Tuition is four years.","That is the story the headline number is really telling: a party that learned, decades ago, to pay its good times forward — and just had its most generous year yet."],src:"YEE Post Stories desk feature, based on the Dec. 2, 2026 Rodeo commitment reported by ABC13 Houston.",url:"https://www.extraextra.us/local/"},
-  story2:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"original",loc:"HOUSTON",audio:"assets/audio/story2.mp3",audio_fr:"assets/audio/fr/story2.mp3",cat:"stories",kicker:"Stories",title:"Night Shift on the Ship Channel: The Houston Workers Who Never See the Headlines They Make",dek:"An overnight ride along the Houston Ship Channel — the refineries, pilots and dock crews whose work powers the energy economy Congress just voted to expand.",img:"assets/front-ship-channel.jpg",alt:"Aerial view of the Houston Ship Channel and its container terminals",cap:"The Houston Ship Channel from above — the workplace behind the night shift. Photo: U.S. Army Corps of Engineers, public domain, via Wikimedia Commons.",byline:"YEE POST STORIES DESK · HOUSTON · Dec 2, 2026",body:["At 2 a.m., the Houston Ship Channel is the brightest place in Texas — a river of floodlights, flare stacks and slow-moving tankers, running a shift most of the city sleeps through.","This is the workforce behind the week's biggest headline. When Congress passed the Bipartisan American Affordability and Jobs Act — promising faster permits for energy projects and up to $1.5 trillion in new investment — it was, in practical terms, voting on the future of nights like this one.","Harbor pilots guide ships longer than skyscrapers are tall through a channel barely wider than the vessels themselves. Refinery operators watch walls of gauges through the quiet hours when a single alarm can wake a unit of a thousand people. Dock crews load and unload in a choreography timed to tides.","What the night shift wants from Washington is not complicated, workers say: projects that arrive on schedule, equipment that gets permitted before it is obsolete, and a grid that holds when August pushes Houston past 100 degrees.","Whether the new law delivers that is the story of the next five years on this channel. YEE Post will be reporting it from the night side — where the energy economy actually runs."],src:"YEE Post Stories exclusive. Background facts from the Dec. 2, 2026 energy-bill reporting (FOX News).",url:""},
+  story2:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"original",loc:"HOUSTON",audio:"assets/audio/story2.mp3",audio_fr:"assets/audio/fr/story2.mp3",cat:"stories",kicker:"Stories",title:"Night Shift on the Ship Channel: The Houston Workers Who Never See the Headlines They Make",dek:"An overnight ride along the Houston Ship Channel — the refineries, pilots and dock crews whose work powers the energy economy Congress just voted to expand.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Houston_Ship_Channel_Barbours_Cut.jpg/960px-Houston_Ship_Channel_Barbours_Cut.jpg",alt:"Aerial view of the Houston Ship Channel and its container terminals",cap:"The Houston Ship Channel from above — the workplace behind the night shift. Photo: U.S. Army Corps of Engineers, public domain, via Wikimedia Commons.",byline:"YEE POST STORIES DESK · HOUSTON · Dec 2, 2026",body:["At 2 a.m., the Houston Ship Channel is the brightest place in Texas — a river of floodlights, flare stacks and slow-moving tankers, running a shift most of the city sleeps through.","This is the workforce behind the week's biggest headline. When Congress passed the Bipartisan American Affordability and Jobs Act — promising faster permits for energy projects and up to $1.5 trillion in new investment — it was, in practical terms, voting on the future of nights like this one.","Harbor pilots guide ships longer than skyscrapers are tall through a channel barely wider than the vessels themselves. Refinery operators watch walls of gauges through the quiet hours when a single alarm can wake a unit of a thousand people. Dock crews load and unload in a choreography timed to tides.","What the night shift wants from Washington is not complicated, workers say: projects that arrive on schedule, equipment that gets permitted before it is obsolete, and a grid that holds when August pushes Houston past 100 degrees.","Whether the new law delivers that is the story of the next five years on this channel. YEE Post will be reporting it from the night side — where the energy economy actually runs."],src:"YEE Post Stories exclusive. Background facts from the Dec. 2, 2026 energy-bill reporting (FOX News).",url:""},
   story3:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"original",audio:"assets/audio/story3.mp3",audio_fr:"assets/audio/fr/story3.mp3",cat:"stories",kicker:"Stories",title:"The $17 Billion Question: Inside the Race to Build America's AI Factories",dek:"Google's Georgia campus, Nvidia's day on Capitol Hill, and the Texas towns deciding what a data-center boom is worth.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Wikimedia_Foundation_Servers-8055_15.jpg/960px-Wikimedia_Foundation_Servers-8055_15.jpg",alt:"Rows of servers inside a data center",cap:"Inside an AI data center — the new factory floor. Photo: Victorgrigas, CC BY-SA 3.0, via Wikimedia Commons.",byline:"YEE POST STORIES DESK · Dec 2, 2026",body:["The most important factory announcement of the week was not about cars or chips in the old sense. It was Google's plan to invest $17 billion in a new data-center campus in Georgia — another vast, power-hungry 'AI factory' joining a national building spree.","On Capitol Hill the same week, Nvidia CEO Jensen Huang spent 12 hours in a closed-door interview with House committees, insisting his company complied with export controls, while reports swirled that the administration has discussed taking a government stake in Nvidia itself.","For towns across Texas, the boom arrives as a practical question: a data center brings construction jobs, tax base and enormous electricity demand — and, once built, a surprisingly small permanent workforce. The permitting overhaul Congress just passed was written with exactly these projects in mind.","Investors, meanwhile, are splitting into two camps — cash-rich giants funding their own build-outs, and leveraged builders borrowing heavily against future AI demand. The selloff in AI debt since October shows how nervous the second camp makes the market.","The $17 billion question is whether the power, the permits and the payoff all arrive on the same schedule. This exclusive follows the money, the megawatts and the towns betting on both."],src:"YEE Post Stories exclusive. Facts from Dow Jones headlines and Argus briefing, Dec 1–2, 2026.",url:""},
   leopards:{stamp:"Dec 2, 2026",breaking:false,status:"complete",kind:"news-summary",loc:"KINSHASA",audio:"assets/audio/leopards.mp3",audio_fr:"assets/audio/fr/leopards.mp3",cat:"sports",kicker:"Sports · World Cup 2026",title:"DR Congo Qualify for First World Cup Since 1974 as Tuanzebe's Extra-Time Winner Beats Jamaica",meta:"Axel Tuanzebe's 100th-minute winner beat Jamaica 1-0 on March 31, sending DR Congo to the 2026 World Cup — their first in 52 years, in Group K with Portugal.",dek:"On March 31, 2026, Axel Tuanzebe's extra-time goal beat Jamaica 1–0 in Guadalajara and ended a 52-year absence that began in 1974. Then the Leopards went to North America and won their first World Cup match. This is how a nation's longest wait became its greatest summer.",img:"https://yeepost.com/assets/leopards.jpg",alt:"DR Congo players and staff celebrate on the pitch in Guadalajara behind a FIFA World Cup 2026 Qualified banner",cap:"The Leopards celebrate in Guadalajara after beating Jamaica — the win that ended a 52-year World Cup absence.",byline:"YEE POST SPORTS DESK · KINSHASA · Dec 2, 2026",body:["It took 100 minutes, a corner kick, and 52 years of waiting. On March 31, 2026, at the Akron Stadium near Guadalajara, defender Axel Tuanzebe bundled home the only goal of the night in extra time to beat Jamaica 1–0 — and the Democratic Republic of Congo, the Leopards, were going to the World Cup for the first time since 1974.","To understand what that goal meant, go back to 1974. The country was called Zaire then, and its team became the first from sub-Saharan Africa ever to reach a World Cup. The tournament itself was cruel — defeats to Scotland, Yugoslavia and Brazil, a 9–0 loss in the middle of it, and not a single goal scored. For two generations of Congolese fans, the World Cup was a story their grandfathers told: we were there once, at the very beginning — and then never again.","The road back ran through a qualifying campaign that kept finding new ways to test the country's nerves. DR Congo finished second in their CAF group behind Senegal, which sent them into a playoff gauntlet: Cameroon first, beaten; then mighty Nigeria, in a play-off semi-final that went to penalties — where coach Sébastien Desabre made the boldest call of the run, replacing first-choice goalkeeper Lionel Mpasi with Timothy Fayulu just for the shootout. Fayulu delivered, and the Leopards were one win from the World Cup.","That win came against Jamaica in Mexico, and when Tuanzebe's goal went in, Kinshasa erupted. The government declared the following Wednesday a public holiday, and celebrations rolled through the capital and the diaspora — from Brussels to Paris to Houston — into the early hours. Captain Chancel Mbemba led a squad built from homegrown talent and children of the diaspora, among them Yoane Wissa, Aaron Wan-Bissaka and Tuanzebe himself, and together they ended the longest wait in Congolese sport. DR Congo's qualification also completed a record ten African nations at the 2026 finals.","And the Leopards did not go to North America just to make up the numbers. Drawn in Group K, they opened by holding Cristiano Ronaldo's Portugal to a draw in Houston on June 17, pushed Colombia to the edge in a narrow defeat, then beat Uzbekistan 3–1 — two goals from Wissa — for the country's first-ever World Cup win and its first World Cup goals. Third place was enough: DR Congo reached the knockout rounds for the first time in its history, and even took the lead against England in the round of 32 in Atlanta before bowing out.","Fifty-two years after Zaire's pioneers, the Leopards came back and rewrote the story — this time with goals, a win, and a knockout game, and the famous fimbu celebration seen around the world. Congo is a football nation again, on the biggest stage there is."],src:"Reporting summarized from Sky Sports, CAF Online and USA Today coverage of DR Congo's 2026 World Cup campaign.",url:"https://www.skysports.com/football/news/13526766/democratic-republic-of-congo-how-the-leopards-qualified-for-their-first-world-cup-since-1974"},
   bakole:{stamp:"Dec 3, 2026",breaking:false,status:"complete",kind:"news-summary",loc:"CARDIFF",audio:"assets/audio/bakole.mp3",audio_fr:"assets/audio/fr/bakole.mp3",cat:"sports",kicker:"Sports · Boxing",title:"Deontay Wilder vs Martin Bakole: Date, Time and How to Watch on Netflix — Dec. 11 in Cardiff",meta:"Deontay Wilder faces Martin Bakole in a 10-round co-main under Fury vs Joshua on Friday, Dec. 11, 2026, at Principality Stadium in Cardiff, live on Netflix.",dek:"Congolese heavyweight Martin Bakole has taken the fight of his life on short notice — a 10-round clash with former WBC champion Deontay Wilder on Friday, December 11, at Cardiff's Principality Stadium, the co-main event under Fury vs. Joshua and streaming live on Netflix.",img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Deontay_Wilder_2018_%28cropped%29.jpg/960px-Deontay_Wilder_2018_%28cropped%29.jpg",alt:"Deontay Wilder speaking into a microphone at a press conference",cap:"Deontay Wilder, the former WBC heavyweight champion Martin Bakole faces on Dec. 11 in Cardiff. No free-licensed photo of Bakole is available. Photo: Zach Catanzareti Photo, CC BY-SA 2.0, via Wikimedia Commons.",byline:"YEE POST SPORTS DESK · CARDIFF · Dec 3, 2026",body:["Martin Bakole, the heavyweight from the Democratic Republic of Congo, has accepted the biggest fight of his career on short notice: a 10-round bout against former WBC champion Deontay Wilder on Friday, December 11, at Principality Stadium in Cardiff, Wales.","The fight is the co-main event on one of the biggest cards in years, headlined by Tyson Fury against Anthony Joshua. The Ring show streams live on Netflix at no extra cost to subscribers, putting Bakole in front of a global audience that rarely gets to see a Congolese fighter on this stage.","Bakole, 21-2-1 with 16 knockouts, got the call after Jai Opetaia withdrew with a hand injury. The timing could hardly be bigger for him: he has just signed with Dana White's Zuffa Boxing, so Cardiff is both a short-notice gamble and a coming-out party — a win would change his career overnight.","Across the ring stands one of the most feared punchers the heavyweight division has ever produced. Wilder, 45-4-1 with 43 knockouts, is 41 now, but the former long-reigning WBC champion built his reign on a right hand that ended fights in a single punch — and he has promised a dangerous, explosive showing against the Congolese challenger.","For Congo, this is a landmark night. A son of the DRC, sharing top billing under a Fury–Joshua main event in a packed stadium, carries the hopes of a boxing-mad nation that has waited decades for a heavyweight moment like this. Beat Wilder, and Bakole does not just win a fight — he puts Congolese boxing at the front of the line for a world title shot."],src:"Reporting summarized from The Ring, 'Wilder promises dangerous, explosive showing vs. Bakole' — cross-checked against ESPN's boxing schedule and Sherdog.",url:"https://www.ringmagazine.com/news/wilder-promises-dangerous-explosive-showing-vs-bakole-6Gjhvbwor21UqF6jHQEtDU"},
@@ -1818,12 +1788,6 @@ renderStoryLists();
         for(var i = 0; i < list.length; i++){ if(!arts[list[i]]){ ok = false; break; } }
       });
       if(!ok) return;
-      // Keep the edition's featured photographs available with the site.
-      ['story2', 'drcicg'].forEach(function(id){
-        if(arts[id] && ARTICLES[id] && ARTICLES[id].img.startsWith('assets/front-')){
-          arts[id].img = ARTICLES[id].img;
-        }
-      });
       ARTICLES = arts;
       if(lists.top) LIST_ORDER = lists.top;
       /* RF3: section lists are derived from the fresh articles by category
@@ -2191,7 +2155,7 @@ function stripeLinkForPlan(plan){
   if(p.indexOf('month') > -1) return STRIPE_LINKS.monthly;
   return STRIPE_LINKS.weekly;
 }
-function openStripeCheckout(plan){ window.open(stripeLinkForPlan(plan), '_blank', 'noopener'); }
+function openStripeCheckout(plan){ window.open(stripeLinkForPlan(plan), '_blank', 'noopener'); if(window.ypSuppressPopups) window.ypSuppressPopups(); }
 // Per-story URLs: the open article's id rides in the ?story= query parameter
 // (https://yeepost.com/?story=<id>), so each article has its own link.
 function ypStoryIdFromUrl(){
@@ -2708,7 +2672,7 @@ document.addEventListener('keydown', function(e){ if(e.key !== 'Enter' && e.key 
 // filter + search
 var currentFilter = 'all';
 // Each nav tab's filter maps to the on-page section it must land on.
-var YP_SECTIONS = {all:'sec-top', politics:'sec-politics', business:'sec-business', africa:'sec-africa', houston:'sec-houston', world:'sec-world', sports:'sec-sports', tech:'sec-tech', culture:'sec-culture', stories:'sec-stories', opinion:'sec-opinion'};
+var YP_SECTIONS = {all:'sec-top', politics:'sec-politics', business:'sec-business', houston:'sec-houston', world:'sec-world', sports:'sec-sports', tech:'sec-tech', culture:'sec-culture', stories:'sec-stories', opinion:'sec-opinion'};
 // ---- Section views (Stage 5): one layout per section ----
 // The nav filter no longer just scrolls to a block on the front page: each
 // section gets its own view, rendered from the real ARTICLES data. No
@@ -3367,7 +3331,7 @@ document.getElementById('newsForm').addEventListener('submit', function(e){
   if (!email) return;
   ypSaveSignup("", email, "Newsletter", "Briefing form").then(function (ok) {
     if (msgEl) msgEl.textContent = ok ? 'You’re on the list — welcome to YEE Post. The Morning Briefing arrives every morning.' : 'We couldn’t save your email just now — please try again.';
-    if (ok) form.reset();
+    if (ok) { form.reset(); if (window.ypSuppressPopups) window.ypSuppressPopups(); }
   });
 });
 
@@ -3421,11 +3385,11 @@ function applyLanguage(lang){
     var key = (f === "all") ? "front" : f;
     if(dict[key]) b.textContent = dict[key];
   });
-  var sub = document.getElementById("navSubscribe"); if(sub) sub.textContent = lang === "en" ? "Support YEE Post" : (dict.subscribe || "Support YEE Post");
+  var sub = document.getElementById("navSubscribe"); if(sub && dict.subscribe) sub.textContent = dict.subscribe;
   var si = document.getElementById("searchInput"); if(si && dict.search) si.placeholder = dict.search;
   var tl = document.querySelector(".ticker-label"); if(tl && dict.latest) tl.textContent = dict.latest;
-  var tag = document.querySelector(".masthead .tag"); if(tag) tag.textContent = lang === "en" ? "Independent news from Houston" : (dict.tag || "Independent news from Houston");
-  var th = document.querySelector(".tophead h2"); if(th) th.textContent = lang === "en" ? "Top stories" : (dict.top || "Top stories");
+  var tag = document.querySelector(".masthead .tag"); if(tag && dict.tag) tag.textContent = dict.tag;
+  var th = document.querySelector(".tophead h2"); if(th && dict.top) th.textContent = dict.top;
   // sidebar box heads (first span)
   document.querySelectorAll(".box-head").forEach(function(h){
     var first = h.querySelector("span"); if(!first) return;
@@ -3686,6 +3650,36 @@ function googleTranslateElementInit(){ try{ new google.translate.TranslateElemen
   </div>
 </div>
 
+<!-- SUBSCRIPTION POP-UP — tiers only, shown on arrival (timing in the pop-up manager script below) -->
+<div class="signup-overlay" id="signupOverlay" role="dialog" aria-modal="true" aria-labelledby="signupTitle">
+  <div class="signup-card sub-pop">
+    <button class="signup-close" id="signupClose" type="button" aria-label="Close subscription pop-up">✕</button>
+    <h3 id="signupTitle">Subscribe to YEE Post</h3>
+    <div class="pop-tiers">
+      <button type="button" class="pop-tier" data-plan="Weekly — $0.99/week"><span class="pop-tier-name">Weekly</span><span class="pop-tier-price">$0.99/week</span></button>
+      <button type="button" class="pop-tier" data-plan="Monthly — $3.99/month"><span class="pop-tier-name">Monthly</span><span class="pop-tier-price">$3.99/month</span></button>
+      <button type="button" class="pop-tier" data-plan="3 Months — $10.99"><span class="pop-tier-name">3 Months</span><span class="pop-tier-price">$10.99</span></button>
+      <button type="button" class="pop-tier" data-plan="6 Months — $19.99"><span class="pop-tier-name">6 Months</span><span class="pop-tier-price">$19.99</span></button>
+      <button type="button" class="pop-tier" data-plan="Yearly — $39.99/year"><span class="pop-tier-name">Yearly</span><span class="pop-tier-price">$39.99/year</span></button>
+    </div>
+  </div>
+</div>
+
+<!-- NEWSLETTER POP-UP — timed separately by the pop-up manager script below -->
+<div class="signup-overlay news-overlay" id="newsOverlay" role="dialog" aria-modal="true" aria-labelledby="newsPopTitle">
+  <div class="signup-card news-pop">
+    <button class="signup-close" id="newsClose" type="button" aria-label="Close newsletter pop-up">✕</button>
+    <h3 id="newsPopTitle">The YEE Post Morning Briefing</h3>
+    <p>The day’s top stories from Houston and around the world, in your inbox every morning — free. No card needed, ever.</p>
+    <form id="newsPopupForm">
+      <label class="flabel" for="newsPopupEmail">Email</label>
+      <input type="email" id="newsPopupEmail" required autocomplete="email" placeholder="you@example.com">
+      <button type="submit">Subscribe</button>
+      <p class="signup-msg" id="newsPopupMsg" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
 <script>
 /* YEE POST SIGNUPS (RF6) — signups POST to the YEE Post subscriber
    endpoint (a Google Apps Script web app writing to the YEE Post
@@ -3742,8 +3736,134 @@ function ypSaveSignup(name, email, type, source) {
   });
 })();
 
+/* ---- Pop-ups: subscription on arrival + timed newsletter ----
+   Owner's rules: (a) the subscription pop-up shows once on arrival.
+   (b) The newsletter pop-up shows at ~90 seconds, only if it has not
+   been shown yet this visit. (c) At 5 minutes, if the visitor is still
+   here and has not signed up, the newsletter pop-up shows once more,
+   and the subscription pop-up shows again only if it was never closed
+   this visit. (d) Caps: each pop-up shows at most twice per visit,
+   never less than 2 minutes after the previous pop-up, and never again
+   in a visit once it has been closed twice. (e) Subscribing to any
+   tier or joining the newsletter sets a persistent localStorage flag
+   that stops both pop-ups for good, on every later visit too. */
 var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq7LLtDZkl3oocJDiqiwTugo4MQd-wnNMrqgm4yyPYrnMdnQEhyC6DHjSFX/exec"; /* RF6: deployed Apps Script web app URL (see hidden_files/rf6-endpoint/DEPLOY.md). Live since Dec 5, 2026 — sign-ups POST to the subscriber Sheet; verified end to end Dec 5, 2026. */
-
+(function () {
+  var SUPPRESS_KEY = "yp_popups_done";
+  function suppressed() { try { return localStorage.getItem(SUPPRESS_KEY) === "1"; } catch (e) { return false; } }
+  function setSuppressed() { try { localStorage.setItem(SUPPRESS_KEY, "1"); } catch (e) {} }
+  window.ypSuppressPopups = function () {
+    setSuppressed();
+    var so = document.getElementById("signupOverlay");
+    var no = document.getElementById("newsOverlay");
+    if (so) so.classList.remove("open");
+    if (no) no.classList.remove("open");
+  };
+  var subOverlay = document.getElementById("signupOverlay");
+  var newsOverlay = document.getElementById("newsOverlay");
+  if (!subOverlay && !newsOverlay) return;
+  var state = {
+    sub:  { el: subOverlay,  shown: 0, closed: 0 },
+    news: { el: newsOverlay, shown: 0, closed: 0 },
+    openKind: null, lastShownAt: 0, queue: []
+  };
+  function readerBusy() {
+    var r = document.getElementById("overlay");
+    var i = document.getElementById("infoOverlay");
+    return (r && r.classList.contains("open")) || (i && i.classList.contains("open"));
+  }
+  function canShow(kind) {
+    var s = state[kind];
+    return !!s.el && !suppressed() && s.shown < 2 && s.closed < 2;
+  }
+  function doShow(kind) {
+    var s = state[kind];
+    s.el.classList.add("open");
+    s.shown++; state.openKind = kind; state.lastShownAt = Date.now();
+  }
+  function requestShow(kind) {
+    if (!canShow(kind)) return;
+    if (state.openKind) { if (state.queue.indexOf(kind) === -1) state.queue.push(kind); return; }
+    if (readerBusy()) { setTimeout(function () { requestShow(kind); }, 15000); return; }
+    var gap = Date.now() - state.lastShownAt;
+    if (state.lastShownAt && gap < 120000) {
+      setTimeout(function () { requestShow(kind); }, 120000 - gap + 250);
+      return;
+    }
+    doShow(kind);
+  }
+  function drainQueue() {
+    if (!state.queue.length) return;
+    requestShow(state.queue.shift());
+  }
+  function closePopup(kind) {
+    var s = state[kind];
+    if (s.el) s.el.classList.remove("open");
+    if (state.openKind === kind) state.openKind = null;
+    s.closed++;
+    setTimeout(drainQueue, 400);
+  }
+  function wire(kind, closeId) {
+    var s = state[kind];
+    if (!s.el) return;
+    var btn = document.getElementById(closeId);
+    if (btn) btn.addEventListener("click", function () { closePopup(kind); });
+    s.el.addEventListener("click", function (e) { if (e.target === s.el) closePopup(kind); });
+  }
+  wire("sub", "signupClose");
+  wire("news", "newsClose");
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (state.openKind) { closePopup(state.openKind); return; }
+    if (subOverlay && subOverlay.classList.contains("open")) { subOverlay.classList.remove("open"); state.sub.closed++; }
+    if (newsOverlay && newsOverlay.classList.contains("open")) { newsOverlay.classList.remove("open"); state.news.closed++; }
+  });
+  /* Tier buttons: open that plan's Stripe checkout (openStripeCheckout
+     sets the stop flag) and dismiss the pop-up. */
+  var tiers = subOverlay ? subOverlay.querySelectorAll(".pop-tier") : [];
+  Array.prototype.forEach.call(tiers, function (btn) {
+    btn.addEventListener("click", function () {
+      openStripeCheckout(btn.getAttribute("data-plan") || "Weekly — $0.99/week");
+      if (state.openKind === "sub") state.openKind = null;
+    });
+  });
+  /* RF6 — newsletter form: posts through ypSaveSignup when an endpoint
+     is configured, and only then is the confirmation shown. While no
+     endpoint is wired in, say so plainly and leave the pop-up open
+     (no stop flag, no auto-close). A failed POST shows an honest
+     error and also leaves the pop-up open. */
+  var nform = document.getElementById("newsPopupForm");
+  if (nform) nform.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var em = document.getElementById("newsPopupEmail");
+    var email = em ? em.value.trim() : "";
+    var msg = document.getElementById("newsPopupMsg");
+    if (!YP_NEWSLETTER_ENDPOINT) {
+      if (msg) msg.textContent = "Newsletter sign-up isn’t available yet — please check back soon. Thanks for reading YEE Post.";
+      return;
+    }
+    if (!email) return;
+    ypSaveSignup("", email, "Newsletter", "Newsletter popup").then(function (ok) {
+      if (!ok) { if (msg) msg.textContent = "We couldn’t save your email just now — please try again."; return; }
+      setSuppressed();
+      if (msg) msg.textContent = "You’re on the list — welcome to YEE Post.";
+      setTimeout(function () {
+        if (newsOverlay) newsOverlay.classList.remove("open");
+        if (state.openKind === "news") state.openKind = null;
+      }, 1800);
+    });
+  });
+  if (suppressed()) return;
+  /* (a) subscription pop-up on arrival */
+  setTimeout(function () { requestShow("sub"); }, 1400);
+  /* (b) newsletter pop-up at ~90 seconds, first show only */
+  setTimeout(function () { if (state.news.shown === 0) requestShow("news"); }, 90000);
+  /* (c) 5 minutes: newsletter again; subscription again only if never closed this visit */
+  setTimeout(function () {
+    requestShow("news");
+    if (state.sub.closed === 0) requestShow("sub");
+  }, 300000);
+})();
 
 /* =====================================================================
    BREAKING NEWS BANNER — DATA-DRIVEN (D4 rule, Dec 5, 2026)
@@ -4582,7 +4702,7 @@ var NAV_TOPICS = {
   function renderLatest(){
     var box = document.getElementById('latestList');
     if(!box || typeof LIST_ORDER === 'undefined' || typeof ARTICLES === 'undefined') return;
-    box.innerHTML = (typeof ypNewestIds === 'function' ? ypNewestIds(5) : LIST_ORDER.slice(0, 5)).map(function(id){
+    box.innerHTML = (typeof ypNewestIds === 'function' ? ypNewestIds(9) : LIST_ORDER.slice(0, 9)).map(function(id){
       var a = ARTICLES[id]; if(!a) return '';
       var t = (typeof timeFor === 'function') ? timeFor(id) : '';
       return '<article class="latest-item" data-open="' + id + '" data-cat="' + a.cat + '" data-title="' + a.title.toLowerCase().replace(/"/g, '&quot;') + '">' + (a.img ? '<img class="lt-thumb" src="' + a.img + '" alt=""' + ypImgAttrs(a, YP_IMG_SIZES.thumb64) + ' loading="lazy" decoding="async">' : '') + '<div>' + (t ? '<div class="lt-time">' + t + '</div>' : '') + '<div class="lt-kicker">' + a.kicker + '</div><h4>' + a.title + '</h4>' + (a.dek ? '<p class="lt-dek">' + a.dek + '</p>' : '') + '</div></article>';
@@ -4591,7 +4711,7 @@ var NAV_TOPICS = {
   function renderHero(){
     var slot = document.getElementById('heroSlot');
     if(!slot || typeof LIST_ORDER === 'undefined' || typeof ARTICLES === 'undefined') return;
-    var id = ARTICLES.story2 ? 'story2' : LIST_ORDER[0];
+    var id = LIST_ORDER[0];
     var a = ARTICLES[id];
     if(!a) return;
     slot.setAttribute('data-open', id); slot.setAttribute('tabindex', '0');
@@ -4612,10 +4732,10 @@ var NAV_TOPICS = {
   function renderSecondary(){
     var box = document.getElementById('secondaryList');
     if(!box || typeof LIST_ORDER === 'undefined' || typeof ARTICLES === 'undefined') return;
-    box.innerHTML = ['drcicg', 'ferregola'].filter(function(id){ return ARTICLES[id]; }).map(function(id){
+    box.innerHTML = LIST_ORDER.slice(1, 4).map(function(id){
       var a = ARTICLES[id]; if(!a) return '';
       var st = (typeof stampFor === 'function') ? stampFor(id) : '';
-      return '<article class="secondary-item" tabindex="0" data-open="' + id + '" data-cat="' + a.cat + '" data-title="' + a.title.toLowerCase().replace(/"/g, '&quot;') + '">' + (a.img ? '<img src="' + a.img + '" alt="' + (a.alt || '') + '"' + ypImgAttrs(a, "(max-width: 700px) 90vw, 360px") + ' loading="lazy" decoding="async">' : '') + '<div><div class="kicker gray">' + a.kicker + '</div><h4>' + a.title + '</h4>' + (a.dek ? '<p class="lt-dek">' + a.dek + '</p>' : '') + (st ? '<div class="time" style="margin-top:5px">' + st + '</div>' : '') + '</div></article>';
+      return '<article class="secondary-item" tabindex="0" data-open="' + id + '" data-cat="' + a.cat + '" data-title="' + a.title.toLowerCase().replace(/"/g, '&quot;') + '">' + (a.img ? '<img src="' + a.img + '" alt="' + (a.alt || '') + '"' + ypImgAttrs(a, YP_IMG_SIZES.thumb96) + ' loading="lazy" decoding="async">' : '') + '<div><div class="kicker gray">' + a.kicker + '</div><h4>' + a.title + '</h4>' + (a.dek ? '<p class="lt-dek">' + a.dek + '</p>' : '') + (st ? '<div class="time" style="margin-top:5px">' + st + '</div>' : '') + '</div></article>';
     }).join('');
   }
   function renderEditorsPicks(){
