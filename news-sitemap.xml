@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=uviratelecom</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
+      <news:title>Phone and Internet Cut Across the Ruzizi Plain as Fighting Closes on Uvira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tshisekedireshuffle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
+      <news:title>Tshisekedi Reshuffles Congo&#x27;s Army Command and Puts a General in Charge of the Kivus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=surideport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
+      <news:title>Immigration Judge Rules Georgetown Scholar Badar Khan Suri Can Be Deported</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=chesterice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
+      <news:title>He Won Asylum. ICE Still Holds Him in Pennsylvania While the Government Appeals.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pearlharbor85</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
+      <news:title>America Marks 85 Years Since Pearl Harbor as the Last Survivors Dwindle</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=deerbrook</loc>
     <news:news>
       <news:publication>
