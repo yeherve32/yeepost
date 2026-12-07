@@ -1,5 +1,173 @@
 {
  "articles": {
+  "tiktokdc": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/tiktokdc.mp3",
+   "audio_fr": "assets/audio/fr/tiktokdc.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 White House",
+   "title": "Trump Quietly Used $300 Million From TikTok Settlement to Pay for His Washington Makeover, Times Reports",
+   "dek": "The money, paid after TikTok settled a children's privacy case, went to projects including a White House ballroom and a 250-foot triumphal arch that two judges have blocked.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/WashMonument_WhiteHouse.jpg/960px-WashMonument_WhiteHouse.jpg",
+   "alt": "The Washington Monument and the White House in Washington",
+   "cap": "The Washington Monument and the White House in Washington. The Times reports settlement money paid by TikTok helped fund the president's makeover of the capital. Photo: U.S. Air Force Tech. Sgt. Andy Dunaway, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "The Trump administration has quietly used more than $300 million in settlement money paid by TikTok and other defendants in federal lawsuits to help pay for President Donald Trump's makeover of Washington, The New York Times reported on Sunday.",
+    "The Justice Department reached a $400 million settlement with TikTok and its parent company, ByteDance, in August over allegations the company violated federal children's privacy protections. Under the settlement, TikTok paid $300 million immediately, with a further $100 million conditioned on a 2019 consent decree being vacated.",
+    "The Washington Post had previously reported that the $300 million went into an Interior Department account managed by the Treasury Department, and that officials discussed directing the money to the president's construction projects. The Times reports the money has already been used, and that it includes payments from other defendants as well.",
+    "The projects include a planned 250-foot triumphal arch near Arlington National Cemetery, a White House ballroom and other work. The administration has not publicly specified the arch's cost or its complete funding sources, and two federal judges have blocked the arch project. Courts have also questioned the legality of using more than $330 million in private donations for the ballroom, saying the administration should have sought congressional funding and oversight.",
+    "The Justice Department acknowledged the use of the TikTok payment only after The Times noticed that a mysterious $300 million had appeared in a donations account and began tracing its origins. The settlement agreement said only that the money would be paid to the \u201cTreasurer of the United States,\u201d with no public notice that it would be used this way.",
+    "A Justice Department spokeswoman, Emily Covington, told The Times the maneuver was legal. \u201cThis is not the first settlement that has resulted in a public gift to DC beautification projects,\u201d she said. Democrats asked the administration last week to explain the source of the newly donated funds."
+   ],
+   "src": "Reporting summarized from The New York Times and The Washington Post, Dec. 6, 2026.",
+   "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+  },
+  "f16cause": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/f16cause.mp3",
+   "audio_fr": "assets/audio/fr/f16cause.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Iran \u00b7 F-16",
+   "title": "U.S. Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz",
+   "dek": "Central Command says a preliminary review found the jet was lost to \u201cincorrect targeting\u201d by another American aircraft; the Pentagon is retiring the term \u201cfriendly fire.\u201d",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg/960px-F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg",
+   "alt": "A U.S. Air Force F-16 Fighting Falcon takes off in the U.S. Central Command area of responsibility",
+   "cap": "An F-16 Fighting Falcon takes off in the U.S. Central Command region. Photo: Tech. Sgt. Noah J. Tancer, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "The United States military said on Sunday that the Air Force F-16 lost near the Strait of Hormuz on Friday was brought down by another American aircraft, giving its first public account of the incident after two days of competing claims.",
+    "\u201cCENTCOM\u2019s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft,\u201d U.S. Central Command said in a statement posted on social media. \u201cA full investigation into the circumstances of the incident is ongoing. The pilot remains in good condition.\u201d The command said the incident occurred in \u201ca highly dynamic operating environment\u201d and followed multiple drone and missile threats launched by Iran\u2019s Revolutionary Guard Corps toward commercial shipping and American forces in and near the strait.",
+    "The statement settles two days of conflicting accounts. On Saturday, Iran\u2019s armed forces said the jet had been mistakenly shot down by another American F-16, while the semi-official Mehr news agency said an Iranian air-defense system had downed it. Air and Space Forces Magazine first reported that American officials believed friendly fire was the cause, and Fox News reported the jet had been flying in a two-ship formation in what was described as a very kinetic situation.",
+    "The Pentagon is also retiring the language used for such incidents. Chief spokesman Sean Parnell said on Sunday that the Department of War would stop using the term \u201cfriendly fire\u201d \u2014 \u201cThere is nothing \u2018friendly\u2019 about so-called friendly fire,\u201d he said \u2014 and would use \u201cIncorrect Targeting\u201d instead, a decision made in consultation with President Trump. The pilot was recovered by an uncrewed American drone boat, the Saronic Corsair, less than an hour after ejecting over the water off Oman.",
+    "Central Command said separately on Sunday that an American military aircraft had fired precision munitions to disable a commercial tanker in the Gulf of Oman after its crew ignored warnings against breaking the American blockade of Iranian ports."
+   ],
+   "src": "Reporting summarized from Reuters, CNN and The Wall Street Journal, Dec. 6, 2026.",
+   "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
+  },
+  "drapatyi": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KYIV",
+   "audio": "assets/audio/drapatyi.mp3",
+   "audio_fr": "assets/audio/fr/drapatyi.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine",
+   "title": "Ukraine's Top General Says Front Has Stabilized and Sees 'Absolutely No Reason' for Talks With Russia",
+   "dek": "Gen. Mykhailo Drapatyi said Ukrainian losses have fallen by a quarter since July and Russian gains have slowed sharply, ruling out concessions or a freeze along the front line.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mykhailo_Drapatyi_2026.jpg",
+   "alt": "Gen. Mykhailo Drapatyi, commander-in-chief of Ukraine's armed forces",
+   "cap": "Gen. Mykhailo Drapatyi, commander-in-chief of Ukraine's armed forces, in 2026. Photo: Press Service of the Office of the President of Ukraine, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KYIV \u00b7 Dec 6, 2026",
+   "body": [
+    "Ukraine's top military commander said on Sunday that his forces have stabilized the front line and see \u201cabsolutely no reason\u201d to negotiate with Russia or to make concessions, in his first news conference since taking command in July.",
+    "\u201cThe situation on the line of the war, in the field of military operations, is positive today, not critical,\u201d Gen. Mykhailo Drapatyi said, according to Agence France-Presse and The New York Times. \u201cThere is absolutely no reason for us to sit down at the negotiating table or to grant any concession.\u201d",
+    "Drapatyi said Ukrainian soldiers killed or missing in action have fallen by 25 percent since July, and that Russian advances have been held back by reinforcing key areas of the front in the eastern Donbas. Russian troops have occupied about 1,700 square kilometres this year, he said, while Ukrainian forces have liberated more than 1,200 \u2014 the largest amount of land retaken during the full-scale war. An AFP analysis found the front barely moved in November, with Russia taking less than 20 square kilometres.",
+    "\u201cThere are no (Russian) gains, and there will be none by the New Year,\u201d Drapatyi said. He also said Ukraine lacks the manpower to retake all occupied territory in 2027 and 2028, and that he would press to revise rules on conscription exemptions and deferrals.",
+    "Freezing the war along the current front line would be a \u201cweak position,\u201d Drapatyi said, adding that Ukraine is ready to halt hostilities but not at the price of surrendering territory. He said air defences intercept about 80 percent of Russian Shahed drones despite shortages of anti-aircraft missiles.",
+    "The assessment came as CIA Director John Ratcliffe said Kyiv and Moscow are in a \u201cstrategic stalemate,\u201d with President Vladimir Putin unlikely to consider a diplomatic end to the war until at least next spring and poised to fight through the winter."
+   ],
+   "src": "Reporting summarized from The New York Times and Agence France-Presse, Dec. 6, 2026.",
+   "url": "https://www.newsefir.net/en/post/ukraine-army-chief-no-talks"
+  },
+  "sarkodie": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "audio": "assets/audio/sarkodie.mp3",
+   "audio_fr": "assets/audio/fr/sarkodie.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Ghana",
+   "title": "Sarkodie Says He No Longer Feels Safe After Men Claiming to Be Security Officers Searched His Accra Home",
+   "dek": "The Ghanaian rapper says about 20 men who identified themselves as National Security personnel entered his property, broke tiles and assaulted a representative; he has filed a police report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sarkodie-1.jpg/960px-Sarkodie-1.jpg",
+   "alt": "Sarkodie, the Ghanaian rapper",
+   "cap": "Sarkodie, the Ghanaian rapper. Photo: Owula_kpakpo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 ACCRA \u00b7 Dec 6, 2026",
+   "body": [
+    "Ghanaian rapper Sarkodie says he no longer feels safe after about 20 men who identified themselves as National Security personnel searched his property in a gated community in Accra, and he has lodged a formal police report over the operation.",
+    "In a statement posted on Saturday, the musician, born Michael Owusu Addo, said the men arrived at the property at about 4:22 p.m. on Thursday, December 3, while he was away from home. They told security staff at the estate gate that they were heading to the estate security office, but proceeded instead to his property, he said.",
+    "Some of the men wore vests marked CID, and his workers say no warrant or other official document authorizing the search was shown. Sarkodie said his lawyer was told the men were acting on a tip-off that cocaine had been hidden in a septic tank, and that they wanted to break through newly laid tiles to investigate. The explanation later shifted, he said, with the men claiming they had also received a tip-off that cash was buried beneath the concrete.",
+    "Sarkodie said the men went through almost all the villas on the property and left at about 7:48 p.m., saying they would return. He alleged that one of his representatives was assaulted after asking what was going on, suffering cuts to his lips, and said the incident was captured on video.",
+    "As of Saturday, National Security, the police and the CID had not responded publicly to his account, and the claims have not been independently confirmed. No cocaine or cash was reported to have been found during the operation.",
+    "Sarkodie said he respected the work of Ghana's security agencies but insisted their operations must respect the rights of citizens. He is asking who the men were, in what official capacity they acted and on what legal authority.",
+    "The allegation is the most serious story in African music this week, in a week that also brought the death of Uganda's Jose Chameleone, year-end streaming lists led by Ghana's Black Sherif and Nigeria's Asake, and a headline concert by Lasmid in Accra."
+   ],
+   "src": "Reporting summarized from QNC News, Ameyaw Debrah and AfroYard, Dec. 6, 2026.",
+   "url": "https://qncnews.com/2026/12/05/ghana-rapper-says-he-no-longer-feels-safe-after-men-claiming-to-be-security-officers-searched-his-accra-property/"
+  },
+  "southsudan": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JUBA",
+   "audio": "assets/audio/southsudan.mp3",
+   "audio_fr": "assets/audio/fr/southsudan.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 South Sudan",
+   "title": "IGAD Backs South Sudan's Long-Delayed Elections as Regional Task Force Steps In",
+   "dek": "The regional bloc reaffirmed support for the peace process ahead of the February 11 vote, while a joint African Union, IGAD and United Nations task force works to keep the transition on track.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Juba_City.jpg/960px-Juba_City.jpg",
+   "alt": "Juba, the capital of South Sudan",
+   "cap": "Juba, the capital of South Sudan. Photo: Rigan123, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 JUBA \u00b7 Dec 6, 2026",
+   "body": [
+    "The Intergovernmental Authority on Development, IGAD, has reaffirmed its support for South Sudan's peace process and political transition ahead of the country's long-delayed elections, now scheduled for February 11, 2027.",
+    "IGAD's Special Envoy for South Sudan, Ambassador Moussa Djama Ali, met Foreign Minister Cecilia Adut Manyok Adeng in Juba on Thursday to discuss preparations for the vote and regional efforts to support political stability, Dawan Africa reported.",
+    "The elections were initially scheduled for December 22, 2026, following several extensions of the transitional period, but the National Elections Commission announced another postponement in November, moving the date to February 11, 2027.",
+    "A joint African Union, IGAD and United Nations task force, launched in Addis Ababa on November 27 and led by former Tanzanian President Jakaya Kikwete, is working to support implementation of the 2018 Revitalized Peace Agreement, strengthen ceasefire monitoring and encourage political dialogue. President Salva Kiir was briefed on the task force on Wednesday.",
+    "The envoy told ruling party officials that IGAD was fully committed to supporting South Sudan through every stage of its first general elections, and noted that voter registration has already passed 2.5 million people. South Sudan's information minister has also urged the state broadcaster to give all candidates equal coverage.",
+    "The United Nations said in an October report that implementation of the peace agreement remained limited amid insufficient consensus on key decisions. Lam Akol Ajawin, president of the National Democratic Movement, has questioned whether the February timetable can be met."
+   ],
+   "src": "Reporting summarized from Dawan Africa, Juba Echo and DailyWatch Africa, Dec. 6, 2026.",
+   "url": "https://www.dawan.africa/news/igad-reaffirms-support-for-south-sudan-ahead-of-delayed-elections"
+  },
+  "delaneyhall": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEWARK, NEW JERSEY",
+   "audio": "assets/audio/delaneyhall.mp3",
+   "audio_fr": "assets/audio/fr/delaneyhall.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Immigration",
+   "title": "Homeland Security Agrees to Buy Newark's Delaney Hall Detention Center From GEO Group",
+   "dek": "County records show the federal government will purchase the 1,000-bed immigration facility for an undisclosed price, as New Jersey presses to close it and investigate three deaths there.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Newark_October_2016_001.jpg/960px-Newark_October_2016_001.jpg",
+   "alt": "The Newark skyline in New Jersey",
+   "cap": "Newark, New Jersey. Photo: King of Hearts, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 NEWARK \u00b7 Dec 6, 2026",
+   "body": [
+    "The Department of Homeland Security has agreed to buy Delaney Hall, the 1,000-bed immigration detention center in Newark, New Jersey, that the GEO Group owns and operates, according to county records first reported by the investigative outlet Project Salt Box.",
+    "A notice of settlement recorded with Essex County on November 12 names CPT Operating Partnership, a GEO Group subsidiary, as the seller and the federal government as the buyer. The document does not disclose a purchase price or say when the sale is expected to close.",
+    "ICE awarded GEO Group a 15-year, $1 billion contract last year to hold detainees at Delaney Hall. It is unclear whether GEO would keep running the facility if the sale goes through; GEO has sold several other detention centers to the federal government in recent months while retaining contracts to operate them.",
+    "New Jersey Governor Mikie Sherrill renewed her call to close the facility on Sunday. \u201cThis does not change the fact that Delaney Hall must be closed,\u201d her spokesperson said, adding that the state would continue to hold its operators accountable.",
+    "The planned purchase comes as New Jersey pursues a civil rights investigation into the facility. Attorney General Jennifer Davenport sued the department in November over unanswered subpoenas seeking medical and use-of-force records tied to the deaths of three men held there, and sued GEO in June after state health inspectors were repeatedly prevented from inspecting the site. Seven detainees filed a class-action lawsuit last week alleging dangerous, unsanitary conditions and inadequate medical care.",
+    "The acquisition is part of a broader administration strategy to bring privately operated immigration detention centers under federal ownership. GEO Group's founder has said federal ownership would give the company \u201cstronger credibility\u201d in court, based on the precedence of federal over state law."
+   ],
+   "src": "Reporting summarized from The New York Times, Project Salt Box and The Jersey Vindicator, Dec. 6, 2026.",
+   "url": "https://www.projectsaltbox.com/p/federal-government-agrees-to-buy"
+  },
   "baidoafighting": {
    "time": "7:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
@@ -189,33 +357,6 @@
    ],
    "src": "Reporting summarized from Reuters and The Associated Press, Dec. 6, 2026.",
    "url": "https://www.reuters.com/sports/basketball/rockets-dominate-suns-behind-alperen-senguns-35-point-double-double--flm-2026-12-06/"
-  },
-  "f16cause": {
-   "time": "6:00 PM CST",
-   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
-   "breaking": false,
-   "status": "developing",
-   "kind": "news-summary",
-   "loc": "WASHINGTON",
-   "audio": "assets/audio/f16cause.mp3",
-   "audio_fr": "assets/audio/fr/f16cause.mp3",
-   "cat": "world",
-   "kicker": "World \u00b7 Iran \u00b7 F-16",
-   "title": "U.S. Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz",
-   "dek": "Central Command says a preliminary review found the jet was lost to \u201cincorrect targeting\u201d by another American aircraft; the Pentagon is retiring the term \u201cfriendly fire.\u201d",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg/960px-F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg",
-   "alt": "A U.S. Air Force F-16 Fighting Falcon takes off in the U.S. Central Command area of responsibility",
-   "cap": "An F-16 Fighting Falcon takes off in the U.S. Central Command region. Photo: Tech. Sgt. Noah J. Tancer, U.S. Air Force, public domain, via Wikimedia Commons.",
-   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
-   "body": [
-    "The United States military said on Sunday that the Air Force F-16 lost near the Strait of Hormuz on Friday was brought down by another American aircraft, giving its first public account of the incident after two days of competing claims.",
-    "\u201cCENTCOM\u2019s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft,\u201d U.S. Central Command said in a statement posted on social media. \u201cA full investigation into the circumstances of the incident is ongoing. The pilot remains in good condition.\u201d The command said the incident occurred in \u201ca highly dynamic operating environment\u201d and followed multiple drone and missile threats launched by Iran\u2019s Revolutionary Guard Corps toward commercial shipping and American forces in and near the strait.",
-    "The statement settles two days of conflicting accounts. On Saturday, Iran\u2019s armed forces said the jet had been mistakenly shot down by another American F-16, while the semi-official Mehr news agency said an Iranian air-defense system had downed it. Air and Space Forces Magazine first reported that American officials believed friendly fire was the cause, and Fox News reported the jet had been flying in a two-ship formation in what was described as a very kinetic situation.",
-    "The Pentagon is also retiring the language used for such incidents. Chief spokesman Sean Parnell said on Sunday that the Department of War would stop using the term \u201cfriendly fire\u201d \u2014 \u201cThere is nothing \u2018friendly\u2019 about so-called friendly fire,\u201d he said \u2014 and would use \u201cIncorrect Targeting\u201d instead, a decision made in consultation with President Trump. The pilot was recovered by an uncrewed American drone boat, the Saronic Corsair, less than an hour after ejecting over the water off Oman.",
-    "Central Command said separately on Sunday that an American military aircraft had fired precision munitions to disable a commercial tanker in the Gulf of Oman after its crew ignored warnings against breaking the American blockade of Iranian ports."
-   ],
-   "src": "Reporting summarized from Reuters, CNN and The Wall Street Journal, Dec. 6, 2026.",
-   "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
   },
   "uaetanker": {
    "time": "6:00 PM CST",
@@ -6497,7 +6638,12 @@
  },
  "lists": {
   "top": [
+   "tiktokdc",
    "f16cause",
+   "drapatyi",
+   "sarkodie",
+   "southsudan",
+   "delaneyhall",
    "baidoafighting",
    "arkansastornado2",
    "trumpfedcut",
@@ -6676,6 +6822,8 @@
    "scotus"
   ],
   "politics": [
+   "delaneyhall",
+   "tiktokdc",
    "arkansastornado2",
    "blanchenvidia",
    "alabamastorms",
@@ -6788,6 +6936,8 @@
    "foofighters"
   ],
   "world": [
+   "southsudan",
+   "drapatyi",
    "gambiaconcedes",
    "baidoafighting",
    "riyadhclaim",
@@ -6899,6 +7049,7 @@
    "rtxspark"
   ],
   "culture": [
+   "sarkodie",
    "davidoresidency",
    "burnaboy10b",
    "lamonteyoung",
@@ -7124,6 +7275,11 @@
   "gambiaconcedes": 1,
   "burnaboy10b": 1,
   "davidoresidency": 1,
-  "rockets121": 1
+  "rockets121": 1,
+  "tiktokdc": 1,
+  "drapatyi": 1,
+  "sarkodie": 1,
+  "southsudan": 1,
+  "delaneyhall": 1
  }
 }
