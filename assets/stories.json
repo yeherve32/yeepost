@@ -1,5 +1,195 @@
 {
  "articles": {
+  "baidoafighting": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BAIDOA, SOMALIA",
+   "audio": "assets/audio/baidoafighting.mp3",
+   "audio_fr": "assets/audio/fr/baidoafighting.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Somalia",
+   "title": "Hospital Hit by Mortar Fire as Fighting Erupts in Somalia's Baidoa; One Killed, 28 Wounded",
+   "dek": "M\u00e9decins Sans Fronti\u00e8res says a mortar landed inside Bay Regional Hospital and gunfire struck its emergency room; the clashes are the fourth outbreak of violence in the city since August.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/2016_01_09_AMISOM_Ethiopian_Donation-7_%2823644011073%29.jpg/960px-2016_01_09_AMISOM_Ethiopian_Donation-7_%2823644011073%29.jpg",
+   "alt": "A displaced man carries food supplies in Baidoa, Somalia",
+   "cap": "A displaced man carries food supplies donated by African Union peacekeepers in Baidoa in 2016. The city is home to hundreds of thousands of people displaced by conflict and drought. Photo: AMISOM / Sabir Olad, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BAIDOA \u00b7 Dec 6, 2026",
+   "body": [
+    "Fighting erupted in and around Baidoa, in Somalia's South West State, early on Sunday morning, and a hospital supported by M\u00e9decins Sans Fronti\u00e8res was caught in the crossfire, the medical charity said.",
+    "A mortar landed inside the grounds of Bay Regional Hospital but did not explode, damaging a warehouse holding medical and logistical supplies, while a bullet struck the emergency room, MSF said. No staff were hurt.",
+    "One civilian was killed and 28 people were wounded, most of them civilians, the head of the hospital's emergency department, Dr. Abdikafi Omar Mohamud, told the Associated Press. MSF said 24 patients, including two children and three women, had reached the hospital since the fighting began around 4:30 a.m.",
+    "The fighting pits federal and state forces against fighters loyal to former South West State President Abdiaziz Hassan Mohamed, known as Laftagareen, after months of political tension over the region's leadership. South West State's security ministry blamed the Islamist militant group al Shabaab for the assault, while other accounts described a clash between government forces and Laftagareen loyalists.",
+    "MSF called on all sides to protect civilians and health facilities. Sunday's fighting was the fourth outbreak of violence in Baidoa since August, the charity said, and civilians have been harmed each time. Baidoa, about 245 kilometres northwest of Mogadishu, is home to hundreds of thousands of people displaced by conflict and drought."
+   ],
+   "src": "Reporting summarized from Reuters, the Associated Press and M\u00e9decins Sans Fronti\u00e8res, Dec. 6, 2026.",
+   "url": "http://www.msf.org/somalia-people-and-health-facilities-must-be-protected-amid-escalating-violence-baidoa-southwest"
+  },
+  "arkansastornado2": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SILOAM SPRINGS, ARKANSAS",
+   "audio": "assets/audio/arkansastornado2.mp3",
+   "audio_fr": "assets/audio/fr/arkansastornado2.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Arkansas \u00b7 Tornado",
+   "title": "Tornado That Tore Through Siloam Springs Rated EF-3 as Damage Tally Reaches 200 Buildings",
+   "dek": "Thirty-six people were treated at a hospital, four schools were damaged and half the city was without power after the overnight storm, officials said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Elkhorn_NE_tornado_damage.jpg/960px-Elkhorn_NE_tornado_damage.jpg",
+   "alt": "A home damaged by an EF3 tornado",
+   "cap": "EF3 damage to a home in Elkhorn, Nebraska, in 2024, of the kind surveyors found in Siloam Springs. Photo: National Weather Service (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 SILOAM SPRINGS \u00b7 Dec 6, 2026",
+   "body": [
+    "A preliminary survey found damage consistent with an EF-3 tornado in Siloam Springs, Arkansas, the National Weather Service said, after the storm tore through the city in the early hours of Sunday.",
+    "Dozens of people were injured and buildings were reduced to rubble, officials said. Thirty-six people were treated at a nearby hospital, Interim Fire Chief Jordan Jackson said at a news conference on Sunday. No deaths had been reported.",
+    "More than 200 homes, businesses and other buildings were damaged, many of them destroyed, including at least four schools, a temple and dozens of businesses. Thirty-five multifamily residences were destroyed, officials said.",
+    "About half the city was without power on Sunday afternoon, Mayor Judy Nation said. The Siloam Springs School District will remain closed through at least Wednesday while damage is assessed, the district said, and the city's annual Light Up Christmas Parade was cancelled.",
+    "Gov. Sarah Huckabee Sanders declared a state of emergency on Sunday in response to the storms. Radar estimates put the tornado on the ground between 12:25 a.m. and 12:30 a.m. CT, tracking northeast from West Siloam Springs, Oklahoma, into northern parts of the city.",
+    "The same storm system brought severe weather to Mississippi and Alabama through the day, with tornado watches in effect into the night across parts of Georgia and the Carolinas."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 6, 2026.",
+   "url": "https://www.cnn.com/2026/12/06/weather/arkansas-tornado-storm-threat?cid=external-feeds_iluminar_meta"
+  },
+  "trumpfedcut": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumpfedcut.mp3",
+   "audio_fr": "assets/audio/fr/trumpfedcut.mp3",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Federal Reserve",
+   "title": "Trump Demands a 'Giant' Fed Rate Cut Days Before a Meeting Expected to Raise Rates",
+   "dek": "The president says rates are 'far too high' and claims the country faces deflation; traders put the odds of a quarter-point hike this week above 95 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Eccles_Building_-_north_side.JPG/960px-Eccles_Building_-_north_side.JPG",
+   "alt": "The north face of the Marriner S. Eccles Federal Reserve Board Building in Washington",
+   "cap": "The north face of the Marriner S. Eccles Federal Reserve Board Building, home of the Federal Reserve's Board of Governors, in Washington. Photo: AgnosticPreachersKid, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "President Donald Trump called on the Federal Reserve on Sunday to deliver a \u201cgiant\u201d interest rate cut, days before the central bank's policy meeting, arguing that borrowing costs are far too high and blaming the Fed for a weak housing market.",
+    "\u201cWe don't need a little rate cut, we need a giant one,\u201d Trump wrote in a post on Truth Social, saying lower rates would free up money to pay down federal debt rather than pile up interest. He said there was \u201cno real inflation\u201d and claimed the country faced deflation instead.",
+    "The Federal Open Market Committee meets Tuesday and Wednesday, with its decision due at 2 p.m. ET on Wednesday. Markets are pricing in a roughly 96 percent chance of a quarter-point increase, which would lift the federal funds target range to 4.00 percent to 4.25 percent \u2014 the opposite of what the president is demanding.",
+    "Trump said he had spoken with Fed Chair Kevin Warsh, who he said told him the economy was the strongest it had been in a century, but conceded Warsh would likely tell him rates now had to rise. Fed Governor Christopher Waller has said he favours a half-point increase.",
+    "Bitcoin climbed about 8 percent after the president's post, according to TradingView, while rate traders looked past the demand: futures put a roughly two-in-three chance on a second hike in January.",
+    "The post was the second time in days that Trump has publicly pressed for lower rates, after saying in Phoenix on Thursday that the Fed needed to change its thinking."
+   ],
+   "src": "Reporting summarized from Seeking Alpha and TradingView, Dec. 6, 2026.",
+   "url": "https://seekingalpha.com/news/4679791-trump-calls-for-a-giant-fed-rate-cut-this-week"
+  },
+  "gambiaconcedes": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BANJUL",
+   "audio": "assets/audio/gambiaconcedes.mp3",
+   "audio_fr": "assets/audio/fr/gambiaconcedes.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 The Gambia",
+   "title": "Darboe Concedes in Gambia as Rivals Congratulate Barrow on Third Term",
+   "dek": "The opposition leader telephoned the president-elect to concede, and challengers called for national unity after a count that gave Barrow about 39 percent of the vote.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Ousainou_Darboe.png/960px-Ousainou_Darboe.png",
+   "alt": "Ousainou Darboe in 2019",
+   "cap": "Ousainou Darboe, leader of The Gambia's United Democratic Party, in 2019. Photo: Chronicle GM, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BANJUL \u00b7 Dec 6, 2026",
+   "body": [
+    "Gambia's main opposition leader, Ousainou Darboe, has conceded defeat to President Adama Barrow, telephoning the president-elect to acknowledge the result of Saturday's election and to pledge the cooperation of his supporters.",
+    "Darboe, of the United Democratic Party, told Barrow that The Gambia remained one nation bound by a common destiny despite political differences, and assured him of his supporters' cooperation, according to reports of the call.",
+    "Talib Ahmed Bensouda of the UNITE movement, independent candidate Isatou Touray and Ebrima Tabora Manneh of the People's Alliance Party also congratulated Barrow and called for national unity and political tolerance.",
+    "The Independent Electoral Commission announced final results from all 53 constituencies on Sunday: Barrow took about 39 percent of the vote to Darboe's roughly 34.5 percent, with Bensouda third on about 13 percent. Turnout was 68.8 percent, the commission said.",
+    "Barrow, who came to power a decade ago by defeating longtime ruler Yahya Jammeh, returns for a third five-year term despite earlier pledges to serve as a transitional leader and introduce a two-term limit. He told Reuters last week he would revive efforts to alter the constitution and introduce a presidential term limit if re-elected.",
+    "The commission said voting on Saturday was \u201cpeaceful and orderly,\u201d with Gambians casting their ballots by dropping marbles into metal drums, a system in use since the 1960s."
+   ],
+   "src": "Reporting summarized from Reuters and CTV Africa, Dec. 6, 2026.",
+   "url": "https://ctvafrica.com/barrows-re-election-political-rivals-congratulate-president-elect-call-for-national-unity/"
+  },
+  "burnaboy10b": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/burnaboy10b.mp3",
+   "audio_fr": "assets/audio/fr/burnaboy10b.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Burna Boy Passes 10 Billion Spotify Streams, a First for an African Lead Artist",
+   "dek": "The Nigerian star becomes the first African artist to pass the mark as a lead act, capping a year in which Afrobeats dominated the continent's streaming charts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Untold_2024_-Burna_Boy_%2853926047977%29_%28cropped%29.jpg/960px-Untold_2024_-Burna_Boy_%2853926047977%29_%28cropped%29.jpg",
+   "alt": "Burna Boy performing in 2024",
+   "cap": "Burna Boy performing at the Untold festival in Cluj-Napoca, Romania, in 2024. Photo: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 6, 2026",
+   "body": [
+    "Burna Boy has become the first African artist to surpass 10 billion streams on Spotify as a lead artist, a milestone that underlines how far Afrobeats has travelled from Lagos to the world's biggest stages.",
+    "The figure counts only streams where Burna Boy is the lead artist, not appearances as a featured guest, according to Afrobeats Magazine, which reported the milestone on Sunday.",
+    "The Grammy-winning singer, born Damini Ogulu in Port Harcourt, has spent the past decade turning Afrobeats into a global sound, from the album African Giant to stadium shows in London and New York and a collaboration with Shakira on the 2026 World Cup song.",
+    "The milestone lands in a year when African music has dominated the streaming charts at home: Tems closed 2026 as Africa's most-streamed artist on Apple Music, while Asake topped Spotify Nigeria's year-end lists, leading both the album and song charts."
+   ],
+   "src": "Reporting summarized from Afrobeats Magazine, Dec. 6, 2026.",
+   "url": "https://afrobeatsmagazine.com/burna-boy-becomes-first-african-artist-to-surpass-10-billion-spotify-lead-streams/"
+  },
+  "davidoresidency": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/davidoresidency.mp3",
+   "audio_fr": "assets/audio/fr/davidoresidency.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Davido Marks 15 Years in Music With Three-Night Lagos Residency",
+   "dek": "The 'ORIAD\u00c9' run at the Wole Soyinka Centre in Lagos from December 17 to 19 doubles as the first live Nigerian performance of his new album.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Davido_2024_%28cropped%29.jpg/960px-Davido_2024_%28cropped%29.jpg",
+   "alt": "Davido in 2024",
+   "cap": "Davido in 2024. Photo: Olamiposi Daniel, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 6, 2026",
+   "body": [
+    "Davido is marking 15 years in music with \u201cORIAD\u00c9: The Residency,\u201d a three-night concert run at the Wole Soyinka Centre for Culture and the Creative Arts in Lagos from December 17 to 19.",
+    "The residency will draw on songs from across Davido's catalogue alongside material from his Oriad\u00e9 project, and doubles as the first live Nigerian performance of the album.",
+    "The announcement lands as the year-end streaming charts confirm Afrobeats' biggest names on top: Tems is Africa's most-streamed artist on Apple Music for 2026, while Asake tops Spotify Nigeria's most-streamed artist list, leading both the album and song charts.",
+    "Davido, who broke through in 2011 and has spent 15 years at the top of Afrobeats, is one of the genre's defining stars, with a catalogue that has carried Nigerian pop to audiences on every continent.",
+    "The December run comes in the middle of Detty December, the festive season when Lagos fills with returning diaspora audiences and the city's concert calendar is at its busiest."
+   ],
+   "src": "Reporting summarized from Campus Business, Dec. 6, 2026.",
+   "url": "https://campusbusiness.com.ng/davido-marks-15-years-in-music-with-three-night-lagos-residency-as-tems-and-asake-lead-2026-streaming-charts/"
+  },
+  "rockets121": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/rockets121.mp3",
+   "audio_fr": "assets/audio/fr/rockets121.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 NBA \u00b7 Houston Rockets",
+   "title": "Sengun's 35 Points Power Rockets Past Suns for Sixth Straight Win",
+   "dek": "Houston swept a six-game homestand and improved to an NBA-best 13-1 at home with a 121-110 win over Phoenix at Toyota Center.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Toyota_Center_prior_to_the_2013_NBA_All_Star_Game.JPG/960px-Toyota_Center_prior_to_the_2013_NBA_All_Star_Game.JPG",
+   "alt": "The inside of Toyota Center in Houston",
+   "cap": "The inside of Toyota Center in Houston, hours before the 2013 NBA All-Star Game. Photo: Victor Araiza, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 HOUSTON \u00b7 Dec 6, 2026",
+   "body": [
+    "Alperen Sengun scored 35 points and the Houston Rockets beat the Phoenix Suns 121-110 on Sunday at Toyota Center, sweeping a six-game homestand and improving to an NBA-best 13-1 at home.",
+    "Sengun hit 15 of 25 shots and added 13 rebounds and eight assists, frustrating Phoenix in the paint as Houston outscored the Suns 60-46 inside and shot 52.3 percent from the field.",
+    "The Rockets, who have now won 11 of their last 13 games, built a 21-point halftime lead after shooting 63.4 percent in the first half, and Devin Booker's 26 points through three quarters could not bring Phoenix back.",
+    "Dejounte Murray, acquired by Phoenix in a trade with New Orleans last week, was ruled out as he continues his return to competition, delaying his Suns debut until at least Thursday's home game against Oklahoma City.",
+    "Houston's next test comes on the road: seven of the Rockets' remaining 10 games of 2026 will be played away from Toyota Center, starting Thursday at the Los Angeles Clippers."
+   ],
+   "src": "Reporting summarized from Reuters and The Associated Press, Dec. 6, 2026.",
+   "url": "https://www.reuters.com/sports/basketball/rockets-dominate-suns-behind-alperen-senguns-35-point-double-double--flm-2026-12-06/"
+  },
   "f16cause": {
    "time": "6:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
@@ -6308,6 +6498,13 @@
  "lists": {
   "top": [
    "f16cause",
+   "baidoafighting",
+   "arkansastornado2",
+   "trumpfedcut",
+   "gambiaconcedes",
+   "burnaboy10b",
+   "davidoresidency",
+   "rockets121",
    "uaetanker",
    "blanchenvidia",
    "riyadhclaim",
@@ -6479,6 +6676,7 @@
    "scotus"
   ],
   "politics": [
+   "arkansastornado2",
    "blanchenvidia",
    "alabamastorms",
    "hegsethbudget",
@@ -6555,6 +6753,7 @@
    "envoys"
   ],
   "business": [
+   "trumpfedcut",
    "bitcoincrash",
    "stocktrading235",
    "nvidiadelay",
@@ -6589,6 +6788,8 @@
    "foofighters"
   ],
   "world": [
+   "gambiaconcedes",
+   "baidoafighting",
    "riyadhclaim",
    "uaetanker",
    "f16cause",
@@ -6670,6 +6871,7 @@
    "world1"
   ],
   "sports": [
+   "rockets121",
    "michiganfire",
    "mancity",
    "verstappen",
@@ -6697,6 +6899,8 @@
    "rtxspark"
   ],
   "culture": [
+   "davidoresidency",
+   "burnaboy10b",
    "lamonteyoung",
    "stonebwoy",
    "grampsmorgan",
@@ -6913,6 +7117,13 @@
   "blanchenvidia": 1,
   "riyadhclaim": 1,
   "lamonteyoung": 1,
-  "michiganfire": 1
+  "michiganfire": 1,
+  "baidoafighting": 1,
+  "arkansastornado2": 1,
+  "trumpfedcut": 1,
+  "gambiaconcedes": 1,
+  "burnaboy10b": 1,
+  "davidoresidency": 1,
+  "rockets121": 1
  }
 }
