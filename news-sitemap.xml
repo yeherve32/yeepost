@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=trumptroops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Trump Threatens to Pull U.S. Troops From Three Continents and Cut Ukraine Aid if the Government Shuts Down</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranvictory</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Top U.S. Commander Asks What &#x27;Victory&#x27; in Iran Looks Like, Exposing Doubts Over the War&#x27;s Course</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=murphystroke</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Sen. Chris Murphy Posts First Video Since Stroke, Says He Is Leaving Rehab and Heading Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=baluchiconfession</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Military Appeals Court Overturns Torture Ruling and Restores Key Confession in 9/11 Case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cubapilot</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Pilot Who Dropped Leaflets Over Havana Says He Is Alive and Hiding in the Everglades</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nickiminaj</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
+      <news:title>Nicki Minaj Urges Nigerians to &#x27;Vote in Peace&#x27; in 2027, Telling the Diaspora to Call Home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ghanaorder</loc>
     <news:news>
       <news:publication>
