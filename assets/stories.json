@@ -1,5 +1,107 @@
 {
  "articles": {
+  "g20africa": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ADDIS ABABA",
+   "audio": "assets/audio/g20africa.mp3",
+   "audio_fr": "assets/audio/fr/g20africa.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 U.S. Diplomacy",
+   "title": "Nigeria and Kenya Invited to Trump's G20 Summit as South Africa Is Left Out",
+   "dek": "President Bola Tinubu of Nigeria and President William Ruto of Kenya are the only African leaders invited to the Miami summit on Dec. 14\u201315; South Africa, a founding member, was deliberately left off the guest list.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/President_Ruto_Potrait_2022_%28cropped%29.jpg/960px-President_Ruto_Potrait_2022_%28cropped%29.jpg",
+   "alt": "Kenya's President William Ruto, in his official portrait",
+   "cap": "President William Ruto of Kenya. Ruto and Nigeria's President Bola Tinubu are the only African leaders invited to the G20 summit in Miami. Photo: Government of Kenya, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 ADDIS ABABA \u00b7 Dec 7, 2026",
+   "body": [
+    "Nigeria and Kenya are the only African countries among the 15 non-member nations invited to the 2026 G20 Leaders' Summit in Miami on Dec. 14\u201315, at Trump National Doral. President Bola Tinubu of Nigeria has confirmed he will attend, his spokesman said, and President William Ruto of Kenya has also received an invitation.",
+    "The invitations give the two countries a direct seat with the leaders of the world's largest economies on trade, investment, infrastructure financing, debt and access to international capital, although taking part does not confer permanent G20 membership. The African Union has been a permanent member of the forum since 2023, so the continent keeps collective representation as well.",
+    "The guest list underlines the deliberate exclusion of South Africa, a founding G20 member. President Donald Trump announced in November 2025 that South Africa would not be invited to the Miami summit, after nearly two years of deteriorating relations following the G20 gathering South Africa hosted in Johannesburg. The South African Presidency called the move punitive and based on misinformation. The dispute followed Trump's claims of persecution of white South Africans, accusations Pretoria has repeatedly rejected.",
+    "Ethiopia, which was invited to the 2025 gathering in Johannesburg, is also absent from this year's guest list. Washington's relations with Abuja are strained as well: in November 2025 the Trump administration designated Nigeria a Country of Particular Concern over religious freedom, citing violence against Christian communities, a characterization Nigeria rejected."
+   ],
+   "src": "Reporting summarized from Addis Standard and Business Insider Africa, Dec. 7, 2026.",
+   "url": "https://addisstandard.com/brief/n-61791/"
+  },
+  "frndouble": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "assets/audio/frndouble.mp3",
+   "audio_fr": "assets/audio/fr/frndouble.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Congo Rebels Accuse Great Lakes Contact Group of Double Standards in DRC War",
+   "dek": "Corneille Nangaa's movement says the Contact Group condemns its advance on Uvira while excusing government offensives around Minembwe \u2014 as fighting in South Kivu drives more families from their homes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/703A2617_MONUSCO_peacekeepers_in_Beni_during_General_Martins_Filho%27s_visit_%2848048247236%29.jpg/960px-703A2617_MONUSCO_peacekeepers_in_Beni_during_General_Martins_Filho%27s_visit_%2848048247236%29.jpg",
+   "alt": "MONUSCO peacekeepers in Beni, North Kivu",
+   "cap": "MONUSCO peacekeepers in Beni, North Kivu, in June 2019. The FRN accused the Great Lakes Contact Group of double standards over the fighting in eastern Congo. Photo: MONUSCO Photos / Michael Ali, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 KINSHASA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Front for the Refoundation of the Nation (FRN) has accused the International Contact Group for the Great Lakes region of double standards in eastern Democratic Republic of Congo, saying the body condemns the movement's advance on Uvira while overlooking alleged government offensives around Minembwe and the Hauts Plateaux. In a communiqu\u00e9 dated Dec. 6, FRN vice president Corneille Nangaa rejected the group's Dec. 5 call to halt the advance toward Uvira.",
+    "The Contact Group \u2014 Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, the United Kingdom and the United States \u2014 had condemned the intensified fighting, called on the FRN to stop its advance toward Uvira, and urged all sides to respect ceasefire commitments, open humanitarian corridors and accept a humanitarian pause.",
+    "Nangaa accused Kinshasa and Burundi of deploying thousands of troops, allied armed groups, drones and fighter jets around Minembwe, and alleged a humanitarian blockade there was restricting supplies and causing deaths from starvation. He said Kinshasa had ignored a humanitarian-pause proposal from the U.N. peacekeeping mission, MONUSCO, and a separate proposal from Qatar, which is mediating the Doha peace talks. The allegations have not been independently established.",
+    "The FRN also objected to the group's language on foreign military contractors, saying it should condemn the use of mercenaries outright rather than describe them as private military companies, and alleged mercenaries were operating drones used in attacks on civilians. Despite the criticism, the movement said it remained committed to the peace process and the ceasefire \u2014 while warning that any attack on its positions or on civilians would draw \u201ca proportionate response.\u201d"
+   ],
+   "src": "Reporting summarized from The Kampala Report, Dec. 7, 2026.",
+   "url": "https://www.thekampalareport.com/latest/africa/2026120772675/frn-accuses-great-lakes-contact-group-of-double-standards-in-drc-war.html"
+  },
+  "rema2b": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/rema2b.mp3",
+   "audio_fr": "assets/audio/fr/rema2b.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Rema's \u201cCalm Down\u201d Becomes First African-Led Song to Pass 2 Billion Spotify Streams",
+   "dek": "The hit with Selena Gomez, recorded at two billion streams on Sunday, is the most-streamed African song ever on the platform \u2014 and the first led by an African artiste to reach the mark.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Rema_at_2019_LFW_%28cropped%29.png/960px-Rema_at_2019_LFW_%28cropped%29.png",
+   "alt": "Rema at Lagos Fashion Week in 2019",
+   "cap": "Rema at Lagos Fashion Week in 2019. His song \u201cCalm Down\u201d with Selena Gomez is the first led by an African artiste to pass two billion Spotify streams. Photo: Thealfe Studios, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Rema and Selena Gomez's \u201cCalm Down\u201d has passed two billion streams on Spotify, becoming the first song led by an African artiste to reach the milestone on the platform \u2014 and the most-streamed African song of all time there. The achievement was recorded on Sunday, Dec. 6.",
+    "Rema first released \u201cCalm Down\u201d in February 2022; the remix with Gomez followed that August and carried the song to a wider global audience.",
+    "The track already made history in September 2023 as the first led by an African artiste to pass one billion Spotify streams and enter the platform's Billions Club. It peaked at No. 3 on the Billboard Hot 100 and spent 58 consecutive weeks at No. 1 on Billboard's U.S. Afrobeats Songs chart."
+   ],
+   "src": "Reporting summarized from Click Naija, Dec. 7, 2026.",
+   "url": "https://clicknaija.gov.ng/rema-and-selena-gomezs-calm-down-becomes-first-african-led-song-to-hit-2-billion-spotify-streams/"
+  },
+  "globes2027": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BEVERLY HILLS",
+   "audio": "assets/audio/globes2027.mp3",
+   "audio_fr": "assets/audio/fr/globes2027.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Film",
+   "title": "The Odyssey Leads Golden Globe Nominations With Nine as Awards Season Opens",
+   "dek": "Christopher Nolan's \u201cThe Odyssey\u201d leads all films with nine nominations, including best drama picture and best actor for Matt Damon; \u201cBeef\u201d tops television with five.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/DamonFamily-byPhilipRomano_%28cropped_and_straightened%29.jpg/960px-DamonFamily-byPhilipRomano_%28cropped_and_straightened%29.jpg",
+   "alt": "Matt Damon at the New York premiere of The Odyssey",
+   "cap": "Matt Damon at the New York premiere of \u201cThe Odyssey\u201d in July 2026. The film leads the 2027 Golden Globe nominations with nine. Photo: Philip Romano, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 BEVERLY HILLS \u00b7 Dec 7, 2026",
+   "body": [
+    "The nominations for the 84th Golden Globe Awards were announced on Monday morning, opening the 2027 awards season. Christopher Nolan's \u201cThe Odyssey\u201d leads all films with nine nominations, including best motion picture \u2014 drama and best actor in a drama for Matt Damon.",
+    "The drama-picture race also includes \u201cAll of a Sudden,\u201d \u201cClub Kid,\u201d \u201cFjord,\u201d \u201cLa Bola Negra\u201d and \u201cPossible Love\u201d; the musical-or-comedy field includes \u201cThe Debut,\u201d \u201cI Play Rocky,\u201d \u201cThe Invite,\u201d \u201cObsession,\u201d \u201cProject Hail Mary\u201d and \u201cWild Horse Nine.\u201d Sylvester Stallone will receive the Cecil B. DeMille Award for lifetime achievement.",
+    "On television, \u201cBeef\u201d leads with five nominations. Cara Delevingne and Mike Colter announced the nominees in Beverly Hills. The ceremony airs Sunday, Jan. 10, 2027, on CBS and Paramount+, with Nikki Glaser returning as host for a third year."
+   ],
+   "src": "Reporting summarized from Entertainment Weekly, People and JustJared, Dec. 7, 2026.",
+   "url": "https://ew.com/2027-golden-globes-nominations-announced-12351493"
+  },
   "sanantonioice": {
    "time": "6:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
@@ -7979,6 +8081,10 @@
  },
  "lists": {
   "top": [
+   "g20africa",
+   "frndouble",
+   "rema2b",
+   "globes2027",
    "sanantonioice",
    "whitmireice",
    "teslaspacex",
@@ -8347,6 +8453,8 @@
    "foofighters"
   ],
   "world": [
+   "g20africa",
+   "frndouble",
    "houthiriyadh",
    "nigeriaebola",
    "ebolamodel",
@@ -8488,6 +8596,8 @@
    "rtxspark"
   ],
   "culture": [
+   "rema2b",
+   "globes2027",
    "godley",
    "grammys2027",
    "tanzaniaband",
@@ -8774,6 +8884,10 @@
   "whitmireice": 1,
   "teslaspacex": 1,
   "houthiriyadh": 1,
-  "buffalotrial": 1
+  "buffalotrial": 1,
+  "g20africa": 1,
+  "frndouble": 1,
+  "rema2b": 1,
+  "globes2027": 1
  }
 }
