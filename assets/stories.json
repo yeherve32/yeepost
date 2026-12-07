@@ -1,5 +1,135 @@
 {
  "articles": {
+  "plateau98": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS",
+   "audio": "assets/audio/plateau98.mp3",
+   "audio_fr": "assets/audio/fr/plateau98.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Death Toll Reaches 98 in Plateau State Attacks as Tinubu Orders Military Offensive",
+   "dek": "Community leaders say 98 people were buried in a mass ceremony after coordinated attacks on villages in Barkin Ladi; 11 people are still missing and more than 2,000 homes were destroyed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Jos_plateau.jpg/960px-Jos_plateau.jpg",
+   "alt": "The city of Jos, capital of Plateau State, seen from above",
+   "cap": "The city of Jos, capital of Plateau State. The attacks struck villages in Barkin Ladi, south-west of the city. Photo: Ishaku Ajeje, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 JOS \u00b7 Dec 7, 2026",
+   "body": [
+    "The death toll from coordinated attacks on farming communities in Nigeria's Plateau State has risen to 98, community leaders said on Sunday, after search teams recovered more bodies from villages in the Barkin Ladi area. Eleven people are still missing, and more than 2,000 homes have been destroyed.",
+    "Dalyop Mwantiri, national president of the Berom Youth Moulders Association, said the 98 victims had been given a mass burial. Nine members of one family were among those killed in the Gindin Akwati community. The attacks began on Thursday and escalated on Friday across several villages in the Gashish and Ropp districts, including Kakuruk, Kuzen, Kura Berom, Ngar, Kachin and Rakok.",
+    "The revised toll is well above the 80 deaths reported earlier, when the local government chairman said 52 bodies had been recovered in Gindi Akwati and 28 more in nearby Gashish. Amnesty International had first put the toll at 72. Security agencies have not yet released an updated official figure, and the community's count has not been independently verified.",
+    "President Bola Tinubu has ordered an intensified military offensive and a full investigation into the killings, his office said on Sunday, with more troops to be deployed and those responsible to be arrested and prosecuted. The presidency confirmed five security operatives were among the dead. Fresh attacks were reported on Saturday in the Bet and Zargwok communities, where three people were killed, even as the state governor visited the area.",
+    "Amid the violence, the children of a Muslim cleric in the area sheltered residents fleeing the attacks, continuing a legacy left by their father, who once protected about 200 Christians during earlier unrest."
+   ],
+   "src": "Reporting summarized from ThisDay, Chronicle.ng and the Associated Press, Dec. 7, 2026.",
+   "url": "https://thisday.com.ng/plateau-attacks-98-killed-2000-homes-destroyed-as-imams-children-shelter-fleeing-residents/"
+  },
+  "tulsaice": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TULSA",
+   "audio": "assets/audio/tulsaice.mp3",
+   "audio_fr": "assets/audio/fr/tulsaice.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration",
+   "title": "Tulsa's New Jail Deal Puts Every City Arrestee Through an Immigration Screening",
+   "dek": "With the city jail closed, everyone arrested on municipal charges now goes to the county jail, where a federal 287(g) agreement means every booking gets an immigration check.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Downtown_Tulsa_Southern_Skyline_%28139612991%29.jpeg/960px-Downtown_Tulsa_Southern_Skyline_%28139612991%29.jpeg",
+   "alt": "The downtown Tulsa skyline",
+   "cap": "Downtown Tulsa. Everyone arrested on a city charge is now booked into the county jail, where immigration status is checked. Photo: Korben T, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 TULSA \u00b7 Dec 7, 2026",
+   "body": [
+    "Tulsa's new five-year agreement for jail services means that everyone arrested on a city charge will now be screened for immigration status, after the city closed its own jail in July and moved all detentions to the Tulsa County jail.",
+    "Under the agreement with the Tulsa County Sheriff's Office, people arrested on municipal charges are taken to the David L. Moss Criminal Justice Center, where the sheriff's office has run a federal 287(g) jail enforcement agreement with U.S. Immigration and Customs Enforcement since 2007. Every person booked into the jail is checked against immigration records, with no discretion for jail staff over who is screened.",
+    "Mayor Monroe Nichols has said repeatedly that Tulsa police are not immigration enforcement and are not cross-deputized with ICE. But immigrant advocates say the arrangement still amounts to cooperation, because even a low-level arrest can now lead to an immigration screening and possible deportation. \u201cThe fear that\u2019s put through the community is immense,\u201d one advocate said.",
+    "The sheriff's office also signed a separate 287(g) agreement this year allowing nine deputies to make immigration arrests, though the sheriff says none of them are on patrol and the county does not conduct what he called \u201capprehensions\u201d of undocumented immigrants. The city's detention agreement was finalized in November and runs through 2031."
+   ],
+   "src": "Reporting summarized from the Tulsa Flyer, Dec. 7, 2026.",
+   "url": "https://tulsaflyer.org/2026/12/07/government/post/david-l-moss-ice-screenings/"
+  },
+  "agapeband": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAR ES SALAAM",
+   "audio": "assets/audio/agapeband.mp3",
+   "audio_fr": "assets/audio/fr/agapeband.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Tanzania",
+   "title": "Nine Members of Tanzania's Agape Gospel Band Killed in Kilimanjaro Road Crash",
+   "dek": "Eight musicians died at the scene on Sunday and the ninth died in hospital on Monday morning; the group was travelling to a ministry engagement in Arusha.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Look_at_Mt._Meru_Arusha_Tanzania.jpg/960px-Look_at_Mt._Meru_Arusha_Tanzania.jpg",
+   "alt": "Mount Meru rising above Arusha, Tanzania",
+   "cap": "Mount Meru above Arusha, the city the Agape Gospel Band was travelling to when the crash happened. Photo: Phase9, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 DAR ES SALAAM \u00b7 Dec 7, 2026",
+   "body": [
+    "Nine members of Tanzania's Agape Gospel Band have died after the vehicle carrying them to a ministry engagement in Arusha collided head-on with a lorry in the Kilimanjaro region on Sunday. Eight died at the scene; the ninth, Daniel Baizire, died early on Monday morning in hospital in Moshi.",
+    "The crash happened at about 1 p.m. on Sunday in Mwanga District, near Kisangara, on the highway linking Dar es Salaam and Arusha. The nine band members were travelling in a Toyota Alphard after a Saturday night performance when it collided with a Rwanda-registered lorry heading to Tanga to collect cement. Police said early findings suggested the car had been overtaking another vehicle, and that reckless driving may have caused the crash.",
+    "Among those killed was the group's founder and lead vocalist, John Peter Kazire, known as JP, whose younger brother and music director, Ben Benjamin Kazire, known as Ben Solo, also died. The others were Daniel Lusekelo, Dorcus Daniel, Gabriel Yongo, William Sumbu, Victor Kakoma and Gabriel Moshi, known as Dokta. Five other members who did not make the trip were confirmed safe.",
+    "President Samia Suluhu Hassan sent condolences to the bereaved families on Sunday, and Kenya's foreign affairs principal secretary, Korir Sing'Oei, said the band's music had ministered to audiences across borders. The Tanzania Music Federation said the bodies would be taken to Dar es Salaam for public viewing on Wednesday at the venue of the band's last performance."
+   ],
+   "src": "Reporting summarized from Radar Africa, The Chanzo and People Daily, Dec. 7, 2026.",
+   "url": "https://radarafrica.com/africa/nine-agape-gospel-band-members-killed-kilimanjaro-crash/"
+  },
+  "asakebillboard": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/asakebillboard.mp3",
+   "audio_fr": "assets/audio/fr/asakebillboard.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Asake Tops Billboard's 2026 Year-End Afrobeats Chart as the Leading Male Act",
+   "dek": "The Nigerian star also logged 60 entries on Billboard's US Afrobeats songs chart and finished the year as Apple Music's most-streamed African artist.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Asake_in_2024_performing_at_a_Toronto_concert.png/960px-Asake_in_2024_performing_at_a_Toronto_concert.png",
+   "alt": "Asake performing on stage in Toronto in 2024",
+   "cap": "Asake performing in Toronto in 2024. He ends 2026 as Billboard's top-ranked male Afrobeats act of the year. Photo: Mensah Memories, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Asake has finished 2026 as the highest-ranked male artist on Billboard's year-end Top US Afrobeats Artists chart, closing a year in which he logged 60 entries on the Billboard US Afrobeats Songs chart.",
+    "A big boost came from \u201cJogodo,\u201d his collaboration with Wizkid, which also anchored their joint project \u201cREAL Vol. 1,\u201d released in January. Asake followed it in May with his fourth studio album, \u201cM$NEY,\u201d which became Nigeria's biggest album debut of the year.",
+    "His dominance stretched across streaming platforms. He finished the year as Apple Music's most-streamed African artist of 2026, and swept the top four spots on Apple Music Nigeria's year-end most-streamed songs chart, led by \u201cWhy Love,\u201d \u201cForgiveness,\u201d \u201cJogodo\u201d and \u201cGratitude.\u201d His debut album, \u201cMr. Money With The Vibe,\u201d passed one billion streams on Spotify in November."
+   ],
+   "src": "Reporting summarized from Cast9ja, Dec. 7, 2026.",
+   "url": "https://www.cast9ja.com.ng/2026/12/asake-dominates-billboards-2026-us.html"
+  },
+  "blissman": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/blissman.mp3",
+   "audio_fr": "assets/audio/fr/blissman.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "BLISSMAN Soundtracks Detty December With Apple Music's Africa Now Mix",
+   "dek": "Asake's official DJ curates a 50-track December mix spanning Afrobeats, Amapiano and Afro-house, with Wizkid, Burna Boy, Ayra Starr and Kabza De Small on the bill.",
+   "img": "https://images.pexels.com/photos/2717073/pexels-photo-2717073.jpeg",
+   "alt": "A DJ working a mixer at a party",
+   "cap": "A DJ at the decks. BLISSMAN's 50-track Africa Now mix is out on Apple Music for the festive season. Photo: Gaby Tenda, via Pexels.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Apple Music has released its December 2026 Africa Now DJ Mix, a 50-track selection curated by Nigerian-American DJ BLISSMAN, the official DJ for Grammy-nominated star Asake.",
+    "The mix brings together music from across the continent, spanning Afrobeats, Amapiano, Afro-house and other contemporary African sounds, and is aimed at the festive season \u2014 BLISSMAN says he wants listeners to get ready for \u201cDetty\u201d December and feel blissful for the New Year.",
+    "The tracklist leans on Asake, with several of his songs included, alongside releases from Wizkid, Burna Boy, Ayra Starr, Seyi Vibez, Victony, Omah Lay and Davido. South African contributions come from DJ Jaivane, Tyler ICU, Uncle Waffles, DJ Maphorisa, Kabza De Small, TXC and Myztro.",
+    "BLISSMAN has performed at venues including Echostage in Washington, D.C., and KOKO in London, and has played sold-out arena shows with Asake at Madison Square Garden and Capital One Arena. In 2026 he toured solo across more than 30 cities in 10 countries."
+   ],
+   "src": "Reporting summarized from Music In Africa, Dec. 7, 2026.",
+   "url": "https://musicinafrica.net/magazine/blissman-curates-apple-musics-africa-now-december-dj-mix/"
+  },
   "g20africa": {
    "time": "7:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 7:00 AM CST",
@@ -8081,6 +8211,11 @@
  },
  "lists": {
   "top": [
+   "plateau98",
+   "tulsaice",
+   "agapeband",
+   "asakebillboard",
+   "blissman",
    "g20africa",
    "frndouble",
    "rema2b",
@@ -8320,6 +8455,7 @@
    "scotus"
   ],
   "politics": [
+   "tulsaice",
    "buffalotrial",
    "madurotrial",
    "scotustrans",
@@ -8453,6 +8589,7 @@
    "foofighters"
   ],
   "world": [
+   "plateau98",
    "g20africa",
    "frndouble",
    "houthiriyadh",
@@ -8596,6 +8733,9 @@
    "rtxspark"
   ],
   "culture": [
+   "agapeband",
+   "asakebillboard",
+   "blissman",
    "rema2b",
    "globes2027",
    "godley",
@@ -8888,6 +9028,11 @@
   "g20africa": 1,
   "frndouble": 1,
   "rema2b": 1,
-  "globes2027": 1
+  "globes2027": 1,
+  "plateau98": 1,
+  "tulsaice": 1,
+  "agapeband": 1,
+  "asakebillboard": 1,
+  "blissman": 1
  }
 }
