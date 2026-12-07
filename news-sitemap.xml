@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=f16cause</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>U.S. Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uaetanker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>Tanker Struck by Unknown Projectile Off UAE Coast as Iran Says Five Tankers Caught Fire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=blanchenvidia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>Blanche Says No Evidence Nvidia or Huang Broke Laws as Senators Weigh Criminal Referral</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=riyadhclaim</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>Houthis Claim Drone Strike on Riyadh’s Faisaliah Tower</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lamonteyoung</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>La Monte Young, Pioneer of Minimalism and Drone Music, Dies at 91</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=michiganfire</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
+      <news:title>Michigan Fires Coach Kyle Whittingham After One Season, Owing About $25 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=mh370search</loc>
     <news:news>
       <news:publication>
