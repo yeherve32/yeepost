@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=g20africa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
+      <news:title>Nigeria and Kenya Invited to Trump&#x27;s G20 Summit as South Africa Is Left Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=frndouble</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
+      <news:title>Congo Rebels Accuse Great Lakes Contact Group of Double Standards in DRC War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rema2b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
+      <news:title>Rema&#x27;s “Calm Down” Becomes First African-Led Song to Pass 2 Billion Spotify Streams</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=globes2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
+      <news:title>The Odyssey Leads Golden Globe Nominations With Nine as Awards Season Opens</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sanantonioice</loc>
     <news:news>
       <news:publication>
