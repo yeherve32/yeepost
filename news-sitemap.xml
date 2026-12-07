@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ukraineafrica</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Ukrainian Strikes Expose the Weak Spot in Russia&#x27;s African Supply Line</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=havanaleaflets</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Small Plane Flies Over Havana Dropping Leaflets and Beef Jerky as Cuba Denounces &#x27;Provocation&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=russiafinland</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Russia Is Expanding Military Sites Near Finland, Satellite Images Show</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mexicodrone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Recovered Drone Video Shows Cartel Bombing of a Priest&#x27;s Gathering in Mexico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fbiaiwarning</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>FBI Warns Hackers Are Using AI to Automate Attacks on American Targets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texanssteelers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Boswell&#x27;s Walk-Off Field Goal Lifts Steelers Over Texans 13-10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=burnaboybigger</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
+      <news:title>Burna Boy Tops U.S. Afrobeats Chart as &#x27;Bigger&#x27; Debuts at No. 1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tiktokdc</loc>
     <news:news>
       <news:publication>
@@ -868,127 +945,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T00:00:00-06:00</news:publication_date>
       <news:title>At Least 23 Migrants, Including Four Children, Die as Boat Sinks Off Tunisia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=waltz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T23:00:00-06:00</news:publication_date>
-      <news:title>Trump Names Mike Waltz as Next White House Press Secretary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hormuzterms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T23:00:00-06:00</news:publication_date>
-      <news:title>Iran Says Strait of Hormuz Stays Closed Until Its Seven Demands Are Met</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icesanantonio</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T23:00:00-06:00</news:publication_date>
-      <news:title>ICE Officer Shoots Man During Pursuit at San Antonio Shopping Center</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hormuzmines</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:00:00-06:00</news:publication_date>
-      <news:title>Iran Claims Three More Tankers Struck Mines in the Strait of Hormuz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=stochbakala</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:00:00-06:00</news:publication_date>
-      <news:title>Stoch Bakala: The Gabonese MC Rising One Stage at a Time</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=chinatunnel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:00:00-06:00</news:publication_date>
-      <news:title>Truck Fire in Chinese Highway Tunnel Kills 26</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=refugeeruling</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:00:00-06:00</news:publication_date>
-      <news:title>Federal Judge Strikes Down Trump Policy to Detain Refugees Awaiting Green Cards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=johnwayne</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:00:00-06:00</news:publication_date>
-      <news:title>Trump Renames California National Forest for John Wayne After Airport Drops Actor&#x27;s Name</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nvidiadelay</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:00:00-06:00</news:publication_date>
-      <news:title>Nvidia Misses Quarterly Filing Deadline and Discloses &#x27;Material Weaknesses&#x27; in Its Financial Controls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=aiselloff</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:00:00-06:00</news:publication_date>
-      <news:title>Stocks Plunge as OpenAI Revenue Miss and Nvidia Turmoil Rattle the AI Trade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shaheencongo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:00:00-06:00</news:publication_date>
-      <news:title>Senate Democrats Urge Renewed Push for Peace in Eastern Congo as Washington Accords Turn One</news:title>
     </news:news>
   </url>
 </urlset>
