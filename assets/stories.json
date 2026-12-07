@@ -1,5 +1,135 @@
 {
  "articles": {
+  "sanantonioice": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "assets/audio/sanantonioice.mp3",
+   "audio_fr": "assets/audio/fr/sanantonioice.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "ICE Shooting Victim in San Antonio Identified as Honduran House Painter; Governor-Elect Condemns Shooting",
+   "dek": "Jos\u00e9 Marcos Izaguirre, 48, who had lived in San Antonio for more than 20 years, was upgraded to serious condition on Sunday as witnesses disputed ICE's account of the shooting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/SA_River_Walk_20180414_142901_%2832748308947%29.jpg/960px-SA_River_Walk_20180414_142901_%2832748308947%29.jpg",
+   "alt": "The San Antonio River Walk in downtown San Antonio",
+   "cap": "The San Antonio River Walk. Jos\u00e9 Marcos Izaguirre was shot Friday at a shopping center on the city's North Side. Photo: Irid Escent, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 7, 2026",
+   "body": [
+    "The man shot by an ICE officer in San Antonio on Friday has been identified as Jos\u00e9 Marcos Izaguirre, a 48-year-old Honduran house painter who had lived in the city for more than 20 years, his lawyer said. He was upgraded to serious condition on Sunday after surgery, hospital officials said, two days after he was shot in the torso during a foot pursuit on the city's North Side.",
+    "The shooting happened around 1:10 p.m. Friday in the 900 block of Bitters Road, near U.S. Highway 281, after two ICE Enforcement and Removal Operations officers pursued Izaguirre from a vehicle stop. ICE said he fled on foot and got into a physical altercation with one officer before a second officer fired, striking him in the shoulder. San Antonio Police Chief Jesse Salame said he was shot in the torso and was in critical condition.",
+    "A witness disputed the agency's account. Christina McHatton, who owns a gym near the scene, said officers tackled Izaguirre and shot him in the back while his hands were visibly unarmed, within about 15 seconds, and said she saw no vehicle stop. His lawyer, Raed Gonzalez, said he had no information that his client was under a deportation order and did not believe one existed; ICE said Izaguirre had been previously deported and re-entered the country illegally. His brother and an 18-year-old cousin were detained during the operation.",
+    "Gov.-elect Gina Hinojosa condemned the shooting in a statement on Saturday, calling ICE's tactics a pattern of violence Texans voted to stop and demanding the agency be held to the same standards as other law enforcement, including no masks, badge numbers, body cameras and accountability for misconduct. It was the fourth shooting involving ICE agents in Texas this year, USA Today reported. Homeland Security Investigations is leading the federal inquiry, and San Antonio police are conducting their own independent investigation."
+   ],
+   "src": "Reporting summarized from USA Today, the Associated Press and NBC 5 Dallas-Fort Worth, Dec. 7, 2026.",
+   "url": "https://www.usatoday.com/story/news/state/texas/2026/12/05/gina-hinojosa-weighs-in-on-san-antonio-ice-agent-shooting-of-jose-marcos-izaguirre/93104955007/"
+  },
+  "whitmireice": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/whitmireice.mp3",
+   "audio_fr": "assets/audio/fr/whitmireice.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration \u00b7 City Hall",
+   "title": "Houston Mayor Orders Police to Stop Calling ICE Over Minor Stops",
+   "dek": "John Whitmire's order means Houston police will contact immigration agents only for jailable offences \u2014 a sharp break after Texas led the nation in ICE arrests.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Houston_City_Hall_from_Hermann_Square_%28HDR%29.jpg/960px-Houston_City_Hall_from_Hermann_Square_%28HDR%29.jpg",
+   "alt": "Houston City Hall from Hermann Square",
+   "cap": "Houston City Hall. Mayor John Whitmire's order limits when police contact immigration agents. Photo: Ed Uthman, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Mayor John Whitmire has signed an executive order directing Houston police to stop contacting U.S. Immigration and Customs Enforcement when they detain people for non-violent offences, including traffic violations, in one of the first moves by a major Texas city to limit cooperation with federal immigration agents since Democrats swept statewide offices last month.",
+    "Under the order, signed Nov. 6, three days after the election, officers will contact ICE only when a person is being arrested for a jailable offence. A person stopped for a minor traffic violation will be cited and released, even if ICE has an administrative immigration warrant for them. \u201cYou write a ticket or give a warning, and the person goes on their way,\u201d Whitmire said.",
+    "The change reverses a policy Whitmire put in place in April under pressure from outgoing Gov. Greg Abbott, under which officers contacted ICE whenever they found an administrative immigration warrant. Police Chief J. Noe Diaz said he supports the new order, and immigrant-rights group FIEL Houston called it a victory, though long overdue. From July through September, Houston police recorded 88 ICE-related contacts, according to the department's most recent quarterly report.",
+    "The order comes as Texas recorded the highest number of ICE arrests in the country \u2014 about 137,000 by August \u2014 and holds more than 16,000 people in ICE detention, according to Syracuse University data. Abbott's office froze more than $100 million in Houston public-safety grants in April over a milder council limit on ICE cooperation, and Attorney General Ken Paxton's office sued the city in April and renewed the lawsuit in November to challenge the order. Abbott leaves office Jan. 19, when Gov.-elect Gina Hinojosa is sworn in."
+   ],
+   "src": "Reporting summarized from the Houston Herald and the Wall Street Journal, Dec. 7, 2026.",
+   "url": "https://www.houstonheraldmag.com/news/which-houston-area-agencies-work-with-ice-what-texas-law-now-requires-c33b18088abdf838f7be"
+  },
+  "teslaspacex": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "audio": "assets/audio/teslaspacex.mp3",
+   "audio_fr": "assets/audio/fr/teslaspacex.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Markets \u00b7 Tech",
+   "title": "Tesla and SpaceX Call Off Talks on History's Biggest Merger",
+   "dek": "The two Musk companies could not agree on price, killing a deal Wall Street had expected by Christmas \u2014 and Tesla shares slid more than 9% before the open.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gigafactory_Texas_Building_1_June_2022.jpg/960px-Gigafactory_Texas_Building_1_June_2022.jpg",
+   "alt": "Tesla's Gigafactory Texas near Austin",
+   "cap": "Tesla's Gigafactory Texas near Austin. Tesla said Monday it had ended merger talks with SpaceX. Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 AUSTIN, TEXAS \u00b7 Dec 7, 2026",
+   "body": [
+    "Tesla said on Monday it had ended merger talks with SpaceX after the two companies failed to agree on terms, including valuation, dealing a blow to Elon Musk's plans to unify his business empire in what would have ranked among the largest mergers in history.",
+    "Tesla, valued at about $1.62 trillion as of Friday, and SpaceX, valued at about $1.8 trillion, disclosed the end of the talks in securities filings on Monday morning. Tesla's shares were down more than 9 percent in premarket trading, while SpaceX shares gained more than 2 percent.",
+    "Each company's special committee set up to evaluate the deal has been dissolved and its advisers terminated, the filings said. Musk leads both companies and had repeatedly touted the benefits of combining Tesla's energy, robotics and manufacturing operations with SpaceX's rockets, its Starlink satellite network and its xAI artificial-intelligence business.",
+    "The talks were first disclosed in October, when the companies said they had formed special committees to explore a merger, and reports had suggested a tie-up could be announced by Christmas. Tesla chair Robyn Denholm poured cold water on that timetable at the company's annual meeting on Dec. 3. The collapse comes days after SpaceX disclosed an Apollo-backed artificial-intelligence chip lease worth up to $51.3 billion, and as markets await the Federal Reserve's interest-rate decision this week."
+   ],
+   "src": "Reporting summarized from Reuters, CNN and The Wall Street Journal, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+  },
+  "houthiriyadh": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "RIYADH, SAUDI ARABIA",
+   "audio": "assets/audio/houthiriyadh.mp3",
+   "audio_fr": "assets/audio/fr/houthiriyadh.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Conflict",
+   "title": "Houthis Strike Riyadh Skyscraper and Red Sea Power Plant in Escalating Campaign",
+   "dek": "A drone hit the landmark Al Faisaliah Tower in the Saudi capital and a power plant on Farasan Island was attacked \u2014 the fifth tower strike in Riyadh since November.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/All_Faisaliah_Tower_Riyadh%2C_2023.jpeg/960px-All_Faisaliah_Tower_Riyadh%2C_2023.jpeg",
+   "alt": "Al Faisaliah Tower in Riyadh",
+   "cap": "Al Faisaliah Tower in Riyadh, struck by a Houthi drone on Sunday evening. Photo: Hamza A. Durrani, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 RIYADH, SAUDI ARABIA \u00b7 Dec 7, 2026",
+   "body": [
+    "Yemen's Houthis struck a landmark skyscraper in the Saudi capital, Riyadh, and a power plant on Farasan Island in the Red Sea on Sunday, officials said, escalating a campaign that has shattered the kingdom's image of security.",
+    "A drone hit the Al Faisaliah Tower in central Riyadh on Sunday evening, sending a blast through the city centre and prompting police to cordon off the area. Saudi civil defence said the attack caused limited damage and no injuries. It was the fifth Houthi strike on an office tower in Riyadh since November, and the second such attack on a high-rise in days.",
+    "Houthi military spokesman Yahya Saree claimed responsibility, saying the strike was retaliation for a Saudi attack on the Yemeni capital, Sana'a, on Saturday. Saree had warned a day earlier that the group would target the tower, the 267-metre skyscraper designed by Norman Foster that has stood as a symbol of the capital since 2000.",
+    "Late on Sunday, the Saudi-led coalition said the Houthis had also struck a power plant on Farasan Island, with no injuries reported, and said it had intercepted six Houthi drones during the day. The attacks are the latest front in the widening war with Iran, days after U.S. forces disabled an Iran-linked tanker in the Gulf of Oman."
+   ],
+   "src": "Reporting summarized from Reuters and the Associated Press, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/world/middle-east/gulf-markets-mixed-amid-saudi-houthi-fighting-iran-us-diplomacy-hopes-2026-12-07/"
+  },
+  "buffalotrial": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BUFFALO, NEW YORK",
+   "audio": "assets/audio/buffalotrial.mp3",
+   "audio_fr": "assets/audio/fr/buffalotrial.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Justice \u00b7 Race",
+   "title": "Buffalo Grocery Gunman Faces Federal Death Penalty Trial for Killing 10 Black People",
+   "dek": "Payton Gendron's federal trial begins today in the racist 2022 massacre at a Buffalo supermarket \u2014 before a jury with no Black members.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dark_Skies_Over_Downtown_Buffalo%2C_New_York_-_20200310.jpg/960px-Dark_Skies_Over_Downtown_Buffalo%2C_New_York_-_20200310.jpg",
+   "alt": "Downtown Buffalo, New York, under a grey sky",
+   "cap": "Downtown Buffalo, New York. The federal death-penalty trial of Payton Gendron opens Monday. Photo: Andre Carrotflower, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 BUFFALO, NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "The federal death-penalty trial of Payton Gendron, who killed 10 Black people at a Buffalo supermarket in a racist mass shooting in 2022, begins on Monday with opening statements in a Buffalo federal courtroom, in one of the rare federal capital cases of recent years.",
+    "Gendron, 23, has already pleaded guilty to state charges and is serving life in prison for the May 14, 2022, attack at a Tops Friendly Markets store, which he livestreamed. He faces 27 federal counts, including hate crimes, and the Justice Department is seeking the death penalty, a punishment New York law does not allow.",
+    "The case will be decided by a jury with no Black members, after a selection process that lasted about six weeks. Twelve jurors and six alternates were sworn in on Nov. 24, and families of the victims have expressed anger that none of the jurors is Black. The jury must be unanimous to impose a death sentence.",
+    "Gendron's lawyers have openly predicted his conviction and say their aim is to keep him off death row in the trial's penalty phase. The trial, before Judge Lawrence Vilardo, is expected to run into February 2027."
+   ],
+   "src": "Reporting summarized from the Associated Press and CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/payton-gendron-buffalo-shooting-trial-hnk"
+  },
   "nigeriaebola": {
    "time": "5:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
@@ -7849,6 +7979,11 @@
  },
  "lists": {
   "top": [
+   "sanantonioice",
+   "whitmireice",
+   "teslaspacex",
+   "houthiriyadh",
+   "buffalotrial",
    "nigeriaebola",
    "texasdadliberia",
    "dangotefuel",
@@ -8079,6 +8214,7 @@
    "scotus"
   ],
   "politics": [
+   "buffalotrial",
    "madurotrial",
    "scotustrans",
    "subwaymarch",
@@ -8165,6 +8301,7 @@
    "envoys"
   ],
   "business": [
+   "teslaspacex",
    "dangotefuel",
    "fedrates",
    "transnet",
@@ -8190,6 +8327,8 @@
    "ford"
   ],
   "houston": [
+   "sanantonioice",
+   "whitmireice",
    "texasdadliberia",
    "txvouchers",
    "katyfirefighter",
@@ -8208,6 +8347,7 @@
    "foofighters"
   ],
   "world": [
+   "houthiriyadh",
    "nigeriaebola",
    "ebolamodel",
    "romebombs",
@@ -8629,6 +8769,11 @@
   "txvouchers": 1,
   "madurotrial": 1,
   "fedrates": 1,
-  "scotustrans": 1
+  "scotustrans": 1,
+  "sanantonioice": 1,
+  "whitmireice": 1,
+  "teslaspacex": 1,
+  "houthiriyadh": 1,
+  "buffalotrial": 1
  }
 }
