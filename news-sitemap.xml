@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=frnrejects</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>Congo Rebels Reject World Powers&#x27; Call to Halt Advance on Uvira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumpnyc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>Trump Offers Federal Help to New York After Immigrant Chef&#x27;s Subway Killing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fogastanker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>U.S. Forces Disable Iran-Linked Tanker in the Gulf of Oman</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=drugboatstrike</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>U.S. Strike Kills Two on Suspected Drug Boat in the Caribbean</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zelenskyyg20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>Zelenskyy Dares Putin to Meet Him at the Florida G20</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=farmbill</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
+      <news:title>Congress Reaches Deal on First Full Farm Bill Since 2018</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ukraineafrica</loc>
     <news:news>
       <news:publication>
@@ -890,61 +956,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
       <news:title>Fast-Spreading &#x27;Perijove&#x27; Covid Variant Gains Ground in U.S. and Canada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rankindoj</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T01:00:00-06:00</news:publication_date>
-      <news:title>Justice Department Closes Civil Rights Inquiry Into Mississippi Sheriff&#x27;s Office Behind &#x27;Goon Squad&#x27; Torture</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mcbride</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T01:00:00-06:00</news:publication_date>
-      <news:title>Actor Chi McBride, of &#x27;Boston Public&#x27; and &#x27;Hawaii Five-0,&#x27; Dies at 65</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=doordash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T01:00:00-06:00</news:publication_date>
-      <news:title>DoorDash Says Hackers Using AI Tools Exposed Customer Contact Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=madagascar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T00:00:00-06:00</news:publication_date>
-      <news:title>Madagascar Issues International Arrest Warrant for Ex-President Rajoelina</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tunisia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T00:00:00-06:00</news:publication_date>
-      <news:title>At Least 23 Migrants, Including Four Children, Die as Boat Sinks Off Tunisia</news:title>
     </news:news>
   </url>
 </urlset>
