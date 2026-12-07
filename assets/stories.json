@@ -1,5 +1,162 @@
 {
  "articles": {
+  "f16cause": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/f16cause.mp3",
+   "audio_fr": "assets/audio/fr/f16cause.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Iran \u00b7 F-16",
+   "title": "U.S. Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz",
+   "dek": "Central Command says a preliminary review found the jet was lost to \u201cincorrect targeting\u201d by another American aircraft; the Pentagon is retiring the term \u201cfriendly fire.\u201d",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg/960px-F-16_Fighting_Falcon_takeoff_in_CENTCOM_%289763792%29.jpg",
+   "alt": "A U.S. Air Force F-16 Fighting Falcon takes off in the U.S. Central Command area of responsibility",
+   "cap": "An F-16 Fighting Falcon takes off in the U.S. Central Command region. Photo: Tech. Sgt. Noah J. Tancer, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "The United States military said on Sunday that the Air Force F-16 lost near the Strait of Hormuz on Friday was brought down by another American aircraft, giving its first public account of the incident after two days of competing claims.",
+    "\u201cCENTCOM\u2019s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft,\u201d U.S. Central Command said in a statement posted on social media. \u201cA full investigation into the circumstances of the incident is ongoing. The pilot remains in good condition.\u201d The command said the incident occurred in \u201ca highly dynamic operating environment\u201d and followed multiple drone and missile threats launched by Iran\u2019s Revolutionary Guard Corps toward commercial shipping and American forces in and near the strait.",
+    "The statement settles two days of conflicting accounts. On Saturday, Iran\u2019s armed forces said the jet had been mistakenly shot down by another American F-16, while the semi-official Mehr news agency said an Iranian air-defense system had downed it. Air and Space Forces Magazine first reported that American officials believed friendly fire was the cause, and Fox News reported the jet had been flying in a two-ship formation in what was described as a very kinetic situation.",
+    "The Pentagon is also retiring the language used for such incidents. Chief spokesman Sean Parnell said on Sunday that the Department of War would stop using the term \u201cfriendly fire\u201d \u2014 \u201cThere is nothing \u2018friendly\u2019 about so-called friendly fire,\u201d he said \u2014 and would use \u201cIncorrect Targeting\u201d instead, a decision made in consultation with President Trump. The pilot was recovered by an uncrewed American drone boat, the Saronic Corsair, less than an hour after ejecting over the water off Oman.",
+    "Central Command said separately on Sunday that an American military aircraft had fired precision munitions to disable a commercial tanker in the Gulf of Oman after its crew ignored warnings against breaking the American blockade of Iranian ports."
+   ],
+   "src": "Reporting summarized from Reuters, CNN and The Wall Street Journal, Dec. 6, 2026.",
+   "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/"
+  },
+  "uaetanker": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "DUBAI",
+   "audio": "assets/audio/uaetanker.mp3",
+   "audio_fr": "assets/audio/fr/uaetanker.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Gulf \u00b7 Shipping",
+   "title": "Tanker Struck by Unknown Projectile Off UAE Coast as Iran Says Five Tankers Caught Fire",
+   "dek": "The British maritime agency says a tanker was hit at anchor near Khor Fakkan; the vessel is reported to be the U.S.-sanctioned Alexandra, the second sanctioned tanker struck in two days.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/The_tanker_%27Eastgate%27_on_sea_trials_%2821411307996%29.jpg/960px-The_tanker_%27Eastgate%27_on_sea_trials_%2821411307996%29.jpg",
+   "alt": "An oil tanker at sea",
+   "cap": "The tanker Eastgate on sea trials in 1957. Photo: Tyne & Wear Archives & Museums, no known copyright restrictions, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 DUBAI \u00b7 Dec 6, 2026",
+   "body": [
+    "A tanker was struck by an unknown projectile while at anchor about 13 nautical miles east of Khor Fakkan, in the United Arab Emirates, the United Kingdom Maritime Trade Operations agency said on Sunday. All crew were safe and accounted for, with no environmental impact reported, and authorities are investigating.",
+    "The vessel is reported to be the Alexandra, a tanker sanctioned by the United States in 2025 for facilitating illicit Iranian oil exports, according to the Institute for the Study of War. It would be the second American-sanctioned vessel involved in Iranian sanctions evasion to be struck in two days.",
+    "It was one of several incidents reported off the Emirati coast. The maritime agency also reported a tanker attacked about 10 nautical miles east of Fujairah, with three crew members taken to hospital, and another vessel that caught fire after being struck by an unknown projectile about 18 nautical miles east of Fujairah early on Saturday; that fire was extinguished and all crew were accounted for.",
+    "Iran\u2019s Revolutionary Guard Corps naval forces said separately that five oil tankers caught fire in the Strait of Hormuz on Saturday after allegedly transporting crude through routes prohibited by Tehran, using unauthorized routes and transferring cargo to larger vessels with their tracking systems disabled. The developments came as Iranian Foreign Minister Abbas Araghchi met Saudi Foreign Minister Prince Faisal bin Farhan in Doha to discuss regional security and efforts to prevent further escalation."
+   ],
+   "src": "Reporting summarized from the Institute for the Study of War, UKMTO and Anadolu, Dec. 6, 2026.",
+   "url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/"
+  },
+  "blanchenvidia": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/blanchenvidia.mp3",
+   "audio_fr": "assets/audio/fr/blanchenvidia.mp3",
+   "cat": "politics",
+   "kicker": "Politics \u00b7 Nvidia \u00b7 Justice",
+   "title": "Blanche Says No Evidence Nvidia or Huang Broke Laws as Senators Weigh Criminal Referral",
+   "dek": "The attorney general defended the chipmaker and its chief executive on the Sunday shows, while lawmakers in both parties questioned the company\u2019s China ties and a delayed trade blacklisting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AG_Todd_Blanche_Official_Portrait.jpg/960px-AG_Todd_Blanche_Official_Portrait.jpg",
+   "alt": "Attorney General Todd Blanche, official portrait",
+   "cap": "Attorney General Todd Blanche. Photo: Ryan M. Biller, U.S. Department of Justice, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 6, 2026",
+   "body": [
+    "Attorney General Todd Blanche said on Sunday there is no evidence that Nvidia or its chief executive, Jensen Huang, broke any laws, restating the Trump administration\u2019s defense of the chipmaker as lawmakers in both parties prepare for another congressional hearing on semiconductors smuggled into China.",
+    "CIA Director John Ratcliffe said on Saturday that Huang\u2019s relationship with Alice Huang had drawn the agency\u2019s suspicion because of a Chinese national security law requiring its citizens to cooperate with its intelligence services. Blanche told CBS on Sunday he could not discuss how the Justice Department acts on information it receives from the CIA.",
+    "Senator Elizabeth Warren, the incoming chair of the Senate Banking Committee, said last week she would \u201cstart the process\u201d of discussing a possible criminal referral to the Justice Department; on Sunday she declined to elaborate, saying lawmakers were on the first day of a bipartisan investigation and just beginning the hearing process.",
+    "Blanche also defended Commerce Secretary Howard Lutnick\u2019s decision to delay adding the chip firm Megaspeed to the Entity List, the trade blacklist that bars American suppliers from selling to listed firms without a license, saying it was not something he would investigate. Senator John Kennedy said on Sunday that Congress might have to take Lutnick\u2019s export-control authority away, while Senator Thom Tillis said what Lutnick had done was \u201cundefendable\u201d and that \u201che needs to go.\u201d"
+   ],
+   "src": "Reporting summarized from CNN, Dec. 6, 2026.",
+   "url": "https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang"
+  },
+  "riyadhclaim": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "RIYADH",
+   "audio": "assets/audio/riyadhclaim.mp3",
+   "audio_fr": "assets/audio/fr/riyadhclaim.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Yemen \u00b7 Riyadh",
+   "title": "Houthis Claim Drone Strike on Riyadh\u2019s Faisaliah Tower",
+   "dek": "The Yemeni group says it launched the drone that hit the landmark tower, hours after Saudi Arabia reported no casualties and no claim of responsibility.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Al_Faisaliah_Tower_and_Kingdom_Tower_-_Icons_of_Riyadh_-_Saudi_Arabia.jpg/960px-Al_Faisaliah_Tower_and_Kingdom_Tower_-_Icons_of_Riyadh_-_Saudi_Arabia.jpg",
+   "alt": "The Faisaliah Tower and the Kingdom Tower in Riyadh",
+   "cap": "The Faisaliah Tower with the Kingdom Tower behind it in Riyadh. Photo: Third Eye, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 RIYADH \u00b7 Dec 6, 2026",
+   "body": [
+    "Yemen\u2019s Houthis claimed responsibility on Sunday for the drone strike on Riyadh\u2019s Faisaliah Tower, saying they had launched the drone that hit the landmark skyscraper in the Saudi capital\u2019s central business district.",
+    "Houthi spokesman Yahya Sarea said the strike was part of the group\u2019s campaign to compel Saudi Arabia to surrender to Houthi demands by maximizing its economic and political costs, according to the Institute for the Study of War. A Reuters reporter in Riyadh had seen the drone flying low over the city before it slammed into the 267-metre tower on Sunday, in a blast that lit up the busy commercial district.",
+    "By midday on Sunday there had been no Saudi statement, no claim of responsibility and no casualty report on the record. The Houthis had said on Saturday they would target the tower as fighting intensified between the Iran-aligned group and the Saudi-backed, internationally recognized Yemeni government.",
+    "The Houthis have also advanced at Jabal Dahida in Yemen\u2019s Jawf governorate, establishing control over several positions north and east of the mountain, according to geolocated footage posted on December 5 \u2014 gains that suggest government-aligned forces are struggling to maintain their offensive toward al Hazm."
+   ],
+   "src": "Reporting summarized from the Institute for the Study of War and Reuters, Dec. 6, 2026.",
+   "url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/"
+  },
+  "lamonteyoung": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/lamonteyoung.mp3",
+   "audio_fr": "assets/audio/fr/lamonteyoung.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Obituary",
+   "title": "La Monte Young, Pioneer of Minimalism and Drone Music, Dies at 91",
+   "dek": "The composer who stretched single tones into a new musical language \u2014 and shaped the Velvet Underground, ambient music and generations of experimental artists \u2014 died peacefully at his New York home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/La_Monte_Young_%28Stampa_Sera%2C_1970%29.png/960px-La_Monte_Young_%28Stampa_Sera%2C_1970%29.png",
+   "alt": "La Monte Young in 1970",
+   "cap": "La Monte Young in 1970. Photo: Stampa Sera, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 NEW YORK \u00b7 Dec 6, 2026",
+   "body": [
+    "La Monte Young, the composer whose experiments with sustained tones helped found American minimalism and drone music, died on Friday at his home in New York. He was 91.",
+    "His death was announced by Jung Hee Choi, executive director of the MELA Foundation, the arts organization Young co-founded. Choi said Young \u201cdied peacefully of natural causes in the New York home where he had lived since 1963 with his late wife and longtime collaborator,\u201d the multimedia artist Marian Zazeela, who died in 2024.",
+    "Born on October 14, 1935, in a log cabin in Bern, Idaho, Young played jazz saxophone and studied composition in California before moving to New York in 1960, where he became a central figure in the downtown music and Fluxus art scenes. His 1958 composition Trio for Strings, built on long, sustained notes, is regarded as an origin point of minimalism, anticipating the work of Terry Riley, Steve Reich and Philip Glass.",
+    "With Zazeela, Tony Conrad and John Cale, he formed the Theatre of Eternal Music, pioneering drone music, and his self-described masterpiece, The Well-Tuned Piano, debuted in 1974 after nearly a decade of work. With Zazeela he created Dream House, the sound-and-light environment in Tribeca, which closed on Saturday after his death. His influence runs through the Velvet Underground, Sonic Youth and Brian Eno, who called him \u201cthe daddy of us all.\u201d"
+   ],
+   "src": "Reporting summarized from Pitchfork, Paste and Artnet, Dec. 6, 2026.",
+   "url": "https://pitchfork.com/story/la-monte-young-dies-at-91"
+  },
+  "michiganfire": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 6, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ANN ARBOR",
+   "audio": "assets/audio/michiganfire.mp3",
+   "audio_fr": "assets/audio/fr/michiganfire.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 College Football \u00b7 Michigan",
+   "title": "Michigan Fires Coach Kyle Whittingham After One Season, Owing About $25 Million",
+   "dek": "The Wolverines dismissed Whittingham on Sunday after the shortest coaching stint at the school in more than a century.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Michigan_Stadium_%28324842202%29.jpg/960px-Michigan_Stadium_%28324842202%29.jpg",
+   "alt": "Michigan Stadium in Ann Arbor",
+   "cap": "Michigan Stadium in Ann Arbor. Photo: Ed Malet, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 ANN ARBOR \u00b7 Dec 6, 2026",
+   "body": [
+    "Michigan fired Kyle Whittingham on Sunday after only one season, ending the shortest stint for a football coach at the school in more than a century and owing him about $25 million for the final four years of his contract.",
+    "The Wolverines finished 6-6 overall and 3-6 in the Big Ten, capped by a 45-0 shutout at Ohio State that was the most lopsided loss in the history of the rivalry. Interim athletic director Derek Kerr, two days into the job, said in a statement: \u201cWe believe the program needs comprehensive change, and we believe that change needs to happen now.\u201d",
+    "Michigan also told the Big Ten it would not play in a bowl game, its first non-bowl season since the COVID-shortened 2020 campaign, saying it could not responsibly prepare and coach a team for a bowl amid the head-coach and coordinator changes. Whittingham, hired last December to stabilize a program in turmoil after Sherrone Moore was fired for cause, went 177-88 in 21 seasons at Utah; the Utes enter this month\u2019s College Football Playoff undefeated.",
+    "A search for Michigan\u2019s next coach is underway, with former basketball coach John Beilein and sports agent Arn Tellem advising Kerr. It will be Michigan\u2019s third head coach in three seasons when the Wolverines take the field in 2027."
+   ],
+   "src": "Reporting summarized from CNN, Reuters and Sports Business Journal, Dec. 6, 2026.",
+   "url": "https://www.cnn.com/2026/12/06/sport/michigan-football-fires-whittingham"
+  },
   "eisenkotgovt": {
    "time": "3:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 3:00 PM CST",
@@ -6150,6 +6307,12 @@
  },
  "lists": {
   "top": [
+   "f16cause",
+   "uaetanker",
+   "blanchenvidia",
+   "riyadhclaim",
+   "lamonteyoung",
+   "michiganfire",
    "eisenkotgovt",
    "mh370search",
    "hegsethbudget",
@@ -6316,6 +6479,7 @@
    "scotus"
   ],
   "politics": [
+   "blanchenvidia",
    "alabamastorms",
    "hegsethbudget",
    "schumersuccessor",
@@ -6425,6 +6589,9 @@
    "foofighters"
   ],
   "world": [
+   "riyadhclaim",
+   "uaetanker",
+   "f16cause",
    "mh370search",
    "nigeriaplateau",
    "chinaspace",
@@ -6503,6 +6670,7 @@
    "world1"
   ],
   "sports": [
+   "michiganfire",
    "mancity",
    "verstappen",
    "cfpbracket",
@@ -6529,6 +6697,7 @@
    "rtxspark"
   ],
   "culture": [
+   "lamonteyoung",
    "stonebwoy",
    "grampsmorgan",
    "yfnlucci",
@@ -6738,6 +6907,12 @@
   "hegsethbudget": 1,
   "metaaustralia": 1,
   "bitcoincrash": 1,
-  "alabamastorms": 1
+  "alabamastorms": 1,
+  "f16cause": 1,
+  "uaetanker": 1,
+  "blanchenvidia": 1,
+  "riyadhclaim": 1,
+  "lamonteyoung": 1,
+  "michiganfire": 1
  }
 }
