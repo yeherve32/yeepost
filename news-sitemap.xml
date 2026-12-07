@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=sanantonioice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
+      <news:title>ICE Shooting Victim in San Antonio Identified as Honduran House Painter; Governor-Elect Condemns Shooting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=whitmireice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
+      <news:title>Houston Mayor Orders Police to Stop Calling ICE Over Minor Stops</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=teslaspacex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
+      <news:title>Tesla and SpaceX Call Off Talks on History&#x27;s Biggest Merger</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houthiriyadh</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
+      <news:title>Houthis Strike Riyadh Skyscraper and Red Sea Power Plant in Escalating Campaign</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=buffalotrial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
+      <news:title>Buffalo Grocery Gunman Faces Federal Death Penalty Trial for Killing 10 Black People</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=nigeriaebola</loc>
     <news:news>
       <news:publication>
