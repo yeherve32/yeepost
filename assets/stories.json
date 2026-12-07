@@ -1,5 +1,134 @@
 {
  "articles": {
+  "chefindictment": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/chefindictment.mp3",
+   "audio_fr": "assets/audio/fr/chefindictment.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration \u00b7 Diaspora",
+   "title": "Teen Indicted on Murder Charges in Subway Killing of Brooklyn Chef; Trump Grants Visas to Grieving Families",
+   "dek": "A Brooklyn grand jury charged the 17-year-old with murder, manslaughter and assault in the death of Liang Jie Cai, known as Jacky \u2014 and the president agreed to let both grieving families, including the relatives of the eight killed in the Flatbush building collapse, travel to New York.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Supreme_n_Family_Court_Jay_St_jeh.jpg/960px-Supreme_n_Family_Court_Jay_St_jeh.jpg",
+   "alt": "The Kings County Supreme and Family Court building on Jay Street in downtown Brooklyn",
+   "cap": "The Kings County Supreme and Family Court building on Jay Street in downtown Brooklyn, where the 17-year-old is to be arraigned. Photo: Jim Henderson / Wikimedia Commons, CC0 (public domain).",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "A Brooklyn grand jury on Monday returned an indictment charging the 17-year-old held in the fatal beating of Chinese immigrant chef Liang Jie Cai with murder, manslaughter and assault, Brooklyn District Attorney Eric Gonzalez said, according to CNN. He is expected to be arraigned on the upgraded charges next Monday, and prosecutors say they plan to keep the case in adult court.",
+    "Liang, 42, known to his family as Jacky, died on Friday, nine days after police say three young people attacked him on a northbound D train on November 25 and followed him onto the platform at Fort Hamilton Parkway, punching and kicking him on the ground and leaving him with a brain bleed and a fractured skull. The city medical examiner ruled his death a homicide caused by complications of blunt-force injuries to his head.",
+    "The two younger suspects are due in family court on Monday afternoon. The 13-year-old, who was 12 at the time of the attack, entered a general denial of the charges and was remanded to the city's youth justice system, and the 15-year-old girl faces gang assault and assault counts in family court, where the maximum sentence is 18 months. No hate-crime charges have been filed.",
+    "Separately, Mayor Zohran Mamdani said he spoke with President Donald Trump on Sunday night and that the president granted visas for Liang's family \u2014 his 11-year-old son and 75-year-old mother, who live in China \u2014 and for the families of the eight people killed in last month's Flatbush building collapse, so they can travel to New York to mourn. A GoFundMe set up by Liang's family to cover medical costs and bring his son and mother to New York had raised more than $5 million as of Monday afternoon.",
+    "The killing has drawn a large public response, including a weekend march of thousands across the Brooklyn Bridge, as concern grows over transit safety and attacks against Asian Americans. Trump had also offered federal help to New York to fight crime if Mamdani asks for it."
+   ],
+   "src": "Reporting summarized from CNN, Fox 5 New York and USA Today, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
+  },
+  "brooklynrubble": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/brooklynrubble.mp3",
+   "audio_fr": "assets/audio/fr/brooklynrubble.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Immigration \u00b7 Diaspora",
+   "title": "Grieved Across 2,000 Miles: Guatemalan Worker's Body Returns Home After Brooklyn Collapse",
+   "dek": "Edgar Santiago Sap\u00f3n Guti\u00e9rrez, 26, came from Guatemala to build a life in New York. He was one of eight immigrants killed when a Flatbush building fell into a construction pit \u2014 and his widow, 25, is now raising their six-year-old son alone.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Snow_covered_Flatbush_Avenue_Brooklyn_Jan_2026.jpg/960px-Snow_covered_Flatbush_Avenue_Brooklyn_Jan_2026.jpg",
+   "alt": "Flatbush Avenue in Brooklyn under snow",
+   "cap": "Flatbush Avenue in Brooklyn, where the building at 1321 Flatbush Avenue collapsed into a construction site in November. Photo: Wil540 art, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "The body of Edgar Santiago Sap\u00f3n Guti\u00e9rrez, a 26-year-old construction worker from Guatemala, has been returned to his family in Guatemala, the New York Times reports in a front-page account of the Flatbush building collapse that killed eight people last month \u2014 all of them born outside the United States.",
+    "Guti\u00e9rrez had moved to New York three years ago and was working on a construction site at 2625 Bedford Avenue on November 11 when the three-story apartment building next door, at 1321 Flatbush Avenue, toppled into the excavation pit. He leaves behind his wife, Brenda Vasquez, 25, and a six-year-old son. His family searched for him through the night, checking the morgue, before learning at the site the next morning that he had died.",
+    "The collapse killed six adults and two children and injured 18 people. The dead included three construction workers \u2014 Guti\u00e9rrez and two men from Ecuador, Jos\u00e9 Luis Caguana Cosquillo, 26, and Gabriel Siguencia, 22 \u2014 along with two Colombian children, ages 9 and 10, a 31-year-old Colombian man and two men from Guinea. The building's residents included families from Colombia, Mexico, Trinidad and Ecuador.",
+    "The building had a long record of unresolved violations, including exposed electrical wiring, missing smoke detectors and an inadequate water supply for the sprinkler system, according to city records, and the city's buildings department had previously found the structure in poor condition and riddled with cracks. Brooklyn prosecutors have opened a criminal investigation, and the demolition contractor had earlier been cited for violating a stop-work order.",
+    "The families of the eight victims are among those President Donald Trump agreed to grant visas to, so they can travel to New York to grieve together, Mayor Zohran Mamdani said on Sunday night."
+   ],
+   "src": "Reporting summarized from The New York Times, CNN and The Real Deal, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/11/13/us/immigrant-community-brooklyn-building-collapse"
+  },
+  "conroedeputies": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CONROE",
+   "audio": "assets/audio/conroedeputies.mp3",
+   "audio_fr": "assets/audio/fr/conroedeputies.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Crime",
+   "title": "Two Deputies Wounded in Conroe Hostage Standoff Are Home From the Hospital; Sergeant Still Critical",
+   "dek": "Two Montgomery County deputies shot during Friday's standoff in the Artavia neighborhood have been released, the sheriff's office said \u2014 while two others remain hospitalized, one in critical condition, after a gunman who held a mother and three children hostage was killed by police.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Montgomery_county_tx_courthouse_2014.jpg/960px-Montgomery_county_tx_courthouse_2014.jpg",
+   "alt": "The Montgomery County Courthouse in Conroe, Texas",
+   "cap": "The Montgomery County Courthouse in Conroe, Texas. Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 CONROE \u00b7 Dec 7, 2026",
+   "body": [
+    "Two Montgomery County deputies wounded in a shooting during a hostage standoff in Conroe on Friday have been released from the hospital, the sheriff's office said on Sunday, according to Fox News. Deputy A. Spring, assigned to SWAT and the Crime Reduction Unit, was released on Friday after treatment for a gunshot wound, and Deputy E. Fisher, a SWAT deputy, was released on Sunday after being shot in the arm.",
+    "Two other deputies remain hospitalized, including a sergeant in very critical condition after a second surgery, the sheriff's office said. A fifth deputy was struck in his body armor but was not injured and was cleared at the scene. \u201cIt is with great joy, deep gratitude, and all praise to God that the Montgomery County Sheriff's Office shares some beautiful news: two of our wounded deputies are now out of the hospital and on their way home,\u201d the office said in a statement.",
+    "Deputies responded at about 6:45 a.m. on Friday to a family-violence call in the 14900 block of Galileo Gates Drive in the Artavia community, a suburban neighborhood in Conroe just north of Houston, after a man forced his way into a home where a 34-year-old woman and three children, ages 9, 11 and 18, were inside and barricaded himself inside, Sheriff Wesley Doolittle said. The suspect, identified as 45-year-old Buck Caples, was killed by police during the standoff. The hostages were rescued and evacuated without further injury."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 7, 2026.",
+   "url": "https://dailyfoxnews.com/news/111996/pair-of-texas-deputies-wounded-in-hostage-standoff-released-from-hospital"
+  },
+  "thrillerjacket": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABU DHABI",
+   "audio": "assets/audio/thrillerjacket.mp3",
+   "audio_fr": "assets/audio/fr/thrillerjacket.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Auctions",
+   "title": "Michael Jackson's \u2018Thriller\u2019 Jacket Sells for $13.3 Million, Smashing Its Own Auction Record",
+   "dek": "The red leather jacket from the 1983 video \u2014 one of two made for the shoot \u2014 sold to an unidentified buyer at Julien's Auctions in Abu Dhabi, more than seven times the $1.8 million it fetched in 2011.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Michael_Jackson%2C_1988_%2846845017052%29.jpg/960px-Michael_Jackson%2C_1988_%2846845017052%29.jpg",
+   "alt": "Michael Jackson in Honolulu in February 1988",
+   "cap": "Michael Jackson in Honolulu in February 1988, five years after the \u201cThriller\u201d video. Photo: Alan Light, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 ABU DHABI \u00b7 Dec 7, 2026",
+   "body": [
+    "The red leather jacket Michael Jackson wore in his 1983 \u201cThriller\u201d video sold on Monday for a record $13.3 million to an unidentified buyer at Julien's Auctions in Abu Dhabi, CNN reports \u2014 the most ever paid at auction for a garment worn in a music video.",
+    "The jacket, lined in red silk and designed by Deborah Nadoolman Landis to broaden Jackson's shoulders into a V shape, is one of two identical jackets made for the video; the other, intentionally shredded and distressed, is on display at the Rock and Roll Hall of Fame.",
+    "The sale smashed the jacket's own record: Julien's sold it in 2011 for $1.8 million to Milton Verret, a gold commodity trader from Texas, earning it a place in the Guinness Book of Records. Online bidding had already reached $9.5 million by December 4, and Julien's co-founder Martin Nolan had predicted it would pass $10 million. The jacket headlined the \u201cMichael Jackson: The Fashion Legacy\u201d sale at the Rosewood Abu Dhabi hotel, part of Julien's first Celebrity & Pop Culture Experience in the Middle East; the auction continues through Tuesday."
+   ],
+   "src": "Reporting summarized from CNN and the New York Post, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli"
+  },
+  "measlesdeaths": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/measlesdeaths.mp3",
+   "audio_fr": "assets/audio/fr/measlesdeaths.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Health",
+   "title": "States Count 17 Measles Deaths. The CDC Counts 12. A Vote Today Should Settle What a Measles Death Is.",
+   "dek": "State health departments have reported at least 17 measles-associated deaths in 2026 \u2014 the most in a single year since 1991 \u2014 while the federal dashboard lists 12. The Council of State and Territorial Epidemiologists is expected to vote Monday on a single national definition.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/21st_TSC_gives_Afghan_evacuees_Measles_vaccine_%286844326%29.jpg/960px-21st_TSC_gives_Afghan_evacuees_Measles_vaccine_%286844326%29.jpg",
+   "alt": "Afghan evacuees receive the measles vaccine at Rhine Ordnance Barracks, Germany, in September 2021",
+   "cap": "Afghan evacuees receive the measles vaccine at Rhine Ordnance Barracks, Germany, in September 2021. Photo: U.S. Army / Sgt. 1st Class Aaron Duncan, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 7, 2026",
+   "body": [
+    "A new national standard for defining what counts as a measles-associated death is expected to be finalized on Monday, a move that should align federal and state totals and end weeks of dispute over the toll, CNN reports.",
+    "State health officials have reported at least 17 measles-associated deaths in 2026 \u2014 the most recorded in a single year in the United States since 1991 \u2014 including at least nine children. As of Monday morning, the CDC dashboard listed only 12 deaths, noting the number is subject to change as reviews are completed. The gap reflects different counting systems: the CDC switched from state figures to National Center for Health Statistics mortality data, and some reported deaths remain under review.",
+    "The Council of State and Territorial Epidemiologists, which sets the definitions the CDC has long used, is expected to vote on Monday on criteria that count deaths within 30 days of measles symptoms and deaths from known measles complications regardless of timing, according to a report of the proposal. If approved, the CDC is expected to use the standard starting in the new year; the agency has not confirmed that.",
+    "The backdrop is the worst U.S. measles year in decades: the CDC has recorded 6,943 confirmed cases as of December 3 across 47 jurisdictions \u2014 the highest annual total since 1991 \u2014 and the Pan American Health Organization determined in November that the United States no longer holds measles elimination status."
+   ],
+   "src": "Reporting summarized from CNN and the CDC, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/health/measles-death-definition"
+  },
   "kuyateh": {
    "time": "12:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
@@ -8666,6 +8795,11 @@
  },
  "lists": {
   "top": [
+   "chefindictment",
+   "brooklynrubble",
+   "conroedeputies",
+   "thrillerjacket",
+   "measlesdeaths",
    "kuyateh",
    "ebolaclear",
    "midlanddeputy",
@@ -8927,6 +9061,9 @@
    "scotus"
   ],
   "politics": [
+   "chefindictment",
+   "brooklynrubble",
+   "measlesdeaths",
    "kuyateh",
    "schumerfilibuster",
    "brooklynchef",
@@ -9048,6 +9185,7 @@
    "ford"
   ],
   "houston": [
+   "conroedeputies",
    "midlanddeputy",
    "sawitnesses",
    "hisdenrollment",
@@ -9221,6 +9359,7 @@
    "rtxspark"
   ],
   "culture": [
+   "thrillerjacket",
    "temssales",
    "agapeband",
    "asakebillboard",
@@ -9539,6 +9678,11 @@
   "ebolaclear": 1,
   "midlanddeputy": 1,
   "temssales": 1,
-  "schumerfilibuster": 1
+  "schumerfilibuster": 1,
+  "chefindictment": 1,
+  "brooklynrubble": 1,
+  "conroedeputies": 1,
+  "thrillerjacket": 1,
+  "measlesdeaths": 1
  }
 }
