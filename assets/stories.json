@@ -1,5 +1,161 @@
 {
  "articles": {
+  "transnet": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DURBAN, SOUTH AFRICA",
+   "audio": "assets/audio/transnet.mp3",
+   "audio_fr": "assets/audio/fr/transnet.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 South Africa",
+   "title": "Transnet Expects All Five Cyber-Hit Ports Running Again by Monday Night",
+   "dek": "Malware found on Friday forced South Africa's state ports operator to isolate its terminal system and declare force majeure, while the country's biggest terminal kept working.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Durban_container_port_%2824747434937%29.jpg/960px-Durban_container_port_%2824747434937%29.jpg",
+   "alt": "Container stacks and cranes at the Port of Durban",
+   "cap": "The container terminal at the Port of Durban, South Africa. Photo: Media Club, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 DURBAN, SOUTH AFRICA \u00b7 Dec 7, 2026",
+   "body": [
+    "South Africa's state-owned ports operator expects all five container terminals hit by a cyberattack to be fully operational by the end of Monday, after a weekend in which cargo handling ground to a halt at some of the country's busiest ports.",
+    "Transnet Port Terminals declared force majeure on Sunday after malicious software was found on Friday in its Navis terminal operating system, the software that directs containers through its terminals. The company isolated the system as a precaution, and the disruption spread to all five of its container terminals.",
+    "The independently operated Durban Gateway Terminal, which handles around 40 percent of South Africa's container traffic, was not affected because it runs its own system. At the terminals that were hit, refrigerated containers carrying food and medicine were given priority while recovery work went on, and Durban's Pier 1 terminal was the first to come back online in the early hours of Monday.",
+    "Transnet chief executive Jabu Mdaki told the public broadcaster SABC on Monday that five vessels were waiting to be handled at the two Durban terminals and that it was too early to estimate the financial losses. The company said its preliminary checks found no evidence that data had been compromised, and it has not described the incident as a ransomware attack."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/world/africa/south-africas-transnet-expects-full-port-terminal-operations-resume-after-2026-12-07/"
+  },
+  "ebolamodel": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "audio": "assets/audio/ebolamodel.mp3",
+   "audio_fr": "assets/audio/fr/ebolamodel.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Health",
+   "title": "Congo's Ebola Outbreak Puts 11 African Countries at High Risk, Study Warns",
+   "dek": "Kenya has already detected nine cases, including two deaths, and Nigeria one, as researchers map where the virus could travel next.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Skyline_of_Nairobi_06.jpg/960px-Skyline_of_Nairobi_06.jpg",
+   "alt": "The Nairobi skyline, seen from the Kenyatta International Convention Centre",
+   "cap": "Nairobi, Kenya, where nine Ebola cases, including two deaths, have been detected. Photo: Cynthia Omondi, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 PARIS \u00b7 Dec 7, 2026",
+   "body": [
+    "Congo's Ebola outbreak threatens to spread to 11 African countries identified as particularly vulnerable, according to new modelling published in Nature Health, with Kenya and Nigeria already detecting cases inside their borders.",
+    "The researchers, from France's National Institute of Health and Medical Research and Sorbonne University, working with the ANRS emerging-infectious-diseases agency, mapped the risk around the outbreak's epicentre in northeastern Congo. Seven countries form a regional belt around it \u2014 South Sudan, Rwanda, Zambia, Tanzania, Burundi, Angola and the Central African Republic \u2014 while four more distant countries, Kenya, Ethiopia, South Africa and Nigeria, also face a high risk of imported cases.",
+    "Kenya has detected nine cases, including two deaths, and Nigeria has recorded one case, a patient treated in Switzerland, the study's authors note. The cases give the warning immediate weight: the risk of imported infections reaches countries far from the Congolese outbreak's centre.",
+    "The outbreak, caused by the Bundibugyo strain of the virus, is Congo's 17th and largest, and fighting in the east has already disrupted the response, killing two drivers carrying Ebola supplies. Researchers warned the epidemic is also a test of the promise African governments made 25 years ago to spend at least 15 percent of their budgets on health \u2014 a promise most have not kept."
+   ],
+   "src": "Reporting summarized from Paris Times and Nature Health, Dec. 6, 2026.",
+   "url": "https://paristimes.com/congo-s-ebola-outbreak-puts-11-african-countries-at-high-risk-as-kenya-and-nigeria-detect-b4fe92c03199"
+  },
+  "cocoachoc": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "assets/audio/cocoachoc.mp3",
+   "audio_fr": "assets/audio/fr/cocoachoc.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 West Africa",
+   "title": "Christmas Chocolate Costs More Than Double What It Did in 2021 as Climate Hits West Africa's Cocoa",
+   "dek": "Celebrations are up 108 percent and Terry's Chocolate Orange 139 percent, as heat, drought and floods cut harvests in Ghana and C\u00f4te d'Ivoire.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cocoa_Pods.JPG/960px-Cocoa_Pods.JPG",
+   "alt": "Cacao pods ripening on the tree",
+   "cap": "Cacao pods ripening on the tree. Cocoa from Ghana and C\u00f4te d'Ivoire supplies about half the world's chocolate. Photo: Medicaster, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 LONDON \u00b7 Dec 7, 2026",
+   "body": [
+    "The price of Britain's favourite Christmas chocolates has more than doubled in five years, new research has found, as climate shocks batter the cocoa harvests of Ghana and C\u00f4te d'Ivoire, the two West African countries that grow about half the world's cocoa.",
+    "Analysis by the Energy and Climate Intelligence Unit found the price per 100 grams of Celebrations has risen 108 percent since 2021 and Roses 102 percent, while Terry's Chocolate Orange is up 139 percent. Cadbury Heroes is up 92 percent and Quality Street 73 percent. The tubs have shrunk too: a typical tub of Celebrations has fallen from 650 grams to 500 grams.",
+    "Cocoa prices were relatively stable through 2021 and 2022, then rose sharply from 2023 after a climate-linked supply crisis in the two main producing countries, peaking at record highs in mid-2025. Extreme heat and drought were followed by intense rainfall and flooding, and disease spread through stressed trees. Commodity prices remain around double their 2022 level.",
+    "Farmers feel it first. Traor\u00e9 Ousmane, a Fairtrade cocoa farmer from C\u00f4te d'Ivoire, said farmers in his cooperative who produced 52 bags of cocoa last year produced only 22 this year. The researchers warn the pressure could grow in 2027, with the El Ni\u00f1o climate pattern threatening further disruption and C\u00f4te d'Ivoire's weather agency warning harvests could fall by a fifth to a quarter next year."
+   ],
+   "src": "Reporting summarized from the Energy & Climate Intelligence Unit and The Grocer, Dec. 7, 2026.",
+   "url": "https://www.thegrocer.co.uk/news/christmas-chocolate-prices-up-by-over-100-since-2021/726633.article"
+  },
+  "godley": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "assets/audio/godley.mp3",
+   "audio_fr": "assets/audio/fr/godley.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Obituary",
+   "title": "Kevin Godley, 10cc Co-Founder Who Shaped the Look of 1980s Pop, Dies at 81",
+   "dek": "The drummer behind 'I'm Not in Love' went on to direct era-defining videos for the Police, Duran Duran and Frankie Goes to Hollywood.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kevin_Godley_%28cropped%29.jpg/960px-Kevin_Godley_%28cropped%29.jpg",
+   "alt": "Kevin Godley performing live with 10cc in 1976",
+   "cap": "Kevin Godley performing live with 10cc in 1976. Photo: Klaus Hiltscher, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LONDON \u00b7 Dec 7, 2026",
+   "body": [
+    "Kevin Godley, the drummer and co-founder of 10cc who went on to direct some of the most famous music videos of the 1980s, has died at the age of 81.",
+    "Godley formed 10cc in 1972 with Lol Creme, Graham Gouldman and Eric Stewart, and as the band's drummer and co-vocalist he helped write its biggest hits, including 'Donna' and the 1975 classic 'I'm Not in Love', devising the song's distinctive multitracked vocals. He and Creme left the band in 1976.",
+    "As the directing duo Godley and Creme, the pair shaped the look of pop on the new music television channels, making videos for the Police's 'Every Breath You Take', Duran Duran's 'Girls on Film', Frankie Goes to Hollywood's 'Two Tribes', and Peter Gabriel and Kate Bush's 'Don't Give Up'. Godley later directed the Beatles' 'Real Love' video in 1996.",
+    "News of his death was announced on Sunday by his friend and former publicist Lynne Franks, passing on word from his wife Sue. Tributes followed from across music, with the DJ Tim Burgess calling him 'a genius, a hero, but most of all a true friend', and Strawberry Studios in Stockport, where 10cc recorded, remembering one quarter of the band. He was working on a new album with Gouldman at the time of his death, and no cause of death has been made public."
+   ],
+   "src": "Reporting summarized from NME, the Official Charts Company and The Times, Dec. 7, 2026.",
+   "url": "https://www.nme.com/news/music/tributes-paid-10cc-legend-music-video-pioneer-kevin-godley-dies-aged-81-3977958"
+  },
+  "lgenergy": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SEOUL, SOUTH KOREA",
+   "audio": "assets/audio/lgenergy.mp3",
+   "audio_fr": "assets/audio/fr/lgenergy.mp3",
+   "cat": "tech",
+   "kicker": "Technology \u00b7 Business \u00b7 South Korea",
+   "title": "LG Energy Solution Shuts Down Global IT Systems After Suspected Ransomware Attack",
+   "dek": "The battery maker cut power to its systems in Korea and overseas on Sunday and reported the attack to the Korean authorities.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lithium-Ion_Cell_cylindric.JPG/960px-Lithium-Ion_Cell_cylindric.JPG",
+   "alt": "A cylindrical lithium-ion battery cell",
+   "cap": "A cylindrical lithium-ion cell. Photo: RudolfSimon, via Wikimedia Commons.",
+   "byline": "YEE POST TECHNOLOGY DESK \u00b7 SEOUL, SOUTH KOREA \u00b7 Dec 7, 2026",
+   "body": [
+    "LG Energy Solution has shut down its IT systems worldwide after a suspected ransomware attack hit the battery maker's internal systems early on Sunday, the company has confirmed.",
+    "The attack struck on Sunday morning, according to industry sources, and the company immediately cut power to its systems across its global operations to stop the damage spreading. It reported the incident to the Korea Internet and Security Agency and other relevant authorities.",
+    "An LG Energy Solution official said the company had confirmed an external cyberattack and shut down its systems in Korea and overseas as a precaution, and was investigating the cause and the scope of the damage. The company has not said when its systems will be fully restored.",
+    "The attack follows a separate incident on November 27, when personal information of employees was leaked from the company's vendor account management system. LG Energy Solution is examining whether the two incidents are connected."
+   ],
+   "src": "Reporting summarized from the Korea Herald and MoneyToday, Dec. 7, 2026.",
+   "url": "https://www.mt.co.kr/en/industry/2026/12/06/2026120618362352341"
+  },
+  "romebombs": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ROME, ITALY",
+   "audio": "assets/audio/romebombs.mp3",
+   "audio_fr": "assets/audio/fr/romebombs.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Europe \u00b7 Italy",
+   "title": "44 Homemade Bombs Have Rocked Rome Since August, and Police Still Don't Know Who Is Behind Them",
+   "dek": "Anti-mafia investigators suspect a gang turf war, and seized a cache of devices this week, but no group has claimed the blasts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Via_san_basilio_roma.JPG/960px-Via_san_basilio_roma.JPG",
+   "alt": "A street in Rome",
+   "cap": "A street in Rome. The blasts have hit mostly the city's eastern suburbs. Photo: Sailko, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 ROME, ITALY \u00b7 Dec 7, 2026",
+   "body": [
+    "At least 44 homemade bombs have rocked Rome since August, blowing the doors off wine bars, bakeries, coffee shops and apartment blocks, mostly in the city's eastern suburbs, and police still cannot say who is behind them.",
+    "The latest blast went off in the early hours of November 30, blowing the doors off a public housing building in the east of the city that was home to a woman who had reported suspected criminal activity to the police. Only one person has been wounded by shrapnel so far, but the mayor, Roberto Gualtieri, has visited the woman targeted in the latest attack and the city has beefed up security in the suburbs.",
+    "On Thursday, Carabinieri military police working with anti-mafia investigators seized a cache of homemade bombs from the home of suspected drug dealer Maurizio Valeri, known as 'Il sorcio', or 'the mouse'. Investigators believe at least some of the blasts are tied to a turf war between rival criminal gangs, fighting over the power vacuum left as jailed boss Michele Senese, known as 'O'Pazz', awaits sentencing for money laundering and extortion carried out from prison.",
+    "Senese is also accused of orchestrating from behind bars the murder of Fabrizio Piscitelli, known as 'Diabolik', the longtime leader of the Lazio football ultras and a major figure in Rome's drug trade. Anti-mafia investigators are also looking into a secretive street artist known as MS'76, over posters put up around the city showing a Christmas tree decorated with bombs."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 5, 2026.",
+   "url": "https://www.cnn.com/2026/12/05/europe/rome-bomb-blasts-homemade-intl"
+  },
   "uvircrossings": {
    "time": "3:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
@@ -7511,6 +7667,12 @@
  },
  "lists": {
   "top": [
+   "transnet",
+   "ebolamodel",
+   "cocoachoc",
+   "godley",
+   "lgenergy",
+   "romebombs",
    "uvircrossings",
    "sudanbluenile",
    "ebolafight",
@@ -7812,6 +7974,8 @@
    "envoys"
   ],
   "business": [
+   "transnet",
+   "cocoachoc",
    "usafricasummit",
    "trumpfedcut",
    "bitcoincrash",
@@ -7849,6 +8013,8 @@
    "foofighters"
   ],
   "world": [
+   "ebolamodel",
+   "romebombs",
    "uvircrossings",
    "sudanbluenile",
    "ebolafight",
@@ -7971,6 +8137,7 @@
    "mlblockout"
   ],
   "tech": [
+   "lgenergy",
    "fbiaiwarning",
    "metaaustralia",
    "mi6ai",
@@ -7985,6 +8152,7 @@
    "rtxspark"
   ],
   "culture": [
+   "godley",
    "grammys2027",
    "tanzaniaband",
    "burnaboybigger",
@@ -8252,6 +8420,12 @@
   "grammys2027": 1,
   "subwaymarch": 1,
   "begay": 1,
-  "hakimi": 1
+  "hakimi": 1,
+  "transnet": 1,
+  "ebolamodel": 1,
+  "cocoachoc": 1,
+  "godley": 1,
+  "lgenergy": 1,
+  "romebombs": 1
  }
 }
