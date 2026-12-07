@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=baidoafighting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Hospital Hit by Mortar Fire as Fighting Erupts in Somalia&#x27;s Baidoa; One Killed, 28 Wounded</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=arkansastornado2</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Tornado That Tore Through Siloam Springs Rated EF-3 as Damage Tally Reaches 200 Buildings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumpfedcut</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Trump Demands a &#x27;Giant&#x27; Fed Rate Cut Days Before a Meeting Expected to Raise Rates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gambiaconcedes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Darboe Concedes in Gambia as Rivals Congratulate Barrow on Third Term</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=burnaboy10b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Burna Boy Passes 10 Billion Spotify Streams, a First for an African Lead Artist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=davidoresidency</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Davido Marks 15 Years in Music With Three-Night Lagos Residency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rockets121</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
+      <news:title>Sengun&#x27;s 35 Points Power Rockets Past Suns for Sixth Straight Win</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=f16cause</loc>
     <news:news>
       <news:publication>
@@ -912,39 +989,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
       <news:title>Trump Pardons Billie Holiday Nearly 80 Years After Her 1947 Drug Conviction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=artexhack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T19:00:00-06:00</news:publication_date>
-      <news:title>China-Linked Hackers Used AI Tool to Breach CIA, FBI and Agriculture Networks, U.S. Officials Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hormuzdrone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T19:00:00-06:00</news:publication_date>
-      <news:title>U.S. Forces Destroy Second Iranian Sea Drone Trying to Lay Mines in Strait of Hormuz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=stockban</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T18:00:00-06:00</news:publication_date>
-      <news:title>House Republicans Split Over Dueling Stock-Trading Bans as Floor Vote Looms</news:title>
     </news:news>
   </url>
 </urlset>
