@@ -1,5 +1,140 @@
 {
  "articles": {
+  "uviratelecom": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UVIRA, SOUTH KIVU",
+   "audio": "assets/audio/uviratelecom.mp3",
+   "audio_fr": "assets/audio/fr/uviratelecom.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Phone and Internet Cut Across the Ruzizi Plain as Fighting Closes on Uvira",
+   "dek": "Networks went dark from Kiliba to Kamanyola on Monday as the army and FRN rebels fought on, residents say, leaving families unable to call for help or reach loved ones.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Uvira%2C_Sud_Kivu%2C_RD_Congo_-_Vue_a%C3%A9rienne_de_la_ville_d%27Uvira_depuis_un_h%C3%A9licopt%C3%A8re_Puma_de_la_MONUSCO._%2824887739354%29.jpg/960px-Uvira%2C_Sud_Kivu%2C_RD_Congo_-_Vue_a%C3%A9rienne_de_la_ville_d%27Uvira_depuis_un_h%C3%A9licopt%C3%A8re_Puma_de_la_MONUSCO._%2824887739354%29.jpg",
+   "alt": "An aerial view of the town of Uvira in South Kivu province",
+   "cap": "An aerial view of Uvira, the lakeside town near the Burundian border where fighting is closing in. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 UVIRA, SOUTH KIVU \u00b7 Dec 7, 2026",
+   "body": [
+    "Large parts of the Ruzizi Plain in eastern Congo lost phone and internet service on Monday, Dec. 7, as fighting between the Congolese army and the Kabila-led Front for the Refoundation of the Nation (FRN) intensified around Uvira, according to reports from the region.",
+    "The blackout stretches from Kiliba to Kamanyola, covering Kiliba, Sange, Luberizi, Mutarule, Luvungi and Kamanyola, and residents told the DRC news outlet Kivu Media that heavy detonations were heard in the plain and that the networks had been cut.",
+    "The suspension is being attributed to the government in Kinshasa, but no official explanation has been given for the decision or its reasons, and there was no confirmed word on Monday on when service would be restored.",
+    "The fighting pits the Armed Forces of the Democratic Republic of Congo (FARDC), backed by Wazalendo fighters and Burundian troops, against FRN fighters who have seized villages north of Uvira, including Luvungi, Luberizi and Bwegera, and paused their advance while fighting continues around Sange.",
+    "Uvira, on the shore of Lake Tanganyika near the Burundian border, is the seat of the Kinshasa-appointed administration for South Kivu since the provincial capital, Bukavu, fell to rebels in February 2025. More than 30,000 people have crossed into Burundi in three days as families flee the fighting, Burundi's foreign minister said."
+   ],
+   "src": "Reporting summarized from The USA New Times and Kivu Media, Dec. 7, 2026.",
+   "url": "https://theusanewtimes.com/communication-services-suspended-across-rusizi-plain-amid-escalating-fighting-in-eastern-dr-congo"
+  },
+  "tshisekedireshuffle": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "assets/audio/tshisekedireshuffle.mp3",
+   "audio_fr": "assets/audio/fr/tshisekedireshuffle.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Tshisekedi Reshuffles Congo's Army Command and Puts a General in Charge of the Kivus",
+   "dek": "Three new deputy chiefs will run operations and intelligence in the east, centre and west as the army fights to hold Uvira, in orders dated Dec. 1 and published Dec. 4.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/F%C3%A9lix_Antoine_Tshisekedi_Tshilombo_and_Vladimir_Putin_at_the_Third_Russia-Africa_Summit_%28October_2026%29.jpg/960px-F%C3%A9lix_Antoine_Tshisekedi_Tshilombo_and_Vladimir_Putin_at_the_Third_Russia-Africa_Summit_%28October_2026%29.jpg",
+   "alt": "President F\u00e9lix Tshisekedi of DR Congo",
+   "cap": "President F\u00e9lix Tshisekedi with Russian President Vladimir Putin at the Third Russia-Africa Summit in October 2026. Photo: Russian Presidential Executive Office, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 KINSHASA \u00b7 Dec 7, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi has reshuffled the command of the Armed Forces of the Democratic Republic of Congo (FARDC), appointing three deputy chiefs of the general staff to run military operations and intelligence across three major zones, in presidential orders dated Dec. 1 that became public on the evening of Dec. 4.",
+    "Maj. Gen. J\u00e9r\u00f4me Kitongi takes charge of 'Greater Kivu' \u2014 North Kivu, South Kivu and Maniema \u2014 where the army, backed by Wazalendo fighters, is fighting the Front for the Refoundation of the Nation (FRN) around Uvira. Lt. Gen. Constant Ndima Kongba takes 'Greater Orientale' in the northeast, and Lt. Gen. Jacques Ychaligonza Nduru takes 'Greater Katanga' in the southeast.",
+    "The three officers were appointed on an exceptional and temporary basis and will work under the direct authority of the chief of the general staff, according to the orders, which cite necessity and urgency.",
+    "Other changes put Lt. Gen. Johnny Luboya Nkashama, the former military governor of Ituri, in charge of the president's military household; Brig. Gen. Christophe Adjanga Massambi was promoted to major general and put in command of the First Defence Zone, and Maj. Gen. Martin Malou Bouni became secretary-general for defence.",
+    "The reshuffle came as the FRN, led by former president Joseph Kabila, advanced toward Uvira, and days after the Senate adopted a military programming law for 2027 to 2030 setting the framework for army spending over four years."
+   ],
+   "src": "Reporting summarized from Kivu Media and CGDC-RDC, Dec. 5, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-tshisekedi-reshuffles-army-command-names-a-general-for-greater-kivu/"
+  },
+  "surideport": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/surideport.mp3",
+   "audio_fr": "assets/audio/fr/surideport.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Immigration \u00b7 Courts",
+   "title": "Immigration Judge Rules Georgetown Scholar Badar Khan Suri Can Be Deported",
+   "dek": "The ruling clears the way to remove the India-born researcher, detained since March, over his pro-Palestinian advocacy; his lawyers say they will appeal by Dec. 28.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Healy_Hall_at_Georgetown_University.jpg/960px-Healy_Hall_at_Georgetown_University.jpg",
+   "alt": "Healy Hall at Georgetown University in Washington",
+   "cap": "Healy Hall at Georgetown University, where Badar Khan Suri is a scholar and researcher. Photo: Gtownsfs, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "A U.S. immigration judge has ruled that Badar Khan Suri, a Georgetown University scholar and researcher, can be deported, clearing the way for his removal after a case that has become a test of whether the government can deport noncitizens over their political views.",
+    "Judge Robert Lundberg, an immigration judge in the Justice Department's court system, decided over the weekend that Suri \u2014 an India-born academic who has been detained since March 2025 \u2014 can be removed from the United States.",
+    "Suri's lawyers argue the decision was dictated by the administration and enforced by its own courts, and say the government is misusing the law to target noncitizens for their political views, including Suri's criticism of Israel's military actions in Gaza.",
+    "The Justice Department has separately appealed a lower court's decision to release Suri from custody last year, and is seeking Supreme Court intervention in the broader dispute over immigration court authority.",
+    "Suri has until Dec. 28 to appeal Judge Lundberg's decision to the Board of Immigration Appeals. His case follows a wider crackdown on pro-Palestinian activists, including Columbia University's Mahmoud Khalil, who faces similar allegations of political targeting."
+   ],
+   "src": "Reporting summarized from 6IC News and The Philadelphia Inquirer immigration tracker, Dec. 7, 2026.",
+   "url": "https://6ic.com/news/us-immigration-court-upholds-deportation-order-against-pro-palestinian-scholar-badar-khan"
+  },
+  "chesterice": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PHILADELPHIA",
+   "audio": "assets/audio/chesterice.mp3",
+   "audio_fr": "assets/audio/fr/chesterice.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Immigration",
+   "title": "He Won Asylum. ICE Still Holds Him in Pennsylvania While the Government Appeals.",
+   "dek": "Javier Munoz Jimenez, a Venezuelan father from Coatesville, has been in detention since January even after a judge granted him asylum in April.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Philadelphia_Skyline_from_the_Camden_Waterfront.jpg/960px-Philadelphia_Skyline_from_the_Camden_Waterfront.jpg",
+   "alt": "The Philadelphia skyline from across the Delaware River",
+   "cap": "The Philadelphia skyline. Javier Munoz Jimenez reported for routine ICE check-ins in Center City Philadelphia before his arrest in January. Photo: Bronzeage10, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 PHILADELPHIA \u00b7 Dec 7, 2026",
+   "body": [
+    "A Chester County man who won asylum in immigration court is still being held by U.S. Immigration and Customs Enforcement in Pennsylvania while the government appeals the decision, more than eight months after a judge ruled in his favour.",
+    "Javier Munoz Jimenez, 34, came to the United States from Venezuela with his family in July 2022 and was released after crossing the border, with instructions to attend immigration court hearings and ICE check-ins. His representative says he always did.",
+    "ICE arrested him on Jan. 27, 2026, when he reported for a routine check-in at the agency's office in Center City Philadelphia. A federal judge ordered the immigration court to give him a bond hearing, but in March an immigration judge declined to set bond, finding he had not shown he was not a flight risk.",
+    "In April, an immigration judge granted him asylum. The government appealed, and a second request for bond based on the asylum win was also denied. He remains at the Moshannon Valley Processing Center in central Pennsylvania.",
+    "A Department of Homeland Security spokesperson told The Philadelphia Inquirer he will stay in custody while his case continues. The case shows that winning in immigration court does not always lead to release right away while an appeal is pending."
+   ],
+   "src": "Reporting summarized from The Philadelphia Inquirer, Dec. 7, 2026.",
+   "url": "https://www.kaplanimmigration.com/news.html"
+  },
+  "pearlharbor85": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HONOLULU",
+   "audio": "assets/audio/pearlharbor85.mp3",
+   "audio_fr": "assets/audio/fr/pearlharbor85.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 History",
+   "title": "America Marks 85 Years Since Pearl Harbor as the Last Survivors Dwindle",
+   "dek": "Ceremonies in Honolulu, New Orleans and Washington honour the 2,403 Americans killed on Dec. 7, 1941; only about 10 survivors remain, all of them centenarians.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/USS_Arizona_Memorial_August_2016.jpg/960px-USS_Arizona_Memorial_August_2016.jpg",
+   "alt": "The USS Arizona Memorial in Pearl Harbor, Hawaii",
+   "cap": "The USS Arizona Memorial in Pearl Harbor, Hawaii. Photo: ZematThree, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 HONOLULU \u00b7 Dec 7, 2026",
+   "body": [
+    "Military veterans and other Americans marked the 85th anniversary on Monday of Japan's surprise attack on U.S. forces at Pearl Harbor, the event that pulled the United States into World War II.",
+    "The main remembrance ceremony was held at the Pearl Harbor National Memorial in Honolulu, under the theme 'Courage of Commitment,' with a moment of silence at 7:55 a.m. local time \u2014 the minute the Japanese assault began \u2014 and planes flying overhead in formation from nearby Joint Base Pearl Harbor-Hickam.",
+    "Only about 10 Pearl Harbor survivors are still alive, each of them a centenarian. Two died on Nov. 14: Freeman Johnson of Centerville, Massachusetts, who was 106 and believed to be the oldest living survivor, and Gebhard 'Geb' Galle of Moses Lake, Washington, who was 105. None of the survivors attended last year's ceremony \u2014 a first outside the pandemic year.",
+    "In Washington, the names of all 2,403 Americans who died were read aloud at the National World War II Memorial, a reading expected to take about three hours. A bell-ringing ceremony was also planned at the National World War II Museum in New Orleans.",
+    "Also on Monday, the U.S. military agency that identifies the remains of unknown service members launched a project to identify 86 sets of remains believed to be sailors and Marines killed aboard the battleship USS Arizona, where 1,177 sailors and Marines were killed \u2014 the heaviest loss of the attack."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 7, 2026.",
+   "url": "https://www.wvlt.tv/2026/12/07/americans-observe-85th-anniversary-pearl-harbor-attack-that-thrust-us-into-wwii/"
+  },
   "deerbrook": {
    "time": "9:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 9:00 AM CST",
@@ -8292,6 +8427,11 @@
  },
  "lists": {
   "top": [
+   "uviratelecom",
+   "tshisekedireshuffle",
+   "surideport",
+   "chesterice",
+   "pearlharbor85",
    "deerbrook",
    "letterboxd",
    "crimeresort",
@@ -8539,6 +8679,9 @@
    "scotus"
   ],
   "politics": [
+   "surideport",
+   "chesterice",
+   "pearlharbor85",
    "tulsaice",
    "buffalotrial",
    "madurotrial",
@@ -8675,6 +8818,8 @@
    "foofighters"
   ],
   "world": [
+   "uviratelecom",
+   "tshisekedireshuffle",
    "crimeresort",
    "plateau98",
    "g20africa",
@@ -9123,6 +9268,11 @@
   "blissman": 1,
   "deerbrook": 1,
   "letterboxd": 1,
-  "crimeresort": 1
+  "crimeresort": 1,
+  "uviratelecom": 1,
+  "tshisekedireshuffle": 1,
+  "surideport": 1,
+  "chesterice": 1,
+  "pearlharbor85": 1
  }
 }
