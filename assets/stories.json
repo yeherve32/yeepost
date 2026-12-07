@@ -1,5 +1,209 @@
 {
  "articles": {
+  "uvircrossings": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GATUMBA, BURUNDI",
+   "audio": "assets/audio/uvircrossings.mp3",
+   "audio_fr": "assets/audio/fr/uvircrossings.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "More Than 30,000 Flee Into Burundi in Three Days as Fighting Closes on Uvira",
+   "dek": "Burundi's foreign minister put the crossings far above the first count of 6,000, as families keep arriving from the Uvira area.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/BujumburaFromCathedral.jpg/960px-BujumburaFromCathedral.jpg",
+   "alt": "Bujumbura, Burundi, on the shore of Lake Tanganyika",
+   "cap": "Bujumbura, Burundi, where families fleeing the fighting around Uvira are arriving. Photo: SteveRwanda, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 GATUMBA, BURUNDI \u00b7 Dec 7, 2026",
+   "body": [
+    "More than 30,000 people have crossed from Congo into Burundi in three days as fighting moves closer to Uvira, Burundi's foreign minister said, a figure far above the 6,000 first counted by local officials.",
+    "The update, in the weekly Africa Displacement Watch briefing published on Monday, follows the International Rescue Committee's count last week of at least 1,725 Congolese, most of them children, who had crossed into Burundi from the Uvira area since November 30 as clashes spread across the Ruzizi Plain.",
+    "Uvira, on Lake Tanganyika near the Burundian border, has been the seat of South Kivu's Kinshasa-appointed administration since Bukavu fell to the rebels in February 2025. Its capture would deepen an already severe humanitarian crisis, and Burundi already hosts about 153,000 Congolese refugees.",
+    "The rebels' advance paused last week near Sange, about 38 kilometres north of Uvira, while fighting continued around it. The Congolese army says it is trying to push back and recover lost ground, and has urged residents to remain calm."
+   ],
+   "src": "Reporting summarized from RCF Africa Displacement Watch, Dec. 7, 2026.",
+   "url": "https://rcf-afrika.com/news-and-updates/"
+  },
+  "sudanbluenile": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KHARTOUM, SUDAN",
+   "audio": "assets/audio/sudanbluenile.mp3",
+   "audio_fr": "assets/audio/fr/sudanbluenile.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Sudan",
+   "title": "50,000 Families Flee Blue Nile Fighting as Sudanese Call for a One-Month Truce",
+   "dek": "Fighting in south-east Sudan uprooted the families in eight days, monitors say, as a political movement urges a pause to let food aid through.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Wad_Medani_Blue_Nile.jpg/960px-Wad_Medani_Blue_Nile.jpg",
+   "alt": "The Blue Nile at Wad Medani, Sudan",
+   "cap": "The Blue Nile at Wad Medani, Sudan. Fighting in Blue Nile State has forced at least 50,000 families from their homes in eight days. Photo: Bertramz, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KHARTOUM, SUDAN \u00b7 Dec 7, 2026",
+   "body": [
+    "Fighting in Blue Nile State, in south-east Sudan, forced at least 50,000 families from their homes between November 27 and December 4, according to the monitoring group Emergency Lawyers, cited in the weekly Africa Displacement Watch briefing published on Monday.",
+    "A Sudanese political movement called on Sunday for a one-month humanitarian truce to allow food aid to reach people caught in the fighting, the Pan-African News Agency reported.",
+    "The UN secretary-general warned last week that the warning lights for famine are flashing red in Sudan, South Sudan and Somalia, with more than 19 million people in Sudan facing acute hunger.",
+    "Sudan's war has driven one of the world's largest displacement crises. The UN's 2027 aid appeal, launched on Monday, seeks $3.3 billion for Sudan alone, the second-largest country appeal after the occupied Palestinian territory."
+   ],
+   "src": "Reporting summarized from RCF Africa Displacement Watch and the Pan-African News Agency, Dec. 7, 2026.",
+   "url": "https://rcf-afrika.com/news-and-updates/"
+  },
+  "ebolafight": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NORTH KIVU, DR CONGO",
+   "audio": "assets/audio/ebolafight.mp3",
+   "audio_fr": "assets/audio/fr/ebolafight.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Fighting Derails Congo's Ebola Response as 114,000 More People Are Uprooted",
+   "dek": "Two aid drivers were killed in overnight attacks, the WHO said, as fresh clashes forced 74,000 people to flee in North Kivu and 40,000 in Ituri.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ebola_virus_virion.jpg/960px-Ebola_virus_virion.jpg",
+   "alt": "A colorized electron micrograph of an Ebola virus particle",
+   "cap": "An Ebola virus particle seen through an electron microscope. The outbreak in eastern Congo has killed more than 6,100 people. Photo: CDC/Cynthia Goldsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 NORTH KIVU, DR CONGO \u00b7 Dec 7, 2026",
+   "body": [
+    "Relentless fighting in eastern Congo is actively derailing the response to the Ebola outbreak, the World Health Organization said on Monday, after two aid drivers were killed by armed groups in overnight attacks.",
+    "Fresh clashes have uprooted another 74,000 people in North Kivu and 40,000 in Ituri, the WHO reported. An attack three weeks ago in Cantine killed 94 people and forced 34,000 to flee, including five confirmed Ebola patients and more than 1,000 high-risk contacts.",
+    "The outbreak has reached 12,484 confirmed cases and 6,162 deaths since it began, according to health ministry figures cited in the briefing, with more than 95 percent of new cases reported in Ituri, Haut Uele and North Kivu.",
+    "The WHO's regional director for Africa said humanitarian workers and everyone involved in public health should never be attacked, and health teams are fighting to resume life-saving care in the areas where residents have cautiously begun to return."
+   ],
+   "src": "Reporting summarized from the World Health Organization and RCF Africa Displacement Watch, Dec. 7, 2026.",
+   "url": "https://www.balitangmarino.com/post/deadly-fighting-derails-ebola-response-in-dr-congo"
+  },
+  "baidoa40": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BAIDOA, SOMALIA",
+   "audio": "assets/audio/baidoa40.mp3",
+   "audio_fr": "assets/audio/fr/baidoa40.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Somalia",
+   "title": "At Least 40 Killed as Fighting Erupts Again in Somalia's Baidoa",
+   "dek": "Federal forces clashed with militia fighters allied to a former regional president in the southern city, residents said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Life_bustles_in_downtown_Baidoa%2C_Somalia%2C_as_evening_falls_on_the_city_on_June_20._AMISOM_Photo_-_Tobin_Jones_%2814280979240%29.jpg/960px-Life_bustles_in_downtown_Baidoa%2C_Somalia%2C_as_evening_falls_on_the_city_on_June_20._AMISOM_Photo_-_Tobin_Jones_%2814280979240%29.jpg",
+   "alt": "Life bustles in downtown Baidoa, Somalia, as evening falls",
+   "cap": "Downtown Baidoa, Somalia, as evening falls. Fighting in the city killed at least 40 people on Sunday. Photo: AMISOM Public Information, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BAIDOA, SOMALIA \u00b7 Dec 7, 2026",
+   "body": [
+    "Fighting in the southern Somali city of Baidoa on Sunday killed at least 40 people, a local elder and a resident told Reuters on Monday.",
+    "The clashes pitted federal government forces against militia fighters allied to a former regional president, in the latest outbreak of violence in a city that has seen repeated fighting since August.",
+    "M\u00e9decins Sans Fronti\u00e8res said last week that a mortar had landed inside Bay Regional Hospital and gunfire had struck its emergency room during the earlier clashes."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/world/fighting-southern-somali-city-of-baidoa-kills-least-40-residents-say-2026-12-07/"
+  },
+  "grammys2027": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "audio": "assets/audio/grammys2027.mp3",
+   "audio_fr": "assets/audio/fr/grammys2027.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Nigeria",
+   "title": "Tems Leads Nigeria's Stars With Four Nominations at the 2027 Grammys",
+   "dek": "Wizkid, Davido, Burna Boy, Asake and Ayra Starr are also nominated, with Nigerian artists on four of the five Best African Music Performance shortlist spots.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Tems_in_2025.jpg/960px-Tems_in_2025.jpg",
+   "alt": "Tems performing in 2025",
+   "cap": "Tems performing at South by Southwest London in 2025. She leads Nigeria's Grammy nominees with four nods. Photo: Patrick Cristiano, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LOS ANGELES \u00b7 Dec 7, 2026",
+   "body": [
+    "Nigerian stars Tems, Wizkid, Davido, Burna Boy, Asake and Ayra Starr have earned nominations at the 2027 Grammy Awards, with Tems leading the country's contingent with four nods.",
+    "Tems' song \u201cBig Daddy\u201d is nominated for Best African Music Performance and her album \u201cLove Is a Kingdom\u201d for Best Global Music Album. Asake earned two nominations in Best African Music Performance, for \u201cGratitude\u201d and for \u201cJogodo\u201d, his collaboration with Wizkid, and Ayra Starr also secured two.",
+    "Davido's album \u201cOriad\u00e9\u201d is nominated for Best Global Music Album, while Burna Boy is recognised in Best Global Music Performance for \u201cD\u00ec\u00e1 D\u00ec\u00e1\u201d, his collaboration with Colombian star Shakira. Nigerian artists feature on four of the five recordings nominated for Best African Music Performance.",
+    "The nominations for the 69th Grammy Awards were announced on November 16. The ceremony takes place on February 7, 2027, at the Crypto.com Arena in Los Angeles."
+   ],
+   "src": "Reporting summarized from TrendyBeatz, Dec. 7, 2026.",
+   "url": "https://trendybeatz.com/blog/tems-wizkid-davido-burna-boy-asake-and-ayra-starr-bag-2027-grammy-nominations"
+  },
+  "subwaymarch": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/subwaymarch.mp3",
+   "audio_fr": "assets/audio/fr/subwaymarch.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 New York",
+   "title": "10,000 March Across the Brooklyn Bridge for Chef Killed in Subway Attack",
+   "dek": "Liang Jie Cai died on Friday after a late-November beating by three young people; a 12-year-old suspect returns to family court on Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Brooklyn_Bridge%2C_New_York.jpg/960px-Brooklyn_Bridge%2C_New_York.jpg",
+   "alt": "The Brooklyn Bridge in New York",
+   "cap": "The Brooklyn Bridge, where about 10,000 people marched on Saturday for the chef killed in a subway attack. Photo: Pierre Blach\u00e9, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "About 10,000 people marched across the Brooklyn Bridge to New York City Hall on Saturday to demand justice for Liang Jie Cai, the 42-year-old Chinese chef who died on Friday after a beating on a Brooklyn subway platform, a law enforcement official said.",
+    "Cai, a Brooklyn resident, was left paralysed after police say a 12-year-old boy and two teenagers attacked him in late November, striking him in the head and kicking him on the ground. He never regained consciousness after more than a week in hospital.",
+    "The 12-year-old is charged in the fatal beating and is due back in family court on Monday. Police have said there was not enough evidence at this stage to find the attack was motivated by bias, after reviewing video with audio of the moments before the assault.",
+    "Reported crime in New York City has fallen overall in 2026, but transit crime in the subway system is up close to 4 percent, with 2,039 incidents reported so far this year against 1,963 by this time in 2025, according to police figures."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
+  },
+  "begay": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ALBUQUERQUE, NEW MEXICO",
+   "audio": "assets/audio/begay.mp3",
+   "audio_fr": "assets/audio/fr/begay.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Obituary",
+   "title": "Thomas Begay, One of the Last Navajo Code Talkers, Dies at About 101",
+   "dek": "He died peacefully on Sunday at his home in Albuquerque, his son said, after using the Navajo language to send messages the Japanese never broke.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/First_29_Navajo_U.S._Marine_Corps_code-talker_recruits_being_sworn_in_at_Fort_Wingate%2C_NM._-_NARA_-_295175.jpg/960px-First_29_Navajo_U.S._Marine_Corps_code-talker_recruits_being_sworn_in_at_Fort_Wingate%2C_NM._-_NARA_-_295175.jpg",
+   "alt": "The first 29 Navajo Code Talkers being sworn in at Fort Wingate, New Mexico, in 1942",
+   "cap": "The first 29 Navajo Code Talkers being sworn in at Fort Wingate, New Mexico, in May 1942. Begay was among some 400 Navajo Marines who learned the code. Photo: U.S. Marine Corps, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 ALBUQUERQUE, NEW MEXICO \u00b7 Dec 7, 2026",
+   "body": [
+    "Thomas Begay, one of the last surviving Navajo Code Talkers who used their language to send military secrets during World War II, has died. His exact birth date was never recorded; he was roughly 101.",
+    "His eldest son, Ron Begay, said he died peacefully on Sunday morning at his home in Albuquerque, New Mexico. \u201cHe was always proud of the Navajo Code Talkers and their legacy,\u201d he told The Associated Press.",
+    "Begay was among some 400 Navajo men recruited by the Marine Corps to learn a complex military code based on the then-unwritten Navajo language. He served with the 5th Marine Division, stationed in the Hawaiian Islands, and landed at Iwo Jima in February 1945, where he and other code talkers transmitted hundreds of encrypted messages under Japanese fire.",
+    "Born to a sheep-herding family in remote Chichiltah, New Mexico, in a mid-1920s winter, he joined the Marines when he was likely 16. \u201cI am so damn proud,\u201d he told the AP at an event honouring Navajo Code Talker Day in Phoenix in August 2026."
+   ],
+   "src": "Reporting summarized from the Associated Press, via NPR, Dec. 7, 2026.",
+   "url": "https://www.ksfr.org/npr-news/2026-12-07/thomas-begay-one-of-the-last-surviving-navajo-code-talkers-from-wwii-has-died"
+  },
+  "hakimi": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/hakimi.mp3",
+   "audio_fr": "assets/audio/fr/hakimi.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Football \u00b7 Africa",
+   "title": "Hakimi Named African Player of the Year for a Second Straight Year",
+   "dek": "The Morocco captain and Paris Saint-Germain right-back takes the continent's top individual prize again.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg/960px-Achraf_Hakimi_Morocco_v_Norway_7_June_2026-32.jpg",
+   "alt": "Achraf Hakimi playing for Morocco in 2026",
+   "cap": "Achraf Hakimi playing for Morocco in June 2026. He has been named African Player of the Year for a second straight year. Photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 Dec 7, 2026",
+   "body": [
+    "Morocco captain Achraf Hakimi has been crowned African Player of the Year for the second year in succession at the CAF Awards, the Pan-African News Agency reported on Monday.",
+    "Hakimi, a right-back for Paris Saint-Germain, captained Morocco at the 2026 World Cup, where the Atlas Lions faced Brazil in June and France in July.",
+    "Hakimi has been one of Africa's most decorated players in Europe, winning the UEFA Champions League with Real Madrid in 2018."
+   ],
+   "src": "Reporting summarized from the Pan-African News Agency, Dec. 7, 2026."
+  },
   "uvirafamilies": {
    "time": "1:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
@@ -7307,6 +7511,14 @@
  },
  "lists": {
   "top": [
+   "uvircrossings",
+   "sudanbluenile",
+   "ebolafight",
+   "baidoa40",
+   "grammys2027",
+   "subwaymarch",
+   "begay",
+   "hakimi",
    "uvirafamilies",
    "plateauprobe",
    "unaidappeal",
@@ -7516,6 +7728,8 @@
    "scotus"
   ],
   "politics": [
+   "subwaymarch",
+   "begay",
    "schumeraoc",
    "farmbill",
    "trumpnyc",
@@ -7635,6 +7849,10 @@
    "foofighters"
   ],
   "world": [
+   "uvircrossings",
+   "sudanbluenile",
+   "ebolafight",
+   "baidoa40",
    "plateauprobe",
    "unaidappeal",
    "senegalvisas",
@@ -7735,6 +7953,7 @@
    "world1"
   ],
   "sports": [
+   "hakimi",
    "dustybaker",
    "texanssteelers",
    "rockets121",
@@ -7766,6 +7985,7 @@
    "rtxspark"
   ],
   "culture": [
+   "grammys2027",
    "tanzaniaband",
    "burnaboybigger",
    "sarkodie",
@@ -8024,6 +8244,14 @@
   "unaidappeal": 1,
   "senegalvisas": 1,
   "tanzaniaband": 1,
-  "usafricasummit": 1
+  "usafricasummit": 1,
+  "uvircrossings": 1,
+  "sudanbluenile": 1,
+  "ebolafight": 1,
+  "baidoa40": 1,
+  "grammys2027": 1,
+  "subwaymarch": 1,
+  "begay": 1,
+  "hakimi": 1
  }
 }
