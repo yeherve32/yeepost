@@ -1,5 +1,160 @@
 {
  "articles": {
+  "ghanaorder": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER",
+   "audio": "assets/audio/ghanaorder.mp3",
+   "audio_fr": "assets/audio/fr/ghanaorder.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Africa \u00b7 Deportations",
+   "title": "Judge Orders ICE to Bring Back Guinean Woman It Deported to Ghana, Calling the Agency a 'Rogue Unit'",
+   "dek": "The Denver judge said officers violently arrested the mother of three \u2014 who has lived in the U.S. since she was 14 and was protected from removal to Guinea \u2014 then hid her movements from her family and lawyer before flying her to a country where she had never lived.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Accra_Skyline.jpg/960px-Accra_Skyline.jpg",
+   "alt": "Skyline of Accra, Ghana",
+   "cap": "Accra, Ghana. A federal judge in Denver ordered the government to return a Guinean woman ICE deported to Ghana in October, days before the Supreme Court hears the third-country removals case. Photo: Synth85, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 DENVER \u00b7 Dec 7, 2026",
+   "body": [
+    "A federal judge in Denver has ordered the Trump administration to bring back a Guinean woman it deported to Ghana in October, ruling that immigration officers violated her due process rights \u2014 and calling the agency behind the removal \"a rogue unit of the federal government\" that Congress must rein in.",
+    "The woman, identified in court papers only as I.D., is a mother of three who arrived in the United States at 14 in 2001 and has no criminal record. Since 2013, a federal immigration judge's order has barred the government from sending her back to Guinea, where she was found more likely than not to face persecution.",
+    "On Sept. 23, about 20 ICE agents surrounded her car in a gym parking lot after she dropped her daughter at school; one smashed her window and tried to drag her through it, cutting and bruising her. Senior U.S. District Judge William J. Mart\u00ednez called the arrest \"extraordinarily violent\" and said it \"truly shocks the judicial conscience.\" The judge said ICE then moved her through California, Texas and Louisiana, giving her family conflicting information about where she was, while a court order barred her removal or transfer \u2014 and flew her to Ghana on Oct. 12, a country where she had never lived.",
+    "Her lawyers say Ghanaian authorities have since tried unsuccessfully to send her on to Cameroon, Kenya and Guinea. The ruling lands two days before the Supreme Court hears arguments on Wednesday in DHS v. D.V.D., the case testing whether the government can deport people to countries never named in their removal orders. A status conference in her case is set for Tuesday, Dec. 8, at 2 p.m. in Denver."
+   ],
+   "src": "Reporting summarized from Reuters via TBS News, Dec. 5, 2026, and Hard Signal Media.",
+   "url": "https://publisher.tbsnews.net/node/1623376"
+  },
+  "frnicg": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "assets/audio/frnicg.mp3",
+   "audio_fr": "assets/audio/fr/frnicg.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Rebel Movement Accuses International Contact Group of Double Standards in Congo War",
+   "dek": "The FRN, led by former president Joseph Kabila, rejected the group's call to halt its advance on Uvira, saying it condemns rebel operations while tolerating government offensives \u2014 and warned it would answer attacks with a 'proportionate response.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ville_de_Goma_vue_a%C3%A9rienne.png/960px-Ville_de_Goma_vue_a%C3%A9rienne.png",
+   "alt": "Aerial view of Goma, North Kivu, DR Congo",
+   "cap": "Goma, North Kivu. The FRN, founded in Goma in October, rejected the International Contact Group's call to halt its advance on Uvira. Photo: Dieulaisevambesa, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 KINSHASA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Front for the Refoundation of the Nation (FRN) has accused the International Contact Group for the Great Lakes region of double standards in eastern DR Congo, saying the body condemns its advance on Uvira while overlooking alleged government offensives elsewhere, The Kampala Report reported.",
+    "In a communiqu\u00e9 dated Dec. 6 and signed by FRN vice president Corneille Nangaa, the movement rejected the group's call to halt its advance toward Uvira, arguing the contact group had singled out its operations in the Ruzizi Plain while taking what it called a more accommodating position on fighting around Minembwe and the Hauts Plateaux, where it said government and allied forces were responsible for escalating hostilities.",
+    "\"The ICG communiqu\u00e9 avoids the problem and attacks the consequences,\" the movement said, accusing the group of creating the impression that the Kinshasa government had the right to launch attacks while FRN forces were expected to endure them. It also accused Kinshasa and Burundi of deploying thousands of troops, drones and fighter jets around Minembwe, and said a humanitarian blockade there was causing deaths from starvation \u2014 claims that have not been independently established.",
+    "The FRN said it had appealed to the agreement signatories and the United Nations for humanitarian access without result, accused Kinshasa of disregarding a humanitarian pause proposed by the UN peacekeeping mission MONUSCO and rejecting a Qatari proposal, and criticised the group for calling foreign fighters \"private military companies\" instead of condemning mercenaries. Despite the criticism, the movement reaffirmed its stated commitment to the peace process and ceasefire \u2014 while warning: \"For every enemy attack against our positions or against the population, there will be a proportionate response.\""
+   ],
+   "src": "Reporting summarized from The Kampala Report, Dec. 7, 2026.",
+   "url": "https://www.thekampalareport.com/latest/africa/2026120772675/frn-accuses-great-lakes-contact-group-of-double-standards-in-drc-war.html"
+  },
+  "uncommission": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/uncommission.mp3",
+   "audio_fr": "assets/audio/fr/uncommission.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "UN Investigators Urge Warring Sides in Congo to Protect Civilians as Fighting Spreads",
+   "dek": "The UN's independent commission on the two Kivu provinces warned of killings, sexual violence, abductions and child recruitment, and said the people of Congo 'have suffered enough.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Displaced_people_set_camp_in_Goma_outskirts_%287703448214%29.jpg/960px-Displaced_people_set_camp_in_Goma_outskirts_%287703448214%29.jpg",
+   "alt": "Displaced people camp on the outskirts of Goma, DR Congo",
+   "cap": "Displaced people camp on the outskirts of Goma. The UN commission said fighting in the Kivus has forced thousands from their homes and warned of killings, sexual violence and child recruitment. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 Dec 7, 2026",
+   "body": [
+    "Warring parties in eastern DR Congo must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators appointed by the UN Human Rights Council said on Monday.",
+    "The UN Independent Commission of Inquiry on the Human Rights Situation in the two provinces voiced alarm over the recent escalation in South Kivu, where clashes between Congolese forces and the M23 armed group \u2014 now associated with the newly announced FRN alliance \u2014 have forced thousands of people to flee their homes. It also expressed deep concern over an upsurge of violence by armed groups in North Kivu, particularly in Rutshuru territory, including allegations of deliberate attacks against civilians.",
+    "Members urged all parties to comply fully with international law and to take immediate measures to protect civilians, end attacks, prevent sexual violence, end child recruitment and ensure safe humanitarian access. \"All parties to the conflict must uphold their obligations under international law. Protecting civilians and preventing further human rights violations and abuses cannot wait,\" said Arnauld Akodjenou, the commission's chair.",
+    "The warning comes a year after the DRC and Rwanda signed the Washington Accords for Peace and Prosperity; the commission said the renewed violence shows the parties must honour their commitments, with human rights, accountability and victims' rights to justice and reparations at the centre of diplomacy \u2014 along with the economic drivers of the conflict, including the exploitation of natural resources. The commission, established in February 2025, continues to investigate alleged violations and will present its report to the Human Rights Council in March."
+   ],
+   "src": "Reporting summarized from UN News, Dec. 7, 2026.",
+   "url": "https://news.un.org/en/story/2026/12/1168945"
+  },
+  "hismiles": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/hismiles.mp3",
+   "audio_fr": "assets/audio/fr/hismiles.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Schools",
+   "title": "Houston School Board to Weigh Superintendent Mike Miles' Resignation on Thursday",
+   "dek": "The state-appointed board will also consider naming an interim leader, as the district prepares to return to local control and a new governor takes office in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HoustonISDWhiteHQ.jpg/960px-HoustonISDWhiteHQ.jpg",
+   "alt": "Hattie Mae White Educational Support Center, headquarters of Houston ISD",
+   "cap": "The Hattie Mae White Educational Support Center, Houston ISD headquarters. The Board of Managers meets there Thursday to consider Superintendent Mike Miles' resignation. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Houston ISD's state-appointed Board of Managers will consider Superintendent Mike Miles' resignation \u2014 and the appointment of an interim superintendent \u2014 at its meeting on Thursday, Dec. 10, the district told families in a letter on Friday.",
+    "Miles, appointed by the Texas Education Agency in June 2023 to lead the state takeover of Texas' largest school district, confirmed to the Texas Tribune by text message that he plans to resign. He has said he expects to leave in January, after a new education commissioner replaces the appointed board and the district begins returning to local control.",
+    "The board will discuss both items in closed session, with possible public action afterward; the district said it will update families after the meeting. It has not confirmed whether Miles has formally submitted a resignation letter. His contract runs through June 2030 at an annual base salary of $462,000, and reporting about a possible payout tied to his departure \u2014 previously estimated at roughly $924,000 or more depending on the terms \u2014 remains unresolved.",
+    "The meeting comes as the board prepares for an elected board to resume control as early as January, and as Gov.-elect Gina Hinojosa \u2014 who opposes state takeovers \u2014 prepares to take office on Jan. 19."
+   ],
+   "src": "Reporting summarized from Houston Public Media and the Texas Tribune, Dec. 4\u20135, 2026.",
+   "url": "https://thetexaslandmark.com/stories/houston-isd-mike-miles-resigns-hinojosa-takeovers"
+  },
+  "huangtestimony": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/huangtestimony.mp3",
+   "audio_fr": "assets/audio/fr/huangtestimony.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Tech \u00b7 Nvidia",
+   "title": "House Releases Nvidia Chief's Testimony Transcript; His Own Lawyer Contradicted Him, Lawmakers Say",
+   "dek": "The newly released transcript of Jensen Huang's closed-door testimony shows him saying 'I don't recall' 138 times \u2014 while Nvidia's general counsel, Tim Teter, answered the same questions 'in a very forthright way,' according to the committee chairs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rayburn_House_Office_Building_%28RHOB%29_%2855255174942%29.jpg/960px-Rayburn_House_Office_Building_%28RHOB%29_%2855255174942%29.jpg",
+   "alt": "The Rayburn House Office Building in Washington, where House committees questioned Nvidia's leaders",
+   "cap": "The Rayburn House Office Building in Washington. House investigators released the transcript of Jensen Huang's closed-door testimony on Monday. Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "House investigators on Monday released the transcript of Nvidia chief executive Jensen Huang's closed-door testimony, and the chairmen of the two committees that questioned him said it shows the chipmaker's leader contradicting his own public account of how advanced Nvidia AI chips reached China, the New York Times reported.",
+    "Huang sat for about 11 hours behind closed doors on Dec. 1, repeatedly deflecting questions about Nvidia's work with Megaspeed International, a Singapore-based cloud broker suspected of funnelling restricted AI chips to China, and pointing lawmakers to the company's general counsel, Tim Teter. Teter sat for more than nine hours the next day and, lawmakers said, answered the same questions in detail.",
+    "\"We learned a lot, to say the least,\" said Rep. Brian Mast, the Republican chairman of the House Foreign Affairs Committee. Asked whether Teter had contradicted Huang, Mast said flatly: \"Yes.\" Rep. John Moolenaar, chairman of the House select committee on China, said he heard \"multiple discrepancies.\" According to the committees' highlights of the roughly 250-page transcript, Huang said \"I don't recall\" 138 times and \"I don't know\" 122 times.",
+    "The testimony also touched on Huang's affair with Alice Huang, a former Megaspeed executive described as a suspected Chinese spy, and her request for a government-relations job at Nvidia in China \u2014 a request Teter said he advised Huang not to grant. Huang acknowledged under oath that some Nvidia chips had been diverted to China, dropping his longstanding claim that chip smuggling was \"fake news,\" lawmakers said. Huang abruptly resigned last month under scrutiny over the affair and the chip diversion, and was swiftly reinstated; the inquiry continues, and lawmakers say it is only the beginning."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 3, 2026, and the New York Times, Dec. 7, 2026.",
+   "url": "https://portal.tds.net/news/read/article/the_associated_press-nvidias_jensen_huang_faces_a_widening_probe_as_liv-ap"
+  },
+  "cdcsuperbugs": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ATLANTA",
+   "audio": "assets/audio/cdcsuperbugs.mp3",
+   "audio_fr": "assets/audio/fr/cdcsuperbugs.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Health",
+   "title": "CDC Warns Four Drug-Resistant Superbugs Are Now Urgent Threats to Americans",
+   "dek": "The agency's first antimicrobial-resistance report since before the pandemic estimates drug-resistant germs cause 9.7 million infections and more than 50,000 deaths in the U.S. each year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/CDC_Headquarters_PHIL_10693.tif/lossy-page1-960px-CDC_Headquarters_PHIL_10693.tif.jpg",
+   "alt": "The Centers for Disease Control and Prevention headquarters in Atlanta",
+   "cap": "The CDC headquarters in Atlanta. The agency's first antimicrobial-resistance report since before the pandemic names four superbugs as urgent threats. Photo: James Gathany, CDC, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 ATLANTA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Centers for Disease Control and Prevention has designated four drug-resistant superbugs as urgent threats to public health, calling for \"urgent and aggressive action\" in its first Antimicrobial Resistance Threats Report since before the COVID-19 pandemic.",
+    "The four are the fungus Candida auris, which is often resistant to antifungal drugs; carbapenem-resistant Acinetobacter, a bacterium that can cause infection almost anywhere in the body; carbapenem-resistant Enterobacterales, gut bacteria including resistant E. coli with limited treatment options; and drug-resistant Neisseria gonorrhoeae, the bacterium that causes gonorrhea and is now resistant to almost all antibiotics typically used to treat it.",
+    "Together, the 19 drug-resistant pathogens tracked in the report cause an estimated 9.7 million infections and more than 50,800 deaths in the United States each year, with just over 2,000 of those deaths directly attributed to the four urgent threats. Drug-resistant gonorrhea alone grew by about 750,000 cases, costing more than $214 million, according to CDC modeling. The report also newly lists drug-resistant Neisseria meningitidis, which causes meningitis, as a serious threat, and flags nontuberculous mycobacteria as a new addition.",
+    "\"What this most recent report from the CDC tells us is that the picture of antibiotic resistance is changing, and it's changing in ways that we could predict \u2014 and in ways that we can't predict,\" said Dr. Helen Boucher, dean of Tufts University School of Medicine and an infectious disease expert. The CDC said the germs are concentrated in health-care settings, where they spread through contaminated surfaces, equipment and hands, and warned that rising resistance threatens routine procedures that depend on reliable antibiotics."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 6, 2026, and MedicalXpress, Dec. 7, 2026.",
+   "url": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html"
+  },
   "burundiplot": {
    "time": "2:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
@@ -8925,6 +9080,12 @@
  },
  "lists": {
   "top": [
+   "ghanaorder",
+   "frnicg",
+   "uncommission",
+   "hismiles",
+   "huangtestimony",
+   "cdcsuperbugs",
    "burundiplot",
    "scotusvoter",
    "shutdownlooms",
@@ -9196,6 +9357,8 @@
    "scotus"
   ],
   "politics": [
+   "ghanaorder",
+   "cdcsuperbugs",
    "scotusvoter",
    "shutdownlooms",
    "chefindictment",
@@ -9295,6 +9458,7 @@
    "envoys"
   ],
   "business": [
+   "huangtestimony",
    "huangtaxes",
    "letterboxd",
    "teslaspacex",
@@ -9323,6 +9487,7 @@
    "ford"
   ],
   "houston": [
+   "hismiles",
    "conroedeputies",
    "midlanddeputy",
    "sawitnesses",
@@ -9348,6 +9513,8 @@
    "foofighters"
   ],
   "world": [
+   "frnicg",
+   "uncommission",
    "burundiplot",
    "ebolaclear",
    "thirdcountrytrauma",
@@ -9828,6 +9995,12 @@
   "scotusvoter": 1,
   "shutdownlooms": 1,
   "huangtaxes": 1,
-  "mreazi": 1
+  "mreazi": 1,
+  "ghanaorder": 1,
+  "frnicg": 1,
+  "uncommission": 1,
+  "hismiles": 1,
+  "huangtestimony": 1,
+  "cdcsuperbugs": 1
  }
 }
