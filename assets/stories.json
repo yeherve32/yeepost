@@ -1,5 +1,112 @@
 {
  "articles": {
+  "thirdcountrytrauma": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/thirdcountrytrauma.mp3",
+   "audio_fr": "assets/audio/fr/thirdcountrytrauma.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Diaspora Practical \u00b7 Deportations",
+   "title": "Sent to a Country They Never Knew: Deportees Report Lasting Trauma, Study Finds",
+   "dek": "The first clinical study of people the U.S. sent to third countries finds new psychiatric illness in most of those examined \u2014 and many were then sent on to the danger they had fled.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/DoD_supports_DHS%2C_ICE_during_illegal_alien_arrival_flight_%289004260%29.jpg/960px-DoD_supports_DHS%2C_ICE_during_illegal_alien_arrival_flight_%289004260%29.jpg",
+   "alt": "A U.S. soldier hands paperwork to an ICE officer beside a deportation flight at Guantanamo Bay",
+   "cap": "A U.S. soldier hands paperwork to an ICE officer beside a deportation flight at Guantanamo Bay. U.S. Air Force photo by Staff Sgt. Natalie Rubenak, public domain.",
+   "byline": "YEE POST WORLD DESK \u00b7 Dec 7, 2026",
+   "body": [
+    "Migrants deported by the United States to countries where they have no ties are suffering lasting physical and mental harm, according to the first systematic clinical study of the practice, reported by The New York Times on Monday, Dec. 7.",
+    "The study, by Physicians for Human Rights and the HEAL Refugee Health and Asylum Collaborative, is based on 66 forensic medical evaluations of people the U.S. removed to Costa Rica, El Salvador, Equatorial Guinea, Ghana, Mexico and Panama between February 2025 and July 2026. The evaluations were commissioned to support litigation against the policy.",
+    "The findings are stark. Sixty-two of the 66 people reported mistreatment in U.S. immigration detention, including medical neglect and being removed without being told where they were going. Sixty-three reported mistreatment in the third country, and 28 experienced medical neglect there. Fifty-three developed a new psychiatric diagnosis after removal, 44 of them post-traumatic stress disorder, and 20 of the 23 who already had a mental health condition saw it get worse.",
+    "Perhaps most seriously, 26 of the people evaluated had already been removed onward from the third country by the time they were examined \u2014 17 of them to a country where they had told U.S. officials they feared persecution. The researchers say the findings describe the people they examined, most of whom were referred by lawyers, and cannot show how often these harms occur among everyone removed.",
+    "The scale of the programme is large: the U.S. has sent nearly 28,000 people to third countries since January 2025. The Supreme Court recently allowed the administration to resume the removals while the courts decide whether they are legal. The State Department has said everyone sent to third countries had been ordered deported and that the administration is enforcing the law."
+   ],
+   "src": "Reporting summarized from The New York Times and Physicians for Human Rights, Dec. 7, 2026.",
+   "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html"
+  },
+  "sawitnesses": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "assets/audio/sawitnesses.mp3",
+   "audio_fr": "assets/audio/fr/sawitnesses.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Witnesses Say San Antonio Man Was Shot From 40 Feet as He Fled ICE",
+   "dek": "Four witnesses contradict the official account of Friday's shooting, saying an ICE officer fired at Jos\u00e9 Marcos Izaguirre as he ran \u2014 not during a struggle.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/San_Antonio_City_Hall.jpg/960px-San_Antonio_City_Hall.jpg",
+   "alt": "San Antonio City Hall",
+   "cap": "San Antonio City Hall. Photo: Paul Sableman / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 7, 2026",
+   "body": [
+    "New witness accounts are challenging the official version of Friday's shooting of a Honduran man by an immigration officer in San Antonio. Four witnesses told The Washington Post that an officer shot Jos\u00e9 Marcos Izaguirre from about 40 feet away as he fled on foot \u2014 not during a physical struggle, as federal officials described it.",
+    "Izaguirre, 48, who has lived in San Antonio for more than two decades, was shot around 1:10 p.m. Friday at a shopping centre on the city's north side and underwent surgery. He remained in hospital in serious condition over the weekend, and his sister-in-law was allowed to see him only through glass, according to a congressman who visited.",
+    "Immigration and Customs Enforcement said in a statement that Izaguirre ran from agents during a vehicle stop and got into \u201ca physical altercation\u201d with one of them before an agent fired, hitting him in the shoulder. The Department of Homeland Security said he had previously been removed from the United States and re-entered. His lawyer says he has no information that a deportation order existed.",
+    "The witnesses include the owner of the kickboxing gym where Izaguirre had gone to paint, an employee there, the owner of a nearby pizzeria and a barber. The gym owner said an officer pushed Izaguirre against the storefront windows, that he broke free and ran with his hands visibly empty, and that a second officer then drew a gun and fired. The pizzeria owner estimated Izaguirre was about 45 feet from the officer when he was shot; the barber said he saw the man hit in the back while fleeing from a distance.",
+    "Izaguirre's brother and cousin, who were detained during the operation, have been moved to a detention centre in Pearsall, southwest of the city, where they are being held as witnesses to the shooting, Representative Joaqu\u00edn Castro said. Local leaders are pressing federal authorities for answers as the two accounts diverge, and CNN, which updated its report on Monday morning, said it had reached out to the Department of Homeland Security and ICE for further comment."
+   ],
+   "src": "Reporting summarized from CNN and The Washington Post, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas"
+  },
+  "hisdenrollment": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/hisdenrollment.mp3",
+   "audio_fr": "assets/audio/fr/hisdenrollment.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Schools",
+   "title": "Houston's Classrooms Are Emptying Even as the City Grows, Rice Study Finds",
+   "dek": "Births are down, families are choosing other schools, and Houston ISD lost about 9,000 students this year \u2014 more than twice what it expected.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/960px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+   "alt": "A teacher surrounded by students in a U.S. public high school classroom",
+   "cap": "A teacher with students in a U.S. public high school classroom. Photo: Harrison Keely / Wikimedia Commons, CC BY 4.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Houston's public schools are losing students even as the city around them grows, according to new research from Rice University's Kinder Institute for Urban Research, published in a brief released Nov. 30.",
+    "The study, \u201cChanging Communities, Changing Schools: Demographic Shifts in Houston ISD,\u201d finds that the population living inside Houston ISD's boundaries grew 6.9 percent between 2013 and 2023 \u2014 but the number of school-age children grew by just 1.4 percent, and births fell 9.4 percent over the same decade.",
+    "The sharpest change is in kindergarten. In the 2012-13 school year, about 70 children enrolled in HISD kindergarten for every 100 born in the district five years earlier. By 2024-25, that number had fallen to 57. The researchers say falling birth rates alone cannot explain the drop; families are also moving, facing rising housing costs, and choosing other options.",
+    "The district reported losing roughly 9,000 students this school year, more than twice the decline officials had projected, prompting staffing cuts and spending reductions. About 100 charter schools now operate inside HISD's boundaries, enrolling roughly 50,000 students, and 119 private schools in the district were taking part in the state's new Education Freedom Accounts programme as of April 2026.",
+    "The picture varies sharply by neighbourhood: some high school attendance zones have seen up to 40 percent fewer school-age children. The researchers recommend district leaders watch births, population and enrolment zone by zone rather than relying on a single districtwide number."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle and Rice University, Dec. 7, 2026.",
+   "url": "https://news.rice.edu/news/2026/hisd-enrollment-declines-rice-study-reveals-changing-demographics-across-houston"
+  },
+  "brooklynchef": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/brooklynchef.mp3",
+   "audio_fr": "assets/audio/fr/brooklynchef.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 New York",
+   "title": "Teen Due in Court as Brooklyn Mourns Chef Killed on the D Train",
+   "dek": "A 13-year-old returns to family court on Monday and a 17-year-old was indicted on Friday, as a community that raised $5 million for the victim's family demands justice.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/4_Av_38_D_train_jeh.JPG/960px-4_Av_38_D_train_jeh.JPG",
+   "alt": "A northbound D train approaches under 4th Avenue in Brooklyn",
+   "cap": "A northbound D train in Brooklyn. Photo: Jim Henderson / Wikimedia Commons, CC0 (public domain).",
+   "byline": "YEE POST U.S. DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "A 13-year-old charged in the fatal beating of a Chinese chef on a New York City subway is due back in family court on Monday, Dec. 7, as public outcry grows over transit safety and attacks against Asian Americans.",
+    "Liang Jie Cai, a 42-year-old Brooklyn resident known to his family as Jacky, was attacked on a northbound D train in Brooklyn at about 9:20 p.m. on November 25 and followed onto the platform at Fort Hamilton Parkway, where police say the boy, who was 12 at the time, and two teenagers punched and kicked him on the ground, leaving him with a brain bleed and a fractured skull. Paralysed and not expected to survive, he died on Friday after more than a week in hospital. The medical examiner ruled his death a homicide.",
+    "Police arrested the 13-year-old two days after the attack; he entered a general denial of the charges and was remanded to the city's youth justice system. A 17-year-old boy was arrested last Tuesday, and a Brooklyn grand jury returned an indictment on Friday charging him with second-degree attempted murder. Prosecutors say they will seek a murder charge against the 17-year-old, who is due in Brooklyn Supreme Court's youth part on December 14. A 15-year-old girl has also been arrested and charged.",
+    "No hate crime charges have been filed. Brooklyn District Attorney Eric Gonzalez has said there is not enough evidence at this time, after reviewing video with audio of the moments before the assault, to find that bias motivated the attack. Prosecutors say they have not ruled the possibility out.",
+    "The killing has drawn a large community response. A weekend protest in New York City drew thousands calling for justice, and a GoFundMe set up by the family to cover medical costs and bring Liang's son and mother to New York had raised more than $5 million as of Monday afternoon. China's government also weighed in on Monday, calling on U.S. authorities to punish those responsible."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
+  },
   "uviratelecom": {
    "time": "10:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 10:00 AM CST",
@@ -8427,6 +8534,10 @@
  },
  "lists": {
   "top": [
+   "thirdcountrytrauma",
+   "sawitnesses",
+   "hisdenrollment",
+   "brooklynchef",
    "uviratelecom",
    "tshisekedireshuffle",
    "surideport",
@@ -8679,6 +8790,7 @@
    "scotus"
   ],
   "politics": [
+   "brooklynchef",
    "surideport",
    "chesterice",
    "pearlharbor85",
@@ -8797,6 +8909,8 @@
    "ford"
   ],
   "houston": [
+   "sawitnesses",
+   "hisdenrollment",
    "deerbrook",
    "sanantonioice",
    "whitmireice",
@@ -8818,6 +8932,7 @@
    "foofighters"
   ],
   "world": [
+   "thirdcountrytrauma",
    "uviratelecom",
    "tshisekedireshuffle",
    "crimeresort",
@@ -9273,6 +9388,10 @@
   "tshisekedireshuffle": 1,
   "surideport": 1,
   "chesterice": 1,
-  "pearlharbor85": 1
+  "pearlharbor85": 1,
+  "thirdcountrytrauma": 1,
+  "sawitnesses": 1,
+  "hisdenrollment": 1,
+  "brooklynchef": 1
  }
 }
