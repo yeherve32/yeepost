@@ -1,5 +1,137 @@
 {
  "articles": {
+  "kuyateh": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/kuyateh.mp3",
+   "audio_fr": "assets/audio/fr/kuyateh.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Africa \u00b7 Deportations",
+   "title": "Granted Protection, Deported Anyway: Two West African Nurses' Ordeals Frame Wednesday's Supreme Court Test",
+   "dek": "A Sierra Leonean nurse was sent to Ghana, then dragged onto a flight to the country a judge said would endanger her. A Ghanaian nurse was sent to Sierra Leone, then back to Ghana nine days later. Both are now in hiding.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/United_States_Supreme_Court_Building_columns.jpg/960px-United_States_Supreme_Court_Building_columns.jpg",
+   "alt": "Columns of the United States Supreme Court building in Washington",
+   "cap": "Columns of the United States Supreme Court building in Washington. Photo: dconvertini, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Supreme Court hears arguments on Wednesday, Dec. 9, on whether the Trump administration can keep deporting migrants to third countries where they have no ties \u2014 and two West African nurses whose cases are before the court show what is at stake, according to reporting by The Wall Street Journal and Reuters.",
+    "Rabbiatu Kuyateh, 59, a nurse who fled Sierra Leone more than 25 years ago, was detained at a required immigration check-in in 2025. An immigration judge ruled she could not be sent back to Sierra Leone because she faced persecution as the daughter of a political activist. Instead, U.S. authorities put her on a plane to Ghana. Her son learned what had happened only when she texted him from there \u2014 and after a 40-minute physical struggle, Ghanaian officials dragged her onto another flight to Sierra Leone. She is now in hiding, moving around Africa, her son Mohamed Alghali said.",
+    "The second case involves a 27-year-old Ghanaian nurse identified only as J.A. In February, an immigration judge granted her protection from deportation to Ghana, where she had been beaten by a mob because she is bisexual. Three months later, she was deported to Sierra Leone. Nine days after arriving, she was sent on to Ghana \u2014 the country a judge had said would endanger her \u2014 despite U.S. assurances from Sierra Leone that deportees would not face persecution or be sent onward. She told Reuters she has since fled Ghana to another West African country and lives in hiding, after assailants searching for her attacked her 69-year-old mother and broke her arm.",
+    "The cases reach the court as the policy's scale comes into focus: more than 29,000 people have been deported to 31 third countries since January 2025, nearly 21,000 of them to Mexico, according to tracking by Refugees International and Human Rights First. The government says the policy is an \u201cessential tool\u201d to remove people who cannot be sent to their home countries, and argues it may rely on diplomatic assurances from receiving countries. The challengers say those assurances have failed in practice and that the policy lets the administration sidestep protections against sending people to face persecution or torture.",
+    "Lower courts ruled the policy unlawful for denying migrants a chance to show they would face harm, but the Supreme Court allowed the administration to resume the removals in September while it hears the appeal. A decision is expected by late June. The case is the week's biggest test of the deportation drive \u2014 and of whether judges have any role in policing where the government sends people."
+   ],
+   "src": "Reporting summarized from The Wall Street Journal and Reuters, Dec. 7, 2026.",
+   "url": "https://www.wsj.com/politics/policy/supreme-court-confronts-one-of-trumps-sharpest-deportation-tools-aeefe7ec"
+  },
+  "ebolaclear": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "audio": "assets/audio/ebolaclear.mp3",
+   "audio_fr": "assets/audio/fr/ebolaclear.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Ebola Eases in Four Congolese Provinces as Health Ministry Shifts Strategy \u2014 but the East Still Burns",
+   "dek": "South Kivu, South Ubangi, Bas-Uele and North Ubangi have gone 42 days without a new case, the ministry said Monday, while Ituri and North Kivu still account for 94 percent of recent infections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/EBOLA_Vaccination_-_Pinga%2C_Nord_Kivu%2C_2019_%2848812384386%29.jpg/960px-EBOLA_Vaccination_-_Pinga%2C_Nord_Kivu%2C_2019_%2848812384386%29.jpg",
+   "alt": "A health worker gives an Ebola vaccination in Pinga, North Kivu, in 2019",
+   "cap": "An Ebola vaccination in Pinga, North Kivu, in 2019. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KINSHASA, DR CONGO \u00b7 Dec 7, 2026",
+   "body": [
+    "The Ebola outbreak in the Democratic Republic of Congo is easing in parts of the country, the health ministry said on Monday, even as fighting in the east threatens to undo the progress. Four of the eight affected provinces \u2014 South Kivu, South Ubangi, Bas-Uele and North Ubangi \u2014 have reported no new cases for more than 42 days, the ministry said.",
+    "Transmission remains sustained in Ituri and North Kivu, which accounted for 94.1 percent of all cases reported over the past 21 days, the ministry said. The decline in new cases has prompted a strategic and geographical reorientation of the response, with officials stressing that surveillance and community engagement must continue to prevent a resurgence.",
+    "The ministry's latest situation report, released Saturday, put the outbreak at 12,668 confirmed cases, including 6,289 deaths, as of Friday \u2014 a case fatality rate of 49.6 percent. Congo declared its 17th Ebola outbreak on May 15. Caused by the Bundibugyo species of the virus, it is now the world's second-largest recorded Ebola epidemic, surpassed only by the 2014\u20132016 West Africa outbreak.",
+    "The announcement came a day after World Health Organization chief Tedros Adhanom Ghebreyesus warned that escalating armed conflict and attacks on health workers were accelerating transmission and threatening to push the outbreak out of control. Two drivers carrying Ebola supplies were killed in an armed attack, and fresh clashes have uprooted 74,000 people in North Kivu and 40,000 in Ituri. Separately, Australian health authorities are testing a traveller who returned from Congo for a possible Ebola infection; the case is suspected, not confirmed."
+   ],
+   "src": "Reporting summarized from Xinhua via African Youth News and Al Jazeera, Dec. 7, 2026.",
+   "url": "https://africanyouthnews.com/ebola-outbreak-eases-in-parts-of-dr-congo-but-insecurity-threatens-containment/"
+  },
+  "midlanddeputy": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIDLAND",
+   "audio": "assets/audio/midlanddeputy.mp3",
+   "audio_fr": "assets/audio/fr/midlanddeputy.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Crime",
+   "title": "Marine Veteran Deputy Killed Answering a Domestic Call at a West Texas RV Park; Suspect Also Dead",
+   "dek": "Midland County Deputy Adolfo Mijares, 30, was shot around 2:45 a.m. Sunday at an RV park near Interstate 20. The Texas Rangers are investigating.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Midland_County_Courthouse%2C_Midland%2C_TX_%28on_left%29_looking_north_across_Wall_Street_from_Midland_Hilton.JPG/960px-Midland_County_Courthouse%2C_Midland%2C_TX_%28on_left%29_looking_north_across_Wall_Street_from_Midland_Hilton.JPG",
+   "alt": "The Midland County Courthouse in Midland, Texas",
+   "cap": "The Midland County Courthouse in Midland, Texas. Photo: Ahodges7, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 MIDLAND \u00b7 Dec 7, 2026",
+   "body": [
+    "A Midland County sheriff's deputy and Marine veteran was shot and killed early Sunday while responding to a domestic disturbance at an RV park in West Texas, and the suspect in the call also died, authorities said.",
+    "Deputy Adolfo Mijares, 30, was fatally shot around 2:45 a.m. Sunday at an RV park near Interstate 20 and Farm-to-Market Road 1788, the Midland County Sheriff's Office said. The suspect also died at the scene, and officials said there was no continuing threat to the public, but they did not release the suspect's identity or say how the person died.",
+    "Mijares had served with the Midland County Sheriff's Office for four years after previously working for the neighbouring Ector County Sheriff's Office. He was a U.S. Marine Corps veteran who served five years and reached the rank of sergeant.",
+    "The Texas Rangers are investigating the shooting, as is standard in officer-involved incidents in Texas. The county postponed the dedication of its new Gary Painter Detention Center, which had been planned for Monday, saying it needed to focus on supporting Mijares' family and fellow officers."
+   ],
+   "src": "Reporting summarized from Fox News, FOX 4 and Police1, Dec. 7, 2026.",
+   "url": "https://foxnews.com/us/marine-veteran-texas-deputy-shot-killed-responding-rv-park-disturbance-call"
+  },
+  "temssales": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/temssales.mp3",
+   "audio_fr": "assets/audio/fr/temssales.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Tems Passes 11 Million Album Sales, Now Fourth Among Nigeria's Biggest-Selling Artists",
+   "dek": "New ChartMasters figures put her at 11.29 million equivalent album sales \u2014 about 150,000 behind Asake \u2014 with Burna Boy and Wizkid still leading the all-time list.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Tems_Afro_Plus_Fest_%2855514652102%29.jpg/960px-Tems_Afro_Plus_Fest_%2855514652102%29.jpg",
+   "alt": "Tems closes the show at Afro Plus Fest in 2026",
+   "cap": "Tems closes the show at Afro Plus Fest in 2026. Photo: Maryland GovPics, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Tems has passed 11 million equivalent album sales worldwide, making her the fourth-biggest-selling Nigerian artist of all time, according to new figures published by ChartMasters.",
+    "The tally puts her at roughly 11.29 million equivalent album sales, against 11.44 million for Asake in third \u2014 a gap of only about 150,000 units. Burna Boy leads the list with 15.96 million, Wizkid is second with 15.50 million, and Rema rounds out the top five with an estimated 10.32 million.",
+    "The figures combine consumption across an artist's whole catalogue \u2014 studio albums, other long-form releases, physical and digital singles and streaming equivalents \u2014 so they are estimates rather than certified sales, and different trackers can land on different totals. Even so, the ranking shows how far the newer wave of Afrobeats has come: Tems, who broke through with \u201cEssence\u201d alongside Wizkid, now trails only the genre's three biggest names.",
+    "The milestone caps a big year for the singer, who leads Nigeria's Grammy nominees with four nods at the 2027 awards and headlined Afro Plus Fest in the United States in 2026."
+   ],
+   "src": "Reporting summarized from DancehallMag, Dec. 7, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/07/news/tems-surpasses-11-million-equivalent-album-sales-now-fourth-among-nigerias-best-selling-artists.html"
+  },
+  "schumerfilibuster": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/schumerfilibuster.mp3",
+   "audio_fr": "assets/audio/fr/schumerfilibuster.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Senate",
+   "title": "Schumer Opens the Door to Ending the Filibuster as Democrats Prepare to Take the Senate",
+   "dek": "The incoming majority leader said eliminating or changing the 60-vote rule is \u201csomething we are going to discuss at great length in our caucus.\u201d",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/United_States_Senate_Floor.jpg/960px-United_States_Senate_Floor.jpg",
+   "alt": "The floor of the United States Senate",
+   "cap": "The floor of the United States Senate. Photo: United States Senate, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Senate Democrats are weighing a move Republicans refused to make during their two years in the majority: ending the filibuster, the 60-vote threshold that lets a minority block most legislation.",
+    "Chuck Schumer, the incoming Senate majority leader, raised the possibility after he and Senator Chris Van Hollen \u2014 who had challenged him for the leadership \u2014 appeared together in a show of unity. Asked whether Democrats would eliminate or change the filibuster, Schumer said: \u201cIt's something we are going to discuss at great length in our caucus.\u201d",
+    "Van Hollen and his progressive allies have long pushed for filibuster reform, and Senator Elizabeth Warren said she has \u201cbeen thinking about getting rid of it for a long time,\u201d calling it a rule with \u201can ugly history\u201d that \u201ccontinues to thwart changes in the law that Americans want.\u201d Senator Tim Kaine pointed to an earlier proposal from Senator Jeff Merkley to restore the talking filibuster, in which senators would have to hold the floor to block a vote.",
+    "President Donald Trump had urged Republicans to end the filibuster during the first half of his second term, notably to pass the SAVE America Act, but Republican leaders never had the votes. Incoming Senate Republican leader John Thune warned that changing the rule \u201cdoesn't make a lot of sense\u201d with a Republican president in the White House and said he hoped \u201cthe serious people on their side\u201d realised the harm it would do. Senator Rick Scott, a Republican, said he would prefer a talking filibuster to the status quo.",
+    "The debate matters because ending the 60-vote threshold would let Democrats advance their agenda with a simple majority once they take control of the Senate in January \u2014 and would strip Republicans of their main lever to block it."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 7, 2026.",
+   "url": "https://www.foxnews.com/politics/schumer-eyes-reshaping-washington-move-republicans-refused-filibuster"
+  },
   "thirdcountrytrauma": {
    "time": "11:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 11:00 AM CST",
@@ -8534,6 +8666,11 @@
  },
  "lists": {
   "top": [
+   "kuyateh",
+   "ebolaclear",
+   "midlanddeputy",
+   "temssales",
+   "schumerfilibuster",
    "thirdcountrytrauma",
    "sawitnesses",
    "hisdenrollment",
@@ -8790,6 +8927,8 @@
    "scotus"
   ],
   "politics": [
+   "kuyateh",
+   "schumerfilibuster",
    "brooklynchef",
    "surideport",
    "chesterice",
@@ -8909,6 +9048,7 @@
    "ford"
   ],
   "houston": [
+   "midlanddeputy",
    "sawitnesses",
    "hisdenrollment",
    "deerbrook",
@@ -8932,6 +9072,7 @@
    "foofighters"
   ],
   "world": [
+   "ebolaclear",
    "thirdcountrytrauma",
    "uviratelecom",
    "tshisekedireshuffle",
@@ -9080,6 +9221,7 @@
    "rtxspark"
   ],
   "culture": [
+   "temssales",
    "agapeband",
    "asakebillboard",
    "blissman",
@@ -9392,6 +9534,11 @@
   "thirdcountrytrauma": 1,
   "sawitnesses": 1,
   "hisdenrollment": 1,
-  "brooklynchef": 1
+  "brooklynchef": 1,
+  "kuyateh": 1,
+  "ebolaclear": 1,
+  "midlanddeputy": 1,
+  "temssales": 1,
+  "schumerfilibuster": 1
  }
 }
