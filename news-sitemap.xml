@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=tiktokdc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
+      <news:title>Trump Quietly Used $300 Million From TikTok Settlement to Pay for His Washington Makeover, Times Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=drapatyi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
+      <news:title>Ukraine&#x27;s Top General Says Front Has Stabilized and Sees &#x27;Absolutely No Reason&#x27; for Talks With Russia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sarkodie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
+      <news:title>Sarkodie Says He No Longer Feels Safe After Men Claiming to Be Security Officers Searched His Accra Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=southsudan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
+      <news:title>IGAD Backs South Sudan&#x27;s Long-Delayed Elections as Regional Task Force Steps In</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=delaneyhall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
+      <news:title>Homeland Security Agrees to Buy Newark&#x27;s Delaney Hall Detention Center From GEO Group</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=baidoafighting</loc>
     <news:news>
       <news:publication>
@@ -934,61 +989,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T21:00:00-06:00</news:publication_date>
       <news:title>Senate Democrats Urge Renewed Push for Peace in Eastern Congo as Washington Accords Turn One</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=f16crash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
-      <news:title>F-16 Goes Down Near Strait of Hormuz; Pilot Rescued by Drone Boat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=reaganspeech</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Uses Reagan Library Speech to Defend His Foreign Policy and Push $1.5 Trillion Defense Budget</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huangrecall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
-      <news:title>Huang Said &#x27;I Don&#x27;t Know&#x27; or &#x27;I Do Not Recall&#x27; More Than 200 Times in Private House Interview, Transcript Shows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rubioholler</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
-      <news:title>Rubio Loses His Closest Adviser as Dan Holler Resigns From State Department</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=billieholiday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Pardons Billie Holiday Nearly 80 Years After Her 1947 Drug Conviction</news:title>
     </news:news>
   </url>
 </urlset>
