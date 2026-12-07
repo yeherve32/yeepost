@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=chefindictment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
+      <news:title>Teen Indicted on Murder Charges in Subway Killing of Brooklyn Chef; Trump Grants Visas to Grieving Families</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=brooklynrubble</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
+      <news:title>Grieved Across 2,000 Miles: Guatemalan Worker&#x27;s Body Returns Home After Brooklyn Collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=conroedeputies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
+      <news:title>Two Deputies Wounded in Conroe Hostage Standoff Are Home From the Hospital; Sergeant Still Critical</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=thrillerjacket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
+      <news:title>Michael Jackson&#x27;s ‘Thriller’ Jacket Sells for $13.3 Million, Smashing Its Own Auction Record</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=measlesdeaths</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
+      <news:title>States Count 17 Measles Deaths. The CDC Counts 12. A Vote Today Should Settle What a Measles Death Is.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kuyateh</loc>
     <news:news>
       <news:publication>
@@ -1550,50 +1605,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T15:00:00-06:00</news:publication_date>
       <news:title>Militants Storm Barrick Copper Mine in Pakistan and Take Foreign Workers Hostage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mangione</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:00:00-06:00</news:publication_date>
-      <news:title>Mangione Apologizes and Says He Is &#x27;Not a Hero&#x27; in Letter Asking Judge for No More Than 25 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=f16friendly</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:00:00-06:00</news:publication_date>
-      <news:title>Iran Now Blames American Friendly Fire for Downed F-16, Withdrawing Claim Its Defenses Shot It Down</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drcicg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:00:00-06:00</news:publication_date>
-      <news:title>World Powers Condemn Rebel Offensive in Eastern Congo as Peace Deal Marks One Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tornado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T14:00:00-06:00</news:publication_date>
-      <news:title>Tornadoes, Large Hail and Damaging Wind Likely Tonight From North Texas Into Arkansas</news:title>
     </news:news>
   </url>
 </urlset>
