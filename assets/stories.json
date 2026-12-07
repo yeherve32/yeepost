@@ -28,6 +28,138 @@
    "src": "Reporting summarized from Al Jazeera, Dec. 6, 2026, via Voice of Africans.",
    "url": "https://www.voiceofafricans.com/article/fears-of-renewed-rebel-takeover-grow-in-uvira-as-fighting-spreads-ac-237ed1a8c0"
   },
+  "plateauprobe": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS, NIGERIA",
+   "audio": "assets/audio/plateauprobe.mp3",
+   "audio_fr": "assets/audio/fr/plateauprobe.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Tinubu Orders Probe and Troop Surge as Plateau Death Toll Is Put at 98",
+   "dek": "The president told the army and police to hunt down the killers behind the Barkin Ladi attacks, as a local youth group said 98 people had been buried in a mass grave.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bola_Tinubu_portrait.jpg/960px-Bola_Tinubu_portrait.jpg",
+   "alt": "President Bola Ahmed Tinubu",
+   "cap": "President Bola Ahmed Tinubu, who ordered an investigation and a military offensive after the Barkin Ladi killings. Official portrait, 2023. Photo: Nosa Asemota, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 JOS, NIGERIA \u00b7 Dec 7, 2026",
+   "body": [
+    "President Bola Tinubu has ordered a full investigation into the killings in Barkin Ladi, in Nigeria's Plateau State, and directed the army, the police and intelligence chiefs to send more troops to the area and arrest those responsible.",
+    "The attacks, which ran from Thursday to Saturday, struck communities in the Gashish and Ropp districts, including Gindin Akwati, Kakuruk, Kuzen, Kafi Abu, Kura Berom, Ngar and Kachin. The Berom Youth Moulders Association said at least 98 people, including five security operatives, had been killed, with 11 others still missing and more than 1,000 houses destroyed. The toll, which has risen from 30 first reported, then 62, then 80, has not been confirmed by the police or the federal government.",
+    "In a statement issued on Sunday by his spokesman Bayo Onanuga, Tinubu called the killings \u201ctotally unacceptable\u201d and said the perpetrators \u201cmust be fished out and brought to justice.\u201d He said he had ordered an immediate military offensive in the affected areas. Speaking through Vice-President Kashim Shettima at a campaign rally in Abeokuta, he asked the crowd to observe a minute of silence for the victims.",
+    "Plateau State Governor Caleb Mutfwang has announced movement restrictions across the affected area. The latest killings add to a long run of attacks in Plateau State, where farming and herding communities have clashed for years over land and where armed groups have repeatedly struck villages."
+   ],
+   "src": "Reporting summarized from BusinessDay, Dec. 7, 2026.",
+   "url": "https://businessday.ng/news/article/tinubu-orders-investigation-into-barkin-ladi-massacre-mandates-killers-arrest/"
+  },
+  "unaidappeal": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GENEVA, SWITZERLAND",
+   "audio": "assets/audio/unaidappeal.mp3",
+   "audio_fr": "assets/audio/fr/unaidappeal.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 United Nations",
+   "title": "UN Seeks a Record $37 Billion for 2027 as Ebola and El Ni\u00f1o Drive Needs Higher",
+   "dek": "The appeal would reach 148 million people in 41 countries, with the largest shares going to Gaza, Sudan, Syria and Ukraine.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Palace_of_Nations_Geneva_20102014_02.jpg/960px-Palace_of_Nations_Geneva_20102014_02.jpg",
+   "alt": "The Palais des Nations in Geneva, home to the United Nations Office at Geneva",
+   "cap": "The Palais des Nations in Geneva, the United Nations' European headquarters. Photo: Vassil, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 GENEVA, SWITZERLAND \u00b7 Dec 7, 2026",
+   "body": [
+    "The United Nations and its partners launched a $37 billion appeal on Monday to deliver life-saving aid to 148 million people in 41 countries next year, the largest humanitarian ask the world body has ever made.",
+    "The Global Humanitarian Overview for 2027, published by the UN aid office OCHA in Geneva, raises the target by $4 billion from the $33 billion sought for 2026, and aims to reach 13 million more people through 29 response plans.",
+    "The appeal cites an Ebola epidemic spreading in eastern Congo and a strong El Ni\u00f1o raising the risk of extreme weather as two of the forces driving needs higher. The largest single appeals are for the occupied Palestinian territory at $4.6 billion, Sudan at $3.3 billion, Syria at $2.9 billion and Ukraine at $2.7 billion.",
+    "Launching the appeal, OCHA urged donors to \u201cchoose solidarity,\u201d warning that the plan covers only the people in the most dire need. Aid agencies say funding has fallen far short of appeals in recent years, leaving millions without food, shelter and medical care."
+   ],
+   "src": "Reporting summarized from Reuters and the UN Office for the Coordination of Humanitarian Affairs, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/business/environment/un-raises-2027-aid-appeal-37-billion-ebola-el-nio-fuel-needs-2026-12-07/"
+  },
+  "senegalvisas": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAKAR, SENEGAL",
+   "audio": "assets/audio/senegalvisas.mp3",
+   "audio_fr": "assets/audio/fr/senegalvisas.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Senegal",
+   "title": "Senegalese March in Dakar for Easier EU Visas After Migrant Boat Tragedy",
+   "dek": "Hundreds demanded fairer visa rules days after a boat carrying 395 people sank off Mauritania, saying refusals push young people toward deadly sea crossings.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Dakar%2C_glavni_grad_Senegala_14.3.2026.jpg/960px-Dakar%2C_glavni_grad_Senegala_14.3.2026.jpg",
+   "alt": "Dakar, Senegal",
+   "cap": "Dakar, Senegal, where hundreds marched for easier access to European visas. Photo: August Dominus, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 DAKAR, SENEGAL \u00b7 Dec 7, 2026",
+   "body": [
+    "Hundreds of people marched through Senegal's capital, Dakar, on Sunday, demanding easier access to European Union visas, days after a boat carrying hundreds of migrants sank off the coast of Mauritania.",
+    "The marchers, organised by civil society groups, chanted in Wolof, \u201cTravelling is difficult, give us visas!\u201d They called on the Senegalese government to press the EU for more transparent procedures and fewer restrictions, and criticised private visa agencies that charge high fees without guaranteeing success.",
+    "The boat left the fishing town of Bargny on November 19 carrying 395 people bound for Spain's Canary Islands, according to an official in the mayor's office. About 170 people were rescued; 224 are feared dead. Senegal's government has begun bringing home nationals stranded in Morocco, with 28 survivors repatriated to Dakar from Dakhla.",
+    "A short-stay Schengen visa costs $90, a non-refundable fee close to a full month's minimum wage in Senegal, and EU figures show Senegal's refusal rate rose to 51.9 percent in 2025, up from 46.8 percent the year before. One applicant told Radio France Internationale her visa was rejected despite proof of employment and an invitation to a friend's wedding, and that her bank balance of 1.8 million CFA francs, about $2,972, was judged insufficient for a two-week stay.",
+    "The Senegalese government has not responded publicly to the protesters' demands. The BBC said it had contacted the European Union for comment."
+   ],
+   "src": "Reporting summarized from the BBC, Dec. 7, 2026, via PiQ Markets.",
+   "url": "https://piqmarkets.com/story/senegal-protesters-in-dakar-demand-easier-eu-visa-access"
+  },
+  "tanzaniaband": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MWANGA, TANZANIA",
+   "audio": "assets/audio/tanzaniaband.mp3",
+   "audio_fr": "assets/audio/fr/tanzaniaband.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Africa \u00b7 Tanzania",
+   "title": "Eight Members of Tanzania's Agape Gospel Band Killed in Road Crash",
+   "dek": "The singers were travelling to Arusha for a ministry engagement when their vehicle collided head-on with a lorry in the Kilimanjaro Region.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Kibo_and_Mawenzi_Cones_of_Mt._Kilimanjaro.jpg/960px-The_Kibo_and_Mawenzi_Cones_of_Mt._Kilimanjaro.jpg",
+   "alt": "Mount Kilimanjaro in northern Tanzania",
+   "cap": "Mount Kilimanjaro in northern Tanzania, where the band was travelling when the crash happened. Photo: David Daniel Turner, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 MWANGA, TANZANIA \u00b7 Dec 7, 2026",
+   "body": [
+    "Eight members of Tanzania's Agape Gospel Band have died after their vehicle collided head-on with a lorry in the country's northern Kilimanjaro Region, police and the group said.",
+    "The crash happened on Sunday afternoon, around 1pm, in the Buffalo area of Mangara Village, in Mwanga District. Nine band members were travelling in a Toyota Alphard from Dar es Salaam to Arusha for a ministry engagement, after performing at a church event the night before, when their vehicle hit a Rwanda-registered lorry heading to Tanga to collect cement.",
+    "Eight people, seven men and one woman, died at the scene. A ninth member, Daniel Bahizil, survived with serious injuries and was taken to hospital in critical condition. The lorry driver was also injured. Kilimanjaro Regional Police Commander Simon Maigwa said early findings suggested the Alphard's driver was trying to overtake other vehicles when the collision happened.",
+    "The band named the dead as its founder and leader JohnPeter Kazire, known as JP; his younger brother and music director Ben Benjamin Kazire, known as Ben Solo; Daniel Lusekelo; Dorcus Daniel; Gabriel Yongo; William Sumbu; Victor Kakoma; and Gabriel Moshi, known as Dokta. Five members who did not travel \u2014 Victor Maestro, Hannah Malumbu, Jonas Moshi, Innocent Uronu and Maestro Keys \u2014 were confirmed safe.",
+    "Founded in 2021 and based in Dar es Salaam, the band had built a following well beyond Tanzania. Kenya's foreign affairs principal secretary, Korir Sing'Oei, was among those who paid tribute, saying the group's music had ministered to audiences across borders."
+   ],
+   "src": "Reporting summarized from TNX Africa and People Daily, Dec. 7, 2026.",
+   "url": "https://www.tnx.africa/newsbeat/article/2001563788/eight-agape-gospel-band-members-killed-in-tanzania-road-crash"
+  },
+  "usafricasummit": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT LOUIS, MAURITIUS",
+   "audio": "assets/audio/usafricasummit.mp3",
+   "audio_fr": "assets/audio/fr/usafricasummit.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Mauritius",
+   "title": "US-Africa Business Summit Opens in Mauritius After an Ebola Delay",
+   "dek": "More than 2,000 delegates from 29 African countries gather for four days of dealmaking on energy, minerals, digital trade and health.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Mauritius_port_louis.jpg/960px-Mauritius_port_louis.jpg",
+   "alt": "Port Louis, Mauritius",
+   "cap": "Port Louis, Mauritius, hosting the 18th US-Africa Business Summit. Photo: Arne M\u00fcseler, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 PORT LOUIS, MAURITIUS \u00b7 Dec 7, 2026",
+   "body": [
+    "The 18th US-Africa Business Summit opened in Mauritius on Monday, bringing together more than 2,000 delegates from 29 African countries for four days of dealmaking between American and African businesses.",
+    "The summit, hosted by the Corporate Council on Africa and the Government of Mauritius at the Swami Vivekananda International Conference Centre, runs until Wednesday under the theme \u201cAdvancing New Frontiers in U.S.-Africa Prosperity.\u201d The opening ceremony featured remarks from the African Union Commission and the US State Department.",
+    "Sessions cover energy, critical minerals, digital markets and artificial intelligence, health, cross-border payments, infrastructure and the blue economy. On the sidelines, Mauritius and C\u00f4te d'Ivoire are set to sign a bilateral air services agreement.",
+    "The gathering was originally scheduled for July and postponed on World Health Organization guidance amid the Ebola outbreak in eastern Congo. It is the first time Mauritius has hosted the summit, which the Corporate Council on Africa has convened since 1997."
+   ],
+   "src": "Reporting summarized from Business Magazine (Mauritius) and Platform Africa, Dec. 7, 2026.",
+   "url": "https://www.business-magazine.mu/en-couverture/a-new-chapter-opens-for-america-and-africa/"
+  },
   "sudanun": {
    "time": "1:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
@@ -7176,6 +7308,11 @@
  "lists": {
   "top": [
    "uvirafamilies",
+   "plateauprobe",
+   "unaidappeal",
+   "senegalvisas",
+   "tanzaniaband",
+   "usafricasummit",
    "sudanun",
    "rodriguez",
    "dustybaker",
@@ -7461,6 +7598,7 @@
    "envoys"
   ],
   "business": [
+   "usafricasummit",
    "trumpfedcut",
    "bitcoincrash",
    "stocktrading235",
@@ -7497,6 +7635,9 @@
    "foofighters"
   ],
   "world": [
+   "plateauprobe",
+   "unaidappeal",
+   "senegalvisas",
    "ecuadorlandslide",
    "rodriguez",
    "sudanun",
@@ -7625,6 +7766,7 @@
    "rtxspark"
   ],
   "culture": [
+   "tanzaniaband",
    "burnaboybigger",
    "sarkodie",
    "davidoresidency",
@@ -7877,6 +8019,11 @@
   "dustybaker": 1,
   "katyfirefighter": 1,
   "schumeraoc": 1,
-  "ecuadorlandslide": 1
+  "ecuadorlandslide": 1,
+  "plateauprobe": 1,
+  "unaidappeal": 1,
+  "senegalvisas": 1,
+  "tanzaniaband": 1,
+  "usafricasummit": 1
  }
 }
