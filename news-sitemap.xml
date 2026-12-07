@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=plateauprobe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00-06:00</news:publication_date>
+      <news:title>Tinubu Orders Probe and Troop Surge as Plateau Death Toll Is Put at 98</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unaidappeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00-06:00</news:publication_date>
+      <news:title>UN Seeks a Record $37 Billion for 2027 as Ebola and El Niño Drive Needs Higher</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senegalvisas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00-06:00</news:publication_date>
+      <news:title>Senegalese March in Dakar for Easier EU Visas After Migrant Boat Tragedy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tanzaniaband</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00-06:00</news:publication_date>
+      <news:title>Eight Members of Tanzania&#x27;s Agape Gospel Band Killed in Road Crash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=usafricasummit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00-06:00</news:publication_date>
+      <news:title>US-Africa Business Summit Opens in Mauritius After an Ebola Delay</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=uvirafamilies</loc>
     <news:news>
       <news:publication>
