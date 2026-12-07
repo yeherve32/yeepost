@@ -1,5 +1,135 @@
 {
  "articles": {
+  "burundiplot": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UVIRA, SOUTH KIVU",
+   "audio": "assets/audio/burundiplot.mp3",
+   "audio_fr": "assets/audio/fr/burundiplot.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Congo Army Alleges Rwandan Plot to Draw Burundi Into the War",
+   "dek": "The army says Rwanda's military chief told former president Joseph Kabila to plan an attack on Burundi from Congolese soil \u2014 a claim Kigali has not answered and Burundi denies, as fighting closes on Uvira.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bujumbura_Burundi_Lac_Tanganyika_13.jpg/960px-Bujumbura_Burundi_Lac_Tanganyika_13.jpg",
+   "alt": "Lake Tanganyika at Bujumbura, Burundi, with fishermen in pirogues",
+   "cap": "Lake Tanganyika at Bujumbura, Burundi. The Congolese army alleges a plan to attack Burundi from Congolese territory, as fighting in the Ruzizi Plain pushes toward Uvira. Photo: Edouard mhg, CC0 (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 UVIRA, SOUTH KIVU \u00b7 Dec 7, 2026",
+   "body": [
+    "The Congolese army (FARDC) said on Monday that it had uncovered a plan to attack neighbouring Burundi from Congolese territory, alleging that Rwanda's military chief, Gen. James Kabarebe, instructed former president Joseph Kabila on carrying it out at a meeting in Kigali over the weekend, Kivu Post reported.",
+    "The army offered no independently verifiable evidence of the meeting, the instructions or an operational plan, and did not say which forces would take part, how the operation would be organised or when it might happen. The allegation centres on heavy-weapons fire in the Ruzizi Plain, around Mutarule, Bwegera, Luvungi and Kamanyola, which the army says its forces carried out from inside Congo but which was being blamed on Burundian territory.",
+    "Burundi's army (FDNB) separately denied firing into DR Congo, including towards the bridge linking Kamanyola and Luvungi. Burundian troops are supporting Congolese government forces against the FRN, the Kabila-led movement that has advanced toward Uvira. The army said it shot down a kamikaze drone at Kiliba, in Uvira territory, at about 8:30 a.m. on Monday, saying it came from Katobo in the Uvira highlands and was aimed at a rice mill and sites sheltering displaced people; it blamed Rwandan forces and their FRN allies but offered no independently verifiable evidence of the drone's origin.",
+    "The FRN, founded in Goma on Oct. 12 as the successor to the AFC-M23 coalition, has seized Luvungi and other villages north of Uvira, and the International Rescue Committee said at least 1,725 Congolese, most of them children, crossed into Burundi between Nov. 30 and Dec. 3."
+   ],
+   "src": "Reporting summarized from Kivu Post, Dec. 7, 2026.",
+   "url": "https://kivupost.com/article/congo-alleges-rwandan-plot-to-draw-burundi-into-war"
+  },
+  "scotusvoter": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/scotusvoter.mp3",
+   "audio_fr": "assets/audio/fr/scotusvoter.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Supreme Court",
+   "title": "Supreme Court to Hear Case on Proof-of-Citizenship Voting Laws and Last-Minute Purges",
+   "dek": "On Tuesday the justices take up an Arizona case that could let states demand documentary proof of citizenship to register \u2014 and cancel registrations of suspected noncitizens within 90 days of an election.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/U.S._Supreme_Court_building-m.jpg/960px-U.S._Supreme_Court_building-m.jpg",
+   "alt": "The U.S. Supreme Court building in Washington",
+   "cap": "The U.S. Supreme Court building in Washington. The justices hear arguments Tuesday in a case that could reshape who must prove citizenship to vote. Photo: Carol M. Highsmith, Library of Congress, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Supreme Court will hear arguments on Tuesday in Republican National Committee v. Mi Familia Vota, a case that could let states tighten proof-of-citizenship requirements for voter registration and carry out citizenship-based voter-roll purges close to federal elections, the Washington Post reported.",
+    "At issue are two Arizona laws blocked by the lower courts: one requiring voters who register with the state's form to provide documentary proof of U.S. citizenship, and another directing election officials to compare voter rolls against government databases and cancel registrations flagged as possible noncitizens \u2014 including within 90 days of a federal election, a period federal law sets aside as a 'quiet period' for systematic removals.",
+    "The RNC, backed by the Justice Department, argues that federal law permits both measures. Voting-rights groups say the laws could disenfranchise thousands of citizens who lack ready access to documents: research cited in a Brennan Center brief estimates that 21.3 million voting-age American citizens do not have ready access to documentary proof of citizenship. Federal law already requires applicants to swear under penalty of perjury that they are citizens.",
+    "The case is not about whether noncitizens may vote \u2014 they cannot in federal elections. The justices are expected to rule by summer, and the decision could shape what election laws other states approve in the coming years."
+   ],
+   "src": "Reporting summarized from The Washington Post, ABA Journal and Democracy Docket, Dec. 7, 2026.",
+   "url": "http://www.abajournal.com/syndicated/article/supreme-court-case-could-let-states-tighten-voter-proof-of-citizenship-laws"
+  },
+  "shutdownlooms": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/shutdownlooms.mp3",
+   "audio_fr": "assets/audio/fr/shutdownlooms.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Congress",
+   "title": "Congress Races to Avert a Shutdown as Friday Funding Deadline Nears",
+   "dek": "The Senate votes Monday on a vehicle for a year-end funding bill, with a stopgap into March or April in view \u2014 but fights over defense money, Iran war limits and hemp are still unresolved.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USCapitolSunrise.jpg/960px-USCapitolSunrise.jpg",
+   "alt": "The dome of the United States Capitol at sunrise",
+   "cap": "The dome of the United States Capitol at sunrise. Congress has until midnight Friday to extend government funding. Photo: Duane Lempke, CC0 (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Congress has until midnight on Friday to pass legislation extending government funding and avert a partial shutdown ahead of the year-end holidays, Reuters reported on Monday. The Senate will vote later on Monday on a legislative vehicle for what could be a year-end package.",
+    "Lawmakers could include other bills in a package that would keep federal agencies operating for the next few months. Both parties have been optimistic about a stopgap funding agencies at current levels into next year \u2014 when Democrats take control of both chambers \u2014 with the measure expected to fund operations into March or April, though no text has emerged.",
+    "Democrats want the funding to restrict offensive operations in the war against Iran; some Republicans have signalled they might accept limits to defensive measures. The Dec. 11 deadline is also the date a federal ban on most intoxicating hemp products takes effect, and the White House is pushing to extend an exemption for products used to treat chronic pain and anxiety \u2014 a move lawmakers say could complicate the talks.",
+    "No final agreement has been announced. If Congress misses the deadline, a funding lapse would begin on Saturday, Dec. 12. Betting markets on Monday put the chance of a shutdown at roughly one in four."
+   ],
+   "src": "Reporting summarized from Reuters and The Washington Post, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/legal/government/hemp-iran-war-food-stamps-what-is-play-congress-weighs-mega-bill-avert-shutdown-2026-12-07/"
+  },
+  "huangtaxes": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/huangtaxes.mp3",
+   "audio_fr": "assets/audio/fr/huangtaxes.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Tech \u00b7 Nvidia",
+   "title": "How Jensen Huang Moved Billions in Nvidia Stock Beyond the Reach of Estate Tax",
+   "dek": "The Times reports the Nvidia chief shifted about $26 billion of stock into LLCs and trusts since early 2025 \u2014 and that new SEC filings followed its questions, adding to an estimated $8 billion in avoided estate tax.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Jensen_Huang_at_Computex_Taipei_20160531c.jpg/960px-Jensen_Huang_at_Computex_Taipei_20160531c.jpg",
+   "alt": "Nvidia chief executive Jensen Huang at Computex in Taipei in 2016",
+   "cap": "Nvidia chief executive Jensen Huang at Computex in Taipei in 2016. The New York Times reports he has sheltered shares worth tens of billions of dollars in vehicles designed to avoid estate taxes. Photo: NVIDIA Taiwan, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "Nvidia chief executive Jensen Huang has moved about $26 billion worth of Nvidia stock into six limited liability companies since early 2025 before placing the shares in trusts designed to reduce estate taxes, The New York Times reported on Monday.",
+    "After the Times raised questions, Nvidia filed documents with the Securities and Exchange Commission disclosing previously unreported trusts used by Huang and his wife to hold large stock holdings, and correcting earlier inaccurate reports about who owned the LLCs, the report says. A spokesperson said Huang has paid billions in taxes and all legally required taxes.",
+    "The Times first documented the family's estate planning in 2024: in 2012 the Huangs moved 584,000 Nvidia shares, then worth about $7 million, into an irrevocable trust; in 2016 they put just over three million shares into four grantor-retained annuity trusts, known as GRATs. The paper estimated the family's total estate-tax savings at roughly $8 billion \u2014 among the largest such cases in the United States.",
+    "The strategies are legal and widely used by the ultrawealthy, the Times notes: the federal estate tax tops out at 40%, but vehicles that shift future appreciation out of the taxable estate let families pass on fortunes largely tax-free. The report lands as Democrats move to tighten the rules \u2014 Sen. Ron Wyden, set to lead the Senate tax committee in January, has introduced a bill to require GRATs to last at least 15 years \u2014 and as Huang remains at the centre of a separate scandal over an alleged Chinese spy and smuggled chips."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://scienceoftheworld.com/story/how-jensen-huang-avoids-paying-taxes-on-billions-worth-of-nvidia-shares/r146850890"
+  },
+  "mreazi": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/mreazi.mp3",
+   "audio_fr": "assets/audio/fr/mreazi.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Mr Eazi to Throw Y2K 'Sugar Daddy' Release Party as Single Drops Friday",
+   "dek": "The Afrobeats star's new single arrives December 11, with a release party the next day \u2014 and the sound has already inspired more than 130,000 creator posts before it is out.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Mr_Eazi.jpg/960px-Mr_Eazi.jpg",
+   "alt": "Mr Eazi in 2016",
+   "cap": "Mr Eazi in 2016. His new single \u201cSugar Daddy\u201d drops Friday, December 11, with a release party the next day. Photo: NdaniTV, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Afrobeats star Mr Eazi will celebrate his new single 'Sugar Daddy' with an exclusive release party on Saturday, December 12, one day after the track drops, his label emPawa Africa announced on Sunday.",
+    "The party runs from 5:30 p.m. to 8:00 p.m., with guests asked to dress in Y2K style \u2014 the bold colours, shiny fabrics and low-rise silhouettes of the turn of the millennium. The venue has not been revealed.",
+    "The single has already built momentum before its release: emPawa said the sound has inspired more than 130,000 creator posts across social media. Mr Eazi gave the song its first live outing recently, surprising the crowd at Ghanaian artiste KiDi's Crazy World Concert.",
+    "The timing lands at the height of Detty December, the end-of-year season when Lagos, Accra and other African cities fill with concerts, parties and new music."
+   ],
+   "src": "Reporting summarized from The Vaultz News and emPawa Africa, Dec. 7, 2026.",
+   "url": "https://thevaultznews.com/2026/12/07/mr-eazi-to-throw-y2k-sugar-daddy-release-party/"
+  },
   "chefindictment": {
    "time": "1:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 1:00 PM CST",
@@ -8795,6 +8925,11 @@
  },
  "lists": {
   "top": [
+   "burundiplot",
+   "scotusvoter",
+   "shutdownlooms",
+   "huangtaxes",
+   "mreazi",
    "chefindictment",
    "brooklynrubble",
    "conroedeputies",
@@ -9061,6 +9196,8 @@
    "scotus"
   ],
   "politics": [
+   "scotusvoter",
+   "shutdownlooms",
    "chefindictment",
    "brooklynrubble",
    "measlesdeaths",
@@ -9158,6 +9295,7 @@
    "envoys"
   ],
   "business": [
+   "huangtaxes",
    "letterboxd",
    "teslaspacex",
    "dangotefuel",
@@ -9210,6 +9348,7 @@
    "foofighters"
   ],
   "world": [
+   "burundiplot",
    "ebolaclear",
    "thirdcountrytrauma",
    "uviratelecom",
@@ -9359,6 +9498,7 @@
    "rtxspark"
   ],
   "culture": [
+   "mreazi",
    "thrillerjacket",
    "temssales",
    "agapeband",
@@ -9683,6 +9823,11 @@
   "brooklynrubble": 1,
   "conroedeputies": 1,
   "thrillerjacket": 1,
-  "measlesdeaths": 1
+  "measlesdeaths": 1,
+  "burundiplot": 1,
+  "scotusvoter": 1,
+  "shutdownlooms": 1,
+  "huangtaxes": 1,
+  "mreazi": 1
  }
 }
