@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=transnet</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>Transnet Expects All Five Cyber-Hit Ports Running Again by Monday Night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ebolamodel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s Ebola Outbreak Puts 11 African Countries at High Risk, Study Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cocoachoc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>Christmas Chocolate Costs More Than Double What It Did in 2021 as Climate Hits West Africa&#x27;s Cocoa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=godley</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>Kevin Godley, 10cc Co-Founder Who Shaped the Look of 1980s Pop, Dies at 81</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lgenergy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>LG Energy Solution Shuts Down Global IT Systems After Suspected Ransomware Attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=romebombs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T04:00:00-06:00</news:publication_date>
+      <news:title>44 Homemade Bombs Have Rocked Rome Since August, and Police Still Don&#x27;t Know Who Is Behind Them</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=uvircrossings</loc>
     <news:news>
       <news:publication>
