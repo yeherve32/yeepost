@@ -1,5 +1,197 @@
 {
  "articles": {
+  "uvirafamilies": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KAMANYOLA",
+   "audio": "assets/audio/uvirafamilies.mp3",
+   "audio_fr": "assets/audio/fr/uvirafamilies.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Families Flee as Fighting Nears Uvira and Soldiers Fall Back Into the Town",
+   "dek": "Residents say troops who pulled back from the front arrived in Uvira on Monday, and more than 1,700 people have crossed into Burundi since then.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ruzizi_Plain%2C_South_Kivu_Province%2C_DR_Congo.jpg/960px-Ruzizi_Plain%2C_South_Kivu_Province%2C_DR_Congo.jpg",
+   "alt": "The Ruzizi Plain in South Kivu, DR Congo",
+   "cap": "The Ruzizi Plain in South Kivu, DR Congo, where fighting has spread toward Uvira. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KAMANYOLA \u00b7 Dec 7, 2026",
+   "body": [
+    "Families are fleeing toward Uvira and across the border into Burundi as fighting between the Congolese army and the Kabila-led Front for the Refoundation of the Nation (FRN) spreads across the Ruzizi Plain toward the strategic lakeside town.",
+    "Residents told Al Jazeera that large numbers of soldiers arrived in Uvira on Monday afternoon after pulling back from positions where they had been fighting FRN forces. One resident, Innocent Mwila, said the arrivals left people feeling \u201ccompletely out of our depth,\u201d and reported thefts and killings in the town \u2014 reports that have not been independently verified.",
+    "Among those forced to flee was 28-year-old Francine Bitwaza, who left the settlement of Kahala and is now staying with a host family in Uvira. \u201cWe fled our homes because of the war. To save our lives, we left Kahala to settle here in the town of Uvira,\u201d she said. Nathalie Bitangalo, a mother of four in the town, said she fears the FRN is preparing to seize Uvira again; the town fell to M23 and its allies in December 2025 and was given up in January under international pressure.",
+    "The International Rescue Committee said at least 1,725 Congolese, most of them children, had crossed into Burundi from the Uvira area since Monday, and called for more international support.",
+    "The army has urged residents to remain calm, saying the operational situation in South Kivu is developing positively and citing measures to protect residents in Luberizi, Sange, Mutarule, Bwegera and Minembwe. It has also accused the FRN of drone attacks in the Abala area that it says killed at least 12 civilians \u2014 a claim the FRN denies, while accusing government-aligned forces of targeting civilians. Neither claim has been independently verified.",
+    "Former President Joseph Kabila said on Monday in Goma that he had ordered his fighters to prepare for further fighting, describing the protection of civilians and territory under FRN control as their priority. The escalation followed the reported capture of Luvungi, about 65 kilometres north of Uvira, and local accounts of the seizure of nearby Luberizi and Bwegera, though control of several locations remains disputed. Reuters reported the rebels later paused their southward advance while fighting continued nearby; Sange remained under government control."
+   ],
+   "src": "Reporting summarized from Al Jazeera, Dec. 6, 2026, via Voice of Africans.",
+   "url": "https://www.voiceofafricans.com/article/fears-of-renewed-rebel-takeover-grow-in-uvira-as-fighting-spreads-ac-237ed1a8c0"
+  },
+  "sudanun": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/sudanun.mp3",
+   "audio_fr": "assets/audio/fr/sudanun.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Sudan",
+   "title": "Sudan's War Looms Over the Race to Lead the United Nations",
+   "dek": "The UAE's candidate for secretary-general is now a front-runner even as a blocked UN report accuses the Emirates of fuelling Sudan's war.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg/960px-Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231001_1103_1006.jpg",
+   "alt": "Headquarters of the United Nations in New York City",
+   "cap": "Headquarters of the United Nations in New York City. Photo: Jakub Ha\u0142un, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "The war in Sudan is looming over the race to succeed Ant\u00f3nio Guterres as secretary-general of the United Nations, whose term ends on December 31, with the Security Council due to hold another informal straw poll in the coming days.",
+    "Lana Nusseibeh, the United Arab Emirates' former ambassador to the UN, has emerged as a front-runner in the race, according to diplomatic sources cited by AfrikTimes, even as the UAE faces accusations of supplying arms to the Rapid Support Forces paramilitary. The UAE denies the allegations.",
+    "Bahrain has again blocked publication of a United Nations Panel of Experts report on Sudan that names the UAE as a belligerent in the war, UN and diplomatic sources told AfrikTimes. The report, first submitted in July, details Emirati support for the RSF, including the recruitment of Colombian mercenaries by an Emirati-linked security company \u2014 a claim the UAE denied in a letter to the panel.",
+    "Nusseibeh, 48, has said Sudan would be her first priority if elected, pledging to work toward ending the fighting within her first six months. She has also said she would support UN investigations and efforts to stop weapons reaching the warring parties. But Sudanese researcher Kholood Khair told NPR she remains sceptical, warning that the past suggests \u201cmore covering up\u201d rather than pressure on the UAE.",
+    "Costa Rica's Rebeca Grynspan, who heads UN Trade and Development, has led nearly every straw poll since July, while Argentina's Rafael Grossi, chief of the International Atomic Energy Agency, has polled second. Either Nusseibeh or Grynspan would be the first woman to lead the UN. A candidate can be blocked by a single veto from a permanent Security Council member; in the last straw poll, only Britain was still discouraging Nusseibeh, after France and China shifted.",
+    "The UAE quit the US-led Quad diplomatic group on Sudan last week, saying it wanted to focus on humanitarian matters. Secretary of State Marco Rubio called the failure to bring leverage to bear on the warring sides \u201cvery frustrating.\u201d"
+   ],
+   "src": "Reporting summarized from AfrikTimes and NPR, Dec. 2026.",
+   "url": "https://afriktimes.com/bahrain-blocks-un-report-implicating-uae-in-sudan-war-as-lana-nusseibeh-emerges-as-frontrunner-for-secretary-general/"
+  },
+  "rodriguez": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CARACAS",
+   "audio": "assets/audio/rodriguez.mp3",
+   "audio_fr": "assets/audio/fr/rodriguez.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Latin America \u00b7 Venezuela",
+   "title": "Venezuela's Rodr\u00edguez Seeks Quiet Diplomacy With U.S. and Puts Economy First",
+   "dek": "In a rare interview, the interim president called the January raid that captured Maduro \u2018transformative\u2019 and said she wants channels, not confrontation, with Washington.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Panoramic_View_of_Caracas_from_Militar_Hospital.jpg/960px-Panoramic_View_of_Caracas_from_Militar_Hospital.jpg",
+   "alt": "A panoramic view of Caracas, Venezuela",
+   "cap": "A panoramic view of Caracas, Venezuela. Photo: Wilfredo Rodr\u00edguez, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 CARACAS \u00b7 Dec 7, 2026",
+   "body": [
+    "Venezuela's interim president, Delcy Rodr\u00edguez, said she is pursuing quiet diplomacy rather than open confrontation with the Trump administration, and that economic recovery will come before political change in the crisis-hit country.",
+    "In a rare interview with The New York Times on Saturday, Rodr\u00edguez described the U.S. raid on January 3 that captured her predecessor, Nicol\u00e1s Maduro, as a transformative event \u2014 softening her earlier descriptions of it as an act of aggression and a tragedy. The operation left about 100 people dead.",
+    "\u201cJan. 3 was an important event in the history of Venezuela that marked the beginning of a transformation,\u201d she said. \u201cThis transformation is in progress.\u201d Rodr\u00edguez, 57, a longtime socialist ideologue and ruling-party official, was elevated to the interim presidency after Maduro's capture.",
+    "\u201cThe first thing to happen is economic recovery,\u201d she said. \u201cEconomic stability is easier. Then comes political stability. These are processes.\u201d She outlined plans to tame triple-digit inflation, end crippling electricity shortages and restructure the country's enormous debt, saying investment deals with Western power firms should ease shortages next year and meet the country's power needs by 2029.",
+    "Rodr\u00edguez said she favours gradual changes to state institutions now being negotiated between her government and a segment of the opposition in talks facilitated by Secretary of State Marco Rubio, who has said elections would \u201cideally\u201d be held next year. She largely deflected questions about American control over Venezuela's economy and political life.",
+    "\u201cFortunately, we now have the space and channels to communicate about everything,\u201d she said. \u201cThere will always be differences. The question is how you're going to resolve them.\u201d She said President Trump had been respectful in their only in-person meeting, in New York during the UN General Assembly in September. \u201cIn the meeting, we obviously did not speak about the 51st state. Because Venezuela is not a 51st state,\u201d she said."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://www.newsefir.net/en/post/venezuela-delcy-rodriguez-us-diplomacy"
+  },
+  "dustybaker": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN DIEGO",
+   "audio": "assets/audio/dustybaker.mp3",
+   "audio_fr": "assets/audio/fr/dustybaker.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Baseball \u00b7 Houston",
+   "title": "Dusty Baker Elected to the Hall of Fame, a First for a Black Manager",
+   "dek": "The former Astros skipper, who led Houston to the 2022 World Series title, was a unanimous pick along with Bruce Bochy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Houston_Astros_manager_Dusty_Baker_%2849571481023%29.jpg/960px-Houston_Astros_manager_Dusty_Baker_%2849571481023%29.jpg",
+   "alt": "Houston Astros manager Dusty Baker",
+   "cap": "Houston Astros manager Dusty Baker. Photo: All-Pro Reels, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 SAN DIEGO \u00b7 Dec 7, 2026",
+   "body": [
+    "Dusty Baker, who managed the Houston Astros to the 2022 World Series championship, has been elected to the National Baseball Hall of Fame, becoming the first Black manager ever inducted.",
+    "Baker and Bruce Bochy, who won four World Series titles as a manager, were each named on all 16 ballots cast Sunday by the Contemporary Baseball Era Committee, the only candidates to clear the 75 percent threshold. They will be inducted with the Class of 2027 on July 25 in Cooperstown, New York.",
+    "Baker, 77, managed for 26 seasons with five teams \u2014 the Giants, Cubs, Reds, Nationals and Astros \u2014 winning 2,183 games, a National League pennant with San Francisco in 2002 and two American League pennants and the 2022 World Series with Houston. He is the only manager in history to lead five different franchises to division titles.",
+    "A two-time All-Star outfielder in a 19-season playing career from 1968 to 1986, Baker took his first managing job with San Francisco in 1992 with no managerial experience, knowing, as he has said, that succeeding could open the door for other Black candidates. He was only the seventh Black manager hired at the time.",
+    "Baker was at his home in Granite Bay, California, on Sunday afternoon when Hall of Fame chairman Jane Forbes Clark called with the news, USA Today reported. His election leaves Dave Roberts of the Los Angeles Dodgers and Will Venable of the Chicago White Sox as the only Black managers in the major leagues."
+   ],
+   "src": "Reporting summarized from the National Baseball Hall of Fame and Reuters, Dec. 7, 2026.",
+   "url": "https://baseballhall.org/news/dusty-baker-bruce-bochy-elected-to-national-baseball-hall-of-fame-by-contemporary-baseball-era-committee"
+  },
+  "katyfirefighter": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KATY",
+   "audio": "assets/audio/katyfirefighter.mp3",
+   "audio_fr": "assets/audio/fr/katyfirefighter.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Katy Firefighter Who Once Fought Off Robbers on Camera Is Now Detained by ICE",
+   "dek": "A close friend says Mayura Dissanayake, a paramedic with a work permit through 2030, was taken into custody at Long Beach Airport in November on his way home to Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Firefighting_exercise.jpg/960px-Firefighting_exercise.jpg",
+   "alt": "A firefighter during a training exercise",
+   "cap": "A firefighter during a training exercise. Photo: Airman 1st Class Kathrine McDowell, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 KATY \u00b7 Dec 7, 2026",
+   "body": [
+    "A Katy firefighter and paramedic is being held at an immigration detention center in California after federal agents took him into custody during a layover on his way back to Houston, according to a close friend.",
+    "Rita Mounir told KPRC 2 that Mayura Dissanayake, who is from Sri Lanka, was detained at Long Beach Airport in November. He is now at the Adelanto ICE Processing Center, she said. ICE has not told the station why he was detained.",
+    "Dissanayake holds permission to work in the United States through 2030, according to the friend. No public account says how he entered the country, what immigration status he holds, or whether he has a case in immigration court.",
+    "Katy Fire Chief Dana Massey said the department is \u201caware of the situation\u201d but that \u201cwe do not have all of the facts.\u201d",
+    "Dissanayake became known in Houston in 2014, when a viral video showed him fighting off suspected robbers. The case comes as Houston immigrant communities watch closely how federal enforcement treats longtime local workers \u2014 including Houston construction worker Miguel Parra Hernandez, whose detention after being struck by an ICE vehicle in October has drawn demands for his release from Texas Democrats."
+   ],
+   "src": "Reporting summarized from KPRC 2 Houston, Dec. 7, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/06/katy-firefighter-ice-work-permit-2030/"
+  },
+  "schumeraoc": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/schumeraoc.mp3",
+   "audio_fr": "assets/audio/fr/schumeraoc.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Senate",
+   "title": "Schumer's Exit Pushes Ocasio-Cortez Into a 2028 Choice",
+   "dek": "The Senate leader's decision not to seek re-election opens a rare New York seat \u2014 and a double succession fight for Democrats.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/US_Capitol_dome_Jan_2006.jpg/960px-US_Capitol_dome_Jan_2006.jpg",
+   "alt": "The dome of the United States Capitol in Washington",
+   "cap": "The dome of the United States Capitol in Washington. Photo: Diliff, CC BY 2.5, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Senator Chuck Schumer's announcement on Sunday that he will not seek re-election in 2028 has pushed Representative Alexandria Ocasio-Cortez into a decision about her political future, and set up a double succession drama for Democrats.",
+    "Schumer, the Senate's top Democrat, said he alone decided it was time to pass the baton, closing a career in Congress that has lasted nearly half a century. His departure opens a rare open Senate seat in New York and a contest for the Senate leadership post behind closed doors.",
+    "The move confirms a generational shift that has been long delayed in Washington, CNN reported, and raises the stakes for a return to divided government next year. It also opens multiple political plot lines over the next two years, including whether Ocasio-Cortez, a leading progressive voice, seeks the seat.",
+    "Schumer's exit follows a bruising period for the New York senator, who faced criticism from progressives over his posture toward the Trump administration and his stances on Israel and health care, The New York Times reported. His announcement came on the same day Israeli opposition parties sealed a deal to form a new government.",
+    "Whoever wins the seat would enter a Senate where the leadership post Schumer vacates could be especially powerful if Democrats win the White House and keep the chamber in 2028."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/chuck-schumer-retire-aoc-senate"
+  },
+  "ecuadorlandslide": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "QUITO",
+   "audio": "assets/audio/ecuadorlandslide.mp3",
+   "audio_fr": "assets/audio/fr/ecuadorlandslide.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Latin America \u00b7 Ecuador",
+   "title": "Five Children Killed as Landslide Buries Family Home in Ecuador",
+   "dek": "Heavy rains linked to El Ni\u00f1o also flooded coastal towns, pushing the death toll from severe weather since August to 45.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flooding_in_Ecuador_%28Copernicus_2025-03-04%29.png/960px-Flooding_in_Ecuador_%28Copernicus_2025-03-04%29.png",
+   "alt": "Satellite imagery of flooding in Ecuador",
+   "cap": "Satellite imagery of flooding in Ecuador. Image: European Union, Copernicus Emergency Management Service, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 QUITO \u00b7 Dec 7, 2026",
+   "body": [
+    "A landslide in northwest Ecuador killed at least five children from the same family as heavy rains pelted the area over the weekend, authorities said on Sunday.",
+    "The landslide buried the family's home in the rural community of Nuevo Israel, in the province of Santo Domingo de los Ts\u00e1chilas, about 150 kilometres from the capital, Quito, on Saturday night. Rescue crews saved other family members, but Ecuador's national emergency service, ECU 911, confirmed on Sunday that the five children had died.",
+    "Authorities have not confirmed the children's ages, but local media reported they were between 2 and 14 years old. The province of Santo Domingo has declared three days of mourning.",
+    "The deaths came a day after a stream overflowed in the coastal town of San Vicente, in Manab\u00ed province, sweeping away several people. Search crews have recovered at least three bodies there, while others remain missing.",
+    "Government disaster agencies link the extreme rain to El Ni\u00f1o, the climate pattern that warms equatorial Pacific waters. Ecuador's Risk Management Secretariat said the number of deaths from severe weather since late August has risen to 45."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 6, 2026.",
+   "url": "https://weather.com/2026/12/06/news/weather/children-killed-as-heavy-rains-in-ecuador-unleash-landslide-and-floods"
+  },
   "frnrejects": {
    "time": "12:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
@@ -6983,6 +7175,13 @@
  },
  "lists": {
   "top": [
+   "uvirafamilies",
+   "sudanun",
+   "rodriguez",
+   "dustybaker",
+   "katyfirefighter",
+   "schumeraoc",
+   "ecuadorlandslide",
    "frnrejects",
    "trumpnyc",
    "fogastanker",
@@ -7180,6 +7379,7 @@
    "scotus"
   ],
   "politics": [
+   "schumeraoc",
    "farmbill",
    "trumpnyc",
    "delaneyhall",
@@ -7281,6 +7481,7 @@
    "ford"
   ],
   "houston": [
+   "katyfirefighter",
    "joshuavan",
    "henderson",
    "texasplant",
@@ -7296,6 +7497,10 @@
    "foofighters"
   ],
   "world": [
+   "ecuadorlandslide",
+   "rodriguez",
+   "sudanun",
+   "uvirafamilies",
    "zelenskyyg20",
    "drugboatstrike",
    "fogastanker",
@@ -7389,6 +7594,7 @@
    "world1"
   ],
   "sports": [
+   "dustybaker",
    "texanssteelers",
    "rockets121",
    "michiganfire",
@@ -7664,6 +7870,13 @@
   "fogastanker": 1,
   "drugboatstrike": 1,
   "zelenskyyg20": 1,
-  "farmbill": 1
+  "farmbill": 1,
+  "uvirafamilies": 1,
+  "sudanun": 1,
+  "rodriguez": 1,
+  "dustybaker": 1,
+  "katyfirefighter": 1,
+  "schumeraoc": 1,
+  "ecuadorlandslide": 1
  }
 }
