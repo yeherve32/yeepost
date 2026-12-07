@@ -1,5 +1,163 @@
 {
  "articles": {
+  "frnrejects": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "assets/audio/frnrejects.mp3",
+   "audio_fr": "assets/audio/fr/frnrejects.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Congo Rebels Reject World Powers' Call to Halt Advance on Uvira",
+   "dek": "The FRN accused the eleven-nation Great Lakes contact group of double standards, saying it condemned the rebel push in the Ruzizi Plain while taking a softer line on fighting around Minembwe.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg/960px-2013_Boulevard_du_30_Juin_Kinshasa_8756682965.jpg",
+   "alt": "Boulevard du 30 Juin in Kinshasa, Democratic Republic of Congo",
+   "cap": "Boulevard du 30 Juin in Kinshasa, Democratic Republic of Congo. Photo: Antoine Moens de Hase, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KINSHASA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Front for the Refoundation of the Nation (FRN) has rejected a call from eleven nations to halt its advance toward Uvira in eastern Democratic Republic of Congo, accusing the International Contact Group for the Great Lakes Region of double standards.",
+    "In a communiqu\u00e9 dated December 6 and signed by vice-president Corneille Nangaa, the movement said the group condemned its operations in the Ruzizi Plain while adopting a more accommodating position on fighting around Minembwe and the Hauts Plateaux, where it said government and allied forces were escalating hostilities.",
+    "The statement followed a joint communiqu\u00e9 issued December 5 by the contact group \u2014 Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, the United Kingdom and the United States \u2014 which condemned intensified fighting, called on the FRN to stop its advance on Uvira, and urged all parties to respect ceasefire commitments, open humanitarian corridors and accept a humanitarian pause.",
+    "The FRN said it had appealed to the governments behind the peace agreements and to the United Nations for humanitarian access without meaningful results, and accused Kinshasa of disregarding a humanitarian pause proposed by the U.N. mission MONUSCO and rejecting a separate proposal by Qatar, which is facilitating the Doha peace process.",
+    "Despite its criticism, the movement reaffirmed its stated commitment to the peace process, ceasefire arrangements and humanitarian access \u2014 but warned it would respond proportionately to attacks on its positions and civilians. \u201cFor every enemy attack against our positions or against the population, there will be a proportionate response,\u201d the communiqu\u00e9 said.",
+    "The Kampala Report notes that the movement's allegations about government offensives and a humanitarian blockade around Minembwe have not been independently established."
+   ],
+   "src": "Reporting summarized from The Kampala Report, Dec. 7, 2026.",
+   "url": "https://www.thekampalareport.com/latest/africa/2026120772675/frn-accuses-great-lakes-contact-group-of-double-standards-in-drc-war.html"
+  },
+  "trumpnyc": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/trumpnyc.mp3",
+   "audio_fr": "assets/audio/fr/trumpnyc.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 New York",
+   "title": "Trump Offers Federal Help to New York After Immigrant Chef's Subway Killing",
+   "dek": "The president said Washington stands ready to help the city fight crime after the death of Jie Cai \u201cJacky\u201d Liang, a 42-year-old Chinese immigrant chef beaten on a Brooklyn subway. Mamdani says visas were granted for Liang's family to travel to New York.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/NYC_Subway_Coney_Island_Station_platform.jpg/960px-NYC_Subway_Coney_Island_Station_platform.jpg",
+   "alt": "A platform at the Coney Island subway station in Brooklyn, New York",
+   "cap": "A platform at the Coney Island subway station in Brooklyn. Liang was attacked aboard a D train in Brooklyn on November 25. Photo: Ben Franske, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump said on Sunday evening that the federal government stands ready to help New York City fight crime, offering immediate federal assistance if Mayor Zohran Mamdani asks for it.",
+    "The offer follows the death of Jie Cai \u201cJacky\u201d Liang, a 42-year-old Chinese immigrant chef who died on December 4, nine days after he was beaten on a Brooklyn subway on November 25. The city medical examiner ruled the death a homicide resulting from complications of blunt-force head trauma.",
+    "According to the Brooklyn district attorney's office, three young people attacked Liang aboard a D train at the Fort Hamilton Parkway station: a 17-year-old was indicted Friday on a top charge of second-degree attempted murder, a 12-year-old faces an attempted murder charge, and a 15-year-old faces gang assault charges. Prosecutors said they would seek a second-degree murder charge against the 17-year-old once the medical examiner's report was complete.",
+    "In a post on Truth Social, Trump pointed to his administration's intervention in Washington, D.C., as a model, saying violent crime there had fallen to historic lows, and extended the same offer to Chicago and Los Angeles. Mamdani has also said Trump granted visas for Liang's family in China to travel to New York to mourn him."
+   ],
+   "src": "Reporting summarized from Fox News and the New York Post, Dec. 6, 2026.",
+   "url": "https://foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating"
+  },
+  "fogastanker": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GULF OF OMAN",
+   "audio": "assets/audio/fogastanker.mp3",
+   "audio_fr": "assets/audio/fr/fogastanker.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East",
+   "title": "U.S. Forces Disable Iran-Linked Tanker in the Gulf of Oman",
+   "dek": "CENTCOM said an American aircraft struck the Angola-flagged LPG carrier M/T Fogas after its crew repeatedly ignored warnings while trying to breach the naval blockade against Iran. No crew members were injured.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Saargas.jpg/960px-Saargas.jpg",
+   "alt": "A gas tanker with an attendant tug at sea",
+   "cap": "A gas tanker with an attendant tug. The M/T Fogas, an LPG carrier, was disabled in the Gulf of Oman after its crew ignored blockade warnings, CENTCOM said. Photo: Dan Davison, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 GULF OF OMAN \u00b7 Dec 7, 2026",
+   "body": [
+    "The U.S. military struck and disabled an Iran-linked tanker in the Gulf of Oman on Sunday after its crew repeatedly ignored warnings from American forces while trying to breach the naval blockade against Iran, U.S. Central Command said.",
+    "A U.S. military aircraft disabled the Angola-flagged liquefied petroleum gas carrier M/T Fogas with precision munitions after warning the civilian crew, the command said. There were no reported crew injuries. The vessel had departed an Iranian port and tried several times to evade U.S. forces, according to CENTCOM.",
+    "The Fogas is the seventh commercial vessel disabled since the blockade resumed in July; American forces have redirected 166 vessels that refused to comply, CENTCOM said. Maritime intelligence firm TankerTrackers.com identified the Fogas as an Iran-linked LPG tanker that it said supplied fuel to Yemen's Houthi rebels as recently as September.",
+    "CENTCOM said blockade enforcement has kept more than $35 billion worth of Iranian crude oil from being exported this year, limiting the Islamic Revolutionary Guard Corps' ability to fund attacks. On Sunday, the U.S. military urged seafarers in Middle East waters to heed its blockade warnings."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 6, 2026.",
+   "url": "https://foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
+  },
+  "drugboatstrike": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CARIBBEAN SEA",
+   "audio": "assets/audio/drugboatstrike.mp3",
+   "audio_fr": "assets/audio/fr/drugboatstrike.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Americas \u00b7 Caribbean",
+   "title": "U.S. Strike Kills Two on Suspected Drug Boat in the Caribbean",
+   "dek": "Southern Command said the go-fast vessel was operating along established trafficking routes. It was the 74th publicly acknowledged strike of the campaign that began in September 2025, with the reported death toll now above 250.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/ISS-55_Puerto_Rico,_United_States_island_territory.jpg/960px-ISS-55_Puerto_Rico,_United_States_island_territory.jpg",
+   "alt": "Puerto Rico and the blue waters of the Caribbean Sea, seen from the International Space Station",
+   "cap": "Puerto Rico and the surrounding waters of the Caribbean Sea, photographed from the International Space Station. The strike took place in the Caribbean on Saturday. Photo: NASA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 CARIBBEAN SEA \u00b7 Dec 7, 2026",
+   "body": [
+    "The U.S. military said on Sunday it struck an alleged drug-smuggling boat in the Caribbean Sea on Saturday, killing two people aboard.",
+    "U.S. Southern Command said Joint Task Force Western Hemisphere carried out a lethal strike on a go-fast vessel operating along established narco-trafficking routes, and that confirmed intelligence showed the vessel's active involvement in drug trafficking. No evidence that the boat was carrying drugs was published with the announcement.",
+    "It was the 74th publicly acknowledged strike of the campaign that began in September 2025, bringing the reported death toll from such strikes to more than 250. Human rights experts have condemned the campaign as extrajudicial killings, while President Donald Trump and his allies defend the strikes as necessary to counter drug trafficking.",
+    "The military also released a short black-and-white video of the strike, showing a boat stationary in the surf until a blast obscured it in smoke. Families of people killed in earlier strikes have filed lawsuits and complaints, including a wrongful-death suit in a Massachusetts federal court."
+   ],
+   "src": "Reporting summarized from the Antigua Tribune, Dec. 6, 2026.",
+   "url": "https://antiguatribune.com/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two/"
+  },
+  "zelenskyyg20": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KYIV",
+   "audio": "assets/audio/zelenskyyg20.mp3",
+   "audio_fr": "assets/audio/fr/zelenskyyg20.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine",
+   "title": "Zelenskyy Dares Putin to Meet Him at the Florida G20",
+   "dek": "\u201cWho is the boss, Trump or Putin?\u201d the Ukrainian president asked, saying he would meet the Russian leader face to face if invited to the December 14\u201315 summit in Doral \u2014 after Trump invited Putin but not Ukraine.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Doralaerial.jpg/960px-Doralaerial.jpg",
+   "alt": "An aerial view of western Doral, Florida, site of the G20 summit",
+   "cap": "An aerial view of western Doral, Florida, where the G20 summit is scheduled for December 14\u201315. Zelenskyy said he would travel to Miami to meet Putin if invited. Photo: Marc Averette, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KYIV \u00b7 Dec 7, 2026",
+   "body": [
+    "Ukrainian President Volodymyr Zelenskyy said on Sunday he would meet Russian President Vladimir Putin face to face if invited to the G20 summit in Florida, questioning why President Donald Trump invited the Russian leader while leaving Ukraine off the guest list.",
+    "\u201cWho is the boss, Trump or Putin? The U.S. is the host and the strongest country at the G20 Summit in Florida,\u201d Zelenskyy said on X, sharing excerpts from an interview with Newsmax. He said G20 leaders should have used the summit to press Putin into negotiations to end the war.",
+    "Trump told reporters on Friday that he does not expect Putin to attend, and the Kremlin said Foreign Minister Sergei Lavrov will lead Moscow's delegation to the December 14\u201315 summit at Trump's property in Doral, Florida. Zelenskyy also told The Telegraph on Sunday he would travel to Miami to meet Putin if invited.",
+    "Zelenskyy's remarks drew criticism from Trump allies, including adviser Alex Bruesewitz and Representative Anna Paulina Luna, who noted that Ukraine is not a G20 member \u2014 though Ukraine has previously participated as a guest, speaking virtually at the 2022 summit in Bali."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 6, 2026.",
+   "url": "https://foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
+  },
+  "farmbill": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/farmbill.mp3",
+   "audio_fr": "assets/audio/fr/farmbill.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress",
+   "title": "Congress Reaches Deal on First Full Farm Bill Since 2018",
+   "dek": "Leaders of the House and Senate agriculture committees released negotiated text for a five-year bill that would reauthorize food assistance, give states two years to cut SNAP error rates before costs shift, and allow year-round E15 sales.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Iowa_harvest_2009.jpg/960px-Iowa_harvest_2009.jpg",
+   "alt": "A combine harvester working a corn harvest in Jones County, Iowa",
+   "cap": "Corn harvest with a combine harvester in Jones County, Iowa. The farm bill would give farm country five years of policy certainty, its authors said. Photo: Bill Whittaker, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Leaders of the House and Senate agriculture committees released negotiated text on Sunday for a five-year farm bill, the Farm, Food, and National Security Act of 2026, and urged Congress to pass it before the end of the year.",
+    "It is the first bipartisan farm-bill agreement since 2018, after years of one-year extensions of outdated policies. Senate Agriculture Committee Chairman John Boozman of Arkansas said the president has asked Republicans to send a new farm bill to his desk.",
+    "The bill would reauthorize the SNAP food-assistance program, give states two years to reduce error rates before part of SNAP costs shift to them, and allow year-round nationwide sales of gasoline blended with 15 percent ethanol, known as E15. Ranking Member Amy Klobuchar said the bill would also support new markets for farmers harmed by trade uncertainty and high input costs.",
+    "House Agriculture Chairman Glenn Thompson called the bill \u201cmany years in the making\u201d and urged colleagues to get it across the finish line. The House passed its version on April 30, 2026, and the Senate Agriculture Committee advanced its version on September 16, 2026."
+   ],
+   "src": "Reporting summarized from Reuters and the House Agriculture Committee, Dec. 6, 2026.",
+   "url": "https://www.reuters.com/world/us/us-lawmakers-agree-farm-bill-text-urge-legislation-be-advanced-by-year-end-2026-12-07/"
+  },
   "tiktokdc": {
    "time": "8:00 PM CST",
    "stamp": "Dec 6, 2026 \u00b7 8:00 PM CST",
@@ -6825,6 +6983,12 @@
  },
  "lists": {
   "top": [
+   "frnrejects",
+   "trumpnyc",
+   "fogastanker",
+   "drugboatstrike",
+   "zelenskyyg20",
+   "farmbill",
    "tiktokdc",
    "ukraineafrica",
    "havanaleaflets",
@@ -7016,6 +7180,8 @@
    "scotus"
   ],
   "politics": [
+   "farmbill",
+   "trumpnyc",
    "delaneyhall",
    "tiktokdc",
    "arkansastornado2",
@@ -7130,6 +7296,10 @@
    "foofighters"
   ],
   "world": [
+   "zelenskyyg20",
+   "drugboatstrike",
+   "fogastanker",
+   "frnrejects",
    "mexicodrone",
    "russiafinland",
    "havanaleaflets",
@@ -7488,6 +7658,12 @@
   "mexicodrone": 1,
   "fbiaiwarning": 1,
   "texanssteelers": 1,
-  "burnaboybigger": 1
+  "burnaboybigger": 1,
+  "frnrejects": 1,
+  "trumpnyc": 1,
+  "fogastanker": 1,
+  "drugboatstrike": 1,
+  "zelenskyyg20": 1,
+  "farmbill": 1
  }
 }
