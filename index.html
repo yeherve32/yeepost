@@ -70,8 +70,9 @@ body{top:0 !important}
 @media(max-width:600px){.langbar .wrap{flex-direction:column;align-items:stretch}.langbar select{width:100%}}
 /* masthead */
 .masthead{text-align:center;padding:18px 16px 10px;border-bottom:4px double var(--line2);position:relative}
-.masthead h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:italic;letter-spacing:.01em;font-size:clamp(68px,11.5vw,118px);line-height:1;color:var(--ink);margin:2px 0 4px}
+.masthead h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:normal;letter-spacing:.01em;font-size:clamp(68px,11.5vw,118px);line-height:1;color:var(--ink);margin:2px 0 4px}
 .masthead h1 span{color:inherit}
+.masthead h1 .wm-post{font-style:italic}
 .masthead .tag{font-family:"Playfair Display",Georgia,serif;font-size:clamp(20px,3vw,27px);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);line-height:1.25;margin:8px auto 6px;padding:7px 12px 8px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);max-width:720px}
 .masthead .meta{display:flex;justify-content:space-between;font-family:"Playfair Display",Georgia,serif;font-size:12px;color:var(--muted);margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
 /* breaking ticker */
@@ -627,7 +628,7 @@ html[data-theme="dark"] .up{color:#5CB87F}
 @media(max-width:640px){ .daterow-in{flex-direction:column;gap:10px} }
 /* masthead — Playfair Display wordmark, double rule beneath */
 .masthead{padding:30px 16px 16px;border-bottom:4px double var(--line2)}
-.masthead h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:italic;font-size:clamp(62px,10.5vw,108px);line-height:1.02;letter-spacing:.01em}
+.masthead h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:normal;font-size:clamp(62px,10.5vw,108px);line-height:1.02;letter-spacing:.01em}
 #mastheadHome{display:block;color:inherit;text-decoration:none;cursor:pointer}
 #mastheadHome:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 /* Article-view wordmark: the same YEE POST text, now a home link. The
@@ -707,7 +708,8 @@ nav.main .navitem>button[data-filter].active{border-bottom-color:var(--red);colo
 .opinion .byline{order:-1;margin:0 0 7px;font-weight:700;letter-spacing:.07em;color:var(--ink)}
 /* footer — wordmark, site index, legal row */
 footer{border-top:2px solid var(--line2);padding-top:26px}
-.foot-mark{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:italic;font-size:46px;line-height:1;color:var(--ink);margin-bottom:18px}
+.foot-mark{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:normal;font-size:46px;line-height:1;color:var(--ink);margin-bottom:18px}
+.foot-mark .wm-post{font-style:italic}
 footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 @media(max-width:1000px){ footer .cols{grid-template-columns:repeat(3,1fr)} }
 @media(max-width:560px){ footer .cols{grid-template-columns:1fr 1fr} }
@@ -780,7 +782,8 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 .site-menu{position:fixed;inset:0;z-index:75;background:var(--paper);color:var(--ink);overflow-y:auto;padding:0 0 40px}
 .site-menu[hidden]{display:none}
 .sm-head{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--paper);border-bottom:2px solid var(--line2);padding:10px 20px}
-.sm-head .sm-mark{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:italic;font-size:26px;letter-spacing:.06em}
+.sm-head .sm-mark{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-style:normal;font-size:26px;letter-spacing:.06em}
+.sm-head .sm-mark .wm-post{font-style:italic}
 .sm-close{background:none;border:1px solid var(--line2);color:var(--ink);font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:15px;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
 .sm-close:hover{background:var(--ink);color:var(--paper)}
 .sm-close:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
@@ -876,7 +879,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 </div></div>
 
 <header class="masthead">
-  <h1><a id="mastheadHome" href="./" aria-label="YEE Post — back to the front page">YEE <span>POST</span></a></h1>
+  <h1><a id="mastheadHome" href="./" aria-label="YEE Post — back to the front page">YEE <span class="wm-post">Post</span></a></h1>
   <div class="tag">Independent news from Houston</div>
 </header>
 
@@ -937,7 +940,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
   </div>
 </nav>
 <div class="site-menu" id="siteMenu" hidden role="dialog" aria-modal="true" aria-label="Site menu">
-  <div class="sm-head"><span class="sm-mark">YEE POST</span><button class="sm-close" id="siteMenuClose" type="button" aria-label="Close menu">✕ Close</button></div>
+  <div class="sm-head"><span class="sm-mark">YEE <span class="wm-post">Post</span></span><button class="sm-close" id="siteMenuClose" type="button" aria-label="Close menu">✕ Close</button></div>
   <div class="sm-groups">
     <div class="sm-group"><h3>Sections</h3>
       <a href="#" data-filter-link="all">Front Page</a>
@@ -1217,7 +1220,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 </main>
 
 <footer><div class="wrap">
-  <div class="foot-mark">YEE POST</div>
+  <div class="foot-mark">YEE <span class="wm-post">Post</span></div>
   <div class="cols">
     <div><b>News</b><a href="#" data-filter-link="africa">Africa &amp; Diaspora</a><a href="#" data-filter-link="business">Business &amp; Economy</a><a href="#" data-filter-link="houston">Houston &amp; Texas</a><a href="#" data-filter-link="politics">U.S. &amp; Politics</a><a href="#" data-filter-link="world">World</a><a href="#" data-filter-link="sports">Sports</a><a href="#" data-filter-link="tech">Technology &amp; Science</a><a href="#" data-filter-link="latest">Latest News</a><a href="#" data-filter-link="breaking">Breaking News</a><a href="#" data-filter-link="afterdark">Houston After Dark</a><a href="#" data-filter-link="congobriefing">Congo Briefing</a><a href="#" data-filter-link="features">Features &amp; Human Stories</a><a href="#" data-filter-link="investigations">Investigations</a><a href="#" data-filter-link="archive">Archive</a><a href="#" data-filter-link="topics">Topics</a><a href="#" data-filter-link="listen">Listen — Audio Articles</a><a href="#" data-filter-link="podcast">Podcast</a><a href="#" data-filter-link="gallery">Photo Gallery</a></div>
     <div><b>Arts</b><a href="#" data-filter-link="culture">Culture &amp; Entertainment</a><a href="#" data-filter-link="stories">Stories</a></div>
@@ -2174,10 +2177,19 @@ function drawStoryCard(a, img){
   ctx.fillStyle = '#171717';
   ctx.fillRect(M, 72, CW, 184);
   ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  // wordmark: "YEE" upright 900, "Post" title-case italic 900 (mockup:
+  // only "Post" is slanted). Gold Y stays the logo mark.
+  ctx.font = '900 120px "Playfair Display", Georgia, serif';
+  var yW = ctx.measureText('Y').width;
+  var yeeW = ctx.measureText('YEE').width;
   ctx.font = 'italic 900 120px "Playfair Display", Georgia, serif';
-  var wm = 'YEE POST', wmW = ctx.measureText(wm).width, wmX = (W - wmW) / 2, yW = ctx.measureText('Y').width;
+  var postW = ctx.measureText(' Post').width;
+  var wmW = yeeW + postW, wmX = (W - wmW) / 2;
+  ctx.font = '900 120px "Playfair Display", Georgia, serif';
   ctx.fillStyle = '#D4AF37'; ctx.fillText('Y', wmX, 198);
-  ctx.fillStyle = '#ffffff'; ctx.fillText('EE POST', wmX + yW, 198);
+  ctx.fillStyle = '#ffffff'; ctx.fillText('EE', wmX + yW, 198);
+  ctx.font = 'italic 900 120px "Playfair Display", Georgia, serif';
+  ctx.fillStyle = '#ffffff'; ctx.fillText(' Post', wmX + yeeW, 198);
   // thin double rule, like the masthead, below the black box
   ctx.fillStyle = '#171717';
   ctx.fillRect(M, 288, CW, 5);
@@ -2226,6 +2238,7 @@ function buildStoryCardBlob(a, done){
     try{
       if(document.fonts && document.fonts.load){
         var loads = [
+          document.fonts.load('900 120px "Playfair Display"'),
           document.fonts.load('italic 900 120px "Playfair Display"'),
           document.fonts.load('700 74px "Playfair Display"'),
           document.fonts.load('400 42px "Playfair Display"'),
