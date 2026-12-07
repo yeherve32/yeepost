@@ -1,5 +1,160 @@
 {
  "articles": {
+  "trumptroops": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumptroops.mp3",
+   "audio_fr": "assets/audio/fr/trumptroops.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Shutdown \u00b7 Troops",
+   "title": "Trump Threatens to Pull U.S. Troops From Three Continents and Cut Ukraine Aid if the Government Shuts Down",
+   "dek": "The president said a shutdown would force troops out of Asia, Europe \u2014 including Ukraine and NATO \u2014 and Africa, and halt all foreign aid; a Pentagon official told CNN the administration is \"100% serious\" and contingency planning is already underway.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Wet_silk_training_-_US_Army_paratrooper_-_Lake_Garda%2C_Italy_-_March_2025.jpg/960px-Wet_silk_training_-_US_Army_paratrooper_-_Lake_Garda%2C_Italy_-_March_2025.jpg",
+   "alt": "A U.S. Army paratrooper of the 173rd Airborne Brigade during wet silk training in Italy",
+   "cap": "A U.S. Army paratrooper trains in Italy in March 2025. President Trump threatened on Monday to pull American troops out of Asia, Europe and Africa if the government shuts down. Photo: Paolo Bovo, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump on Monday threatened to pull U.S. troops out of Asia, Europe and Africa and halt foreign aid, including to Ukraine, if the government shuts down, raising the stakes for Congress four days before federal funding runs out.",
+    "\"If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World,\" Trump wrote in a post on Truth Social. \"In addition, we will not be in a position to give any further Foreign Aid, including to Ukraine.\" He also said no money would be available for aid to people who entered the country illegally, singling out the Somali population in the United States.",
+    "A Pentagon official told CNN the administration is \"100% serious\" about the threat, saying \"this is not a scare tactic, this is reality\" and that urgent contingency planning is already underway. The official said the first effect of a shutdown would be Ukraine \u2014 no U.S. support whatsoever, including intelligence sharing, munitions aid and logistical support \u2014 and the second would be the U.S. force posture in Europe and NATO, including pulling out nearly all American troops from NATO countries. The Wall Street Journal reported the move would affect 80,000 U.S. service members and their families across Europe.",
+    "The Senate takes its first procedural vote at 5:30 p.m. on Monday on the bill leaders have chosen to carry a funding deal \u2014 a Ukraine aid measure that cleared the House in June despite the administration's opposition. Funding runs out at 11:59 p.m. on Friday; if it lapses, troops and essential federal workers will keep working without pay. In a separate post on Monday, Trump also criticised Congress over its financial assistance for Ukraine and his stalled request for a large increase in military spending."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026, and the Wall Street Journal, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
+  },
+  "iranvictory": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/iranvictory.mp3",
+   "audio_fr": "assets/audio/fr/iranvictory.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Iran War \u00b7 U.S. Military",
+   "title": "Top U.S. Commander Asks What 'Victory' in Iran Looks Like, Exposing Doubts Over the War's Course",
+   "dek": "Adm. Brad Cooper, the top U.S. commander in the Middle East, has asked his staff to draw up theories of what the White House would count as a win \u2014 as officials describe a military \"strung out\" by false starts and an enemy no closer to giving in.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CENTCOM_Commander_Admiral_Cooper_visits_CEAB.jpg/960px-CENTCOM_Commander_Admiral_Cooper_visits_CEAB.jpg",
+   "alt": "Adm. Brad Cooper, commander of U.S. Central Command, arriving at Cairo East Air Base, Egypt",
+   "cap": "Adm. Brad Cooper, the top U.S. commander in the Middle East, arriving at Cairo East Air Base in Egypt. Photo: Staff Sgt. Kevin Dunkleberger, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "More than nine months into the war with Iran, the top U.S. military commander in the Middle East has asked his staff to draw up theories of what the White House would count as a \"victory\" \u2014 and what it would take to achieve one \u2014 CNN reported on Monday, exposing what critics describe as a glaring lack of strategy from the administration.",
+    "Adm. Brad Cooper, who commands U.S. forces in the region, tasked his staff last week with developing several definitions of victory, according to CNN. Five U.S. officials directly involved in military planning described an increasingly untenable situation: an Iranian enemy that appears no closer to capitulating, and an American military \"strung out\" by a series of false starts in resuming major strikes. U.S. forces prepared for significant new combat operations at least once in recent weeks, only to be ordered to stand down within days of the planned action.",
+    "U.S. intelligence officials broadly assess that Iran's leaders believe they can outlast the United States and are unlikely to make the concessions needed to end the conflict permanently \u2014 a dynamic that has only hardened with the expectation that the incoming Democratic-controlled Congress will try to curtail the war. President Donald Trump insisted in a speech on Friday that his economic pressure campaign will eventually end the war, and CIA Director John Ratcliffe said on Saturday that the president is \"exercising strategic patience\" and that by the end of December Iran will have no more oil outside the American blockade to sell.",
+    "The report comes days after an American F-16 was lost near the Strait of Hormuz when another U.S. aircraft mistakenly targeted it, forcing the pilot to eject \u2014 a reminder of the chaotic airspace, with Iranian drone and missile threats against commercial shipping and American forces continuing."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy"
+  },
+  "murphystroke": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/murphystroke.mp3",
+   "audio_fr": "assets/audio/fr/murphystroke.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Senate",
+   "title": "Sen. Chris Murphy Posts First Video Since Stroke, Says He Is Leaving Rehab and Heading Home",
+   "dek": "The Connecticut Democrat, 53, said he has had \"one of those strokes that you can completely recover from\" and vowed to be \"a better senator\" \u2014 his first appearance on camera since he was hospitalized on Halloween.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Chris_Murphy%2C_official_portrait%2C_113th_Congress.jpg/960px-Chris_Murphy%2C_official_portrait%2C_113th_Congress.jpg",
+   "alt": "Official portrait of U.S. Senator Chris Murphy of Connecticut",
+   "cap": "Sen. Chris Murphy of Connecticut. The Democrat posted his first video on Monday since suffering a stroke in late October. Photo: United States Senate, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Sen. Chris Murphy of Connecticut spoke on camera for the first time since suffering a stroke in late October, posting a video to X on Monday saying he is \"going to be alright\" and will leave the rehabilitation center where he has been treated and head home on Tuesday.",
+    "\"I've luckily had one of those strokes that you can completely recover from,\" the 53-year-old said in the raspy-voiced message, thanking friends, family, colleagues and strangers for their support. \"I'm going to be a better senator when all this is said and done.\"",
+    "Murphy was hospitalized on Oct. 31 after feeling numbness in his arm while watching his son's hockey game; doctors found a small bleed in the thalamus region of his brain \u2014 a small hemorrhagic stroke. After about six days in the hospital he was transferred to Johns Hopkins for monitoring, then to a rehabilitation facility in early November. He has not been photographed or recorded since the stroke, the New York Times reported, and his team had previously said he would not return to the Senate before the end of the year.",
+    "His office says he is expected to return to the Senate in January. Murphy, a possible 2028 presidential contender whose name has been mentioned as a possible future Senate Democratic leader, missed several floor votes during his recovery, including a closed-door leadership vote."
+   ],
+   "src": "Reporting summarized from the New York Times, Dec. 7, 2026, and People, Dec. 7, 2026.",
+   "url": "https://people.com/sen-chris-murphy-gives-first-video-update-since-stroke-12353077"
+  },
+  "baluchiconfession": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/baluchiconfession.mp3",
+   "audio_fr": "assets/audio/fr/baluchiconfession.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Guant\u00e1namo",
+   "title": "Military Appeals Court Overturns Torture Ruling and Restores Key Confession in 9/11 Case",
+   "dek": "A Pentagon appeals panel ruled that Ammar al-Baluchi confessed voluntarily to the FBI in 2007, reversing a trial judge who threw the statements out as tainted by CIA torture \u2014 a decision that could also revive the confession of accused mastermind Khalid Shaikh Mohammed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Navy_guard_show_a_cell_in_the_Guantanamo_Bay_detention_camp%2C_Cuba.jpg/960px-Navy_guard_show_a_cell_in_the_Guantanamo_Bay_detention_camp%2C_Cuba.jpg",
+   "alt": "A Navy guard shows a cell in the Guantanamo Bay detention camp",
+   "cap": "A Navy guard shows a cell in the Guantanamo Bay detention camp, Cuba. A military appeals court has reinstated a 9/11 defendant's 2007 confession there. Photo: Navy Petty Officer 2nd Class Jeff Johnstone, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "A U.S. Court of Military Commission Review panel has overturned a trial judge's April 2025 ruling that suppressed confessions Ammar al-Baluchi made to FBI agents over four days at Guant\u00e1namo Bay in 2007, finding that he confessed voluntarily \u2014 and restoring evidence prosecutors call crucial to the death-penalty trial.",
+    "The 133-page ruling, dated Sunday, Dec. 6, was not immediately released to the public and was withheld pending a security review, according to lawyers who obtained copies. Lead prosecutor Clayton G. Trivett Jr. argued that Baluchi \"proudly and matter-of-factly inculpated himself for his role in the 9/11 attacks.\"",
+    "The trial judge had found that the FBI interviews carried forward the coercion of Baluchi's CIA custody, and the same reasoning was applied to throw out the confessions of three other defendants, including accused mastermind Khalid Shaikh Mohammed \u2014 whose statements a military judge suppressed in August 2026, finding the coercion had continued years later. The appeals ruling could therefore revive the government's case against Mohammed as well.",
+    "Baluchi's lawyer, James G. Connell III, said his team would appeal the decision to the full eight-judge Pentagon panel this week. The case \u2014 with a joint trial now set for June 5, 2028 \u2014 has produced no verdict in 25 years, and only 15 detainees remain at Guant\u00e1namo."
+   ],
+   "src": "Reporting summarized from the New York Times, Dec. 7, 2026.",
+   "url": "https://wisevoter.com/world/us/2026/12/07/appeals-court-reinstates-baluchi-confessions"
+  },
+  "cubapilot": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "EVERGLADES, FLORIDA",
+   "audio": "assets/audio/cubapilot.mp3",
+   "audio_fr": "assets/audio/fr/cubapilot.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Cuba \u00b7 Florida",
+   "title": "Pilot Who Dropped Leaflets Over Havana Says He Is Alive and Hiding in the Everglades",
+   "dek": "Steven Mylrea, the Canadian pilot who flew over Cuba last week scattering leaflets, crashed his ultralight plane in the Florida Everglades on Sunday \u2014 and now says on social media that he is unharmed and evading authorities.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/960px-AvMalecon-LaHabanaCuba-04735.jpg",
+   "alt": "The Malec\u00f3n seawall avenue in Havana, Cuba",
+   "cap": "The Malec\u00f3n in Havana. The Canadian pilot who dropped leaflets over the city on Friday says he is alive and hiding in the Florida Everglades after crashing his plane. Photo: Ezarate, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 EVERGLADES, FLORIDA \u00b7 Dec 7, 2026",
+   "body": [
+    "A pilot who flew over Cuba promoting anti-government messages and then crashed his ultralight amphibious plane in the Florida Everglades says he is \"alive and well,\" despite authorities reporting him missing, Florida Today reported on Monday.",
+    "Steven Mylrea, 37, of Canada, flew his aircraft over Havana on Dec. 4, dropping pamphlets calling for \"independence of the Cuban people,\" then made an emergency landing with his dog \"somewhere in the Everglades\" on Dec. 6, according to the Monroe County Sheriff's Office.",
+    "The sheriff's department said on Monday that Mylrea \"remains unaccounted for, however he is not believed to be in harm's way,\" adding that he has posted on social media suggesting he is OK and evading contact.",
+    "The flight was the latest in a series of incidents around Cuba: the leaflet drop over Havana last week drew a denunciation from Cuba's president as a \"flagrant violation\" of the island's sovereignty."
+   ],
+   "src": "Reporting summarized from the New York Times, Dec. 7, 2026, and Florida Today, Dec. 7, 2026.",
+   "url": "https://www.floridatoday.com/story/news/2026/12/07/florida-news-updates-today-monday-december-7--live/93091889007/"
+  },
+  "nickiminaj": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/nickiminaj.mp3",
+   "audio_fr": "assets/audio/fr/nickiminaj.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Nigeria",
+   "title": "Nicki Minaj Urges Nigerians to 'Vote in Peace' in 2027, Telling the Diaspora to Call Home",
+   "dek": "In a video watched more than 3 million times in under a day, the rapper told Nigerians that \"no election is worth a single life\" \u2014 and asked Nigerians abroad, who cannot vote from overseas, to call relatives back home and remind them to turn out.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Nicki_Minaj_interview_2016.jpg/960px-Nicki_Minaj_interview_2016.jpg",
+   "alt": "Nicki Minaj at the T-Mobile Arena grand opening in Las Vegas in 2016",
+   "cap": "Nicki Minaj in Las Vegas in 2016. Her video urging Nigerians to vote peacefully in the 2027 elections has been watched more than 3 million times. Photo: Pure DOPE Magazine, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 7, 2026",
+   "body": [
+    "Nicki Minaj has urged Nigerians to vote peacefully in the country's 2027 general elections, in a nearly two-minute video posted to her X account on Sunday that has been watched more than 3 million times in under a day.",
+    "\"No election is worth a single life,\" the video says, calling out ballot snatching, political thuggery and vote buying. The message \u2014 sponsored by NoireTV Network, a U.S. cable and streaming network focused on Black entertainment and culture \u2014 stresses that the campaign backs no candidate or party: \"This is not about who you vote for. It is about how we vote. Free. Vote your conscience. Fair. Every vote counts the same. Credible. Every result, open for all to see.\"",
+    "The video reminds voters to bring their Permanent Voter Cards and come early: polls open at 8:30 a.m. and close at 2:30 p.m., with accreditation and voting running together. It lists Jan. 16, 2027, for the presidential and National Assembly elections and Feb. 6, 2027, for governorship and state assembly races.",
+    "It also speaks directly to the diaspora: Nigerians living abroad cannot vote from overseas, so the message tells them to \"call home\" and remind family to turn out. \"Disagree. Do it peacefully. Disputes belong in court, not on the streets,\" it says, closing: \"One Nigeria. Your vote, your voice, your future. Vote in peace.\" The video follows her response last month to a deadly attack on a campaign gathering in Delta State, after which she replied to presidential candidate Peter Obi's account of the attack."
+   ],
+   "src": "Reporting summarized from AllHipHop, Dec. 7, 2026, and News Central, Dec. 7, 2026.",
+   "url": "https://allhiphop.com/news/nicki-minaj-tells-nigerians-no-election-is-worth-a-life/"
+  },
   "ghanaorder": {
    "time": "3:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 3:00 PM CST",
@@ -9080,6 +9235,12 @@
  },
  "lists": {
   "top": [
+   "trumptroops",
+   "iranvictory",
+   "murphystroke",
+   "baluchiconfession",
+   "cubapilot",
+   "nickiminaj",
    "ghanaorder",
    "frnicg",
    "uncommission",
@@ -9357,6 +9518,9 @@
    "scotus"
   ],
   "politics": [
+   "trumptroops",
+   "murphystroke",
+   "baluchiconfession",
    "ghanaorder",
    "cdcsuperbugs",
    "scotusvoter",
@@ -9513,6 +9677,8 @@
    "foofighters"
   ],
   "world": [
+   "iranvictory",
+   "cubapilot",
    "frnicg",
    "uncommission",
    "burundiplot",
@@ -9665,6 +9831,7 @@
    "rtxspark"
   ],
   "culture": [
+   "nickiminaj",
    "mreazi",
    "thrillerjacket",
    "temssales",
@@ -10001,6 +10168,12 @@
   "uncommission": 1,
   "hismiles": 1,
   "huangtestimony": 1,
-  "cdcsuperbugs": 1
+  "cdcsuperbugs": 1,
+  "trumptroops": 1,
+  "iranvictory": 1,
+  "murphystroke": 1,
+  "baluchiconfession": 1,
+  "cubapilot": 1,
+  "nickiminaj": 1
  }
 }
