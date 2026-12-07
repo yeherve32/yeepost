@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=uvirafamilies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Families Flee as Fighting Nears Uvira and Soldiers Fall Back Into the Town</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sudanun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Sudan&#x27;s War Looms Over the Race to Lead the United Nations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rodriguez</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Venezuela&#x27;s Rodríguez Seeks Quiet Diplomacy With U.S. and Puts Economy First</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dustybaker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Dusty Baker Elected to the Hall of Fame, a First for a Black Manager</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=katyfirefighter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Katy Firefighter Who Once Fought Off Robbers on Camera Is Now Detained by ICE</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=schumeraoc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Schumer&#x27;s Exit Pushes Ocasio-Cortez Into a 2028 Choice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ecuadorlandslide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
+      <news:title>Five Children Killed as Landslide Buries Family Home in Ecuador</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=frnrejects</loc>
     <news:news>
       <news:publication>
@@ -901,61 +978,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T04:00:00-06:00</news:publication_date>
       <news:title>Trump Says U.S. Is &#x27;Running Venezuela&#x27; and Its Oil Belongs to America</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zhipu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
-      <news:title>Blacklisted Chinese AI Firm Zhipu Trained Models on Nvidia-Powered Cloud, Researchers Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lomick</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
-      <news:title>Texas Bars Election Winner Lomick From State House Over 2011 Felony Convictions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=subwayattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
-      <news:title>Brooklyn Chef Dies a Week After Subway Beating; Teen Suspects Face Upgraded Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=measles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
-      <news:title>Second Child Dies of Measles in New York as U.S. Cases Near 7,000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=covidvariant</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T02:00:00-06:00</news:publication_date>
-      <news:title>Fast-Spreading &#x27;Perijove&#x27; Covid Variant Gains Ground in U.S. and Canada</news:title>
     </news:news>
   </url>
 </urlset>
