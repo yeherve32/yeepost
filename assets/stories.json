@@ -1,5 +1,187 @@
 {
  "articles": {
+  "nigeriaebola": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "audio": "assets/audio/nigeriaebola.mp3",
+   "audio_fr": "assets/audio/fr/nigeriaebola.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Health",
+   "title": "Nigeria Declares Itself Ebola-Free After 42 Days With No New Cases",
+   "dek": "Health Minister Muhammad Ali Pate said the country's only patient \u2014 a Swiss woman treated in October \u2014 left no chain of transmission behind, as Congo's outbreak still rages next door.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Abuja_Skyline.jpg/960px-Abuja_Skyline.jpg",
+   "alt": "The Abuja skyline",
+   "cap": "Abuja, Nigeria, where the health minister declared the country Ebola-free after 42 days without a new case. Photo: AdastralNg22, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 ABUJA, NIGERIA \u00b7 Dec 7, 2026",
+   "body": [
+    "Nigeria declared itself free of Ebola on Monday after 42 consecutive days without a new case, Health Minister Muhammad Ali Pate announced in Abuja, closing the book on an imported infection that had put Africa's most populous country on alert.",
+    "\u201cToday is exactly 42 days since that case basically left our shores. We have contained it effectively and fortunately without a single case. We are declaring ourselves Ebola-free from today,\u201d Pate said at the opening of a global ministerial conference on antimicrobial resistance.",
+    "The country's only confirmed case was a 42-year-old Swiss woman who contracted the Bundibugyo strain of the virus while travelling in Uganda and was confirmed in Nigeria on October 20 before being evacuated to Switzerland for treatment. No secondary infections were recorded.",
+    "The 42-day period is twice Ebola's maximum incubation period of 21 days, the standard the World Health Organization applies before an outbreak can be declared over. The declaration comes as Congo, next door, battles its largest Ebola outbreak on record, with more than 6,200 deaths since May."
+   ],
+   "src": "Reporting summarized from Premium Times and MedicalXpress, Dec. 7, 2026.",
+   "url": "https://medicalxpress.com/news/2026-12-health-minister-declares-nigeria-ebola.html"
+  },
+  "texasdadliberia": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DALLAS",
+   "audio": "assets/audio/texasdadliberia.mp3",
+   "audio_fr": "assets/audio/fr/texasdadliberia.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration \u00b7 Africa",
+   "title": "A Texas Dad Who Built a Life in Dallas Was Deported to Liberia \u2014 a Country He Had Never Seen",
+   "dek": "Elvis Rodriguez, a Honduran father of four, had won court protection from deportation to his home country. Instead, U.S. authorities sent him to West Africa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2010_Broad_Street_in_Monrovia_Liberia_5261386145.jpg/960px-2010_Broad_Street_in_Monrovia_Liberia_5261386145.jpg",
+   "alt": "Broad Street in Monrovia, Liberia",
+   "cap": "Broad Street in Monrovia, Liberia, where Elvis Rodriguez was sent after being deported from Texas. Photo: nickfraser, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 DALLAS \u00b7 Dec 7, 2026",
+   "body": [
+    "Elvis Rodriguez thought the worst of the immigration crackdown was behind him when he won a court order protecting him from deportation to Honduras, where his life was deemed in danger. He had built a construction business in Dallas, bought land and built a house. Then, this year, federal agents deported him to Liberia.",
+    "Rodriguez, a Honduran father of four, was arrested by Immigration and Customs Enforcement agents and deported in August to the West African nation \u2014 a country he had never visited \u2014 after U.S. authorities decided they could not legally send him to Honduras and found a third country willing to take him instead.",
+    "His family had already endured one separation: in 2018, officers took his six-year-old son from him after the family crossed the southern border, flying the boy alone to a migrant children's shelter in Arizona.",
+    "The case is part of a wider drive in which more than 40,000 people have been sent to countries that are not their own, according to preliminary government data shared with Reuters, including about 900 sent to Africa. The Supreme Court hears arguments this week in a case testing the third-country deportation policy."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/world/texas-dad-deported-africa-one-familys-american-nightmare-2026-12-07/"
+  },
+  "dangotefuel": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "assets/audio/dangotefuel.mp3",
+   "audio_fr": "assets/audio/fr/dangotefuel.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 DR Congo",
+   "title": "Congo Signs Shipping Deal for Dangote Fuel as It Moves to Ease Shortages",
+   "dek": "Prime Minister Judith Suminwa told her cabinet the contract will bring fuel from Nigeria's giant Dangote refinery, while a pipeline upgrade aims to lift pumping capacity by nearly a third.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Vessel_at_Dangote_refinery_site%2C_Lagos.jpg/960px-Vessel_at_Dangote_refinery_site%2C_Lagos.jpg",
+   "alt": "A vessel at the Dangote refinery site in Lagos",
+   "cap": "A vessel at the Dangote refinery site in Lagos, Nigeria. Congo has signed a shipping contract for fuel from the refinery. Photo: GodwinPaya, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 KINSHASA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Democratic Republic of Congo has signed a shipping contract to bring in fuel from Nigeria's Dangote refinery, Prime Minister Judith Suminwa Tuluka told her cabinet on December 4, in a move aimed at easing the country's fuel shortages.",
+    "The contract covers shipments from the refinery, Africa's largest, to Congolese ports. The government has not disclosed the volumes or the value of the deal.",
+    "The hydrocarbons ministry also presented a pilot project to increase pumping capacity on the Matadi\u2013Kinshasa pipeline by nearly 30 percent, the Congolese Press Agency reported on December 6, as Kinshasa moves to secure supplies for the capital and the country's west.",
+    "The deal deepens the energy ties between Africa's two largest countries by population, and gives Congo a new source of refined fuel at a time when its own refining capacity is limited."
+   ],
+   "src": "Reporting summarized from Financial Watch and the Congolese Press Agency, Dec. 7, 2026.",
+   "url": "https://financialwatchngr.com/?p=93401"
+  },
+  "txvouchers": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "audio": "assets/audio/txvouchers.mp3",
+   "audio_fr": "assets/audio/fr/txvouchers.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "Texas School Voucher Applications Open Tuesday for a Second Year",
+   "dek": "Families can apply for state funding for private school tuition, homeschooling and other eligible expenses under the Texas Education Freedom Accounts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Milano_Texas_School_Classrooms_2018.jpg/960px-Milano_Texas_School_Classrooms_2018.jpg",
+   "alt": "A classroom at a Texas school",
+   "cap": "A classroom at a Texas school. Applications for the state's Education Freedom Accounts open Tuesday. Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 AUSTIN, TEXAS \u00b7 Dec 7, 2026",
+   "body": [
+    "Texas families can begin applying on Tuesday for state funding to help pay for private school tuition, homeschooling and other eligible education expenses, as the application window opens for the second year of the state's school voucher program.",
+    "The program, known as the Texas Education Freedom Accounts, opens its 2027\u201328 application window at 9 a.m. Central Time on Tuesday, December 8, and closes on Thursday, March 4, 2027. Selection is by lottery, not by order of application, so a family that applies in February is not disadvantaged against one that applies on opening day.",
+    "The program already serves about 110,000 students, and more than 89,000 others remain on a waiting list. A student in private school can receive up to about $10,400 a year, a homeschooled student up to $2,000, and a student with disabilities up to $30,000.",
+    "Families apply online through the state's portal at EducationFreedom.Texas.gov, and the comptroller's office is urging them to gather the required documents \u2014 including proof of residency and income records \u2014 before the window opens."
+   ],
+   "src": "Reporting summarized from the Texas Comptroller and KPRC 2 / Click2Houston, Dec. 7, 2026.",
+   "url": "https://comptroller.texas.gov/about/media-center/news/20261203-comptroller-huffines-announces-2027-28-application-window-for-texas-education-freedom-accounts-program-1796249292395"
+  },
+  "madurotrial": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/madurotrial.mp3",
+   "audio_fr": "assets/audio/fr/madurotrial.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Venezuela",
+   "title": "Soldier Who Made $400,000 Betting on the Maduro Raid Faces Trial This Week",
+   "dek": "Prosecutors say a U.S. special forces soldier used classified knowledge of the operation to capture Venezuela's president to place trades on Polymarket.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Panoramic_View_of_Caracas_night.jpg/960px-Panoramic_View_of_Caracas_night.jpg",
+   "alt": "Caracas at night",
+   "cap": "Caracas, Venezuela, at night. A U.S. soldier who served in the January operation to capture President Nicol\u00e1s Maduro goes on trial this week. Photo: Wilfredo Rodr\u00edguez, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "A U.S. special forces soldier accused of making more than $400,000 by betting on the military operation to capture Venezuelan President Nicol\u00e1s Maduro will face a jury this week in the first case of its kind.",
+    "Gannon Ken Van Dyke, who served on an elite special forces team involved in the January operation in Caracas, is accused of using classified information to place trades on the prediction market Polymarket about the timing of Maduro's ouster and the presence of U.S. forces in Venezuela.",
+    "Prosecutors say the trades turned inside knowledge of a secret military operation into a six-figure profit. The case is the first to test whether betting on prediction markets with classified information amounts to insider trading.",
+    "The trial opens as the administration's Venezuela policy remains under scrutiny in Washington, with the president saying the United States is \u201crunning Venezuela\u201d after Maduro's capture."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket"
+  },
+  "fedrates": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/fedrates.mp3",
+   "audio_fr": "assets/audio/fr/fedrates.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Economy",
+   "title": "Fed Expected to Raise Rates Again This Week, Putting Warsh at Odds With Trump",
+   "dek": "Chairman Kevin Warsh has avoided sharing his policy views, leaving markets guessing about the pace of rate rises into 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Eccles_Building_%2826088200676%29.jpg/960px-Eccles_Building_%2826088200676%29.jpg",
+   "alt": "The Eccles Building, home of the Federal Reserve, in Washington",
+   "cap": "The Eccles Building in Washington, home of the Federal Reserve. The central bank is expected to raise rates on Wednesday. Photo: Federal Reserve, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Federal Reserve is expected to raise interest rates again this week, putting its chairman, Kevin Warsh, at odds with President Donald Trump, who has pressed for lower rates.",
+    "The Federal Open Market Committee meets on Tuesday and Wednesday, and the decision will be announced at 2 p.m. Eastern Time on Wednesday, December 9. All 93 economists in a Reuters poll predicted a quarter-point increase, which would lift the benchmark rate to a range of 4.00 to 4.25 percent.",
+    "It would be the Fed's second increase of 2026, after September's quarter-point rise, the first in three years. The Fed's preferred inflation gauge, the personal consumption expenditures price index, hit 3.8 percent in October, a three-year high and nearly twice the central bank's 2 percent target.",
+    "On Sunday, Trump demanded a \u201cgiant\u201d rate cut on Truth Social, writing that U.S. interest rates are \u201cfar too high.\u201d Economists expect more increases early in 2027, which would make borrowing more expensive for households and businesses, even as November's jobs report showed employers unexpectedly shedding 6,000 jobs."
+   ],
+   "src": "Reporting summarized from USA Today, The Wall Street Journal and Reuters, Dec. 7, 2026.",
+   "url": "https://www.usatoday.com/story/money/economy/2026/12/07/fed-rate-hike-expected-in-december-2026/92841040007/"
+  },
+  "scotustrans": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/scotustrans.mp3",
+   "audio_fr": "assets/audio/fr/scotustrans.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Supreme Court",
+   "title": "Supreme Court Hears Parents' Challenge to Washington Law on Transgender Runaways",
+   "dek": "Five sets of parents argue a 2023 law lets shelters help minors seek gender-affirming care without telling them; the question before the justices is whether the parents can sue at all.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Supreme_Court_Building_Washington_DC.jpg/960px-Supreme_Court_Building_Washington_DC.jpg",
+   "alt": "The U.S. Supreme Court building in Washington",
+   "cap": "The U.S. Supreme Court building in Washington. The justices hear arguments Monday in a parents' rights case from Washington state. Photo: LarryMicheli, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Supreme Court hears arguments on Monday in a case testing whether parents can challenge a Washington state law aimed at helping transgender runaway children, in the latest clash over parental rights to reach the conservative-majority court.",
+    "Five sets of parents sued over a 2023 law that lets licensed youth shelters notify a state child-welfare agency, rather than the parents, when a runaway minor arrives seeking gender-affirming treatment or reproductive health care. Under the old rules, parents had to be told within 72 hours.",
+    "The parents argue the law undermines their right to direct their children's medical care and may encourage minors to run away. The Justice Department is backing them, arguing Washington has tried to wrest away \u201cthe fundamental right to control what medical care their child may access.\u201d",
+    "Lower courts threw the case out, ruling the parents had not shown they were harmed by the law and so lacked standing to sue. The justices are not being asked to rule on the law itself \u2014 only on whether the lawsuit can go forward."
+   ],
+   "src": "Reporting summarized from Reuters and USA Today, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-supreme-court-hears-parental-dispute-over-care-transgender-runaways-2026-12-07/"
+  },
   "transnet": {
    "time": "4:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 4:00 AM CST",
@@ -7667,6 +7849,13 @@
  },
  "lists": {
   "top": [
+   "nigeriaebola",
+   "texasdadliberia",
+   "dangotefuel",
+   "txvouchers",
+   "madurotrial",
+   "fedrates",
+   "scotustrans",
    "transnet",
    "ebolamodel",
    "cocoachoc",
@@ -7890,6 +8079,8 @@
    "scotus"
   ],
   "politics": [
+   "madurotrial",
+   "scotustrans",
    "subwaymarch",
    "begay",
    "schumeraoc",
@@ -7974,6 +8165,8 @@
    "envoys"
   ],
   "business": [
+   "dangotefuel",
+   "fedrates",
    "transnet",
    "cocoachoc",
    "usafricasummit",
@@ -7997,6 +8190,8 @@
    "ford"
   ],
   "houston": [
+   "texasdadliberia",
+   "txvouchers",
    "katyfirefighter",
    "joshuavan",
    "henderson",
@@ -8013,6 +8208,7 @@
    "foofighters"
   ],
   "world": [
+   "nigeriaebola",
    "ebolamodel",
    "romebombs",
    "uvircrossings",
@@ -8426,6 +8622,13 @@
   "cocoachoc": 1,
   "godley": 1,
   "lgenergy": 1,
-  "romebombs": 1
+  "romebombs": 1,
+  "nigeriaebola": 1,
+  "texasdadliberia": 1,
+  "dangotefuel": 1,
+  "txvouchers": 1,
+  "madurotrial": 1,
+  "fedrates": 1,
+  "scotustrans": 1
  }
 }
