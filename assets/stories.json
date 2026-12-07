@@ -1,5 +1,86 @@
 {
  "articles": {
+  "deerbrook": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HUMBLE",
+   "audio": "assets/audio/deerbrook.mp3",
+   "audio_fr": "assets/audio/fr/deerbrook.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Crime",
+   "title": "Man Charged After Shooting at Deerbrook Mall in Humble; Victim Underwent Emergency Surgery",
+   "dek": "Caleb Anthony Holmes, 21, turned himself in hours after a fight between two groups ended with a man shot in the abdomen on Saturday night. He faces a felony aggravated assault charge and is due in court Monday morning.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/An_Entrance_to_Deerbrook_Mall_%282025%29.jpg/960px-An_Entrance_to_Deerbrook_Mall_%282025%29.jpg",
+   "alt": "An entrance to Deerbrook Mall in Humble, Texas",
+   "cap": "An entrance to Deerbrook Mall in Humble, where a man was shot on Saturday night. Photo: Chew, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HUMBLE \u00b7 Dec 7, 2026",
+   "body": [
+    "A 21-year-old man has been charged with aggravated assault with a deadly weapon after a shooting inside Deerbrook Mall in Humble on Saturday night that wounded one man and forced the mall to evacuate.",
+    "Humble police say Caleb Anthony Holmes shot a man in the abdomen after a fight between two groups of young people on the mall's lower level around 7:30 p.m. Saturday. The victim, identified as Dave Hart, was taken to a hospital and underwent emergency surgery.",
+    "Holmes fled the mall but turned himself in to Humble police about four hours later, around 11:30 p.m. Saturday. Police said they recovered the gun. Court records show Holmes was arrested at 11:51 p.m. and is being held without bond.",
+    "Prosecutors asked a judge to set bail at $50,000 and to order Holmes to stay away from Deerbrook Mall and have no contact with the victim or anyone in his household. He is scheduled for a preliminary appearance at 9 a.m. Monday in Harris County's 488th District Court.",
+    "Court records also show Holmes has two prior misdemeanor cases involving terroristic threats, from 2023 and 2025. Humble Police Capt. Jack Burt urged people to walk away from confrontations. The Humble Police Department is leading the investigation."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, KTRK (ABC13) and KPRC 2, Dec. 7, 2026.",
+   "url": "https://fox26houston.com/news/suspect-charged-after-shooting-forces-evacuation-humbles-deerbrook-mall"
+  },
+  "letterboxd": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/letterboxd.mp3",
+   "audio_fr": "assets/audio/fr/letterboxd.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Media",
+   "title": "New York Times to Buy Film Platform Letterboxd for $330 Million",
+   "dek": "The all-cash deal, expected to close early next year, brings 35 million monthly film fans into the Times' portfolio of digital products \u2014 its biggest acquisition since The Athletic in 2022.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Kino_Atlas_Interier_D.jpg/960px-Kino_Atlas_Interier_D.jpg",
+   "alt": "Rows of seats inside a cinema",
+   "cap": "A cinema auditorium. Letterboxd, the film-lovers' platform, is being bought by The New York Times Company for $330 million. Photo: Mojmir Churavy, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "The New York Times Company said on Monday it has agreed to buy Letterboxd, the social platform for film fans, for $330 million in cash.",
+    "The Times is buying Letterboxd from Canadian technology holding company Tiny Ltd. and the platform's co-founders. The deal is expected to close in the first quarter of 2027, subject to customary closing adjustments.",
+    "Letterboxd will keep operating as a standalone product from its headquarters in Auckland, New Zealand, and the Times said the purchase would be immediately accretive to adjusted operating profit. The deal adds about 35 million monthly users to the Times' family of products.",
+    "The acquisition is the Times' largest since its $550 million purchase of the sports site The Athletic in 2022, and it extends the publisher's push beyond news into lifestyle products. Letterboxd lets users log the films they have watched, write reviews and follow friends' taste in movies.",
+    "The Times said the price was more than 20 times Letterboxd's 2026 earnings of about $15 million. Netflix, Sony, Paramount and A24 had all circled the platform earlier this year before the Times struck its deal."
+   ],
+   "src": "Reporting summarized from Reuters, The Wall Street Journal and The New York Times Company, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/world/asia-pacific/new-york-times-buy-film-community-platform-letterboxd-330-million-2026-12-07/"
+  },
+  "crimeresort": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/crimeresort.mp3",
+   "audio_fr": "assets/audio/fr/crimeresort.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine \u00b7 Russia",
+   "title": "U.S. Envoys Floated Turning Crimea Into a Luxury Resort in Russia Talks, Post Reports",
+   "dek": "Steve Witkoff and Kirill Dmitriev discussed the Black Sea peninsula as an early U.S.-Russia business venture tied to Ukraine peace talks \u2014 an idea the White House has since dropped, according to reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Crimea_South_Coast_04-14_img10_Gaspra_Swallows_Nest.jpg/960px-Crimea_South_Coast_04-14_img10_Gaspra_Swallows_Nest.jpg",
+   "alt": "The Swallow's Nest castle on the Crimean coast at Gaspra",
+   "cap": "The Swallow's Nest at Gaspra on Crimea's southern coast. U.S. and Russian envoys discussed turning Crimea into a luxury resort. Photo: A. Savin, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "U.S. presidential envoy Steve Witkoff and Russian envoy Kirill Dmitriev discussed turning Crimea, the Black Sea peninsula Russia annexed in 2014, into a luxury resort as part of early U.S.-Russia business proposals tied to talks on ending the war in Ukraine, The Washington Post reported.",
+    "The idea, reported by the Post on Dec. 6 from people familiar with the discussions, envisaged hotels, luxury real estate and tourist areas. It echoed an earlier proposal by Witkoff and Jared Kushner to turn Gaza into a major tourism and real estate hub.",
+    "The resort was among the first business ventures raised as Dmitriev promoted economic cooperation as a path to restoring U.S.-Russia relations and ending the war. Witkoff and Kushner presented a peace deal as one that would create opportunities for both sides.",
+    "The White House has since abandoned using commercial projects as an incentive for the Kremlin after Moscow showed little interest, the Financial Times reported last week.",
+    "The Post's investigation also reported that Russian officials privately mocked Witkoff and Kushner \u2014 calling them 'Witkoff and Son-in-Law-koff' \u2014 and that Witkoff at times held talks without American translators or note-takers and could not name the Ukrainian regions seized by Russia. The White House said Witkoff's previous commercial activities are unrelated to his work as special envoy."
+   ],
+   "src": "Reporting summarized from The Washington Post, Dec. 6, 2026, and the Financial Times.",
+   "url": "https://lapresse.us/world/2026/12/07/ukraine-wp-trump-envoys-proposed-turning-crimea-into-a-luxury-resort/"
+  },
   "plateau98": {
    "time": "8:00 AM CST",
    "stamp": "Dec 7, 2026 \u00b7 8:00 AM CST",
@@ -8211,6 +8292,9 @@
  },
  "lists": {
   "top": [
+   "deerbrook",
+   "letterboxd",
+   "crimeresort",
    "plateau98",
    "tulsaice",
    "agapeband",
@@ -8543,6 +8627,7 @@
    "envoys"
   ],
   "business": [
+   "letterboxd",
    "teslaspacex",
    "dangotefuel",
    "fedrates",
@@ -8569,6 +8654,7 @@
    "ford"
   ],
   "houston": [
+   "deerbrook",
    "sanantonioice",
    "whitmireice",
    "texasdadliberia",
@@ -8589,6 +8675,7 @@
    "foofighters"
   ],
   "world": [
+   "crimeresort",
    "plateau98",
    "g20africa",
    "frndouble",
@@ -9033,6 +9120,9 @@
   "tulsaice": 1,
   "agapeband": 1,
   "asakebillboard": 1,
-  "blissman": 1
+  "blissman": 1,
+  "deerbrook": 1,
+  "letterboxd": 1,
+  "crimeresort": 1
  }
 }
