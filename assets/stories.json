@@ -1,5 +1,155 @@
 {
  "articles": {
+  "pentagonmemo": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/pentagonmemo.mp3",
+   "audio_fr": "assets/audio/fr/pentagonmemo.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Shutdown \u00b7 Pentagon Memo",
+   "title": "Draft Pentagon Memo Would Cut Off Ukraine Aid and Pull Troops From Europe if the Government Shuts Down",
+   "dek": "The unsigned memo, reviewed by CNN, orders U.S. European Command to suspend all support to Ukraine and redeploy forces \u2014 a plan to be distributed only if funding runs out Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Pentagon_US_Department_of_Defense_building.jpg/960px-The_Pentagon_US_Department_of_Defense_building.jpg",
+   "alt": "The Pentagon building in Arlington, Virginia",
+   "cap": "The Pentagon in Arlington, Virginia. A draft memo reviewed by CNN would order U.S. European Command to suspend all support to Ukraine and redeploy forces if the government shuts down. Photo: DoD photo by Master Sgt. Ken Hammond, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Pentagon has drafted a memorandum that would suspend all of its support to Ukraine and withdraw troops from Europe if the government shuts down later this week, in a plan to make good on President Donald Trump's threat of drastic consequences if Congress does not fund the government, CNN reported on Monday.",
+    "The memo, a copy of which was reviewed by CNN, orders U.S. European Command and other parts of the Pentagon to suspend all activities in support of Ukraine and to redeploy forces. The document, titled \"Immediate Action Regarding Ukraine Assistance and Force Posture Adjustments in the U.S. European Command Area of Responsibility,\" is not signed by anyone, and a Pentagon official said it was prepared to be distributed by Defense Secretary Pete Hegseth only in the event of a shutdown.",
+    "The draft follows the president's warning on Monday that a shutdown would force the United States to move troops out of Asia, Europe \u2014 including Ukraine and NATO \u2014 and Africa and to halt foreign aid. Federal funding runs out at 11:59 p.m. on Friday, and the Senate was set to take a first procedural vote at 5:30 p.m. on Monday on the bill chosen to carry a funding deal, with Democrats pushing to use the deadline to cut off money for offensive operations in the Iran war."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
+  },
+  "unclenearest": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/unclenearest.mp3",
+   "audio_fr": "assets/audio/fr/unclenearest.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Whiskey \u00b7 Fraud",
+   "title": "Uncle Nearest Founders Charged With Defrauding Investors of More Than $250 Million",
+   "dek": "Fawn Weaver was arrested Friday at Dallas Fort Worth International Airport and her husband Keith in Georgia, after prosecutors said the whiskey brand's success was built on fabricated sales and diverted funds.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lincoln_Heritage_Scenic_Highway_-_Bourbon_Barrels_in_a_Local_Warehouse_-_NARA_-_7720083.jpg/960px-Lincoln_Heritage_Scenic_Highway_-_Bourbon_Barrels_in_a_Local_Warehouse_-_NARA_-_7720083.jpg",
+   "alt": "Whiskey barrels stacked in a warehouse",
+   "cap": "Whiskey barrels stacked in a warehouse. Federal prosecutors say Uncle Nearest recorded tens of millions of dollars in barrel sales that never happened. Photo: National Archives and Records Administration, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "Federal prosecutors in Manhattan on Monday unsealed an indictment charging Fawn Weaver and Keith Weaver, the founders of the Uncle Nearest whiskey brand, with defrauding investors and lenders of more than $250 million, the U.S. Attorney's Office for the Southern District of New York announced.",
+    "Fawn Weaver, 50, was arrested on Friday afternoon at Dallas Fort Worth International Airport and held in the Irving city jail over the weekend before the FBI collected her on Monday morning; Keith Weaver, 54, was arrested on Friday evening in Eatonton, Georgia, where the couple live. Each faces six counts, including securities fraud, wire fraud affecting a financial institution and conspiracy to commit money laundering. The charges are allegations, and both are presumed innocent unless proven guilty.",
+    "Prosecutors say that from 2018 through 2026 the Weavers inflated the company's performance to hit promised growth targets, including recording about $23.4 million in whiskey barrel sales to a company they controlled that never happened, and raising nearly $45 million for a cognac venture while diverting about $1.6 million to pay personal debts. The company's former chief financial officer, Michael Senzaki, pleaded guilty on November 30 to related charges and is cooperating with prosecutors. Uncle Nearest, founded in 2016 and named for Nathan \"Nearest\" Green, the enslaved man who taught Jack Daniel to make whiskey, was valued at $1.1 billion in 2024 before a receiver was appointed in August 2025 and the Weavers were ousted from their roles in June."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Justice, Dec. 7, 2026, and Fox News, Dec. 7, 2026.",
+   "url": "https://www.justice.gov/usao-sdny/pr/founders-uncle-nearest-whiskey-charged-defrauding-investors-and-lenders-over-250"
+  },
+  "iceweekend": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/iceweekend.mp3",
+   "audio_fr": "assets/audio/fr/iceweekend.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration \u00b7 ICE",
+   "title": "ICE Says Weekend Arrests Swept Up Sex Offenders, Traffickers and Violent Criminals \u2014 Including One in Houston",
+   "dek": "The Homeland Security Department said its weekend operations arrested people convicted of crimes against children, trafficking and assault, and listed a Houston man among them.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg/960px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_West_Palm_Beach%2C_Florida_on_February_14%2C_2025_-_22.jpg",
+   "alt": "U.S. Immigration and Customs Enforcement officers on an operation in Florida",
+   "cap": "Immigration and Customs Enforcement officers during an operation in West Palm Beach, Florida. The Homeland Security Department said its weekend arrests included people convicted of crimes against children, trafficking and assault. Photo: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement arrested more people convicted of serious crimes over the weekend, including sex offenders, human traffickers and violent assailants, the Department of Homeland Security said on Monday.",
+    "The department's weekend list includes a Honduran man convicted of two counts of sodomy of a victim under 13 in Virginia; a Mexican man convicted of indecency with a child in Brownsville, Texas; a Guatemalan man convicted of trafficking for sexual servitude in Massachusetts; and a Salvadoran man convicted of second-degree assault in Maryland. In Houston, the department said it arrested Quyen Nguyen, a Vietnamese national convicted of possessing methamphetamine and THC with intent to distribute and of fraud.",
+    "\"Over the weekend, ICE arrested more dangerous illegal aliens, including pedophiles, sex traffickers, violent assailants, and other public safety threats,\" Homeland Security Secretary Markwayne Mullin said in the department's statement, adding that crimes committed by people in the country illegally are \"100% preventable.\" The arrests come as the administration's deportation drive faces a Supreme Court hearing this week on sending migrants to third countries."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Homeland Security, Dec. 7, 2026.",
+   "url": "https://www.dhs.gov/news/2026/12/07/worst-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over"
+  },
+  "kenyatelecom": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "audio": "assets/audio/kenyatelecom.mp3",
+   "audio_fr": "assets/audio/fr/kenyatelecom.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Kenya",
+   "title": "Kenya Court Orders an 85% Cut in the Fee Phone Networks Charge Each Other to Connect Calls",
+   "dek": "The High Court said the regulator broke the law by setting mobile termination rates far above its own cost study, and ordered the rate cut to 0.06 Kenyan shillings.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Aerial_view_of_the_Nairobi_skyline_from_the_KICC_rooftop_at_golden_hour.jpg/960px-Aerial_view_of_the_Nairobi_skyline_from_the_KICC_rooftop_at_golden_hour.jpg",
+   "alt": "The Nairobi skyline at golden hour seen from the Kenyatta International Convention Centre",
+   "cap": "The Nairobi skyline at golden hour, seen from the Kenyatta International Convention Centre. Kenya's High Court has ordered the country's telecom regulator to cut the fee networks charge each other to connect calls by about 85 percent. Photo: Lebu Ayiga, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NAIROBI \u00b7 Dec 7, 2026",
+   "body": [
+    "Kenya's High Court has ordered the country's telecom regulator to cut the fee mobile networks charge each other to connect calls by about 85 percent, ruling that the regulator broke the law by setting the rate far above what its own cost study recommended.",
+    "Justice Roselyne Aburili ruled on Thursday that the Communications Authority of Kenya must reduce mobile call termination rates to 0.06 Kenyan shillings, down from the rate the regulator had set, Techpoint Africa reported on Monday. The rate is what one network pays another when a call crosses between them, and it feeds into the price Kenyans pay to call friends and family on a different network.",
+    "The ruling is a win for consumers and smaller operators, who have long argued that high termination rates protect the biggest networks and keep call prices up. Kenya's mobile market is dominated by Safaricom, and the court's decision could now put pressure on retail call prices in one of Africa's most competitive telecom markets."
+   ],
+   "src": "Reporting summarized from Techpoint Africa, Dec. 7, 2026.",
+   "url": "https://techpoint.africa/insight/techpoint-digest-1491/"
+  },
+  "romantelescope": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/romantelescope.mp3",
+   "audio_fr": "assets/audio/fr/romantelescope.mp3",
+   "cat": "tech",
+   "kicker": "Technology & Science \u00b7 Space \u00b7 NASA",
+   "title": "NASA Releases the First Images From Its New Roman Space Telescope",
+   "dek": "The observatory's first pictures offer panoramic, unprecedented views of the universe \u2014 the opening act for a mission built to map the sky far faster than Hubble.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/NASA%27s_Nancy_Grace_Roman_Space_Telescope-_Systems%2C_Assemble%21_%28SVS14693%29.jpg/960px-NASA%27s_Nancy_Grace_Roman_Space_Telescope-_Systems%2C_Assemble%21_%28SVS14693%29.jpg",
+   "alt": "An illustration of NASA's Nancy Grace Roman Space Telescope",
+   "cap": "An illustration of NASA's Nancy Grace Roman Space Telescope. NASA released the observatory's first images on Monday, offering panoramic views of the universe. Photo: NASA Scientific Visualization Studio, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST SCIENCE DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "NASA has released the very first images from its powerful new Nancy Grace Roman Space Telescope, revealing panoramic, unprecedented views of the universe, the agency said on Monday.",
+    "The telescope, named for Nancy Grace Roman, the astronomer known as the mother of the Hubble Space Telescope, is designed to survey wide swaths of the sky in a single view \u2014 far wider than Hubble can see at once \u2014 while studying dark energy, the mysterious force driving the universe's expansion, and hunting for planets beyond our solar system.",
+    "The first images mark the start of the observatory's science mission after years of building and testing. Astronomers expect Roman's wide-field surveys to catalog millions of galaxies and thousands of distant exploding stars, giving them a new map of how the universe has grown and changed over billions of years."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images"
+  },
+  "manhattanquake": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "audio": "assets/audio/manhattanquake.mp3",
+   "audio_fr": "assets/audio/fr/manhattanquake.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 California \u00b7 Earthquake",
+   "title": "Magnitude 3.7 Earthquake Rattles the Coast Off Manhattan Beach",
+   "dek": "The afternoon tremor, centered about five miles offshore, is the latest in a string of earthquakes to shake Southern California's South Bay in recent weeks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Manhattan_Beach_Pier%2C_California_%2840717413642%29.jpg/960px-Manhattan_Beach_Pier%2C_California_%2840717413642%29.jpg",
+   "alt": "The Manhattan Beach Pier in California",
+   "cap": "The Manhattan Beach Pier in California. A magnitude 3.7 earthquake struck just offshore on Monday afternoon, the latest tremor to rattle the South Bay in recent weeks. Photo: Pedro Szekely, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 LOS ANGELES \u00b7 Dec 7, 2026",
+   "body": [
+    "A preliminary magnitude 3.7 earthquake rattled the Southern California coast on Monday afternoon, striking just off Manhattan Beach, according to the U.S. Geological Survey.",
+    "The quake hit at 2:58 p.m. local time, about 5.6 miles southwest of Manhattan Beach, at a depth of roughly 6.5 miles. It was the latest tremor in a string of earthquakes to shake the region in recent weeks, including a magnitude 5.0 quake near Manhattan Beach on November 28, a magnitude 4.0 temblor on December 3 and a magnitude 3.1 quake off Hermosa Beach on December 5.",
+    "Monday's earthquake came just hours after a separate magnitude 3.1 tremor struck near Lucerne Valley, about 100 miles from downtown Los Angeles, around 11:40 a.m. No damage was reported from either quake."
+   ],
+   "src": "Reporting summarized from the New York Post, Dec. 7, 2026.",
+   "url": "https://nypost.com/2026/12/07/us-news/3-7-magnitude-earthquake-rattles-manhattan-beach-area/"
+  },
   "caribstrike6": {
    "time": "5:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
@@ -9386,6 +9536,12 @@
  },
  "lists": {
   "top": [
+   "pentagonmemo",
+   "unclenearest",
+   "iceweekend",
+   "kenyatelecom",
+   "romantelescope",
+   "manhattanquake",
    "caribstrike6",
    "dojplanemoscow",
    "crimearesort",
@@ -9675,6 +9831,9 @@
    "scotus"
   ],
   "politics": [
+   "pentagonmemo",
+   "iceweekend",
+   "manhattanquake",
    "machadooil",
    "trumptroops",
    "murphystroke",
@@ -9780,6 +9939,8 @@
    "envoys"
   ],
   "business": [
+   "unclenearest",
+   "kenyatelecom",
    "huangtestimony",
    "huangtaxes",
    "letterboxd",
@@ -9978,6 +10139,7 @@
    "mlblockout"
   ],
   "tech": [
+   "romantelescope",
    "lgenergy",
    "fbiaiwarning",
    "metaaustralia",
@@ -10343,6 +10505,12 @@
   "crimearesort": 1,
   "machadooil": 1,
   "amberkhan": 1,
-  "odumodublvck": 1
+  "odumodublvck": 1,
+  "pentagonmemo": 1,
+  "unclenearest": 1,
+  "iceweekend": 1,
+  "kenyatelecom": 1,
+  "romantelescope": 1,
+  "manhattanquake": 1
  }
 }
