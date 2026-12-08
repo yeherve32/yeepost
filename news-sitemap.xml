@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=kenyacourt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Kenya&#x27;s High Court Voids the $2.5 Billion U.S. Health Deal Over Public Participation and Data Privacy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=saucewalka</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Sauce Walka Accused of Keeping Most of a Woman&#x27;s $1 Million in Sex-Trafficking Case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metrobusshooting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>One Man Dead After Shooting Aboard a METRO Bus in Houston&#x27;s Third Ward</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icecolorado</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Three U.S. Citizens Targeted in a Week as ICE Activity Escalates in Colorado</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=qatarummslal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Qatar Condemns Iran for Attack on Its Gas Carrier Umm Slal in the Gulf</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=irannotalks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Iran&#x27;s Nuclear Chief Says the Supreme Leader Has Not Authorized Nuclear Talks With the U.S.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=shutdownsplit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>House and Senate Split as Friday Funding Deadline Nears and Shutdown Looms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nasdaqovernight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
+      <news:title>Nasdaq Opens the Market to the Night as 23-Hour Trading Begins</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hormuztankers4</loc>
     <news:news>
       <news:publication>
