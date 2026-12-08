@@ -1,5 +1,132 @@
 {
  "articles": {
+  "sudancivilians": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KHARTOUM, SUDAN",
+   "audio": "https://audio.yeepost.com/sudancivilians.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudancivilians.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Sudan",
+   "title": "Nearly 10,000 Civilians Killed in Sudan in the First Ten Months of 2026, U.N.-Led Monitors Say",
+   "dek": "More than half of the deaths were in Greater Kordofan, where drone and air strikes are reaching far beyond the front lines, a new Protection Cluster report says.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sudsky.jpg/960px-Sudsky.jpg",
+   "alt": "Downtown Khartoum's skyline",
+   "cap": "Downtown Khartoum. More than half of the civilian deaths recorded in Sudan this year were in the Greater Kordofan region. Photo: Meroe55 / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST WORLD DESK \u00b7 KHARTOUM, SUDAN \u00b7 Dec 8, 2026",
+   "body": [
+    "About 9,749 civilians were killed in Sudan between Jan. 1 and Oct. 31 of this year, according to a new monitoring report from the Sudan Protection Cluster, a group led by the United Nations refugee agency that coordinates civilian-protection work across U.N. agencies and humanitarian organizations. More than half of the deaths were in the Greater Kordofan region.",
+    "The report, titled \u201cProtection Monitoring Insights: September\u2013October 2026,\u201d is based on 2,284 interviews with key sources in ten Sudanese states, combined with data from humanitarian agencies and partners. Its authors stress that the figure is a minimum: it reflects only the areas monitors could reach, so the true toll is likely higher. On average, about 975 civilians were killed each month \u2014 roughly 32 a day.",
+    "The monitors warn that drone strikes and airstrikes are spreading the danger far beyond the front lines, turning residential areas, displacement routes and service facilities into battlegrounds. The report also documents child exploitation and labour in about a third of the displacement sites assessed, and 807 attacks on the health sector since the war began in April 2023, including 232 incidents that hit or damaged medical facilities.",
+    "The U.N. Human Rights Office separately confirmed more than 2,230 civilian deaths in the same period, most of them in drone strikes \u2014 a lower, verified count that uses a different method. Sudan's war between the army and the paramilitary Rapid Support Forces began in April 2023 and has displaced millions."
+   ],
+   "src": "Reporting summarized from Sudan Tribune, TASS and the Sudan Protection Cluster report (via ReliefWeb), Dec. 7, 2026.",
+   "url": "https://reliefweb.int/report/sudan/first-protection-monitoring-snapshot-september-october-2026"
+  },
+  "scotusdvd": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/scotusdvd.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusdvd.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Supreme Court \u00b7 Immigration",
+   "title": "Supreme Court to Hear Case on Sending Migrants to Countries That Are Not Their Own",
+   "dek": "Arguments begin Wednesday in DHS v. D.V.D., a test of whether people facing deportation must get a real chance to object before being sent to a third country.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/United_States_Supreme_Court_Building_at_night.jpg/960px-United_States_Supreme_Court_Building_at_night.jpg",
+   "alt": "The United States Supreme Court building at night",
+   "cap": "The Supreme Court building in Washington. The justices hear arguments Wednesday in DHS v. D.V.D. Photo: APK / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The Supreme Court will hear arguments on Wednesday in a case that could decide how much warning migrants get before the government sends them to a country that is not their own. The case, Department of Homeland Security v. D.V.D., is first on the court's calendar, with arguments set for 10 a.m. Eastern.",
+    "At issue is whether people with final removal orders must receive meaningful notice and a chance to raise fears of torture or persecution before being deported to a third country. The plaintiffs, who include Venezuelans sent last year to a maximum-security prison in El Salvador, do not dispute that the government may use third countries. They say a blanket diplomatic promise from the receiving country is no substitute for an individual hearing.",
+    "The administration argues it need not notify people sent to countries that have given diplomatic assurances deemed credible that they will not be persecuted or tortured, saying individual hearings would invite legal challenges and delays. A federal judge in Massachusetts ruled the policy unlawful without meaningful notice, and the First Circuit agreed in September that the law requires more \u2014 but the Supreme Court voted 6-3 on Sept. 29 to let the policy continue while the case plays out.",
+    "More than 29,000 people have been deported to 36 countries under the policy, according to Third Country Deportation Watch, a project of Refugees International and Human Rights First \u2014 including South Sudan, Eswatini, the Central African Republic and Burundi in Africa, as well as El Salvador, Costa Rica and Paraguay. A decision is expected by the end of June 2027. In a related case, a Colorado judge ordered on Dec. 3 that a Guinean woman removed to Ghana in violation of a court order be brought back; a status conference in that case was set for today, with no outcome published yet."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 8, 2026.",
+   "url": "https://www.wvirtv.com/2026/12/08/supreme-court-will-consider-deportations-people-countries-other-than-their-own/"
+  },
+  "gazastorms": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GAZA CITY, GAZA",
+   "audio": "https://audio.yeepost.com/gazastorms.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gazastorms.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Gaza",
+   "title": "Storms Flood More Than 100,000 Tents in Gaza as Winter Bears Down on 220,000 Displaced People",
+   "dek": "Local authorities have declared more than 1,000 displacement sites disaster areas after three storms in a month, with more rain forecast this week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg/960px-Flooded_tents_of_displaced_Palestinians_due_to_heavy_rain_in_Deir_el-Balah%2C_Gaza_Strip.jpg",
+   "alt": "Flooded tents of displaced Palestinians in Deir el-Balah",
+   "cap": "Flooded tents of displaced Palestinians in Deir el-Balah after heavy rain. Photo: Ashraf Amra / Wikimedia Commons, CC BY-SA 3.0.",
+   "byline": "YEE POST WORLD DESK \u00b7 GAZA CITY, GAZA \u00b7 Dec 8, 2026",
+   "body": [
+    "Three successive winter storms have flooded or damaged more than 103,600 tents sheltering displaced Palestinians in Gaza since Nov. 7, local authorities said, affecting more than 220,000 people. In an update on Monday, the Gaza Government Media Office put the toll higher still \u2014 more than 120,000 tents damaged or flooded and more than half a million people affected, with nine deaths linked to the weather since the season began.",
+    "More than 1,000 displacement sites have been declared disaster areas. About 1.4 million people were already living in tents or makeshift shelters before the storms, many in low-lying areas prone to flooding. On Sunday, a wall collapsed onto tents in eastern Gaza City, killing a woman and injuring five people, according to Reuters. Gaza's health ministry says 13 deaths in the past month were linked directly or indirectly to the cold and the storms.",
+    "Forecasters expect the rain to continue through Thursday, with another storm front due early next week. Humanitarian groups say deliveries of pumps, generators and winter-resistant shelters are being slowed by approvals and logistics, while the Israeli military body that approves aid entry says more than 114,000 tents and 9,700 truckloads of winter supplies have entered Gaza, with another 67,000 tents approved but not yet delivered. The United Nations has said it has not independently verified the tent-damage figures."
+   ],
+   "src": "Reporting summarized from The Guardian (Dec. 7, 2026), Reuters and the Gaza Government Media Office update (Dec. 8, 2026).",
+   "url": "https://en.sedaily.com/world/2026/12/08/storms-flood-103600-gaza-tents-hitting-220000-people"
+  },
+  "opmfiring": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/opmfiring.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/opmfiring.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Federal Workforce",
+   "title": "Trump Administration Moves to Speed Up Firing of Underperforming Federal Workers",
+   "dek": "A new personnel rule limits improvement periods to 30 days and stops agencies from hiding records of poor performance, taking effect in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/OPM_Theodore_Roosevelt_Building_Washington_DC_2025-02-10_11-37-56_1.jpg/960px-OPM_Theodore_Roosevelt_Building_Washington_DC_2025-02-10_11-37-56_1.jpg",
+   "alt": "The Office of Personnel Management headquarters in Washington",
+   "cap": "The Office of Personnel Management headquarters at the Theodore Roosevelt Building in Washington. Photo: G. Edward Johnson / Wikimedia Commons, CC BY 4.0.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The Trump administration is moving to make it faster to fire underperforming federal employees, issuing a final rule on Tuesday that generally limits performance improvement periods to 30 days and restricts agencies from concealing records of poor performance or misconduct.",
+    "The rule from the Office of Personnel Management also curbs the use of settlement agreements to hide disciplinary records. It takes effect in January 2027, according to Fox News Digital, which first reported the rule. The office's director, Scott Kupor, said the changes are meant to dismantle longstanding barriers to removing employees for poor performance or misconduct.",
+    "The move follows a government-efficiency campaign that has shrunk the federal civilian workforce by roughly 260,000 employees through buyouts, hiring freezes and layoffs since President Donald Trump returned to office last year, according to personnel office data. Mr. Trump has sought to reduce the size of the federal workforce, arguing that the government has become bloated and inefficient."
+   ],
+   "src": "Reporting summarized from Fox News Digital, Dec. 8, 2026.",
+   "url": "https://foxnews.com/politics/trump-puts-underperforming-federal-workers-clock-administration-overhauls-firing-rules"
+  },
+  "cerealrecall": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAKEVILLE, MINNESOTA",
+   "audio": "https://audio.yeepost.com/cerealrecall.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cerealrecall.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Consumer \u00b7 Food Safety",
+   "title": "Check the Pantry: 22 Berry Cereals Recalled Over a Choking Risk From Hard Clumps",
+   "dek": "Post Consumer Brands is recalling cereals sold under 11 names, including Walmart and Aldi store brands, after reports of choking and dental injuries.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Healthy_Cereal_with_Berries.jpg/960px-Healthy_Cereal_with_Berries.jpg",
+   "alt": "A bowl of cereal with berries",
+   "cap": "A bowl of berry cereal. Only boxes with \u201cBest If Used By\u201d codes containing PC or PD are in the recall. Photo: FitTasteTic / Wikimedia Commons, CC BY-SA 2.0.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 LAKEVILLE, MINNESOTA \u00b7 Dec 8, 2026",
+   "body": [
+    "Post Consumer Brands is voluntarily recalling 22 berry cereals sold under 11 brand names after reports that hard, compressed clumps inside the boxes could pose a choking hazard. The company announced the recall on Dec. 4, and the Food and Drug Administration posted the notice on Monday.",
+    "The cereals include Malt-O-Meal Berry Colossal Crunch, in several sizes and with marshmallows, and store brands such as Walmart's Great Value Berry Crunch, Aldi's Millville Berry Kids Krunch, Amazon Grocery Big Berry Crunch, Mom's Best Jungle Berry Crunch, Chestnut Hill, Bowl & Basket, Golden Valley, Kiggins, Wegmans and Harris Teeter. The company said it received three complaints of alleged choking and two of alleged dental injury or damage.",
+    "Post traced the problem to an incorrect cutting process at a single manufacturing location that formed unusually hard clumps. Only boxes with \u201cBest If Used By\u201d dates containing the codes PC or PD, running from April 13 to Oct. 10, 2027, are included \u2014 shoppers should compare the full code on their box with the FDA's list. The cereals were distributed nationwide, including in Puerto Rico. Anyone with an affected box should not eat it and should return it to the store for a full refund; Post can be reached at 1-800-431-7678."
+   ],
+   "src": "Reporting summarized from the U.S. Food and Drug Administration recall notice, Dec. 7, 2026.",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk"
+  },
   "whitmireaddress": {
    "time": "4:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 4:00 PM CST",
@@ -12395,6 +12522,11 @@
  },
  "lists": {
   "top": [
+   "sudancivilians",
+   "scotusdvd",
+   "gazastorms",
+   "opmfiring",
+   "cerealrecall",
    "whitmireaddress",
    "rwandadoha",
    "cheungout",
@@ -12802,6 +12934,8 @@
    "scotus"
   ],
   "politics": [
+   "opmfiring",
+   "scotusdvd",
    "cheungout",
    "brooklyncharges",
    "housefunding",
@@ -12941,6 +13075,7 @@
    "envoys"
   ],
   "business": [
+   "cerealrecall",
    "megaspeed",
    "fedmeeting",
    "remittances124",
@@ -13030,6 +13165,8 @@
    "foofighters"
   ],
   "world": [
+   "gazastorms",
+   "sudancivilians",
    "rwandadoha",
    "plateautroops",
    "uninquirykivu",
@@ -13706,6 +13843,11 @@
   "uksocialban": 1,
   "whitmireaddress": 1,
   "rwandadoha": 1,
-  "cheungout": 1
+  "cheungout": 1,
+  "sudancivilians": 1,
+  "scotusdvd": 1,
+  "gazastorms": 1,
+  "opmfiring": 1,
+  "cerealrecall": 1
  }
 }
