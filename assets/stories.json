@@ -1,5 +1,31 @@
 {
  "articles": {
+  "aocsenate2028": {
+   "time": "8:45 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:45 AM CST",
+   "breaking": true,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/aocsenate2028.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/aocsenate2028.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 2028 Election",
+   "title": "Ocasio-Cortez Announces 2028 Senate Run to Succeed Schumer",
+   "dek": "The New York congresswoman said in a video posted Tuesday that she will seek the Senate seat being vacated by Chuck Schumer, passing on a presidential run and instantly becoming the front-runner for the job.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Alexandria_Ocasio-Cortez_Official_Portrait.jpg/960px-Alexandria_Ocasio-Cortez_Official_Portrait.jpg",
+   "alt": "Rep. Alexandria Ocasio-Cortez",
+   "cap": "Rep. Alexandria Ocasio-Cortez in her official House portrait. Photo: Franmarie Metzler, U.S. House Office of Photography, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Rep. Alexandria Ocasio-Cortez announced Tuesday that she will run for the U.S. Senate in 2028, seeking the New York seat being vacated by Senate Democratic Leader Chuck Schumer. In a video posted on social media, the 37-year-old Democrat declared: \"Today I am declaring my intention to run for the United States Senate in 2028.\" She said she does not make the decision lightly and does not take \"a single measure of support for granted.\"",
+    "The announcement comes two days after Schumer, 76, said he will not seek re-election, capping nearly five decades in public service. Schumer has held the Senate seat since 1999 and told CNN he did not speak with Ocasio-Cortez before announcing his plans, but called her \"a real talent\" and said: \"I like her very much. We don't agree on everything, but we work together well.\"",
+    "Ocasio-Cortez, who arrived in Congress in 2019 as part of a new generation of progressive lawmakers inspired by Sen. Bernie Sanders, said she will formally launch her campaign in the new year. Her decision ends months of speculation over whether she would aim for the White House in 2028 instead; with Sanders saying he will not run for president a third time, her choice leaves the progressive lane in the Democratic presidential primary wide open.",
+    "A Siena University poll released Tuesday morning \u2014 completed before Schumer announced he would not run again \u2014 found most New York voters ready for someone new: 24 percent of registered voters said they would prefer to re-elect Schumer, while 66 percent preferred someone else. Ocasio-Cortez was viewed favorably by 41 percent of registered voters statewide, and by 64 percent of Democrats."
+   ],
+   "src": "Reporting summarized from CNN, Reuters and The Wall Street Journal, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/us/ocasio-cortez-says-she-will-run-us-senate-2028-2026-12-08/"
+  },
   "homeownership": {
    "time": "8:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
@@ -589,7 +615,7 @@
   "hormuztankers4": {
    "time": "2:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 2:00 AM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
    "loc": "STRAIT OF HORMUZ",
@@ -11411,6 +11437,7 @@
  },
  "lists": {
   "top": [
+   "aocsenate2028",
    "homeownership",
    "cancercounty",
    "civicus",
@@ -11780,6 +11807,7 @@
    "scotus"
   ],
   "politics": [
+   "aocsenate2028",
    "icedetention",
    "minnesotadetainer",
    "ghanaskyharbor",
@@ -12608,6 +12636,7 @@
   "icedetention": 1,
   "turkiyesummit": 1,
   "boosie": 1,
-  "afdsaxonywin": 1
+  "afdsaxonywin": 1,
+  "aocsenate2028": 1
  }
 }
