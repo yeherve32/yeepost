@@ -1,5 +1,57 @@
 {
  "articles": {
+  "plateautroops": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "audio": "https://audio.yeepost.com/plateautroops.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plateautroops.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Tinubu Orders Troop Surge and a New Offensive After Plateau Killings; Toll Counts Differ",
+   "dek": "President Bola Tinubu ordered more soldiers into Plateau State and a review of military commanders after attacks in Barkin Ladi killed dozens. The army launched Operation Rhino Fury, while Amnesty International demanded justice for the victims.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nigerian_Army_Soldiers_participate_in_a_live-fire_exercise_as_part_of_FLINTLOCK_20_%2850111205042%29.jpg/960px-Nigerian_Army_Soldiers_participate_in_a_live-fire_exercise_as_part_of_FLINTLOCK_20_%2850111205042%29.jpg",
+   "alt": "Nigerian Army soldiers take part in a live-fire exercise",
+   "cap": "Nigerian Army soldiers during a live-fire exercise. President Bola Tinubu has ordered more troops into Plateau State after attacks in Barkin Ladi killed dozens. Photo: USAFRICOM / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST AFRICA DESK \u00b7 ABUJA \u00b7 Dec 8, 2026",
+   "body": [
+    "President Bola Tinubu ordered more soldiers into Plateau State and a sweeping review of military operations on Monday after armed attacks in Barkin Ladi killed dozens of people and destroyed more than 2,000 houses. Tinubu gave the order at the Presidential Villa in Abuja after meeting Plateau Governor Caleb Mutfwang and Defence Minister Christopher Musa, who said the president was dissatisfied with the return of violence after the state had made progress toward peace.",
+    "The Nigerian Army said it has deployed two additional battalions with combat support equipment and launched a new offensive, code-named Operation Rhino Fury, to track down the gunmen. The Inspector-General of Police ordered four more police units to the affected communities. Two soldiers with Operation Enduring Peace were killed while responding to distress calls, the army said.",
+    "The death toll remains disputed. The Berom Youth Moulders Association said 106 people had been buried after eight more bodies were recovered, with three still missing and more than 10,000 displaced. Church and aid groups had earlier put the toll at 134. Amnesty International, which counted at least 80 dead in seven villages, said the attacks exposed \"the continuing failure of the Nigerian authorities to protect people from repeated violence\" and demanded prompt, independent investigations.",
+    "Tinubu also directed intelligence agencies to identify and arrest those behind the attacks, including alleged sponsors and collaborators. Musa said the president ordered a review of troop deployments, the performance of field commanders and existing strategies, and warned that political ambitions must not be pursued \"through the killing of innocent citizens.\" The attacks, which ran from December 3 to 5, came as preparations gather pace for Nigeria's 2027 general election."
+   ],
+   "src": "Reporting summarized from BusinessDay, Amnesty International, THISDAY and ThePress, Dec. 8, 2026.",
+   "url": "https://businessday.ng/news/article/plateau-killings-tinubu-meets-mutfwang-musa-orders-fresh-military-deployment/"
+  },
+  "uksocialban": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "https://audio.yeepost.com/uksocialban.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/uksocialban.mp3",
+   "cat": "tech",
+   "kicker": "Technology \u00b7 Social Media",
+   "title": "Britain Sets May 26, 2027 Start for Under-16 Social Media Ban Covering About 200 Sites",
+   "dek": "The British government laid regulations in Parliament on Tuesday that will bar under-16s from social media, with age checks enforced by the platforms and fines of up to \u00a318 million or 10 percent of global revenue for companies that fail to comply.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg/960px-At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg",
+   "alt": "Westminster Bridge and the Palace of Westminster in London",
+   "cap": "Westminster Bridge and the Palace of Westminster in London. Britain's under-16 social media ban takes effect on May 26, 2027. Photo: Mike Peel / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST TECH DESK \u00b7 LONDON \u00b7 Dec 8, 2026",
+   "body": [
+    "Britain will ban children under 16 from social media from May 26, 2027, the government announced on Tuesday, laying regulations in Parliament that will require platforms to use age checks to keep younger teenagers off their services. About 200 services are expected to fall under the rules, including YouTube, Instagram, Facebook, X, TikTok, Snapchat, Reddit, Threads, Twitch, Discord and Pinterest.",
+    "The duty will fall on the platforms, not on parents, and companies that fail to enforce it face fines of up to \u00a318 million or 10 percent of their worldwide revenue, with the possibility of being blocked in Britain altogether. The regulator Ofcom will oversee enforcement and publish its list of services in scope by May 7, 2027, after the largest platforms tell it by late April whether they meet the criteria \u2014 services that let users view each other's content and use features such as infinite scrolling, algorithm-recommended content and time-limited posts.",
+    "Messaging apps such as WhatsApp, gaming, music, news and e-commerce services are exempt. A second set of regulations due by May 2027 is expected to add curbs on under-16s communicating with strangers and livestreaming, overnight curfews, and autoplay switched off by default for 16- and 17-year-olds.",
+    "Britain is following Australia, which barred under-16s from social media in December 2025. Meta said this week it had removed more than 1.5 million accounts belonging to Australian children since the ban took effect, though Australia's regulator found many teenagers were still getting online. The British government says nine in 10 parents back a ban."
+   ],
+   "src": "Reporting summarized from the Associated Press, Engadget and the UK Department for Culture, Media and Sport, Dec. 8, 2026.",
+   "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/"
+  },
   "sanantonioaccounts": {
    "time": "2:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 2:00 PM CST",
@@ -12268,6 +12320,8 @@
  },
  "lists": {
   "top": [
+   "plateautroops",
+   "uksocialban",
    "sanantonioaccounts",
    "brooklyncharges",
    "megaspeed",
@@ -12896,6 +12950,7 @@
    "foofighters"
   ],
   "world": [
+   "plateautroops",
    "uninquirykivu",
    "auonlineviolence",
    "ukunscseats",
@@ -13073,6 +13128,7 @@
    "mlblockout"
   ],
   "tech": [
+   "uksocialban",
    "microsoftai",
    "nsaencryption",
    "nytspacex",
@@ -13564,6 +13620,8 @@
   "housefunding": 1,
   "sanantonioaccounts": 1,
   "brooklyncharges": 1,
-  "megaspeed": 1
+  "megaspeed": 1,
+  "plateautroops": 1,
+  "uksocialban": 1
  }
 }
