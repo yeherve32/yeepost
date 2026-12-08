@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=plateau134</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
+      <news:title>Plateau Death Toll Now Put at 134 as Church and Aid Groups Count the Cost</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ukunscseats</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
+      <news:title>Britain Backs Permanent African Seats on the UN Security Council</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icedeportlpr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
+      <news:title>ICE Vows to Deport Green-Card Holder Who Killed an NYPD Detective in a Drug-Impaired Crash</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=auonlineviolence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
+      <news:title>One in Four Women Surveyed in Five African Countries Has Faced Online Violence, AU Brief Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dettydecember</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
+      <news:title>Wizkid and Ayra Starr to Close Flytime Fest as Lagos Counts Down to Detty December</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=nigerians157</loc>
     <news:news>
       <news:publication>
