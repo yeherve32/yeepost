@@ -1,5 +1,204 @@
 {
  "articles": {
+  "kenyacourt": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "audio": "assets/audio/kenyacourt.mp3",
+   "audio_fr": "assets/audio/fr/kenyacourt.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Kenya",
+   "title": "Kenya's High Court Voids the $2.5 Billion U.S. Health Deal Over Public Participation and Data Privacy",
+   "dek": "Justice Patricia Nyaundi ruled the five-year health cooperation framework and its data-sharing pact were unconstitutional, saying the government skipped the public participation the constitution requires.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Skyline_of_Nairobi_city_as_seen_from_Uhuru_Park.jpg/960px-Skyline_of_Nairobi_city_as_seen_from_Uhuru_Park.jpg",
+   "alt": "The Nairobi skyline seen from Uhuru Park",
+   "cap": "The Nairobi skyline seen from Uhuru Park. Kenya's High Court in Nairobi has nullified the $2.5 billion U.S.-Kenya health cooperation deal, ruling it unconstitutional. Photo: DesiBoy101, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 NAIROBI \u00b7 Dec 8, 2026",
+   "body": [
+    "Kenya's High Court on Tuesday nullified a $2.5 billion health cooperation agreement between Kenya and the United States, ruling that the way the deal was reached violated the Kenyan Constitution. Justice Patricia Nyaundi, sitting at the Milimani courts in Nairobi, said the government failed to meet constitutional requirements for public participation when it concluded the five-year agreement, and she also struck down the accompanying health data-sharing pact.",
+    "The agreement, signed on December 4, 2025, by Prime Cabinet Secretary Musalia Mudavadi and U.S. Secretary of State Marco Rubio, committed $1.6 billion in U.S. funding over five years \u2014 with Kenya adding $850 million of its own \u2014 for HIV/AIDS, tuberculosis and malaria programs, disease surveillance, laboratories, medical supplies and digital health systems. It was the first government-to-government health deal under President Donald Trump's \u201cAmerica First\u201d global health strategy. The judge rejected the government's request to suspend her ruling while it appeals, and dismissed the argument that the challenge came too early because no medical data had yet been shared.",
+    "The ruling throws the landmark funding arrangement into uncertainty: the United States had already put the $1.6 billion framework on hold pending the court's decision, and the agreement had drawn months of controversy in Kenya over fears that citizens' sensitive medical records could be shared under the data pact. \u201cConstitutional compliance is not optional, it is mandatory,\u201d Nyaundi said, according to the BBC. \u201cWhere it is absent, the resulting agreement cannot withstand constitutional scrutiny.\u201d"
+   ],
+   "src": "Reporting summarized from the BBC, Associated Press and Kenyan media, Dec. 8, 2026.",
+   "url": "https://www.reflector.com/news/national/a-kenyan-court-nullifies-a-2-5b-america-first-health-deal/article_30092fe2-90c7-5eeb-b57a-98c400df27f4.html"
+  },
+  "saucewalka": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/saucewalka.mp3",
+   "audio_fr": "assets/audio/fr/saucewalka.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Music",
+   "title": "Sauce Walka Accused of Keeping Most of a Woman's $1 Million in Sex-Trafficking Case",
+   "dek": "An FBI affidavit filed in Houston federal court describes a woman identified as AV-1 who says she earned about $1 million from commercial sex over three years \u2014 and that the Houston rapper kept the vast majority of it. He has not been convicted; the court records are sealed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sauce_Walka%2C_August_2020.jpg/960px-Sauce_Walka%2C_August_2020.jpg",
+   "alt": "Sauce Walka in August 2020",
+   "cap": "Sauce Walka in August 2020. The Houston rapper faces federal sex-trafficking allegations in a case now before a federal court in Houston. Photo: Vision 4 Productions, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Houston rapper Sauce Walka, whose legal name is Albert Walker Mondane, is facing federal sex-trafficking allegations after an FBI affidavit laid out the account of a woman identified in court papers only as AV-1. The affidavit, written by FBI Special Agent Brianna Reese of the bureau's Houston Human Trafficking Task Force and submitted to a federal court in Houston on November 19, says AV-1 estimates she earned about $1 million from commercial sex dates over three years, and that Mondane kept \u201cthe vast majority of this amount.\u201d The woman told agents she worked for him through December 2022.",
+    "Reese wrote that AV-1 tried to leave in October 2020 and feared Mondane could kill her after he allegedly assaulted her, and that when she said she intended to leave he replied, \u201cI don't know why you're playing with me like I won't get at you\u201d \u2014 words the agent said appeared to be a threat meant to keep her from leaving. The affidavit says AV-1 documented the abuse she endured, let agents examine an iPad with photographs of injuries from two separate incidents, and that Reese reviewed messages from the rapper's account about one of the alleged assaults and obtained financial records.",
+    "Texas troopers arrested Mondane, 36, in Wichita Falls on December 2 on a federal warrant out of Houston, and he appeared the next day before U.S. Magistrate Judge Hal R. Ray Jr., waived a hearing to confirm his identity, and was ordered held for transfer to the Southern District of Texas. A notice filed Monday confirmed the Northern District had forwarded the paperwork to the court in Houston, where Mondane has asked for his detention hearing to take place. Prosecutors have asked that he stay in custody before trial. The specific charges have not been made public \u2014 the court records are sealed \u2014 and Mondane is presumed innocent unless proven guilty."
+   ],
+   "src": "Reporting summarized from AllHipHop, Dec. 8, 2026.",
+   "url": "https://allhiphop.com/news/exclusive-sauce-walka-accused-of-taking-most-of-womans-estimated-1-million-in-sex-trafficking-case/"
+  },
+  "metrobusshooting": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/metrobusshooting.mp3",
+   "audio_fr": "assets/audio/fr/metrobusshooting.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Third Ward",
+   "title": "One Man Dead After Shooting Aboard a METRO Bus in Houston's Third Ward",
+   "dek": "The bus driver heard gunshots and pulled over near Scott and Cleburne streets by TDECU Stadium on Monday night. METRO police have detained two people; no motive or identities have been released.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Houston_Metro_Bus.jpg/960px-Houston_Metro_Bus.jpg",
+   "alt": "A METRO bus in Houston",
+   "cap": "A METRO bus on Cullen Boulevard in Houston. A man died Monday night after a shooting aboard a bus near Scott and Cleburne streets in the Third Ward. Photo: WhisperToMe, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "A man has died after being shot aboard a Houston METRO bus in the city's Third Ward on Monday night, police said. The shooting happened on bus 2631 near Scott Street and Cleburne Street, by TDECU Stadium and the University of Houston campus. The bus driver heard gunshots and pulled over so passengers could get off, and the man was taken to a hospital, where he later died.",
+    "METRO police, with support from Houston police, are investigating at the scene and have detained two people in connection with the shooting. Authorities have not said who was involved, what led to the shooting, or the ages and identities of the victim and the people detained, and it is not yet clear exactly where on or near the bus the shots were fired."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KPRC 2, Dec. 8, 2026.",
+   "url": "https://fox26houston.com/news/houston-metro-bus-shooting-authorities-investigating-shooting-involving-metro-bus"
+  },
+  "icecolorado": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER",
+   "audio": "assets/audio/icecolorado.mp3",
+   "audio_fr": "assets/audio/fr/icecolorado.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 Immigration",
+   "title": "Three U.S. Citizens Targeted in a Week as ICE Activity Escalates in Colorado",
+   "dek": "Federal agents battering-rammed a Colorado Springs couple's door and pinned a Denver man's car in separate encounters \u2014 all three turned out to be American citizens, Colorado Public Radio reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Downtown_Denver%2C_Colorado.jpg/960px-Downtown_Denver%2C_Colorado.jpg",
+   "alt": "An aerial view of the downtown Denver skyline",
+   "cap": "Downtown Denver, Colorado. Three U.S. citizens had violent encounters with federal immigration officers in Colorado in the past week, Colorado Public Radio reported. Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 DENVER \u00b7 Dec 8, 2026",
+   "body": [
+    "At least three U.S. citizens in Colorado have had violent encounters with federal immigration officers in the past week, Colorado Public Radio reported on Tuesday, in what activists and Denver city officials describe as a renewed escalation of immigration enforcement in the state. On December 1, more than half a dozen Homeland Security Investigations agents arrived at the Colorado Springs home of Mel Flores and Gabby Reyes, turned their security cameras askew, and used a battering ram to knock down their door before pulling the couple outside and taking a computer and two cell phones.",
+    "Flores, a U.S. Army veteran, and Reyes are activists who oppose Immigration and Customs Enforcement, and neither has been charged with a crime. The warrant agents left behind, signed by federal magistrate judge Susan Prose, said the seizure was part of an investigation into \u201cconspiracy to harbor illegal aliens\u201d and \u201cobstruction of proceedings.\u201d Days later in north Denver, officers pinned the car of Jose Gutierrez, 31, who was born in Denver, pulled him out and briefly detained him. A Homeland Security spokesman said Gutierrez shared a name and date of birth with the person agents sought, and that he was released once officers confirmed his identity.",
+    "The encounters come as federal judges in Colorado have bristled at the agency detaining people without warrants, and as reports count more than 170 U.S. citizens detained by ICE since the start of the second Trump administration. \u201cICE is completely out of control, and they are tearing our communities apart,\u201d Senator John Hickenlooper, a Colorado Democrat, said in a statement. Denver Mayor Mike Johnston said ICE was \u201cacting without transparency and without accountability.\u201d ICE maintains it follows the law and knows whom it is targeting ahead of time."
+   ],
+   "src": "Reporting summarized from Colorado Public Radio, Dec. 8, 2026.",
+   "url": "https://www.cpr.org/2026/12/08/ice-us-citizens-encounters/"
+  },
+  "qatarummslal": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DOHA",
+   "audio": "assets/audio/qatarummslal.mp3",
+   "audio_fr": "assets/audio/fr/qatarummslal.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East",
+   "title": "Qatar Condemns Iran for Attack on Its Gas Carrier Umm Slal in the Gulf",
+   "dek": "Doha called the strike on the liquefied natural gas tanker a \u201chostile act\u201d and a threat to global energy supplies. The crew was unharmed, but the fire had not been fully contained.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/LNG_Carrier_DSME.jpg/960px-LNG_Carrier_DSME.jpg",
+   "alt": "An LNG carrier at sea",
+   "cap": "An LNG carrier built by DSME (file photo \u2014 not the Umm Slal). Qatar says its gas carrier Umm Slal was struck by an unidentified object in the Gulf on Monday. Photo: Towel401, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 DOHA \u00b7 Dec 8, 2026",
+   "body": [
+    "Qatar on Tuesday condemned what it called an Iranian attack on its liquefied natural gas carrier Umm Slal, calling the strike a hostile act, a flagrant violation of international law and a threat to maritime security and global energy supplies. The vessel was hit by an unidentified object while transiting the Gulf on Monday, December 7, its operator, Qatar Gas Transport Company (Nakilat), confirmed. No crew members were injured.",
+    "The United Kingdom Maritime Trade Operations centre, which monitors maritime security, said two tankers transiting the Strait of Hormuz were struck by unknown projectiles on Monday. One of them, the Umm Slal, caught fire northeast of Khasab, Oman, as it was leaving the strait, and the fire had not been fully contained. It was not immediately clear whether the incidents were related to the four tankers Iran said hit naval mines in the strait the same day.",
+    "Qatar's Foreign Ministry said it holds Iran responsible and called on Tehran to stop attacking its neighbours. The condemnation came as oil prices fell for a fourth straight session on Tuesday, with Brent crude slipping to about $89.34 a barrel, as signs of ample supply outweighed concern about shipping disruptions in the strait, through which about a fifth of the world's oil passes."
+   ],
+   "src": "Reporting summarized from Reuters, Devdiscourse and Naharnet, Dec. 8, 2026.",
+   "url": "https://www.devdiscourse.com/article/international/4018160-qatar-condemns-iranian-attack-on-its-lng-tanker-in-gulf"
+  },
+  "irannotalks": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TEHRAN",
+   "audio": "assets/audio/irannotalks.mp3",
+   "audio_fr": "assets/audio/fr/irannotalks.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Iran",
+   "title": "Iran's Nuclear Chief Says the Supreme Leader Has Not Authorized Nuclear Talks With the U.S.",
+   "dek": "Mohammad Eslami said Ayatollah Mojtaba Khamenei has given no permission to negotiate, and dismissed President Trump's threats to strike a fortified underground complex linked to Iran's nuclear program.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/NASA_FIRMS_2025-06-19_Natanz.png/960px-NASA_FIRMS_2025-06-19_Natanz.png",
+   "alt": "Satellite imagery of the Natanz Nuclear Facility",
+   "cap": "Satellite imagery of the Natanz Nuclear Facility. Iran's nuclear chief said the supreme leader has not authorized talks with Washington, and dismissed threats to strike a fortified complex near Natanz. Photo: NASA FIRMS (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 TEHRAN \u00b7 Dec 8, 2026",
+   "body": [
+    "Iran's nuclear chief said Monday that Supreme Leader Ayatollah Mojtaba Khamenei has not authorized nuclear negotiations with the United States, closing \u2014 for now \u2014 the door on talks even as Tehran says it remains open to diplomacy. Mohammad Eslami, who heads the Atomic Energy Organization of Iran, also dismissed President Donald Trump's threats to strike Pickaxe Mountain, a heavily fortified underground complex near the Natanz uranium enrichment facility.",
+    "Eslami's remarks came as the United Nations warned Monday of persistent gaps in international monitoring of Iran's nuclear program, and as CIA Director John Ratcliffe said over the weekend that American intelligence knows the whereabouts of Iran's uranium stockpile. \u201cWe know where all of it is,\u201d Ratcliffe said at the Reagan National Defense Forum, calling the intelligence \u201cexquisite.\u201d",
+    "Iranian Foreign Minister Abbas Araghchi said over the weekend that he has never personally met the country's new leader, while insisting the ayatollah remains \u201cin full control\u201d \u2014 and maintaining Monday that Tehran remains open to diplomacy, with a proposal for an agreement already on the table."
+   ],
+   "src": "Reporting summarized from Al Jazeera, Iran International and Breitbart, Dec. 7, 2026.",
+   "url": "https://www.breitbart.com/politics/2026/12/07/irans-nuclear-chief-supreme-leader-not-authorized-nuclear-talks-u-s/"
+  },
+  "shutdownsplit": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/shutdownsplit.mp3",
+   "audio_fr": "assets/audio/fr/shutdownsplit.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 Congress",
+   "title": "House and Senate Split as Friday Funding Deadline Nears and Shutdown Looms",
+   "dek": "House Republicans are readying a bare-bones stopgap through March 19 while the Senate chases a sweeping package \u2014 and the fight over money for the Iran war is the sticking point.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/US_Capitol_Building_at_night_Jan_2006.jpg/960px-US_Capitol_Building_at_night_Jan_2006.jpg",
+   "alt": "The United States Capitol at night",
+   "cap": "The United States Capitol at night. Congress has until midnight Friday to pass a funding bill or parts of the federal government will shut down. Photo: David Iliff, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Congress has four days to keep the federal government open, and the House and Senate cannot agree on how to do it. Current funding runs out after midnight on Friday, December 11, and without a deal parts of the government would shut down just before the holidays \u2014 the fourth shutdown since President Donald Trump returned to the White House.",
+    "House Republicans are preparing a bare-bones stopgap bill that would fund agencies at current levels through March 19, while Senate Majority Leader John Thune is pursuing a sweeping package that would combine a stopgap with the annual defense policy bill, a five-year farm bill, health measures and a reauthorization of Section 702 surveillance authority. The Senate was due to take a procedural vote on Monday on the legislative vehicle for the package, but the vote was postponed.",
+    "The sharpest dispute is over the war in Iran. Senate Democrats are demanding that any funding deal restrict Pentagon money for offensive operations in Iran unless Congress authorizes it, with proposals led by Senators Tammy Duckworth, Chris Van Hollen and Tim Kaine. Some Republicans have signalled they could accept limits on offensive operations if the deal also replenishes munitions depleted by the war \u2014 the contours, negotiators say, of a possible compromise."
+   ],
+   "src": "Reporting summarized from The Washington Post, Reuters and USA Today, Dec. 8, 2026.",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/07/congress-shutdown-deal-iran-war-funding/93091990007/"
+  },
+  "nasdaqovernight": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/nasdaqovernight.mp3",
+   "audio_fr": "assets/audio/fr/nasdaqovernight.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Markets",
+   "title": "Nasdaq Opens the Market to the Night as 23-Hour Trading Begins",
+   "dek": "The exchange's new overnight session runs from 9 p.m. to 4 a.m. New York time, five days a week, aimed at investors in Asia. Nvidia was the most traded stock on the debut night.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Nasdaq_MarketSite_%2851494550508%29.jpg/960px-Nasdaq_MarketSite_%2851494550508%29.jpg",
+   "alt": "The Nasdaq MarketSite in Times Square, New York",
+   "cap": "The Nasdaq MarketSite in Times Square, New York. The exchange began 23-hour trading on Sunday night, with an overnight session running from 9 p.m. to 4 a.m. Photo: Ajay Suresh, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NEW YORK \u00b7 Dec 8, 2026",
+   "body": [
+    "Trading on the Nasdaq entered a new era on Sunday night as the exchange began 23-hour trading, opening its first overnight session at 9 p.m. New York time. The new session runs from 9 p.m. to 4 a.m., five days a week, aiming to give investors in Asia the chance to buy and sell American stocks during their business day. Four smaller New York exchanges began the same schedule.",
+    "Trading was thin on the debut night, but some prices moved. Nvidia shares were the most traded in the first overnight session, with Alphabet, Anthropic, SpaceX, Tesla and Microsoft also in play. The debut came a day before a tech sell-off on Wall Street on Monday, driven by the collapse of Tesla and SpaceX merger talks, pushed the Nasdaq down 1.5 percent.",
+    "The move puts pressure on rival exchanges to extend their own hours, Reuters reported, as Wall Street competes for the growing flow of orders from Asia and from investors who already trade outside the traditional session."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-12-07/"
+  },
   "hormuztankers4": {
    "time": "2:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 2:00 AM CST",
@@ -10825,6 +11024,14 @@
  },
  "lists": {
   "top": [
+   "kenyacourt",
+   "saucewalka",
+   "metrobusshooting",
+   "icecolorado",
+   "qatarummslal",
+   "irannotalks",
+   "shutdownsplit",
+   "nasdaqovernight",
    "hormuztankers4",
    "nigeriaopposition",
    "afdsaxony",
@@ -11171,6 +11378,8 @@
    "scotus"
   ],
   "politics": [
+   "shutdownsplit",
+   "icecolorado",
    "iranprobe",
    "navysuicides",
    "trumpiranroad",
@@ -11291,6 +11500,7 @@
    "envoys"
   ],
   "business": [
+   "nasdaqovernight",
    "japangdp",
    "goldfields",
    "nigeriatrade",
@@ -11327,6 +11537,8 @@
    "ford"
   ],
   "houston": [
+   "metrobusshooting",
+   "saucewalka",
    "harris287g",
    "sanantonioda",
    "cunninghamcrash",
@@ -11362,6 +11574,9 @@
    "foofighters"
   ],
   "world": [
+   "irannotalks",
+   "qatarummslal",
+   "kenyacourt",
    "hormuztankers4",
    "pakafghanstrikes",
    "pakistanpledge",
@@ -11953,6 +12168,14 @@
   "iranprobe": 1,
   "pakafghanstrikes": 1,
   "nytspacex": 1,
-  "hormuztankers4": 1
+  "hormuztankers4": 1,
+  "kenyacourt": 1,
+  "saucewalka": 1,
+  "metrobusshooting": 1,
+  "icecolorado": 1,
+  "qatarummslal": 1,
+  "irannotalks": 1,
+  "shutdownsplit": 1,
+  "nasdaqovernight": 1
  }
 }
