@@ -1,5 +1,213 @@
 {
  "articles": {
+  "eurwandahub": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "VIENNA",
+   "audio": "assets/audio/eurwandahub.mp3",
+   "audio_fr": "assets/audio/fr/eurwandahub.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Deportations",
+   "title": "Five European Nations Want to Send Rejected Asylum Seekers to Rwanda. The Last Time It Was Tried, Almost No One Stayed",
+   "dek": "Austria, Denmark, Germany, Greece and the Netherlands announced a 'return hub' in Rwanda in November, with a pilot for about 100 people expected next year. A decade ago, Israel sent some 2,000 mostly Eritrean asylum seekers to Rwanda under a similar promise \u2014 and by 2018 the U.N. refugee agency could find only nine of them still there.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg/960px-High_Angle_View_Of_Kigali_City_Street_on_November_29%2C_2018._Emmanuel_Kwizera.jpg",
+   "alt": "A street in Kigali, Rwanda, seen from above",
+   "cap": "A street in Kigali, Rwanda. Five European nations plan to open a 'return hub' in the country for migrants whose asylum claims have been rejected. Photo: Emmanuel Kwizera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 VIENNA \u00b7 Dec 7, 2026",
+   "body": [
+    "Five European countries announced in Vienna on November 16 that they plan to open a 'return hub' in Rwanda, where migrants whose asylum claims have been rejected and who cannot be sent home could be expelled instead. The pilot would hold about 100 people \u2014 roughly 20 from each country \u2014 and the first transfers are expected next year, with a final agreement to be negotiated within months.",
+    "Danish Prime Minister Mette Frederiksen called the plan a 'game changer,' and Austrian Chancellor Christian Stocker called it a 'truly historic paradigm shift.' The five governments say the hub would be an open centre, not a detention facility, where people would receive support and access to training, jobs, education and health care, and Rwanda has committed to granting each person a residence permit. The European Commission welcomed the initiative, and the five hope to obtain support from the International Organization for Migration and the U.N. refugee agency.",
+    "But the idea has been tried before \u2014 and it failed. About a decade ago, Israel sent around 2,000 mostly Eritrean asylum seekers to Rwanda with a similar promise of a new life. 'We've seen this experiment before,' migration researcher Ahlam Chemlali of Aalborg University in Denmark told reporters. The reasons people left home in the first place \u2014 persecution, poverty \u2014 were still there, she said, and in 2018 the U.N. refugee agency told the Israeli newspaper Haaretz that it was aware of only nine migrants deported from Israel who were still in Rwanda.",
+    "Human rights groups and Germany's Catholic and Protestant churches have criticized the European plan, warning that the rights of people sent to Rwanda cannot be guaranteed, and that the pilot's cost \u2014 an estimated 5 million euros for just 20 places in Germany's share \u2014 is excessive. The five governments say the hub is aimed at adults without dependent families who have exhausted every appeal, and that people sent there would be free to stay in Rwanda, return home, or move to another country where they can legally stay. Negotiations with Kigali are expected to wrap up in early 2027."
+   ],
+   "src": "Reporting summarized from EuropeSays and Le Monde, Dec. 7, 2026.",
+   "url": "https://www.europesays.com/europe/198829/"
+  },
+  "canadaoust": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/canadaoust.mp3",
+   "audio_fr": "assets/audio/fr/canadaoust.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 United States \u00b7 Canada",
+   "title": "U.S. Plans to Remove Canada's Military From Key American-Led Exercises, The Times Reports",
+   "dek": "Internal Pentagon communications reviewed by The New York Times detail plans to cut the Canadian Armed Forces out of some U.S.-led war games, a rupture in a military partnership that has run for decades \u2014 though joint NORAD air defence would not be affected.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/U_S_Soldiers_play_hockey_with_Canadian_Forces_%284932431%29.jpg/960px-U_S_Soldiers_play_hockey_with_Canadian_Forces_%284932431%29.jpg",
+   "alt": "U.S. soldiers play hockey with members of the Canadian Forces",
+   "cap": "U.S. soldiers play hockey with members of the Canadian Forces. The Pentagon has drafted plans to remove Canada's military from some U.S.-led exercises, The New York Times reported. Photo: Spc. William Dickinson, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The U.S. Department of Defense has drafted plans to remove the Canadian Armed Forces from some U.S.-led military exercises and war games, The New York Times reported on Monday, citing internal communications that have not been fully reported before.",
+    "The communications detail significant disruption in relations between the American and Canadian militaries, which have worked in close cooperation for decades and jointly operate air defence over the two nations and the Arctic through NORAD, the binational command set up in 1958.",
+    "A Pentagon spokesperson said the guidance does not affect defence intelligence cooperation, the binational NORAD command or cooperation through NATO. Republican Senator Mike Rounds of South Dakota sought to play down the report, telling reporters the directive was aimed only at limiting some social engagements, including U.S. defence officials' participation in Canadian think tanks.",
+    "The rift comes as relations between Washington and Ottawa have deteriorated sharply under President Donald Trump's second term, with the president repeatedly suggesting Canada should become the 51st state and imposing 50 percent tariffs on Canadian cars, trucks, automotive parts and steel. Prime Minister Mark Carney told the Times he had prepared for the 'extreme tail risk' that the Trump administration might order military action against Canada, and Canada has been deepening ties with European and Asian partners as it looks beyond its traditional reliance on the United States."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://politicalwire.com/2026/12/07/u-s-plans-to-oust-canadian-military-from-key-exercises/"
+  },
+  "acafraud": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/acafraud.mp3",
+   "audio_fr": "assets/audio/fr/acafraud.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Fraud \u00b7 Immigration",
+   "title": "31 Charged in $730 Million Health Insurance Fraud; Prosecutors Say Some Wore Wigs to Get Broker Licenses",
+   "dek": "A Kansas City grand jury indicted 31 foreign nationals \u2014 30 Venezuelans and one Colombian \u2014 accused of enrolling 536,000 fictitious people in subsidized health plans and collecting $9 million in commissions, which prosecutors say paid for Ferraris and thoroughbred racehorses.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg/960px-U.S._Department_of_Justice_headquarters%2C_August_12%2C_2006.jpg",
+   "alt": "The Robert F. Kennedy Department of Justice Building in Washington",
+   "cap": "The Robert F. Kennedy Department of Justice Building in Washington. Federal prosecutors say the scheme cost taxpayers about $730 million in premium payments. Photo: Coolcaesar, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Thirty-one foreign nationals were indicted in the Western District of Missouri for their alleged role in a sprawling scheme to defraud the federal government, health insurance companies and state regulators, the Justice Department announced on Monday. The indictment was returned by a Kansas City grand jury on November 19 and unsealed last week after a four-state, seven-district law enforcement operation.",
+    "Prosecutors say the defendants used stolen identities to obtain 333 health insurance broker licenses from the state of Missouri, taking the licensing exam a combined 418 times. In some cases, men wore wigs, makeup and dresses to pose as women while taking the exam, Vice President JD Vance said at a White House announcement with Attorney General Todd Blanche. They then enrolled at least 536,000 fictitious people in about 144,800 federally subsidized health insurance policies under the Affordable Care Act.",
+    "The U.S. Treasury paid about $730 million in premium payments on the fraudulent enrollments, prosecutors said, and would have paid about $1.69 billion if the policies had run their full terms. The defendants collected at least $9 million in broker commissions, which prosecutors say they spent on luxuries including Ferraris, five properties \u2014 among them a horse farm \u2014 and seven thoroughbred racehorses.",
+    "Sixteen of the 31 defendants have been arrested; the rest are being sought, and some have left the country, Blanche said. Thirty are Venezuelan nationals and one is Colombian, and most were living in the country illegally, according to the Justice Department. The 92-count indictment charges conspiracy to commit wire fraud, wire fraud, conspiracy to commit aggravated identity theft and aggravated identity theft. The charges are accusations, not evidence of guilt."
+   ],
+   "src": "Reporting summarized from the Associated Press and the U.S. Department of Justice, Dec. 7, 2026.",
+   "url": "https://www.justice.gov/usao-wdmo/pr/31-foreign-nationals-indicted-730-million-aca-enrollment-fraud-scheme"
+  },
+  "roscoes": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "audio": "assets/audio/roscoes.mp3",
+   "audio_fr": "assets/audio/fr/roscoes.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Business \u00b7 Soul Food",
+   "title": "Roscoe's House of Chicken 'N Waffles Closes All Six Restaurants After 51 Years",
+   "dek": "The Los Angeles soul-food institution founded in Long Beach in 1975 suspended operations over the weekend, saying it hopes to welcome customers back. Court records reviewed by The New York Times show the business filed for Chapter 7 bankruptcy and is liquidating its assets.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chicken_and_waffles_-_the_fig_rig_-_Sarah_Stierch_-_October_2018.jpg/960px-Chicken_and_waffles_-_the_fig_rig_-_Sarah_Stierch_-_October_2018.jpg",
+   "alt": "A plate of fried chicken and waffles",
+   "cap": "Fried chicken and waffles, the signature dish of Roscoe's House of Chicken 'N Waffles. The chain has suspended operations at all six of its Southern California restaurants. Photo: Sarah Stierch, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LOS ANGELES \u00b7 Dec 7, 2026",
+   "body": [
+    "Roscoe's House of Chicken 'N Waffles, the beloved Los Angeles soul-food chain, has suspended operations at all six of its Southern California restaurants after 51 years in business. The company announced the closure on Saturday, December 5, in a statement posted to Instagram, saying it had weighed its options for keeping its doors open and decided to suspend all business operations until further notice.",
+    "'This is one of the hardest announcements we've ever had to make,' the company said. 'We're taking this one day at a time and doing everything we can to find a way forward. We hope to welcome you back to our tables soon.' The decision affects restaurants in Hollywood, South Los Angeles, Long Beach, Inglewood, Anaheim and La Brea.",
+    "The company gave no reason for the shutdown, but The New York Times reported that court records show the business filed for Chapter 7 bankruptcy and is liquidating its assets. In an emergency motion filed this month, the case trustee said the restaurants in Los Angeles, Inglewood and Anaheim were not turning enough of a profit and needed to close so the properties they occupy, which the company also owns, could be sold. The chain's parent company, East Coast Foods Inc., had filed for Chapter 11 protection in 2016 after a wrongful termination and discrimination lawsuit produced a $3.2 million judgment against it.",
+    "Founded in Long Beach in 1975 by Herb Hudson, who had moved to the area from Harlem, Roscoe's became a fixture of Black Los Angeles and a destination for visitors from around the world. Its longtime Pico Boulevard restaurant closed in 2023 and its Pasadena location, open for 30 years, closed in 2024. The closure comes amid a wave of restaurant failures in Los Angeles, where closures of restaurants and bars are already running about 25 percent ahead of last year."
+   ],
+   "src": "Reporting summarized from The New York Times, The Washington Post and USA Today, Dec. 7, 2026.",
+   "url": "https://www.usatoday.com/story/money/food/2026/12/06/roscoes-chicken-and-waffles-suspends-operations/93120429007/"
+  },
+  "hudsonvatican": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "VATICAN CITY",
+   "audio": "assets/audio/hudsonvatican.mp3",
+   "audio_fr": "assets/audio/fr/hudsonvatican.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Vatican",
+   "title": "Jennifer Hudson Sings Aretha Franklin for Pope Leo XIV \u2014 and Gets Him to Spell 'Respect'",
+   "dek": "The EGOT-winning singer headlined the Vatican's annual Concert with the Poor on Saturday, serenading the pope and more than 3,000 guests in need with 'Respect' and '(You Make Me Feel Like) A Natural Woman.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Jennifer_Hudson_performs_God_Bless_America_at_Citizens_Bank_Park_in_Philadelphia%2C_Pennsylvania%2C_July_14%2C_2026.jpg/960px-Jennifer_Hudson_performs_God_Bless_America_at_Citizens_Bank_Park_in_Philadelphia%2C_Pennsylvania%2C_July_14%2C_2026.jpg",
+   "alt": "Jennifer Hudson performs on stage",
+   "cap": "Jennifer Hudson performs in Philadelphia in July 2026. At the Vatican on Saturday, she sang Aretha Franklin's songs for Pope Leo XIV. Photo: Micah Mackintosh, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 VATICAN CITY \u00b7 Dec 7, 2026",
+   "body": [
+    "Jennifer Hudson serenaded Pope Leo XIV and thousands of guests with the songs 'Respect' and '(You Make Me Feel Like) A Natural Woman,' popularized by Aretha Franklin, during a Christmas concert Saturday at the Vatican, the Associated Press reported. Hudson, who has won an Emmy, a Grammy, an Oscar and a Tony, headlined the annual Concert with the Poor in the Vatican's Paul VI Hall.",
+    "Leo got into the act, mouthing the letters of 'Respect' on Hudson's command and clearly enjoying himself, the AP reported. Seated in a big white chair in the centre aisle, the pope thanked Hudson in English for 'so generously sharing your gift with all of us tonight' and welcomed her as a fellow Chicagoan \u2014 both are from Chicago. He praised her song choices, noting their roots in the African American musical tradition, which he said often transforms suffering into expressions of faith and hope.",
+    "The front rows were reserved for more than 3,000 people in need who were invited as guests of honour for an evening of music with the pope, followed by dinner provided by the Vatican and benefactors. Hudson also sang 'Memory' from the Broadway musical Cats and 'And I Am Telling You I'm Not Going' from Dreamgirls, the film that won her the Academy Award. The Rome diocesan choir and the Nova Opera Orchestra also performed.",
+    "Speaking with Vatican reporters before the concert, Hudson said she chose to sing 'Respect' out of respect for the many women she expected to be in the audience whose work goes unseen. Hudson, who grew up Baptist and sang in church choirs, played Franklin in the 2021 biopic Respect."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 6, 2026.",
+   "url": "https://www.ottumwacourier.com/news/national_news/jennifer-hudson-wows-vatican-at-christmas-concert-and-pope-leo-gets-into-the-act-with/article_4ed0232b-1461-5baa-bf55-c15bcafedd1d.html"
+  },
+  "stormshadow": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "assets/audio/stormshadow.mp3",
+   "audio_fr": "assets/audio/fr/stormshadow.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine \u00b7 Britain",
+   "title": "Britain Will Send Ukraine More Storm Shadow Missiles From January, Burnham Says as Zelenskyy Visits London",
+   "dek": "Prime Minister Andy Burnham announced a 'significant package' of the long-range cruise missiles as President Volodymyr Zelenskyy visited Downing Street, met Prince William and warned that Russia plans more hybrid attacks on London's financial system.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Storm_Shadow-SCALP-EG_long-range_general-purpose_cruise_missile%2C_RAF_Museum%2C_London%2C_Ank_Kumar_%2C_Infosys_01.jpg/960px-Storm_Shadow-SCALP-EG_long-range_general-purpose_cruise_missile%2C_RAF_Museum%2C_London%2C_Ank_Kumar_%2C_Infosys_01.jpg",
+   "alt": "A Storm Shadow cruise missile on display at the Royal Air Force Museum in London",
+   "cap": "A Storm Shadow cruise missile on display at the Royal Air Force Museum in London. Britain has supplied the missiles to Kyiv since 2023. Photo: Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 LONDON \u00b7 Dec 7, 2026",
+   "body": [
+    "Britain will supply Kyiv with a 'significant package' of long-range Storm Shadow cruise missiles starting next month, Prime Minister Andy Burnham said on Monday as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions on Russia and help with air defence. The number of missiles and their value were not disclosed.",
+    "Zelenskyy was in Britain for talks with Burnham on strengthening ties, and to attend the parliamentary summit of the International Crimea Platform in London. On Sunday he met Ukrainian pilots being trained by the Royal Air Force, and on Monday he was received by Prince William at Kensington Palace in his first official audience with the heir to the throne, who expressed his 'continued support for the people of Ukraine.'",
+    "In an interview with the Daily Telegraph, Zelenskyy said Russia considers the United Kingdom a prime enemy and plans to increase hybrid attacks on financial systems in London and other European centres. Speaking at the Crimea Platform summit on Monday morning, he renewed his appeal for stronger sanctions on Moscow and more air-defence missiles, saying Russia's 'bet on winter' must not be allowed to pay off. Russia launched 150 attacks on Ukraine's energy infrastructure last week, the Energy Ministry said.",
+    "Defence Secretary Wes Streeting told the House of Commons the missile package was a 'direct response to Putin's attempts to divide and deter Ukraine's allies.' Britain has supplied Storm Shadow missiles to Kyiv since 2023, and in August Burnham agreed to hand Ukraine the blueprints for British-made components of the Scalp, the French version of the missile, so it can manufacture the weapon domestically. Zelenskyy also endorsed extending the United Kingdom's nuclear deterrent to Ukraine as a post-war security guarantee."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 7, 2026.",
+   "url": "https://www.military.com/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+  },
+  "texansanderson": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/texansanderson.mp3",
+   "audio_fr": "assets/audio/fr/texansanderson.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 NFL \u00b7 Houston Texans",
+   "title": "DeMeco Ryans Stands by Dropping Will Anderson Jr. Into Coverage on the Play That Cost the Texans the Game",
+   "dek": "With the score tied at 10 and 1:52 left against Pittsburgh, Houston's head coach sent his 11.5-sack star into coverage on third-and-7. Mason Rudolph found Michael Pittman Jr. for a first down, and the Steelers won 13-10 on a last-second field goal.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/NRG_Stadium%2C_Houston%2C_Texas%2C_United_States.jpg/960px-NRG_Stadium%2C_Houston%2C_Texas%2C_United_States.jpg",
+   "alt": "NRG Stadium in Houston, home of the Texans",
+   "cap": "NRG Stadium in Houston, home of the Texans. Houston fell to 5-7 with Sunday night's 13-10 loss in Pittsburgh. Photo: U.S. Customs and Border Protection, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Houston Texans lost 13-10 to the Pittsburgh Steelers on Sunday Night Football, and the play everyone is talking about came with 1:52 left and the score tied at 10. On third-and-7 at Houston's 21-yard line, head coach DeMeco Ryans dropped star pass rusher Will Anderson Jr. \u2014 the NFL's co-leader with 11.5 sacks \u2014 into coverage instead of sending him after quarterback Mason Rudolph.",
+    "Rudolph found receiver Michael Pittman Jr. for a first down as the blitz from the other side failed to get home. Pittsburgh ran down the clock and Chris Boswell kicked a 32-yard field goal as time expired. Next Gen Stats showed Anderson had recorded only three coverage snaps all season before that play.",
+    "Ryans, who took over defensive play-calling after Houston's 0-4 start, defended the decision after the game and again on Monday. 'They were drawing the protection to Will Anderson all game, so we wanted to draw protection and bring pressure away from Will, and we just didn't execute the pressure,' he said. 'The pressure didn't get home.' Asked if he regretted the call, he replied: 'No, I do not.' Former players including Shannon Sharpe and Dan Orlovsky were quick to question it, while safety Calen Bullock said players and coaches alike must look in the mirror.",
+    "The loss dropped Houston to 5-7 and left its playoff hopes hanging by a thread, with its probability of reaching the postseason down to about 8 percent. It was the Texans' sixth loss this season decided inside the final two minutes of regulation or overtime. Houston plays next on Sunday at the Washington Commanders."
+   ],
+   "src": "Reporting summarized from Texans Wire / USA Today and the Associated Press, Dec. 7, 2026.",
+   "url": "https://texanswire.usatoday.com/story/sports/nfl/texans/2026/12/07/houston-texans-coverage-will-anderson-pittsburgh-steelers-loss/93127551007/"
+  },
+  "kratomban": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/kratomban.mp3",
+   "audio_fr": "assets/audio/fr/kratomban.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Health \u00b7 Kratom",
+   "title": "DEA Bans Concentrated Synthetic Kratom Chemicals, but Spares the Leaf",
+   "dek": "Synthetic 7-OH and related kratom derivatives go into Schedule I on Wednesday for two years, alongside heroin and LSD. Natural kratom leaf and its main alkaloid, mitragynine, are not scheduled.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kratom_leaf.JPG/960px-Kratom_leaf.JPG",
+   "alt": "Leaves of the kratom plant",
+   "cap": "Leaves of the kratom plant. The DEA's order targets concentrated synthetic derivatives, not the natural leaf. Photo: ThorPorre, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump's administration has issued a temporary ban on several potent chemicals derived from kratom, while sparing products made from the original plant, the Associated Press reported on Monday. The Drug Enforcement Administration said Saturday that synthetic 7-hydroxymitragynine, known as 7-OH, and several related derivatives will be placed in Schedule I, the federal government's most restrictive drug category, for drugs judged to have a high potential for abuse and no accepted medical use. Heroin and LSD are in the same category.",
+    "The orders take effect on Wednesday, December 9, when they are published in the Federal Register, and run for two years, with an option to extend for one more year. They cover products with more than 1 milligram of 7-OH or mitragynine pseudoindoxyl per gram \u2014 or per millilitre for liquids \u2014 or with less than 100 times as much mitragynine as those compounds. The DEA acknowledged that the chemicals also occur naturally in kratom leaf, though at much lower levels.",
+    "'Concentrated 7-OH can cause addiction and overdose, even when it comes in a package that looks like candy,' Health Secretary Robert F. Kennedy Jr. said in a statement. The orders, recommended by the Department of Health and Human Services and the Food and Drug Administration, follow an August action that temporarily placed three other enhanced kratom derivatives in Schedule I. The Global Kratom Coalition, an industry group, applauded the targeted action, which it said draws a clear line between natural kratom and dangerous enhanced opioid products.",
+    "In recent years, kratom products have competed for shelf space with newer versions like 7-OH that have been chemically treated to boost their effects, which can resemble those of opioids like methadone. The White House drug policy office also issued a Drug Threat Notice on Monday about false or misleading labels on kratom products, saying its wastewater monitoring detected mitragynine, the main alkaloid in kratom, in 16 of 17 testing sites across the country in 2026. More than 30 states have taken actions to regulate kratom or its components."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 7, 2026.",
+   "url": "https://www.wvlt.tv/2026/12/07/trump-administration-temporarily-bans-synthetic-kratom-chemicals-spares-plant-used-supplements/"
+  },
   "pentagonmemo": {
    "time": "6:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 6:00 PM CST",
@@ -9536,6 +9744,14 @@
  },
  "lists": {
   "top": [
+   "eurwandahub",
+   "canadaoust",
+   "acafraud",
+   "roscoes",
+   "hudsonvatican",
+   "stormshadow",
+   "texansanderson",
+   "kratomban",
    "pentagonmemo",
    "unclenearest",
    "iceweekend",
@@ -9831,6 +10047,8 @@
    "scotus"
   ],
   "politics": [
+   "kratomban",
+   "acafraud",
    "pentagonmemo",
    "iceweekend",
    "manhattanquake",
@@ -9997,6 +10215,9 @@
    "foofighters"
   ],
   "world": [
+   "stormshadow",
+   "canadaoust",
+   "eurwandahub",
    "caribstrike6",
    "dojplanemoscow",
    "crimearesort",
@@ -10121,6 +10342,7 @@
    "world1"
   ],
   "sports": [
+   "texansanderson",
    "hakimi",
    "dustybaker",
    "texanssteelers",
@@ -10155,6 +10377,8 @@
    "rtxspark"
   ],
   "culture": [
+   "hudsonvatican",
+   "roscoes",
    "odumodublvck",
    "nickiminaj",
    "mreazi",
@@ -10511,6 +10735,14 @@
   "iceweekend": 1,
   "kenyatelecom": 1,
   "romantelescope": 1,
-  "manhattanquake": 1
+  "manhattanquake": 1,
+  "eurwandahub": 1,
+  "canadaoust": 1,
+  "acafraud": 1,
+  "roscoes": 1,
+  "hudsonvatican": 1,
+  "stormshadow": 1,
+  "texansanderson": 1,
+  "kratomban": 1
  }
 }
