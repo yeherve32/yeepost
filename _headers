@@ -11,6 +11,10 @@
 # Audio is 1 day, NOT immutable: Aria re-records reuse filenames.
 /assets/stories.json
   Cache-Control: public, max-age=0, must-revalidate
+# Dec 8, 2026 rebuild — monthly archive files change only when a story
+# ages out of the live 30-day window, so they revalidate like stories.json.
+/assets/archive/*
+  Cache-Control: public, max-age=0, must-revalidate
 /assets/podcast.json
   Cache-Control: public, max-age=0, must-revalidate
 /assets/podcast.xml
