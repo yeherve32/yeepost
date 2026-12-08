@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=nigerians157</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
+      <news:title>157 Nigerians Now Listed by U.S. for Deportation in &#x27;Worst of the Worst&#x27; Register</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hrwiceforce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
+      <news:title>Human Rights Watch Says ICE Repeatedly Used Excessive Force as Arrests Surged</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fedmeeting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
+      <news:title>Fed Opens Its Final Meeting of 2026 With a Rate Hike All but Certain for Wednesday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=shutdownvote</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
+      <news:title>Senate Postpones Shutdown Vote as House Republicans Prepare a Narrower Funding Plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=microsoftai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
+      <news:title>Microsoft Urges Congress to Ban the Most Dangerous AI Before a &#x27;Crisis&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=laportehydrogen</loc>
     <news:news>
       <news:publication>
