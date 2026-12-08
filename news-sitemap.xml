@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=uninquirykivu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
+      <news:title>UN Inquiry Demands Safe Access to Witnesses as Congo Fighting Escalates in the Kivus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metrocutbacks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
+      <news:title>Houston Riders Push Back as METRO Weighs Cutting Gulfton Buses and Trimming Route 54</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hisdchoice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
+      <news:title>Houston ISD School Choice Applications Open Today for Magnet and Specialty Programs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotushearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Signals Support for Arizona&#x27;s Proof-of-Citizenship Voting Law</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=housefunding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
+      <news:title>House to Vote Wednesday on Stopgap Funding Bill to Avert a Shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=plateau134</loc>
     <news:news>
       <news:publication>
@@ -2782,149 +2837,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T14:00:00-06:00</news:publication_date>
       <news:title>Houston QB Keisean Henderson Says He’s Staying: ‘I’m Not Going Anywhere’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ratcliffe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>CIA Chief Says Iran Will Lose All Oil Revenue by Year’s End as U.S. Blockade Bites</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texasplant</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>Tests Find Cancer-Causing Chemicals Pouring From Texas Plant Trump Exempted From Pollution Rules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mstornado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>Tornadoes Confirmed Across Mississippi as Storm System Sweeps South</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icewitnesses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>Witnesses Say ICE Officer Fired at Fleeing Man in San Antonio, Contradicting Official Account</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cfpbracket</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>Texas and Texas Tech Earn Spots in 12-Team College Football Playoff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=yfnlucci</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T13:00:00-06:00</news:publication_date>
-      <news:title>YFN Lucci Lands First No. 1 Rap Album After a 12-Year Climb</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=schumerretires</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Schumer Says He Will Not Seek Re-Election in 2028, Ending Nearly 50 Years in Congress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=riyadhdrone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Drone Strikes Riyadh’s Faisaliah Tower a Day After Houthis Named It a Target</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=eboladrivers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Two Ebola Supply Drivers Killed in Congo Attack as Fighting Derails Outbreak Response, WHO Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gambiacount</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Barrow Wins Third Term in Gambia as Final Count Gives Him 39.31% of the Vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=arkansastornado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Arkansas Governor Declares Emergency After Tornado Tears Through Siloam Springs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kyivmissiles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Russia Pummels Kyiv With Ballistic Missiles, Killing 2 and Wounding 17</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dontoliver</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:00:00-06:00</news:publication_date>
-      <news:title>Houston’s Don Toliver Makes His ‘Saturday Night Live’ Debut Ahead of Free Kia Forum Show</news:title>
     </news:news>
   </url>
 </urlset>
