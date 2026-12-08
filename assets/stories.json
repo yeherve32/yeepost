@@ -1,5 +1,158 @@
 {
  "articles": {
+  "laportehydrogen": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "LA PORTE",
+   "audio": "https://audio.yeepost.com/laportehydrogen.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/laportehydrogen.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 La Porte",
+   "title": "Hydrogen Tank Fire at La Porte Airgas Facility Coming Under Control; Shelter-in-Place Lifted",
+   "dek": "La Porte firefighters made significant progress suppressing a hydrogen tank fire at an Airgas store on Miller Cut-Off Road on Tuesday morning, and officials lifted a shelter-in-place order for nearby industrial sites.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/San_Jacinto_Monument.jpg/960px-San_Jacinto_Monument.jpg",
+   "alt": "The San Jacinto Monument in La Porte, Texas",
+   "cap": "The San Jacinto Monument in La Porte, Texas. Firefighters battled a hydrogen tank fire at an Airgas facility on Miller Cut-Off Road on Tuesday morning. Photo: Tijuana Brass, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 LA PORTE \u00b7 Dec 8, 2026",
+   "body": [
+    "La Porte firefighters made significant progress on Tuesday morning in suppressing a hydrogen tank fire at an Airgas facility on Miller Cut-Off Road, and officials said the situation was coming under control.",
+    "The La Porte Office of Emergency Management said the fire broke out at the Airgas store, which sells industrial, medical and specialty gases, north of Highway 225. Out of an abundance of caution, officials had asked neighboring industrial facilities to shelter in place and drivers to avoid the area.",
+    "By 6:46 a.m., the office said the precautionary shelter-in-place recommendation had been lifted. The incident remained localized to the industrial area, and no protective actions were necessary for the surrounding residential community, officials said.",
+    "Officials have not said what started the fire or whether anyone was hurt. Emergency crews remained on the scene on Tuesday morning, and motorists were asked to keep clear of the immediate area."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and gasworld, Dec. 8, 2026.",
+   "url": "https://fox26houston.com/news/la-porte-fire-hydrogen-tank-fire-airgas-facility"
+  },
+  "baidoaday3": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BAIDOA",
+   "audio": "https://audio.yeepost.com/baidoaday3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baidoaday3.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Somalia",
+   "title": "Baidoa Fighting Enters a Third Day as Hospitals Struggle and Rebels Claim the City",
+   "dek": "Doctors Without Borders says wounded people are being carried to Baidoa's main hospital in wheelbarrows as fighting between federal forces and Laftagareen loyalists grinds on and the airport stays shut.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Baydhabo%2C_Baidoa_Somalia.jpg",
+   "alt": "A street in Baidoa, Somalia",
+   "cap": "A street in Baidoa, Somalia, where fighting between federal forces and supporters of former Southwest State leader Abdiaziz Hassan Mohamed Laftagareen entered a third day on Tuesday. Photo: Bidhaan Media, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 BAIDOA, SOMALIA \u00b7 Dec 8, 2026",
+   "body": [
+    "Fighting in Somalia's southern city of Baidoa entered a third day on Tuesday, with hospitals overwhelmed by the wounded and forces loyal to former Southwest State leader Abdiaziz Hassan Mohamed Laftagareen claiming control of most of the city.",
+    "Doctors Without Borders said Bay Regional Hospital had received 59 wounded people since the fighting began on Sunday morning, including 10 women and four children, and recorded three deaths. Other health facilities in the city treated more than 100 wounded, the group said, while many more could not reach care at all.",
+    "Wounded people were being carried to the hospital in wheelbarrows because movement across the city had come to a standstill, the group said. Medical staff had worked for more than 36 hours without relief as supplies dwindled, and the hospital compound was hit twice \u2014 a mortar damaged a warehouse of medical supplies on Sunday and a shell struck on Monday morning.",
+    "An army officer told the Associated Press that nearly 80 government soldiers had been killed and about 70 wounded troops evacuated to Mogadishu. The figures have not been independently confirmed, and the airport in Baidoa has closed, cutting off flights and making it harder to move the wounded."
+   ],
+   "src": "Reporting summarized from M\u00e9decins Sans Fronti\u00e8res, Africa News and Horn Post, Dec. 8, 2026.",
+   "url": "http://www.africanews.com/2026/12/08/baidoa-somalia-fighting-enters-third-day-as-hospitals-struggle-to-treat-wounded"
+  },
+  "remittances124": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GENEVA",
+   "audio": "https://audio.yeepost.com/remittances124.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/remittances124.mp3",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Remittances",
+   "title": "African Union and IOM Step Up Migration Pact as Remittances Hit $124 Billion",
+   "dek": "Money sent home to Africa reached an estimated $124 billion last year, supporting more than 200 million people, as the African Union and the UN migration agency agreed in Geneva to speed up joint work on mobility, jobs and trade.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg/960px-M-PESA_mobile_money_and_Equity_agent%2C_Nairobi%2C_Kenya.jpg",
+   "alt": "An M-PESA mobile money agent in Nairobi, Kenya",
+   "cap": "An M-PESA mobile money agent in Nairobi, Kenya. Remittances to Africa reached an estimated $124 billion in 2025, the International Organization for Migration said. Photo: Fiona Graham, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 GENEVA \u00b7 Dec 8, 2026",
+   "body": [
+    "The African Union and the International Organization for Migration agreed in Geneva on Monday to speed up joint work on safe and orderly migration across Africa, as money sent home by Africans abroad reached an estimated $124 billion last year.",
+    "The two organizations said remittances supported more than 200 million people and were one of the continent's largest sources of external financing. About 25 million African migrants live in another country on the continent, the IOM said.",
+    "Under the agreement, the AU and the IOM will accelerate their Joint Implementation Plan for 2025 to 2027, which covers cross-border mobility, jobs, trade and investment, and prepare a next phase for 2028. The aim is to make migration a driver of economic growth while protecting the rights and dignity of migrants, the IOM said."
+   ],
+   "src": "Reporting summarized from the International Organization for Migration, Dec. 7, 2026.",
+   "url": "https://www.iom.int/news/african-union-and-iom-strengthen-cooperation-mobility-trade-and-economic-growth"
+  },
+  "waairlinesice": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OLYMPIA",
+   "audio": "https://audio.yeepost.com/waairlinesice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/waairlinesice.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 Immigration",
+   "title": "Washington Governor Asks 11 Airlines to Press ICE to End Airport Enforcement",
+   "dek": "Gov. Bob Ferguson wrote to Alaska, Delta, United and eight other carriers after a father and daughter seeking asylum were detained by ICE on a Seattle jetway in November.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sea-Tac_Airport_International_Terminal_%28South_Satellite%29_aerial_view%2C_2016.jpg/960px-Sea-Tac_Airport_International_Terminal_%28South_Satellite%29_aerial_view%2C_2016.jpg",
+   "alt": "Seattle\u2013Tacoma International Airport seen from above",
+   "cap": "Seattle\u2013Tacoma International Airport, where a father and daughter were detained by ICE agents in November as they boarded a flight. Photo: SounderBruce, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 OLYMPIA \u00b7 Dec 8, 2026",
+   "body": [
+    "Washington Governor Bob Ferguson has asked 11 airlines to press the federal government to end civil immigration enforcement at airports, after a father and daughter seeking asylum were detained by ICE agents as they boarded a flight in Seattle last month.",
+    "Ferguson sent the letters on Monday, Dec. 7, to Alaska Airlines, American Airlines, Delta Air Lines, Frontier Airlines, Hawaiian Airlines, JetBlue Airways, Southwest Airlines, Sun Country Airlines, United Airlines, Allegiant Air and SkyWest Airlines. He asked each carrier to write to the administration asking it to stop civil immigration enforcement in airports.",
+    "The request followed the Nov. 21 detention of Ricardo Larrondo Mendoza and his daughter, Sofia Larrondo Hernandez Mejia, at Seattle\u2013Tacoma International Airport. Masked, plainclothes ICE agents detained them on the jetway as they boarded Alaska Airlines Flight 1306, Ferguson's office said. Both had lived in the United States since arriving from Mexico in 2015 and were seeking asylum; they have been held at a detention facility in Tacoma.",
+    "Washington's congressional delegation said in a Dec. 4 letter that the two entered the country lawfully, had valid work authorization when arrested and had no criminal record, and that Hernandez Mejia is married to a U.S. citizen and had filed paperwork to adjust her status. Ferguson's letter does not order ICE to stop \u2014 the governor has no authority over federal agencies \u2014 and both detainees have filed court petitions challenging their arrests."
+   ],
+   "src": "Reporting summarized from VisaVerge, Dec. 8, 2026.",
+   "url": "https://www.visaverge.com/airlines/washington-governor-asks-11-airlines-urge-ice-end-airport/"
+  },
+  "unappeal37": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GENEVA",
+   "audio": "https://audio.yeepost.com/unappeal37.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unappeal37.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Humanitarian Aid",
+   "title": "UN Seeks $37 Billion for 2027 Aid as Ebola and El Ni\u00f1o Drive Needs Higher",
+   "dek": "The United Nations launched its largest-ever humanitarian appeal on Monday, aiming to reach 148 million people in 41 countries \u2014 13 million more than this year \u2014 as funding falls far short.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/United_Nations_Office_at_Geneva-_The_All%C3%A9e_des_Nations-_Flags_of_the_member_nations-_Geneva-_Switzerland-20150915.jpg/960px-United_Nations_Office_at_Geneva-_The_All%C3%A9e_des_Nations-_Flags_of_the_member_nations-_Geneva-_Switzerland-20150915.jpg",
+   "alt": "Flags of member nations at the United Nations Office at Geneva",
+   "cap": "Flags of member nations at the United Nations Office at Geneva. The UN launched a $37 billion appeal for 2027 on Monday. Photo: Mhsheikholeslami, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 GENEVA \u00b7 Dec 8, 2026",
+   "body": [
+    "The United Nations and its partners launched a $37 billion appeal on Monday to deliver humanitarian aid to 148 million people in 41 countries next year, as conflicts, disease and extreme weather drive needs to a new high.",
+    "The appeal, set out in the Global Humanitarian Overview for 2027, is $4 billion larger than this year's $33 billion request and aims to reach 13 million more people. The largest appeals are for the occupied Palestinian territory at $4.6 billion, Sudan at $3.3 billion, Syria at $2.9 billion and Ukraine at $2.7 billion.",
+    "UN aid chief Tom Fletcher urged donors to fund the plan fully, flexibly and fast, noting that the 2026 appeal is only about 46 percent funded and that 31 million people in severe need received no aid at all this year. The UN pointed to the Ebola epidemic spreading in eastern Congo and a strong El Ni\u00f1o ahead as reasons the need will keep growing."
+   ],
+   "src": "Reporting summarized from UN News and Reuters, Dec. 7, 2026.",
+   "url": "https://news.un.org/en/story/2026/12/1168943"
+  },
+  "scotusvoterpurge": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/scotusvoterpurge.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusvoterpurge.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Supreme Court",
+   "title": "Supreme Court Weighs Last-Minute Voter Purges in Case With 2028 Stakes",
+   "dek": "The justices hear arguments Tuesday on Arizona's voter registration laws, testing how far states can go to keep non-citizens off the rolls without shutting out eligible voters.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Supreme_Court_from_Library_of_Congress.jpg/960px-Supreme_Court_from_Library_of_Congress.jpg",
+   "alt": "The U.S. Supreme Court building in Washington",
+   "cap": "The U.S. Supreme Court building in Washington, where the justices hear arguments Tuesday on Arizona's voter registration laws. Photo: Packer1028, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The Supreme Court hears arguments on Tuesday in a closely watched case on how far states can go to keep non-citizens off the voter rolls, a dispute with direct consequences for the 2028 elections.",
+    "The case challenges Arizona's voter registration laws, testing how federal law balances state efforts to prevent non-citizens from voting against the risk of shutting out eligible voters through last-minute purges of the rolls.",
+    "The justices' decision could set the rules for voter registration challenges across the country as both parties prepare for the next presidential race."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
+  },
   "sanantonioquestions": {
    "time": "9:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 9:00 AM CST",
@@ -11642,6 +11795,12 @@
  },
  "lists": {
   "top": [
+   "laportehydrogen",
+   "baidoaday3",
+   "remittances124",
+   "waairlinesice",
+   "unappeal37",
+   "scotusvoterpurge",
    "sanantonioquestions",
    "hisdtrustees",
    "accordsyearone",
@@ -12020,6 +12179,8 @@
    "scotus"
   ],
   "politics": [
+   "scotusvoterpurge",
+   "waairlinesice",
    "schumeragenda",
    "pentagonukraine",
    "thirdcountryreport",
@@ -12150,6 +12311,7 @@
    "envoys"
   ],
   "business": [
+   "remittances124",
    "nasdaqovernight",
    "japangdp",
    "goldfields",
@@ -12187,6 +12349,7 @@
    "ford"
   ],
   "houston": [
+   "laportehydrogen",
    "hinojosalocal",
    "hisdtrustees",
    "sanantonioquestions",
@@ -12231,6 +12394,8 @@
    "foofighters"
   ],
   "world": [
+   "unappeal37",
+   "baidoaday3",
    "tinubug20",
    "accordsyearone",
    "afdsaxonywin",
@@ -12866,6 +13031,12 @@
   "hinojosalocal": 1,
   "thirdcountryreport": 1,
   "pentagonukraine": 1,
-  "schumeragenda": 1
+  "schumeragenda": 1,
+  "laportehydrogen": 1,
+  "baidoaday3": 1,
+  "remittances124": 1,
+  "waairlinesice": 1,
+  "unappeal37": 1,
+  "scotusvoterpurge": 1
  }
 }
