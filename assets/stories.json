@@ -1,5 +1,137 @@
 {
  "articles": {
+  "plateautroops": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "audio": "https://audio.yeepost.com/plateautroops.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plateautroops.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Tinubu Orders Troop Surge and a New Offensive After Plateau Killings; Toll Counts Differ",
+   "dek": "President Bola Tinubu ordered more soldiers into Plateau State and a review of military commanders after attacks in Barkin Ladi killed dozens. The army launched Operation Rhino Fury, while Amnesty International demanded justice for the victims.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Nigerian_Army_Soldiers_participate_in_a_live-fire_exercise_as_part_of_FLINTLOCK_20_%2850111205042%29.jpg/960px-Nigerian_Army_Soldiers_participate_in_a_live-fire_exercise_as_part_of_FLINTLOCK_20_%2850111205042%29.jpg",
+   "alt": "Nigerian Army soldiers take part in a live-fire exercise",
+   "cap": "Nigerian Army soldiers during a live-fire exercise. President Bola Tinubu has ordered more troops into Plateau State after attacks in Barkin Ladi killed dozens. Photo: USAFRICOM / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST AFRICA DESK \u00b7 ABUJA \u00b7 Dec 8, 2026",
+   "body": [
+    "President Bola Tinubu ordered more soldiers into Plateau State and a sweeping review of military operations on Monday after armed attacks in Barkin Ladi killed dozens of people and destroyed more than 2,000 houses. Tinubu gave the order at the Presidential Villa in Abuja after meeting Plateau Governor Caleb Mutfwang and Defence Minister Christopher Musa, who said the president was dissatisfied with the return of violence after the state had made progress toward peace.",
+    "The Nigerian Army said it has deployed two additional battalions with combat support equipment and launched a new offensive, code-named Operation Rhino Fury, to track down the gunmen. The Inspector-General of Police ordered four more police units to the affected communities. Two soldiers with Operation Enduring Peace were killed while responding to distress calls, the army said.",
+    "The death toll remains disputed. The Berom Youth Moulders Association said 106 people had been buried after eight more bodies were recovered, with three still missing and more than 10,000 displaced. Church and aid groups had earlier put the toll at 134. Amnesty International, which counted at least 80 dead in seven villages, said the attacks exposed \"the continuing failure of the Nigerian authorities to protect people from repeated violence\" and demanded prompt, independent investigations.",
+    "Tinubu also directed intelligence agencies to identify and arrest those behind the attacks, including alleged sponsors and collaborators. Musa said the president ordered a review of troop deployments, the performance of field commanders and existing strategies, and warned that political ambitions must not be pursued \"through the killing of innocent citizens.\" The attacks, which ran from December 3 to 5, came as preparations gather pace for Nigeria's 2027 general election."
+   ],
+   "src": "Reporting summarized from BusinessDay, Amnesty International, THISDAY and ThePress, Dec. 8, 2026.",
+   "url": "https://businessday.ng/news/article/plateau-killings-tinubu-meets-mutfwang-musa-orders-fresh-military-deployment/"
+  },
+  "uksocialban": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "https://audio.yeepost.com/uksocialban.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/uksocialban.mp3",
+   "cat": "tech",
+   "kicker": "Technology \u00b7 Social Media",
+   "title": "Britain Sets May 26, 2027 Start for Under-16 Social Media Ban Covering About 200 Sites",
+   "dek": "The British government laid regulations in Parliament on Tuesday that will bar under-16s from social media, with age checks enforced by the platforms and fines of up to \u00a318 million or 10 percent of global revenue for companies that fail to comply.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg/960px-At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg",
+   "alt": "Westminster Bridge and the Palace of Westminster in London",
+   "cap": "Westminster Bridge and the Palace of Westminster in London. Britain's under-16 social media ban takes effect on May 26, 2027. Photo: Mike Peel / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST TECH DESK \u00b7 LONDON \u00b7 Dec 8, 2026",
+   "body": [
+    "Britain will ban children under 16 from social media from May 26, 2027, the government announced on Tuesday, laying regulations in Parliament that will require platforms to use age checks to keep younger teenagers off their services. About 200 services are expected to fall under the rules, including YouTube, Instagram, Facebook, X, TikTok, Snapchat, Reddit, Threads, Twitch, Discord and Pinterest.",
+    "The duty will fall on the platforms, not on parents, and companies that fail to enforce it face fines of up to \u00a318 million or 10 percent of their worldwide revenue, with the possibility of being blocked in Britain altogether. The regulator Ofcom will oversee enforcement and publish its list of services in scope by May 7, 2027, after the largest platforms tell it by late April whether they meet the criteria \u2014 services that let users view each other's content and use features such as infinite scrolling, algorithm-recommended content and time-limited posts.",
+    "Messaging apps such as WhatsApp, gaming, music, news and e-commerce services are exempt. A second set of regulations due by May 2027 is expected to add curbs on under-16s communicating with strangers and livestreaming, overnight curfews, and autoplay switched off by default for 16- and 17-year-olds.",
+    "Britain is following Australia, which barred under-16s from social media in December 2025. Meta said this week it had removed more than 1.5 million accounts belonging to Australian children since the ban took effect, though Australia's regulator found many teenagers were still getting online. The British government says nine in 10 parents back a ban."
+   ],
+   "src": "Reporting summarized from the Associated Press, Engadget and the UK Department for Culture, Media and Sport, Dec. 8, 2026.",
+   "url": "https://www.engadget.com/2339842/uk-to-implement-under-16-social-media-ban-in-may-2027/"
+  },
+  "sanantonioaccounts": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "https://audio.yeepost.com/sanantonioaccounts.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanantonioaccounts.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Witnesses Dispute ICE Account of San Antonio Shooting; Two Relatives Who Saw It Were Detained",
+   "dek": "Jos\u00e9 Marcos Izaguirre Cardoza, 48, remains intubated after Friday's shooting at a north San Antonio shopping center. Witnesses say he was running away with empty hands; ICE says he fought with an agent. His brother and cousin, who saw the shooting, are now in ICE custody in Pearsall.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/San_Antonio_May_2018_8_%28Tower_of_the_Americas%29.jpg/960px-San_Antonio_May_2018_8_%28Tower_of_the_Americas%29.jpg",
+   "alt": "The Tower of the Americas in San Antonio",
+   "cap": "The Tower of the Americas in San Antonio. A Honduran man shot by an ICE officer at a north-side shopping center on Friday remains in hospital, as witnesses dispute the agency's account of the shooting. Photo: Michael Barera / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 8, 2026",
+   "body": [
+    "Jos\u00e9 Marcos Izaguirre Cardoza, 48, was shot by an Immigration and Customs Enforcement officer on Friday at a shopping center on San Antonio's north side, and he remains in hospital in critical but stable condition after surgery, his lawyer said. He was intubated, and he is married to a U.S. citizen with two adult children who are also citizens.",
+    "ICE said its agents were carrying out an operation targeting a previously removed person with a final order of removal. After a vehicle stop, the agency said, the man fled on foot and got into a \u201cphysical altercation\u201d with an agent, and a second officer fired, striking him in the shoulder. ICE has not explained what it meant by a physical altercation and did not answer follow-up questions. CNN said it has not independently verified the agency's account, and San Antonio police are conducting their own concurrent investigation.",
+    "Witnesses told a different story. Chris McHatton, who owns a kickboxing studio in the area, said she saw a masked agent chase the man, push him against the storefront windows, and then a second agent draw his gun and aim at him as he ran away. She said his hands were visibly empty, she heard no command to stop, and the shooting \u201cwas completely unnecessary. There's no justification for what happened.\u201d Bystanders called an ambulance, which arrived more than 20 minutes later, McHatton said. In video obtained by CNN, the wounded man told bystanders, \u201cI'm going to die.\u201d",
+    "The two relatives who ran into McHatton's studio shouting \u201cICE, ICE, ICE!\u201d \u2014 Izaguirre Cardoza's brother and cousin \u2014 were detained by ICE a few hours after the shooting and moved to a detention center in Pearsall, about 55 miles southwest of San Antonio. His brother, Jos\u00e9 Henry Oraldo Izaguirre-Vasquez, has never been deported and his immigration case was dismissed in 2023, his lawyer said. His cousin, Amalia Liceth Vasquez-Elvir, has a deportation order her lawyers plan to appeal. U.S. Rep. Joaquin Castro said the two \u201cneed to protect them because they are witnesses to the shooting,\u201d and San Antonio police said Monday they are helping the relatives apply for U visas, given to certain people assisting in criminal investigations.",
+    "The shooting is at least the fourth ICE shooting in Texas this year. Izaguirre Cardoza's lawyer, Raed Gonzalez, said his client had an encounter with immigration authorities in 2008 but was returned to Mexico, not Honduras, which he said suggests there was no deportation order \u2014 raising the possibility that agents targeted the wrong person. As of Monday, ICE had not contacted the legal team, Gonzalez said. Protesters gathered at San Antonio City Hall on Saturday, and local leaders have demanded transparency and the preservation of any body-camera footage."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/us/san-antonio-ice-shooting-raise-questions"
+  },
+  "brooklyncharges": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "https://audio.yeepost.com/brooklyncharges.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/brooklyncharges.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 New York",
+   "title": "Two Teens Face Murder Charges in Brooklyn Chef's Death as National Guard Heads to 35 More Subway Stations",
+   "dek": "The 13-year-old, who was 12 at the time of the attack, will be tried in Family Court and faces at most 18 months in a juvenile facility. The 17-year-old is charged as an adult and could face life in prison.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Fort_Hamilton_Parkway_Station.jpg/960px-Fort_Hamilton_Parkway_Station.jpg",
+   "alt": "The Fort Hamilton Parkway subway station in Brooklyn",
+   "cap": "The Fort Hamilton Parkway station in Brooklyn, where flowers mark the spot where chef Liang Jie Cai was beaten on Thanksgiving Eve. Photo: Kidfly182 / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST POLITICS DESK \u00b7 NEW YORK \u00b7 Dec 8, 2026",
+   "body": [
+    "Two teenage boys, ages 13 and 17, learned on Monday that they will face murder charges in the death of Liang Jie Cai, a 42-year-old chef who was beaten on a Brooklyn subway on Thanksgiving Eve and died last week after being taken off life support. They face two counts of second-degree murder and manslaughter, charged under two legal theories: that they intended to kill Liang, and that they recklessly showed a \u201cdepraved indifference to human life,\u201d according to New York law.",
+    "The gap in age means the two boys face profoundly different paths. The 13-year-old, who was 12 at the time of the attack, will be tried in Family Court as one of the city's youngest offenders and faces a maximum of 18 months in a juvenile facility if the allegations are proven, though the city could seek one-year extensions until he turns 18. The 17-year-old was indicted by a grand jury, is charged as an adult, and could face life in prison. He is expected to be arraigned next Monday. A 15-year-old girl who was with them saw her charges reduced on Monday to attempted assault, theft of services and menacing.",
+    "Authorities say the boys repeatedly punched and kicked Liang in the face on a northbound D train in Brooklyn around 9:20 p.m. on November 25, leaving the Chinese immigrant with a brain bleed and a fractured skull. Prosecutors said the younger boy ripped Liang's hat from his head before \u201cstomping his neck with the force of his entire body.\u201d Liang, known to loved ones as \u201cJacky,\u201d worked 11-hour days at a local restaurant to support his family, and he was paralyzed and placed in a medically induced coma. Brooklyn District Attorney Eric Gonzalez said he has never encountered a case with such a young murder suspect, calling the boys' alleged actions \u201chorrific.\u201d",
+    "The killing has brought a surge of security to the subway. The NYPD said it has added 100 officers to its daily deployment in the transit system, and Gov. Kathy Hochul said Tuesday she is sending National Guard troops to 35 more stations, expanding their presence to more than 200 stations citywide, with another 300 troops training for possible future deployments. There have been 10 homicides in the transit system so far this year, including Liang's death \u2014 already equal to the full-year totals in 2022 and 2024, and more than double the four recorded in all of 2025. Major crime in the transit system is up 3.9 percent through November.",
+    "President Donald Trump called the attack \u201cvicious\u201d on Monday and insisted \u201cthere has to be retribution,\u201d saying of the 13-year-old: \u201cThis kid is an animal, okay? \u2026 He should pay a much bigger price.\u201d Prosecutors said they have not found evidence to pursue hate crime charges, but the district attorney on Monday asked anyone with possible evidence of bias to come forward. Stop AAPI Hate said the attack \u201chas brought back gut-wrenching memories of when anti-Asian hate and violence surged during the COVID-19 pandemic.\u201d The 13-year-old and the 15-year-old are due back in Family Court on December 10."
+   ],
+   "src": "Reporting summarized from CNN and Fox News, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges"
+  },
+  "megaspeed": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "https://audio.yeepost.com/megaspeed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/megaspeed.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Technology \u00b7 AI Chips",
+   "title": "U.S. Charges Megaspeed Executive in Scheme to Funnel Nvidia AI Chips to China",
+   "dek": "The indictment unsealed Tuesday says Shuwei Shao used front companies to hide that servers carrying Nvidia's advanced AI chips were bound for Megaspeed and customers tied to China's military \u2014 undercutting what Nvidia's chief told Congress last week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg/960px-MSI_GeForce_RTX_3070_VENTUS_3X_OC.jpg",
+   "alt": "A Nvidia graphics card",
+   "cap": "A Nvidia graphics card. The Justice Department says servers carrying the company's advanced AI chips were diverted to China through front companies. Photo: TheStriker / Wikimedia Commons, CC BY 4.0.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NEW YORK \u00b7 Dec 8, 2026",
+   "body": [
+    "An executive who \u201cworked on behalf of\u201d Singapore-based cloud computing company Megaspeed orchestrated a scheme to funnel servers equipped with Nvidia's advanced artificial intelligence chips to China, according to a Justice Department indictment unsealed on Tuesday. The indictment offers the clearest indication yet from the Trump administration that Megaspeed was involved in efforts to circumvent U.S. export restrictions and get the coveted processors into China.",
+    "Shuwei Shao, a Chinese national, along with two other defendants, worked \u201cto bypass\u201d U.S. compliance \u201cand deceive U.S. authorities to place orders on behalf of Megaspeed and its customers in China,\u201d including some with ties to the Chinese military, according to the court filing. Shao sought to buy servers containing Nvidia chips \u201cthrough various companies when, in fact \u2026 Megaspeed was the downstream buyer,\u201d the indictment says. Shao remains a fugitive, according to court documents.",
+    "The allegations put renewed scrutiny on Megaspeed, the company formerly run by Alice Huang, an executive with suspected ties to China with whom Nvidia chief executive Jensen Huang had an extramarital affair. Huang is not named in the indictment or accused of wrongdoing, but a person familiar with the matter identified her to CNN as \u201cOwner-1,\u201d described as the former \u201cdirector and managing director\u201d of Megaspeed who \u201cmaintained a leadership role at the company.\u201d Federal prosecutors continue to probe her alleged involvement. Jensen Huang told lawmakers last week that his company had not found evidence that Megaspeed diverted its chips to China; the indictment alleges otherwise, calling Megaspeed a \u201cSingapore-based company that purports to provide legitimate cloud computing services but also facilitates the diversion of export-controlled (AI) technology to China.\u201d",
+    "The new charges are part of a long-standing case out of the Southern District of New York, which previously charged the co-founder of Super Micro Computer and two others with illegally exporting $2.5 billion worth of Nvidia chips to China in a scheme involving a pass-through company, dummy servers and hair dryers used to remove serial numbers the day before a visit from the Commerce Department's Bureau of Industry and Security. Wally Liaw, the Super Micro co-founder, has pleaded not guilty and is set to go on trial in May; a broker, Willy Sun, pleaded guilty and is cooperating. According to the Justice Department, Shao operates multiple companies, including one that helps develop Chinese missile and radar systems. Nvidia said in a statement: \u201cWe are cooperating with the U.S. government and law enforcement to aid its work on this matter.\u201d Nvidia put Megaspeed on a no-sell list in 2025, the Justice Department said."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment"
+  },
   "uninquirykivu": {
    "time": "1:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 1:00 PM CST",
@@ -12188,6 +12320,11 @@
  },
  "lists": {
   "top": [
+   "plateautroops",
+   "uksocialban",
+   "sanantonioaccounts",
+   "brooklyncharges",
+   "megaspeed",
    "uninquirykivu",
    "metrocutbacks",
    "hisdchoice",
@@ -12587,6 +12724,7 @@
    "scotus"
   ],
   "politics": [
+   "brooklyncharges",
    "housefunding",
    "scotushearing",
    "icedeportlpr",
@@ -12724,6 +12862,7 @@
    "envoys"
   ],
   "business": [
+   "megaspeed",
    "fedmeeting",
    "remittances124",
    "nasdaqovernight",
@@ -12763,6 +12902,7 @@
    "ford"
   ],
   "houston": [
+   "sanantonioaccounts",
    "hisdchoice",
    "metrocutbacks",
    "laportehydrogen",
@@ -12810,6 +12950,7 @@
    "foofighters"
   ],
   "world": [
+   "plateautroops",
    "uninquirykivu",
    "auonlineviolence",
    "ukunscseats",
@@ -12987,6 +13128,7 @@
    "mlblockout"
   ],
   "tech": [
+   "uksocialban",
    "microsoftai",
    "nsaencryption",
    "nytspacex",
@@ -13475,6 +13617,11 @@
   "metrocutbacks": 1,
   "hisdchoice": 1,
   "scotushearing": 1,
-  "housefunding": 1
+  "housefunding": 1,
+  "sanantonioaccounts": 1,
+  "brooklyncharges": 1,
+  "megaspeed": 1,
+  "plateautroops": 1,
+  "uksocialban": 1
  }
 }
