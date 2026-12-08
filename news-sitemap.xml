@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=caribstrike6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>U.S. Strike Kills Six Aboard Suspected Drug Boat in the Caribbean</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dojplanemoscow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>Justice Department Jet Makes Unannounced Hour-Long Stop in Moscow, Then Flies Back to Riga</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=crimearesort</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>U.S. Envoys Pitched Turning Crimea Into a Luxury Resort in Russia Peace Talks, Post Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=machadooil</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>White House Warns Machado: Don&#x27;t Touch U.S.-Brokered Venezuela Oil Deals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=amberkhan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>Houston Police Lieutenant Charged in July Hit-and-Run, Accused of Hiding the Damage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=odumodublvck</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T17:00:00-06:00</news:publication_date>
+      <news:title>Odumodublvck Closes His Trilogy With a Deluxe &#x27;Industry Machine&#x27; — Eight New Tracks, One With mgk</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=trumptroops</loc>
     <news:news>
       <news:publication>
