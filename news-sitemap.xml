@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=sanantonioda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>Bexar County Prosecutor Opens Separate Inquiry Into ICE Shooting in San Antonio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zinoleesky</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>Zinoleesky Goes Independent With &#x27;Euphoria,&#x27; Leading a Stacked Detty December Release Week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumpentitled</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>Trump Says He Is &#x27;Entitled&#x27; to Spend TikTok Settlement Money on His Washington Memorials</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=measlescdc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>States Urge CDC to Raise Measles Death Toll and Adopt a New Definition</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=canadaexercises</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>U.S. Plans to Oust Canadian Military From Key American-Led Exercises</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=polymarket</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>Special Forces Soldier Goes on Trial Over $400,000 in Bets on the Maduro Raid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uberbirth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T23:00:00-06:00</news:publication_date>
+      <news:title>Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=texasbordermoney</loc>
     <news:news>
       <news:publication>
