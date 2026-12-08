@@ -1,5 +1,179 @@
 {
  "articles": {
+  "sanantonioda": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "assets/audio/sanantonioda.mp3",
+   "audio_fr": "assets/audio/fr/sanantonioda.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Bexar County Prosecutor Opens Separate Inquiry Into ICE Shooting in San Antonio",
+   "dek": "District Attorney Joe Gonzales assigned veteran investigators to work with San Antonio police on whether the federal agent who shot Jos\u00e9 Marcos Izaguirre was justified, as a congressman demanded body-camera video and a fully transparent investigation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bexar_County_Court_House_perspective.jpg/960px-Bexar_County_Court_House_perspective.jpg",
+   "alt": "The Bexar County Courthouse in San Antonio",
+   "cap": "The Bexar County Courthouse in San Antonio. District Attorney Joe Gonzales has opened a separate investigation into the ICE shooting of Jos\u00e9 Marcos Izaguirre. Photo: Nima Kasraie, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 7, 2026",
+   "body": [
+    "Bexar County District Attorney Joe Gonzales said Monday his office will launch a separate investigation into whether the ICE agent was justified in shooting and wounding Jos\u00e9 Marcos Izaguirre, a 48-year-old Honduran man, on Friday on the city's north side. \"To ensure a thorough review of this incident, I have assigned several veteran investigators to collaborate with the San Antonio Police Department on a separate investigation to determine whether the federal agent's actions were justified and identify next steps,\" Gonzales said in a statement.",
+    "ICE said two of its agents conducted a vehicle stop on a man they said was in the country illegally, and that he tried to flee on foot when confronted, then got into a physical altercation with one of the agents, leading a second agent to shoot him. Witness accounts contradict ICE's description of the incident, said Representative Joaquin Castro, whose district includes part of San Antonio. Castro wrote Monday to Homeland Security Secretary Markwayne Mullin and acting ICE Director David Venturella demanding a \"fully transparent, independent investigation\" and the release of any body-camera footage and other evidence.",
+    "Homeland Security Investigations, part of ICE, is leading a federal investigation, while San Antonio police are running their own probe. Police Chief Jesse Salame said Monday the department's investigation would determine whether any ICE agents violated state criminal law. Izaguirre was in fair condition on Monday, local media reported, after surgery over the weekend."
+   ],
+   "src": "Reporting summarized from Reuters and The Washington Post, Dec. 7, 2026.",
+   "url": "https://www.reuters.com/legal/government/district-attorney-launch-separate-probe-into-ice-agents-shooting-man-texas-2026-12-08/"
+  },
+  "zinoleesky": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/zinoleesky.mp3",
+   "audio_fr": "assets/audio/fr/zinoleesky.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Zinoleesky Goes Independent With 'Euphoria,' Leading a Stacked Detty December Release Week",
+   "dek": "The Nigerian star's first project as an independent artist features Adekunle Gold on \"Fast Fast,\" as Flavour, Boj, Bella Shmurda and more crowd the busiest month of the Nigerian music calendar.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Music_concert_in_Lagos_Nigeria.jpg/960px-Music_concert_in_Lagos_Nigeria.jpg",
+   "alt": "A music concert crowd in Lagos, Nigeria",
+   "cap": "A concert crowd in Lagos. Zinoleesky's \"Euphoria\" leads a crowded week of new Nigerian releases ahead of Detty December. Photo: Jibrin Reuben, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Zinoleesky released \"Euphoria\" on Friday, December 4, his first project as an independent artist. The track to head for first is \"Fast Fast\" with Adekunle Gold, where street-pop meets Afro-fusion.",
+    "It was a stacked week for new Nigerian music. Flavour released \"Mmuo,\" an Afro-highlife track named after the Igbo word for spirit; Bella Shmurda released \"Shonba,\" a street-pop single made for the club; Boj released \"Into You\" with Kunmie, from his six-track EP \"Comfort Zone Vol 1\"; Majeeed released \"Gawu,\" swapping ballads for a festive dance tune; and Rii, the producer alias of Pheelz, released \"Idinma\" from the four-track EP \"Friistyle '26.\"",
+    "The releases land as December, the busiest month of the Nigerian music calendar, fills dancefloors at home and across the diaspora \u2014 with Odumodublvck's deluxe edition, which added eight songs including \"Abiku\" with mgk, arriving in the same stretch."
+   ],
+   "src": "Reporting summarized from Pulse Nigeria, Dec. 7, 2026.",
+   "url": "https://rufftouchmovement.com/2026/12/07/zinoleesky-euphoria-independent-adekunle-gold-new-afrobeats/"
+  },
+  "trumpentitled": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumpentitled.mp3",
+   "audio_fr": "assets/audio/fr/trumpentitled.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 White House",
+   "title": "Trump Says He Is 'Entitled' to Spend TikTok Settlement Money on His Washington Memorials",
+   "dek": "Speaking on the Kennedy Center Honors red carpet, the president defended using $300 million from legal settlements \u2014 including TikTok's children's-privacy case \u2014 to fund his triumphal arch and other projects, as the Justice Department insists the plan was vetted and is legal.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Arlington_Memorial_Bridge_%28355eed11-7ede-4129-b932-9f7d585acd19%29.jpg/960px-Arlington_Memorial_Bridge_%28355eed11-7ede-4129-b932-9f7d585acd19%29.jpg",
+   "alt": "Arlington Memorial Bridge over the Potomac River",
+   "cap": "Arlington Memorial Bridge, at the far end of which the president's proposed triumphal arch would stand. Trump says he is entitled to spend settlement money on the arch and other projects. Photo: National Park Service, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump said Monday he is entitled to use money from legal settlements to pay for his Washington building projects, defending a plan to steer $300 million \u2014 including funds from TikTok's settlement over children's privacy \u2014 toward his proposed triumphal arch and other monuments. \"I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington,\" Trump said on the red carpet ahead of the 49th Annual Kennedy Center Honors.",
+    "The administration insists the plan was thoroughly vetted by the Justice Department and found to be legal, and that redirecting settlement funds to other priorities is normal. Attorney General Todd Blanche told reporters that Congress has given the Justice Department settlement authority. Vice President JD Vance praised the idea, saying the government had generously saved taxpayers from footing the bill.",
+    "The plan, first reported by The Washington Post and The New York Times, has set off a fresh furor over self-dealing in Trump's second term. Trump also warned Monday that if Congress fails to pass his record defense budget and a spending standoff leads to a shutdown, he would pull U.S. troops from Europe, NATO, Asia and Africa. The Honors ceremony itself moved this year from the Kennedy Center's Opera House to Capital One Arena, two miles away, while the center closes for renovations."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/politics/trump-tiktok-money-arch-government-shutdown"
+  },
+  "measlescdc": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/measlescdc.mp3",
+   "audio_fr": "assets/audio/fr/measlescdc.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Health",
+   "title": "States Urge CDC to Raise Measles Death Toll and Adopt a New Definition",
+   "dek": "State epidemiologists called on the federal health agency to reconcile conflicting death counts by year's end, after months of tension between state and federal officials over how a measles death is counted.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/MMR_vaccine.jpg/960px-MMR_vaccine.jpg",
+   "alt": "A measles, mumps and rubella vaccine",
+   "cap": "A measles, mumps and rubella vaccine. States say the CDC should count measles deaths the same way they do. Photo: Whispyhistory, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 7, 2026",
+   "body": [
+    "State epidemiologists have urged the Centers for Disease Control and Prevention to raise the official measles death toll and adopt a new definition of what counts as a measles death, calling on the agency to reconcile conflicting counts by the end of the year. The appeal follows months of tension between state and federal officials over the numbers.",
+    "State health departments have reported at least 17 measles-associated deaths in 2026 \u2014 the most in a single year since 1991 \u2014 while the federal dashboard lists 12. The Council of State and Territorial Epidemiologists has been pressing for a single definition so deaths are counted the same way in every state.",
+    "The dispute matters because the toll shapes how the public understands the worst U.S. measles year in decades. The CDC has said it counts deaths differently from some states, and the two sides have traded conflicting figures for months."
+   ],
+   "src": "Reporting summarized from The Washington Post and CNN, Dec. 7, 2026.",
+   "url": "https://www.washingtonpost.com/health/2026/12/07/states-urge-cdc-raise-measles-death-toll-adopt-new-definition/"
+  },
+  "canadaexercises": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/canadaexercises.mp3",
+   "audio_fr": "assets/audio/fr/canadaexercises.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 U.S. & Canada",
+   "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+   "dek": "Internal Pentagon communications reviewed by The New York Times show the Defense Department drafting plans to remove Canadian forces from some U.S.-hosted exercises and war games, in a historic low for two militaries that have fought side by side since World War II.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Canadian_Armed_Forces_host_U_S_Army%2C_Romanian_Armed_Forces_for_Remembrance_Day_%284892881%29.jpg/960px-Canadian_Armed_Forces_host_U_S_Army%2C_Romanian_Armed_Forces_for_Remembrance_Day_%284892881%29.jpg",
+   "alt": "Canadian service members stand in formation with U.S. and Romanian troops at a Remembrance Day ceremony",
+   "cap": "Canadian service members with U.S. and Romanian troops at a Remembrance Day ceremony in Romania in 2018. The Pentagon is now drafting plans to remove Canadian forces from some U.S.-led exercises. Photo: Sgt. Thomas Calvert, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The U.S. Department of Defense has drafted plans to remove the Canadian Armed Forces from some U.S.-led military exercises and war games, according to internal communications reviewed by The New York Times. The documents detail a deepening rift between two militaries that have worked in close cooperation for decades and jointly operate air defense over the two nations and the Arctic.",
+    "The communications build on a memo issued November 13 by Defense Secretary Pete Hegseth that barred U.S. military personnel from social activities, conferences and events organized by Canadian counterparts. An email sent December 3 by Col. Alexandra Weiskopf, the Pentagon's director of press operations, said select combatant commands would eliminate Canadian participation in U.S.-hosted exercises. A separate three-page memo from November 23 also addressed the removal of Canadian personnel.",
+    "The changes would not affect NATO joint operations or NORAD, the joint aerospace command the two countries share. But the neighbors, top trading partners and allies since World War II, are at a historic low in their relationship \u2014 Prime Minister Mark Carney told the Times in September that he had contemplated the possibility of the United States taking military action against Canada. Canada's chief of defense staff, Gen. Jennie Carignan, declined to discuss the matter in a November 22 interview."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
+  },
+  "polymarket": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/polymarket.mp3",
+   "audio_fr": "assets/audio/fr/polymarket.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Courts",
+   "title": "Special Forces Soldier Goes on Trial Over $400,000 in Bets on the Maduro Raid",
+   "dek": "Master Sgt. Gannon Ken Van Dyke is accused of using classified information from planning the secret operation to capture Venezuela's Nicol\u00e1s Maduro to place 13 winning bets on Polymarket, in the first case of its kind to reach a jury.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Thurgood_Marshall_United_States_Courthouse_%2855314071684%29.jpg/960px-Thurgood_Marshall_United_States_Courthouse_%2855314071684%29.jpg",
+   "alt": "The Thurgood Marshall United States Courthouse in Manhattan",
+   "cap": "The Thurgood Marshall United States Courthouse in Manhattan, where Master Sgt. Gannon Van Dyke's trial opened on Monday. Photo: Ajay Suresh, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "A U.S. Army Special Forces soldier accused of making more than $400,000 by betting on the military operation to capture Venezuelan President Nicol\u00e1s Maduro went on trial Monday in Manhattan, in the first case of its kind involving prediction markets to reach a jury. Master Sgt. Gannon Ken Van Dyke, 38, has pleaded not guilty to wire fraud, theft of nonpublic government information and using confidential government information for personal gain.",
+    "Prosecutors say Van Dyke, who helped plan and execute the secret mission known as Operation Absolute Resolve, opened a Polymarket account on December 26 under the handle Burdensome-Mix and placed about $33,000 in bets between December 27 and January 2 that U.S. forces would enter Venezuela and Maduro would be out of power by the end of January. The markets at the time gave those outcomes only a small chance, so the 13 \"yes\" bets paid out more than $400,000.",
+    "Van Dyke had signed nondisclosure agreements covering the planning and execution of the operation as recently as December 8, 2025, prosecutors say. U.S. forces captured Maduro in a predawn raid in Caracas on January 3, and Van Dyke was later photographed aboard the USS Iwo Jima, the ship to which Maduro was first brought. His lawyers say he was placing bets, not trading swaps, and the trial, expected to last less than two weeks, may reveal new details about the operation. Maduro, who has pleaded not guilty to narcoterrorism charges, is due in court December 17 to argue he is immune from prosecution."
+   ],
+   "src": "Reporting summarized from CNN and the Wall Street Journal, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/trial-for-us-soldier-who-bet-on-maduro-raid-on-polymarket"
+  },
+  "uberbirth": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/uberbirth.mp3",
+   "audio_fr": "assets/audio/fr/uberbirth.mp3",
+   "cat": "stories",
+   "kicker": "U.S. \u00b7 New York",
+   "title": "Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
+   "dek": "St. John's Episcopal Hospital in Queens sent a woman in labor home, and she delivered her baby in a rideshare car \u2014 a case that lands as the hospital was already facing allegations of mismanagement and dysfunction.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/(USA-New_York)_NYC_Medallion_Cab_Toyota_RAV4_NY-Taxi-Y202490C_2024-06-15.jpg/960px-(USA-New_York)_NYC_Medallion_Cab_Toyota_RAV4_NY-Taxi-Y202490C_2024-06-15.jpg",
+   "alt": "A yellow cab in New York City",
+   "cap": "A cab in New York City. A woman in labor was discharged from a Queens hospital and gave birth in an Uber. Photo: S5A-0043, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "A woman in labor was discharged from St. John's Episcopal Hospital in Queens and gave birth in an Uber on her way home, The New York Times reports. The hospital sent her away while she was in labor, and the baby was delivered in the rideshare car instead of a delivery room.",
+    "The case arrives as the hospital was already facing allegations of mismanagement and dysfunction. An obstetrician at the hospital had been fired for a series of errors before the discharge, raising questions about how the labor and delivery unit was being run.",
+    "The delivery in the back of a car adds to the scrutiny facing the hospital, whose maternity unit was already under question after the obstetrician's firing \u2014 and it raises the question of what should happen when a woman in labor is told to go home."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://scoopfeeds.com/article/25bdd4b7-0345-51ed-b34b-f6cbae168737"
+  },
   "texasbordermoney": {
    "time": "10:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
@@ -10275,6 +10449,13 @@
  },
  "lists": {
   "top": [
+   "sanantonioda",
+   "zinoleesky",
+   "trumpentitled",
+   "measlescdc",
+   "canadaexercises",
+   "polymarket",
+   "uberbirth",
    "texasbordermoney",
    "moralesfederal",
    "cunninghamcrash",
@@ -10599,6 +10780,9 @@
    "scotus"
   ],
   "politics": [
+   "polymarket",
+   "measlescdc",
+   "trumpentitled",
    "brooklyn13",
    "aviationsafety",
    "trumpdcmoney",
@@ -10746,6 +10930,7 @@
    "ford"
   ],
   "houston": [
+   "sanantonioda",
    "cunninghamcrash",
    "moralesfederal",
    "texasbordermoney",
@@ -10779,6 +10964,7 @@
    "foofighters"
   ],
   "world": [
+   "canadaexercises",
    "southafricahiv",
    "capetown122",
    "addisblasts",
@@ -10948,6 +11134,7 @@
    "rtxspark"
   ],
   "culture": [
+   "zinoleesky",
    "mikelove",
    "kennedyhonors",
    "hudsonvatican",
@@ -10987,6 +11174,7 @@
    "rocktree"
   ],
   "stories": [
+   "uberbirth",
    "story1",
    "story2",
    "story3",
@@ -11337,6 +11525,13 @@
   "addisblasts": 1,
   "capetown122": 1,
   "southafricahiv": 1,
-  "mikelove": 1
+  "mikelove": 1,
+  "sanantonioda": 1,
+  "zinoleesky": 1,
+  "trumpentitled": 1,
+  "measlescdc": 1,
+  "canadaexercises": 1,
+  "polymarket": 1,
+  "uberbirth": 1
  }
 }
