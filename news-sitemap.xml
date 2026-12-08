@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=whitmireaddress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
+      <news:title>Whitmire Touts Public Safety Gains in State of the City, Warns Immigration Raids Are Hurting Houston Workers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rwandadoha</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
+      <news:title>Rwanda Draws a Line Between the Washington and Doha Peace Tracks in the Congo War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cheungout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
+      <news:title>Trump’s Communications Director Steven Cheung Will Leave the White House in the New Year</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=plateautroops</loc>
     <news:news>
       <news:publication>
@@ -2738,83 +2771,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T16:00:00-06:00</news:publication_date>
       <news:title>Schumer Declines to Name a Successor, Leaving the Race to Replace Him Wide Open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=eisenkotgovt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Eisenkot Forms Government to Oust Netanyahu, With Knesset Vote Days Away</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hamaschief</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Israel Kills Hamas Military Chief Nafiz Sobaih in Gaza Strike</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=senegalfaye</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Senegal’s President Visits Bargny Families After Boat Tragedy, Promises Flights Home for the Stranded</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusdeport</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court to Weigh Trump Third-Country Deportations, Including to Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mancity</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Full Man City Ruling Published: Executives Found to Have Lied to Inquiry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=verstappen</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>Verstappen Snatches Abu Dhabi Win on Penultimate Lap to Close F1 Season</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mi6ai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T15:00:00-06:00</news:publication_date>
-      <news:title>MI6 Chief Warns AI Poses ‘Potentially Catastrophic Risks’ at Doha Forum</news:title>
     </news:news>
   </url>
 </urlset>
