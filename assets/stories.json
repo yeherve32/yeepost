@@ -1,5 +1,206 @@
 {
  "articles": {
+  "hormuztankers4": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 2:00 AM CST",
+   "breaking": true,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "STRAIT OF HORMUZ",
+   "audio": "assets/audio/hormuztankers4.mp3",
+   "audio_fr": "assets/audio/fr/hormuztankers4.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Top Story",
+   "title": "Iran Says Four Oil Tankers Hit Mines and Caught Fire in the Strait of Hormuz",
+   "dek": "Iran's Revolutionary Guard said three tankers exploded and caught fire within an hour after hitting naval mines in waters it calls unauthorized, and the army said a fourth tanker also caught fire \u2014 claims Reuters could not immediately verify.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg/960px-Strait_of_Hormuz_%28MODIS_2020-12-04%29.jpg",
+   "alt": "Satellite view of the Strait of Hormuz",
+   "cap": "The Strait of Hormuz seen from space. Photo: MODIS Land Rapid Response Team, NASA GSFC (public domain), via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 STRAIT OF HORMUZ \u00b7 Dec 8, 2026",
+   "body": [
+    "Iran's Revolutionary Guard Navy said on Monday that three oil tankers exploded and caught fire after colliding with naval mines while sailing in what it called unauthorized channels through the Strait of Hormuz in the past hour, according to Iranian state media. Earlier in the day, Iran's navy said another oil tanker had caught fire after striking a naval mine in the eastern part of the strait, the Fars news agency reported.",
+    "The Guard said one tanker struck a mine in the eastern section of the strait, while the other two hit mines west of Ghanem Island, leaving all three ablaze. The army said separately that the fourth tanker was traveling in a restricted area east of the strait, ignoring previous warnings, with its communications and positioning systems switched off. The statements named none of the vessels, gave no flag states or owners, and reported no casualties.",
+    "Reuters said it could not immediately verify the reports. The claim comes days after Iran made a nearly identical announcement, saying three tankers had hit mines in the same waters \u2014 a claim a U.S. official told ABC News was false. The United States is enforcing a naval blockade on Iranian ports, and American forces destroyed an Iranian sea drone attempting to lay mines in the strait on Thursday, the second such strike in five days.",
+    "Before the regional war began on February 28, the Strait of Hormuz carried about a quarter of the world's seaborne oil trade and nearly a fifth of its liquefied natural gas, according to the International Energy Agency."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://wdsm710.com/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
+  },
+  "nigeriaopposition": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "audio": "assets/audio/nigeriaopposition.mp3",
+   "audio_fr": "assets/audio/fr/nigeriaopposition.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Nigeria's Opposition Still Can't Pick a Flagbearer as Tinubu's Re-Election Nears",
+   "dek": "Opposition leaders met in Abuja last week to forge a united front for the January 16 presidential election, but Atiku Abubakar and Peter Obi are both refusing to step aside \u2014 a split that handed President Bola Tinubu victory in 2023.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg/960px-National_Assembly_Building%2C_Abuja%2C_Nigeria.jpg",
+   "alt": "Nigeria's National Assembly building in Abuja",
+   "cap": "Nigeria's National Assembly building in Abuja. Opposition leaders met in the capital last week as they try to agree on a single candidate to challenge President Bola Tinubu in the January 16 election. Photo: Kabusa16, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 ABUJA \u00b7 Dec 8, 2026",
+   "body": [
+    "Nigeria's opposition parties are struggling to agree on a single presidential candidate to challenge President Bola Tinubu in the election set for January 16, with two of their leading contenders, Atiku Abubakar and Peter Obi, showing little willingness to step aside. Opposition politicians met in Abuja last week as public interest grows in their effort to forge a united front against the governing All Progressives Congress.",
+    "Their aim is to avoid a repeat of 2023, when a divided opposition failed to rally behind one candidate and Tinubu won with just 37 percent of the vote. Abubakar, who finished second, won about seven million votes, while Obi came third with more than six million \u2014 together about 13 million, far more than Tinubu's 8.7 million. Obi now represents the Nigeria Democratic Congress, while Abubakar is running for the African Democratic Congress, and the biggest obstacle is deciding which of the two men should lead the coalition into the vote.",
+    "Hakeem Baba-Ahmed, national chairman of the People's Redemption Party and a key figure in the coalition talks, told the BBC there is still time to reach a deal. \u201cWe are still in talks and in due course Nigerians will know the candidate we have adopted to fly our flag. This could be two weeks or a week before the election,\u201d he said, adding that all seven presidential candidates in the talks \u201cwould make good presidents\u201d and that whoever is picked would have the rest behind them. The formal campaign began in August, when Tinubu declared his bid for a second term."
+   ],
+   "src": "Reporting summarized from the BBC, Dec. 7, 2026.",
+   "url": "https://knowafrika.com/nigeria-opposition-unite-stop-tinubu-second-term/"
+  },
+  "afdsaxony": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MAGDEBURG",
+   "audio": "assets/audio/afdsaxony.mp3",
+   "audio_fr": "assets/audio/fr/afdsaxony.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Europe \u00b7 Germany",
+   "title": "Germany's Far Right Nears Its First State Government as Saxony-Anhalt Votes",
+   "dek": "The Saxony-Anhalt parliament votes on Tuesday on whether to install the AfD's Ulrich Siegmund as minister-president \u2014 a first for the far-right party in postwar Germany \u2014 with the secret ballot's outcome still uncertain hours before the vote.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/00_2590_Magdeburger_Dom.jpg/960px-00_2590_Magdeburger_Dom.jpg",
+   "alt": "Magdeburg Cathedral in Saxony-Anhalt",
+   "cap": "Magdeburg Cathedral. Saxony-Anhalt's parliament votes on Tuesday on whether to install the AfD's Ulrich Siegmund as minister-president. Photo: W. Bulach, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 MAGDEBURG \u00b7 Dec 8, 2026",
+   "body": [
+    "Lawmakers in Saxony-Anhalt vote on Tuesday on whether to install Ulrich Siegmund, the leader of the far-right Alternative for Germany, as the state's minister-president \u2014 a post that would give the party its first state government in postwar German history. The vote in the state parliament in Magdeburg is scheduled for 9:30 a.m. local time, and the outcome is uncertain: the AfD holds 39 of the chamber's 83 seats and needs 42 votes in the first two rounds.",
+    "No other party has said it will lend its support, at least not officially, but the ballot is secret, and defections are possible \u2014 above all within Chancellor Friedrich Merz's Christian Democrats, whose 15 regional lawmakers Siegmund has courted for weeks. The five lawmakers of the Sahra Wagenknecht Alliance plan to abstain. On Monday evening, the Social Democrats and the Greens said they would back a last-minute Christian Democratic candidate, acting Interior Minister Tamara Zieschang, though she has almost no chance of winning.",
+    "If Siegmund is not elected, he can stand for a second vote as soon as Tuesday, and if that fails too, the parliament can vote to dissolve itself and trigger fresh elections within two months \u2014 or hold a third round decided by a simple majority of votes cast. The AfD has already shown it can find votes beyond its own ranks: it mustered a majority in October to elect one of its members president of the regional parliament. Siegmund's election would hand the far right control of policing, education and deportation policy in the state, whose AfD branch has been classified as definitively far-right by the domestic intelligence service since 2023."
+   ],
+   "src": "Reporting summarized from Le Monde, The New York Times and Particle News, Dec. 8, 2026.",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/08/germany-on-the-brink-of-historic-vote-that-could-bring-first-far-right-regional-leader-to-power_6798046_4.html"
+  },
+  "pakistanpledge": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CHAGAI",
+   "audio": "assets/audio/pakistanpledge.mp3",
+   "audio_fr": "assets/audio/fr/pakistanpledge.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 Pakistan",
+   "title": "Eight Dead as Pakistan Ends Reko Diq Mine Siege; Barrick Suspends Operations",
+   "dek": "Pakistani forces ended the siege at Barrick's Reko Diq copper-gold project after militants killed eight people, including three foreign workers \u2014 an attack that puts Islamabad's pledge to protect foreign mining investment to its sharpest test yet.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Balochistan%2C_Pakistan.jpg/960px-Balochistan%2C_Pakistan.jpg",
+   "alt": "Desert landscape in Balochistan, Pakistan",
+   "cap": "Desert landscape in Balochistan, Pakistan, where the Reko Diq copper-gold project sits. Eight people were killed in the militant attack on the mine camp, and Barrick has suspended all operations. Photo: Eeshat12, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 CHAGAI \u00b7 Dec 8, 2026",
+   "body": [
+    "Pakistani security forces have ended the siege at Barrick Mining's Reko Diq copper-gold project in Balochistan, killing all seven attackers after militants stormed the workers' camp early Saturday and took about two dozen people hostage. Eight people were killed: five Pakistanis, including a soldier, and three foreign employees \u2014 one Australian and two South Africans \u2014 whom the captors separated from the other hostages and killed. More than 950 people were brought to safety, and Barrick has suspended all operations at the mine.",
+    "The Balochistan Liberation Front claimed responsibility for the attack, releasing video footage and warning the army against using force. The bodies of the two South Africans and the Australian were flown to Karachi on Monday ahead of their repatriation, Reuters reported. Reko Diq, one of the world's largest undeveloped copper-gold deposits, was expected to cost up to $9.6 billion to develop, and Barrick had already slowed work and stretched its project review to mid-2027 before the attack.",
+    "The assault lands squarely on the promise Pakistan made to investors at November's Minerals Investment Forum in Islamabad, where the army chief, Field Marshal Asim Munir, said protecting mines and miners was the military's mission and Prime Minister Shehbaz Sharif told delegates, \u201cYour safety is our safety and your protection is our protection.\u201d The New York Times, in a report published Tuesday, asked whether Pakistan could deliver on that pledge \u2014 a question now facing every foreign investor weighing the country's mining sector, including the Trump administration, which committed $1.3 billion to the project in February."
+   ],
+   "src": "Reporting summarized from The New York Times, Reuters, MINING.com and The Northern Miner, Dec. 7-8, 2026.",
+   "url": "https://www.northernminer.com/news/barrick-attack-followed-weeks-of-mounting-threats-to-pakistan-miners/1003898747/"
+  },
+  "navysuicides": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/navysuicides.mp3",
+   "audio_fr": "assets/audio/fr/navysuicides.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 The Military",
+   "title": "Navy Reports 14 Sailor Suicides and 124 Attempts Across Carrier Strike Groups Since Iran War Began",
+   "dek": "Acting Navy Secretary Hung Cao told lawmakers that 14 sailors have died by suicide and 124 more have attempted it across the Navy's nine carrier strike groups since February 28 \u2014 figures the service had not previously disclosed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/USS_Theodore_Roosevelt_at_sea.jpg/960px-USS_Theodore_Roosevelt_at_sea.jpg",
+   "alt": "The aircraft carrier USS Theodore Roosevelt at sea",
+   "cap": "The aircraft carrier USS Theodore Roosevelt at sea. The Navy said the Roosevelt's strike group recorded 31 suicide attempts and two deaths since the Iran war began. Photo: U.S. Navy photo by Mass Communication Specialist 2nd Class Michael D. Cole, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Fourteen sailors have died by suicide and 124 more have attempted suicide across the Navy's nine carrier strike groups since the war with Iran began on February 28, Acting Navy Secretary Hung Cao confirmed to lawmakers. The figures, current as of November 20, were disclosed to the office of Senator Tammy Duckworth of Illinois after she sent Cao an inquiry following his mid-November confirmation hearing, and were first reported by Meidas News on Monday before being detailed by CBS News, Military Times and The Hill.",
+    "Five carrier strike groups deployed in support of operations against Iran \u2014 the Abraham Lincoln, Theodore Roosevelt, George Washington, Gerald R. Ford and George H.W. Bush \u2014 recorded eight deaths and 59 attempts. The four groups not deployed for the war \u2014 the Carl Vinson, Ronald Reagan, Harry S. Truman and Dwight D. Eisenhower \u2014 recorded six deaths and 65 attempts. The Theodore Roosevelt group reported the most attempts, 31, with two deaths; the George H.W. Bush group reported the most deaths, four, alongside four attempts; the Carl Vinson group reported 28 attempts and one death.",
+    "The Navy did not provide suicide figures from previous years for comparison, and said it reports suicide-related data at the end of each calendar year. The disclosure lands as the service faces questions about the strain of long deployments and conditions aboard its warships \u2014 reports Defense Secretary Pete Hegseth has previously disputed, calling claims of poor living conditions inaccurate."
+   ],
+   "src": "Reporting summarized from Military Times, The Hill and CBS News, Dec. 7, 2026.",
+   "url": "https://www.militarytimes.com/news/your-military/2026/12/07/14-sailors-died-by-suicide-across-carrier-strike-groups-since-beginning-of-iran-war/"
+  },
+  "iranprobe": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/iranprobe.mp3",
+   "audio_fr": "assets/audio/fr/iranprobe.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 Congress",
+   "title": "Senate Democrats Seek a 9/11-Style Commission to Investigate the Iran War",
+   "dek": "Led by Senator Adam Schiff, a group of Senate Democrats wants an independent panel of experts to examine the war's cost, the intelligence behind it and Congress's own failures \u2014 an effort that would begin once Democrats take the Senate majority in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Adam_Schiff_official_portrait.jpg/960px-Adam_Schiff_official_portrait.jpg",
+   "alt": "Senator Adam Schiff of California",
+   "cap": "Senator Adam Schiff of California. Schiff is leading Senate Democrats' call for an independent commission to investigate the Iran war, modeled on the 9/11 Commission. Photo: U.S. House of Representatives, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "A group of Senate Democrats is calling for an independent commission to investigate the Iran war, modeled on the panel Congress formed to examine the intelligence failures before the September 11, 2001, attacks. The effort is led by Senator Adam Schiff of California, with Senators Tim Kaine of Virginia and Tammy Duckworth of Illinois also involved, The Washington Post reported.",
+    "Schiff told the Post that a commission of experts appointed by lawmakers could overcome the partisan gridlock that has hampered Congress's ability to conduct effective oversight, and would complement the aggressive scrutiny Democrats have vowed once they become the Senate majority next year. A spokesperson for Schiff said the panel would have broad authority to investigate the war, its cost and its causes \u2014 from the expenditure of military resources to the intelligence the president and his advisers consulted before launching kinetic operations on February 28 \u2014 and could also examine the Republican-led Congress's failure to authorize the use of military force.",
+    "Schiff did not give details on the timing or the legislation needed to create the commission, except to say he hopes its work could begin while the war remains in a stalemate. He pointed to the years-long work of other independent investigations as the model \u2014 the 9/11 Commission, formed in 2002, produced its report in 2004 \u2014 and his office said it expects bipartisan interest given the emphasis on nonpartisan figures serving as investigators."
+   ],
+   "src": "Reporting summarized from The Washington Post and The Hill, Dec. 7, 2026.",
+   "url": "https://www.irantimes.com/news/iran-war-needs-independent-probe-similar-to-911-commission-senate-democrats-say"
+  },
+  "pakafghanstrikes": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KABUL",
+   "audio": "assets/audio/pakafghanstrikes.mp3",
+   "audio_fr": "assets/audio/fr/pakafghanstrikes.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia",
+   "title": "Pakistani Airstrikes Kill at Least Three Afghan Security Personnel in Nimroz",
+   "dek": "At least three members of Afghanistan's security forces were killed and four people wounded in Pakistani airstrikes on the western province of Nimroz, provincial officials said on Tuesday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nimroz_fateh_fort_Nimroz_Afghanistan.jpg/960px-Nimroz_fateh_fort_Nimroz_Afghanistan.jpg",
+   "alt": "A fort in Nimroz province, Afghanistan",
+   "cap": "A fort in Nimroz province, Afghanistan. Pakistani airstrikes killed at least three Afghan security personnel in the province on Tuesday, provincial officials said. Photo: AhmadElhan, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 KABUL \u00b7 Dec 8, 2026",
+   "body": [
+    "Pakistani airstrikes killed at least three security personnel and wounded four people in Afghanistan's Nimroz province, officials from the province's Information and Culture Directorate said on Tuesday. Reuters reported the strikes, which hit the western province bordering Pakistan and Iran, citing the provincial officials.",
+    "No further details about the targets of the strikes or the circumstances were immediately available. Nimroz, a sparsely populated desert province whose capital is Zaranj, sits on Afghanistan's western frontier, where the borders with Pakistan and Iran meet.",
+    "Pakistan and Afghanistan have traded blame over cross-border militancy for years, and Pakistani forces have struck inside Afghanistan before. The account reported on Tuesday came from the provincial directorate; Reuters said the officials gave no further details about the targets."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"
+  },
+  "nytspacex": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN FRANCISCO",
+   "audio": "assets/audio/nytspacex.mp3",
+   "audio_fr": "assets/audio/fr/nytspacex.mp3",
+   "cat": "tech",
+   "kicker": "Technology \u00b7 Media",
+   "title": "New York Times Sues Musk's SpaceX AI Unit, Saying Grok Was Trained on Millions of Its Articles",
+   "dek": "The Times sued SpaceX Super Intelligence in federal court in San Francisco, seeking billions of dollars in damages and accusing Elon Musk's company of using its journalism without permission to build the Grok chatbot.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_New_York_Times_Building_at_sunset%2C_2021-09-30.jpg/960px-The_New_York_Times_Building_at_sunset%2C_2021-09-30.jpg",
+   "alt": "The New York Times Building in Manhattan at sunset",
+   "cap": "The New York Times Building in Manhattan at sunset. The Times sued Elon Musk's SpaceX Super Intelligence, saying it used millions of its articles without permission to train the Grok chatbot. Photo: Jdforrester, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST TECH DESK \u00b7 SAN FRANCISCO \u00b7 Dec 8, 2026",
+   "body": [
+    "The New York Times sued SpaceX Super Intelligence in federal court in San Francisco on Monday, alleging that Elon Musk's company misused millions of the newspaper's articles without permission to train its artificial intelligence chatbot, Grok. The lawsuit seeks billions of dollars in damages, claiming the company infringed the Times' copyrights and diverted its web traffic to Grok.",
+    "The Times said in its complaint that SpaceX Super Intelligence \u2014 known as SpaceXSI, a wholly owned subsidiary of Space Exploration Technologies and the successor to the xAI operation \u2014 specifically promotes Grok as a news source, and that the chatbot \u201crecites Times content verbatim, closely summarizes it, and mimics its expressive style.\u201d The complaint covers more than 10 million registered copyrighted works, identified in 31 exhibits, and asks the court to order the destruction of models and training sets containing Times material, alongside a permanent injunction.",
+    "The case is the latest in a wave of lawsuits by news outlets, authors, music publishers and others against major technology companies over the use of copyrighted material to train large language models. The Times previously sued Microsoft and OpenAI over similar claims, and the new complaint also brings a claim under the Digital Millennium Copyright Act, alleging the company removed or altered copyright-management information from Times works."
+   ],
+   "src": "Reporting summarized from Reuters and The New York Times, Dec. 7-8, 2026.",
+   "url": "https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/"
+  },
   "harris287g": {
    "time": "12:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
@@ -5673,7 +5874,7 @@
   "hasanexecution": {
    "time": "3:00 PM CST",
    "stamp": "Dec 5, 2026 \u00b7 3:00 PM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
    "loc": "FORT HOOD, TEXAS",
@@ -10624,6 +10825,14 @@
  },
  "lists": {
   "top": [
+   "hormuztankers4",
+   "nigeriaopposition",
+   "afdsaxony",
+   "pakistanpledge",
+   "navysuicides",
+   "iranprobe",
+   "pakafghanstrikes",
+   "nytspacex",
    "harris287g",
    "nigeriatrade",
    "baidoa80",
@@ -10962,6 +11171,8 @@
    "scotus"
   ],
   "politics": [
+   "iranprobe",
+   "navysuicides",
    "trumpiranroad",
    "polymarket",
    "measlescdc",
@@ -11151,6 +11362,11 @@
    "foofighters"
   ],
   "world": [
+   "hormuztankers4",
+   "pakafghanstrikes",
+   "pakistanpledge",
+   "afdsaxony",
+   "nigeriaopposition",
    "sydneyspy",
    "baidoa80",
    "canadaexercises",
@@ -11307,6 +11523,7 @@
    "mlblockout"
   ],
   "tech": [
+   "nytspacex",
    "romantelescope",
    "lgenergy",
    "fbiaiwarning",
@@ -11728,6 +11945,14 @@
   "goldfields": 1,
   "trumpiranroad": 1,
   "sydneyspy": 1,
-  "japangdp": 1
+  "japangdp": 1,
+  "nigeriaopposition": 1,
+  "afdsaxony": 1,
+  "pakistanpledge": 1,
+  "navysuicides": 1,
+  "iranprobe": 1,
+  "pakafghanstrikes": 1,
+  "nytspacex": 1,
+  "hormuztankers4": 1
  }
 }
