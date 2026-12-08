@@ -1,5 +1,135 @@
 {
  "articles": {
+  "nigerians157": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/nigerians157.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigerians157.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "157 Nigerians Now Listed by U.S. for Deportation in 'Worst of the Worst' Register",
+   "dek": "Washington added 24 more names to its public register of arrested immigrants facing removal on Monday, bringing the Nigerian total to 157 \u2014 though being listed does not itself prove a conviction.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_City_Gate_of_Abuja.jpg/960px-The_City_Gate_of_Abuja.jpg",
+   "alt": "The Abuja City Gate in Nigeria's capital",
+   "cap": "The Abuja City Gate, a landmark at the entrance to Nigeria's capital. The U.S. has now listed 157 Nigerians on its public register of immigrants facing deportation. Photo: Wang-gp / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The U.S. Department of Homeland Security has listed at least 157 Nigerians on its public \"Worst of the Worst\" register of immigrants arrested by ICE and facing deportation, after adding 24 more names on Monday. The register, published on the department's website, names and photographs foreign nationals arrested over serious criminal allegations.",
+    "The Nigerians listed face allegations including fraud, money laundering, drug offences, identity theft, weapons violations and crimes against children, according to Nigerian press reports of the updated register. Among those newly listed is Emmanuel Omowaiye, arrested in Richmond, Texas, over mail fraud.",
+    "The number has climbed steadily through the year \u2014 from about 79 Nigerians in February to 134 in September and 157 now. The department has not said when the people listed will be deported, and inclusion on the register does not itself establish that a person has been convicted of the alleged offence.",
+    "The update is part of the administration's wider deportation drive, which has also seen more than 40,000 people sent to third countries, according to preliminary government data shared with Reuters. DHS says the register highlights people arrested by ICE who are being removed after serious criminal activity."
+   ],
+   "src": "Reporting summarized from PUNCH Metro, GNA TV and the U.S. Department of Homeland Security, Dec. 8, 2026.",
+   "url": "https://gnatv.org/article/us-to-deport-157-nigerians-listed-among-worst-of-the-worst-criminal-offenders"
+  },
+  "hrwiceforce": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/hrwiceforce.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hrwiceforce.mp3",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "Human Rights Watch Says ICE Repeatedly Used Excessive Force as Arrests Surged",
+   "dek": "The group examined 14 incidents from May to October and found officers struck, tased, pepper-sprayed and shot people \u2014 killing one U.S. citizen and two immigrants \u2014 as arrests averaged 50,000 a month.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/ICE_ERO_Dallas_Targeted_Enforcement_Operation_-_50044703666.jpg/960px-ICE_ERO_Dallas_Targeted_Enforcement_Operation_-_50044703666.jpg",
+   "alt": "ICE enforcement officers during a targeted operation in North Texas",
+   "cap": "ICE Enforcement and Removal Operations officers during a targeted enforcement operation in North Texas in 2019 (file photo). Human Rights Watch says officers repeatedly used excessive force in 14 incidents it examined this year. Photo: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Immigration and Customs Enforcement officers have repeatedly used excessive and unjustifiable force against immigrants, activists and others since Markwayne Mullin took over the Department of Homeland Security in March, Human Rights Watch said on Tuesday.",
+    "The group investigated 14 incidents between May and October, reviewing 27 videos, witness statements, legal filings, court decisions, a police report, medical examiner findings and 911 audio. It found officers physically struck, tased, pepper-sprayed and shot people, killing a U.S. citizen and two immigrants and injuring others. The most recent shooting was on December 4, leaving the man shot in critical condition.",
+    "The abuses came as ICE arrests climbed to an average of 50,000 a month. Between March 24, when Mullin was sworn in, and August 8, the agency arrested nearly 168,000 people \u2014 about 1,234 a day, up 10 percent from the preceding four and a half months. DHS said in November that ICE made about 491,000 arrests and 483,200 deportations in fiscal 2026, the highest totals in the agency's history.",
+    "\"ICE officers are unlawfully detaining and violently abusing people, often with total impunity,\" said Reagan Williams, the group's crisis and conflict researcher. Human Rights Watch said it wrote to senior ICE and DHS leadership on November 18 with a summary of its findings and has received no response."
+   ],
+   "src": "Reporting summarized from Human Rights Watch, Dec. 8, 2026.",
+   "url": "https://thenewsintel.com/us-excessive-force-by-ice-as-arrests-mount/"
+  },
+  "fedmeeting": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/fedmeeting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fedmeeting.mp3",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Federal Reserve",
+   "title": "Fed Opens Its Final Meeting of 2026 With a Rate Hike All but Certain for Wednesday",
+   "dek": "Markets put the odds of a quarter-point increase at about 95 percent, which would lift the benchmark rate to 4.00\u20134.25 percent \u2014 but the real focus is what the Fed signals for 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg/960px-Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+   "alt": "The Marriner S. Eccles Federal Reserve Board Building in Washington",
+   "cap": "The Marriner S. Eccles Federal Reserve Board Building in Washington, headquarters of the U.S. Federal Reserve. Photo: AgnosticPreachersKid / Wikimedia Commons, CC BY-SA 3.0.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The Federal Reserve opened its final policy meeting of 2026 on Tuesday, with markets all but certain it will raise interest rates again when the two-day meeting ends on Wednesday afternoon.",
+    "Traders put the chance of a quarter-point increase at about 95 percent, according to the CME FedWatch tool, which would lift the benchmark federal funds rate to a range of 4.00 to 4.25 percent. A larger half-point move is priced at only about 5 percent, and a decision to hold rates steady is seen as essentially off the table.",
+    "The expected increase \u2014 the second in three meetings, after a rise in September and a pause in October \u2014 comes with inflation still running well above the Fed's 2 percent target. The central bank's preferred inflation gauge, the personal consumption expenditures index, rose to 3.8 percent in the most recent October data.",
+    "With the hike itself fully priced in, investors are watching what comes next: the Fed's updated quarterly economic projections, the so-called dot plot, and Chair Kevin Warsh's press conference on Wednesday. Futures markets are already pricing in two to three more increases in 2027, including a roughly two-in-three chance of another quarter-point rise in January."
+   ],
+   "src": "Reporting summarized from Fox Business and Morningstar, Dec. 8, 2026.",
+   "url": "https://foxbusiness.com/economy/fed-poised-raise-rates-again-what-comes-next-could-key"
+  },
+  "shutdownvote": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/shutdownvote.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/shutdownvote.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Congress",
+   "title": "Senate Postpones Shutdown Vote as House Republicans Prepare a Narrower Funding Plan",
+   "dek": "With federal funding set to expire on Friday, the Senate put off Monday's procedural vote and has not set a new date, while House Republicans weigh a plan that would keep the government open through March 19.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Aerial_view_of_U.S._Capitol_building29453v.jpg/960px-Aerial_view_of_U.S._Capitol_building29453v.jpg",
+   "alt": "An aerial view of the U.S. Capitol in Washington",
+   "cap": "An aerial view of the U.S. Capitol in Washington. The Senate postponed a funding vote on Monday, and federal money runs out on Friday. Photo: Library of Congress, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Another government shutdown moved closer on Tuesday after the Senate postponed a critical funding vote on Monday, leaving Congress scrambling to reach an agreement before federal money runs out on Friday, December 11.",
+    "The Senate has not announced when it will reschedule the postponed procedural vote on H.R. 2913, the legislation leaders planned to use to advance a temporary funding extension known as a continuing resolution. Senators reconvene on Tuesday at 10 a.m. Eastern.",
+    "House and Senate Republicans are pursuing competing spending plans. House Republicans could begin advancing their own narrower proposal as soon as Wednesday, one that would extend federal funding through March 19, 2027.",
+    "The disagreement involves disputes over additional military spending, restrictions on President Donald Trump's war in Iran and other major legislation. Unless Congress passes another spending measure and the president signs it, a shutdown could begin on Saturday, December 12. The Pentagon has drafted an order to suspend support for Ukraine and withdraw troops from Europe if funding lapses."
+   ],
+   "src": "Reporting summarized from NorthJersey.com and CNN, Dec. 8, 2026.",
+   "url": "https://www.northjersey.com/story/news/2026/12/08/government-shutdown-2026-latest-update-next-senate-vote-continuing-resolution-status-dec-11-chances/93142186007/"
+  },
+  "microsoftai": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/microsoftai.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/microsoftai.mp3",
+   "cat": "tech",
+   "kicker": "Technology & Science \u00b7 Artificial Intelligence",
+   "title": "Microsoft Urges Congress to Ban the Most Dangerous AI Before a 'Crisis'",
+   "dek": "President Brad Smith unveiled a five-point plan calling for bipartisan legislation in the first half of 2027 \u2014 including bans on AI built to break encryption and on models that improve themselves without human oversight.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/960px-Building92microsoft.jpg",
+   "alt": "Building 92 on Microsoft's campus in Redmond, Washington",
+   "cap": "Building 92 on Microsoft's campus in Redmond, Washington. Microsoft is urging Congress to pass AI safety legislation in the first half of 2027. Photo: Coolcaesar / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST TECH DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Microsoft on Tuesday issued the most urgent plea yet from a Big Tech company to rein in artificial intelligence, calling on Congress to pass bipartisan legislation in the first half of 2027 that would restrict companies from releasing AI capabilities that pose a danger to society.",
+    "In a blog post titled \"AI safety can't wait,\" Microsoft President Brad Smith warned that frontier AI is slipping beyond human control, and unveiled a five-point white paper ahead of meetings with lawmakers on Capitol Hill. \"It's imperative that governments and countries put dangerous AI capabilities off limits,\" Smith wrote.",
+    "The proposal would ban AI applications designed to break encryption \u2014 the math that protects passwords, financial accounts and critical infrastructure \u2014 and bar frontier AI models with nearly unlimited computing resources from learning to improve themselves autonomously without meaningful human oversight or the power to stop them.",
+    "It would also require government safety evaluations of the most advanced frontier models before release, with the power to delay or halt a model judged too dangerous, along with identity checks for cloud customers seeking frontier computing power, an AI emergency response system and international coordination. No bill has yet been introduced, and Congress has not scheduled a hearing or a vote."
+   ],
+   "src": "Reporting summarized from CNN and Unite.AI, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/tech/microsoft-ai-law"
+  },
   "laportehydrogen": {
    "time": "10:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 10:00 AM CST",
@@ -11795,6 +11925,11 @@
  },
  "lists": {
   "top": [
+   "nigerians157",
+   "hrwiceforce",
+   "fedmeeting",
+   "shutdownvote",
+   "microsoftai",
    "laportehydrogen",
    "baidoaday3",
    "remittances124",
@@ -12179,6 +12314,8 @@
    "scotus"
   ],
   "politics": [
+   "shutdownvote",
+   "hrwiceforce",
    "scotusvoterpurge",
    "waairlinesice",
    "schumeragenda",
@@ -12311,6 +12448,7 @@
    "envoys"
   ],
   "business": [
+   "fedmeeting",
    "remittances124",
    "nasdaqovernight",
    "japangdp",
@@ -12394,6 +12532,7 @@
    "foofighters"
   ],
   "world": [
+   "nigerians157",
    "unappeal37",
    "baidoaday3",
    "tinubug20",
@@ -12566,6 +12705,7 @@
    "mlblockout"
   ],
   "tech": [
+   "microsoftai",
    "nsaencryption",
    "nytspacex",
    "romantelescope",
@@ -13037,6 +13177,11 @@
   "remittances124": 1,
   "waairlinesice": 1,
   "unappeal37": 1,
-  "scotusvoterpurge": 1
+  "scotusvoterpurge": 1,
+  "nigerians157": 1,
+  "hrwiceforce": 1,
+  "fedmeeting": 1,
+  "shutdownvote": 1,
+  "microsoftai": 1
  }
 }
