@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=homeownership</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Black Homeownership Falls by a Record Margin in Harris County</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cancercounty</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Harris County Cancer Study Left Out 58,600 Patients, Chronicle Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=civicus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>East African Governments Share Tactics to Crush Dissent, CIVICUS Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=minnesotadetainer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>ICE Lodges Detainer for Man Charged in Killing of Minnesota Police Chief</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icedetention</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Judge Orders Release of Man Held by ICE for 22 Months, Calling Detention Excessive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=turkiyesummit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Africa–Türkiye Summit in Tripoli Postponed With No New Date</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=boosie</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Boosie Badazz Cleared in Houston Felony Assault Case; $5 Million Civil Suit Remains</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=afdsaxonywin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
+      <news:title>Far-Right AfD Wins Leadership of a German State for the First Time Since World War II</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ghanahearing</loc>
     <news:news>
       <news:publication>
