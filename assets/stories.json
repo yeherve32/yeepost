@@ -1,5 +1,187 @@
 {
  "articles": {
+  "ebolapeak": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI, DR CONGO",
+   "audio": "assets/audio/ebolapeak.mp3",
+   "audio_fr": "assets/audio/fr/ebolapeak.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Ebola Deaths Hit a Three-Month High as Violence Threatens to Push Congo's Outbreak Out of Control",
+   "dek": "Congo recorded 280 deaths in the week through December 3, the most since early September, as fighting forces health teams to abandon the areas hit hardest by the epidemic, the World Health Organization said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_04.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_04.jpg",
+   "alt": "United Nations peacekeepers deliver medical supplies in Ebola-hit Beni, North Kivu",
+   "cap": "United Nations peacekeepers deliver medical supplies in Ebola-hit Beni, North Kivu, where the outbreak is concentrated. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BENI, DR CONGO \u00b7 Dec 7, 2026",
+   "body": [
+    "Ebola deaths in eastern Congo have climbed to their highest weekly level in three months, with 280 confirmed deaths in the seven days through December 3, according to a Bloomberg analysis of government situation reports. The outbreak has infected almost 12,700 people and killed almost half of them since it began in May.",
+    "Two drivers delivering supplies for the Ebola response were killed in an armed attack late Saturday, the World Health Organization said, prompting its director-general, Tedros Adhanom Ghebreyesus, to warn that escalating violence threatens to derail efforts to contain the world's fastest-spreading outbreak of the disease. \"If this violence does not stop now, containing the Ebola Bundibugyo virus will become nearly impossible,\" Tedros said.",
+    "Fighting has displaced more than 100,000 people and forced health teams to abandon or curtail operations in some of the areas hit hardest by the epidemic. Three weeks ago, attacks in a village in North Kivu's Beni territory killed 94 people and forced 34,000 residents to flee, including five confirmed Ebola patients and more than 1,000 people at high risk of infection.",
+    "Congo's latest situation report counted 12,668 confirmed infections and 6,289 deaths across 69 health zones in eight provinces. North Kivu accounted for 33 of the 51 new infections reported on December 4. The United States, Britain, the European Union and other members of the International Contact Group for the Great Lakes region called on Saturday for an immediate halt to hostilities and the creation of humanitarian corridors."
+   ],
+   "src": "Reporting summarized from Bloomberg and CIDRAP, Dec. 7, 2026.",
+   "url": "https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months"
+  },
+  "plateau120": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS, NIGERIA",
+   "audio": "assets/audio/plateau120.mp3",
+   "audio_fr": "assets/audio/fr/plateau120.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Plateau Death Toll Passes 120 as Police Chief Visits Villages Hit by Attacks",
+   "dek": "Local reports put the toll from the Barkin Ladi attacks above 120, days after 98 victims were buried in a mass grave, as Nigeria's police chief toured the area and promised the killers would face the law.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Photo_during_a_Photo_walk_in_Jos_south_area_of_Plateau_state%2C_Nigeria._01.jpg/960px-A_Photo_during_a_Photo_walk_in_Jos_south_area_of_Plateau_state%2C_Nigeria._01.jpg",
+   "alt": "A street in Jos, Plateau State",
+   "cap": "Jos, the capital of Plateau State, where attacks on villages in Barkin Ladi have killed more than 120 people, local reports say. Photo: Oba12, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 JOS, NIGERIA \u00b7 Dec 7, 2026",
+   "body": [
+    "The death toll from armed attacks on villages in Nigeria's Plateau State has risen above 120, local media reported on Monday, as the country's police chief visited the affected communities in Barkin Ladi and vowed to stabilise the area.",
+    "The Berom Youth Moulders Association said 98 victims had been buried in a mass grave on Sunday, with 11 others still missing, and more bodies recovered from different locations pushed the reported toll higher. More than 1,000 houses were destroyed in the attacks, which ran from Thursday to Saturday across the Gashish and Ropp districts, and camps in Gashish town now hold more than 3,300 displaced people, including more than 2,000 children.",
+    "Inspector-General of Police Olatunji Disu toured the area on Monday, promising that those responsible would be brought to justice. President Bola Tinubu had already ordered an investigation, the deployment of more troops and the arrest of the attackers, calling the killings \"totally unacceptable\" in a statement issued on Sunday.",
+    "The figures differ from report to report, and neither the police nor the Plateau State government has announced an official toll. Reuters put the toll at \"at least 80,\" while the youth association's count of 98 buried and the Daily Trust's figure of more than 120 reflect bodies found at different sites. The attacks are the latest in a long run of violence in Plateau State, where farming and herding communities have clashed for years over land."
+   ],
+   "src": "Reporting summarized from Daily Trust, Reuters and the Berom Youth Moulders Association, Dec. 7, 2026.",
+   "url": "https://orbitsnews.com/plateau-killings-death-toll-rises-above-120-as-tinubu-orders-security-reinforcement/"
+  },
+  "harrisjail": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/harrisjail.mp3",
+   "audio_fr": "assets/audio/fr/harrisjail.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Justice \u00b7 Mental Health",
+   "title": "Harris County Jail Is Now Texas's Largest Mental Health Provider. Leaders Want That to Change",
+   "dek": "District Attorney Sean Teare is taking a package of proposals to the 2027 Texas Legislature, including new protections for undocumented crime victims and witnesses, stronger gun laws and expanded mental health treatment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/1200JailHoustonTX.JPG/960px-1200JailHoustonTX.JPG",
+   "alt": "The Harris County Jail at 1200 Baker Street in downtown Houston",
+   "cap": "The Harris County Jail in downtown Houston, now the largest mental health provider in Texas. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Harris County Jail has become the largest mental health provider in Texas, a fact county leaders say shows how badly the system needs to change. Harris County District Attorney Sean Teare is pushing a package of proposals for the 2027 Texas legislative session aimed at moving people with mental illness out of jail and into treatment.",
+    "Teare's priorities include new protections for undocumented crime victims and witnesses, stronger gun laws and expanded mental health treatment, KPRC reported on Monday. The proposals would shield immigrants who report crimes or cooperate with investigators from being targeted over their status, a change advocates say would encourage more victims to come forward.",
+    "The county has long acknowledged that the jail functions as the state's biggest mental health facility by default. County leaders have invested in diversion programs, including clinician-led response teams for mental health calls and a youth diversion center, but say the jail still absorbs far too many people in crisis.",
+    "Teare presented the priorities ahead of the legislative session, which opens in January. His office said the package is meant to keep victims safe, get treatment to people who need it and reduce the number of Texans whose first contact with mental health care happens behind bars."
+   ],
+   "src": "Reporting summarized from KPRC 2, Dec. 7, 2026.",
+   "url": "https://www.conroenews.org/news/harris-county-jail-is-now-texass-largest-mental-health-provider-leaders-want-that-to-change"
+  },
+  "mngomeni": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "audio": "assets/audio/mngomeni.mp3",
+   "audio_fr": "assets/audio/fr/mngomeni.mp3",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Africa \u00b7 South Africa",
+   "title": "Former Bafana Bafana Midfielder Thando Mngomeni Found Murdered in Johannesburg",
+   "dek": "The 43-year-old, who won five caps for South Africa and played for Mamelodi Sundowns and Bidvest Wits, was found with stab wounds near Malibongwe Drive on Monday afternoon. Police have opened a murder case.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Soccer_City_Stadium%2C_Johannesburg.jpg/960px-Soccer_City_Stadium%2C_Johannesburg.jpg",
+   "alt": "Soccer City Stadium in Johannesburg",
+   "cap": "Soccer City Stadium in Johannesburg. Former Bafana Bafana midfielder Thando Mngomeni was found dead in the city on Monday. Photo: Jesse Allen, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST SPORTS DESK \u00b7 JOHANNESBURG \u00b7 Dec 7, 2026",
+   "body": [
+    "Former Bafana Bafana midfielder Thando Mngomeni has been found dead in Johannesburg, South African police said on Monday. He was 43.",
+    "Mngomeni's body was found on Monday afternoon near the corner of Malibongwe Drive and President Fouch\u00e9 Road in the Sonneglans area, with stab wounds and blood drag marks visible at the scene, according to a preliminary police report. Gauteng police have opened a murder case and say a person of interest has been identified.",
+    "Mngomeni had left his home on foot on Sunday evening to visit a friend and failed to return, prompting his family to report him missing on Monday morning. Police appealed for anyone who saw suspicious activity near the bridge between Sunday evening and Monday morning to come forward.",
+    "Mngomeni, from Gugulethu in Cape Town, was the younger brother of former Orlando Pirates and Bafana Bafana captain Thabo Mngomeni. He played for Santos, SuperSport United, Mamelodi Sundowns and Bidvest Wits, as well as Swedish club Helsingborgs IF, and earned five senior caps for South Africa between 2004 and 2007. He had recently approached his former manager at Bidvest Wits about coaching work, determined to stay in the game he loved."
+   ],
+   "src": "Reporting summarized from FARPost, TimesLIVE and the South African Police Service, Dec. 7, 2026.",
+   "url": "https://farpost.co.za/2026/12/07/former-bafana-bafana-midfielder-thando-mngomeni-found-dead/"
+  },
+  "trumpdonors": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumpdonors.mp3",
+   "audio_fr": "assets/audio/fr/trumpdonors.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Money \u00b7 Trump",
+   "title": "Trump Team Raised More Than $250 Million From Secret Donors in His First Year Back, Times Reports",
+   "dek": "The money flowed into a nonprofit closely linked to his political operation, and in total he raised more than half a billion dollars across his two main allied political accounts in 2025 \u2014 twice as much as was previously known.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2026_Donald_Trump_%28cropped%29.jpg/960px-2026_Donald_Trump_%28cropped%29.jpg",
+   "alt": "President Donald Trump",
+   "cap": "President Donald Trump. The New York Times reports his political operation raised more than $250 million from undisclosed donors in his first year back in office. Photo: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump raised more than $250 million from secret donors in the first year of his second term, funnelled into a nonprofit closely linked to his political operation, The New York Times reported on Monday.",
+    "The haul means Trump raised twice as much money into his political operation last year than was previously known. In total, he raised more than half a billion dollars across his main two allied political bank accounts in 2025, drawing on intense interest from corporations and activists seeking favour with the new White House.",
+    "The donors' identities have not been disclosed and are not legally required to be, the Times reported, in an unusually aggressive fundraising operation for a sitting president. Second-term presidents usually wind down their own fundraising after the inauguration; Trump did the opposite.",
+    "The money sits alongside the hundreds of millions Trump and his allies have raised for causes he favours, including his inaugural committee, the super PAC MAGA Inc., the White House ballroom, his presidential library and events marking the nation's 250th anniversary. The Times investigation relied on previously unreported documents, public campaign finance filings and interviews with dozens of people familiar with the solicitations."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://politicalwire.com/2026/12/07/trump-raised-over-250-million-from-secret-donors/"
+  },
+  "trumpdcmoney": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumpdcmoney.mp3",
+   "audio_fr": "assets/audio/fr/trumpdcmoney.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Washington \u00b7 Trump",
+   "title": "Trump Says He Is Paying for His Washington Projects. He Is Actually Using Public Money, Times Finds",
+   "dek": "The White House confirmed on Monday that a $300 million TikTok settlement is funding the president's triumphal arch and other building projects. Critics call the diversion illegal; the Justice Department says it was vetted and is legal.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lincoln_Memorial_Reflecting_Pool%2C_post_2026_renovations.jpg/960px-Lincoln_Memorial_Reflecting_Pool%2C_post_2026_renovations.jpg",
+   "alt": "The Lincoln Memorial Reflecting Pool after 2026 renovations",
+   "cap": "The Lincoln Memorial Reflecting Pool after renovations in 2026. The Trump administration is using settlement money to fund its Washington building projects, including a promenade behind the memorial. Photo: Christian Brown, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "President Donald Trump has said his Washington building projects will cost taxpayers nothing. In fact, they are being paid for with public money \u2014 including a $300 million settlement TikTok paid over children's privacy violations \u2014 The New York Times and The Washington Post reported.",
+    "TikTok agreed in August to pay up to $400 million to settle a Justice Department claim that it collected data from children under 13 without parental consent: $300 million at once, and $100 million more if a court vacates an earlier privacy order. The written agreement names the Treasurer of the United States as the payee, but the $300 million instead went into a National Park Service donations account that funds the president's projects, including a planned 250-foot triumphal arch, the White House ballroom and a promenade behind the Lincoln Memorial.",
+    "The White House confirmed the arrangement on Monday, telling NPR the use of the funds \"was thoroughly vetted and found to be legal by the Department of Justice.\" The Justice Department said TikTok agreed during negotiations to send the money there and called it a public gift to Washington beautification. Democrats, legal experts and government watchdogs say the diversion is unlawful, because Congress, not the Justice Department, controls federal spending \u2014 and two federal judges have blocked construction of the arch while the government appeals.",
+    "The Park Service account took in about $790 million since Trump returned to office, the Times reported, against less than $100 million a year before. On Sunday night, the White House posted new renderings of the Lincoln Memorial promenade and a Corinthian-columned Kennedy Center, and Vice-President JD Vance defended the spending on Monday, saying the administration had \"generously\" created a mechanism to keep Washington safe."
+   ],
+   "src": "Reporting summarized from The New York Times, The Washington Post and NPR, Dec. 7, 2026.",
+   "url": "https://www.wncw.org/2026-12-07/trump-wants-to-fund-his-arch-with-tiktok-settlement-money-critics-call-it-illegal"
+  },
+  "aviationsafety": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/aviationsafety.mp3",
+   "audio_fr": "assets/audio/fr/aviationsafety.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Aviation \u00b7 Safety",
+   "title": "Congress Reaches Deal on Aviation Safety Bill After the 2025 Midair Collision That Killed 67",
+   "dek": "The bipartisan agreement would require aircraft in crowded airspace to carry technology that shows nearby traffic by the end of 2031. Safety investigators say it would have prevented the crash near Reagan National Airport.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/American_Airbus_319_N749US_DCA_VA1.jpg/960px-American_Airbus_319_N749US_DCA_VA1.jpg",
+   "alt": "An American Airlines Airbus at Reagan National Airport",
+   "cap": "An American Airlines jet at Reagan National Airport near Washington. Congress agreed on a safety bill after the January 2025 midair collision there killed 67 people. Photo: Acroterion, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST POLITICS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Key House and Senate lawmakers announced a bipartisan deal on Monday on landmark aviation safety legislation, prompted by the January 2025 midair collision near Washington that killed 67 people, the deadliest American air crash in more than two decades.",
+    "The compromise would require military and civilian aircraft flying in crowded airspace to be equipped with ADS-B In, technology that lets pilots see nearby traffic, by December 31, 2031. Aircraft that broadcast their position, known as ADS-B Out, would also have to be able to receive those signals. Special high-security missions would be exempt.",
+    "The bill follows dozens of recommendations from the National Transportation Safety Board after its investigation into the collision between an American Airlines regional jet and an Army Black Hawk helicopter near Reagan Washington National Airport. NTSB Chairwoman Jennifer Homendy has said the technology would have prevented the crash, because the pilots would have received accurate information sooner.",
+    "The agreement reconciles the House and Senate versions of the legislation, which had been negotiated since the spring, and also requires the Federal Aviation Administration to review helicopter routes nationwide and sets up a new FAA-Pentagon office for aviation coordination. Leaders expect the reforms to be included in a year-end legislative package, most likely a bill to fund the government and avert a shutdown, which is expected to be voted on this week."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://wtbx.com/2026/12/07/us-lawmakers-reach-deal-on-landmark-aviation-safety-legislation/"
+  },
   "eurwandahub": {
    "time": "7:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 7:00 PM CST",
@@ -9744,6 +9926,13 @@
  },
  "lists": {
   "top": [
+   "ebolapeak",
+   "plateau120",
+   "harrisjail",
+   "mngomeni",
+   "trumpdonors",
+   "trumpdcmoney",
+   "aviationsafety",
    "eurwandahub",
    "canadaoust",
    "acafraud",
@@ -10047,6 +10236,9 @@
    "scotus"
   ],
   "politics": [
+   "aviationsafety",
+   "trumpdcmoney",
+   "trumpdonors",
    "kratomban",
    "acafraud",
    "pentagonmemo",
@@ -10188,6 +10380,7 @@
    "ford"
   ],
   "houston": [
+   "harrisjail",
    "amberkhan",
    "hismiles",
    "conroedeputies",
@@ -10215,6 +10408,8 @@
    "foofighters"
   ],
   "world": [
+   "plateau120",
+   "ebolapeak",
    "stormshadow",
    "canadaoust",
    "eurwandahub",
@@ -10342,6 +10537,7 @@
    "world1"
   ],
   "sports": [
+   "mngomeni",
    "texansanderson",
    "hakimi",
    "dustybaker",
@@ -10743,6 +10939,13 @@
   "hudsonvatican": 1,
   "stormshadow": 1,
   "texansanderson": 1,
-  "kratomban": 1
+  "kratomban": 1,
+  "ebolapeak": 1,
+  "plateau120": 1,
+  "harrisjail": 1,
+  "mngomeni": 1,
+  "trumpdonors": 1,
+  "trumpdcmoney": 1,
+  "aviationsafety": 1
  }
 }
