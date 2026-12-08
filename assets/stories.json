@@ -1,5 +1,180 @@
 {
  "articles": {
+  "harris287g": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/harris287g.mp3",
+   "audio_fr": "assets/audio/fr/harris287g.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Harris County Picks the Narrowest ICE Jail Deal the Law Allows",
+   "dek": "Sheriff Ed Gonzalez signed the warrant-service model on Nov. 17, weeks before the state's Dec. 1 deadline, putting trained deputies to work serving federal immigration warrants inside the county jail from July 2027 \u2014 a deal the county says it was forced to sign.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Downtown_Houston_taken_from_the_Thompson_Hotel.jpg/960px-Downtown_Houston_taken_from_the_Thompson_Hotel.jpg",
+   "alt": "Downtown Houston seen from the Thompson Hotel",
+   "cap": "Downtown Houston. Harris County signed the narrowest of the three federal 287(g) models, limiting its deputies to serving immigration warrants inside the county jail. Photo: JAFactsDude, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Harris County has signed an agreement with U.S. Immigration and Customs Enforcement that will put its own sheriff's deputies to work serving federal immigration warrants on people held in the county jail, choosing the narrowest of the three options the federal 287(g) program offers. Sheriff Ed Gonzalez signed the deal on Nov. 17, two weeks before a Dec. 1 deadline set by a Texas state law that requires every sheriff who runs a jail to partner with ICE.",
+    "Under the Warrant Service Officer model, specially trained deputies will be authorized to serve federal administrative immigration warrants on people already in custody on other charges. The agreement does not let deputies go looking for people on the street, and it does not turn jail staff into immigration screeners. A sheriff's office spokesperson called it 'the lowest compliance option' available, and Harris County Judge-elect Letitia Plummer said plainly: 'The governor has basically forced us to sign this agreement.' The new duties take effect in July 2027, giving the sheriff's office months to train deputies for the warrant-service role.",
+    "The deal formalizes cooperation that already happens inside the jail every day. As of Friday morning, 1,034 people in the Harris County Jail were held on immigration detainers, according to the county's jail dashboard, and the county spent $4.1 million in October to house about 1,600 inmates on ICE detainers, according to a state report. The jail is also full: the county is sending more than 900 inmates to private detention facilities because of overcrowding and understaffing, and it recently renewed that outsourcing through 2028 in a $38 million contract. Nobody has said publicly whether serving the warrants will lengthen any stays."
+   ],
+   "src": "Reporting summarized from Houston Public Media and the Houston Patriot, Dec. 7, 2026.",
+   "url": "https://awaazpunjab.com/news/usa-texas-harris-county-ice-287g-agreement-dec4"
+  },
+  "nigeriatrade": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/nigeriatrade.mp3",
+   "audio_fr": "assets/audio/fr/nigeriatrade.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 West Africa",
+   "title": "Nigeria's Trade Surplus Jumps 63% to N9.57 Trillion as Exports Climb",
+   "dek": "The National Bureau of Statistics said exports rose nearly a fifth in the third quarter, led by oil, while non-oil exports slipped \u2014 leaving the surplus at its widest in a year of strong growth.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2014_Victoria_Island_Lagos_Nigeria_15006436297.jpg/960px-2014_Victoria_Island_Lagos_Nigeria_15006436297.jpg",
+   "alt": "Victoria Island, Lagos",
+   "cap": "Victoria Island, Lagos. Nigeria's merchandise trade surplus rose 63 percent in the third quarter, the statistics bureau said. Photo: OpenUpEd, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 LAGOS \u00b7 Dec 8, 2026",
+   "body": [
+    "Nigeria recorded a merchandise trade surplus of N9.57 trillion in the third quarter of 2026, up 63.42 percent from the same period last year, the National Bureau of Statistics said Monday in its foreign trade report. Total merchandise trade rose 12.98 percent year-on-year to N44.93 trillion, and was up 8.42 percent from the N41.44 trillion recorded in the previous quarter.",
+    "Exports drove the improvement, climbing 19.46 percent to N27.25 trillion from N22.81 trillion a year earlier, while imports rose a more modest 4.27 percent to N17.68 trillion. European countries remained the leading destination for Nigeria's exports. The growth was powered largely by petroleum earnings, while non-oil exports fell 11.28 percent to N2.66 trillion, a reminder that the economy still leans heavily on crude.",
+    "The trade figures cap a strong run of data for Africa's most populous nation. In a separate release, the statistics bureau reported that the economy grew 4.99 percent in real terms in the third quarter, its fastest pace in five years, beating the forecasts of the World Bank and the International Monetary Fund, with the oil sector growing 7.94 percent and services, telecommunications and agriculture carrying the non-oil economy."
+   ],
+   "src": "Reporting summarized from Vanguard and Nigeria's National Bureau of Statistics, Dec. 7, 2026.",
+   "url": "https://nnu.ng/nigerias-trade-surplus-jumps-63-to-n9-57trn-1796709608/"
+  },
+  "baidoa80": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BAIDOA",
+   "audio": "assets/audio/baidoa80.mp3",
+   "audio_fr": "assets/audio/fr/baidoa80.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Somalia",
+   "title": "Nearly 80 Soldiers Killed as Baidoa Fighting Enters a Second Day",
+   "dek": "An army officer told The Associated Press that government troops were killed and many remained trapped in the southwestern Somali city, where fighters loyal to the ousted regional leader held most of the town on Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/AMISOM_and_SNA_troops_liberate_Jawahar_town_17_%288268355841%29.jpg/960px-AMISOM_and_SNA_troops_liberate_Jawahar_town_17_%288268355841%29.jpg",
+   "alt": "Soldiers stand guard on a street in Somalia",
+   "cap": "Ugandan soldiers serving with the African Union mission stand guard in the town of Jawahar, Somalia. Fighting in Baidoa has killed dozens of soldiers. Photo: AMISOM Public Information, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 BAIDOA \u00b7 Dec 8, 2026",
+   "body": [
+    "Somalia's government forces lost nearly 80 soldiers, and many remained trapped, after clashes in the southwestern city of Baidoa with fighters loyal to a former regional leader entered a second day on Monday, an army officer said. The soldiers belonged to the Somali National Army and Southwest state's Darawish forces, the officer told The Associated Press on condition of anonymity, adding that another 70 wounded troops were airlifted to Mogadishu by helicopter.",
+    "Federal and regional forces were battling supporters of Abdiaziz Hassan Mohamed Laftagareen, the former president of Southwest state, who was ousted by national government troops in March. Residents told Reuters at least 40 people had been killed, while clan elders told the AFP news agency that around 20 bodies had been found on the city's outskirts. Bay Regional Hospital counted 35 wounded on Monday, up from 28 on Sunday, and reported one civilian death on Sunday. The figures have not been independently verified, and authorities have yet to release a citywide death toll.",
+    "Somalia's Defense Ministry said Monday that the national army and Darawish forces had encountered al-Shabab militants in fighting in and around Baidoa, and said preliminary figures indicated more than 100 militants had been killed \u2014 a claim The Associated Press could not independently verify. Southwest state's internal security minister said Sunday night that government forces had driven out the attackers and that 'Baidoa is now under government control,' but fighting continued into Monday. Baidoa, about 245 kilometers northwest of Mogadishu, is a major aid hub and home to more than half a million people displaced by conflict and drought."
+   ],
+   "src": "Reporting summarized from The Associated Press, Reuters and Al Jazeera, Dec. 7, 2026.",
+   "url": "https://kimskashmir.com/nearly-80-soldiers-killed-in-somalia-as-clashes-enter-second-day/"
+  },
+  "goldfields": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MELBOURNE",
+   "audio": "assets/audio/goldfields.mp3",
+   "audio_fr": "assets/audio/fr/goldfields.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 South Africa",
+   "title": "Northern Star Rejects Gold Fields' Sweetened $25.9 Billion Takeover Bid",
+   "dek": "Australia's biggest gold miner said the revised cash-and-shares offer from Johannesburg-listed Gold Fields 'falls well short' of its value and declined to open talks, ending \u2014 for now \u2014 a deal that would have created the world's second-largest gold producer.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Harmony_Gold_mine_shaft_on_R30_to_Odensdaalsrus.jpg/960px-Harmony_Gold_mine_shaft_on_R30_to_Odensdaalsrus.jpg",
+   "alt": "A Harmony Gold mine shaft in South Africa's Free State",
+   "cap": "A Harmony Gold mine shaft on the R30 near Odendaalsrus, South Africa. Gold Fields, based in Johannesburg, saw its sweetened bid for Northern Star rejected. Photo: Bruce Paulmac, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 MELBOURNE \u00b7 Dec 8, 2026",
+   "body": [
+    "Northern Star Resources rejected a revised A$39.33 billion ($25.92 billion) takeover bid from Johannesburg-listed Gold Fields on Tuesday, saying the offer undervalued Australia's biggest gold miner. The board was unanimous, chairman Michael Ashforth said, and the company declined to engage with the South African bidder.",
+    "The revised share-and-cash offer implied a value of A$27.62 per Northern Star share, including a cash component of A$9.75 a share and 0.3125 new Gold Fields shares, up from Gold Fields' original approach of A$27.00 in September. 'Engaging on a proposal that does not reflect the value of Northern Star is not in the best interests of the Company, our shareholders or our people,' Ashforth said in a statement. Northern Star shares fell 1 percent on Tuesday to trade at A$26.40.",
+    "The deal, if it had gone ahead, would have created the world's second-largest gold miner after Denver-based Newmont. Gold Fields' pursuit comes as gold prices have surged, lifting the value of producers across the industry \u2014 and lifting the price that target boards are willing to accept."
+   ],
+   "src": "Reporting summarized from Reuters and The Wall Street Journal, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/asia-pacific/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-2026-12-07/"
+  },
+  "trumpiranroad": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/trumpiranroad.mp3",
+   "audio_fr": "assets/audio/fr/trumpiranroad.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 The White House",
+   "title": "Trump Says Iran Is 'Very Much at the End of the Road': 'We Don't Need to Deal With Iran Anymore'",
+   "dek": "Speaking on the red carpet at the Kennedy Center Honors, the president said Tehran had 'no money' and 'no oil' left, as his Treasury secretary predicted Iran would lose all of its oil income by the end of the month.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kennedy_center_at_night.jpg/960px-Kennedy_center_at_night.jpg",
+   "alt": "The Kennedy Center in Washington at night",
+   "cap": "The Kennedy Center in Washington at night. President Trump spoke to reporters on the red carpet ahead of the Kennedy Center Honors, where he said Iran was 'very much at the end of the road.' Photo: Aude, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "President Donald Trump said Monday evening that the United States no longer needs to deal with Iran, declaring that Tehran is 'very much at the end of the road' as Washington's economic pressure campaign grinds on. 'They have no money. Their navy's gone. Their army's gone. Their military's gone. Nobody's getting paid,' Trump told reporters on the red carpet ahead of the Kennedy Center Honors in Washington. 'We don't need to deal with Iran anymore. They have no oil.'",
+    "Trump was answering a question about how a potential federal government shutdown would affect U.S. aid to Ukraine. 'If the government shuts down, there won't be money to give to Ukraine or anybody else,' he said, adding that a shutdown would affect operations involving Iran less because, in his telling, the funding was largely in place. Earlier Monday, Treasury Secretary Scott Bessent said that 'for the first time in 47 years, Iran will lose ALL oil income by the end of the month,' and the Treasury Department is set to brief reporters Tuesday morning on Operation Economic Outcast, its campaign against Tehran's oil trade.",
+    "State Department spokesman Tommy Pigott said Monday that in 100 days the campaign had halted the Iranian oil trade and disrupted the regime's finances worldwide, and U.S. Central Command said Sunday that a naval blockade had prevented Iran from exporting more than $35 billion worth of crude oil this year. Trump also repeated his threat to cut foreign aid and pull troops from Europe if the government shuts down, a warning he first made earlier Monday."
+   ],
+   "src": "Reporting summarized from Al Jazeera, The Jerusalem Post and the Washington Examiner, Dec. 7, 2026.",
+   "url": "https://www.breitbart.com/politics/2026/12/07/trump-tehran-no-need-deal-iran-anymore/"
+  },
+  "sydneyspy": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SYDNEY",
+   "audio": "assets/audio/sydneyspy.mp3",
+   "audio_fr": "assets/audio/fr/sydneyspy.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia",
+   "title": "Sydney Man Arrested Over Alleged Spying for China, Accused of Dossiers on Activists and Officials",
+   "dek": "Australian police say the 40-year-old accountant contacted China's intelligence service himself and compiled files on Hong Kong democracy activists, religious leaders and senior officials \u2014 the latest foreign-interference case to reach court.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sydney_Harbour_Bridge.jpg/960px-Sydney_Harbour_Bridge.jpg",
+   "alt": "The Sydney Harbour Bridge",
+   "cap": "The Sydney Harbour Bridge. A 40-year-old man was arrested in Sydney's central business district on Tuesday and charged with foreign interference. Photo: Eustaquio Santimano, CC BY, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 SYDNEY \u00b7 Dec 8, 2026",
+   "body": [
+    "Australian Federal Police arrested a 40-year-old man in Sydney's central business district on Tuesday, accusing him of working for China's Ministry of State Security, Beijing's main civilian intelligence agency. The man, an Australian citizen who was born in China and arrived as a student about 20 years ago, was charged with intentional foreign interference, which carries up to 20 years in prison, and knowingly supporting a foreign intelligence agency, which carries up to 15 years. He was refused bail and is due to appear in court on Wednesday.",
+    "Investigators allege the man did not wait to be recruited: he proactively arranged contact with a member of the ministry, then carried out tasks supporting its intelligence collection. Police say he compiled dossiers from publicly available information on pro-democracy activists from Hong Kong, senior religious figures, Australian high office holders and other government officials, and hired a private investigator to dig into the life of an Australian resident known for supporting Hong Kong's democracy movement \u2014 gathering the activist's home addresses, job, bank details, assets and circle of associates.",
+    "The arrest followed Operation Gravensteen, an investigation the Counter Foreign Interference Taskforce opened in August 2025 after an inquiry by Australia's domestic spy agency, ASIO. Police executed search warrants in May and again in September, and Australian Border Force officers intercepted the man returning from China on Dec. 6 and seized a mobile phone. It is the latest in a run of foreign-interference cases: in September, Sydney businessman Alexander Csergo was sentenced to three and a half years in prison, the first Australian citizen sentenced under the offence."
+   ],
+   "src": "Reporting summarized from Reuters, The Associated Press and the BBC, Dec. 8, 2026.",
+   "url": "https://udumbara.net/australia-arrests-sydney-man-accused-of-spying-on-critics-of-beijing-for-chinas-intelligence-service"
+  },
+  "japangdp": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TOKYO",
+   "audio": "assets/audio/japangdp.mp3",
+   "audio_fr": "assets/audio/fr/japangdp.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Economy",
+   "title": "Japan's Economy Shrank More Than First Thought as Exports Weakened",
+   "dek": "Revised data showed gross domestic product contracted at an annualised 0.8 percent in the third quarter, eight times the first estimate \u2014 but the Bank of Japan is still expected to raise interest rates next week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg/960px-Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
+   "alt": "The Bank of Japan headquarters in Tokyo",
+   "cap": "The Bank of Japan headquarters in Tokyo. Revised data showed Japan's economy contracted more sharply than first estimated in the third quarter. Photo: Fg2, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 TOKYO \u00b7 Dec 8, 2026",
+   "body": [
+    "Japan's economy contracted more sharply than initially estimated in the third quarter, revised government data showed Tuesday, as weaker exports and a larger drag from inventories offset stronger business investment. Real gross domestic product shrank at an annualised pace of 0.8 percent in the July-September quarter, the Cabinet Office said, compared with a preliminary reading of a 0.1 percent contraction. Economists had expected the figure to be revised to flat.",
+    "Exports fell 0.9 percent from the previous quarter, revised down from an initially reported 0.2 percent decline, while imports rose 2.5 percent, leaving external demand to shave 0.7 percentage point off growth. Business investment was revised higher, to 1.8 percent growth from 1.6 percent, and private consumption fell 0.2 percent, a smaller decline than the 0.3 percent first reported, marking a second straight quarterly drop in household spending.",
+    "The deeper contraction is unlikely to deter the Bank of Japan from raising interest rates by 25 basis points to 1.5 percent at a policy meeting next week, with policymakers expected to maintain their view that the economy is recovering moderately, thanks to wage growth and investment linked to artificial intelligence. 'The revised figures don't change my assessment of the economy,' said Shinichiro Kobayashi, chief economist at Mitsubishi UFJ Research and Consulting."
+   ],
+   "src": "Reporting summarized from Reuters and The Wall Street Journal, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/japan-revises-q3-gdp-down-annualised-08-contraction-2026-12-08/"
+  },
   "sanantonioda": {
    "time": "11:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 11:00 PM CST",
@@ -10449,6 +10624,13 @@
  },
  "lists": {
   "top": [
+   "harris287g",
+   "nigeriatrade",
+   "baidoa80",
+   "goldfields",
+   "trumpiranroad",
+   "sydneyspy",
+   "japangdp",
    "sanantonioda",
    "zinoleesky",
    "trumpentitled",
@@ -10780,6 +10962,7 @@
    "scotus"
   ],
   "politics": [
+   "trumpiranroad",
    "polymarket",
    "measlescdc",
    "trumpentitled",
@@ -10897,6 +11080,9 @@
    "envoys"
   ],
   "business": [
+   "japangdp",
+   "goldfields",
+   "nigeriatrade",
    "chinatrade",
    "housingwatchdog",
    "unclenearest",
@@ -10930,6 +11116,7 @@
    "ford"
   ],
   "houston": [
+   "harris287g",
    "sanantonioda",
    "cunninghamcrash",
    "moralesfederal",
@@ -10964,6 +11151,8 @@
    "foofighters"
   ],
   "world": [
+   "sydneyspy",
+   "baidoa80",
    "canadaexercises",
    "southafricahiv",
    "capetown122",
@@ -11532,6 +11721,13 @@
   "measlescdc": 1,
   "canadaexercises": 1,
   "polymarket": 1,
-  "uberbirth": 1
+  "uberbirth": 1,
+  "harris287g": 1,
+  "nigeriatrade": 1,
+  "baidoa80": 1,
+  "goldfields": 1,
+  "trumpiranroad": 1,
+  "sydneyspy": 1,
+  "japangdp": 1
  }
 }
