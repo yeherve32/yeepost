@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=laportehydrogen</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>Hydrogen Tank Fire at La Porte Airgas Facility Coming Under Control; Shelter-in-Place Lifted</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=baidoaday3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>Baidoa Fighting Enters a Third Day as Hospitals Struggle and Rebels Claim the City</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=remittances124</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>African Union and IOM Step Up Migration Pact as Remittances Hit $124 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=waairlinesice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>Washington Governor Asks 11 Airlines to Press ICE to End Airport Enforcement</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unappeal37</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>UN Seeks $37 Billion for 2027 Aid as Ebola and El Niño Drive Needs Higher</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusvoterpurge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Weighs Last-Minute Voter Purges in Case With 2028 Stakes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sanantonioquestions</loc>
     <news:news>
       <news:publication>
