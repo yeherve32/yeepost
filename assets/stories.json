@@ -1,5 +1,180 @@
 {
  "articles": {
+  "sanantonioupdate": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "assets/audio/sanantonioupdate.mp3",
+   "audio_fr": "assets/audio/fr/sanantonioupdate.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "San Antonio ICE Shooting Victim Now Critical but Stable as City Police Open a Separate Criminal Inquiry",
+   "dek": "Jos\u00e9 Marcos Izaguirre Cardoza remained in critical but stable condition on Monday after surgery, his lawyer said, as San Antonio's police chief said the department will run its own investigation into whether the federal agents broke state law.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Alamo_Mission%2C_San_Antonio%2C_Texas%2C_USA.jpg/960px-Alamo_Mission%2C_San_Antonio%2C_Texas%2C_USA.jpg",
+   "alt": "The Alamo in San Antonio, Texas",
+   "cap": "The Alamo in San Antonio, where a man shot by an immigration officer remained in critical condition on Monday. Photo: Zygmunt Put, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 7, 2026",
+   "body": [
+    "The man shot by an immigration officer at a San Antonio shopping center on Friday remained in critical but stable condition on Monday afternoon after undergoing surgery, his lawyer said. Jos\u00e9 Marcos Izaguirre Cardoza, a Honduran house painter who has lived in San Antonio for more than 20 years, was shot around 1:10 p.m. on the city's north side.",
+    "San Antonio's police chief said on Monday evening that the department will conduct a separate investigation alongside the federal inquiry to determine whether any immigration agents violated state criminal law, as witness accounts continued to raise questions about what happened. Four witnesses have said the officer fired at Izaguirre as he ran, not during a struggle, contradicting the official account of the shooting.",
+    "The shooting has drawn condemnation from Texas Governor-elect Gina Hinojosa and calls from Houston's LULAC chapter for an independent investigation. Federal officials have not answered further questions about the shooting, and the Department of Homeland Security and Immigration and Customs Enforcement did not immediately respond to requests for comment."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/04/us/ice-san-antonio-shooting-texas"
+  },
+  "hisdfirings": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/hisdfirings.mp3",
+   "audio_fr": "assets/audio/fr/hisdfirings.mp3",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Schools",
+   "title": "Houston ISD Fires 160 Teachers and Cuts Programs as Enrollment Keeps Falling",
+   "dek": "The district eliminated 160 teaching jobs, reassigned 232 more and laid off 54 staff members in its annual 'leveling' process, as enrollment fell by about 6,500 students this year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Memorial_High_School_New_Campus_Houston_Texas.jpg/960px-Memorial_High_School_New_Campus_Houston_Texas.jpg",
+   "alt": "A Houston-area high school campus",
+   "cap": "A Houston-area high school campus. Houston ISD eliminated 160 teaching jobs as enrollment fell. Photo: Go SMU!, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Houston's largest school district has fired 160 teachers and cut programs as student enrollment keeps falling, telling some educators they had until the end of the school day to pack up and leave. The Houston Independent School District said the cuts are part of its annual 'leveling' process, which matches staffing to the number of students enrolled at each campus.",
+    "In addition to the 160 teaching jobs eliminated, the district reassigned 232 teachers to other campuses and laid off 54 other staff members. One teacher told KPRC 2 he was called into his principal's office at the start of the school day and told he had until the end of it to pack up and leave.",
+    "Enrollment in the district has fallen by about 6,500 students this year, roughly 4 percent, continuing a decline that has shrunk the district by about 13 percent since fall 2023. A Rice University study found the district lost about 9,000 students this school year, more than twice what officials had projected, and the state-appointed board is set to consider Superintendent Mike Miles's resignation at a meeting on December 10."
+   ],
+   "src": "Reporting summarized from KPRC 2 Click2Houston, Dec. 7, 2026.",
+   "url": "https://houstoncover.com/houston-isd-implements-teacher-cuts-amid-enrollment-decline/"
+  },
+  "zelenskylondon": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "audio": "assets/audio/zelenskylondon.mp3",
+   "audio_fr": "assets/audio/fr/zelenskylondon.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine \u00b7 Britain",
+   "title": "Zelensky Wins Pledge of Storm Shadow Missiles in London and Warns Russia Sees Britain as an Enemy",
+   "dek": "Prime Minister Andy Burnham promised a new package of long-range Storm Shadow missiles, to be delivered from January, as the Ukrainian president warned Moscow plans to expand its hybrid attacks to British financial centers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/10_Downing_Street_235.jpg/960px-10_Downing_Street_235.jpg",
+   "alt": "10 Downing Street in London",
+   "cap": "10 Downing Street in London, where Prime Minister Andy Burnham pledged more Storm Shadow missiles to Ukraine. Photo: Gillfoto, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 LONDON \u00b7 Dec 7, 2026",
+   "body": [
+    "Ukrainian President Volodymyr Zelensky won a pledge of new long-range Storm Shadow cruise missiles from Britain on Monday during a visit to London in which he warned that Russia plans to expand its campaign of hybrid attacks to British financial centers. Prime Minister Andy Burnham announced the missiles would reach Ukrainian forces as early as January, though the government did not say how many are in the package.",
+    "Zelensky wrapped up a two-day visit that included talks with Burnham at Downing Street, an address to the Crimea Platform parliamentary summit, and a first official audience with Prince William at Kensington Palace. He told reporters that Russia was 'the weakest it has been in years' on the battlefield, and said he had received '90, 95%' of what he wanted from Britain.",
+    "The Ukrainian leader urged Britain to cut off funding for the Russian war effort and to release frozen Russian assets, about 28 billion pounds of which Britain holds, according to Sky News. Defence Secretary Wes Streeting told Parliament the missile package was a 'direct response to Putin's attempts to divide and deter Ukraine's allies.' Britain has supplied Storm Shadow missiles to Ukraine since 2023."
+   ],
+   "src": "Reporting summarized from The Washington Post and BBC, Dec. 7, 2026.",
+   "url": "https://www.president.gov.ua/en/news/velika-britaniya-nadaye-ukrayini-novij-paket-raket-storm-sha-107693"
+  },
+  "housingwatchdog": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/housingwatchdog.mp3",
+   "audio_fr": "assets/audio/fr/housingwatchdog.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Housing \u00b7 Washington",
+   "title": "Housing Watchdog Ends 150 Mortgage Fraud Investigations After Funding Cuts",
+   "dek": "Budget cuts imposed by Federal Housing Finance Agency director Bill Pulte have forced the agency's inspector general to pull back on mortgage fraud cases, the watchdog told lawmakers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Suburban_houses_near_a_forest_%28Unsplash%29.jpg/960px-Suburban_houses_near_a_forest_%28Unsplash%29.jpg",
+   "alt": "Suburban houses in the United States",
+   "cap": "Suburban houses in the United States. The watchdog that investigates mortgage fraud is ending 150 cases after budget cuts. Photo: Nathan Anderson, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The watchdog that polices fraud in the nation's mortgage market is ending 150 fraud investigations after budget cuts by the Federal Housing Finance Agency's director, Bill Pulte, the agency's inspector general has told Congress. The inspector general's office audits the housing finance agency and investigates fraud involving Fannie Mae and Freddie Mac, the two mortgage giants it regulates.",
+    "The housing finance agency had planned to cut the watchdog's budget from $55 million to $20 million, a reduction of more than half. The acting inspector general, James Hodge, warned in a letter to lawmakers that funding at that level would eliminate the office's capacity to conduct criminal investigations of mortgage, bank and other fraud schemes, and would force staffing cuts of up to 80 percent and the closure of all field offices.",
+    "Since 2011, the watchdog's criminal enforcement program has secured more than 1,270 convictions and nearly $75 billion in restitution and other monetary results, according to the office. Senior Democrats in Congress, including Senator Elizabeth Warren, called on Pulte to resign when the cuts were announced in October, saying the move would hamper oversight of an agency that oversees more than $7.8 trillion in mortgage assets."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 7, 2026.",
+   "url": "https://fortuneweek.com/story/funding-cuts-force-housing-watchdog-to-end-150-fraud-investigations/r146887477"
+  },
+  "chinatrade": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BEIJING",
+   "audio": "assets/audio/chinatrade.mp3",
+   "audio_fr": "assets/audio/fr/chinatrade.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 China \u00b7 Trade",
+   "title": "China's Trade Surplus Nears a Record as Exports Surge",
+   "dek": "China exported $1.16 trillion more than it imported in the first 11 months of the year, putting it on track to beat its 2025 record as demand for semiconductors and electric cars stayed strong.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Port_of_Shanghai%2C_Yangshan_Deep-water_Harbour_Zone%2C_02.jpg/960px-Port_of_Shanghai%2C_Yangshan_Deep-water_Harbour_Zone%2C_02.jpg",
+   "alt": "Container ships at the Port of Shanghai's Yangshan deep-water harbour",
+   "cap": "Container ships at the Port of Shanghai's Yangshan deep-water harbour. China's trade surplus reached $1.16 trillion in the first 11 months of the year. Photo: Alex Needham, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 BEIJING \u00b7 Dec 7, 2026",
+   "body": [
+    "China's trade surplus has swelled to $1.16 trillion in the first 11 months of the year, putting the world's second-largest economy on track to beat its record of $1.18 trillion set in 2025, according to data released by China's customs administration. Exports rose 30.2 percent in November from a year earlier, while imports increased 41.8 percent.",
+    "Strong demand for high-tech goods such as semiconductors and electric cars propelled exports toward another record-breaking year, even as other countries have imposed tariffs or import quotas to protect their own industries from the imbalance. China's growing dominance in global trade threatens to deepen tensions with its trading partners.",
+    "The surplus has now grown for a second straight year, and the figures are likely to sharpen the debate in Washington and other capitals over tariffs and other measures aimed at Chinese goods."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/economy/china-record-trade-surplus-intl-hnk"
+  },
+  "kennedyhonors": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/kennedyhonors.mp3",
+   "audio_fr": "assets/audio/fr/kennedyhonors.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Washington \u00b7 Arts",
+   "title": "Kennedy Center Honors Moves to a Sports Arena as Trump's Renovation Shuts the Opera House",
+   "dek": "The 49th annual ceremony was held at Washington's Capital One Arena, two miles from the performing arts center the president has shuttered for renovations that were tied up in court until last week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/John_F._Kennedy_Center_and_Watergate_Complex_-_DC_Aerial.jpg/960px-John_F._Kennedy_Center_and_Watergate_Complex_-_DC_Aerial.jpg",
+   "alt": "The John F. Kennedy Center for the Performing Arts in Washington",
+   "cap": "The John F. Kennedy Center for the Performing Arts in Washington, shuttered for renovations as this year's Honors moved to a sports arena. Photo: OhanaSurf, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The Kennedy Center Honors has a new home this year, two miles from the storied performing arts center that President Donald Trump has shuttered for renovations. Instead of the Opera House with its crystal chandelier, guests sipped champagne at round tables inside the Capital One Arena, home of the Washington Capitals and Wizards, with the lights dimmed above the championship banners.",
+    "The 49th annual event was moved because of the president's planned renovations to the Kennedy Center, which were the subject of a months-long legal battle until last week. The honorees this year are composer David Foster, singer-songwriter Paul Anka, actor Andy Garcia, playwright David Mamet and country singer Barbara Mandrell.",
+    "The president met the honorees at the White House on Monday before the ceremony. The Honors will air on December 27 on CBS and stream live on Paramount+."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/politics/kennedy-center-honors-trump"
+  },
+  "brooklyn13": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "assets/audio/brooklyn13.mp3",
+   "audio_fr": "assets/audio/fr/brooklyn13.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration \u00b7 Diaspora",
+   "title": "Second Teen Now Faces Murder Charge in Subway Beating Death of Brooklyn Chef",
+   "dek": "The 13-year-old, who was 12 at the time of the attack, was initially charged with attempted murder. Prosecutors now say both boys face second-degree murder charges in the death of Liang Jie Cai.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/New_York_City_Subway_%28platform%29.jpg/960px-New_York_City_Subway_%28platform%29.jpg",
+   "alt": "A New York City subway platform",
+   "cap": "A New York City subway platform. A 13-year-old now faces a murder charge in the beating death of a Brooklyn chef. Photo: Adjoajo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 7, 2026",
+   "body": [
+    "A 13-year-old boy now faces a second-degree murder charge in the fatal beating of a Chinese chef on a New York City subway, prosecutors said on Monday, after a grand jury returned an indictment in the case. The boy, who was 12 at the time of the attack, had initially been charged with attempted murder and assault.",
+    "The 17-year-old accused in the attack was indicted on Monday on charges of murder, manslaughter and assault, Brooklyn District Attorney Eric Gonzalez announced. Liang Jie Cai, a 42-year-old Brooklyn resident known as Jacky, was attacked on November 25 and died on Friday, more than a week after suffering severe head trauma. Police say the boys and a 15-year-old girl approached him on the train and beat him on the platform.",
+    "Gonzalez said his office is not pursuing a hate crime charge, saying there was not enough evidence at this time that bias motivated the attack. The 13-year-old had also been arrested in a string of robberies in the city, according to law enforcement sources. The 17-year-old is to be arraigned on December 14, and the case has drawn donations and an outpouring of support for Liang's family."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 7, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know"
+  },
   "ebolapeak": {
    "time": "8:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 8:00 PM CST",
@@ -9926,6 +10101,13 @@
  },
  "lists": {
   "top": [
+   "sanantonioupdate",
+   "hisdfirings",
+   "zelenskylondon",
+   "housingwatchdog",
+   "chinatrade",
+   "kennedyhonors",
+   "brooklyn13",
    "ebolapeak",
    "plateau120",
    "harrisjail",
@@ -10236,6 +10418,7 @@
    "scotus"
   ],
   "politics": [
+   "brooklyn13",
    "aviationsafety",
    "trumpdcmoney",
    "trumpdonors",
@@ -10349,6 +10532,8 @@
    "envoys"
   ],
   "business": [
+   "chinatrade",
+   "housingwatchdog",
    "unclenearest",
    "kenyatelecom",
    "huangtestimony",
@@ -10380,6 +10565,8 @@
    "ford"
   ],
   "houston": [
+   "hisdfirings",
+   "sanantonioupdate",
    "harrisjail",
    "amberkhan",
    "hismiles",
@@ -10408,6 +10595,7 @@
    "foofighters"
   ],
   "world": [
+   "zelenskylondon",
    "plateau120",
    "ebolapeak",
    "stormshadow",
@@ -10573,6 +10761,7 @@
    "rtxspark"
   ],
   "culture": [
+   "kennedyhonors",
    "hudsonvatican",
    "roscoes",
    "odumodublvck",
@@ -10946,6 +11135,13 @@
   "mngomeni": 1,
   "trumpdonors": 1,
   "trumpdcmoney": 1,
-  "aviationsafety": 1
+  "aviationsafety": 1,
+  "sanantonioupdate": 1,
+  "hisdfirings": 1,
+  "zelenskylondon": 1,
+  "housingwatchdog": 1,
+  "chinatrade": 1,
+  "kennedyhonors": 1,
+  "brooklyn13": 1
  }
 }
