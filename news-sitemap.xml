@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=texasbordermoney</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Texas Leaders From Both Parties Press Washington to Release $7.5 Billion in Border Money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=moralesfederal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Indicted ICE Agent Asks a Federal Judge to Take Over His Houston Assault Case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cunninghamcrash</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Houston Developer Charged With Manslaughter After Crash Kills Two Cunningham Elementary Teachers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=addisblasts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Blasts Heard in Addis Ababa as Ethiopia&#x27;s Northern War Widens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=capetown122</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Cape Town Funeral Fraud Probe Widens as Police Warn of More Arrests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=southafricahiv</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>U.S. Aid Cuts Threaten HIV Treatment and Research in South Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mikelove</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
+      <news:title>Beach Boys Co-Founder Mike Love Died of Cardiac Arrest and Cancer, Report Says</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sanantonioupdate</loc>
     <news:news>
       <news:publication>
