@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ghanahearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Judge Hears Today How the Government Will Bring Back the Guinean Mother It Deported to Ghana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanaskyharbor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Ghanaian Man in ICE Custody Breaks Free at Phoenix Airport and Runs Onto the Airfield</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ebolavaccine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Moderna&#x27;s Ebola Vaccine Enters Trial in Congo as Outbreak Passes 12,700 Cases</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=whitmirecity</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Whitmire Delivers His State of the City Address at Noon Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=emyleethai</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Fugitive Houston Lab Owner Back From Vietnam to Face $142 Million Medicare Fraud Charges</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=burnaboyuk</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>Burna Boy&#x27;s “Bigger” Climbs to No. 1 on the UK Afrobeats Chart</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nsaencryption</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
+      <news:title>AI Discoveries Alarm the NSA Over the Encryption That Protects Banking and Government</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kenyacourt</loc>
     <news:news>
       <news:publication>
