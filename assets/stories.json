@@ -1,5 +1,179 @@
 {
  "articles": {
+  "texasbordermoney": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/texasbordermoney.mp3",
+   "audio_fr": "assets/audio/fr/texasbordermoney.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Border",
+   "title": "Texas Leaders From Both Parties Press Washington to Release $7.5 Billion in Border Money",
+   "dek": "Senators John Cornyn and Ted Cruz joined Governor Greg Abbott and the incoming Democratic governor and senator-elect in demanding the release of money Texas was promised for border security \u2014 two and a half months after the grant was approved.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Border_USA_Mexico.jpg/960px-Border_USA_Mexico.jpg",
+   "alt": "A fence along the U.S.-Mexico border",
+   "cap": "A fence along the U.S.-Mexico border. Texas leaders from both parties are pressing Washington to release $7.5 billion in border reimbursement money the state was promised. Photo: Sgt. 1st Class Gordon Hyde, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "Texas' top Republican officials have joined forces with their Democratic successors to press the Trump administration to release billions in border reimbursement money the state has waited months for. U.S. Senators John Cornyn and Ted Cruz, Governor Greg Abbott, Governor-elect Gina Hinojosa and U.S. Senator-elect James Talarico sent a letter Friday to Homeland Security Secretary Markwayne Mullin and Attorney General Todd Blanche.",
+    "The five officials asked the Department of Homeland Security to release the $7.5 billion allotted to Texas from its reimbursement fund, and for the Justice Department to quickly decide the state's application from its smaller grant program. Republicans set aside $13.5 billion in their tax-and-spending package to reimburse states for border security costs during the Biden era; Texas, which spent more than $11 billion on Abbott's Operation Lone Star initiative, was expected to receive the largest share.",
+    "The department did not open the grant application until June, nearly a year after the bill passed, and in mid-September Abbott announced the $7.5 billion grant had been approved. Two and a half months later, the letter says, the money still has not reached Texas. The unusual coalition \u2014 assembled a month after Hinojosa defeated Abbott and Talarico won Cornyn's seat \u2014 also underscores how eager both sides are to break the logjam before the Legislature meets in January to write the next two-year state budget."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 7, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-07/cornyn-cruz-and-abbott-join-with-democrats-hinojosa-and-talarico-to-press-feds-for-texas-border-money"
+  },
+  "moralesfederal": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/moralesfederal.mp3",
+   "audio_fr": "assets/audio/fr/moralesfederal.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Indicted ICE Agent Asks a Federal Judge to Take Over His Houston Assault Case",
+   "dek": "Lawyers for Mario Alberto Morales, the immigration officer indicted for allegedly running over a Houston man with an SUV, have asked a federal court to take the case from Harris County, arguing he is immune because he was doing his federal job.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/HarrisCountyCriminalJusticeCenterTexas.JPG/960px-HarrisCountyCriminalJusticeCenterTexas.JPG",
+   "alt": "The Harris County Criminal Justice Center in Houston, Texas",
+   "cap": "The Harris County Criminal Justice Center in Houston, where the assault case against ICE officer Mario Alberto Morales began. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "An immigration officer indicted in Houston for allegedly striking a man with his vehicle is asking a federal judge to take over his criminal case from Harris County, arguing he is immune from state prosecution because he was carrying out his federal duties.",
+    "A Harris County grand jury indicted Mario Alberto Morales, a deportation officer with U.S. Immigration and Customs Enforcement, on October 30 on a charge of aggravated assault with a deadly weapon. Prosecutors say Morales intentionally steered an unmarked SUV into Miguel Parra-Hernandez, a 48-year-old Mexican national who has lived in Texas for more than 30 years, during an enforcement operation on October 10, leaving him with multiple leg fractures and a hip injury.",
+    "District Attorney Sean Teare said surveillance video contradicts the agency's account that Parra-Hernandez ran in front of the vehicle, and noted that the man agents were pursuing had apparently been dead for nine years. ICE called the allegations reckless and false. Morales surrendered on November 2 and was released on a $30,000 bond. The case remains pending while the federal court decides whether to take it over. If convicted, he faces two to 20 years in prison."
+   ],
+   "src": "Reporting summarized from the BBC, Oct. 30, 2026, and WE Houston, Dec. 2, 2026.",
+   "url": "https://wehouston.org/news/2026/12/02/ice-agent-houston-assault-case-federal-court"
+  },
+  "cunninghamcrash": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/cunninghamcrash.mp3",
+   "audio_fr": "assets/audio/fr/cunninghamcrash.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Courts",
+   "title": "Houston Developer Charged With Manslaughter After Crash Kills Two Cunningham Elementary Teachers",
+   "dek": "Christopher Dagostino, 51, was driving a Ford F-350 pickup at high speed when he rear-ended a Honda Accord stopped at a light on the I-610 West Loop feeder road on Friday afternoon, police said. Both women in the Accord's back seat were killed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Junction_of_U.S._Route_59_and_Interstate_10%2C_Houston%2C_Texas.jpg/960px-Junction_of_U.S._Route_59_and_Interstate_10%2C_Houston%2C_Texas.jpg",
+   "alt": "A freeway interchange in Houston, Texas",
+   "cap": "A Houston freeway interchange. A developer was charged with manslaughter after a crash on the I-610 West Loop feeder road killed two elementary school teachers on Friday. Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "A Houston developer has been charged with two counts of manslaughter after a crash on Friday afternoon killed two teachers from Cunningham Elementary School, police said. Christopher Dagostino, 51, was driving a black Ford F-350 pickup truck on the West Loop at about 4:20 p.m. when he exited the freeway at San Felipe at a high rate of speed and crashed into the rear of a Honda Accord stopped at a traffic light on the feeder road, according to the Houston Police Department.",
+    "A woman seated in the back of the Accord was ejected in the crash and later died at a hospital; another woman, also believed to have been in the back seat, died at the scene. Police said Dagostino was impaired when officers arrested him at the scene.",
+    "The Houston Independent School District said it was mourning the two teachers. Dagostino was charged in court records with two counts of manslaughter."
+   ],
+   "src": "Reporting summarized from ABC13 Houston (KTRK), Dec. 7, 2026.",
+   "url": "https://www.texasbreaking.news/article/2a9e6b99-e65b-403b-afff-21786bbdafed"
+  },
+  "addisblasts": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ADDIS ABABA",
+   "audio": "assets/audio/addisblasts.mp3",
+   "audio_fr": "assets/audio/fr/addisblasts.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Ethiopia",
+   "title": "Blasts Heard in Addis Ababa as Ethiopia's Northern War Widens",
+   "dek": "Explosions were heard in the Ethiopian capital on Monday as fighting between federal forces and a coalition of armed opposition groups widened, with the rebel alliance claiming drone strikes on the city, including against military headquarters.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Addis_Ababa_skyline.jpg/960px-Addis_Ababa_skyline.jpg",
+   "alt": "The skyline of Addis Ababa, Ethiopia",
+   "cap": "The skyline of Addis Ababa, where explosions were heard on Monday as fighting in Ethiopia's north widened. Photo: Simfan34, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 ADDIS ABABA \u00b7 Dec 7, 2026",
+   "body": [
+    "Explosions have been heard in Addis Ababa as the fighting in Ethiopia's north widens, with a rebel alliance claiming it carried out drone strikes on the capital, including some targeting the military's headquarters, Al Jazeera reported on Monday.",
+    "The alliance, which unites seven armed groups including the Tigray People's Liberation Front and groups from the Amhara, Afar, Somali and Benishangul-Gumuz regions, is seeking to remove Prime Minister Abiy Ahmed's government. The claims of strikes on the capital could not be independently verified.",
+    "The fighting, which reignited in late September, has already driven thousands of civilians from Mekelle, the Tigray regional capital, which federal forces retook in October after the TPLF withdrew. Electricity and internet services in the region have been cut, and the escalation has raised fears of a wider war that could draw in Eritrea."
+   ],
+   "src": "Reporting summarized from Al Jazeera, Dec. 7, 2026.",
+   "url": "https://worldwatch.media/en/region/africa"
+  },
+  "capetown122": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAPE TOWN",
+   "audio": "assets/audio/capetown122.mp3",
+   "audio_fr": "assets/audio/fr/capetown122.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 South Africa",
+   "title": "Cape Town Funeral Fraud Probe Widens as Police Warn of More Arrests",
+   "dek": "Police have identified 78 of the 122 bodies found at Cape Town cemeteries and a mortuary in a funeral fraud investigation, and warn further arrests could follow as DNA results are expected within 21 days.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Cape_Town_%28ZA%29%2C_Table_Mountain_--_2024_--_2825.jpg/960px-Cape_Town_%28ZA%29%2C_Table_Mountain_--_2024_--_2825.jpg",
+   "alt": "Table Mountain above Cape Town, South Africa",
+   "cap": "Table Mountain above Cape Town, where police are investigating 122 bodies linked to funeral undertakers. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 CAPE TOWN \u00b7 Dec 7, 2026",
+   "body": [
+    "Police in Cape Town have warned that further arrests could follow in the investigation into 122 bodies linked to funeral undertakers, with DNA identification results expected within 21 days and detectives still tracing the families of the dead.",
+    "The bodies were found after detectives were alerted to suspicious handling of human remains: four improperly buried at Kuils River Cemetery, six at Maitland Cemetery, and 112 stored at a mortuary in Parow. Families had paid for cremations and received certificates and ashes, and later learned the remains may never have been cremated at all. A 68-year-old man has been arrested and charged with fraud; he is due back in court on January 28, 2027.",
+    "Police have made contact with families linked to 78 of the bodies, while 29 remain unknown, and a mobile police station has been set up near the Parow site to take statements. Detectives are pursuing seven fraud cases, and the investigation has widened to a cemetery in Paarl, where a municipal employee reported an undertaker whose documents did not match cemetery records."
+   ],
+   "src": "Reporting summarized from the Cape Times, Dec. 7, 2026.",
+   "url": "https://capetimes.co.za/news/2026-12-07-122-body-funeral-fraud-probe-police-warn-of-more-arrests-as-dna-results-loom/"
+  },
+  "southafricahiv": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SOUTH AFRICA",
+   "audio": "assets/audio/southafricahiv.mp3",
+   "audio_fr": "assets/audio/fr/southafricahiv.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Health",
+   "title": "U.S. Aid Cuts Threaten HIV Treatment and Research in South Africa",
+   "dek": "Nearly eight million people in South Africa are living with HIV \u2014 more than in any other country \u2014 and the Trump administration's cuts to foreign aid are disrupting treatment, prevention and the research that has advanced care, PBS NewsHour reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Johannesburg_skyline_at_dusk.jpg/960px-Johannesburg_skyline_at_dusk.jpg",
+   "alt": "The Johannesburg skyline at dusk",
+   "cap": "Johannesburg at dusk. U.S. aid cuts are disrupting HIV treatment and research in South Africa, where nearly eight million people live with the virus. Photo: FaysaLBinDaruL, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 SOUTH AFRICA \u00b7 Dec 7, 2026",
+   "body": [
+    "The Trump administration's cuts to foreign aid are disrupting HIV treatment and prevention in South Africa, home to the world's largest population of people living with HIV, PBS NewsHour reported on Monday. Nearly eight million people in the country are living with the virus, and the cuts are threatening both care and the research that has helped advance treatment.",
+    "Washington is phasing out more than $400 million a year in support through the President's Emergency Plan for AIDS Relief, with the drawdown expected to conclude in early 2027. The program previously paid the salaries of about 15,000 health workers, and civil groups say clinics are closing, prevention services are being cut and front-line workers are losing their jobs.",
+    "The cuts come as South Africa is also being shut out of next week's G20 summit in Florida, the latest step in a falling-out that has pushed relations between Washington and Africa's largest economy to their lowest point since the end of apartheid. The U.S. has said the aid program was never intended to be permanent; health workers warn the loss of support risks a rebound in infections."
+   ],
+   "src": "Reporting summarized from PBS NewsHour, Dec. 7, 2026.",
+   "url": "https://www.youtube.com/watch?v=Y0K6-7seVgY"
+  },
+  "mikelove": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "audio": "assets/audio/mikelove.mp3",
+   "audio_fr": "assets/audio/fr/mikelove.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Rock",
+   "title": "Beach Boys Co-Founder Mike Love Died of Cardiac Arrest and Cancer, Report Says",
+   "dek": "Mike Love, the Beach Boys' co-founder and frontman, died of cardiac arrest complicated by heart disease and bladder cancer, according to a report on Monday, more than a week after his death at 85.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mike_Love_2022_%28cropped%29.jpg",
+   "alt": "Mike Love in 2022",
+   "cap": "Mike Love in 2022. The Beach Boys co-founder died on November 28 at 85; his cause of death was revealed on Monday. Photo: Drussel1, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 7, 2026",
+   "body": [
+    "Mike Love, the Beach Boys' co-founder and frontman, died of cardiac arrest with atherosclerotic disease \u2014 plaque in the arteries \u2014 and urothelial carcinoma, a form of cancer most commonly associated with the bladder, according to a report on Monday.",
+    "Love, 85, had been battling both cancer and heart disease before his death on November 28. His death was confirmed days later in a statement from his family, which said he died surrounded by family.",
+    "Love co-founded the Beach Boys with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine, sang lead on hits including \u201cSurfin' U.S.A.\u201d and \u201cCalifornia Girls,\u201d and remained the band's frontman and its most constant touring presence for more than six decades."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 7, 2026.",
+   "url": "https://foxnews.com/entertainment/beach-boys-co-founder-mike-loves-cause-death-revealed-report"
+  },
   "sanantonioupdate": {
    "time": "9:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 9:00 PM CST",
@@ -10101,6 +10275,13 @@
  },
  "lists": {
   "top": [
+   "texasbordermoney",
+   "moralesfederal",
+   "cunninghamcrash",
+   "addisblasts",
+   "capetown122",
+   "southafricahiv",
+   "mikelove",
    "sanantonioupdate",
    "hisdfirings",
    "zelenskylondon",
@@ -10565,6 +10746,9 @@
    "ford"
   ],
   "houston": [
+   "cunninghamcrash",
+   "moralesfederal",
+   "texasbordermoney",
    "hisdfirings",
    "sanantonioupdate",
    "harrisjail",
@@ -10595,6 +10779,9 @@
    "foofighters"
   ],
   "world": [
+   "southafricahiv",
+   "capetown122",
+   "addisblasts",
    "zelenskylondon",
    "plateau120",
    "ebolapeak",
@@ -10761,6 +10948,7 @@
    "rtxspark"
   ],
   "culture": [
+   "mikelove",
    "kennedyhonors",
    "hudsonvatican",
    "roscoes",
@@ -11142,6 +11330,13 @@
   "housingwatchdog": 1,
   "chinatrade": 1,
   "kennedyhonors": 1,
-  "brooklyn13": 1
+  "brooklyn13": 1,
+  "texasbordermoney": 1,
+  "moralesfederal": 1,
+  "cunninghamcrash": 1,
+  "addisblasts": 1,
+  "capetown122": 1,
+  "southafricahiv": 1,
+  "mikelove": 1
  }
 }
