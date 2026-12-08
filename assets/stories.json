@@ -1,5 +1,211 @@
 {
  "articles": {
+  "homeownership": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/homeownership.mp3",
+   "audio_fr": "assets/audio/fr/homeownership.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Housing",
+   "title": "Black Homeownership Falls by a Record Margin in Harris County",
+   "dek": "Harris County lost about 19,000 owner-occupied households in 2024, the biggest one-year pullback in a decade, and Black families bore the brunt of it, Rice University's Kinder Institute reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Shotgun_houses_included_in_a_public-art_project_called_Project_Row_House%2C_Houston%2C_Texas_LCCN2011635058.tif/lossy-page1-960px-Shotgun_houses_included_in_a_public-art_project_called_Project_Row_House%2C_Houston%2C_Texas_LCCN2011635058.tif.jpg",
+   "alt": "Shotgun houses in Houston's historic Third Ward",
+   "cap": "Shotgun houses in Houston's historic Third Ward, part of the Project Row Houses public-art project. Photo: Carol M. Highsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Harris County saw its sharpest one-year shift away from homeownership in a decade in 2024: about 19,000 fewer households lived in a home they owned than the year before, while nearly 30,000 more rented, according to the Kinder Institute's 2026 State of Housing in Harris County and Houston report, released Tuesday.",
+    "The owner-occupied share fell from 55.2 percent to 53.8 percent, the largest retreat since 2014 and the biggest single-year reduction since 2010. The drop hit residents of color hardest: 7,750 fewer Black households and 7,100 fewer Hispanic households owned their homes.",
+    "The city of Houston lost 11,300 Black owner-occupied households in a single year, while the rest of the county added about 3,550. About 5,000 more Black households and nearly 26,000 more Hispanic households rented instead.",
+    "Researchers point to affordability: home prices have climbed while wages have not kept pace. Harris County Commissioner Rodney Ellis called the decline in Black homeownership \"not just a housing problem; it is a generational wealth problem.\""
+   ],
+   "src": "Reporting summarized from the Defender Network and the Kinder Institute for Urban Research, Dec. 8, 2026.",
+   "url": "https://www.thehouston.org/news/black-homeownership-sees-record-high-decline-in-harris-county"
+  },
+  "cancercounty": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/cancercounty.mp3",
+   "audio_fr": "assets/audio/fr/cancercounty.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Health",
+   "title": "Harris County Cancer Study Left Out 58,600 Patients, Chronicle Finds",
+   "dek": "The county suppressed most of its neighborhood-level cancer calculations, leaving residents with an incomplete picture of cancer rates in their own communities, new Houston Chronicle reporting finds.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/LyondellBasell_Houston_Refinery_-_1.jpg/960px-LyondellBasell_Houston_Refinery_-_1.jpg",
+   "alt": "A refinery on the Houston Ship Channel",
+   "cap": "A refinery on the Houston Ship Channel in East Harris County, where the county's cancer study found elevated liver and lung cancers. Photo: Rifleman 82, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Earlier this year, Harris County released data on cancer rates around the county. But new reporting from the Houston Chronicle finds the study left out 58,600 cancer victims from its findings, and suppressed most of its cancer calculations.",
+    "The Chronicle reports that the county hid 70 percent of neighborhood cancer data, leaving residents with an incomplete picture of cancer rates across their communities.",
+    "Harris County Public Health released its Cancer Assessment Report in March, examining 27 cancer types in 66 census tracts in East Harris County from 2010 to 2020, using Texas Cancer Registry data. It found consistent elevations in adult liver and lung cancers in East Harris County.",
+    "The findings matter most in the county's industrial east, where refineries and chemical plants line the Ship Channel \u2014 communities that have long pressed for tract-level data to connect cancer patterns to environmental exposures."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle and Houston Public Media, Dec. 8, 2026.",
+   "url": "https://spotontexas.com/gulf-coast/5591556/missing-cancer-data-dec-8-2026.html"
+  },
+  "civicus": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "audio": "assets/audio/civicus.mp3",
+   "audio_fr": "assets/audio/fr/civicus.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Human Rights",
+   "title": "East African Governments Share Tactics to Crush Dissent, CIVICUS Warns",
+   "dek": "A new CIVICUS report says governments across the East African Community are prosecuting opposition leaders for treason, abducting activists across borders and making journalists disappear.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Demonstration_in_the_streets_of_Nairobi.jpg",
+   "alt": "Demonstrators in the streets of Nairobi",
+   "cap": "Anti-government demonstrators in the streets of Nairobi, Kenya. Photo: Isukha, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 NAIROBI \u00b7 Dec 8, 2026",
+   "body": [
+    "Governments across the East African Community are increasingly using the same tactics to suppress dissent, including prosecuting opposition leaders for treason, abducting activists across borders and making journalists and human rights defenders disappear, the World Alliance for Citizen Participation (CIVICUS) warns in its People Power Under Attack 2026 report, released Tuesday.",
+    "All East African Community member states fall in the two lowest categories of the CIVICUS Monitor's five-point civic freedoms ranking. South Sudan was rated \"Closed,\" the worst category, after its score fell from 21 to 17 amid renewed armed conflict and further delays to the country's first elections since independence. Kenya, Uganda, Tanzania and Rwanda were rated \"Repressed.\"",
+    "Kenya emerges as a hotspot for cross-border abductions. The report cites the June abduction in Kenya of South Sudanese whistleblower Athorbey Al-Gaddhaffy, who was reportedly taken to Juba after alleging high-level corruption, and the abduction of Tanzanian rights defender Mshabaha Hamza, left injured in what appeared to be an attempted forced rendition to Tanzania.",
+    "Opposition leaders Riek Machar of South Sudan and Kizza Besigye of Uganda remain detained on treason charges; Tanzania's Tundu Lissu was acquitted of treason in November but remains jailed for incitement, and Rwanda's Victoire Ingabire remains detained after her 2025 arrest. CIVICUS called on governments to release those detained for exercising fundamental rights and to stop abducting and deporting activists."
+   ],
+   "src": "Reporting summarized from The Eastleigh Voice, Dec. 8, 2026.",
+   "url": "https://eastleighvoice.co.ke/news/432737/east-african-governments-using-shared-tactics-to-crush-dissent-civicus-report-warns"
+  },
+  "minnesotadetainer": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MINNEAPOLIS",
+   "audio": "assets/audio/minnesotadetainer.mp3",
+   "audio_fr": "assets/audio/fr/minnesotadetainer.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration",
+   "title": "ICE Lodges Detainer for Man Charged in Killing of Minnesota Police Chief",
+   "dek": "Homeland Security says Jesdel Rabin Rodriguez Nicolas, a Mexican national, entered the United States illegally and is charged with shooting off-duty Elko New Market Police Chief Craig Bell.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg/960px-Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg",
+   "alt": "Downtown Minneapolis across the Mississippi River",
+   "cap": "Downtown Minneapolis across the Mississippi River. Photo: Guywelch2000, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 MINNEAPOLIS \u00b7 Dec 8, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement has lodged a detainer for a 24-year-old man charged in the killing of off-duty Minnesota police chief Craig Bell, the Department of Homeland Security said Monday.",
+    "Bell, 55, the longest-serving officer in his department's history, was shot Friday morning in south Minneapolis while confronting someone apparently trying to break into vehicles. He died at a hospital. Minneapolis police arrested the suspect, Jesdel Rabin Rodriguez Nicolas, later the same day.",
+    "Homeland Security says Rodriguez Nicolas is a Mexican citizen who entered the country illegally at an unknown date and location, and asked Hennepin County to hand him over for removal. Homeland Security Secretary Markwayne Mullin called the killing \"a horrific tragedy\" and said the man \"never should have been in this country.\"",
+    "The case has become a new test of Hennepin County, which does not hold people on ICE's request alone. Fox News, citing court records, reported the man has 11 convictions, including a 2023 felony theft case, and that law enforcement sources said he had no earlier encounters with Homeland Security."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Homeland Security and Fox News, Dec. 7\u20138, 2026.",
+   "url": "https://www.einpresswire.com/article/961206499/ice-lodges-detainer-for-illegal-alien-charged-in-killing-of-police-chief-in-minnesota"
+  },
+  "icedetention": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ALBUQUERQUE",
+   "audio": "assets/audio/icedetention.mp3",
+   "audio_fr": "assets/audio/fr/icedetention.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Immigration",
+   "title": "Judge Orders Release of Man Held by ICE for 22 Months, Calling Detention Excessive",
+   "dek": "A federal judge in New Mexico ordered the government to free an Azerbaijani man within 48 hours, ruling that 22 months in immigration detention had become excessive.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Pete_V._Domenici_United_States_Courthouse_2022-05-30.jpg/960px-Pete_V._Domenici_United_States_Courthouse_2022-05-30.jpg",
+   "alt": "The Pete V. Domenici United States Courthouse in Albuquerque",
+   "cap": "The Pete V. Domenici United States Courthouse in Albuquerque, New Mexico. Photo: Xnatedawgx, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 ALBUQUERQUE \u00b7 Dec 8, 2026",
+   "body": [
+    "A federal judge in New Mexico has ordered the release of an Azerbaijani man held in immigration detention for 22 months, ruling that the length of his detention had become excessive.",
+    "U.S. District Judge Sarah M. Davenport ordered the government on Dec. 7 to release the man within 48 hours, with reasonable conditions such as electronic monitoring or regular check-ins, in the case Asadli v. Castro.",
+    "The man was apprehended at the border and has been in immigration custody since Feb. 7, 2025. An immigration judge ordered him removed in September 2025, and he appealed to the Board of Immigration Appeals, which has not yet ruled.",
+    "The judge found the man had no right to a bond hearing under the border detention statute, but held that procedural due process still required release once detention grew excessive. The ruling follows two other 2026 decisions from the same district reaching similar conclusions, and an Arizona judge ruled Dec. 4 that due process required a custody hearing for an asylum seeker held nearly two years."
+   ],
+   "src": "Reporting summarized from court reporting on Asadli v. Castro, Dec. 8, 2026.",
+   "url": "https://www.europesays.com/3428796/"
+  },
+  "turkiyesummit": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TRIPOLI",
+   "audio": "assets/audio/turkiyesummit.mp3",
+   "audio_fr": "assets/audio/fr/turkiyesummit.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Diplomacy",
+   "title": "Africa\u2013T\u00fcrkiye Summit in Tripoli Postponed With No New Date",
+   "dek": "The African Union says the fourth Africa\u2013T\u00fcrkiye Partnership Summit, scheduled for December 8 and 9 in Tripoli, will not go ahead as planned.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/32/Tripoli_by_night.jpg",
+   "alt": "Tripoli's central business district and bay by night",
+   "cap": "Tripoli's central business district and bay by night. Photo: Tarek Siala, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 TRIPOLI \u00b7 Dec 8, 2026",
+   "body": [
+    "The fourth Africa\u2013T\u00fcrkiye Partnership Summit, scheduled for Dec. 8 and 9 in Tripoli, Libya's capital, has been postponed without a new date, an African Union official said.",
+    "Gamal Eldin Ahmed A. Karrar, a spokesperson for the African Union Commission, confirmed the delay to Agence France-Presse on Monday, Dec. 7. No replacement date has been announced.",
+    "The summit was to bring together African leaders and Turkish officials in Tripoli for talks on trade, investment and political cooperation between the continent and T\u00fcrkiye."
+   ],
+   "src": "Reporting summarized from Agence France-Presse via Okay News, Dec. 8, 2026.",
+   "url": "https://www.okaynews.com/africa-turkiye-summit-in-libya-postponed-without-a-new-date/"
+  },
+  "boosie": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/boosie.mp3",
+   "audio_fr": "assets/audio/fr/boosie.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Hip-Hop",
+   "title": "Boosie Badazz Cleared in Houston Felony Assault Case; $5 Million Civil Suit Remains",
+   "dek": "A Houston jury dismissed the aggravated assault case against the rapper over an alleged May incident at Dome Nightclub, but the security guard is pursuing a separate civil suit.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Boosie_2024.jpg/960px-Boosie_2024.jpg",
+   "alt": "Boosie Badazz in 2024",
+   "cap": "Boosie Badazz in 2024. Photo: SRC Agency, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Rapper Boosie Badazz has been cleared in a Houston felony assault case after a jury dismissed the aggravated assault charge against him, according to reports.",
+    "Boosie was accused of striking a security guard with a glass hookah at Dome Nightclub in May, after the guard allegedly refused to allow one of Boosie's female companions to use the restroom as the club was closing.",
+    "His legal troubles may not be over: the security guard is reportedly pursuing a separate $5 million civil suit over the incident."
+   ],
+   "src": "Reporting summarized from HotSpot ATL, Dec. 8, 2026.",
+   "url": "https://hotspotatl.com/6828446/boosie-bad-cleared-in-houston-felony-assault-case-but-5-million-lawsuit-remains/"
+  },
+  "afdsaxonywin": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MAGDEBURG",
+   "audio": "assets/audio/afdsaxonywin.mp3",
+   "audio_fr": "assets/audio/fr/afdsaxonywin.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Europe \u00b7 Germany",
+   "title": "Far-Right AfD Wins Leadership of a German State for the First Time Since World War II",
+   "dek": "Ulrich Siegmund of Alternative for Germany was elected minister-president of Saxony-Anhalt, putting the far right in a state government \u2014 and Germany's upper house \u2014 for the first time since 1945.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%282026%29_AfD_Ulrich_Siegmund_160831044.jpg/960px-%282026%29_AfD_Ulrich_Siegmund_160831044.jpg",
+   "alt": "Ulrich Siegmund campaigning in Magdeburg",
+   "cap": "AfD lead candidate Ulrich Siegmund campaigning in Magdeburg in July 2026. Photo: Roy Zuo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 MAGDEBURG \u00b7 Dec 8, 2026",
+   "body": [
+    "A member of Germany's Alternative for Germany (AfD) has been elected state premier of Saxony-Anhalt, the first time the far right has led a German state government since World War II.",
+    "Forty-four lawmakers in the state parliament voted for Ulrich Siegmund \u2014 the party's telegenic local leader \u2014 to become minister-president, two more than he needed for a majority.",
+    "Siegmund's election puts the AfD in Germany's upper house of parliament, the Bundesrat, for the first time. Marcel Lewandowsky, a professor of governance at the University of Halle-Wittenberg, called it a \"highly symbolic moment for the party,\" both regionally and nationally.",
+    "The vote is the latest in a series of wake-up calls for German politics, as the AfD \u2014 long kept from power by a cross-party agreement \u2014 consolidates its strength in its eastern strongholds."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/europe/afd-leader-wins-germany-ulrich-siegmund-intl"
+  },
   "ghanahearing": {
    "time": "7:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
@@ -11205,6 +11411,14 @@
  },
  "lists": {
   "top": [
+   "homeownership",
+   "cancercounty",
+   "civicus",
+   "minnesotadetainer",
+   "icedetention",
+   "turkiyesummit",
+   "boosie",
+   "afdsaxonywin",
    "ghanahearing",
    "ghanaskyharbor",
    "ebolavaccine",
@@ -11566,6 +11780,8 @@
    "scotus"
   ],
   "politics": [
+   "icedetention",
+   "minnesotadetainer",
    "ghanaskyharbor",
    "ghanahearing",
    "shutdownsplit",
@@ -11727,6 +11943,8 @@
    "ford"
   ],
   "houston": [
+   "cancercounty",
+   "homeownership",
    "emyleethai",
    "whitmirecity",
    "metrobusshooting",
@@ -11766,6 +11984,9 @@
    "foofighters"
   ],
   "world": [
+   "afdsaxonywin",
+   "turkiyesummit",
+   "civicus",
    "ebolavaccine",
    "irannotalks",
    "qatarummslal",
@@ -11949,6 +12170,7 @@
    "rtxspark"
   ],
   "culture": [
+   "boosie",
    "burnaboyuk",
    "zinoleesky",
    "mikelove",
@@ -12378,6 +12600,14 @@
   "whitmirecity": 1,
   "emyleethai": 1,
   "burnaboyuk": 1,
-  "nsaencryption": 1
+  "nsaencryption": 1,
+  "homeownership": 1,
+  "cancercounty": 1,
+  "civicus": 1,
+  "minnesotadetainer": 1,
+  "icedetention": 1,
+  "turkiyesummit": 1,
+  "boosie": 1,
+  "afdsaxonywin": 1
  }
 }
