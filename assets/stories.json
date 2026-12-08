@@ -1,5 +1,186 @@
 {
  "articles": {
+  "ghanahearing": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER",
+   "audio": "assets/audio/ghanahearing.mp3",
+   "audio_fr": "assets/audio/fr/ghanahearing.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Africa \u00b7 Deportations",
+   "title": "Judge Hears Today How the Government Will Bring Back the Guinean Mother It Deported to Ghana",
+   "dek": "A Denver federal judge ordered ICE to return I.D., a mother of three deported to Ghana in October despite protection from removal to Guinea, and set a hearing for today on the government's plan.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Byron_Rogers_Federal_Building.jpg/960px-Byron_Rogers_Federal_Building.jpg",
+   "alt": "The Byron G. Rogers Federal Building in Denver",
+   "cap": "The Byron G. Rogers Federal Building in Denver, where a judge hears today how the government plans to return a Guinean mother deported to Ghana. Photo: U.S. General Services Administration, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 DENVER \u00b7 Dec 8, 2026",
+   "body": [
+    "A federal judge in Denver is due to hear today how the Trump administration plans to return a Guinean mother of three whom immigration officers deported to Ghana in October, despite a court order protecting her from removal to Guinea. U.S. District Judge William J. Mart\u00ednez ordered officials to explain at the hearing how and when they will bring the woman, identified in court papers only as I.D., back to Colorado.",
+    "Mart\u00ednez ruled on December 3 that Immigration and Customs Enforcement unlawfully arrested I.D. without serving a warrant and removed her in violation of federal law and her right to due process. He ordered the government to take all available steps to return her immediately and release her under her previous supervision conditions, and barred the agency from detaining her again without first proving at a hearing that she poses a flight risk or a danger.",
+    "I.D. entered the United States from Guinea in late 2001, when she was 14. An immigration judge ordered her removal in 2013 but granted her withholding of removal to Guinea after finding she would likely face persecution there. ICE arrested her on September 23, moved her through California, Texas and Louisiana while her family sought legal help, and deported her to Ghana on October 12. In Ghana, officials held her under guard at a hotel and tried to send her on to Guinea and other African countries.",
+    "The case is one of several in which courts have ordered the government to bring back people removed to third countries. A similar return order followed a removal to the Central African Republic, and the Supreme Court hears arguments on Wednesday in a case about the administration's third-country removal policy."
+   ],
+   "src": "Reporting summarized from Passport File and RUKUS.news, Dec. 5\u20138, 2026.",
+   "url": "https://passportfile.com/articles/colorado-judge-orders-ice-to-return-deported-guinean-mother"
+  },
+  "ghanaskyharbor": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PHOENIX",
+   "audio": "assets/audio/ghanaskyharbor.mp3",
+   "audio_fr": "assets/audio/fr/ghanaskyharbor.mp3",
+   "cat": "politics",
+   "kicker": "America \u00b7 Immigration \u00b7 Africa",
+   "title": "Ghanaian Man in ICE Custody Breaks Free at Phoenix Airport and Runs Onto the Airfield",
+   "dek": "Amiel Nzayisenga, 32, fled agents near Terminal 3 at Phoenix Sky Harbor on Friday, jumped a fence onto the taxiways and ended up in the Salt River before police arrested him.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Phoenix-sky-harbor-control-tower.jpg/960px-Phoenix-sky-harbor-control-tower.jpg",
+   "alt": "The control tower at Phoenix Sky Harbor International Airport",
+   "cap": "The control tower at Phoenix Sky Harbor International Airport, where a Ghanaian man in ICE custody broke free and ran onto the airfield. Photo: Braboowi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST U.S. DESK \u00b7 PHOENIX \u00b7 Dec 8, 2026",
+   "body": [
+    "A 32-year-old Ghanaian man being removed from the United States by immigration officers broke free at Phoenix Sky Harbor International Airport on Friday afternoon, sprinted across the airfield and into the Salt River before police arrested him, according to court documents.",
+    "Amiel Nzayisenga was being escorted by U.S. Immigration and Customs Enforcement when he fled from agents near Terminal 3 around 3:30 p.m. on December 4, police said. After walking outside with the agents, he ran across the street and up a ramp to the Terminal 3 parking garage, then jumped a fence near the airport fire station and entered the airfield.",
+    "Air traffic controllers warned pilots about a person near the taxiways and runways, and a Southwest Airlines pilot reported seeing him. Nzayisenga crossed another fence and ended up in the Salt River south of the airport, where officers directed him to climb up the bank. He cooperated and was taken into custody without incident, with cuts on his hands and feet.",
+    "He was booked into jail on suspicion of criminal trespassing, a Class 6 felony, and a judge set a $100 secured appearance bond. As of Monday night he remained in jail. ICE has not responded to requests for comment, and airport officials have not said whether any flights were disrupted."
+   ],
+   "src": "Reporting summarized from The Phoenix Focal, Dec. 8, 2026.",
+   "url": "https://focalnews.org/phoenix-az/local/ghanaian-man-escapes-ice-custody-at-sky-harbor-runs-onto-airfield-before-capture"
+  },
+  "ebolavaccine": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BUNIA, DR CONGO",
+   "audio": "assets/audio/ebolavaccine.mp3",
+   "audio_fr": "assets/audio/fr/ebolavaccine.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Moderna's Ebola Vaccine Enters Trial in Congo as Outbreak Passes 12,700 Cases",
+   "dek": "The first volunteers received Moderna's mRNA-1469 shot on Monday in Bunia, Ituri, in the first clinical test of a vaccine against the Bundibugyo virus behind Congo's deadliest Ebola outbreak.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Study_Participant_Receives_NIAID-GSK_Candidate_Ebola_Vaccine_%283%29.jpg/960px-Study_Participant_Receives_NIAID-GSK_Candidate_Ebola_Vaccine_%283%29.jpg",
+   "alt": "A study participant receives a candidate Ebola vaccine",
+   "cap": "A study participant receives a candidate Ebola vaccine. A trial of Moderna's experimental Bundibugyo vaccine has begun in Congo. Photo: NIAID, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST AFRICA DESK \u00b7 BUNIA, DR CONGO \u00b7 Dec 8, 2026",
+   "body": [
+    "Moderna's experimental vaccine against the Bundibugyo virus has entered clinical testing in the Democratic Republic of the Congo, the Coalition for Epidemic Preparedness Innovations said on Tuesday. The first participants received Moderna's mRNA vaccine candidate, mRNA-1469, on Monday in Bunia, in the northeastern province of Ituri.",
+    "The trial is also testing two other vaccines: the University of Oxford and Serum Institute of India's ChAdOx1 BDBV, and Merck's Ervebo. No vaccine has been licensed to protect against Bundibugyo virus, which is causing the outbreak in Congo. Ervebo targets the related but distinct Zaire ebolavirus, and is being tested for cross-protection against the Bundibugyo strain.",
+    "More than 12,700 cases and 6,330 deaths had been confirmed in Congo by Monday, the trial's organizers said, citing the DRC Ebola Bundibugyo Epidemic Intelligence Dashboard. The outbreak, first detected in May, is the deadliest in Congo's history, and the World Health Organization has warned that fighting in the east is making it nearly impossible to contain.",
+    "The health ministry said on Monday that four of the eight affected provinces \u2014 South Kivu, South Ubangi, Bas-U\u00e9l\u00e9 and North Ubangi \u2014 have recorded no new cases for more than 42 days. But 46 of the 69 affected health zones were still reporting new infections, with Ituri and North Kivu accounting for more than 94 percent of cases in the past three weeks."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/modernas-bundibugyo-ebola-vaccine-enters-trial-drc-2026-12-08/"
+  },
+  "whitmirecity": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/whitmirecity.mp3",
+   "audio_fr": "assets/audio/fr/whitmirecity.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 City Hall",
+   "title": "Whitmire Delivers His State of the City Address at Noon Today",
+   "dek": "Houston's mayor will report on the city's progress over the past year and lay out his administration's priorities for 2027 before business and civic leaders downtown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Houston_City_Hall_in_January_2012.JPG/960px-Houston_City_Hall_in_January_2012.JPG",
+   "alt": "Houston City Hall",
+   "cap": "Houston City Hall. Mayor John Whitmire delivers his annual State of the City address at noon today. Photo: Another Believer, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Houston Mayor John Whitmire delivers his annual State of the City address at noon today at the Hilton Americas-Houston in downtown Houston, offering residents a look at the city's progress over the past year and his administration's priorities heading into 2027.",
+    "The event, hosted by the Greater Houston Partnership and Houston First Corporation, brings together elected officials, business leaders and community stakeholders. KPRC 2 plans to livestream the address.",
+    "Whitmire, who took office in January 2024, is expected to address public safety, infrastructure and quality of life \u2014 the issues he has made the center of his administration, from police and fire recruitment to road repairs and water pipe replacement.",
+    "The address comes after the mayor directed Houston police not to contact federal immigration officers over administrative warrants, a move he said was meant to begin a healing process after the midterm elections. This article will be updated with key takeaways after the speech."
+   ],
+   "src": "Reporting summarized from KPRC 2 (Click2Houston), Dec. 8, 2026.",
+   "url": "https://www.irvinestar.com/stories/houston-mayor-john-whitmire-to-deliver-2026-state-of-the-city-address,2324102"
+  },
+  "emyleethai": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/emyleethai.mp3",
+   "audio_fr": "assets/audio/fr/emyleethai.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Courts",
+   "title": "Fugitive Houston Lab Owner Back From Vietnam to Face $142 Million Medicare Fraud Charges",
+   "dek": "Emylee Thai, 42, cut off her ankle monitor in 2022 and fled on a private plane. The FBI captured her in Vietnam in September, and she appeared in Houston federal court on Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CaseyFederalCourthouseHoustonTX.JPG/960px-CaseyFederalCourthouseHoustonTX.JPG",
+   "alt": "The Bob Casey Federal Courthouse in Houston",
+   "cap": "The Bob Casey Federal Courthouse in Houston, where Emylee Thai appeared after being returned from Vietnam. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "A former Houston-area laboratory owner who spent nearly four years as a fugitive has been returned from Vietnam to face federal charges over a $142 million Medicare fraud scheme, the Justice Department said. Emylee Thai, 42, appeared in Houston federal court on Friday before U.S. Magistrate Judge Jason B. Libby.",
+    "Prosecutors say Thai owned ApolloMDx, an independent clinical laboratory in Harris County, and that from December 2019 through May 2022 she and others submitted about $142 million in false claims to Medicare for genetic testing that was medically unnecessary, induced by illegal kickbacks and based on fabricated doctors' orders. Medicare paid about $95 million on those claims.",
+    "Thai was first arrested in June 2022 and released under pretrial conditions that included GPS monitoring. Prosecutors say she cut off her ankle monitor in December 2022 and fled the country on a private plane using a false identity. A federal arrest warrant was issued, and she was added to the FBI's Most Wanted Fraudsters list when the initiative launched in June 2026.",
+    "The FBI announced her capture in Vietnam on September 14. She is the sixth fugitive returned to the United States under the initiative. Thai faces charges including conspiracy to commit health care fraud, kickback offenses and destruction of records. The charges are allegations, and she is presumed innocent unless proven guilty."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Justice via WCBM and the Dallas County Herald, Dec. 4\u20138, 2026.",
+   "url": "https://wcbm.com/national-headline/most-wanted-fraudster-returned-from-vietnam-to-face-142-million-medicare-charges/"
+  },
+  "burnaboyuk": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": null,
+   "audio": "assets/audio/burnaboyuk.mp3",
+   "audio_fr": "assets/audio/fr/burnaboyuk.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Burna Boy's \u201cBigger\u201d Climbs to No. 1 on the UK Afrobeats Chart",
+   "dek": "The Grand Theft Auto VI single rises from No. 2 in its second week, ahead of Blaqbonez and Asake's \u201cIKEBE 3000\u201d and Rema and Wizkid's \u201cFeel Alright\u201d.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Untold_2024_-Burna_Boy_%2853927392845%29.jpg/960px-Untold_2024_-Burna_Boy_%2853927392845%29.jpg",
+   "alt": "Burna Boy performing at Untold in 2024",
+   "cap": "Burna Boy performing at Untold in 2024. His single \u201cBigger\u201d has climbed to No. 1 on the UK Official Afrobeats Chart. Photo: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 8, 2026",
+   "body": [
+    "Burna Boy's \u201cBigger\u201d has climbed to No. 1 on the UK Official Afrobeats Chart, rising from No. 2 in only its second week on the list dated December 6 to 12, 2026.",
+    "The single, from the Grand Theft Auto VI soundtrack album, moves ahead of Blaqbonez and Asake's \u201cIKEBE 3000,\u201d which rises from No. 3 to No. 2, and Rema and Wizkid's \u201cFeel Alright,\u201d which falls from No. 1 to No. 3. BNXN's \u201cIf You Like\u201d sits at No. 4.",
+    "The UK No. 1 comes days after \u201cBigger\u201d debuted at No. 1 on Billboard's U.S. Afrobeats Songs chart, giving Burna Boy the top spot on both sides of the Atlantic in the same fortnight. Nigerian artists hold every one of the top three places in Britain.",
+    "Tems, Davido and Ayra Starr are also in the UK top 20, with Tems' \u201cAfrican Love Story\u201d at No. 13, Davido's \u201cAlready Falling\u201d at No. 15 and Ayra Starr's \u201cAmazing\u201d at No. 20."
+   ],
+   "src": "Reporting summarized from Arrival Notes and Interspace Music, Dec. 7\u20138, 2026.",
+   "url": "https://arrivalnotes.co.uk/updates/rema-calm-down-first-african-song-2-billion-spotify-streams-uk-afrobeats-chart-2026-12-07"
+  },
+  "nsaencryption": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/nsaencryption.mp3",
+   "audio_fr": "assets/audio/fr/nsaencryption.mp3",
+   "cat": "tech",
+   "kicker": "Tech \u00b7 AI \u00b7 Security",
+   "title": "AI Discoveries Alarm the NSA Over the Encryption That Protects Banking and Government",
+   "dek": "Recent findings by Anthropic and OpenAI about weaknesses in a widely used internet encryption standard have set off alarm inside the Trump administration, The New York Times reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg/960px-National_Security_Agency_headquarters%2C_Fort_Meade%2C_Maryland.jpg",
+   "alt": "The National Security Agency headquarters at Fort Meade, Maryland",
+   "cap": "The National Security Agency headquarters at Fort Meade, Maryland. The agency is alarmed by AI findings about a widely used encryption standard. Photo: National Security Agency, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST TECH DESK \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Recent discoveries by Anthropic and OpenAI about weaknesses in a common internet encryption standard have set off alarm inside the Trump administration, The New York Times reports, as the National Security Agency weighs what artificial intelligence could mean for the tools that protect banking, government and everyday online life.",
+    "Encryption standards are the quiet machinery behind online banking, government communications and everyday private life, and the NSA is the agency charged with assessing threats to them. The Times reports that the new findings have forced a reckoning inside the administration over how quickly AI could undermine those protections.",
+    "The report is The Times' lead story on Tuesday, ahead of the far-right AfD's bid for its first German state government and the coalition talks in Israel, where Gadi Eisenkot's bid to oust Benjamin Netanyahu may hinge on a bargain over the military draft."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 8, 2026.",
+   "url": "https://intellicurious.com/2026/12/08/the-new-york-times-tuesday-december-8-2026/"
+  },
   "kenyacourt": {
    "time": "6:00 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 6:00 AM CST",
@@ -11024,6 +11205,13 @@
  },
  "lists": {
   "top": [
+   "ghanahearing",
+   "ghanaskyharbor",
+   "ebolavaccine",
+   "whitmirecity",
+   "emyleethai",
+   "burnaboyuk",
+   "nsaencryption",
    "kenyacourt",
    "saucewalka",
    "metrobusshooting",
@@ -11378,6 +11566,8 @@
    "scotus"
   ],
   "politics": [
+   "ghanaskyharbor",
+   "ghanahearing",
    "shutdownsplit",
    "icecolorado",
    "iranprobe",
@@ -11537,6 +11727,8 @@
    "ford"
   ],
   "houston": [
+   "emyleethai",
+   "whitmirecity",
    "metrobusshooting",
    "saucewalka",
    "harris287g",
@@ -11574,6 +11766,7 @@
    "foofighters"
   ],
   "world": [
+   "ebolavaccine",
    "irannotalks",
    "qatarummslal",
    "kenyacourt",
@@ -11738,6 +11931,7 @@
    "mlblockout"
   ],
   "tech": [
+   "nsaencryption",
    "nytspacex",
    "romantelescope",
    "lgenergy",
@@ -11755,6 +11949,7 @@
    "rtxspark"
   ],
   "culture": [
+   "burnaboyuk",
    "zinoleesky",
    "mikelove",
    "kennedyhonors",
@@ -12176,6 +12371,13 @@
   "qatarummslal": 1,
   "irannotalks": 1,
   "shutdownsplit": 1,
-  "nasdaqovernight": 1
+  "nasdaqovernight": 1,
+  "ghanahearing": 1,
+  "ghanaskyharbor": 1,
+  "ebolavaccine": 1,
+  "whitmirecity": 1,
+  "emyleethai": 1,
+  "burnaboyuk": 1,
+  "nsaencryption": 1
  }
 }
