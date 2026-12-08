@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hormuztankers4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T02:00:00-06:00</news:publication_date>
+      <news:title>Iran Says Four Oil Tankers Hit Mines and Caught Fire in the Strait of Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriaopposition</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Nigeria&#x27;s Opposition Still Can&#x27;t Pick a Flagbearer as Tinubu&#x27;s Re-Election Nears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=afdsaxony</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Germany&#x27;s Far Right Nears Its First State Government as Saxony-Anhalt Votes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pakistanpledge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Eight Dead as Pakistan Ends Reko Diq Mine Siege; Barrick Suspends Operations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=navysuicides</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Navy Reports 14 Sailor Suicides and 124 Attempts Across Carrier Strike Groups Since Iran War Began</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranprobe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Senate Democrats Seek a 9/11-Style Commission to Investigate the Iran War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pakafghanstrikes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>Pakistani Airstrikes Kill at Least Three Afghan Security Personnel in Nimroz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nytspacex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
+      <news:title>New York Times Sues Musk&#x27;s SpaceX AI Unit, Saying Grok Was Trained on Millions of Its Articles</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=harris287g</loc>
     <news:news>
       <news:publication>
