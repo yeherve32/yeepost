@@ -16,7 +16,9 @@
 //   og:url (canonical ?story= URL) and the <title>.
 // - Article data comes from the live assets/stories.json (fetched at
 //   request time, cached in-memory for 60s), so new stories work
-//   automatically with no function update. Local images become absolute
+//   automatically with no function update. Stories older than the 30-day
+//   live window fall back to the monthly archive files under
+//   assets/archive/ (via lookup.json). Local images become absolute
 //   https://yeepost.com/assets/<file>.jpg; remote Wikimedia/Pexels URLs
 //   are used as-is. Unknown story id -> page served unchanged.
 //
@@ -29,6 +31,8 @@ const CRAWLER_RE =
 
 const CACHE_TTL_MS = 60_000;
 let cache = { at: 0, data: null };
+let lookupCache = { at: 0, data: null };
+let monthCache = {}; // month -> { at, data }
 
 async function loadStories(request) {
   const now = Date.now();
@@ -41,6 +45,42 @@ async function loadStories(request) {
   const data = await res.json();
   cache = { at: now, data };
   return data;
+}
+
+// Dec 8, 2026 rebuild — stories older than the 30-day live window move to
+// monthly archive files under assets/archive/. A crawler asking for an
+// archived ?story=<id> falls back here: lookup.json maps the id to its
+// month file, which is fetched the same way (60s in-memory cache).
+async function loadArchivedArticle(request, storyId) {
+  const now = Date.now();
+  if (!lookupCache.data || now - lookupCache.at >= CACHE_TTL_MS) {
+    const url = new URL('/assets/archive/lookup.json', request.url);
+    const res = await fetch(url.toString(), {
+      headers: { 'User-Agent': 'YEEPost-OG-Middleware/1.0' },
+    });
+    if (!res.ok) return null;
+    lookupCache = { at: now, data: await res.json() };
+  }
+  const month = lookupCache.data && lookupCache.data[storyId];
+  if (!month) return null;
+  const entry = monthCache[month];
+  if (!entry || now - entry.at >= CACHE_TTL_MS) {
+    const url = new URL('/assets/archive/' + month + '.json', request.url);
+    const res = await fetch(url.toString(), {
+      headers: { 'User-Agent': 'YEEPost-OG-Middleware/1.0' },
+    });
+    if (!res.ok) return null;
+    monthCache[month] = { at: now, data: await res.json() };
+  }
+  const data = monthCache[month].data;
+  return (data && data.articles && data.articles[storyId]) || null;
+}
+
+async function loadArticle(request, storyId) {
+  const stories = await loadStories(request);
+  const live = stories && stories.articles && stories.articles[storyId];
+  if (live) return live;
+  return loadArchivedArticle(request, storyId);
 }
 
 function absImage(img) {
@@ -66,13 +106,12 @@ export async function onRequest(context) {
   const storyId = url.searchParams.get('story');
   if (!storyId) return context.next();
 
-  let stories;
+  let article;
   try {
-    stories = await loadStories(request);
+    article = await loadArticle(request, storyId);
   } catch (e) {
     return context.next();
   }
-  const article = stories && stories.articles && stories.articles[storyId];
   if (!article) return context.next();
 
   const title = article.title || 'YEE Post';
