@@ -1,5 +1,156 @@
 {
  "articles": {
+  "caribstrike6": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/caribstrike6.mp3",
+   "audio_fr": "assets/audio/fr/caribstrike6.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Caribbean \u00b7 Drug Boat Strikes",
+   "title": "U.S. Strike Kills Six Aboard Suspected Drug Boat in the Caribbean",
+   "dek": "Southern Command said the go-fast vessel was operating along known trafficking routes; it was the second deadly strike in three days as legal challenges to the campaign mount.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Coast_Guard_Cutter_Bear%2C_U_S_Navy_aircrews_conduct_vertical_replenishment_operations_in_the_Caribbean_Sea_%289473939%29.jpg/960px-Coast_Guard_Cutter_Bear%2C_U_S_Navy_aircrews_conduct_vertical_replenishment_operations_in_the_Caribbean_Sea_%289473939%29.jpg",
+   "alt": "The Coast Guard Cutter Bear conducts operations in the Caribbean Sea",
+   "cap": "The Coast Guard Cutter Bear operates in the Caribbean Sea. A U.S. strike on Monday killed six people aboard a suspected drug boat in the same waters. Photo: U.S. Coast Guard, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The U.S. military said on Monday it destroyed a suspected drug-trafficking boat in the Caribbean Sea, killing six people aboard, in the latest strike of a campaign that has now killed more than 250 people since September 2025.",
+    "U.S. Southern Command said the vessel was a go-fast boat operating along established trafficking routes and that confirmed intelligence showed it was actively involved in narcotics smuggling. A video posted by the command showed the boat engulfed in flames after the strike. As with earlier strikes, the military did not publish evidence that the boat was carrying drugs or name those killed.",
+    "The strike came two days after a Saturday strike that killed two people, which the military said was the 74th publicly acknowledged strike of the campaign. Critics, including a United Nations human rights expert, have questioned whether the strikes amount to extrajudicial killings, and two lawsuits are pending \u2014 one from Ecuadorian fishermen who survived an earlier strike and another from families of Trinidadian nationals killed in a separate operation. The administration says the strikes disrupt drug supplies, though fentanyl \u2014 linked to most U.S. overdose deaths \u2014 moves mainly overland from Mexico."
+   ],
+   "src": "Reporting summarized from 6IC News, Dec. 7, 2026, and The Global Ledger, Dec. 7, 2026.",
+   "url": "https://6ic.com/news/us-military-strikes-drug-smuggling-boat-in-caribbean-killing-six"
+  },
+  "dojplanemoscow": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MOSCOW",
+   "audio": "assets/audio/dojplanemoscow.mp3",
+   "audio_fr": "assets/audio/fr/dojplanemoscow.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Russia \u00b7 Mystery Flight",
+   "title": "Justice Department Jet Makes Unannounced Hour-Long Stop in Moscow, Then Flies Back to Riga",
+   "dek": "Flight trackers show the Boeing 757, the same jet that carried Nicol\u00e1s Maduro to the U.S. in January, landed at Vnukovo on Sunday evening with no announced visit; neither government will say who was aboard.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Vnukovo_International_Airport%2C_2024_01.jpg/960px-Vnukovo_International_Airport%2C_2024_01.jpg",
+   "alt": "Vnukovo International Airport in Moscow",
+   "cap": "Vnukovo International Airport in Moscow, where the Justice Department jet landed on Sunday evening. Photo: MBH, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 MOSCOW \u00b7 Dec 7, 2026",
+   "body": [
+    "A Boeing 757 operated by the U.S. Justice Department landed at Moscow's Vnukovo airport on Sunday evening, stayed on the ground for a little over an hour, and flew back to Riga, Latvia, flight-tracking data showed \u2014 with no official visit announced by either government.",
+    "Reuters, citing the tracking data, reported that the jet, registered N874TW, had flown from Riga to Moscow and returned the same evening. The Kremlin's spokesman, Dmitry Peskov, declined to comment on Monday, and U.S. officials have not said who was aboard or what the trip was for.",
+    "The same aircraft carried Venezuelan President Nicol\u00e1s Maduro and his wife to the United States after U.S. forces captured them in January, and it has previously flown senior officials, including FBI Director Kash Patel. In August, CIA Director John Ratcliffe made an unannounced visit to Moscow by way of Riga, raising speculation that the latest flight carried a similar message \u2014 though neither government has confirmed any purpose."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://www.europesays.com/russia/98888/"
+  },
+  "crimearesort": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/crimearesort.mp3",
+   "audio_fr": "assets/audio/fr/crimearesort.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine \u00b7 Peace Talks",
+   "title": "U.S. Envoys Pitched Turning Crimea Into a Luxury Resort in Russia Peace Talks, Post Reports",
+   "dek": "Steve Witkoff and Kirill Dmitriev discussed the Black Sea peninsula as a joint business venture, echoing the Gaza resort idea \u2014 and Russian officials privately mocked the envoys' inexperience, the Post found.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Yalta_embankment%2C_Blue_sky%2C_Crimea.jpg/960px-Yalta_embankment%2C_Blue_sky%2C_Crimea.jpg",
+   "alt": "The Yalta sea embankment on Crimea's south coast",
+   "cap": "The Yalta embankment on Crimea's south coast. U.S. and Russian envoys discussed turning the peninsula into a luxury resort. Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST WORLD DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "U.S. envoy Steve Witkoff and his Russian counterpart, Kirill Dmitriev, discussed turning Crimea \u2014 the Black Sea peninsula Russia seized from Ukraine in 2014 \u2014 into a luxury resort as part of business deals tied to ending the war, The Washington Post reported, citing people familiar with the talks.",
+    "The idea, raised early in the negotiations after President Donald Trump returned to office, would have paired hotels, luxury homes and tourist development with a peace settlement, echoing a proposal by Witkoff and Jared Kushner to turn Gaza into a high-end real estate hub. The Financial Times reported last week that the White House has since dropped the use of commercial projects as an incentive, after Moscow showed little interest.",
+    "The Post's investigation also found Russian officials privately mocking Witkoff and Kushner, calling them inexperienced and saying that after nearly two years of talks no concrete agreement had resulted. Witkoff, the paper said, at times could not correctly name the Ukrainian regions occupied by Russia."
+   ],
+   "src": "Reporting summarized from The Washington Post, Dec. 6, 2026.",
+   "url": "https://lapresse.us/world/2026/12/07/ukraine-wp-trump-envoys-proposed-turning-crimea-into-a-luxury-resort/"
+  },
+  "machadooil": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "assets/audio/machadooil.mp3",
+   "audio_fr": "assets/audio/fr/machadooil.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Venezuela \u00b7 Oil",
+   "title": "White House Warns Machado: Don't Touch U.S.-Brokered Venezuela Oil Deals",
+   "dek": "The blunt message followed her adviser's suggestion that a future opposition government would review contracts signed under the interim government \u2014 including a 100-year concession over 17 oil fields.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Maria_Corina_Machado.jpg/960px-Maria_Corina_Machado.jpg",
+   "alt": "Venezuelan opposition leader Mar\u00eda Corina Machado",
+   "cap": "Venezuelan opposition leader Mar\u00eda Corina Machado. The White House warned her not to interfere with U.S.-brokered oil deals. Photo: Carlos D\u00edaz, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST WASHINGTON DESK \u00b7 WASHINGTON \u00b7 Dec 7, 2026",
+   "body": [
+    "The White House has issued a blunt warning to Venezuelan opposition leader Mar\u00eda Corina Machado: do not interfere with the oil deals Washington brokered with Venezuela's interim government, even if she wins power, Axios reported.",
+    "\"Any deal negotiated by the U.S. is permanent and the U.S. will not tolerate anyone interfering \u2014 now or in the future \u2014 with any commerce negotiated by the U.S.,\" a senior administration official said. A second official warned Machado would have \"a serious problem\" with Washington if she acted like Hugo Ch\u00e1vez and Nicol\u00e1s Maduro by expropriating businesses or undoing negotiated agreements.",
+    "The warning followed an interview in which Machado's energy adviser, Gustavo Baquero, told Reuters the opposition would review contracts signed under acting President Delcy Rodr\u00edguez and reverse those that break Venezuelan law. Baquero later told Axios a Machado government would \"fully honor all lawfully executed oil contracts with U.S. companies.\" At stake is a deal announced in August granting North American Blue Energy Partners 100-year concessions over 17 fields holding about 65 billion barrels, with the Pentagon holding a 35 percent stake in its parent.",
+    "The warning came as former presidential candidate Edmundo Gonz\u00e1lez returned to Venezuela after more than two years in exile in Spain."
+   ],
+   "src": "Reporting summarized from Axios, Dec. 6, 2026, and Newsmax, Dec. 7, 2026.",
+   "url": "https://www.newsmax.com/newsfront/machado-venezuela-oil-deals/2026/12/06/id/1278637"
+  },
+  "amberkhan": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "assets/audio/amberkhan.mp3",
+   "audio_fr": "assets/audio/fr/amberkhan.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 HPD \u00b7 Hit-and-Run",
+   "title": "Houston Police Lieutenant Charged in July Hit-and-Run, Accused of Hiding the Damage",
+   "dek": "Lt. Amber Khan, 42, is accused of backing a city-issued Dodge Challenger into a parked truck near the River Oaks District and driving off \u2014 then having the car patched up at outside shops.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HoustonPoliceDeptHQ.JPG/960px-HoustonPoliceDeptHQ.JPG",
+   "alt": "Houston Police Department headquarters in downtown Houston",
+   "cap": "Houston Police Department headquarters in downtown Houston. Lt. Amber Khan was relieved of duty in November and charged this week. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 7, 2026",
+   "body": [
+    "A Houston Police Department lieutenant has been charged with a misdemeanor after investigators say she backed her city-issued car into a parked pickup truck in July and drove away, then had the damage repaired at outside shops to hide it.",
+    "Lt. Amber Khan, 42, was charged Wednesday with failure to stop and give information. Court records say that on the night of July 31, her unmarked black Dodge Challenger struck a red GMC Sierra in the 2300 block of Westcreek Lane, near the River Oaks District. A witness who saw the crash left a note on the truck's windshield with the Challenger's license plate \u2014 and later picked Khan out of a photo array.",
+    "Investigators say Khan, who joined HPD in 2009 and was promoted to lieutenant in April 2025, did not report to work on July 31 and was assigned a different vehicle when she returned on August 3. A city estimator put repairs to the Challenger at $14,668 and said the car should have been declared a total loss. Khan was relieved of duty on November 18; she has pleaded not guilty, her attorney said, and is set for arraignment on December 9."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 4, 2026, and KHOU, Dec. 7, 2026.",
+   "url": "https://fox26houston.com/news/hpd-lieutenant-amber-khan-new-details-released-after-she-was-criminally-charged"
+  },
+  "odumodublvck": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 7, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "audio": "assets/audio/odumodublvck.mp3",
+   "audio_fr": "assets/audio/fr/odumodublvck.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Odumodublvck Closes His Trilogy With a Deluxe 'Industry Machine' \u2014 Eight New Tracks, One With mgk",
+   "dek": "The expanded album adds 'Abiku,' a Yoruba spirit-child tale turned Afro-drill crossover with the American rapper, plus new songs with Zlatan and Osancha.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2010_Lagos_Nigeria_5175777053.jpg/960px-2010_Lagos_Nigeria_5175777053.jpg",
+   "alt": "A street in Lagos, Nigeria",
+   "cap": "A street in Lagos, Nigeria, home of the street-pop scene Odumodublvck's deluxe album draws on. Photo: Stefan Magdalinski, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 7, 2026",
+   "body": [
+    "Nigerian rapper Odumodublvck has expanded his album Industry Machine (Rise of the Machine) into a 31-track deluxe edition, adding eight songs that close the trilogy he began with The Machine Is Coming and Eziokwu.",
+    "The headline addition is \"Abiku,\" a collaboration with the American rapper mgk that Pulse Nigeria calls an Afro-drill and hip-hop crossover. The title draws on the Yoruba idea of a spirit child caught in a cycle of birth and death, and the review singles out mgk's verse as a highlight. Two of the new tracks had already appeared as singles this year; the other additions include \"Natural Viber II\" with Osancha and \"Motion Sickness\" featuring Zlatan.",
+    "The deluxe arrived in a busy week for Nigerian music, with new releases from Flavour, Bella Shmurda, Majeeed, Boj and Pheelz with Rii landing between Tuesday and Friday \u2014 as December, the busiest month of the Nigerian music calendar, fills dancefloors at home and across the diaspora."
+   ],
+   "src": "Reporting summarized from TheRadar, Dec. 7, 2026, and Pulse Nigeria, Dec. 7, 2026.",
+   "url": "https://theradar.ng/entertainment/odumodublvcks-industry-machine-deluxe-adds-eight-songs-one-of-them-with-mgk"
+  },
   "trumptroops": {
    "time": "4:00 PM CST",
    "stamp": "Dec 7, 2026 \u00b7 4:00 PM CST",
@@ -9235,6 +9386,12 @@
  },
  "lists": {
   "top": [
+   "caribstrike6",
+   "dojplanemoscow",
+   "crimearesort",
+   "machadooil",
+   "amberkhan",
+   "odumodublvck",
    "trumptroops",
    "iranvictory",
    "murphystroke",
@@ -9518,6 +9675,7 @@
    "scotus"
   ],
   "politics": [
+   "machadooil",
    "trumptroops",
    "murphystroke",
    "baluchiconfession",
@@ -9651,6 +9809,7 @@
    "ford"
   ],
   "houston": [
+   "amberkhan",
    "hismiles",
    "conroedeputies",
    "midlanddeputy",
@@ -9677,6 +9836,9 @@
    "foofighters"
   ],
   "world": [
+   "caribstrike6",
+   "dojplanemoscow",
+   "crimearesort",
    "iranvictory",
    "cubapilot",
    "frnicg",
@@ -9831,6 +9993,7 @@
    "rtxspark"
   ],
   "culture": [
+   "odumodublvck",
    "nickiminaj",
    "mreazi",
    "thrillerjacket",
@@ -10174,6 +10337,12 @@
   "murphystroke": 1,
   "baluchiconfession": 1,
   "cubapilot": 1,
-  "nickiminaj": 1
+  "nickiminaj": 1,
+  "caribstrike6": 1,
+  "dojplanemoscow": 1,
+  "crimearesort": 1,
+  "machadooil": 1,
+  "amberkhan": 1,
+  "odumodublvck": 1
  }
 }
