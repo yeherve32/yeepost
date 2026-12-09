@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hisdmiles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
+      <news:title>Houston ISD Board to Consider Superintendent Mike Miles&#x27; Resignation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=housefundingpass</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
+      <news:title>House Passes Stopgap Funding Bill, 344-74, to Avert a Weekend Shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=whotruces</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
+      <news:title>WHO Asks UN Security Council for Six-Month Truces to Contain Congo&#x27;s Ebola Outbreak</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=malariareport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
+      <news:title>Malaria Killed 634,000 People in 2025 as Progress Slows, WHO Reports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africarise</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
+      <news:title>World Bank Launches $670 Million Africa RISE Irrigation Program for 40 Million People</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=methbust</loc>
     <news:news>
       <news:publication>
@@ -2826,61 +2881,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
       <news:title>Mr Eazi to Throw Y2K &#x27;Sugar Daddy&#x27; Release Party as Single Drops Friday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=chefindictment</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
-      <news:title>Teen Indicted on Murder Charges in Subway Killing of Brooklyn Chef; Trump Grants Visas to Grieving Families</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=brooklynrubble</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
-      <news:title>Grieved Across 2,000 Miles: Guatemalan Worker&#x27;s Body Returns Home After Brooklyn Collapse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=conroedeputies</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
-      <news:title>Two Deputies Wounded in Conroe Hostage Standoff Are Home From the Hospital; Sergeant Still Critical</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thrillerjacket</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
-      <news:title>Michael Jackson&#x27;s ‘Thriller’ Jacket Sells for $13.3 Million, Smashing Its Own Auction Record</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=measlesdeaths</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
-      <news:title>States Count 17 Measles Deaths. The CDC Counts 12. A Vote Today Should Settle What a Measles Death Is.</news:title>
     </news:news>
   </url>
 </urlset>
