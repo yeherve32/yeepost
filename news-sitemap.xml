@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=tinubustatepolice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
+      <news:title>Tinubu Signs State Police Into Law, Ending Decades of Federal-Only Policing in Nigeria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uaersfmercenaries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
+      <news:title>UAE Trained Colombian Mercenaries Fighting for Sudan&#x27;s RSF and Gave Them Orders, Human Rights Watch Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ummslal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
+      <news:title>Qatari Gas Carrier Struck and Set Ablaze in the Strait of Hormuz; Qatar Blames Iran</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=acafraud730</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
+      <news:title>31 Foreign Nationals Charged in $730 Million Obamacare Enrollment Fraud</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hornbills</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
+      <news:title>House Bills Would Trade U.S. Farm and Mineral Deals for Peace in the Horn of Africa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sudancivilians</loc>
     <news:news>
       <news:publication>
@@ -2639,127 +2694,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T19:00:00-06:00</news:publication_date>
       <news:title>Sengun&#x27;s 35 Points Power Rockets Past Suns for Sixth Straight Win</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=f16cause</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>U.S. Says Its Own Aircraft Brought Down F-16 Near Strait of Hormuz</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uaetanker</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>Tanker Struck by Unknown Projectile Off UAE Coast as Iran Says Five Tankers Caught Fire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=blanchenvidia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>Blanche Says No Evidence Nvidia or Huang Broke Laws as Senators Weigh Criminal Referral</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=riyadhclaim</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>Houthis Claim Drone Strike on Riyadh’s Faisaliah Tower</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lamonteyoung</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>La Monte Young, Pioneer of Minimalism and Drone Music, Dies at 91</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=michiganfire</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:00-06:00</news:publication_date>
-      <news:title>Michigan Fires Coach Kyle Whittingham After One Season, Owing About $25 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mh370search</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
-      <news:title>Search for Missing Flight MH370 Resumes in the Indian Ocean, Families Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hegsethbudget</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
-      <news:title>Hegseth Presses Congress to Pass $1.5 Trillion Defense Budget, Calling It an &#x27;Absolute Requirement&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=metaaustralia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
-      <news:title>Meta Says It Has Removed 1.5 Million Under-16 Accounts in Australia&#x27;s First Year of Social Media Ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bitcoincrash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
-      <news:title>Bitcoin Crashes Below $44,000 in Its Worst Week Since the FTX Collapse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=alabamastorms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:00:00-06:00</news:publication_date>
-      <news:title>Storms Push Into Alabama and Georgia After Tornadoes Rake Mississippi</news:title>
     </news:news>
   </url>
 </urlset>
