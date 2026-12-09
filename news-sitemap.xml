@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=pingafighting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00-06:00</news:publication_date>
+      <news:title>Residents Flee to Pinga as Army and FRN Fight for Three Days in North Kivu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senatefunding</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00-06:00</news:publication_date>
+      <news:title>Senate Stalls on Funding Deal as Shutdown Deadline Nears</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rodeochaperone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00-06:00</news:publication_date>
+      <news:title>Houston Rodeo Will Require Adult Chaperones for Minors After 4 P.M. in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=katymomarrests</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00-06:00</news:publication_date>
+      <news:title>Two More Arrested in Katy Mother&#x27;s Disappearance; Grand Jury to Weigh Whether She Was Pushed Off Bridge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstondeveloper</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:00:00-06:00</news:publication_date>
+      <news:title>Houston Developer Charged With Manslaughter in Crash That Killed Two HISD Teachers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=fedhike</loc>
     <news:news>
       <news:publication>
@@ -2815,72 +2870,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T16:00:00-06:00</news:publication_date>
       <news:title>Nicki Minaj Urges Nigerians to &#x27;Vote in Peace&#x27; in 2027, Telling the Diaspora to Call Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanaorder</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>Judge Orders ICE to Bring Back Guinean Woman It Deported to Ghana, Calling the Agency a &#x27;Rogue Unit&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=frnicg</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>Rebel Movement Accuses International Contact Group of Double Standards in Congo War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uncommission</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>UN Investigators Urge Warring Sides in Congo to Protect Civilians as Fighting Spreads</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hismiles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>Houston School Board to Weigh Superintendent Mike Miles&#x27; Resignation on Thursday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huangtestimony</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>House Releases Nvidia Chief&#x27;s Testimony Transcript; His Own Lawyer Contradicted Him, Lawmakers Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cdcsuperbugs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
-      <news:title>CDC Warns Four Drug-Resistant Superbugs Are Now Urgent Threats to Americans</news:title>
     </news:news>
   </url>
 </urlset>
