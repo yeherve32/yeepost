@@ -1,5 +1,135 @@
 {
  "articles": {
+  "cictruth": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 National Dialogue",
+   "title": "Congo's Churches Propose a Truth Commission to Heal the Nation's Wounds",
+   "dek": "The Congolese Interreligious Council wants a truth, reconciliation and national cohesion commission \u2014 with reparations for victims and a mandate every side can trust \u2014 as the country's national dialogue continues.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Palais_du_Peuple_%28Kinshasa%29_%284998388004%29.jpg",
+   "alt": "The Palais du Peuple, seat of parliament, in Kinshasa, Democratic Republic of Congo",
+   "cap": "The Palais du Peuple, the seat of parliament, in Kinshasa. The Congolese Interreligious Council proposed a truth and reconciliation commission as the national dialogue continues. Photo: Radio Okapi / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST STAFF \u00b7 KINSHASA \u00b7 Dec 8, 2026",
+   "body": [
+    "The Congolese Interreligious Council has proposed establishing a Truth, Reconciliation, and National Cohesion Commission, its president, Archbishop Dodo Kamba, told a press conference on Tuesday.",
+    "The proposal includes individual and collective reparations for victims of the country's armed conflicts, formal recognition of the suffering they endured, and steps toward political de-escalation. Kamba said the commission's mandate and its independence must rest on a national consensus.",
+    "The council said the commission should help create a trusting environment for the national dialogue now under way, so that every stakeholder can take part freely and without fear."
+   ],
+   "src": "Reporting summarized from Mediacongo.net, Dec. 8, 2026.",
+   "url": "https://www.mediacongo.net/article-actualite-170401_dialogue_national_le_cic_propose_une_commission_verite_et_reconciliation_pour_panser_les_fractures_congolaises.html",
+   "audio": "https://audio.yeepost.com/cictruth.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cictruth.mp3"
+  },
+  "sademands": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Texas Democrats Demand Answers on San Antonio ICE Shooting as District Attorney Opens Own Probe",
+   "dek": "Representative Joaquin Castro has written to Homeland Security demanding that evidence be preserved and an independent investigation opened, as the Bexar County district attorney launches a separate inquiry into the shooting of Jos\u00e9 Marcos Izaguirre.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Tower_of_the_Americas_from_the_River_Walk_--_San_Antonio.jpg/960px-Tower_of_the_Americas_from_the_River_Walk_--_San_Antonio.jpg",
+   "alt": "The Tower of the Americas seen from the River Walk in San Antonio, Texas",
+   "cap": "The Tower of the Americas seen from the River Walk in San Antonio. Texas Democrats are demanding answers after an immigration officer shot Jos\u00e9 Marcos Izaguirre in the city last week. Photo: Jim Evans / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 SAN ANTONIO \u00b7 Dec 8, 2026",
+   "body": [
+    "Representative Joaquin Castro sent a letter on Monday to Homeland Security Secretary Markwayne Mullin and acting ICE Director David Venturella, demanding written confirmation within 48 hours that evidence from the December 4 shooting is being preserved, and an answer on whether an agency independent of ICE and Homeland Security will investigate. He set December 15 as the deadline for answers to his questions, including whether Izaguirre was the target of the operation and whether the agent involved has been placed on leave.",
+    "Bexar County Criminal District Attorney Joe Gonzales announced on Monday that his office is working with San Antonio police on an independent investigation, assigning several veteran investigators to determine whether the federal agent's actions were justified. San Antonio's police chief and mayor have also said there should be a probe independent of the internal investigation by ICE's Homeland Security Investigations unit.",
+    "Izaguirre, a 48-year-old Honduran man who has lived in San Antonio for more than two decades, was recovering from surgery on Monday and has been able to speak with his family, his lawyer said. Witnesses say he was shot in the back as he fled on foot; ICE says he was shot in the shoulder during a physical altercation. His lawyer calls the shooting unjustified and a crime.",
+    "Texas Governor-elect Gina Hinojosa and Senator-elect James Talarico have joined the calls for accountability, including requiring body cameras for immigration agents. Honduras' Foreign Ministry urged American authorities on Monday to conduct a thorough and impartial investigation, carried out transparently. Homeland Security Secretary Mullin, speaking at a Houston news conference on Tuesday, said the shooting is being investigated, but added that shootings like this could be avoided if people complied with officers."
+   ],
+   "src": "Reporting summarized from the Associated Press and USA Today, Dec. 8, 2026.",
+   "url": "https://www.usatoday.com/story/news/state/texas/2026/12/08/joaquin-castro-letter-ice-dhs-markwayne-mullin-san-antonio-shooting-jose-marcos-izaguirre/93142192007/",
+   "audio": "https://audio.yeepost.com/sademands.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sademands.mp3"
+  },
+  "icehungerstrikes": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": null,
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "Hundreds on Hunger Strike at Eight ICE Detention Centers, Protesting Conditions",
+   "dek": "Detainees in Louisiana, Texas, Virginia, Wisconsin and New Jersey have refused food since late November, saying medical care is neglected and conditions are inhumane. Federal officials say every detainee is offered three meals a day.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kamala_Harris_speaking_at_Otay_Mesa_Detention_Facility.jpg/960px-Kamala_Harris_speaking_at_Otay_Mesa_Detention_Facility.jpg",
+   "alt": "The Otay Mesa Detention Facility in San Diego, California",
+   "cap": "The Otay Mesa Detention Facility in San Diego, California. Hundreds of detainees at eight immigration detention centers have been on hunger strike since late November. Photo: Office of Senator Kamala Harris / Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 Dec 8, 2026",
+   "body": [
+    "Hundreds of people held in at least eight immigration detention centers have taken part in hunger strikes since the end of November, protesting detention conditions and what they describe as systemic medical neglect, according to NPR.",
+    "About 80 men began refusing food on November 23 at the River Correctional Facility in Louisiana. Henry Medina, 40, is on his fifteenth day without eating. His wife, Jesabel Averhoff, says the diabetic father has lost 30 pounds and is being given contaminated drinking water that is damaging his kidneys \u2014 an allegation ICE denies. Dozens more began strikes at two other Louisiana facilities, and detainees in Texas, Virginia, Wisconsin and New Jersey launched their own.",
+    "The Department of Homeland Security first denied that any hunger strikes were happening, then told NPR that all detainees, even those on hunger strike, receive three meals a day. Immigrant rights advocates say the latest wave brings the total number of hunger strikes this year to 16.",
+    "In an open letter, detainees at Delaney Hall in New Jersey described rampant flu and COVID spreading through units without proper treatment. Representative Analilia Mejia of New Jersey, who inspected the facility on Monday, said one man told her he had waited more than a week for medical care, and she walked past a dormitory where detainees had stuffed a blanket into the ventilation system because it was so cold. The protests come as a Government Accountability Office report says ICE and its contractors must do more to ensure adequate medical care for a growing detained population.",
+    "Medina is applying for a green card now that his wife is an American citizen. He has been moved three times since the strike began and was told on Tuesday morning that he would be moved again. His nine-year-old daughter says she dreams of him coming home. His wife was pregnant when he was picked up by ICE, and he has yet to meet his newborn daughter."
+   ],
+   "src": "Reporting summarized from NPR, Dec. 8, 2026.",
+   "url": "https://radio.kttz.org/2026-12-08/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions",
+   "audio": "https://audio.yeepost.com/icehungerstrikes.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icehungerstrikes.mp3"
+  },
+  "columbussuspect": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "COLUMBUS",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Ohio",
+   "title": "Suspect in Custody After Two Girls Killed in Shooting Outside Columbus Elementary School",
+   "dek": "Police detained an adult woman with a family connection to one of the children in the fight that preceded the shooting, and found a handgun near the scene. Columbus officials called the killings senseless and promised accountability.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Columbus-ohio-leveque-tower.jpg/960px-Columbus-ohio-leveque-tower.jpg",
+   "alt": "The LeVeque Tower in downtown Columbus, Ohio",
+   "cap": "The LeVeque Tower in downtown Columbus, Ohio. Police have taken a suspect into custody after two girls were killed in a shooting outside Weinland Park Elementary School. Photo: Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 COLUMBUS \u00b7 Dec 8, 2026",
+   "body": [
+    "An adult woman with a family connection to one of the children involved in the fight was taken into custody after the shooting outside Weinland Park Elementary School in Columbus, Ohio, on Tuesday, police said. Officers detained the suspect and found a handgun near the scene.",
+    "Two girls, ages 12 and 14, were killed after what police said began as a fight between students. The girls were fighting with another girl when the suspect approached and opened fire in the school parking lot around 3 p.m. Both victims attended another district school and were not students at Weinland Park Elementary. The 14-year-old was pronounced dead at OhioHealth Grant Medical Center at 3:31 p.m.; the 12-year-old, who had been in extremely critical condition, later died at the hospital.",
+    "Police stressed that this was not a school shooting and that there was no threat inside the school. Sergeant James Fuqua said he had watched part of a video of the incident and described what he saw as unimaginable. He asked anyone in the public who might have video of the fight or the shooting to contact police.",
+    "The school was placed on a Level 2 lockdown, and students remained in their classrooms past the scheduled 3:30 p.m. dismissal while police secured the area. The lockdown was lifted later in the afternoon, and buses resumed routes with delays. Mayor Andrew Ginther and Police Chief Elaine Bryant told an evening news conference the shootings were tragic and disturbing. \u201cTwo of this city's children are not going home to their families tonight because of this senseless violence,\u201d Ginther said. The city plans to work with Columbus City Schools to provide support services for students and staff in the coming days."
+   ],
+   "src": "Reporting summarized from USA Today and The Columbus Dispatch, Dec. 8, 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/08/ohio-elementary-school-shooting-victims/93152189007/",
+   "audio": "https://audio.yeepost.com/columbussuspect.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/columbussuspect.mp3"
+  },
+  "owambe2026": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "\u201cNakupenda\u201d Leads the Soundtrack of Nigeria's Owambe Parties in Spotify Wrapped 2026",
+   "dek": "Spotify's year-end data names the songs that powered Nigerian celebrations this year, led by TxC's \u201cNakupenda\u201d \u2014 and by Mavo, who appears on four of the top 25 party tracks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Northern_Nigeria_traditional_wedding_01.jpg/960px-Northern_Nigeria_traditional_wedding_01.jpg",
+   "alt": "A traditional wedding celebration in northern Nigeria",
+   "cap": "A traditional wedding celebration in northern Nigeria. Spotify's Wrapped 2026 data names \u201cNakupenda\u201d the leading song of the country's Owambe party playlists. Photo: AsmudEmpire / Wikimedia Commons, CC0.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 8, 2026",
+   "body": [
+    "Spotify's Wrapped 2026 data for Nigeria reveals the songs soundtracking the country's Owambe celebrations, from weddings to birthdays. Leading the Owambe playlist rankings is \u201cNakupenda,\u201d by TxC, featuring Davido, Shoday, Scotts Maphuma, Al Xapo and Zlatan.",
+    "\u201cMONEY CONSTANT,\u201d by DJ Maphorisa, DJ Tunez, Wizkid and Mavo, ranks second, followed by \u201cBODY (danz),\u201d a collaboration between CKay and Mavo, in third. \u201cJogodo,\u201d by Wizkid and Asake, is fourth, and \u201cAura Salad,\u201d by Mavo and SSSoundGawd, completes the top five.",
+    "Mavo is one of the defining artists of this year's celebration sound. He ranks fifth among Nigerian artists on Owambe playlists and features on four of the top 25 tracks, a mark of how widely his music is played at parties, weddings and gatherings across the country.",
+    "The Owambe sound is not defined by new releases alone. Wedding evergreens such as Timi Dakolo's \u201cIyawo Mi\u201d and Styl-Plus's \u201cOlufunmi\u201d still feature in celebrations, carrying the familiarity and emotional weight of songs that have become part of how Nigerians mark love and marriage. In the same Wrapped data, Asake finished as the most-streamed artist in Nigeria this year, while Tems led Nigerian artists abroad."
+   ],
+   "src": "Reporting summarized from TurnTable Charts and News Investigators, Dec. 8, 2026.",
+   "url": "https://www.turntablecharts.com/news/2341-owambe-soundtrack-the-songs-artists-and-collaborations-giving-nigerian-celebrations-the-rhythm",
+   "audio": "https://audio.yeepost.com/owambe2026.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/owambe2026.mp3"
+  },
   "ophydra": {
    "time": "9:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
@@ -13065,6 +13195,11 @@
  },
  "lists": {
   "top": [
+   "cictruth",
+   "sademands",
+   "icehungerstrikes",
+   "columbussuspect",
+   "owambe2026",
    "ophydra",
    "drcfrench13",
    "hidalgo8",
@@ -13498,6 +13633,8 @@
    "scotus"
   ],
   "politics": [
+   "columbussuspect",
+   "icehungerstrikes",
    "iranwardeal",
    "vandyketrial",
    "hidalgo8",
@@ -13688,6 +13825,7 @@
    "ford"
   ],
   "houston": [
+   "sademands",
    "ophydra",
    "elpasohungerstrike",
    "harrisburgtirz",
@@ -13741,6 +13879,7 @@
    "foofighters"
   ],
   "world": [
+   "cictruth",
    "riyadhblast",
    "drcfrench13",
    "whocongoebola",
@@ -13949,6 +14088,7 @@
    "rtxspark"
   ],
   "culture": [
+   "owambe2026",
    "vevoshutdown",
    "bebsondelarue",
    "dettydecember",
@@ -14454,6 +14594,11 @@
   "vevoshutdown": 1,
   "riyadhblast": 1,
   "vandyketrial": 1,
-  "iranwardeal": 1
+  "iranwardeal": 1,
+  "cictruth": 1,
+  "sademands": 1,
+  "icehungerstrikes": 1,
+  "columbussuspect": 1,
+  "owambe2026": 1
  }
 }
