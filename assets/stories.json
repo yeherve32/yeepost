@@ -1,5 +1,136 @@
 {
  "articles": {
+  "fedhike": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
+   "breaking": true,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Federal Reserve",
+   "title": "Fed Raises Rates a Quarter Point, Defying Trump's Demand for a Cut",
+   "dek": "The Federal Reserve voted unanimously to lift its benchmark rate to 4 to 4.25 percent, days after a Trump aide emailed the Fed's governors pressing for lower rates \u2014 and signalled two more hikes next year.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kevin_Warsh%2C_Federal_Reserve_photo_portrait.jpg",
+   "alt": "Federal Reserve Chair Kevin Warsh",
+   "cap": "Federal Reserve Chair Kevin Warsh. The Fed raised rates unanimously on Wednesday, defying President Donald Trump's demand for a cut. Photo: Federal Reserve, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, lifting the target range to 4 to 4.25 percent in a unanimous 12\u20130 vote, defying President Donald Trump's public demands for a large rate cut.",
+    "The decision, announced at 2 p.m. Eastern, came days after Natalie Harp, an assistant to Trump, emailed the Fed's seven governors over the weekend conveying the president's expectation that rates be lowered. Trump wrote on Truth Social on Sunday: \u201cWE DON'T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE.\u201d",
+    "The Fed said inflation \u201cremains elevated\u201d even as job gains have kept pace with the workforce and unemployment changed little. Core prices excluding food and energy reached a three-year high of 3.3 percent in October by the Fed's preferred measure.",
+    "New projections show most policymakers expect at least two more quarter-point hikes in 2027 \u2014 nine pencilled in two, eight pencilled in three, and one forecast two cuts. Chair Kevin Warsh, speaking at his 2:30 p.m. news conference, said the economy is strong, growth and spending resilient, and the Fed focused on elevated inflation; he also said he expects the dot plot of rate projections to change in the new year.",
+    "The move makes borrowing more expensive for households carrying variable-rate debt \u2014 credit card rates are already near record highs \u2014 while savers earn more. Stocks fell after the announcement, with the S&P 500 down 0.9 percent."
+   ],
+   "src": "Reporting summarized from USA Today, The Wall Street Journal and the Federal Reserve, Dec. 9, 2026.",
+   "url": "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007/",
+   "audio": "https://audio.yeepost.com/fedhike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fedhike.mp3"
+  },
+  "drcdisplaced": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UNITED NATIONS",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "UN: 860,000 People Displaced by Renewed Fighting in Eastern Congo",
+   "dek": "Fighting between government forces and the Kabila-linked FRN has uprooted more than 260,000 people in North Kivu and Ituri since October, the UN says, while nearly 600,000 in South Kivu have been caught in waves of displacement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Displaced_people_set_camp_in_Goma_outskirts_%287703446872%29.jpg/960px-Displaced_people_set_camp_in_Goma_outskirts_%287703446872%29.jpg",
+   "alt": "Displaced people set up camp on the outskirts of Goma",
+   "cap": "Displaced people set up camp on the outskirts of Goma, North Kivu. The UN says about 860,000 civilians have been affected by displacement in eastern Congo since last month. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 UNITED NATIONS \u00b7 Dec 9, 2026",
+   "body": [
+    "About 860,000 civilians in eastern Democratic Republic of the Congo have been affected by displacement since last month, the UN humanitarian office OCHA said on Tuesday, as renewed fighting and the Ebola outbreak compound each other.",
+    "Renewed fighting since October has displaced more than 260,000 people in North Kivu and Ituri provinces, OCHA said. In South Kivu, nearly 600,000 people have been affected by successive waves of displacement and return since November.",
+    "The fighting pits government forces against the Front for the Refoundation of the Nation (FRN), a political and military movement headed by former president Joseph Kabila and now associated with the M23 rebel group. OCHA said aid and medical activities have been suspended, delayed or redirected, and investigators have urged all parties to protect civilians and guarantee safe humanitarian access.",
+    "Briefing the UN Security Council on Wednesday, the UN's special representative in the DRC, James Swan, said fighting and drone strikes were continuing with no ceasefire, and warned the Ebola outbreak \u2014 now past 12,800 cases and 6,300 deaths \u2014 could surpass the West African epidemic of 2014\u20132016, which killed more than 11,000 people.",
+    "The DRC health authorities' latest bulletin puts the outbreak at 12,840 infections and 6,384 deaths, with 82 new cases and 52 deaths in the last 24 hours. The outbreak affects eight provinces, with Ituri still the epicentre at nearly two-thirds of cases."
+   ],
+   "src": "Reporting summarized from the United Nations, UN News and Actualit\u00e9.cd, Dec. 9, 2026.",
+   "url": "https://www.newkerala.com/news/a/about-860000-affected-displacement-eastern-drc-un-798.htm",
+   "audio": "https://audio.yeepost.com/drcdisplaced.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcdisplaced.mp3"
+  },
+  "whitmirespeech": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Whitmire Defends Houston's ICE Policy, Citing Threat to State Funding",
+   "dek": "In his State of the City address, the mayor said the state warned Houston it could lose hundreds of millions of dollars in grants unless police contact ICE when someone has an immigration warrant on record.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/John_Whitmire_2023.png",
+   "alt": "Houston Mayor John Whitmire",
+   "cap": "Houston Mayor John Whitmire in 2023. He defended the city's immigration enforcement policy in his State of the City address on Tuesday. Photo: Derrick Broze, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Houston Mayor John Whitmire defended the city's immigration enforcement policy on Tuesday, telling his annual State of the City audience that Houston faced losing hundreds of millions of dollars in state grants if it did not adopt a police policy requiring officers to contact U.S. Immigration and Customs Enforcement when someone has an immigration warrant on record.",
+    "Whitmire, who voted against Texas Senate Bill 4 while serving in the Texas Senate, said he disagrees with portions of the law but has a responsibility to protect the city's funding and its ability to provide services. He said he was concerned about the law's effects on schools, hospitality workers, construction workers and families.",
+    "The mayor was defending an executive order he signed in November that changed Houston police policy on immigration status checks, after Democrats swept statewide offices in Texas. Under the order, police contact ICE only when a person is arrested on a jailable offence or when ICE issues an administrative warrant.",
+    "Public safety was a central theme of the address. Whitmire said Houston has added more than 1,000 police officers since he took office, bringing the department to about 5,500 officers, which he described as the largest force in the city's history. He also repeated his pledge not to raise property taxes until the city eliminates waste and duplication."
+   ],
+   "src": "Reporting summarized from KHOU 11 and the Houston Chronicle, Dec. 9, 2026.",
+   "url": "https://feed.lakeconroe.com/2026/12/08/mayor-whitmire-defends-houstons-immigration-policy-cites-threat-of-losing-state-funding/",
+   "audio": "https://audio.yeepost.com/whitmirespeech.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/whitmirespeech.mp3"
+  },
+  "icehsi60": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "ICE Says 60 Arrested in Human Smuggling Operation, Including Two Children",
+   "dek": "Homeland Security Investigations said 31 people were found concealed in a tractor-trailer at a Border Patrol checkpoint, and 25 more were arrested after a search warrant \u2014 among them two unaccompanied children.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Homeland_Security_Investigations_%28HSI%29_at_the_United_States_Capitol_on_24_August_2023_-_1.jpg/960px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Homeland_Security_Investigations_%28HSI%29_at_the_United_States_Capitol_on_24_August_2023_-_1.jpg",
+   "alt": "Homeland Security Investigations agents at the U.S. Capitol",
+   "cap": "Homeland Security Investigations agents at the U.S. Capitol in August 2023. ICE said its latest operation arrested 60 people. Photo: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement said Wednesday it arrested 60 people in a Homeland Security Investigations operation that disrupted a human smuggling operation.",
+    "ICE said 31 people were found concealed in the cab of a tractor-trailer at a U.S. Border Patrol checkpoint, and a U.S. citizen, Cesar Estrada, was arrested as the alleged organizer. After a federal search warrant was executed, 25 more people were arrested, including two unaccompanied children.",
+    "The agency said those arrested would be removed as quickly as possible, and framed the operation as part of its enforcement of immigration laws under President Trump and Homeland Security Secretary Mullin."
+   ],
+   "src": "Reporting summarized from U.S. Immigration and Customs Enforcement, Dec. 9, 2026.",
+   "url": "https://www.ice.gov/news/releases/60-illegal-aliens-arrested-during-hsi-enforcement-operation",
+   "audio": "https://audio.yeepost.com/icehsi60.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icehsi60.mp3"
+  },
+  "texansmontgomery": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 NFL \u00b7 Texans",
+   "title": "Texans Place David Montgomery on Injured Reserve, Ending His Season",
+   "dek": "The running back suffered a season-ending foot injury in Sunday's 13-10 loss at Pittsburgh; second-year back Woody Marks takes over as Houston chases a wild-card spot at 5-7.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/David_Montgomery_in_2019_%28cropped%29.jpg/960px-David_Montgomery_in_2019_%28cropped%29.jpg",
+   "alt": "David Montgomery in 2019 with the Chicago Bears",
+   "cap": "David Montgomery in 2019, during his rookie season with the Chicago Bears. His first season in Houston is over after a foot injury. Photo: AlexanderJonesi, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Houston Texans placed running back David Montgomery on injured reserve on Wednesday with a season-ending foot injury, ending his first season in Houston.",
+    "Montgomery was hurt during Sunday night's 13-10 loss to the Pittsburgh Steelers, ESPN's Adam Schefter reported. The 29-year-old ran for just 10 yards on seven carries in that game before backup Woody Marks took over down the stretch.",
+    "Montgomery finished the season with a career-low 290 rushing yards and two touchdowns in eight games, plus 127 receiving yards and another score. Houston acquired him from the Detroit Lions in the offseason for center Juice Scruggs and two draft picks.",
+    "Marks, a second-year back from USC, is expected to take over the running game. He has 449 yards and two rushing touchdowns this season. The Texans also promoted linebacker Caleb Johnson to the active roster and restored running back Jawhar Jordan to the practice squad."
+   ],
+   "src": "Reporting summarized from USA Today and the Houston Chronicle, Dec. 9, 2026.",
+   "url": "https://thebayareabrief.com/articles/david-montgomery-texans-injured-reserve-season-ending-foot-injury-woody-marks-dec-9-2026",
+   "audio": "https://audio.yeepost.com/texansmontgomery.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texansmontgomery.mp3"
+  },
   "hisdmiles": {
    "time": "1:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
@@ -2768,7 +2899,7 @@
   "columbusshooting": {
    "time": "7:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "developing",
    "kind": "news-summary",
    "loc": "COLUMBUS, OHIO",
@@ -15543,6 +15674,11 @@
  },
  "lists": {
   "top": [
+   "fedhike",
+   "drcdisplaced",
+   "whitmirespeech",
+   "icehsi60",
+   "texansmontgomery",
    "hisdmiles",
    "housefundingpass",
    "whotruces",
@@ -16071,6 +16207,7 @@
    "scotus"
   ],
   "politics": [
+   "icehsi60",
    "housefundingpass",
    "subwaysurge",
    "aoc2m",
@@ -16242,6 +16379,7 @@
    "envoys"
   ],
   "business": [
+   "fedhike",
    "africarise",
    "leviscapetown",
    "retatrutide",
@@ -16296,6 +16434,7 @@
    "ford"
   ],
   "houston": [
+   "whitmirespeech",
    "hisdmiles",
    "methbust",
    "irvinggirl",
@@ -16372,6 +16511,7 @@
    "foofighters"
   ],
   "world": [
+   "drcdisplaced",
    "malariareport",
    "whotruces",
    "saudinuclearvote",
@@ -16569,6 +16709,7 @@
    "world1"
   ],
   "sports": [
+   "texansmontgomery",
    "mngomeni",
    "texansanderson",
    "hakimi",
@@ -17217,6 +17358,11 @@
   "housefundingpass": 1,
   "whotruces": 1,
   "malariareport": 1,
-  "africarise": 1
+  "africarise": 1,
+  "fedhike": 1,
+  "drcdisplaced": 1,
+  "whitmirespeech": 1,
+  "icehsi60": 1,
+  "texansmontgomery": 1
  }
 }
