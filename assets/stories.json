@@ -1,5 +1,187 @@
 {
  "articles": {
+  "methbust": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PASADENA, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Drugs \u00b7 Pasadena",
+   "title": "Houston Task Force Seizes Record 468,000 Kilograms of Meth Chemicals Bound for Mexican Cartels",
+   "dek": "Federal agents intercepted the largest meth precursor haul in U.S. history \u2014 chemicals shipped from China that could have made 200,000 kilograms of meth \u2014 and announced it in Pasadena.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/GreensPortIndustrialPakr-BuffaloBayou_%2834933182210%29.jpg/960px-GreensPortIndustrialPakr-BuffaloBayou_%2834933182210%29.jpg",
+   "alt": "An aerial view of the Port of Houston's GreensPort Industrial Park along Buffalo Bayou",
+   "cap": "An aerial view of the Port of Houston's GreensPort Industrial Park along Buffalo Bayou. Photo: FormulaNone, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 PASADENA, TEXAS \u00b7 Dec 9, 2026",
+   "body": [
+    "Federal agents have seized more than 468,000 kilograms of chemicals used to make methamphetamine \u2014 the largest precursor seizure in American history \u2014 after intercepting shipments sent from China and bound for cartel laboratories in Mexico, the Justice Department announced Tuesday in Pasadena, Texas.",
+    "Attorney General Todd Blanche, Homeland Security Secretary Markwayne Mullin and U.S. Attorney Jeanine Pirro said the chemicals were seized between February and June by the Houston Homeland Security Task Force, working through the Homeland Security Investigations operation known as Operation Hydra. Agents intercepted the cargo in shipping containers aboard nine commercial vessels, in international waters and at foreign ports including in Guatemala, before it ever reached Mexico.",
+    "The haul totaled 468,167 kilograms, including 169,728 kilograms of glacial acetic acid, 161,664 kilograms of N-methyl formamide and 109,072 kilograms of tartaric acid. Officials said the chemicals came from Qingdao, China, and were destined for clandestine laboratories run by the Sinaloa Cartel and the C\u00e1rtel de Jalisco Nueva Generaci\u00f3n. They could have produced about 202,000 kilograms of finished methamphetamine \u2014 more than two billion individual doses, worth over $500 million on the street.",
+    "Prosecutors obtained four seizure warrants under terrorism forfeiture provisions, an authority that followed the administration's 2025 designation of the Sinaloa Cartel and CJNG as foreign terrorist organizations. The haul is nearly 50 percent larger than the previous record precursor seizure, announced in September 2025."
+   ],
+   "src": "Reporting summarized from Fox News and the U.S. Department of Justice, Dec. 8, 2026.",
+   "url": "https://foxnews.com/us/us-disrupts-lethal-narco-terror-pipeline-china-violent-mexican-cartels-historic-meth-chemical-bust",
+   "audio": "https://audio.yeepost.com/methbust.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/methbust.mp3"
+  },
+  "scotusdvdsignal": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Immigration \u00b7 Supreme Court",
+   "title": "Supreme Court Signals It Will Let Third-Country Deportations Continue",
+   "dek": "The court's conservative majority sounded ready to uphold the policy that has sent more than 29,000 people to 31 countries where they have no ties; a decision is expected by June 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/US_Supreme_Court_-_corrected.jpg/960px-US_Supreme_Court_-_corrected.jpg",
+   "alt": "The front facade of the United States Supreme Court building in Washington",
+   "cap": "The United States Supreme Court building in Washington. Photo: Jarek Tuszy\u0144ski, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "A majority of the Supreme Court sounded ready on Wednesday to allow the Trump administration to keep deporting immigrants to so-called third countries \u2014 nations where they have no ties \u2014 even when the people being removed say they fear persecution or torture there.",
+    "The justices heard arguments in Department of Homeland Security v. D.V.D., a challenge to a policy that has sent more than 29,000 people to 31 countries since January 2025, according to tracking by Refugees International and Human Rights First. Most have gone to Mexico, but others have been sent to Liberia, Rwanda, Ghana, Sierra Leone, South Sudan, Eswatini and the Central African Republic, among others.",
+    "Chief Justice John Roberts raised concerns about the court \u201csecond-guessing the executive's decisions\u201d in an area involving diplomatic relations, and Justice Samuel Alito warned that allowing legal challenges to drag on meant deportations \u201ccould go on forever.\u201d Solicitor General John Sauer argued the removals are crucial because many of those affected are criminals whose home countries refuse to take them back, and said that if a removal lingers beyond six months, the person is traditionally released.",
+    "Justice Sonia Sotomayor pressed the government, noting that many of the immigrants have lived in the United States for years and asking why they should get no chance to challenge where they are sent. \u201cWhat you're saying is we are not going to give any opportunity to challenge the notice or the process,\u201d she told Sauer. Matthew Adams, the lawyer for the immigrants, said 24 hours' notice \u2014 without even being told they can call a lawyer \u2014 is not a meaningful chance to object, and suggested at least two weeks. No ruling came Wednesday; a decision is expected by the end of June 2027, and the policy stays in effect until then."
+   ],
+   "src": "Reporting summarized from USA Today and Reuters, Dec. 9, 2026.",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/09/supreme-court-third-country-deportations/93152676007/",
+   "audio": "https://audio.yeepost.com/scotusdvdsignal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusdvdsignal.mp3"
+  },
+  "afghanstrikes": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KABUL",
+   "cat": "world",
+   "kicker": "World \u00b7 Afghanistan \u00b7 Pakistan",
+   "title": "Afghanistan Says It Struck a Pakistani Spy Agency Facility, Escalating the Border Conflict",
+   "dek": "Kabul says its airstrikes killed or wounded 24 Pakistani personnel in retaliation for Pakistani bombing; Islamabad denies any casualties in the latest exchange after a deadly mine attack.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Torkham_border_crossing_in_September_2011-cropped.jpg/960px-Torkham_border_crossing_in_September_2011-cropped.jpg",
+   "alt": "The Torkham border crossing between Afghanistan and Pakistan",
+   "cap": "The Torkham border crossing between Afghanistan and Pakistan. Photo: Master Sgt. Michael O'Connor, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 KABUL \u00b7 Dec 9, 2026",
+   "body": [
+    "Afghanistan said Wednesday that its forces carried out airstrikes inside Pakistan late Tuesday, hitting a facility linked to Pakistan's main intelligence agency in the Nushki area of Balochistan province \u2014 the sharpest escalation yet between the two neighbors after days of cross-border attacks.",
+    "Afghanistan's Defense Ministry said the strikes, at about 10:30 p.m. local time, killed or wounded 24 Pakistani intelligence officers and military personnel and heavily damaged military facilities. Pakistan rejected the account, saying a drone was neutralized by electronic countermeasures and caused no casualties or damage. Reuters said it could not independently verify either side's claims.",
+    "Kabul said the strikes answered Pakistani bombing overnight Monday into Tuesday in Afghanistan's Nimroz province. Pakistan said its forces killed more than three dozen militants at a compound there; an Afghan police official said the attack instead hit a security post, killing three officers and wounding four.",
+    "The chain of attacks began with a separatist assault on Saturday on the Reko Diq copper-and-gold mine in Balochistan, operated by Canada's Barrick Mining, which killed eight workers, including two South Africans and an Australian. The Baloch Liberation Front claimed the attack; Pakistan blamed Afghanistan's Taliban rulers, who denied any involvement."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://www.tbsnews.net/world/south-asia/afghanistan-pakistan-say-they-launched-strikes-each-other-after-barrick-mine-attack",
+   "audio": "https://audio.yeepost.com/afghanstrikes.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afghanstrikes.mp3"
+  },
+  "aoc2m": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Politics \u00b7 New York",
+   "title": "Ocasio-Cortez Raises $2 Million in 12 Hours for Her Senate Bid",
+   "dek": "The New York congresswoman's campaign says it drew more than 65,000 small donations and nearly 10,000 volunteers in the first hours of her run to succeed Chuck Schumer.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Alexandria_Ocasio-Cortez_%2854402396718%29.jpg/960px-Alexandria_Ocasio-Cortez_%2854402396718%29.jpg",
+   "alt": "Rep. Alexandria Ocasio-Cortez speaking with attendees at a rally in Tempe, Arizona",
+   "cap": "Rep. Alexandria Ocasio-Cortez speaking with attendees at a 'Fight Oligarchy' rally in Tempe, Arizona. Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 9, 2026",
+   "body": [
+    "Rep. Alexandria Ocasio-Cortez's campaign for the U.S. Senate raised more than $2 million in the first 12 hours after she announced her candidacy on Tuesday, a haul her campaign called the largest online launch day recorded on the Democratic fundraising platform ActBlue this year.",
+    "The campaign said the money came from more than 65,000 individual small-dollar donations, averaging $29, with 99 percent of contributions at $100 or less, and that donations arrived from all 62 counties in New York. Nearly 10,000 supporters signed up to volunteer, the campaign said. By the end of the first 24 hours, the total had grown past $2.6 million from 91,000 donors, NBC News reported.",
+    "Ocasio-Cortez, 37, announced Tuesday that she will run for the Senate in 2028 instead of seeking the presidency, aiming to succeed Sen. Chuck Schumer, the Democratic leader, who said last week he will not seek re-election. She announced the fundraising total during an overnight livestream.",
+    "The early haul signals the fundraising power of the party's progressive wing as the race to replace Schumer takes shape, with the Democratic field still forming and the contest more than a year and a half away."
+   ],
+   "src": "Reporting summarized from Fox News and NBC News, Dec. 9, 2026.",
+   "url": "https://foxnews.com/politics/aoc-rakes-2m-overnight-bid-claim-schumers-coveted-new-york-senate-seat",
+   "audio": "https://audio.yeepost.com/aoc2m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/aoc2m.mp3"
+  },
+  "subwaysurge": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 New York \u00b7 Transit",
+   "title": "New York Floods the Subway With Police and National Guard After a Chef's Killing",
+   "dek": "The NYPD added 100 officers a day and Gov. Hochul is sending Guard troops to 35 more stations after the beating death of Chinese immigrant chef Liang Jie Cai drew 10,000 marchers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/New_York_National_Guard_at_Grand_Central_Station.png/960px-New_York_National_Guard_at_Grand_Central_Station.png",
+   "alt": "New York National Guard soldiers at Grand Central Terminal",
+   "cap": "New York National Guard soldiers at Grand Central Terminal. Photo: U.S. National Guard, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 9, 2026",
+   "body": [
+    "New York officials moved Tuesday to flood the city's subway system with police officers and National Guard troops after the beating death of a Chinese immigrant chef, Liang Jie Cai, set off public outrage over safety on public transit.",
+    "The NYPD said it has added 100 officers to its daily deployment in the transit system, and Gov. Kathy Hochul said she is sending National Guard troops to 35 more subway stations, bringing the Guard's presence to more than 200 stations across the city. Hochul also directed the Guard to train 300 more members so the deployment could be expanded if needed, and said the expanded presence would remain at least through the holiday season.",
+    "Liang, 42, known as \u201cJacky,\u201d was attacked on a northbound D train in Brooklyn on Thanksgiving Eve, November 25, while taking the subway home from work. Police say two juveniles struck him repeatedly on the train and the station platform; he died of his injuries more than a week later, and the medical examiner ruled the death a homicide caused by blunt force injuries to his head. Two boys, ages 13 and 17, face second-degree murder charges.",
+    "The killing was one of 10 homicides in the transit system this year, compared with four in all of 2025, according to NYPD statistics, even as reported crime in the city overall has declined. A rally on Saturday drew an estimated 10,000 people, and the family believes the attack was a hate crime, though their lawyer said they are not asking prosecutors to bring those charges."
+   ],
+   "src": "Reporting summarized from CNN and Reuters, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+   "audio": "https://audio.yeepost.com/subwaysurge.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/subwaysurge.mp3"
+  },
+  "saudinuclearvote": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 U.S. \u00b7 Saudi Arabia",
+   "title": "Senate Lets Trump's Saudi Nuclear Deal Stand, 50-49",
+   "dek": "The narrow vote clears a 30-year civilian nuclear agreement to take effect Dec. 14, despite warnings it lacks safeguards and could fuel a Middle East arms race.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Seal_of_the_United_States_Senate.svg/960px-Seal_of_the_United_States_Senate.svg.png",
+   "alt": "The seal of the United States Senate",
+   "cap": "The seal of the United States Senate. Photo: U.S. Senate, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Senate voted 50-49 on Tuesday to reject a resolution that would have blocked President Donald Trump's civilian nuclear cooperation agreement with Saudi Arabia, clearing the 30-year deal to take effect on December 14.",
+    "The joint resolution of disapproval, sponsored by Democratic Sens. Jeff Merkley of Oregon and Ed Markey of Massachusetts, failed largely along party lines. Three Republicans \u2014 Susan Collins of Maine, John Kennedy of Louisiana and Rand Paul of Kentucky \u2014 voted with Democrats to block the deal, but Sen. Chris Murphy of Connecticut, a Democrat, was absent after suffering a stroke.",
+    "The agreement, signed in July by Energy Secretary Chris Wright and Saudi Energy Minister Prince Abdulaziz bin Salman, is a so-called 123 agreement under the Atomic Energy Act. It calls for the construction of AP1000 reactors in the kingdom, a project worth tens of billions of dollars that would benefit Westinghouse, jointly owned by Canada's Cameco and Brookfield Asset Management.",
+    "Critics argued the deal lacks adequate safeguards \u2014 unlike most recent civilian nuclear agreements, it does not require Riyadh to adopt the International Atomic Energy Agency's Additional Protocol, which allows rigorous inspection \u2014 and could set the stage for a nuclear arms race in the Middle East. The resolution's sponsors said they would revisit the issue after January 3, when Democrats take control of Congress following last month's midterm elections."
+   ],
+   "src": "Reporting summarized from The Associated Press and Reuters, Dec. 9, 2026.",
+   "url": "https://www.wvlt.tv/2026/12/09/senate-turns-away-effort-reject-trumps-nuclear-deal-with-saudi-arabia/",
+   "audio": "https://audio.yeepost.com/saudinuclearvote.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/saudinuclearvote.mp3"
+  },
+  "ciaaiintel": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "tech",
+   "kicker": "Technology \u00b7 AI \u00b7 National Security",
+   "title": "CIA Is Sharing Secret Intelligence on China's AI With U.S. Tech Companies",
+   "dek": "The agency created a new unit to brief leading AI firms on Beijing's advances and espionage threats, a sharp break with decades of policy against giving private companies an intelligence edge.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Seal_of_the_Central_Intelligence_Agency.svg/960px-Seal_of_the_Central_Intelligence_Agency.svg.png",
+   "alt": "The seal of the Central Intelligence Agency",
+   "cap": "The seal of the Central Intelligence Agency. Photo: Central Intelligence Agency, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Central Intelligence Agency is sharing top-secret economic intelligence on China's artificial intelligence advances and espionage threats with leading American AI companies, according to a report by The Washington Post.",
+    "The agency has created a new internal unit to brief the companies behind the largest large-language models on what it knows about Chinese AI development, the report said, in a move that marks a dramatic shift from a decades-long policy against sharing classified intelligence with private companies to give them a commercial edge.",
+    "The reported briefings put AI dominance at the center of U.S. national security priorities, as Washington races Beijing to lead the technology. The Post reported that the intelligence covers both China's AI capabilities and the espionage threats facing American firms.",
+    "The CIA has long kept its intelligence from private industry. The new briefings reverse that stance for the AI race, giving the companies building America's most powerful models access to assessments they would not otherwise see."
+   ],
+   "src": "Reporting summarized from Fox News and The Washington Post, Dec. 8, 2026.",
+   "url": "https://foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift",
+   "audio": "https://audio.yeepost.com/ciaaiintel.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ciaaiintel.mp3"
+  },
   "charlottedilley": {
    "time": "11:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 11:00 AM CST",
@@ -15231,6 +15413,13 @@
  },
  "lists": {
   "top": [
+   "methbust",
+   "scotusdvdsignal",
+   "afghanstrikes",
+   "aoc2m",
+   "subwaysurge",
+   "saudinuclearvote",
+   "ciaaiintel",
    "charlottedilley",
    "irvinggirl",
    "columbusarraign",
@@ -15747,6 +15936,9 @@
    "scotus"
   ],
   "politics": [
+   "subwaysurge",
+   "aoc2m",
+   "scotusdvdsignal",
    "columbusarraign",
    "fbiblackout",
    "icedenver",
@@ -15967,6 +16159,7 @@
    "ford"
   ],
   "houston": [
+   "methbust",
    "irvinggirl",
    "charlottedilley",
    "texasborderfunds",
@@ -16041,6 +16234,8 @@
    "foofighters"
   ],
   "world": [
+   "saudinuclearvote",
+   "afghanstrikes",
    "kingdomtower",
    "barrowthirdterm",
    "kenyaappeal",
@@ -16254,6 +16449,7 @@
    "mlblockout"
   ],
   "tech": [
+   "ciaaiintel",
    "uksocialban",
    "microsoftai",
    "nsaencryption",
@@ -16869,6 +17065,13 @@
   "charlottedilley": 1,
   "irvinggirl": 1,
   "columbusarraign": 1,
-  "kingdomtower": 1
+  "kingdomtower": 1,
+  "methbust": 1,
+  "scotusdvdsignal": 1,
+  "afghanstrikes": 1,
+  "aoc2m": 1,
+  "subwaysurge": 1,
+  "saudinuclearvote": 1,
+  "ciaaiintel": 1
  }
 }
