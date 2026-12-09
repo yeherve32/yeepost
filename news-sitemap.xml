@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=unscdrc</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>UN Security Council Meets on Congo as Fighting Hampers the Ebola Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=akayinode</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>Nigerian Mother in Houston Gets Two Years in Prison; Deportation Follows Daughter&#x27;s Hot-Car Death</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasborderfunds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>DHS Says Texas May Not Get $7.5 Billion in Border Security Reimbursements</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyaappeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>Kenya Will Appeal Court Ruling That Voided the $2.5 Billion U.S. Health Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=barrowthirdterm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>Gambia&#x27;s Barrow Wins a Third Term With 39 Percent as Rivals Split the Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=obamasongs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>Obama&#x27;s Favorite Songs of 2026 Include Asake and Tems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=raedioajebo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00-06:00</news:publication_date>
+      <news:title>Issa Rae&#x27;s Raedio Signs Ajebo Hustlers in Its First Afrobeats Publishing Deal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=mashaba</loc>
     <news:news>
       <news:publication>
@@ -2782,61 +2859,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T11:00:00-06:00</news:publication_date>
       <news:title>Teen Due in Court as Brooklyn Mourns Chef Killed on the D Train</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uviratelecom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
-      <news:title>Phone and Internet Cut Across the Ruzizi Plain as Fighting Closes on Uvira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tshisekedireshuffle</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
-      <news:title>Tshisekedi Reshuffles Congo&#x27;s Army Command and Puts a General in Charge of the Kivus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=surideport</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
-      <news:title>Immigration Judge Rules Georgetown Scholar Badar Khan Suri Can Be Deported</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=chesterice</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
-      <news:title>He Won Asylum. ICE Still Holds Him in Pennsylvania While the Government Appeals.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pearlharbor85</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
-      <news:title>America Marks 85 Years Since Pearl Harbor as the Last Survivors Dwindle</news:title>
     </news:news>
   </url>
 </urlset>
