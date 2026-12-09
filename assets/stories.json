@@ -1,5 +1,135 @@
 {
  "articles": {
+  "drcpause": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Kinshasa Backs a One-Month Humanitarian Pause as Congo Fighting Displaces Hundreds of Thousands",
+   "dek": "The government says it supports a one-month pause so aid can reach civilians, as the UN counts more than 260,000 newly displaced in the east.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Vue_Kinshasa.jpg/960px-Vue_Kinshasa.jpg",
+   "alt": "The Kinshasa skyline, seen from the Kempinski Hotel in 2019",
+   "cap": "Kinshasa, where the government said it supports a one-month humanitarian pause in eastern Congo. Photo: Garcia-Pavilion, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 KINSHASA \u00b7 Dec 9, 2026",
+   "body": [
+    "The government of the Democratic Republic of the Congo has backed a proposed one-month humanitarian pause in the country's east, where renewed fighting between government forces and rebels has driven fresh waves of displacement. Government spokesman Patrick Muyaya told a press briefing late Tuesday in Kinshasa that the government supported the idea of a pause and hoped it could be sustained so aid can reach people caught in the fighting.",
+    "Muyaya said the foreign minister would work toward a pause respected by all parties, adding that efforts were already underway inside the government to help affected populations. The remarks came after the International Contact Group for the Great Lakes Region, a group of ten countries and the European Union chaired by France, condemned the escalation of fighting on Saturday and called on the government and the rebel Front for the Refoundation of the Nation to open humanitarian corridors and accept a pause.",
+    "Fighting has intensified in the eastern provinces of North Kivu and South Kivu. In South Kivu, renewed hostilities in the Ruzizi Plain since late November have forced thousands of civilians from their homes, raising fears of a further escalation around Uvira, a strategic city near the border with Burundi. The Contact Group has urged the rebels to halt their advance toward Uvira and all sides to respect their ceasefire commitments.",
+    "The United Nations humanitarian office said Tuesday that renewed fighting has displaced more than 260,000 people in North Kivu and Ituri provinces since October, while nearly 600,000 people in South Kivu have been affected by successive waves of displacement and return since November. The office warned that the violence, unfolding alongside an ongoing Ebola outbreak, has severely disrupted humanitarian operations."
+   ],
+   "src": "Reporting summarized from Xinhua, Dec. 9, 2026.",
+   "url": "http://chinaview.cn/20261209/dbbd1b59a03447a99edbba3157167539/c.html",
+   "audio": "https://audio.yeepost.com/drcpause.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcpause.mp3"
+  },
+  "izaguirre": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Texas Democrats Demand Answers After Witnesses Say ICE Officer Shot a Fleeing Man in the Back",
+   "dek": "Witnesses say Jos\u00e9 Marcos Izaguirre, 48, was unarmed and running away when an officer fired; ICE says he was shot in the shoulder during a struggle.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/San_Antonio_Skyline_2026.jpg/960px-San_Antonio_Skyline_2026.jpg",
+   "alt": "The downtown San Antonio skyline in 2026",
+   "cap": "Downtown San Antonio, where an ICE officer shot Jos\u00e9 Marcos Izaguirre on Friday. Photo: Medialecent, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 SAN ANTONIO \u00b7 Dec 9, 2026",
+   "body": [
+    "Texas Democrats are demanding answers from U.S. Immigration and Customs Enforcement after witnesses said an officer shot a fleeing man in the back during an arrest in San Antonio last week. Jos\u00e9 Marcos Izaguirre, a 48-year-old Honduran man who his family and lawyers say was headed to a painting job, was shot on Friday near a strip mall on the city's north side.",
+    "Witnesses, including Chris McHatton, who owns the gym where Izaguirre was working, said officers did not identify themselves or wear visible body cameras, and that Izaguirre was unarmed and running away when an officer fired. ICE said in a statement that an officer shot the man in the shoulder during a physical altercation after a vehicle stop, and that the man had fled on foot. The agency said it had been targeting someone with a final order of removal who had reentered the country.",
+    "Izaguirre's lawyer, Raed Gonzalez, said Monday that his client was shot in the back, underwent surgery, and is expected to make a full recovery. The lawyer said Izaguirre has lived in the United States for nearly 20 years and has not been served with any warrant since the shooting. Izaguirre's brother, Jose Henry Izaguirre, 25, and their cousin, Amalia Liceth Vasquez, 18, were with him when he was shot and are in ICE custody at the South Texas processing center.",
+    "Bexar County District Attorney Joe Gonzales has opened an investigation, and San Antonio's police chief and mayor have said there should be a probe independent of ICE's own internal review. Representative Joaquin Castro, a San Antonio Democrat, said that going by the eyewitness accounts, the shooting was completely unjustified, and state Senator-elect James Talarico said accountability is coming. Homeland Security Secretary Markwayne Mullin, speaking at a Houston news conference on Tuesday, said the department is investigating, but added that shootings like this could be avoided if people complied with officers."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 8, 2026.",
+   "url": "https://www.reflector.com/news/national/ice-faces-scrutiny-from-texas-democrats-after-witnesses-say-an-officer-shot-a-fleeing-man/article_1e0eb996-fbcf-5ff3-8c44-707d21dd4e6b.html",
+   "audio": "https://audio.yeepost.com/izaguirre.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/izaguirre.mp3"
+  },
+  "thaicambodia": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BANGKOK",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 Thailand",
+   "title": "Thailand Sends F-16s Over Cambodia as a Trump-Brokered Ceasefire Collapses",
+   "dek": "Thai jets struck Cambodian targets after border fire killed a Thai soldier, and more than 100,000 people have fled as the October peace deal falls apart.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/960px-03_Prasat_Preah_Vihear-nX-06478.jpg",
+   "alt": "The ancient temple of Preah Vihear on the cliff above the Cambodian plain",
+   "cap": "Preah Vihear temple, on the disputed Thai-Cambodian border. Photo: PsamatheM, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BANGKOK \u00b7 Dec 9, 2026",
+   "body": [
+    "Thailand launched airstrikes against Cambodia on Monday, shattering a ceasefire brokered by President Donald Trump only weeks earlier and sending more than 100,000 people fleeing from border provinces. The Thai military said Cambodian forces opened fire on its positions in the eastern province of Ubon Ratchathani, killing at least one Thai soldier and wounding several others.",
+    "Thailand answered by scrambling F-16 fighter jets to strike Cambodian military targets, including a casino the Thai army said was being used as a drone control station and several rocket bases. Cambodia's defence ministry said Thai forces launched dawn attacks on its troops, and its information minister said Thai strikes killed at least four Cambodian civilians and injured nine more. Cambodia first said its troops had not retaliated, but its Senate president later confirmed that Cambodian forces did strike back.",
+    "The two countries signed a peace declaration in Kuala Lumpur on October 26, in a ceremony presided over by Trump, after a five-day border war in July that killed at least 48 people and displaced more than 300,000 civilians. The deal has now collapsed within weeks, and fighting continued into Wednesday, with Thai officials saying more than 100,000 people have been evacuated from four border provinces and at least 14 people killed in Thailand, including civilians hit by a rocket strike near a petrol station.",
+    "The border between the two countries, an 817-kilometre frontier scarred by a century-old dispute over colonial-era maps and ancient temples, has produced some of the deadliest fighting in Southeast Asia in years. Both governments blame each other for breaking the ceasefire, and neither has said when talks to restore it might resume."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://www.miaminewsherald.com/news/thailand-launches-air-strikes-at-cambodia-as-border-tensions-reignite202512091048240003/",
+   "audio": "https://audio.yeepost.com/thaicambodia.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/thaicambodia.mp3"
+  },
+  "nimroz": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ISLAMABAD",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 Pakistan",
+   "title": "Pakistan Says Its Strike in Afghanistan Killed 37 Militants; Kabul Says Three Guards Died",
+   "dek": "Islamabad says 37 militants died in the overnight strike; Kabul says jets bombed a security post and killed three guards. Neither toll could be verified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Trucks_crossing_into_Kyber_Pakhtunkhwa_at_Torkham.jpg/960px-Trucks_crossing_into_Kyber_Pakhtunkhwa_at_Torkham.jpg",
+   "alt": "Trucks crossing into Pakistan at the Torkham border crossing",
+   "cap": "The Torkham border crossing between Afghanistan and Pakistan. Photo: Staff Sgt. Ryan Matson, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 ISLAMABAD \u00b7 Dec 9, 2026",
+   "body": [
+    "Pakistan said its airstrikes in Afghanistan overnight killed more than three dozen militants linked to a deadly attack on a copper-gold mine, while Afghan officials said the strikes hit a security post and killed three of their guards. Neither side's casualty figures could be independently verified.",
+    "Pakistani Information Minister Attaullah Tarar said the strikes, carried out on the night of December 7-8 under an operation called Ghazab Lil Haq, targeted what he described as a terrorist planning and facilitation complex in Afghanistan's southwestern Nimroz province. Prime Minister Shehbaz Sharif later put the death toll at 37 and said the operation began around 3 a.m. on Tuesday. Tarar said those killed included Sudais Baloch, whom he described as a militant leader and the main link between India's intelligence agency and the Taliban government.",
+    "The strikes were retaliation for an attack on the night of December 4 on the Reko Diq mining project in Balochistan, run by Canada's Barrick Mining. Separatist militants stormed the camp, took about two dozen people hostage, and killed eight people, including one Australian and two South Africans. Pakistan blamed Kabul for the attack, saying it was planned at the site struck in Nimroz.",
+    "Afghan officials gave a very different account. The Nimroz information directorate said Pakistani jets bombed a security post, killing three security personnel and wounding four others, and the Taliban spokesman confirmed the three deaths. Pakistan launched its operation against the Taliban government in February, after Afghanistan began a retaliatory operation of its own, and the two sides have traded strikes across the border since."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 8, 2026.",
+   "url": "https://srnnews.com/pakistani-airstrikes-kill-at-least-3-security-personnel-in-afganistans-nimroz-province/",
+   "audio": "https://audio.yeepost.com/nimroz.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nimroz.mp3"
+  },
+  "retatrutide": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "INDIANAPOLIS",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Health",
+   "title": "Lilly's Retatrutide Beats Zepbound in Head-to-Head Weight-Loss Trial",
+   "dek": "Patients on retatrutide lost 25.7% of their body weight in 80 weeks, against 20.3% on Zepbound, in the first head-to-head trial of the two drugs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Eli_Lilly_Corporate_Center%2C_Indianapolis%2C_Indiana%2C_USA.jpg/960px-Eli_Lilly_Corporate_Center%2C_Indianapolis%2C_Indiana%2C_USA.jpg",
+   "alt": "Eli Lilly's corporate center in Indianapolis",
+   "cap": "Eli Lilly's corporate center in Indianapolis. Photo: Momoneymoproblemz, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 INDIANAPOLIS \u00b7 Dec 9, 2026",
+   "body": [
+    "Eli Lilly said its experimental weight-loss drug retatrutide beat its own Zepbound in the first head-to-head late-stage trial of the two medicines, a result that could reshape the booming market for obesity drugs. In the phase 3 TRIUMPH-5 trial, patients on retatrutide lost an average of 25.7 percent of their body weight after 80 weeks, compared with 20.3 percent for those on Zepbound.",
+    "The trial enrolled 863 adults with class 2 or 3 obesity, meaning a body mass index of 35 or higher, at sites in the United States, Argentina, Germany and Poland. About half of the participants had type 2 diabetes. Among those without diabetes, retatrutide produced 28.9 percent weight loss against 23.5 percent for Zepbound; among those with diabetes, the figures were 22.8 percent against 17.3 percent. Half of the people on retatrutide reached a body mass index below 30, compared with about a third on Zepbound.",
+    "Retatrutide is a once-weekly injection that targets three hormone receptors at once, while Zepbound targets two. It is not approved anywhere. Side effects were mostly stomach-related, with nausea in 34.2 percent of retatrutide patients against 31.8 percent on Zepbound, and diarrhea in 33.0 percent against 26.9 percent. More people stopped taking retatrutide because of side effects than stopped Zepbound.",
+    "Lilly said it plans to file for U.S. approval of retatrutide for obesity by the first quarter of 2027. Detailed results will be presented at a medical meeting and published in a peer-reviewed journal. Zepbound is already one of the best-selling drugs in the world, and analysts say a stronger successor could extend Lilly's lead over its rivals in the weight-loss market."
+   ],
+   "src": "Reporting summarized from AJMC, Dec. 7, 2026.",
+   "url": "https://www.ajmc.com/view/retatrutide-beats-tirzepatide-on-weight-loss-in-head-to-head-trial",
+   "audio": "https://audio.yeepost.com/retatrutide.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/retatrutide.mp3"
+  },
   "dvdhearing": {
    "time": "7:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
@@ -14665,6 +14795,11 @@
  },
  "lists": {
   "top": [
+   "drcpause",
+   "izaguirre",
+   "thaicambodia",
+   "nimroz",
+   "retatrutide",
    "dvdhearing",
    "dhstexas",
    "skyharbor",
@@ -15325,6 +15460,7 @@
    "envoys"
   ],
   "business": [
+   "retatrutide",
    "agoa",
    "liberiaforests",
    "dangotegdr",
@@ -15376,6 +15512,7 @@
    "ford"
   ],
   "houston": [
+   "izaguirre",
    "dhstexas",
    "abbotttexas",
    "hitrun",
@@ -15442,6 +15579,9 @@
    "foofighters"
   ],
   "world": [
+   "nimroz",
+   "thaicambodia",
+   "drcpause",
    "ebolamsf",
    "zelenskywin",
    "undrugafrica",
@@ -16237,6 +16377,11 @@
   "icedenver": 1,
   "agoa": 1,
   "raedio": 1,
-  "fbiblackout": 1
+  "fbiblackout": 1,
+  "drcpause": 1,
+  "izaguirre": 1,
+  "thaicambodia": 1,
+  "nimroz": 1,
+  "retatrutide": 1
  }
 }
