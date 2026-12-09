@@ -1,5 +1,135 @@
 {
  "articles": {
+  "hisdmiles": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 HISD",
+   "title": "Houston ISD Board to Consider Superintendent Mike Miles' Resignation",
+   "dek": "Miles confirmed he plans to resign after more than three years leading the state-run district; the board meets Thursday and will also weigh an interim superintendent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/HoustonISDWhiteHQ2.jpg/960px-HoustonISDWhiteHQ2.jpg",
+   "alt": "The Hattie Mae White Educational Support Center, the Houston ISD headquarters",
+   "cap": "The Hattie Mae White Educational Support Center, the Houston ISD headquarters. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Houston ISD's board of managers will consider the resignation of state-appointed Superintendent Mike Miles during its regular meeting on Thursday. Miles confirmed to The Texas Tribune in a text message that he plans to resign.",
+    "The move comes more than three years after the Texas Education Agency appointed Miles in June 2023 to lead the state's largest school district as part of a state takeover prompted by chronic academic underperformance at one campus. The board will also consider appointing an interim superintendent, and plans to discuss both items in closed session before possibly taking action in public.",
+    "Miles spent tens of millions of dollars implementing sweeping, controversial changes under his New Education System model \u2014 standardized district-created lesson plans, daily quizzes and frequent multiple-response strategies. Over three years, the district went from 56 failing campuses to five, and other districts copied the model. But the takeover also brought teacher turnover nearly double the state average in the 2025-26 school year, and the share of students leaving has accelerated every year since the takeover began.",
+    "The resignation comes about a month before Gov.-elect Gina Hinojosa takes office. Hinojosa campaigned to stop state takeovers in public schools and has promised to replace Texas Education Agency Commissioner Mike Morath with an educator on her first day, Jan. 19. Miles told Houston's NPR station earlier this week that he expected to leave in January, and said his next chapter would involve \"educating the next generation of transformational leaders.\""
+   ],
+   "src": "Reporting summarized from The Texas Tribune and The 74, Dec. 9, 2026.",
+   "url": "https://www.the74million.org/article/houston-isd-board-to-consider-superintendent-mike-miles-resignation/",
+   "audio": "https://audio.yeepost.com/hisdmiles.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdmiles.mp3"
+  },
+  "housefundingpass": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Politics \u00b7 Congress",
+   "title": "House Passes Stopgap Funding Bill, 344-74, to Avert a Weekend Shutdown",
+   "dek": "The bill funds most of the government through March 19; the Senate must still act before funding runs out Friday night.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/US_Capitol_and_Grant_Memorial.JPG/960px-US_Capitol_and_Grant_Memorial.JPG",
+   "alt": "The United States Capitol and the Ulysses S. Grant Memorial in Washington",
+   "cap": "The United States Capitol and the Grant Memorial in Washington. Photo: Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The House approved a narrowly tailored stopgap spending measure Wednesday by a vote of 344 to 74, keeping the federal government funded through March 19, 2027, and taking a step toward averting a shutdown this weekend.",
+    "The bill also provides full-year funding for Veterans Affairs, military construction projects and the legislative branch through Sept. 30, 2027, and extends federal farm programs through the end of September. It drew bipartisan support, including from Rep. Rosa DeLauro of Connecticut, the top Democratic appropriator in the House.",
+    "The Senate is set to hold a procedural vote on the bill Wednesday, where it needs 60 votes to advance. Senate leaders are separately pursuing a broader \"mega-bill\" combining funding with the farm bill, the defense authorization act, additional aviation funding and an extension of the FISA 702 surveillance program, hoping to finish as much of their agenda as possible before Democrats take control of Congress in January.",
+    "Federal funding expires at the end of Friday, Dec. 11. Without another spending agreement, a shutdown could begin Saturday, Dec. 12 \u2014 which would be the fourth shutdown of this Congress. President Donald Trump warned earlier this week that a shutdown would force the administration to withdraw U.S. troops from foreign deployments and cut off aid to Ukraine."
+   ],
+   "src": "Reporting summarized from NPR and Reuters, Dec. 9, 2026.",
+   "url": "https://www.nprillinois.org/2026-12-09/republicans-are-on-divergent-paths-as-they-try-to-avoid-another-government-shutdown",
+   "audio": "https://audio.yeepost.com/housefundingpass.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/housefundingpass.mp3"
+  },
+  "whotruces": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "World \u00b7 Congo \u00b7 Health",
+   "title": "WHO Asks UN Security Council for Six-Month Truces to Contain Congo's Ebola Outbreak",
+   "dek": "Tedros said fighting is interrupting care in Ebola-affected areas; the outbreak has passed 12,700 cases and 6,300 deaths.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tedros_Adhanom_Ghebreyesus_2023.jpg/960px-Tedros_Adhanom_Ghebreyesus_2023.jpg",
+   "alt": "World Health Organization Director-General Tedros Adhanom Ghebreyesus",
+   "cap": "WHO Director-General Tedros Adhanom Ghebreyesus. Photo: Foreign, Commonwealth & Development Office, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 9, 2026",
+   "body": [
+    "The World Health Organization has asked the UN Security Council to seek truces of at least six months in the Ebola-affected areas of the Democratic Republic of the Congo, so health and aid workers can safely reach people who need care.",
+    "WHO Director-General Tedros Adhanom Ghebreyesus made the request during a Security Council briefing on Wednesday, saying fighting and displacement were interrupting care and making the outbreak harder to contain. \"We need a window of peace in the areas affected by Ebola,\" he told the Council, calling for safe and sustained access, including across areas controlled by different parties. He said the UN peacekeeping mission in the country could help secure access under any truce.",
+    "The outbreak has affected eight provinces. Transmission has stopped in four provinces where there is no violence and is continuing in four where fighting persists, Tedros said. The country has reported more than 12,700 confirmed cases and more than 6,300 deaths since the outbreak was declared in May; it remains a public health emergency of international concern.",
+    "The Security Council met Wednesday to discuss the situation in the DRC, where fighting in the east is disrupting the Ebola response nearly a year after the DRC and Rwanda signed an initial peace deal in Washington. The mandate of the UN mission in the country, MONUSCO, is set to expire this month, with negotiations ongoing. Nigeria, which had a single imported case, declared its own outbreak over on Dec. 7 after 42 days without another confirmed case."
+   ],
+   "src": "Reporting summarized from Okay News and UN News, Dec. 9, 2026.",
+   "url": "https://www.okaynews.com/who-six-month-truces-ebola-dr-congo-un/",
+   "audio": "https://audio.yeepost.com/whotruces.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/whotruces.mp3"
+  },
+  "malariareport": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GENEVA",
+   "cat": "world",
+   "kicker": "World \u00b7 Health \u00b7 Malaria",
+   "title": "Malaria Killed 634,000 People in 2025 as Progress Slows, WHO Reports",
+   "dek": "Children under five accounted for nearly three in four deaths; the world missed its 2025 milestones as funding covered only 38 percent of needs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Anopheles_stephensi.jpeg/960px-Anopheles_stephensi.jpeg",
+   "alt": "An Anopheles stephensi mosquito, a malaria-carrying species",
+   "cap": "An Anopheles stephensi mosquito. Photo: Jim Gathany, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 GENEVA \u00b7 Dec 9, 2026",
+   "body": [
+    "Malaria killed an estimated 634,000 people and caused 287 million cases worldwide in 2025, the World Health Organization said Wednesday in its World Malaria Report 2026, warning that global progress against the disease is slowing.",
+    "Children under five bore the heaviest toll, accounting for an estimated 464,000 deaths \u2014 73 percent of all malaria deaths. Cases climbed by about nine million from the previous year, and the 2025 milestones for reducing malaria incidence and mortality under WHO's Global Technical Strategy were not met: incidence stood at 64.2 cases per 1,000 people at risk, more than four times the level required.",
+    "WHO blamed conflicts, extreme weather, biological threats including drug and insecticide resistance, and persistent funding shortfalls. Only about $3.55 billion was available for malaria programs in 2025, covering roughly 38 percent of estimated needs.",
+    "The report also recorded gains: since 2000, malaria prevention and control efforts have helped avert an estimated 2.5 billion cases and 15 million deaths, and malaria vaccines had been introduced in 24 countries in 2025 \u2014 now 25. Georgia, Suriname and Timor-Leste were certified malaria-free in 2025."
+   ],
+   "src": "Reporting summarized from the World Health Organization and UN News, Dec. 9, 2026.",
+   "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+   "audio": "https://audio.yeepost.com/malariareport.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/malariareport.mp3"
+  },
+  "africarise": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABU DHABI",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Agriculture",
+   "title": "World Bank Launches $670 Million Africa RISE Irrigation Program for 40 Million People",
+   "dek": "The program aims to double resilient irrigation access and triple farm output across Eastern and Southern Africa, starting in Ethiopia and Zambia.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sudanese_farmer_inspecting_irrigated_field_Dongola.jpg/960px-Sudanese_farmer_inspecting_irrigated_field_Dongola.jpg",
+   "alt": "A Sudanese farmer inspects an irrigated field near Dongola",
+   "cap": "A Sudanese farmer inspects an irrigated field near Dongola. Photo: Hosam Badraldin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 ABU DHABI \u00b7 Dec 9, 2026",
+   "body": [
+    "The World Bank Group has launched Africa RISE, a regional program to expand irrigation across Eastern and Southern Africa, with an initial $670 million financing envelope from its International Development Association and a goal of mobilizing private capital alongside it.",
+    "The program, formally Africa Resilient Irrigation for Sustainable Economies, aims to double access to resilient irrigation, triple agricultural output and benefit at least 40 million people, the bank announced Monday in Abu Dhabi. It was launched in partnership with the African Union Development Agency, AUDA-NEPAD.",
+    "Ethiopia and Zambia have begun implementing their country programs, and Kenya, Burundi and Malawi are expected to join with their own programs over the next year. The work covers five areas: farmer-led irrigation; high-performing public and community-based irrigation; water security; agrifood value chains; and sector governance and capacity. The program will expand farmers' access to equipment including solar-powered pumps, with financing to help growers operate and maintain it.",
+    "The ten-year program, running from 2025 to 2035, is part of a wider push on water security announced in Abu Dhabi, where the bank also joined Blue Access, a new global coalition to expand financing for water and sanitation, and where 18 new national Water Compacts brought the total to 37 countries."
+   ],
+   "src": "Reporting summarized from the World Bank Group, Dec. 9, 2026.",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/12/08/africa-rise-world-bank-group-expands-irrigation-in-eastern-and-southern-africa",
+   "audio": "https://audio.yeepost.com/africarise.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africarise.mp3"
+  },
   "methbust": {
    "time": "12:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 12:00 PM CST",
@@ -15413,6 +15543,11 @@
  },
  "lists": {
   "top": [
+   "hisdmiles",
+   "housefundingpass",
+   "whotruces",
+   "malariareport",
+   "africarise",
    "methbust",
    "scotusdvdsignal",
    "afghanstrikes",
@@ -15936,6 +16071,7 @@
    "scotus"
   ],
   "politics": [
+   "housefundingpass",
    "subwaysurge",
    "aoc2m",
    "scotusdvdsignal",
@@ -16106,6 +16242,7 @@
    "envoys"
   ],
   "business": [
+   "africarise",
    "leviscapetown",
    "retatrutide",
    "agoa",
@@ -16159,6 +16296,7 @@
    "ford"
   ],
   "houston": [
+   "hisdmiles",
    "methbust",
    "irvinggirl",
    "charlottedilley",
@@ -16234,6 +16372,8 @@
    "foofighters"
   ],
   "world": [
+   "malariareport",
+   "whotruces",
    "saudinuclearvote",
    "afghanstrikes",
    "kingdomtower",
@@ -17072,6 +17212,11 @@
   "aoc2m": 1,
   "subwaysurge": 1,
   "saudinuclearvote": 1,
-  "ciaaiintel": 1
+  "ciaaiintel": 1,
+  "hisdmiles": 1,
+  "housefundingpass": 1,
+  "whotruces": 1,
+  "malariareport": 1,
+  "africarise": 1
  }
 }
