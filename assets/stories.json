@@ -1,5 +1,181 @@
 {
  "articles": {
+  "unscdrc": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UNITED NATIONS",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "UN Security Council Meets on Congo as Fighting Hampers the Ebola Response",
+   "dek": "The Council convenes as the worst Ebola outbreak on record grinds on in the east, nearly a year after the Washington peace deal, with the UN mission's mandate set to expire this month.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UN_Security_Council_Nov_16_2023.jpg/960px-UN_Security_Council_Nov_16_2023.jpg",
+   "alt": "The United Nations Security Council chamber in 2023",
+   "cap": "The United Nations Security Council chamber. Photo: Wikiweeki, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 UNITED NATIONS \u00b7 Dec 9, 2026",
+   "body": [
+    "The United Nations Security Council is meeting on Wednesday to take up the situation in the Democratic Republic of Congo, where renewed fighting in the east is disrupting the response to the country's worst Ebola outbreak. The outbreak has produced nearly 13,000 cases and more than 6,000 deaths since May, according to UN News.",
+    "The crisis has unfolded in the volatile east nearly a year after Congo and Rwanda signed an initial peace deal in Washington. Fighting in the region is making it harder to track the virus, trace contacts and reach the sick, as displacement and damaged health services compound the emergency.",
+    "The latest report from the UN mission in the country, MONUSCO, also looks ahead to general elections in 2028, a constitutional debate and a proposed national dialogue. The mission's mandate is set to expire this month, with negotiations over its future still under way.",
+    "The Council session comes a day after Kinshasa said it backed a one-month humanitarian pause in the east, and as an international contact group pressed all sides to halt the fighting and return to the Doha peace talks."
+   ],
+   "src": "Reporting summarized from UN News, Dec. 9, 2026.",
+   "url": "https://news.un.org/en/story/2026/12/1168966",
+   "audio": "https://audio.yeepost.com/unscdrc.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unscdrc.mp3"
+  },
+  "akayinode": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Houston",
+   "title": "Nigerian Mother in Houston Gets Two Years in Prison; Deportation Follows Daughter's Hot-Car Death",
+   "dek": "Gbemisola Akayinode pleaded guilty to injury to a child after her nine-year-old daughter died in a parked car in Galena Park while she worked her shift.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg/960px-Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+   "alt": "A gavel resting on a sounding block in a courtroom",
+   "cap": "A gavel in a courtroom. Photo: Joe Gratz, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "A Nigerian mother living in the Houston area has been sentenced to two years in prison over the death of her nine-year-old daughter, who died after being left inside a parked car while her mother worked. Under the plea agreement, Gbemisola Akayinode will be deported from the United States after she completes her sentence.",
+    "Akayinode, 38, was sentenced in Harris County after pleading guilty to injury to a child. She had first been charged with murder following her arrest in October 2025, but the case was resolved through a plea deal on the lesser charge, according to court records.",
+    "The child, Oluwasikemi, died on July 1, 2025, at an industrial complex on Mayo Shell Road in Galena Park, where her mother worked. Investigators said Akayinode arrived for her shift at about 6 a.m. with her daughter in the car and returned at about 2 p.m. to find her unresponsive. The girl was taken to Lyndon B. Johnson Hospital, where she was pronounced dead.",
+    "The Harris County Institute of Forensic Sciences ruled the death a homicide caused by hyperthermia, as temperatures climbed past 90 degrees that day. Akayinode told investigators she had given her daughter melatonin to help her sleep and said she could not afford childcare until her next paycheck."
+   ],
+   "src": "Reporting summarized from Linda Ikeji's Blog and Crime Talk Network, Dec. 9, 2026.",
+   "url": "https://www.lindaikejisblog.com/2026/12/nigerian-mother-sentenced-to-two-years-in-jail-over-daughters-death-in-us-and-will-be-deported-afterwards.html",
+   "audio": "https://audio.yeepost.com/akayinode.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/akayinode.mp3"
+  },
+  "texasborderfunds": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Texas",
+   "title": "DHS Says Texas May Not Get $7.5 Billion in Border Security Reimbursements",
+   "dek": "The money was appropriated by Congress last year, but the Homeland Security secretary said at a Tuesday briefing that it \u201cisn't guaranteed.\u201d",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rio_Bosque_Wetlands_park_15_DEC_2024_border_wall_01.jpg/960px-Rio_Bosque_Wetlands_park_15_DEC_2024_border_wall_01.jpg",
+   "alt": "A section of the border wall in Texas in December 2024",
+   "cap": "A section of the border wall in Texas. Photo: Megalibrarygirl, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Texas may not receive the $7.5 billion in border security reimbursements it was expecting from the federal government, the secretary of the Department of Homeland Security said Tuesday. The money was appropriated by Congress last year to repay the state for its border security spending.",
+    "Speaking at a press conference on Tuesday afternoon, Secretary Mullin said the funding \u201cisn't guaranteed,\u201d according to Houston Public Media. The remark leaves open how much of the appropriation Texas will ultimately see, and when.",
+    "The uncertainty comes as Congress races a Friday deadline to keep the government funded. The House is expected to vote Wednesday on a short-term spending bill that would extend funding through March 19, 2027, while the Senate pursues a broader package of its own."
+   ],
+   "src": "Reporting summarized from Houston Public Media, Dec. 9, 2026.",
+   "url": "https://www.thehouston.org/news/dhs-secretary-says-texas-may-not-get-75-billion-in-border-security-reimbursements",
+   "audio": "https://audio.yeepost.com/texasborderfunds.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasborderfunds.mp3"
+  },
+  "kenyaappeal": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Kenya",
+   "title": "Kenya Will Appeal Court Ruling That Voided the $2.5 Billion U.S. Health Deal",
+   "dek": "Health Secretary Aden Duale says the government will challenge the judgment through the attorney-general while complying with the court's orders in the meantime.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Aden_Duale_official_portrait.jpg/960px-Aden_Duale_official_portrait.jpg",
+   "alt": "Kenya's Health Cabinet Secretary Aden Duale",
+   "cap": "Health Cabinet Secretary Aden Duale. Photo: Government of Kenya, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NAIROBI \u00b7 Dec 9, 2026",
+   "body": [
+    "Kenya's government will appeal a High Court ruling that declared the country's $2.5 billion health cooperation agreement with the United States unconstitutional, Health Cabinet Secretary Aden Duale announced on Tuesday. The appeal will be pursued through the attorney-general, he said.",
+    "Justice Patricia Nyaundi ruled on December 8 that the five-year framework \u2014 signed on December 4, 2025 \u2014 and an accompanying health data-sharing agreement were invalid. She found the government had failed constitutional requirements for public participation and for protecting citizens' medical data, and she declined the government's request to suspend her orders for 30 days.",
+    "The deal combined $1.6 billion in American funding with an $850 million contribution from Kenya, supporting programmes against HIV, tuberculosis and malaria and other health priorities. Duale said treatment programmes and other essential services would continue, and that the government would comply with the court's orders while the appeal is heard."
+   ],
+   "src": "Reporting summarized from The Brief and Nairobi News, Dec. 9, 2026.",
+   "url": "http://thebrief.co.ke/news/kenya-govt-to-appeal-court-ruling-nullifying-sh323bn-us-health-deal",
+   "audio": "https://audio.yeepost.com/kenyaappeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaappeal.mp3"
+  },
+  "barrowthirdterm": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BANJUL",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 The Gambia",
+   "title": "Gambia's Barrow Wins a Third Term With 39 Percent as Rivals Split the Vote",
+   "dek": "The electoral commission declared Adama Barrow duly elected after a tight race in which his closest rival took 34.5 percent and a surprise third candidate took 13 percent.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/President_Adama_Barrow_Republic_of_The_Gambia.jpg",
+   "alt": "President Adama Barrow of The Gambia",
+   "cap": "President Adama Barrow of The Gambia. Photo: Yiriwabarrow, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BANJUL \u00b7 Dec 9, 2026",
+   "body": [
+    "Gambian President Adama Barrow has won a third five-year term, the country's Independent Electoral Commission announced on Sunday, defeating six challengers in Saturday's presidential election. Barrow received 309,774 votes, or 39.3 percent of the valid ballots.",
+    "His closest rival, veteran opposition leader Ousainou Darboe of the United Democratic Party, finished second with 272,222 votes, or 34.5 percent. Talib Ahmed Bensouda, the former mayor of Kanifing, was a surprise third with 104,489 votes, or 13.2 percent. Turnout stood at 68.8 percent of the 1.1 million registered voters.",
+    "The Gambia elects its president in a single round with no run-off, so the candidate with the most votes wins outright. Barrow's winning margin of 37,552 votes was far narrower than his 2021 landslide, when he took 53.2 percent to Darboe's 27.7 percent.",
+    "Barrow, 61, first came to power in January 2017 after defeating longtime ruler Yahya Jammeh. He is due to be sworn in for his third term on January 19, 2027, facing pressure to deliver on promises of a new constitution with term limits, better electricity, jobs for young people and action on the cost of living."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 6, 2026.",
+   "url": "https://northlandnewsradio.com/2026/12/06/gambias-barrow-holds-off-six-challengers-to-win-third-term-as-president/",
+   "audio": "https://audio.yeepost.com/barrowthirdterm.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/barrowthirdterm.mp3"
+  },
+  "obamasongs": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music",
+   "title": "Obama's Favorite Songs of 2026 Include Asake and Tems",
+   "dek": "The former president's year-end list puts Asake's \u201cForgiveness\u201d and Dave's \u201cRaindance,\u201d featuring Tems, alongside Beyonc\u00e9, Bruce Springsteen and Tyla.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/960px-President_Barack_Obama.jpg",
+   "alt": "Former President Barack Obama in the Oval Office in 2012",
+   "cap": "Former President Barack Obama in 2012. Photo: Pete Souza, White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 9, 2026",
+   "body": [
+    "Former President Barack Obama has released his annual list of favorite songs of the year, and two Nigerian-connected artists made the cut. Asake's \u201cForgiveness\u201d and \u201cRaindance,\u201d the British rapper Dave's collaboration with Grammy-winning singer Tems, both appear on the 2026 selection, published on Wednesday.",
+    "The list, a year-end tradition Obama shares with his favorite books and films, spans Afrobeats, hip-hop, R&B, pop, country and alternative music. Alongside the Nigerian stars are Beyonc\u00e9, Bruce Springsteen, Olivia Dean, Tyla, Zara Larsson, Don Toliver, Gunna, Tinashe, Noah Kahan, Santana, Becky G, Mitski and The Strokes.",
+    "For Asake, the nod adds to a run that has made him one of the most recognizable voices in contemporary Afrobeats. For Tems, the recognition came through collaboration \u2014 \u201cRaindance\u201d is Dave's song, with her voice carrying its hook \u2014 a reminder of how often Nigerian artists now shape records far beyond Lagos."
+   ],
+   "src": "Reporting summarized from JSAM Industry, Dec. 9, 2026.",
+   "url": "https://jsamindustry.com.ng/barack-obama-names-two-nigerian-artists-as-he-releases-his-favourite-songs-of-2026/",
+   "audio": "https://audio.yeepost.com/obamasongs.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/obamasongs.mp3"
+  },
+  "raedioajebo": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music",
+   "title": "Issa Rae's Raedio Signs Ajebo Hustlers in Its First Afrobeats Publishing Deal",
+   "dek": "The Port Harcourt duo of Piego and Knowledge is the first Afrobeats act signed under Raedio's publishing pact with Universal Music Publishing Group.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Issa_Rae_2017.png",
+   "alt": "Issa Rae in 2017",
+   "cap": "Issa Rae in 2017. Photo: wblsfm1075, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 9, 2026",
+   "body": [
+    "Issa Rae's music company Raedio has signed Nigerian duo Ajebo Hustlers to a publishing deal, the company announced on Tuesday \u2014 its first Afrobeats signing under a publishing partnership with Universal Music Publishing Group.",
+    "The Port Harcourt-based duo, singer Piego and rapper Knowledge, blend Afrobeats, highlife and hip-hop. Their catalog includes \u201cBarawo,\u201d \u201cPronto\u201d with Omah Lay and \u201cCeline Dion\u201d with ODUMODUBLVCK. They recently released \u201c365 Days\u201d with Ghanaian singer Gyakie, the first single from an album planned for 2027.",
+    "The signing was made by Sarah McCann, Raedio's vice president of music publishing, alongside head of A&R and administration Robert Wadlington. It adds to a publishing roster that already includes Flwr Chyld, Patrick and Ego, as Raedio expands its work in music supervision, sync and podcasts alongside publishing."
+   ],
+   "src": "Reporting summarized from AllHipHop, Dec. 9, 2026.",
+   "url": "https://allhiphop.com/news/issa-raes-raedio-signs-ajebo-hustlers-in-first-afrobeats-deal-under-universal-pact/",
+   "audio": "https://audio.yeepost.com/raedioajebo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/raedioajebo.mp3"
+  },
   "mashaba": {
    "time": "9:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
@@ -14951,6 +15127,13 @@
  },
  "lists": {
   "top": [
+   "unscdrc",
+   "akayinode",
+   "texasborderfunds",
+   "kenyaappeal",
+   "barrowthirdterm",
+   "obamasongs",
+   "raedioajebo",
    "mashaba",
    "hpdshooting",
    "azadmayor",
@@ -15675,6 +15858,8 @@
    "ford"
   ],
   "houston": [
+   "texasborderfunds",
+   "akayinode",
    "santafecompetent",
    "azadmayor",
    "hpdshooting",
@@ -15745,6 +15930,9 @@
    "foofighters"
   ],
   "world": [
+   "barrowthirdterm",
+   "kenyaappeal",
+   "unscdrc",
    "indonesiafloods",
    "mashaba",
    "nimroz",
@@ -15974,6 +16162,8 @@
    "rtxspark"
   ],
   "culture": [
+   "raedioajebo",
+   "obamasongs",
    "raedio",
    "babsegi",
    "tiakola",
@@ -16556,6 +16746,13 @@
   "azadmayor": 1,
   "santafecompetent": 1,
   "leviscapetown": 1,
-  "indonesiafloods": 1
+  "indonesiafloods": 1,
+  "unscdrc": 1,
+  "akayinode": 1,
+  "texasborderfunds": 1,
+  "kenyaappeal": 1,
+  "barrowthirdterm": 1,
+  "obamasongs": 1,
+  "raedioajebo": 1
  }
 }
