@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=methbust</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>Houston Task Force Seizes Record 468,000 Kilograms of Meth Chemicals Bound for Mexican Cartels</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusdvdsignal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Signals It Will Let Third-Country Deportations Continue</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=afghanstrikes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>Afghanistan Says It Struck a Pakistani Spy Agency Facility, Escalating the Border Conflict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=aoc2m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>Ocasio-Cortez Raises $2 Million in 12 Hours for Her Senate Bid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=subwaysurge</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>New York Floods the Subway With Police and National Guard After a Chef&#x27;s Killing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=saudinuclearvote</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>Senate Lets Trump&#x27;s Saudi Nuclear Deal Stand, 50-49</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ciaaiintel</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
+      <news:title>CIA Is Sharing Secret Intelligence on China&#x27;s AI With U.S. Tech Companies</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=charlottedilley</loc>
     <news:news>
       <news:publication>
@@ -2804,61 +2881,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T13:00:00-06:00</news:publication_date>
       <news:title>States Count 17 Measles Deaths. The CDC Counts 12. A Vote Today Should Settle What a Measles Death Is.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kuyateh</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
-      <news:title>Granted Protection, Deported Anyway: Two West African Nurses&#x27; Ordeals Frame Wednesday&#x27;s Supreme Court Test</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ebolaclear</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
-      <news:title>Ebola Eases in Four Congolese Provinces as Health Ministry Shifts Strategy — but the East Still Burns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=midlanddeputy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
-      <news:title>Marine Veteran Deputy Killed Answering a Domestic Call at a West Texas RV Park; Suspect Also Dead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=temssales</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
-      <news:title>Tems Passes 11 Million Album Sales, Now Fourth Among Nigeria&#x27;s Biggest-Selling Artists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=schumerfilibuster</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
-      <news:title>Schumer Opens the Door to Ending the Filibuster as Democrats Prepare to Take the Senate</news:title>
     </news:news>
   </url>
 </urlset>
