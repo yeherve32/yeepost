@@ -1,5 +1,137 @@
 {
  "articles": {
+  "tpsvenezuela": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN FRANCISCO",
+   "cat": "politics",
+   "kicker": "Immigration \u00b7 Temporary Protected Status",
+   "title": "Appeals Court Rules Trump Administration Unlawfully Stripped 600,000 Venezuelans of Deportation Protections",
+   "dek": "A unanimous panel of the 9th U.S. Circuit Court of Appeals ruled Tuesday that former Homeland Security Secretary Kristi Noem had no power to cancel an extension of Temporary Protected Status for Venezuelans \u2014 and unless the Supreme Court steps in, the protections return on Dec. 15.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Primary_entrance%2C_James_R._Browning_U.S._Court_of_Appeals_Building%2C_San_Francisco%2C_California_LCCN2010719389.tif/lossy-page1-960px-Primary_entrance%2C_James_R._Browning_U.S._Court_of_Appeals_Building%2C_San_Francisco%2C_California_LCCN2010719389.tif.jpg",
+   "alt": "The James R. Browning U.S. Court of Appeals Building in San Francisco",
+   "cap": "The James R. Browning U.S. Court of Appeals Building in San Francisco, home of the 9th U.S. Circuit Court of Appeals. Photo: Carol M. Highsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 SAN FRANCISCO \u00b7 Dec 9, 2026",
+   "body": [
+    "A federal appeals court ruled Tuesday that the Trump administration acted unlawfully when it stripped Temporary Protected Status from about 600,000 Venezuelans, setting up a likely return to the Supreme Court.",
+    "A unanimous three-judge panel of the San Francisco-based 9th U.S. Circuit Court of Appeals reaffirmed its earlier conclusion that then-Homeland Security Secretary Kristi Noem unlawfully ended the protections the Biden administration had extended through October 2026. Judge Kim Wardlaw wrote that Congress gave the secretary power to designate, extend or terminate TPS \u2014 not to vacate an extension already granted. \u201cWhen former Secretary Noem vacated a previous extension of Venezuela\u2019s TPS designation, she did so unlawfully, in excess of her statutory authority under the TPS statute,\u201d Wardlaw wrote.",
+    "The ruling is the court\u2019s second on the question. The Supreme Court had sent the case back after ruling in a separate TPS case that courts cannot review most TPS decisions; the panel said that ruling does not cover a power Congress never granted in the first place.",
+    "TPS shields people from countries in crisis from deportation and lets them work legally. The court noted that 600,000 Venezuelans \u201cremain afraid of family separation, detention, and deportation\u201d to a country the State Department rates Level 3, \u201cDo Not Travel.\u201d The UCLA Center for Immigration Law and Policy said TPS holders have lost jobs and homes, been detained and separated from families, and in some cases deported to third countries, since the cancellation.",
+    "The appeals court\u2019s stay lasts seven days. Unless the Supreme Court intervenes, the district court order setting aside the cancellation takes effect Dec. 15. The Department of Homeland Security said \u201cThe Supreme Court has already vindicated DHS on TPS\u201d and called the status \u201cexactly that \u2014 temporary.\u201d"
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://wtbx.com/2026/12/08/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-court-rules/",
+   "audio": "https://audio.yeepost.com/tpsvenezuela.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tpsvenezuela.mp3"
+  },
+  "cardeportees": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BANGUI",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Deportations",
+   "title": "\u201cWe Fear for Our Lives\u201d: Cubans Deported by the U.S. to Africa Left in Limbo, With No Papers and No Status",
+   "dek": "Nine Cubans deported to the Central African Republic told the BBC they were given no visas or documents, had their passports left behind in the United States, and are held in guesthouses in Bangui \u2014 as the Supreme Court hears arguments Wednesday on the third-country deportation policy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bangui_City_Centre.jpg/960px-Bangui_City_Centre.jpg",
+   "alt": "A street in central Bangui, Central African Republic",
+   "cap": "Bangui, the capital of the Central African Republic, where deportees from the United States are being held in guesthouses with no documents setting out their legal status. Photo: Alllexxxis, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BANGUI \u00b7 Dec 9, 2026",
+   "body": [
+    "Migrants deported from the United States to African countries where they have no ties say they have been left in limbo, without being told what legal status, if any, they hold in those nations.",
+    "The BBC spoke to nine people, all Cubans, deported to the Central African Republic. Eight said they were given no visas or documents setting out their legal status; four said their passports were still in the United States. They are kept at three guesthouses used as holding facilities in the capital, Bangui, where razor wire tops the perimeter walls and a nighttime curfew is in place.",
+    "\u201cThe day-to-day here is precarious, everything is full of uncertainty, we have fear for our lives,\u201d Eric Gonzalez-Pe\u00f1a told the BBC from one facility. He said armed security patrols demand money from migrants who cannot show documents \u2014 \u201cbetween 100 and 200 dollars each time.\u201d",
+    "The removals are part of the Trump administration\u2019s third-country deportation program, under which more than 25,000 people have been removed to countries other than their own since early 2025, including hundreds sent to African nations such as Equatorial Guinea, Eswatini, Liberia, Rwanda and South Sudan. A federal judge ruled the policy unlawful in February, but the Supreme Court allowed it to continue while it hears the case \u2014 oral arguments are set for Wednesday.",
+    "The State Department lists the Central African Republic as Level 4, \u201cDo Not Travel,\u201d warning of violent crime, kidnapping and terrorism. The CAR government did not respond to the BBC\u2019s questions about the migrants\u2019 status. Last week, several deportees, including Afghans, were injured when a fire hit one of the buildings housing them."
+   ],
+   "src": "Reporting summarized from the BBC, Dec. 9, 2026.",
+   "url": "https://mamosmedia.com/we-fear-for-our-lives-cuban-migrants-deported-by-us-to-africa-left-in-limbo/",
+   "audio": "https://audio.yeepost.com/cardeportees.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cardeportees.mp3"
+  },
+  "hiltonindictment": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FRIENDSWOOD, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Galveston County",
+   "title": "Galveston County Grand Jury Indicts Mother in 2023 Fatal Shooting of Friendswood Teen Ethan Riley",
+   "dek": "Johnece Hilton, 57, was indicted Tuesday on a charge of criminally negligent homicide in the December 2023 shooting death of 18-year-old Ethan Riley of Friendswood. Her son Connor was convicted in the shooting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Galveston_Courthouse.jpg/960px-Galveston_Courthouse.jpg",
+   "alt": "The Galveston County Courthouse in Galveston, Texas",
+   "cap": "The Galveston County Courthouse. A county grand jury indicted Johnece Hilton, 57, on Tuesday in the 2023 shooting death of a Friendswood teenager. Photo: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 FRIENDSWOOD, TEXAS \u00b7 Dec 9, 2026",
+   "body": [
+    "A Galveston County grand jury has indicted the mother of a man convicted in a fatal 2023 shooting in Friendswood, authorities said.",
+    "Johnece Hilton, 57, was indicted Dec. 8 on a charge of criminally negligent homicide in connection with the Dec. 23, 2023, shooting death of Ethan Riley, an 18-year-old from Friendswood, the Friendswood Police Department said.",
+    "Her son, Connor Hilton, was convicted in the shooting. Police did not immediately release further details of the allegation against her."
+   ],
+   "src": "Reporting summarized from Click2Houston KPRC2 Local and FOX 26 Houston, Dec. 9, 2026.",
+   "url": "https://www.thehouston.org/news/galveston-county-grand-jury-indicts-mother-of-man-convicted-in-2023-fatal-friendswood-shooting",
+   "audio": "https://audio.yeepost.com/hiltonindictment.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hiltonindictment.mp3"
+  },
+  "smugglingcrash": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "EL PASO, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Border",
+   "title": "El Paso Man Indicted After Smuggling Crash on I-10 Left a Migrant Paralyzed",
+   "dek": "Diego Mercado, 26, was indicted by a federal grand jury Monday on two counts of alien smuggling resulting in serious bodily injury after the SUV he was driving rolled into a ditch near Fort Hancock on Oct. 1, leaving a Guatemalan migrant a quadriplegic.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Junction_with_Interstate_10_and_Texas_State_Highway_130.jpg/960px-Junction_with_Interstate_10_and_Texas_State_Highway_130.jpg",
+   "alt": "Interstate 10 in Texas",
+   "cap": "Interstate 10 in Texas, near Fort Hancock, where the SUV carrying five migrants rolled into a ditch on Oct. 1. Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 EL PASO, TEXAS \u00b7 Dec 9, 2026",
+   "body": [
+    "An El Paso man is facing multiple federal charges after authorities said his failed attempt to smuggle a group of undocumented migrants into the United States left one of them paralyzed.",
+    "Diego Mercado, 26, was indicted by a federal grand jury Monday on two counts of alien smuggling resulting in serious bodily injury, the U.S. Department of Justice said. He faces up to 20 years in prison if convicted.",
+    "Investigators said Mercado picked up five migrants on Oct. 1 on the westbound shoulder of Interstate 10 near Fort Hancock. When a Border Patrol agent tried to stop his SUV, Mercado fled, lost control as he veered onto an exit ramp, and the SUV rolled into a ditch.",
+    "Mercado and his five passengers were taken to hospitals. One of the men, a Guatemalan national who crossed the border with his younger brother, remained hospitalized as of Monday, Dec. 7. Hospital staff said the crash left him a quadriplegic and that he will need long-term care, including a feeding tube.",
+    "Mercado underwent surgery after the crash and was arrested Nov. 6 when he was released from the hospital."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and FOX 7 Austin, Dec. 9, 2026.",
+   "url": "https://fox7austin.com/news/rollover-crash-during-texas-smuggling-attempt-leaves-migrant-paralyzed-driver-charged",
+   "audio": "https://audio.yeepost.com/smugglingcrash.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/smugglingcrash.mp3"
+  },
+  "trumpfed": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 The Fed",
+   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates Days Before Rate Decision",
+   "dek": "President Trump reached out to members of the Federal Reserve\u2019s Board of Governors on Saturday evening, and an aide emailed the board urging lower rates \u2014 an unusual presidential intervention just before the central bank\u2019s December policy meeting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Chairman_Jerome_Powell_answers_reporters%27_questions_at_the_FOMC_press_conference_%2855239092858%29.jpg/960px-Chairman_Jerome_Powell_answers_reporters%27_questions_at_the_FOMC_press_conference_%2855239092858%29.jpg",
+   "alt": "Federal Reserve Chair Jerome Powell answers reporters' questions at an FOMC press conference",
+   "cap": "Federal Reserve Chair Jerome Powell answers reporters' questions at an FOMC press conference. Photo: Federal Reserve, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "President Trump contacted members of the Federal Reserve\u2019s Board of Governors directly to press for lower interest rates, according to people familiar with the matter, days before the central bank\u2019s two-day December policy meeting began.",
+    "Members of the board received emails over the weekend from Natalie Harp, an aide to the president, urging them to cut rates, CNN reported. The emails were first reported by CNBC late Tuesday. CNN said it had not independently verified the emails\u2019 contents, though The New York Times reported the message matched verbatim a Tuesday post by Trump on Truth Social.",
+    "The outreach is an unusual intervention by a president into the central bank\u2019s affairs. Trump has rejected concerns about higher prices and has continued to push the Fed to lower borrowing costs.",
+    "The Fed\u2019s final meeting of 2026 is Dec. 8\u20139, with a new dot plot."
+   ],
+   "src": "Reporting summarized from The New York Times and CNN, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/trumpfed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumpfed.mp3"
+  },
   "ocha860k": {
    "time": "1:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 1:00 AM CST",
@@ -13739,6 +13871,11 @@
  },
  "lists": {
   "top": [
+   "tpsvenezuela",
+   "cardeportees",
+   "hiltonindictment",
+   "smugglingcrash",
+   "trumpfed",
    "ocha860k",
    "dhstexas75b",
    "sandoval",
@@ -14198,6 +14335,8 @@
    "scotus"
   ],
   "politics": [
+   "cardeportees",
+   "tpsvenezuela",
    "pelosi",
    "gutierrez",
    "dojsubpoenas",
@@ -14353,6 +14492,7 @@
    "envoys"
   ],
   "business": [
+   "trumpfed",
    "nigeriapay",
    "401krule",
    "trumpfedletter",
@@ -14398,6 +14538,8 @@
    "ford"
   ],
   "houston": [
+   "smugglingcrash",
+   "hiltonindictment",
    "katymom",
    "houstonhomeless",
    "thcban",
@@ -15206,6 +15348,11 @@
   "houstonhomeless": 1,
   "katymom": 1,
   "gutierrez": 1,
-  "pelosi": 1
+  "pelosi": 1,
+  "tpsvenezuela": 1,
+  "cardeportees": 1,
+  "hiltonindictment": 1,
+  "smugglingcrash": 1,
+  "trumpfed": 1
  }
 }
