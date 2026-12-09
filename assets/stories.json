@@ -1,5 +1,109 @@
 {
  "articles": {
+  "charlottedilley": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DILLEY, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration \u00b7 Dilley",
+   "title": "Girl, 7, Who Wrote to Trump From ICE Detention Is Free With Her Mother After Six Weeks",
+   "dek": "Charlotte Ortiz and her mother, Karen, were released from the family detention center in Dilley, Texas, and reunited with her father in New Orleans \u2014 held more than three weeks past the limit for detaining children.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Dilley.jpg/960px-Dilley.jpg",
+   "alt": "A view of Dilley, Texas",
+   "cap": "A view of Dilley, Texas, home to the South Texas Family Residential Center. Photo: AMAPO, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 DILLEY, TEXAS \u00b7 Dec 9, 2026",
+   "body": [
+    "A 7-year-old girl who wrote a handwritten letter to President Donald Trump from inside the country's only family immigration detention center has been released with her mother, six weeks after immigration agents flew them to South Texas. Charlotte Ortiz and her mother, Karen, left the South Texas Family Residential Center in Dilley late Monday, according to their attorney, and arrived in New Orleans early Tuesday, where Charlotte ran to her father, Bruno, shouting \"papi, papi.\"",
+    "Charlotte wrote the letter by hand in Spanish from inside Dilley, asking to be allowed to \"visit my father and study at my school.\" The letter, with drawings of her mother and father, drew weeks of news coverage and public calls for the family's release from members of Congress, including Representatives Joaquin Castro and Troy Carter.",
+    "The family came to the United States from Venezuela in April 2024 through a humanitarian parole program the Trump administration has since ended, settling in Gretna, Louisiana. Karen Ortiz, 25, received a final removal order on October 14 after missing a mandatory immigration hearing in Miami \u2014 a missed hearing her husband blames on a noticing error. ICE arrested her on October 26, shortly after she dropped Charlotte at school.",
+    "According to their attorney, Kate Lincoln-Goldfinch, mother and daughter were held more than three weeks past the 20-day limit for detaining immigrant children, and Charlotte lost about 15 pounds during the detention, her father said. Karen plans to return to work and Charlotte to school while they keep fighting deportation in immigration court. The Department of Homeland Security did not respond to a request for comment."
+   ],
+   "src": "Reporting summarized from The Guardian, Dec. 9, 2026.",
+   "url": "https://cor.ax/links/92050",
+   "audio": "https://audio.yeepost.com/charlottedilley.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/charlottedilley.mp3"
+  },
+  "irvinggirl": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "IRVING, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration \u00b7 Irving",
+   "title": "Texas Custody Order Clashes With Federal Detention as 8-Year-Old Girl Remains in ICE Custody",
+   "dek": "Barbara Nicole Chuecos Hidalgo, 8, has been held in a Corpus Christi shelter since ICE took her in Irving on Nov. 4 \u2014 even after a Texas court granted her caregivers sole custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irving_June_2019_01_%28Downtown_Irving-Heritage_Crossing_station%29.jpg/960px-Irving_June_2019_01_%28Downtown_Irving-Heritage_Crossing_station%29.jpg",
+   "alt": "Downtown Irving/Heritage Crossing station in Irving, Texas",
+   "cap": "Downtown Irving/Heritage Crossing station in Irving, Texas. Photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 IRVING, TEXAS \u00b7 Dec 9, 2026",
+   "body": [
+    "More than a month after ICE agents took an 8-year-old girl from a car in her caregivers' driveway in Irving, advocates and lawmakers are demanding her release, saying a Texas court order granting her caregivers sole custody should bring her home.",
+    "Barbara Nicole Chuecos Hidalgo was taken on Nov. 4 on her way to school, according to her caregivers, Allith Galaviz and Laura Mejia. She is being held in a shelter in Corpus Christi run by the Office of Refugee Resettlement, about 400 miles from her home. On Dec. 8, her caregivers and their lawyers asked federal officials to honor the Texas order, which they say granted them sole custody on Nov. 17.",
+    "The case turns on two different accounts. The caregivers say officers took the girl from the car in their driveway; ICE told WFAA its officers identified themselves and that the driver repeatedly refused lawful commands, and said they acted in accordance with the law. ICE said it took the girl to \"facilitate family reunification and removal together\" and says the caregiver declined for months to cooperate \u2014 an account Galaviz disputes. The girl's mother has been deported to Venezuela and asked before her removal that her daughter be sent with her, FOX 4 reported.",
+    "State Rep. Ana-Mar\u00eda Rodr\u00edguez Ramos joined the family's call on Dec. 8, and Rep. Joaquin Castro, who spoke with the girl by video call, has also pressed for her release. The case lands as more children pass through immigration custody in Texas: book-ins of children under 18 into immigration detention in the state averaged 53 a month from January 2025 through July 2026, up from five a month in 2023 and 2024, according to Deportation Data Project figures cited by CBS News Texas. A Texas court order does not, on its own, direct a federal agency acting under federal law, so the outcome is likely to turn on how the refugee office applies its sponsor rules."
+   ],
+   "src": "Reporting summarized from CBS News Texas and FOX 4 Dallas-Fort Worth, Dec. 9, 2026.",
+   "url": "https://www.cbsnews.com/texas/news/irving-8-year-old-girl-ice-custody-advocates-demand-release/",
+   "audio": "https://audio.yeepost.com/irvinggirl.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/irvinggirl.mp3"
+  },
+  "columbusarraign": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "COLUMBUS, OHIO",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Ohio",
+   "title": "Mother Arraigned on Murder Charges in Shooting of Two Girls Outside Columbus Elementary School",
+   "dek": "Allesha Young, 37, pleaded not guilty through her attorney, who said she was defending her daughter; the victims were 12 and 14, and three schools closed for the day.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Columbus%2C_OH_-_Franklin_County_Courthouse.jpg/960px-Columbus%2C_OH_-_Franklin_County_Courthouse.jpg",
+   "alt": "The Franklin County Courthouse in Columbus, Ohio",
+   "cap": "The Franklin County Courthouse in Columbus, Ohio. Photo: \u2c6e, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 COLUMBUS, OHIO \u00b7 Dec 9, 2026",
+   "body": [
+    "A mother charged with fatally shooting two girls outside an Ohio elementary school was arraigned Wednesday morning on two counts of murder, a day after the shooting that killed a 12-year-old and a 14-year-old in a school parking lot in Columbus.",
+    "Allesha De'One Young, 37, did not appear in court, but her attorney entered a not guilty plea on her behalf. Her lawyer, Louis Dye, said five children were \"savagely beating\" Young's daughter at a bus stop Tuesday afternoon when the shots were fired, and that Young was defending her daughter. Prosecutors told the judge that multiple eyewitnesses identified Young as the shooter and that she admitted firing a weapon after a physical altercation involving her daughter and the two girls.",
+    "Police identified the victims as Miangel Brunner, 14, a student at Whetstone High School, and Maliaya Simpson, 12, a student at Dominion Middle School. The shooting happened just before 3 p.m. Tuesday outside Weinland Park Elementary School, prompting a lockdown; police said it was not a shooting inside the school and there was no threat inside the building.",
+    "Young is being held in jail on a $2 million bond, with a preliminary hearing scheduled for Dec. 18. Classes at Weinland Park Elementary, Whetstone High School and Dominion Middle School were canceled Wednesday."
+   ],
+   "src": "Reporting summarized from CNN and The Columbus Dispatch, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/us/two-girls-killed-columbus-ohio-shooting",
+   "audio": "https://audio.yeepost.com/columbusarraign.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/columbusarraign.mp3"
+  },
+  "kingdomtower": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "RIYADH",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Saudi Arabia",
+   "title": "Houthi Strike on Riyadh's Kingdom Tower Disrupts Flights in Third Hit on the Capital in a Week",
+   "dek": "The missile attack wounded 13 and damaged the Saudi capital's most iconic skyscraper, hours after the Houthis warned people to evacuate it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Kingdom_Centre%2C_Riyadh_%286129688934%29.jpg/960px-Kingdom_Centre%2C_Riyadh_%286129688934%29.jpg",
+   "alt": "The Kingdom Centre tower in Riyadh",
+   "cap": "The Kingdom Centre tower in Riyadh. Photo: Wajahat Mahmood, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 RIYADH \u00b7 Dec 9, 2026",
+   "body": [
+    "A Houthi missile strike damaged the Kingdom Tower, the most iconic skyscraper in Saudi Arabia's capital, wounding 13 people in the early hours of Wednesday \u2014 the third time in less than a week that a building in Riyadh's central Olaya district has been hit.",
+    "Saudi civil defense said the tower was struck by a projectile at 1:27 a.m. local time and suffered \"material damage.\" Seven of the wounded were Saudi citizens and six were foreign residents from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories. Hours before the attack, the Houthis had called for the \"immediate evacuation\" of the tower, calling it a \"legitimate target.\"",
+    "The attack disrupted flights into Riyadh, with more than a dozen incoming aircraft diverting as the assault unfolded; just two planes made it to the runway. The strike was the sixth on a tall building in the Saudi capital since November, in a Houthi campaign aimed at symbols of Riyadh's economic development.",
+    "The Saudi-led coalition said its air defenses later intercepted two ballistic missiles, two cruise missiles and two drones launched toward the kingdom. Prince Alwaleed bin Talal, whose Kingdom Holding Company owns the 99-story tower, said repair work on the major damage would begin Thursday. The Houthis said they struck the tower \"in response to the crimes committed by the Saudi enemy against our people.\""
+   ],
+   "src": "Reporting summarized from CNN and Reuters, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk",
+   "audio": "https://audio.yeepost.com/kingdomtower.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kingdomtower.mp3"
+  },
   "unscdrc": {
    "time": "10:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 10:00 AM CST",
@@ -15127,6 +15231,10 @@
  },
  "lists": {
   "top": [
+   "charlottedilley",
+   "irvinggirl",
+   "columbusarraign",
+   "kingdomtower",
    "unscdrc",
    "akayinode",
    "texasborderfunds",
@@ -15639,6 +15747,7 @@
    "scotus"
   ],
   "politics": [
+   "columbusarraign",
    "fbiblackout",
    "icedenver",
    "skyharbor",
@@ -15858,6 +15967,8 @@
    "ford"
   ],
   "houston": [
+   "irvinggirl",
+   "charlottedilley",
    "texasborderfunds",
    "akayinode",
    "santafecompetent",
@@ -15930,6 +16041,7 @@
    "foofighters"
   ],
   "world": [
+   "kingdomtower",
    "barrowthirdterm",
    "kenyaappeal",
    "unscdrc",
@@ -16753,6 +16865,10 @@
   "kenyaappeal": 1,
   "barrowthirdterm": 1,
   "obamasongs": 1,
-  "raedioajebo": 1
+  "raedioajebo": 1,
+  "charlottedilley": 1,
+  "irvinggirl": 1,
+  "columbusarraign": 1,
+  "kingdomtower": 1
  }
 }
