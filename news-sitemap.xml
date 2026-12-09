@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=charlottedilley</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
+      <news:title>Girl, 7, Who Wrote to Trump From ICE Detention Is Free With Her Mother After Six Weeks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=irvinggirl</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
+      <news:title>Texas Custody Order Clashes With Federal Detention as 8-Year-Old Girl Remains in ICE Custody</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=columbusarraign</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
+      <news:title>Mother Arraigned on Murder Charges in Shooting of Two Girls Outside Columbus Elementary School</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kingdomtower</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
+      <news:title>Houthi Strike on Riyadh&#x27;s Kingdom Tower Disrupts Flights in Third Hit on the Capital in a Week</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=unscdrc</loc>
     <news:news>
       <news:publication>
@@ -2815,50 +2859,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T12:00:00-06:00</news:publication_date>
       <news:title>Schumer Opens the Door to Ending the Filibuster as Democrats Prepare to Take the Senate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thirdcountrytrauma</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:00:00-06:00</news:publication_date>
-      <news:title>Sent to a Country They Never Knew: Deportees Report Lasting Trauma, Study Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sawitnesses</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:00:00-06:00</news:publication_date>
-      <news:title>Witnesses Say San Antonio Man Was Shot From 40 Feet as He Fled ICE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdenrollment</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:00:00-06:00</news:publication_date>
-      <news:title>Houston&#x27;s Classrooms Are Emptying Even as the City Grows, Rice Study Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=brooklynchef</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:00:00-06:00</news:publication_date>
-      <news:title>Teen Due in Court as Brooklyn Mourns Chef Killed on the D Train</news:title>
     </news:news>
   </url>
 </urlset>
