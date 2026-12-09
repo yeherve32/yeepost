@@ -1,5 +1,165 @@
 {
  "articles": {
+  "contactgroup": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Great Lakes",
+   "title": "World Powers Demand Rwanda Pull Troops From Congo and Rebels Halt March on Uvira",
+   "dek": "The International Contact Group for the Great Lakes calls for a humanitarian pause and a return to the Doha talks as fighting and the Ebola outbreak displace hundreds of thousands in eastern Congo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Fishing_boats_along_Lake_Tanganyika_in_Uvira%2C_2016.jpg/960px-Fishing_boats_along_Lake_Tanganyika_in_Uvira%2C_2016.jpg",
+   "alt": "Fishing boats on Lake Tanganyika at Uvira",
+   "cap": "Fishing boats on Lake Tanganyika at Uvira in 2016. The rebel Front for the Refoundation of the Nation has been advancing toward Uvira, a city diplomats now say must be spared. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BRUSSELS \u00b7 Dec 9, 2026",
+   "body": [
+    "The International Contact Group for the Great Lakes Region \u2014 the European Union, the United States, Britain, France, Germany, Belgium, Canada, Denmark, the Netherlands, Sweden and Switzerland \u2014 has condemned the renewed fighting in eastern Democratic Republic of Congo and called for an immediate ceasefire.",
+    "In a joint statement, the group called on Rwanda to end its military support for the Front for the Refoundation of the Nation and to withdraw its forces from Congolese territory, and on the FRN to halt its advance toward Uvira, a city near the Burundian border.",
+    "The diplomats urged all sides to honour their ceasefire commitments, to stop using drones and private military companies, and to agree to humanitarian corridors and a pause in the fighting so aid can reach civilians. They also called on Kinshasa to stop supporting armed groups and to carry out its commitments to neutralise the Democratic Forces for the Liberation of Rwanda, the FDLR.",
+    "The fighting is hampering the response to the Ebola outbreak: the World Health Organization counted 12,550 confirmed cases and 6,209 deaths in its December 4 report, and the United Nations says about 860,000 people have been affected by displacement. The group urged a return to the Doha negotiations; no party has yet confirmed it will accept a pause."
+   ],
+   "src": "Reporting summarized from the European Union and the International Contact Group for the Great Lakes, Dec. 9, 2026.",
+   "url": "https://2eu.brussels/en/news/eu-and-partners-call-for-humanitarian-pause-in-eastern-dr-congo-as-fighting-hampers-ebola-response",
+   "audio": "https://audio.yeepost.com/contactgroup.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/contactgroup.mp3"
+  },
+  "undrugafrica": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UNITED NATIONS",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Security",
+   "title": "UN Warns Drug Money Is Bankrolling Armed Groups Across Africa",
+   "dek": "Drug trafficking has grown twentyfold in a decade and now funds the violence tearing at the Sahel, the UN Security Council was told, as Africa shifts from transit route to production hub.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/CBP_Port_of_Savannah_Cocaine_Seizure_-_49055015648.jpg/960px-CBP_Port_of_Savannah_Cocaine_Seizure_-_49055015648.jpg",
+   "alt": "Seized cocaine displayed by U.S. Customs and Border Protection officers",
+   "cap": "U.S. Customs and Border Protection officers display a cocaine seizure at the Port of Savannah in 2019. The UN says seizures across Africa show the scale of a trade now funding armed groups. Photo: CBP Photography, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 UNITED NATIONS \u00b7 Dec 9, 2026",
+   "body": [
+    "Drug trafficking has become a major source of funding for the armed groups driving instability across Africa, the United Nations Security Council was warned on Tuesday at a briefing convened by Liberia.",
+    "Monica Juma, the head of the UN Office on Drugs and Crime, said Africa 'is no longer simply a transit corridor for globally trafficked drugs; it has evolved into a production, destination, and redistribution hub of its own.' She said trafficking on the continent has grown twentyfold over the past decade.",
+    "Leonardo Santos Sim\u00e3o, the UN Secretary-General's envoy for West Africa and the Sahel, said armed groups in the Sahel tax or protect smuggling routes, and that the money buys weapons, sustains attacks, feeds corruption and weakens state institutions.",
+    "Recent seizures show the scale of the trade: 1.7 tonnes of cocaine seized in Mauritania near its border with Mali last month, with a potential retail value above $100 million; 2.75 tonnes of cocaine seized in Ghana last month; more than 1.5 tonnes of methamphetamine, worth an estimated $220 million, seized in Nigeria; and 225 kilograms of cocaine and 1,400 kilograms of chemicals used to make the drug Mandrax intercepted in South Africa on Tuesday.",
+    "More than 74 million people in Africa used drugs in 2024, but only 3.2 percent of people with drug use disorders received treatment, against 8.2 percent globally. The Council called for illicit profits to be traced and assets recovered."
+   ],
+   "src": "Reporting summarized from the BBC, Dec. 9, 2026.",
+   "url": "https://montageafrica.com/2026/12/09/un-warns-drug-money-is-fuelling-violence-across-africa/",
+   "audio": "https://audio.yeepost.com/undrugafrica.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/undrugafrica.mp3"
+  },
+  "scotusarguments": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Immigration \u00b7 Supreme Court",
+   "title": "Supreme Court Hears Arguments Today on Sending Deportees to Countries They Never Knew",
+   "dek": "The justices weigh whether the Trump administration can keep flying migrants to third countries without a hearing, as a Senate report says the U.S. does not track what happens to them after they land.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Library_of_the_Supreme_Court_of_the_United_States%2C_Washington%2C_D.C._-_August%2C_2015.jpg/960px-Library_of_the_Supreme_Court_of_the_United_States%2C_Washington%2C_D.C._-_August%2C_2015.jpg",
+   "alt": "The reading room of the Supreme Court library in Washington",
+   "cap": "The reading room of the Supreme Court library in Washington, D.C. The justices hear arguments on Wednesday in a case over deportations to third countries. Photo: ProfessorUltimo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The United States Supreme Court hears arguments on Wednesday in DHS v. D.V.D., the case that will decide whether the Trump administration can keep sending migrants to so-called third countries \u2014 places where they have no ties \u2014 without giving them a chance to challenge their removal in court.",
+    "About 30,000 people have been deported to third countries since President Donald Trump returned to the White House, according to Third Country Deportation Watch, a project of Refugees International and Human Rights First, which counts transfer agreements with about 36 countries and more than $95 million paid to receiving governments.",
+    "A report released on Monday by Democrats on the Senate Foreign Relations Committee found that the administration does not track what happens to people once another government takes custody of them. The report put commitments tied to the arrangements at no less than $410 million, including about $81 million in direct payments to 13 governments.",
+    "Among those deported is Kenis Lopez Gonzalez, a Nicaraguan with no criminal record who ran a construction business in Minnesota. He was taken in January while warming up his car and flown to the Central African Republic, where he has lived since late August. Yasmany Moreno de Armas, a Cuban who arrived in the United States by boat in 2016 and owned a trucking company in Florida, is held with more than 200 other deportees in a guarded compound in Bangui, which he described as 'like a prison.'",
+    "The Department of Homeland Security calls third-country removals 'an essential public safety tool' and argues that judges should play no role, saying diplomatic assurances deemed credible are enough. The plaintiffs, who include Venezuelans sent to a maximum-security prison in El Salvador, argue for individual hearings rather than blanket assurances. The court's conservative majority has allowed the flights to continue while the case proceeds, and a decision is expected by the end of June 2027."
+   ],
+   "src": "Reporting summarized from NPR and The Associated Press, Dec. 9, 2026.",
+   "url": "https://www.whro.org/2026-12-09/we-are-outside-of-society-says-deportee-as-u-s-supreme-court-weighs-trump-policy",
+   "audio": "https://audio.yeepost.com/scotusarguments.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusarguments.mp3"
+  },
+  "transnet70": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 South Africa",
+   "title": "South Africa's Ports Are Moving Cargo Again at 70% Capacity After the Cyberattack",
+   "dek": "Transnet says all five container terminals hit by malware have resumed loading and offloading, but force majeure stays in place while the last systems are restored.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Durban_Container_Terminale_And_MV_Ever_Refine_-_panoramio.jpg/960px-Durban_Container_Terminale_And_MV_Ever_Refine_-_panoramio.jpg",
+   "alt": "The Durban container terminal with the MV Ever Refine",
+   "cap": "The Durban container terminal with the MV Ever Refine in 2014. Transnet says the terminal is loading and offloading again after a cyberattack halted operations. Photo: XEON / Panoramio, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 JOHANNESBURG \u00b7 Dec 9, 2026",
+   "body": [
+    "South Africa's state-owned ports operator says all of its container terminals have resumed loading and offloading vessels, at about 70 percent of capacity, after a cyberattack halted operations over the weekend.",
+    "Transnet Port Terminals said on Tuesday that the Durban Container Terminal Pier 1, the Cape Town, Ngqura and Port Elizabeth container terminals, and the Durban and Cape Town multipurpose terminals were all operational and clearing cargo that had built up over four days of disruption.",
+    "Malicious software was found on Friday in the Navis terminal operating system, the software that directs containers through the terminals. The company isolated the system as a precaution and declared force majeure on Sunday. The independently operated Durban Gateway Terminal, which uses its own systems, was not affected.",
+    "The force majeure declaration remains in place while the final stages of system restoration are completed and operational stability is confirmed. Cybersecurity teams have found no evidence that company data was compromised.",
+    "It is the second major cyberattack on Transnet's ports: a ransomware attack in 2021 also forced container terminals in Durban, Cape Town, Gqeberha and Ngqura to switch to manual processing."
+   ],
+   "src": "Reporting summarized from Transnet Port Terminals, via SAnews, Dec. 9, 2026.",
+   "url": "https://infrastructurenews.co.za/2026/12/09/transnet-port-terminals-resumes-container-operations/",
+   "audio": "https://audio.yeepost.com/transnet70.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/transnet70.mp3"
+  },
+  "zelenskywin": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KYIV",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine",
+   "title": "Zelenskyy Says Trump Does Not Want Ukraine to Win the War",
+   "dek": "In a blunt interview, Ukraine's president says Washington understands that a Ukrainian victory would mean a Russian defeat \u2014 as overnight Russian strikes set a shopping mall ablaze in the west.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/NYCW_2026_-_Volodymyr_Zelenskyy_09.jpg/960px-NYCW_2026_-_Volodymyr_Zelenskyy_09.jpg",
+   "alt": "President Volodymyr Zelenskyy during an interview in New York",
+   "cap": "President Volodymyr Zelenskyy speaks during an interview in New York in September 2026. Photo: Xuthoria, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 KYIV \u00b7 Dec 9, 2026",
+   "body": [
+    "Ukrainian President Volodymyr Zelenskyy says the United States does not want Ukraine to win the war, in a blunt interview with Politico published on Tuesday.",
+    "'No, of course, they don't want this because they understand that if we will win, Russia will lose,' Zelenskyy said when asked whether the Trump administration wants Ukraine to prevail over Russia.",
+    "His remarks come as the Pentagon has drafted an order that would suspend all American support for Ukraine and withdraw U.S. troops from Europe if the federal government shuts down later this week. President Donald Trump wrote on Monday that if Democrats forced a shutdown, 'we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World.'",
+    "Overnight, Russia launched a barrage of drones and ballistic missiles toward Ukraine, and an attack on the western city of Chernivtsi set a shopping mall ablaze, local authorities said. Trump also said on Monday that he never considered inviting Zelenskyy to the G20 gathering of world leaders next week."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/europe/ukraine-war-zelensky-trump-relationship-intl",
+   "audio": "https://audio.yeepost.com/zelenskywin.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zelenskywin.mp3"
+  },
+  "babsegi": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Film \u00b7 Nollywood",
+   "title": "Baba Segi's Wives Posts Nollywood's Biggest Opening of 2026",
+   "dek": "The Secret Lives of Baba Segi's Wives took 162.6 million naira in its first weekend \u2014 the third-biggest Nollywood opening ever \u2014 and reaches cinemas in Britain, the U.S. and Canada on Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mosunmola_Abudu_1.jpg/960px-Mosunmola_Abudu_1.jpg",
+   "alt": "Filmmaker Mo Abudu",
+   "cap": "Filmmaker Mo Abudu, chief executive of EbonyLife Group, whose studio produced The Secret Lives of Baba Segi's Wives. Photo: Nkemonwudiwe, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST CULTURE DESK \u00b7 LAGOS \u00b7 Dec 9, 2026",
+   "body": [
+    "The Secret Lives of Baba Segi's Wives has recorded the biggest opening weekend for a Nollywood film this year, earning 162.6 million naira from 20,937 admissions between December 4 and 6, according to Film Intelligence, the weekly box-office digest that uses Comscore data curated by FilmX.",
+    "The EbonyLife Films adaptation of Lola Shoneyin's 2010 novel accounted for 68 percent of everything Nigerian cinemas sold over the weekend. Cinemas took about 240.6 million naira from roughly 32,000 admissions, up about 74 percent on the previous weekend.",
+    "The opening is the third-biggest of all time for a Nollywood title, behind only Everybody Loves Jenifa at 207.1 million naira and Behind the Scenes at 206.2 million naira, and the biggest ever for a film adapted from a book. Takings grew every day, from 40.5 million naira on Friday to 55.6 million on Saturday and 66.4 million on Sunday; counting previews that began on December 2, the total stands at 185.4 million naira from 23,881 admissions.",
+    "Directed by Daniel Oriahi, the film stars Odunlade Adekola as Baba Segi, a wealthy Ibadan polygamist whose household begins to fracture after he takes a fourth wife, alongside Bimbo Ademoye, Mercy Aigbe, Iyabo Ojo and Omowunmi Dada. EbonyLife chief executive Mo Abudu called it a return to cinema after seven years away.",
+    "The film reaches cinemas in Britain, the United States, Canada and Ireland on December 11. Nigerian box office for the year has now reached 16.81 billion naira, 31 percent ahead of the same point in 2025."
+   ],
+   "src": "Reporting summarized from Technext, Dec. 9, 2026.",
+   "url": "https://technext24.com/news/baba-segis-wives-opens-with-%e2%82%a6162-6-m/",
+   "audio": "https://audio.yeepost.com/babsegi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/babsegi.mp3"
+  },
   "congoarmy": {
    "time": "4:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 4:00 AM CST",
@@ -14160,6 +14320,12 @@
  },
  "lists": {
   "top": [
+   "contactgroup",
+   "undrugafrica",
+   "scotusarguments",
+   "transnet70",
+   "zelenskywin",
+   "babsegi",
    "congoarmy",
    "fdlrcamp",
    "ebolagunfire",
@@ -14635,6 +14801,7 @@
    "scotus"
   ],
   "politics": [
+   "scotusarguments",
    "ndaawar",
    "deportmachine",
    "cardeportees",
@@ -14794,6 +14961,7 @@
    "envoys"
   ],
   "business": [
+   "transnet70",
    "nvidiateter",
    "trumpfed",
    "nigeriapay",
@@ -14905,6 +15073,9 @@
    "foofighters"
   ],
   "world": [
+   "zelenskywin",
+   "undrugafrica",
+   "contactgroup",
    "afghanretaliation",
    "kenyahealth",
    "pentagonafrica",
@@ -15125,6 +15296,7 @@
    "rtxspark"
   ],
   "culture": [
+   "babsegi",
    "tiakola",
    "frankmiller",
    "owambe2026",
@@ -15675,6 +15847,12 @@
   "ebolachildren": 1,
   "pentagonafrica": 1,
   "kenyahealth": 1,
-  "afghanretaliation": 1
+  "afghanretaliation": 1,
+  "contactgroup": 1,
+  "undrugafrica": 1,
+  "scotusarguments": 1,
+  "transnet70": 1,
+  "zelenskywin": 1,
+  "babsegi": 1
  }
 }
