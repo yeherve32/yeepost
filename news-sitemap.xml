@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=dvdhearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Hears Arguments on Sending Migrants to Countries They Have Never Seen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dhstexas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>Homeland Security Chief Tells Houston the $7.5 Billion Texas Expects Is ‘Not Guaranteed’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=skyharbor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>ICE Chases a Man From Rwanda Onto the Sky Harbor Airfield After He Breaks Free at the Airport</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icedenver</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>ICE Admits It Detained the Wrong Man in Denver: ‘They Had the Wrong José Gutiérrez’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=agoa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>South Africa Gets a New U.S. Letter on Duty-Free Access — With Weeks Left Before It Ends</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=raedio</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>Issa Rae&#x27;s Raedio Signs Ajebo Hustlers in Its First Afrobeats Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fbiblackout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T07:00:00-06:00</news:publication_date>
+      <news:title>FBI Says It Seized Nearly $17 Billion in a Global Crackdown on Scam Networks</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=consularcard</loc>
     <news:news>
       <news:publication>
@@ -2727,50 +2804,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
       <news:title>BLISSMAN Soundtracks Detty December With Apple Music&#x27;s Africa Now Mix</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=g20africa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
-      <news:title>Nigeria and Kenya Invited to Trump&#x27;s G20 Summit as South Africa Is Left Out</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=frndouble</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
-      <news:title>Congo Rebels Accuse Great Lakes Contact Group of Double Standards in DRC War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rema2b</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
-      <news:title>Rema&#x27;s “Calm Down” Becomes First African-Led Song to Pass 2 Billion Spotify Streams</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=globes2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T07:00:00-06:00</news:publication_date>
-      <news:title>The Odyssey Leads Golden Globe Nominations With Nine as Awards Season Opens</news:title>
     </news:news>
   </url>
 </urlset>
