@@ -1,5 +1,186 @@
 {
  "articles": {
+  "dvdhearing": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Diaspora \u00b7 Immigration",
+   "title": "Supreme Court Hears Arguments on Sending Migrants to Countries They Have Never Seen",
+   "dek": "The justices weigh whether the government must warn people before deporting them to a third country, in a case touching more than 29,000 migrants \u2014 many sent to African nations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/SUPREME_COURT%2C_U.S._COURTROOM_LCCN2016857862.jpg/960px-SUPREME_COURT%2C_U.S._COURTROOM_LCCN2016857862.jpg",
+   "alt": "The courtroom of the U.S. Supreme Court in Washington",
+   "cap": "The courtroom of the U.S. Supreme Court, where the justices heard arguments on third-country deportations on Wednesday. Photo: Harris & Ewing, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Supreme Court heard arguments on Wednesday in a challenge to the Trump administration's policy of rapidly deporting migrants to countries where they have no ties, a central piece of its immigration crackdown. The case, Department of Homeland Security v. D.V.D., asks whether the government must tell people where it is sending them and give them a chance to object before they board a plane.",
+    "A lower court ruled the practice unlawful, finding the government deported people to countries other than their own without offering them a chance to show the harms they could face. The justices, who hold a 6-3 conservative majority, allowed the deportations to continue in September while the legal challenge played out. A ruling is expected by June 2027.",
+    "More than 29,000 migrants have been sent to 31 countries other than their own since January 2025, according to a tally by human rights groups, with most going to Mexico. But the administration has also sent people to politically unstable South Sudan \u2014 a country the State Department urges Americans to avoid \u2014 as well as Ghana, Liberia, Sierra Leone and the Central African Republic.",
+    "Human Rights Watch and Amnesty International USA told the court in a joint brief that some people were given little notice of their destination, denied access to lawyers or prevented from challenging their removal. One Cuban man sent to the Central African Republic has been documenting his ordeal, saying he was given no fair chance to object before he boarded."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://dukecountry.fm/2026/12/09/supreme-court-weighs-trump-deportations-to-countries-where-migrants-have-no-ties/",
+   "audio": "https://audio.yeepost.com/dvdhearing.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dvdhearing.mp3"
+  },
+  "dhstexas": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Border",
+   "title": "Homeland Security Chief Tells Houston the $7.5 Billion Texas Expects Is \u2018Not Guaranteed\u2019",
+   "dek": "Secretary Markwayne Mullin says Texas is \u201cpunching a little bit above their weight\u201d claiming the full sum, and that Washington will not write \u201ca blank check.\u201d",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/TexasStateCapitol-2010-01.JPG/960px-TexasStateCapitol-2010-01.JPG",
+   "alt": "The Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol in Austin. Texas is still waiting on $7.5 billion in federal border security reimbursement. Photo: LoneStarMike, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Months after the White House said Texas would be reimbursed $7.5 billion for border security costs, Homeland Security Secretary Markwayne Mullin told reporters in Houston on Tuesday that the full amount is not guaranteed.",
+    "\u201cFor Texas just to claim $7.5 billion and say it's theirs \u2014 I think they're punching a little bit above their weight on that one because we have a lot of other states that have needs, too,\u201d Mullin said at a Houston news conference. \u201cWe don't just write a blank check because you say so,\u201d he added, saying federal officials were still reviewing requests that must come with receipts and proof the costs meet the criteria.",
+    "The Federal Emergency Management Agency told the governor's office on September 17 that $7.5 billion was approved for Texas through a border security reinforcement fund. Governor Greg Abbott announced the award the next day, and the White House said in October that Texas would soon receive the money. The reimbursement covers Operation Lone Star, the state's border enforcement effort, on which Texas says it has spent about $11.1 billion since March 2021.",
+    "Mullin's remarks came four days after Texas' top Republican officials and their Democratic successors \u2014 including Abbott, Governor-elect Gina Hinojosa, Senators Ted Cruz and John Cornyn and Senator-elect James Talarico \u2014 sent a joint letter pressing the administration to release the money, along with a separate $3.5 billion Justice Department application still undecided. Texas lawmakers convene next month to draft a two-year budget, and the state comptroller typically delivers a revenue estimate in January."
+   ],
+   "src": "Reporting summarized from Houston Public Media, Dec. 9, 2026.",
+   "url": "https://ktbb.com/post/?p=1567881",
+   "audio": "https://audio.yeepost.com/dhstexas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dhstexas.mp3"
+  },
+  "skyharbor": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PHOENIX",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Diaspora \u00b7 Immigration",
+   "title": "ICE Chases a Man From Rwanda Onto the Sky Harbor Airfield After He Breaks Free at the Airport",
+   "dek": "Amiel Nzayisenga, 32, was arrested as he headed to board a flight, then ran across a street and a parking garage ramp before jumping a fence onto the tarmac.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Phoenix_Sky_Harbor_International_Airport_American_Airlines.jpg/960px-Phoenix_Sky_Harbor_International_Airport_American_Airlines.jpg",
+   "alt": "An American Airlines jet at Phoenix Sky Harbor International Airport",
+   "cap": "An American Airlines jet at Phoenix Sky Harbor International Airport, where a Rwandan man ran onto the airfield after breaking free from ICE officers. Photo: Robert693, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 PHOENIX \u00b7 Dec 9, 2026",
+   "body": [
+    "A 32-year-old man from Rwanda faces a felony charge after he ran onto the airfield at Phoenix Sky Harbor International Airport, escaping from immigration officers moments after they arrested him for overstaying a visa as he prepared to board a plane.",
+    "Federal immigration officers arrested Amiel Nzayisenga on December 4 at the bottom of an elevator in Terminal 3, according to court documents filed by the Phoenix Police Department. As officers escorted him out of the terminal onto the curb, he broke away, ran across the street and up the down ramp of the Terminal 3 parking garage. An officer chased him and saw him jump a fence near a fire station and onto the airfield.",
+    "Nzayisenga entered the United States legally on May 28, 2024, and overstayed, according to a statement from Yasmeen Pitts O'Keefe, a spokesperson for ICE in Phoenix. He was charged with felony criminal trespassing, with a status conference set for December 11 and a preliminary hearing on December 15 in Maricopa County Superior Court.",
+    "Immigration advocates say officers have been arresting people for immigration violations as they prepare to board or leave planes at Sky Harbor for several months, and that similar arrests are taking place at airports in cities around the country as part of the administration's escalating mass deportation campaign."
+   ],
+   "src": "Reporting summarized from The Arizona Republic, Dec. 9, 2026.",
+   "url": "https://www.azcentral.com/story/news/politics/immigration/2026/12/09/ice-phoenix-sky-harbor-airport/93149907007/",
+   "audio": "https://audio.yeepost.com/skyharbor.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/skyharbor.mp3"
+  },
+  "icedenver": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Diaspora \u00b7 Immigration",
+   "title": "ICE Admits It Detained the Wrong Man in Denver: \u2018They Had the Wrong Jos\u00e9 Guti\u00e9rrez\u2019",
+   "dek": "The agency says agents were hunting a previously deported man with the same name and birthdate as Jos\u00e9 Guti\u00e9rrez, a Denver-born outreach worker they boxed in, dragged from his car and handcuffed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Denver_capitol.jpg/960px-Denver_capitol.jpg",
+   "alt": "The Colorado State Capitol in Denver",
+   "cap": "The Colorado State Capitol in Denver. A Denver-born U.S. citizen says ICE agents detained him by mistake last week. Photo: Hustvedt, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 DENVER \u00b7 Dec 9, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement said it was mistaken identity that led its agents to box in the car of a U.S. citizen, drag him from the vehicle and handcuff him on a Denver street last week. The agency said late Monday that its officers were looking for someone else entirely.",
+    "Agents were conducting a \u201ctargeted enforcement operation\u201d on the morning of December 3, looking for a \u201cpreviously deported illegal alien\u201d with the same name and birthdate as Denver resident Jos\u00e9 Guti\u00e9rrez, an unnamed agency spokesperson said. Officers \u201cstopped the individual's vehicle and briefly detained him while they confirmed his identity,\u201d the spokesperson said, adding that people questioned on reasonable suspicion are released as soon as officers confirm they are citizens.",
+    "Guti\u00e9rrez, 31, an outreach worker for the Colorado Coalition for the Homeless, was parked on a residential street in the West Highland neighborhood around 10:30 a.m. when he said agents struck his car from two sides, pulled him out, pushed him against the car and handcuffed him before asking for identification. Born in Denver, he told the agents repeatedly that he was an American citizen; he said they showed him a photograph of another man and told him he was lying. The encounter lasted about ten minutes before his license was checked and he was released.",
+    "The detention has drawn national attention and criticism from Colorado's congressional delegation. Senator John Hickenlooper said on December 7 that ICE \u201cbrutally crashed into Jos\u00e9 Guti\u00e9rrez's car\u201d and called the agency \u201ccompletely out of control.\u201d Guti\u00e9rrez said he plans to file a complaint with the state attorney general. The episode adds to a count by ProPublica of 519 U.S. citizens detained by federal immigration agents between the start of the administration and October 21."
+   ],
+   "src": "Reporting summarized from The Colorado Sun, Dec. 9, 2026.",
+   "url": "https://www.wol.com/2026/12/09/ice-agents-looking-for-someone-else-when-they-detained-us-citizen-in-denver-agency-says/",
+   "audio": "https://audio.yeepost.com/icedenver.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icedenver.mp3"
+  },
+  "agoa": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MAURITIUS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Trade",
+   "title": "South Africa Gets a New U.S. Letter on Duty-Free Access \u2014 With Weeks Left Before It Ends",
+   "dek": "AGOA exports have already plunged 57.5 percent, and Pretoria has until the end of December to answer Washington's demands or lose the preference on January 1.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Blick_auf_den_Hafen_--_2024_--_2828.jpg/960px-Cape_Town_%28ZA%29%2C_Table_Mountain%2C_Blick_auf_den_Hafen_--_2024_--_2828.jpg",
+   "alt": "The harbour of Cape Town seen from Table Mountain",
+   "cap": "The harbour of Cape Town seen from Table Mountain. South Africa's duty-free exports to the United States have fallen by more than half. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 MAURITIUS \u00b7 Dec 9, 2026",
+   "body": [
+    "The United States has sent South Africa a letter setting out the outstanding issues for its duty-free access to the American market, weeks before that access is due to end. Pretoria has not yet reviewed the document, Trade, Industry and Competition Minister Parks Tau said in an interview on the sidelines of the U.S.-Africa Business Summit in Mauritius.",
+    "The Trump administration announced on November 2 that it intends to strip South Africa of its benefits under the African Growth and Opportunity Act, or AGOA, from January 1, 2027, citing barriers to American trade and investment, corruption and threats to U.S. national security. Rwanda faces suspension from the program as well.",
+    "The damage is already visible in the trade figures: South Africa's exports under AGOA fell roughly 57.5 percent, from $4 billion in 2024 to $1.7 billion in 2025, and the program now covers about 10 percent of South African shipments to the United States, down from 28 percent a year earlier. The broader trade relationship is worth $28.8 billion, and the most exposed sectors \u2014 automotive, citrus, wine and table grapes \u2014 built their American business on the duty-free access the program provided for more than two decades.",
+    "Tau said South Africa has already offered concessions, chiefly on access for American pork and poultry, and has written to Washington about what more it could offer. He declined to predict whether the country would keep its benefits, saying it was premature to judge before reviewing the latest American communication. Unless Pretoria can satisfy Washington's concerns by the end of December, the withdrawal takes effect on January 1."
+   ],
+   "src": "Reporting summarized from Engineering News, Dec. 8, 2026.",
+   "url": "https://www.engineeringnews.co.za/article/south-africa-reviews-new-us-demands-as-duty-free-access-nears-end-2026-12-08",
+   "audio": "https://audio.yeepost.com/agoa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/agoa.mp3"
+  },
+  "raedio": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Issa Rae's Raedio Signs Ajebo Hustlers in Its First Afrobeats Deal",
+   "dek": "The Port Harcourt duo behind \u2018Pronto\u2019 join the music publisher through its Universal deal, with a new album and a first single, \u2018365 Days,\u2019 on the way.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Issa_Rae%2C_producer%2C_writer%2C_and_actress%2C_at_SXSW_2025_05.jpg/960px-Issa_Rae%2C_producer%2C_writer%2C_and_actress%2C_at_SXSW_2025_05.jpg",
+   "alt": "Issa Rae at SXSW in 2025",
+   "cap": "Issa Rae at SXSW in 2025. Her music company Raedio has signed its first Afrobeats act. Photo: Bea Phi, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 LOS ANGELES \u00b7 Dec 9, 2026",
+   "body": [
+    "Issa Rae's music company has signed Nigerian duo Ajebo Hustlers to a publishing deal, the first Afrobeats act signed through Raedio's partnership with Universal Music Publishing Group. Raedio announced the signing on Tuesday.",
+    "The Port Harcourt songwriting duo \u2014 singer Piego and rapper Knowledge \u2014 are best known for \u201cPronto,\u201d recorded with Nigerian singer Omah Lay, and \u201cCeline Dion\u201d with rapper ODUMODUBLVCK. Their sound draws from rap, highlife and Afrobeats. Singer Gyakie joins them on \u201c365 Days,\u201d the first single from an album they plan to release in 2027.",
+    "The signing reflects the kind of creative voices Raedio wants to champion, the company said, as it builds its publishing roster. Raedio's work outside publishing includes choosing music for the soundtracks of Rae's television projects, and its 2026 sessions included work for PlayStation, Riot Games and Netflix Animation, as well as music for trailers. The company plans to hold its next songwriting camp in January 2027."
+   ],
+   "src": "Reporting summarized from AllHipHop, Dec. 9, 2026.",
+   "url": "https://allhiphop.com/news/issa-raes-raedio-signs-ajebo-hustlers-in-first-afrobeats-deal-under-universal-pact/",
+   "audio": "https://audio.yeepost.com/raedio.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/raedio.mp3"
+  },
+  "fbiblackout": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Crime",
+   "title": "FBI Says It Seized Nearly $17 Billion in a Global Crackdown on Scam Networks",
+   "dek": "Operation Blackout has arrested more than 370 suspects, shut down 75 scam compounds and rescued over 2,200 trafficking victims, the bureau says.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Seal_of_the_Federal_Bureau_of_Investigation.svg/960px-Seal_of_the_Federal_Bureau_of_Investigation.svg.png",
+   "alt": "The seal of the Federal Bureau of Investigation",
+   "cap": "The seal of the Federal Bureau of Investigation, which says its Operation Blackout is the largest crackdown on scam compounds in its history. Photo: Federal Bureau of Investigation, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The FBI has seized nearly $17 billion, arrested more than 370 suspects and disrupted or destroyed more than 75 scam compounds around the world in a sweeping crackdown on criminal networks targeting Americans, according to figures the bureau shared with Fox News Digital.",
+    "The initiative, called Operation Blackout, has also rescued more than 2,200 human trafficking victims and removed more than 5.2 million scam-related social media accounts, the bureau said, calling it the largest campaign of its kind in FBI history. More than 11,200 Americans have been warned and protected from scam attempts, many of them targeting senior citizens, and authorities have seized more than 14,000 devices.",
+    "Over the past year the FBI has run six \u201cJoint Disruption Weeks\u201d \u2014 joint operations against scam compounds \u2014 out of Bangkok, Washington, D.C., and London, with the most recent this month in Bangkok and earlier operations in Nashville in November, London in October, Washington in May and Bangkok in March and December 2025. The six operations alone produced 116 arrests overseas, restrained more than $116 million in cryptocurrency and identified 420 trafficked workers.",
+    "FBI Director Kash Patel called the effort \u201cthe most significant law enforcement action taken against scam compounds in United States history,\u201d thanking the Justice Department, international law enforcement partners and private-sector partners including Meta, Microsoft and Starlink. The campaign has included a raid on a scam compound in Ghana linked to nearly $10 million in losses, where more than 130 people were detained."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 9, 2026.",
+   "url": "https://www.foxnews.com/us/fbi-seizes-17b-historic-crackdown-global-scam-networks-targeting-americans",
+   "audio": "https://audio.yeepost.com/fbiblackout.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fbiblackout.mp3"
+  },
   "consularcard": {
    "time": "6:45 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 6:45 AM CST",
@@ -14484,6 +14665,13 @@
  },
  "lists": {
   "top": [
+   "dvdhearing",
+   "dhstexas",
+   "skyharbor",
+   "icedenver",
+   "agoa",
+   "raedio",
+   "fbiblackout",
    "consularcard",
    "ebolamsf",
    "abbotttexas",
@@ -14971,6 +15159,10 @@
    "scotus"
   ],
   "politics": [
+   "fbiblackout",
+   "icedenver",
+   "skyharbor",
+   "dvdhearing",
    "consularcard",
    "eeocdata",
    "scotusarguments",
@@ -15133,6 +15325,7 @@
    "envoys"
   ],
   "business": [
+   "agoa",
    "liberiaforests",
    "dangotegdr",
    "transnet70",
@@ -15183,6 +15376,7 @@
    "ford"
   ],
   "houston": [
+   "dhstexas",
    "abbotttexas",
    "hitrun",
    "smugglingcrash",
@@ -15472,6 +15666,7 @@
    "rtxspark"
   ],
   "culture": [
+   "raedio",
    "babsegi",
    "tiakola",
    "frankmiller",
@@ -16035,6 +16230,13 @@
   "eeocdata": 1,
   "dangotegdr": 1,
   "liberiaforests": 1,
-  "consularcard": 1
+  "consularcard": 1,
+  "dvdhearing": 1,
+  "dhstexas": 1,
+  "skyharbor": 1,
+  "icedenver": 1,
+  "agoa": 1,
+  "raedio": 1,
+  "fbiblackout": 1
  }
 }
