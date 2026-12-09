@@ -1,5 +1,39 @@
 {
  "articles": {
+  "consularcard": {
+   "time": "6:45 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:45 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Consular Services",
+   "title": "DRC Embassy in Washington Opens Consular Card Registration for Congolese in the U.S.",
+   "dek": "The card proves identity, nationality and U.S. residence, and puts holders on the embassy's register for consular protection. It costs $50 \u2014 but who qualifies is narrower than the word 'diaspora' suggests.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg",
+   "alt": "The national flag of the Democratic Republic of the Congo",
+   "cap": "The national flag of the Democratic Republic of the Congo. Photo: public domain, via Wikimedia Commons.",
+   "byline": "Molly Kon \u00b7 Washington \u00b7 Dec 9, 2026",
+   "body": [
+    "The Embassy of the Democratic Republic of the Congo in Washington has opened identification and enrollment for its consular card, the embassy announced on its verified X account on Dec 8. A communiqu\u00e9 dated Nov 25 says the operations are open at the chancery, 1100 Connecticut Avenue NW, Suite 725, Washington, D.C.",
+    "The card, known in French as the carte consulaire, is an identification document that Congolese diplomatic and consular missions issue to Congolese nationals living abroad, according to the DRC's official public-services catalogue. It attests to the holder's identity, nationality and residence, and eases access to consular services such as a passport application, a laissez-passer, or other administrative steps. It is not a passport, not a travel document, and not a U.S. immigration document \u2014 it changes nothing about a person's status in the United States.",
+    "The communiqu\u00e9 says the registration is the official step that lets each Congolese national claim the right to consular protection and assistance, under international conventions and Congolese law. It lists five aims: guaranteeing effective consular protection with the American authorities; building a reliable register of Congolese nationals in the United States; keeping regular, structured contact with the diaspora; protecting nationals' identity against fraud or usurpation and easing their administrative steps; and encouraging the diaspora to take part in national development, investment and the transfer of skills.",
+    "To apply, the embassy asks for three documents from every applicant: a Congolese passport, valid or expired; a copy of the birth certificate; and a valid U.S. residence title \u2014 a green card, visa, work permit, or similar. Depending on the applicant's legal situation, it may also ask for proof of acquisition of Congolese nationality, by option, marriage or naturalization, or an act of recovery of Congolese nationality. The fee is $50, payable by money order. The consular service can be reached at consular@ambardcusa.org or 202-234-7690.",
+    "The push comes from Ambassador Kapinga Yvette Ngandu, who took up her post in Washington on Oct 30, 2025. In an interview in July 2026, she said identifying and registering the diaspora was a priority, so the embassy can count Congolese talent and make sure consular services reach Congolese nationals.",
+    "Does it apply to Congolese-Americans? It depends on what Congolese-American means in law.",
+    "If you are a Congolese national living in the United States on a green card, a visa, a work permit or another valid residence title, yes \u2014 directly. That is exactly who the communiqu\u00e9 is written for.",
+    "If you became a U.S. citizen by naturalization, the answer is more complicated. The DRC Constitution, article 10, states that \"Congolese nationality is one and exclusive. It may not be held concurrently with any other.\" Under Law No. 04/024 of Nov 12, 2004, a Congolese who acquires a foreign nationality loses Congolese nationality. The United States allows dual citizenship; Kinshasa does not recognize it. The communiqu\u00e9 itself anticipates this: it lists an act of recovery of Congolese nationality among the documents some applicants must provide. Recovery is possible under the nationality law, but it is not automatic \u2014 it requires renouncing the foreign nationality, and the government can oppose it.",
+    "If you were born in the United States to Congolese parents, you may be Congolese by origin under DRC law \u2014 but the exclusivity rule leaves that situation in a gray zone. Check with the consular service before applying.",
+    "Reform is discussed but not yet law. On Jan 30, 2026, the Council of Ministers backed a gradual move toward dual nationality, starting with a special status for the diaspora. As of mid-November 2026, no law had changed article 10.",
+    "One thing not to confuse it with: this is not the free national identity card that the National Population Identification Office is rolling out in Kinshasa this December. That program has announced no enrollment schedule for the diaspora.",
+    "For anyone planning to apply, the practical steps are to gather the three documents, contact the consular service first for an appointment, and bring a money order \u2014 the embassy accepts payment by money order only."
+   ],
+   "src": "Reporting summarized from the Embassy of the Democratic Republic of the Congo in Washington, Dec. 9, 2026.",
+   "url": "https://www.ambadrcusa.org/consular-affairs/",
+   "audio": "https://audio.yeepost.com/consularcard.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/consularcard.mp3"
+  },
   "ebolamsf": {
    "time": "6:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
@@ -14450,6 +14484,7 @@
  },
  "lists": {
   "top": [
+   "consularcard",
    "ebolamsf",
    "abbotttexas",
    "eeocdata",
@@ -14936,6 +14971,7 @@
    "scotus"
   ],
   "politics": [
+   "consularcard",
    "eeocdata",
    "scotusarguments",
    "ndaawar",
@@ -15998,6 +16034,7 @@
   "abbotttexas": 1,
   "eeocdata": 1,
   "dangotegdr": 1,
-  "liberiaforests": 1
+  "liberiaforests": 1,
+  "consularcard": 1
  }
 }
