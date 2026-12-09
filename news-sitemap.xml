@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=mashaba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>Johannesburg Has Cash for Eight Days, New Mayor Warns, Unveiling a 100-Day Rescue Plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hpdshooting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>Houston Officer Shoots Man Who Drove Toward Police After Assault Report on Richmond Avenue</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=azadmayor</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>A 30-Year-Old Attorney Enters the Houston Mayor&#x27;s Race on Renters&#x27; Rights, Transit and Ending ICE Cooperation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=santafecompetent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>Prosecutors Ask a Judge to Find the Accused Santa Fe Shooter Competent to Stand Trial After Seven Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=leviscapetown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>Levi&#x27;s Closes Its Cape Town Factory After 30 Years, and 1,350 South African Manufacturing Jobs Hang in the Balance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=indonesiafloods</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:00:00-06:00</news:publication_date>
+      <news:title>Sumatra Flood Death Toll Passes 1,000 as Rescuers Still Search for 218 Missing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=drcpause</loc>
     <news:news>
       <news:publication>
@@ -2771,39 +2837,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T10:00:00-06:00</news:publication_date>
       <news:title>America Marks 85 Years Since Pearl Harbor as the Last Survivors Dwindle</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=deerbrook</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:00-06:00</news:publication_date>
-      <news:title>Man Charged After Shooting at Deerbrook Mall in Humble; Victim Underwent Emergency Surgery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=letterboxd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:00-06:00</news:publication_date>
-      <news:title>New York Times to Buy Film Platform Letterboxd for $330 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=crimeresort</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:00-06:00</news:publication_date>
-      <news:title>U.S. Envoys Floated Turning Crimea Into a Luxury Resort in Russia Talks, Post Reports</news:title>
     </news:news>
   </url>
 </urlset>
