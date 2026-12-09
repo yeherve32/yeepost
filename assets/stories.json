@@ -1,5 +1,135 @@
 {
  "articles": {
+  "columbusshooting": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
+   "breaking": true,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "COLUMBUS, OHIO",
+   "audio": "https://audio.yeepost.com/columbusshooting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/columbusshooting.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Ohio \u00b7 Top Story",
+   "title": "Two Girls, 12 and 14, Killed in Shooting Outside Columbus Elementary School",
+   "dek": "Police say an adult woman with a family connection to one of the children opened fire in the school parking lot after a fight between students. A woman is in custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Columbus-ohio-skyline-panorama.jpg/960px-Columbus-ohio-skyline-panorama.jpg",
+   "alt": "The Columbus, Ohio, skyline",
+   "cap": "The Columbus, Ohio, skyline. Two girls were killed in a shooting outside Weinland Park Elementary School on Tuesday. Photo: Tysto / Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 COLUMBUS, OHIO \u00b7 Dec 8, 2026",
+   "body": [
+    "Two girls, ages 12 and 14, were killed Tuesday afternoon in a shooting in the parking lot outside Weinland Park Elementary School in Columbus, Ohio, after what police said began as a fight between students. The shooting happened around 3 p.m. local time.",
+    "Police said the girls were fighting with another girl when an adult woman with a \u201cfamilial connection\u201d to one of the children involved approached and opened fire. The 14-year-old was pronounced dead at OhioHealth Grant Medical Center at 3:31 p.m.; the 12-year-old, who had been in extremely critical condition, later died at the hospital. Both victims attended another district school, not Weinland Park Elementary, a district spokesperson said.",
+    "Officers detained the woman and found a handgun near the scene, police said. The shooting prompted a Level 2 lockdown at Weinland Park Elementary; students stayed in their classrooms past the scheduled 3:30 p.m. dismissal, and the lockdown was lifted later in the afternoon. Police stressed that the shooting was not inside the school. \u201cThis was not a school shooting, there was not any threat inside the school,\u201d Sgt. James Fuqua said.",
+    "Mayor Andrew Ginther and Police Chief Elaine Bryant called the killings tragic and disturbing at an evening news conference. \u201cTwo of this city\u2019s children are not going home to their families tonight because of this senseless violence,\u201d Mr. Ginther said. The city said it would work with Columbus City Schools to provide support services for students and staff in the coming days."
+   ],
+   "src": "Reporting summarized from USA Today and The Columbus Dispatch, Dec. 8, 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/08/ohio-elementary-school-shooting-victims/93152189007/"
+  },
+  "sanantoniodems": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "audio": "https://audio.yeepost.com/sanantoniodems.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanantoniodems.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Texas Democrats Demand Answers as Witnesses Dispute ICE Account of San Antonio Shooting",
+   "dek": "Witnesses say an ICE officer shot a Honduran man in the back as he fled. The state's top Democrats call it part of a pattern \u2014 and the county prosecutor has opened his own inquiry.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/San_Antonio%2C_Texas_skyline_from_north.jpg/960px-San_Antonio%2C_Texas_skyline_from_north.jpg",
+   "alt": "The San Antonio skyline",
+   "cap": "The San Antonio skyline. Texas Democrats are demanding answers after an ICE officer shot a Honduran man who witnesses say was fleeing. Photo: Doc Searls / Wikimedia Commons, CC BY-SA 2.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 SAN ANTONIO \u00b7 Dec 8, 2026",
+   "body": [
+    "Texas Democrats are demanding answers from U.S. Immigration and Customs Enforcement over the shooting of a Honduran man in San Antonio last week, after witnesses said an officer shot him as he fled on foot. The man, Jos\u00e9 Marcos Izaguirre Cardoza, was headed to a painting job when agents confronted him Friday at a shopping center, his family and lawyers say.",
+    "ICE has said little beyond a statement that an officer shot the man in the shoulder during a \u201cphysical altercation\u201d with another officer. But witnesses, including business owner Chris McHatton, said Mr. Izaguirre Cardoza twisted free from an officer\u2019s grasp and was running away when a second officer shot him in the back. Ms. McHatton said she did not hear the officers identify themselves or see body cameras on them.",
+    "The shooting has drawn sharp criticism from the Democrats who won Texas\u2019s top offices last month. \u201cThis rogue agency is out of control,\u201d said U.S. Sen.-elect James Talarico. \u201cBut accountability is coming.\u201d Gov.-elect Gina Hinojosa said the state is less safe because of \u201cICE\u2019s shoot-first-ask-questions-later tactics.\u201d Rep. Joaquin Castro, who represents parts of San Antonio, said that \u201cif we go by the eyewitness accounts, this was a completely unjustified shooting.\u201d",
+    "Bexar County District Attorney Joe Gonzales has opened an investigation, and San Antonio\u2019s police chief and mayor have said there should be a probe independent of ICE\u2019s internal one. Mr. Izaguirre Cardoza has undergone surgery and is recovering, his lawyer, Raed Gonzalez, said Monday. The shooting is at least the fourth by ICE officers in Texas this year, according to CNN."
+   ],
+   "src": "Reporting summarized from The Associated Press and CNN, Dec. 8, 2026.",
+   "url": "https://www.cnn.com/2026/12/08/us/san-antonio-ice-shooting-raise-questions"
+  },
+  "harrisburgtirz": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "https://audio.yeepost.com/harrisburgtirz.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harrisburgtirz.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 City Hall",
+   "title": "Houston Council to Vote on Fourth Harrisburg Zone Expansion in Seven Years",
+   "dek": "The plan would add three parks and pull in $187 million in county taxes through 2052 \u2014 but its own numbers show $344 million in projects against $240 million in expected revenue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Houston_CAF_LRV_on_Harrisburg_Blvd_at_Wayside_Drive%2C_Feb_2017.jpg/960px-Houston_CAF_LRV_on_Harrisburg_Blvd_at_Wayside_Drive%2C_Feb_2017.jpg",
+   "alt": "A METRORail train on Harrisburg Boulevard in Houston",
+   "cap": "A METRORail train on Harrisburg Boulevard. Houston City Council votes Wednesday on expanding the Harrisburg tax reinvestment zone for a fourth time in seven years. Photo: MikePH1 / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Houston City Council will vote Wednesday on expanding the Harrisburg tax increment reinvestment zone for the fourth time in seven years, adding about 56 acres \u2014 including Fonde, Settegast and Smither parks \u2014 and bringing Harris County\u2019s tax increment into the zone through 2052.",
+    "The zone, created in 2011 in Houston\u2019s East End, captures property tax revenue from growth above a base year and spends it inside the zone instead of sending it to the general fund. The amended plan would add the Orange Show Center for Visionary Art, property near Navigation Boulevard and Lockwood Drive, and a strip of Telephone Road, and it commits Harris County Precinct 2\u2019s maintenance and operations increment \u2014 an estimated $187 million over the remaining term \u2014 to the zone.",
+    "The plan\u2019s own numbers do not add up: it lists about $344 million in projects against $240.1 million in expected revenue, and says plainly that the larger figure \u201cdoes not fall within revenue estimates.\u201d The new work would cost an estimated $186 million, including $45 million for public utilities, $44 million for roads and sidewalks, $40 million for parks and $18.5 million for affordable housing.",
+    "Neighbors around Fonde Park support spending on park improvements but want a say in how it is directed, Karina Yonekawa-Blest, president of the Fonde Civic Club, told KHOU. City staff confirmed no money is currently earmarked for Fonde Park, and more could become available in fiscal 2028. District I Council Member Joaquin Martinez supports the expansion, saying the zone can take on projects the city otherwise could not. A public hearing was held Dec. 2; council meets at 9 a.m. Wednesday at City Hall."
+   ],
+   "src": "Reporting summarized from Houston Patriot, Dec. 8, 2026.",
+   "url": "https://www.houstonpatriot.com/20261208-harrisburg-tirz-23-parks-expansion.html"
+  },
+  "bebsondelarue": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "audio": "https://audio.yeepost.com/bebsondelarue.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bebsondelarue.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Congo",
+   "title": "After Decades in the Shadows, Kinshasa\u2019s Scrap-Metal Pioneer Gets His Debut Album",
+   "dek": "Bebson De La Rue spent a lifetime building instruments from broken televisions, engine parts and plastic bottles in a tough Kinshasa neighbourhood. His first album arrives in February 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/La_Gombe%2C_Kinshasa%2C_RDC.jpg/960px-La_Gombe%2C_Kinshasa%2C_RDC.jpg",
+   "alt": "La Gombe district in Kinshasa",
+   "cap": "La Gombe district in Kinshasa, where Bebson De La Rue has spent decades building instruments from discarded materials. Photo: ByaduniaEspoir / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST CULTURE DESK \u00b7 KINSHASA \u00b7 Dec 8, 2026",
+   "body": [
+    "Bebson De La Rue, the Congolese musician and inventor who has spent decades making music and instruments from discarded materials in a compound in Ngbaka, Kinshasa, will release his debut album in February 2027.",
+    "By his own account, Mr. Bebson has spent most of his life \u201choled up in a compound in Ngbaka,\u201d one of the toughest neighbourhoods in Kinshasa, a city of an estimated 18.5 million people. There, broken televisions, old engine parts, faulty circuit boards, plastic cola bottles and driftwood all end up in his hands, turned into playable instruments and affordable versions of electronic instruments.",
+    "He is no outsider to Congolese music: he spent years as a member of Konono N\u00ba1, the Kinshasa group famous for its amplified thumb pianos, and mentored Pisco, the founder of Fulu Miziki. His compound also offers refuge to outsiders from across central Africa and runs a school, Ghetto Kota Okola \u2014 \u201cGhetto Enter Grow\u201d \u2014 where he passes on his skills.",
+    "The album, \u201cLocale Musique Divagation,\u201d is being released by Nyege Nyege Tapes, and its lead single, \u201cBeton Tropical,\u201d is out now. For a musician who has spent a lifetime in the background \u2014 as a teacher, a collaborator and a quiet influence on a whole scene \u2014 it is a chance to be heard in his own right at last."
+   ],
+   "src": "Reporting summarized from Far Out and Nyege Nyege Tapes, Dec. 8, 2026.",
+   "url": "https://faroutmagazine.co.uk/bebson-de-la-rue-the-avant-garde-pioneer-holed-up-in-a-compound-in-ngbaka/"
+  },
+  "forthoodterror": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FORT HOOD, TEXAS",
+   "audio": "https://audio.yeepost.com/forthoodterror.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/forthoodterror.mp3",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Military \u00b7 Texas",
+   "title": "Trump Declares 2009 Fort Hood Shooting an Act of Terrorism, Raising Death Toll to 14",
+   "dek": "Three days after the Army executed Nidal Hasan by firing squad, the president said the official toll will now include the unborn baby of Pfc. Francheska Velez.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flickr_-_The_U.S._Army_-_Fort_Hood_Memorial_Stone.jpg/960px-Flickr_-_The_U.S._Army_-_Fort_Hood_Memorial_Stone.jpg",
+   "alt": "The Fort Hood memorial stone",
+   "cap": "The memorial stone at Fort Hood, Texas. President Trump declared the 2009 attack an act of terrorism and raised the death toll to 14. Photo: U.S. Army / Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 FORT HOOD, TEXAS \u00b7 Dec 8, 2026",
+   "body": [
+    "President Donald Trump declared on Tuesday that the 2009 mass shooting at Fort Hood, Texas, was an \u201cact of terrorism\u201d and raised the official death toll from 13 to 14 to include the unborn baby of Pfc. Francheska Velez, who was three months pregnant when she was killed.",
+    "Mr. Trump announced the decision in a post on Truth Social, writing that he was declaring the attack by Nidal Hasan an act of terrorism \u201cat the request of many\u201d and that the number killed \u201cwill be, from this point forth, 14.\u201d The move breaks from the Obama-era Pentagon\u2019s classification of the attack as workplace violence.",
+    "The announcement came three days after the Army executed Mr. Hasan, a former Army major and psychiatrist, by firing squad at Fort Hood on Saturday \u2014 the first U.S. military execution in 65 years. Mr. Hasan opened fire at the post\u2019s Soldier Readiness Processing Center on Nov. 5, 2009, killing 13 people and wounding more than 30 others.",
+    "The family of Ms. Velez had pressed for the change. Her sister, Yarine Velez, had called on the president to count the unborn baby as the 14th victim and to recognize the shooting as terrorism. \u201cFrancheska\u2019s last words were, \u2018My baby, my baby, my baby,\u2019\u201d she said. The Pentagon has not said whether it will formally revise its records."
+   ],
+   "src": "Reporting summarized from Fox News and The Washington Examiner, Dec. 8, 2026.",
+   "url": "https://foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14"
+  },
   "tinubustatepolice": {
    "time": "6:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 6:00 PM CST",
@@ -1214,7 +1344,7 @@
   "aocsenate2028": {
    "time": "8:45 AM CST",
    "stamp": "Dec 8, 2026 \u00b7 8:45 AM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
    "loc": "WASHINGTON",
@@ -12648,6 +12778,11 @@
  },
  "lists": {
   "top": [
+   "columbusshooting",
+   "sanantoniodems",
+   "harrisburgtirz",
+   "bebsondelarue",
+   "forthoodterror",
    "tinubustatepolice",
    "uaersfmercenaries",
    "ummslal",
@@ -13065,6 +13200,8 @@
    "scotus"
   ],
   "politics": [
+   "forthoodterror",
+   "columbusshooting",
    "acafraud730",
    "opmfiring",
    "scotusdvd",
@@ -13248,6 +13385,8 @@
    "ford"
   ],
   "houston": [
+   "harrisburgtirz",
+   "sanantoniodems",
    "whitmireaddress",
    "sanantonioaccounts",
    "hisdchoice",
@@ -13502,6 +13641,7 @@
    "rtxspark"
   ],
   "culture": [
+   "bebsondelarue",
    "dettydecember",
    "boosie",
    "burnaboyuk",
@@ -13989,6 +14129,11 @@
   "uaersfmercenaries": 1,
   "ummslal": 1,
   "acafraud730": 1,
-  "hornbills": 1
+  "hornbills": 1,
+  "columbusshooting": 1,
+  "sanantoniodems": 1,
+  "harrisburgtirz": 1,
+  "bebsondelarue": 1,
+  "forthoodterror": 1
  }
 }
