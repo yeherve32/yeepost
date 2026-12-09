@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=deportmachine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
+      <news:title>“Banished to a Prison in Africa, Then Sent to a Homeland He Never Knew: One Man&#x27;s Journey Through the Deportation Machine”</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hitrun</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
+      <news:title>Deputies Hunt White Camry After Fatal Hit-and-Run Kills Motorcyclist on Spring Cypress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ndaawar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
+      <news:title>Congress Drops Trump&#x27;s &#x27;Department of War&#x27; Rename From the Defense Bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nvidiateter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
+      <news:title>Nvidia&#x27;s Top Lawyer Contradicts Huang on the Megaspeed Sales Ban</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tpsvenezuela</loc>
     <news:news>
       <news:publication>
