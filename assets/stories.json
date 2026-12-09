@@ -1,5 +1,161 @@
 {
  "articles": {
+  "mikenke": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIKENKE",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 South Kivu",
+   "title": "Drone Strikes Hit Displaced Families' Camp in Mikenke as South Kivu Fighting Spreads",
+   "dek": "Reports say two elderly women were killed in an overnight strike on a camp sheltering displaced Banyamulenge civilians, and more drone attacks struck Minembwe villages on Tuesday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Members_of_MONUSCO_Pakistani_Battalion_helping_to_pull_out_a_truck_stuck_in_marshland_in_Minembwe%2C_Sud-Kivu%2C_16_october_2019.jpg/960px-Members_of_MONUSCO_Pakistani_Battalion_helping_to_pull_out_a_truck_stuck_in_marshland_in_Minembwe%2C_Sud-Kivu%2C_16_october_2019.jpg",
+   "alt": "United Nations peacekeepers help pull a truck from marshland in Minembwe, South Kivu, Democratic Republic of Congo",
+   "cap": "United Nations peacekeepers in Minembwe, South Kivu, where drone strikes were reported this week. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 MIKENKE \u00b7 Dec 9, 2026",
+   "body": [
+    "A drone strike hit a camp sheltering displaced civilians in Mikenke, in South Kivu's Itombwe sector, overnight Monday into Tuesday, killing two elderly women and wounding several other people, including a man and a child, according to reports from the area.",
+    "The victims were among families who had fled fighting elsewhere in the region and were sheltering in the camp. One of those killed was 75 and the other 60, according to a community peace advocate who spoke to reporters, who said a man identified as the husband of one of the women was among the injured.",
+    "More drone strikes were reported on Tuesday in the Minembwe area, wounding a nine-year-old child and killing about 20 head of cattle, according to local reports. The Front for the Refoundation of the Nation, the rebel movement active in the area, blamed the strikes on Congolese government forces working with Burundian troops and allied militias \u2014 claims that have not been independently verified.",
+    "The strikes came the same day thousands of people marched in Bukavu, the South Kivu capital, demanding a humanitarian corridor and an end to the bombardments. The United Nations has said renewed fighting since October has displaced more than 260,000 people in North Kivu and Ituri, and nearly 600,000 people in South Kivu have been affected by successive waves of displacement and return since November."
+   ],
+   "src": "Reporting summarized from Afrovera and Minembwe Capital News, Dec. 8, 2026.",
+   "url": "https://afrovera.com/mikenke-ceo-jean-de-dieu-banyamulenge-ambassador-of-peace-calls-on-dr-congo-and-burundi-to-end-alleged-genocide-urges-international-intervention/",
+   "audio": "https://audio.yeepost.com/mikenke.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mikenke.mp3"
+  },
+  "whitmirefunds": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Immigration",
+   "title": "Whitmire Says Houston Risks Losing Hundreds of Millions in State Grants Over ICE Policy",
+   "dek": "The mayor told his State of the City audience that the state warned Houston it could lose several hundred million dollars unless police contact federal immigration officers when a person has an immigration warrant on record.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/2025_Texas_State_Capitol_02.jpg/960px-2025_Texas_State_Capitol_02.jpg",
+   "alt": "The Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol in Austin. The state has warned Houston it could lose hundreds of millions of dollars in grants over its immigration policy. Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Mayor John Whitmire said Tuesday that Houston faced the potential loss of hundreds of millions of dollars in state grants if the city did not adopt a police policy requiring officers to contact U.S. Immigration and Customs Enforcement when a person has an immigration warrant on record.",
+    "Whitmire raised the warning during his annual State of the City address at the Hilton Americas-Houston, saying he disagrees with parts of Texas Senate Bill 4 but has a responsibility to protect the city's funding and its ability to provide services. He said the governor's administration warned the city it could lose several hundred million dollars in state grants.",
+    "The mayor, who voted against Senate Bill 4 while serving in the Texas Senate, said he was concerned about the law's effects on schools, hospitality workers, construction workers and families. He also noted that Houston's health department receives about 80 percent of its funding through state and federal grants.",
+    "The funding fight follows months of dispute between the city and the state over Houston's immigration ordinance. The state had already frozen more than $110 million in public safety grants earlier this year, and the mayor has said he prefers a negotiated solution to a court fight."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 8, 2026.",
+   "url": "https://feed.lakeconroe.com/2026/12/08/mayor-whitmire-defends-houstons-immigration-policy-cites-threat-of-losing-state-funding/",
+   "audio": "https://audio.yeepost.com/whitmirefunds.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/whitmirefunds.mp3"
+  },
+  "dojsubpoenas": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Washington \u00b7 Justice Department",
+   "title": "Justice Department Drops Grand Jury Subpoenas for FBI Agents in Mar-a-Lago Inquiry",
+   "dek": "Prosecutors told a federal judge the subpoenas were rescinded on Monday and there are no plans to seek the former agents' testimony \u2014 the latest sign the \u201cgrand conspiracy\u201d investigation is narrowing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg/960px-Mar-A-Lago%2C_Palm_Beach%2C_Florida%2C_United_States_-_Exterior%2C_March_1999.jpg",
+   "alt": "Mar-a-Lago in Palm Beach, Florida",
+   "cap": "Mar-a-Lago in Palm Beach, Florida, where the FBI searched for classified documents in 2022. Photo: J. Cook for the U.S. National Park Service, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Justice Department has rescinded grand jury subpoenas that sought to force former FBI employees who worked on the investigation into President Donald Trump's handling of classified documents to testify, according to a court filing on Tuesday evening.",
+    "\u201cThe United States has no current plans, approval, authorization, or scheduled dates to conduct those grand jury testimonies,\u201d a Justice Department lawyer wrote in the filing with a federal judge in South Florida.",
+    "The subpoenas, issued in September, sought testimony before a Florida grand jury about the investigation into Trump's possession of top secret files at his Mar-a-Lago estate after he left the White House in 2021. A 2022 FBI search of the property formed the basis for one of four criminal cases Trump faced between his first and second terms.",
+    "The department said in a statement that withdrawing the subpoenas did not signal an end to its investigation into potential law enforcement misconduct. But the move is the latest sign that the inquiry Trump allies hoped would show former law enforcement and intelligence officials conspired against the president has struggled to produce evidence."
+   ],
+   "src": "Reporting summarized from The Associated Press and NBC News, Dec. 8, 2026.",
+   "url": "https://www.reflector.com/news/national/justice-department-rescinds-subpoenas-to-ex-fbi-officials-involved-in-trump-classified-files-case/article_8eb58eba-df93-59ee-9608-61d08128acb4.html",
+   "audio": "https://audio.yeepost.com/dojsubpoenas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dojsubpoenas.mp3"
+  },
+  "tiakola": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music",
+   "title": "Tiakola's \u201cWpointM\u201d Goes Platinum as His Africa Tour Opens in Casablanca",
+   "dek": "France's music industry body certified the Franco-Congolese star's album platinum just over two months after its release, as his eight-country Africa tour \u2014 with a Kinshasa stop \u2014 gets under way.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/TiakolaConcert.jpg/960px-TiakolaConcert.jpg",
+   "alt": "Tiakola performing in concert",
+   "cap": "Tiakola in concert. His album \u201cWpointM\u201d went platinum in France this week as his Africa tour opened. Photo: J24N, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 9, 2026",
+   "body": [
+    "Franco-Congolese star Tiakola's album \u201cWpointM\u201d has been certified platinum in France, just over two months after its release on September 25, the French music industry body SNEP confirmed on Monday.",
+    "The certification, for 100,000 equivalent sales, came two days after Tiakola opened his Africa Tour 2026 on Saturday in Casablanca, at the Mohammed V sports complex \u2014 his first solo concert in Morocco.",
+    "The tour, organized by OnlyLive Events, visits eight African countries between December 2026 and January 2027, with stops including Libreville, Yaound\u00e9, Kinshasa, Abidjan, Cotonou, Dakar and Praia in Cape Verde. He is due to play Libreville on December 22.",
+    "Born William Mundala in Bondy, near Paris, Tiakola mixes rap, R&B, Afrobeats and drill. Reports say he is due to release \u201cHello,\u201d a song with Burna Boy, on Friday, December 11 \u2014 though that has not been officially confirmed."
+   ],
+   "src": "Reporting summarized from Afropass, Dec. 8, 2026.",
+   "url": "http://afropass.net/news/tiakola-wpointm-platinum-africa-tour-casablanca-burna-boy-hello",
+   "audio": "https://audio.yeepost.com/tiakola.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tiakola.mp3"
+  },
+  "nigeriapay": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Nigeria",
+   "title": "Nigeria Approves 30% Pay Rise for Health Workers From January",
+   "dek": "The federal government and three major health unions agreed the increase after months of talks \u2014 the government offered 25 percent, the unions demanded 50 percent, and both sides settled at 30.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a6/National_Hospital_Abuja.jpg",
+   "alt": "The National Hospital in Abuja, Nigeria",
+   "cap": "The National Hospital in Abuja, where the pay deal for Nigeria's health workers was agreed on Tuesday. Photo: AgnesAbah, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 ABUJA \u00b7 Dec 9, 2026",
+   "body": [
+    "Nigeria's federal government has agreed to a 30 percent increase in the basic salaries and allowances of healthcare workers, effective January 1, 2027, after a meeting of the Collective Bargaining Agreement Committee in Abuja on Tuesday.",
+    "The increase covers workers under the Consolidated Medical Salary Structure and the Consolidated Health Salary Structure, including all allowances tied to basic pay. The unions at the table were the Nigerian Medical Association, the Joint Health Sector Unions and the National Association of Nigeria Nurses and Midwives.",
+    "Negotiations began after the bargaining committee was inaugurated in August 2025. The government opened with an offer of 25 percent while the unions pressed for 50 percent; after several rounds of talks, both sides settled on 30 percent.",
+    "The agreement is an interim measure while the National Salaries, Incomes and Wages Commission completes a job evaluation exercise and wider collective bargaining continues. The government is expected to sign a memorandum of understanding with the unions within 24 hours, and a circular with the revised salary tables is due within a week."
+   ],
+   "src": "Reporting summarized from ThisDay, Dec. 8, 2026.",
+   "url": "https://thisday.com.ng/nigerian-govt-agrees-to-30-salary-increase-for-health-workers/",
+   "audio": "https://audio.yeepost.com/nigeriapay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriapay.mp3"
+  },
+  "metrocharges": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Third Ward",
+   "title": "Two Charged With Murder in Fatal Shooting Aboard METRO Bus Near University of Houston",
+   "dek": "The man and woman detained after a passenger was shot multiple times on bus 2631 on Monday night have now been charged with murder, KPRC 2 reported. The victim's name has not been released.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Houston_METRO_Nova_Bus_LFS_%2850562370901%29.jpg/960px-Houston_METRO_Nova_Bus_LFS_%2850562370901%29.jpg",
+   "alt": "A Houston METRO bus",
+   "cap": "A Houston METRO bus. Two people have been charged with murder after a passenger was shot aboard a bus in the Third Ward on Monday night. Photo: Jason Lawrence, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Two people have been charged with murder in the fatal shooting of a man aboard a Houston METRO bus in the Greater Third Ward on Monday night, KPRC 2 reported on Tuesday.",
+    "The victim, a man in his early 30s, was shot multiple times aboard bus 2631 as it traveled north in the 3700 block of Scott Street, near the University of Houston and Texas Southern University, at about 9 p.m. on Monday. He was taken to Ben Taub Hospital, where he died.",
+    "The bus driver heard the gunshots, stopped the bus near Scott and Cleburne streets and opened the doors so passengers could get off. METRO police detained a man and a woman, both in their early to mid-20s, and recovered two firearms, though investigators had not determined whether either gun was used in the shooting.",
+    "Police have not released the names of the victim or the two people charged, and have not said what led to the shooting. The Houston Police Department's Homicide Division is taking over the investigation."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston and the Texas Gazette, Dec. 8, 2026.",
+   "url": "https://txgazette.com/articles/man-shot-to-death-on-metro-bus-near-uh-2-people-of-interest-detained",
+   "audio": "https://audio.yeepost.com/metrocharges.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/metrocharges.mp3"
+  },
   "bukavumarch": {
    "time": "11:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
@@ -13376,6 +13532,12 @@
  },
  "lists": {
   "top": [
+   "mikenke",
+   "whitmirefunds",
+   "dojsubpoenas",
+   "tiakola",
+   "nigeriapay",
+   "metrocharges",
    "bukavumarch",
    "columbusnamed",
    "hivusaid",
@@ -13821,6 +13983,7 @@
    "scotus"
   ],
   "politics": [
+   "dojsubpoenas",
    "strattonsenate",
    "columbusnamed",
    "columbussuspect",
@@ -13973,6 +14136,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriapay",
    "401krule",
    "trumpfedletter",
    "dfccongorefinery",
@@ -14017,6 +14181,8 @@
    "ford"
   ],
   "houston": [
+   "metrocharges",
+   "whitmirefunds",
    "sademands",
    "ophydra",
    "elpasohungerstrike",
@@ -14071,6 +14237,7 @@
    "foofighters"
   ],
   "world": [
+   "mikenke",
    "hivusaid",
    "bukavumarch",
    "cictruth",
@@ -14282,6 +14449,7 @@
    "rtxspark"
   ],
   "culture": [
+   "tiakola",
    "frankmiller",
    "owambe2026",
    "vevoshutdown",
@@ -14801,6 +14969,12 @@
   "strattonsenate": 1,
   "trumpfedletter": 1,
   "401krule": 1,
-  "frankmiller": 1
+  "frankmiller": 1,
+  "mikenke": 1,
+  "whitmirefunds": 1,
+  "dojsubpoenas": 1,
+  "tiakola": 1,
+  "nigeriapay": 1,
+  "metrocharges": 1
  }
 }
