@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=drcpause</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa Backs a One-Month Humanitarian Pause as Congo Fighting Displaces Hundreds of Thousands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=izaguirre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00-06:00</news:publication_date>
+      <news:title>Texas Democrats Demand Answers After Witnesses Say ICE Officer Shot a Fleeing Man in the Back</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=thaicambodia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00-06:00</news:publication_date>
+      <news:title>Thailand Sends F-16s Over Cambodia as a Trump-Brokered Ceasefire Collapses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nimroz</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00-06:00</news:publication_date>
+      <news:title>Pakistan Says Its Strike in Afghanistan Killed 37 Militants; Kabul Says Three Guards Died</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=retatrutide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:00:00-06:00</news:publication_date>
+      <news:title>Lilly&#x27;s Retatrutide Beats Zepbound in Head-to-Head Weight-Loss Trial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=dvdhearing</loc>
     <news:news>
       <news:publication>
@@ -2749,61 +2804,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:00:00-06:00</news:publication_date>
       <news:title>U.S. Envoys Floated Turning Crimea Into a Luxury Resort in Russia Talks, Post Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plateau98</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
-      <news:title>Death Toll Reaches 98 in Plateau State Attacks as Tinubu Orders Military Offensive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tulsaice</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
-      <news:title>Tulsa&#x27;s New Jail Deal Puts Every City Arrestee Through an Immigration Screening</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=agapeband</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
-      <news:title>Nine Members of Tanzania&#x27;s Agape Gospel Band Killed in Kilimanjaro Road Crash</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=asakebillboard</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
-      <news:title>Asake Tops Billboard&#x27;s 2026 Year-End Afrobeats Chart as the Leading Male Act</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=blissman</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T08:00:00-06:00</news:publication_date>
-      <news:title>BLISSMAN Soundtracks Detty December With Apple Music&#x27;s Africa Now Mix</news:title>
     </news:news>
   </url>
 </urlset>
