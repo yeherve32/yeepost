@@ -1,5 +1,185 @@
 {
  "articles": {
+  "ophydra": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PASADENA",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Law Enforcement",
+   "title": "Houston Task Force Seizes Record 468 Tonnes of Meth Chemicals Bound for Cartels",
+   "dek": "Federal officials say the precursor chemicals, shipped from China and bound for cartel labs in Mexico, could have produced more than 202,000 kilograms of methamphetamine worth over $500 million.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Container_storage_yard_in_Galena_Park%2C_TX.jpg/960px-Container_storage_yard_in_Galena_Park%2C_TX.jpg",
+   "alt": "Container storage yard in Galena Park, Texas, along the Houston Ship Channel industrial corridor",
+   "cap": "A container storage yard in Galena Park, Texas, along the Houston Ship Channel industrial corridor. Federal officials announced the record seizure in Pasadena. Photo: Quintin Soloviev / Wikimedia Commons, CC BY.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 PASADENA, TEXAS \u00b7 Dec 8, 2026",
+   "body": [
+    "Federal officials announced on Tuesday that a Houston-based task force seized more than 468,000 kilograms of methamphetamine precursor chemicals shipped from China and bound for Mexican drug cartels \u2014 the largest seizure of its kind in American history.",
+    "The chemicals were intercepted between February and June of this year aboard commercial vessels, under four seizure warrants issued in Washington, D.C., under terrorism forfeiture laws. The Department of Homeland Security and the Justice Department said the shipment, which originated in Qingdao, China, was destined for laboratories run by the Sinaloa Cartel and the Jalisco New Generation Cartel in Mexico.",
+    "Officials said the chemicals could have been used to produce more than 202,000 kilograms of methamphetamine, with a street value of more than $500 million \u2014 enough for more than two billion doses. The seizure, announced by Attorney General Todd Blanche and Homeland Security Secretary Markwayne Mullin in Pasadena, Texas, surpassed the previous record, set in September 2025, by about 50 percent.",
+    "The investigation was led by the Houston Homeland Security Task Force as part of Operation Hydra, an effort launched in 2019 that has now seized roughly three million kilograms of methamphetamine precursor chemicals."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Homeland Security and the U.S. Department of Justice, Dec. 8, 2026.",
+   "url": "https://www.dhs.gov/news/2026/12/08/homeland-security-task-force-investigation-results-seizure-468000-kilograms-meth",
+   "audio": "https://audio.yeepost.com/ophydra.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ophydra.mp3"
+  },
+  "drcfrench13": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Mining \u00b7 DR Congo",
+   "title": "DR Congo Frees 13 French Nationals Held in Mining Probe; Two Still Detained",
+   "dek": "The 13 men, all former French soldiers working as security guards at a mining site in Kolwezi, flew home to Paris on Monday after a month in detention.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cuprite.jpg/960px-Cuprite.jpg",
+   "alt": "Cuprite with malachite from the Dikuluwe Mine in Kolwezi, DR Congo",
+   "cap": "Cuprite with malachite from the Dikuluwe Mine in Kolwezi, DR Congo, where the French nationals were arrested in a mining investigation. Photo: Didier Descouens / Wikimedia Commons, CC BY-SA.",
+   "byline": "YEE POST STAFF \u00b7 KINSHASA \u00b7 Dec 8, 2026",
+   "body": [
+    "Thirteen French nationals arrested in a mining investigation in Congo were released and flew home to Paris early on Monday, after a month in detention, Congolese and French officials said.",
+    "The men, all former members of the French military, were among 15 French nationals arrested on November 9 in Kolwezi, in Lualaba Province, where they worked as security guards for mining sites operated by the Eurasian Resources Group, a mining company backed by Kazakh capital and based in Luxembourg. Their job was to guard the sites against artisanal miners.",
+    "The 13 flew from Kinshasa to Paris on two commercial flights paid for by Minexx, a company linked to the case, according to reports by RFI and Agence France-Presse. The French foreign ministry did not immediately confirm the release.",
+    "Two men remain in detention by military intelligence: a French businessman suspected of leading the team and another former soldier. The authorities have not said what charges, if any, the detained men face."
+   ],
+   "src": "Reporting summarized from RFI / Agence France-Presse via Vesper News, Dec. 7, 2026.",
+   "url": "https://www.vespernews.com/en/news/9c9a8882-b091-4c02-a67f-96eedbc4b751",
+   "audio": "https://audio.yeepost.com/drcfrench13.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcfrench13.mp3"
+  },
+  "hidalgo8": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "DALLAS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "Lawyers Demand Release of 8-Year-Old Girl Held 400 Miles From Family After ICE Arrest",
+   "dek": "Barbara Nicole Hidalgo, 8, has been held for more than a month at a facility in Corpus Christi since immigration agents took her in Irving while she was on her way to school.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Dallas_Skyline_in_the_evening.jpg/960px-Dallas_Skyline_in_the_evening.jpg",
+   "alt": "Dallas skyline in the evening",
+   "cap": "The Dallas skyline. Lawyers in Dallas demanded the release of an 8-year-old girl held at an immigration facility in Corpus Christi. Photo: Matthew T Rader / Wikimedia Commons, CC BY-SA.",
+   "byline": "YEE POST STAFF \u00b7 DALLAS \u00b7 Dec 8, 2026",
+   "body": [
+    "Civil rights lawyers and a Texas congresswoman demanded on Tuesday that federal authorities release an 8-year-old Venezuelan girl who has been held for more than a month in an immigration facility about 400 miles from her family in North Texas.",
+    "Barbara Nicole Hidalgo was taken by Immigration and Customs Enforcement agents on November 4 in Irving, while the caretaker who was driving her to school was stopped, her lawyers said. They say agents smashed the caretaker's car window to take the girl. She has been held since then at a facility run by the Office of Refugee Resettlement in Corpus Christi, and her family has not seen her since.",
+    "Her caregivers, Allith Galaviz and Laura Mejia, were granted sole custody of Barbara by a Texas family court on November 18. At a news conference in Dallas on Tuesday, lawyers Blerim Elmazi, Ardian Elmazi and Shayan Elahi, joined by Representative Ana-Mar\u00eda Rodr\u00edguez Ramos, called for her immediate release. A federal hearing on her deportation is scheduled for Wednesday.",
+    "Immigration officials say Barbara's mother was convicted of driving while intoxicated with Barbara in the car and chose voluntary departure with her daughter. The agency said it works to keep families together for reunification or removal. Her caregivers say they have cooperated with the authorities and want the girl returned to them."
+   ],
+   "src": "Reporting summarized from FOX 4 Dallas-Fort Worth, Dec. 8, 2026.",
+   "url": "https://fox4news.com/news/civil-rights-lawyers-demand-release-8-year-old-girl-held-400-miles-from-north-texas-family-after-ice-arrest",
+   "audio": "https://audio.yeepost.com/hidalgo8.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hidalgo8.mp3"
+  },
+  "vevoshutdown": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Music Videos",
+   "title": "Vevo to Shut Down After 17 Years; Music Videos Stay on YouTube",
+   "dek": "The music video platform, founded in 2009, will wind down through the first quarter of 2027. Artists' videos will remain on their official YouTube channels.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2811_of_118%29_%2852946364483%29.jpg/960px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2811_of_118%29_%2852946364483%29.jpg",
+   "alt": "Beyonc\u00e9 performing on the Renaissance World Tour in London in 2023",
+   "cap": "Beyonc\u00e9 performing on the Renaissance World Tour at Tottenham Hotspur Stadium in London, June 1, 2023. Her videos were among those distributed by Vevo. Photo: Raph_PH / Wikimedia Commons, CC BY.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 8, 2026",
+   "body": [
+    "Vevo, the music video platform that helped define how the world watched music online, is shutting down after 17 years, its board announced on Tuesday.",
+    "The company will wind down in phases through the first quarter of 2027, with the transition complete by March 30, according to Billboard. Vevo was founded in 2009 as a joint venture of the major record labels, and its videos \u2014 from artists including Lady Gaga, Beyonc\u00e9 and Taylor Swift \u2014 drew more than 250 billion views over its lifetime.",
+    "Sony Music and Universal Music Group, Vevo's co-owners, will each work separately with Vevo and YouTube going forward. All artists' videos will remain available on their official YouTube channels, the company said. Vevo's chief executive is Alan Price, and the company employs about 400 people.",
+    "Vevo ended its standalone app and website in 2018, shifting its focus to distributing videos on YouTube, where most viewers now watch them."
+   ],
+   "src": "Reporting summarized from USA Today, Dec. 8, 2026.",
+   "url": "https://www.usatoday.com/story/entertainment/music/2026/12/08/vevo-shutting-down-music-videos/93147504007/",
+   "audio": "https://audio.yeepost.com/vevoshutdown.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vevoshutdown.mp3"
+  },
+  "riyadhblast": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "RIYADH",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Saudi Arabia",
+   "title": "Missile Strikes Central Riyadh After Houthis Warn Tower; 13 Injured",
+   "dek": "A projectile hit the Kingdom Centre area hours after Yemen's Houthis warned the tower was a target. Saudi civil defence said 13 people were injured and reported material damage.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kingdom_Centre_Riyadh_2024.jpeg/960px-Kingdom_Centre_Riyadh_2024.jpeg",
+   "alt": "Kingdom Centre in Riyadh, October 2024",
+   "cap": "The Kingdom Centre in Riyadh, October 2024. The tower was struck by a missile after Houthi forces warned it was a target. Photo: Hamza A. Durrani / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 RIYADH \u00b7 Dec 8, 2026",
+   "body": [
+    "A missile struck central Riyadh early on Wednesday, hours after Yemen's Houthi movement warned that the city's Kingdom Centre tower was a legitimate target, witnesses and Saudi officials said.",
+    "Houthi military spokesman Yahya Saree issued the evacuation warning for the tower on Tuesday, calling it a target. A projectile streaked toward the city centre at about 1:20 a.m. local time on Wednesday \u2014 4:20 p.m. Central time on Tuesday \u2014 followed by a huge blast, an orange flash and thick smoke, according to a Reuters witness.",
+    "Saudi Civil Defense said 13 people were injured \u2014 seven Saudi citizens and six foreign residents from Syria, Egypt, India, Yemen, Tunisia and the Palestinian territories \u2014 and reported material damage. The Saudi-led coalition said it intercepted two ballistic missiles; later reports said two cruise missiles and two drones were also intercepted.",
+    "Kingdom Holding, the tower's owner, said its chairman, Prince Alwaleed bin Talal, ordered repairs to begin the next day. It was the third building hit in the Olaya district in under a week, and the sixth strike on a tall building in the Saudi capital since November."
+   ],
+   "src": "Reporting summarized from Reuters and Fox News, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/middle-east/missile-hits-central-riyadh-after-houthis-threaten-attack-tower-reuters-witness-2026-12-08/",
+   "audio": "https://audio.yeepost.com/riyadhblast.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/riyadhblast.mp3"
+  },
+  "vandyketrial": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Courts \u00b7 Venezuela",
+   "title": "Soldier's Maduro-Raid Betting Trial Opens in Manhattan; Defense Says Bets Relied on Public Information",
+   "dek": "Prosecutors say Master Sgt. Gannon Ken Van Dyke used secret knowledge of the operation to capture Nicol\u00e1s Maduro to win nearly $410,000 on Polymarket. His lawyer says the bets drew on public information.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg/960px-Daniel_Patrick_Moynihan_United_States_Courthouse_%2855314001073%29.jpg",
+   "alt": "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan",
+   "cap": "The Daniel Patrick Moynihan U.S. Courthouse in Manhattan, home to the U.S. District Court for the Southern District of New York, where the trial is under way. Photo: Ajay Suresh / Wikimedia Commons, CC BY 4.0.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 8, 2026",
+   "body": [
+    "The trial of a U.S. Army master sergeant accused of betting on the capture of Venezuelan leader Nicol\u00e1s Maduro opened in Manhattan federal court this week, in the first American prediction-market insider-trading case to reach a jury.",
+    "Prosecutors say Master Sgt. Gannon Ken Van Dyke, 38, a communications specialist supporting the Joint Special Operations Command, worked on Operation Absolute Resolve from about December 8, 2025, and signed non-disclosure agreements. They say he created an anonymous Polymarket account the day after the operation was approved, on December 26, under the handle Burdensome-Mix, using a virtual private network, and placed 13 trades worth about $32,000 to $34,000 at prices of six to eight cents a share, when the market priced the outcome at about 10 percent.",
+    "After the raid, prosecutors say, Van Dyke was photographed aboard the USS Iwo Jima at 5:45 a.m., withdrew his winnings the same day, moved the money to a foreign cryptocurrency vault and then to a brokerage account, and asked Polymarket in January to delete his account. He won $409,881, prosecutors said. He has pleaded not guilty to wire fraud, theft of nonpublic government information, use of confidential government information for personal gain, commodities fraud and unlawful monetary transactions.",
+    "His lawyer, Mark Geragos, told the jury the bets drew on public information, not classified material, and noted that Army and Pentagon restrictions on prediction-market trading came only in February and October of this year. The trial is expected to last under two weeks. Van Dyke is on leave and free on $250,000 bail."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-soldier-bet-maduros-ouster-while-ship-bound-venezuela-prosecutor-says-2026-12-08/",
+   "audio": "https://audio.yeepost.com/vandyketrial.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vandyketrial.mp3"
+  },
+  "iranwardeal": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Iran",
+   "title": "Senate Democrats Say Deal Near With White House to Cut Off Iran War Funds",
+   "dek": "The emerging agreement would bar funding for offensive operations against Iran without congressional approval, allow defensive operations with reporting to lawmakers, and clear a hurdle to averting a government shutdown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/US_Capitol_1.jpg/960px-US_Capitol_1.jpg",
+   "alt": "US Capitol as seen from the National Mall, Washington DC",
+   "cap": "The U.S. Capitol in Washington. Senate Democrats say they are close to a deal with the White House to cut off funding for offensive operations against Iran. Photo: \u00a9 Ad Meskens / Wikimedia Commons, CC BY.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Senate Democrats are close to a deal with the White House to cut off funding for offensive military operations against Iran unless Congress approves, the Washington Post reported on Tuesday evening, in a breakthrough that could clear a hurdle to averting a government shutdown.",
+    "Under the emerging agreement, defensive operations would still be allowed, with the administration required to report to lawmakers within three days. The deal would also end special military funding arrangements for Israel, according to the report. Senator Tammy Duckworth is leading the negotiations, with Senator Tim Kaine also involved, and both sides have exchanged proposals.",
+    "No deal or text has been made public yet. Senate Majority Leader John Thune opposes cutting funds for the naval blockade of Iran, a point of disagreement that remains. Federal funding expires on Friday, December 11, and the agreement, if reached, would remove one obstacle to a funding bill before that deadline."
+   ],
+   "src": "Reporting summarized from The Washington Post and Alhurra, Dec. 8, 2026.",
+   "url": "https://htsyndication.com/hindustan-times/article/senate-democrats-close-to-white-house-deal-to-halt-iran-war-funding-as-government-shutdown-looms:-report/106862532",
+   "audio": "https://audio.yeepost.com/iranwardeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iranwardeal.mp3"
+  },
   "whocongoebola": {
    "time": "8:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 8:00 PM CST",
@@ -12885,6 +13065,13 @@
  },
  "lists": {
   "top": [
+   "ophydra",
+   "drcfrench13",
+   "hidalgo8",
+   "vevoshutdown",
+   "riyadhblast",
+   "vandyketrial",
+   "iranwardeal",
    "whocongoebola",
    "dfccongorefinery",
    "elpasohungerstrike",
@@ -13311,6 +13498,9 @@
    "scotus"
   ],
   "politics": [
+   "iranwardeal",
+   "vandyketrial",
+   "hidalgo8",
    "bessentiran",
    "forthoodterror",
    "columbusshooting",
@@ -13498,6 +13688,7 @@
    "ford"
   ],
   "houston": [
+   "ophydra",
    "elpasohungerstrike",
    "harrisburgtirz",
    "sanantoniodems",
@@ -13550,6 +13741,8 @@
    "foofighters"
   ],
   "world": [
+   "riyadhblast",
+   "drcfrench13",
    "whocongoebola",
    "hornbills",
    "ummslal",
@@ -13756,6 +13949,7 @@
    "rtxspark"
   ],
   "culture": [
+   "vevoshutdown",
    "bebsondelarue",
    "dettydecember",
    "boosie",
@@ -14253,6 +14447,13 @@
   "whocongoebola": 1,
   "dfccongorefinery": 1,
   "elpasohungerstrike": 1,
-  "bessentiran": 1
+  "bessentiran": 1,
+  "ophydra": 1,
+  "drcfrench13": 1,
+  "hidalgo8": 1,
+  "vevoshutdown": 1,
+  "riyadhblast": 1,
+  "vandyketrial": 1,
+  "iranwardeal": 1
  }
 }
