@@ -1,5 +1,112 @@
 {
  "articles": {
+  "whocongoebola": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "GENEVA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Health \u00b7 DR Congo",
+   "title": "WHO Warns Fighting in Eastern Congo Risks a Surge in Ebola Cases",
+   "dek": "Fighting along National Road 27 has cut off seven health zones for about two weeks. More than 1,000 contacts were lost to follow-up, and health workers buried the dead under gunfire.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bunia%2C_Ituri_Province%2C_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg/960px-Bunia%2C_Ituri_Province%2C_DR_Congo-_MONUSCO_Guatemala_and_Bangladesh_Contingents_ready_to_confront_illegal_armed_groups.jpg",
+   "alt": "MONUSCO peacekeepers in Bunia, Ituri Province",
+   "cap": "MONUSCO peacekeepers in Bunia, Ituri Province, where fighting has cut seven health zones off from the Ebola response. Photo: MONUSCO Photos / Wikimedia Commons, CC BY-SA 2.0.",
+   "byline": "YEE POST STAFF \u00b7 GENEVA \u00b7 Dec 8, 2026",
+   "body": [
+    "Fighting between armed groups in eastern Congo is set to trigger a surge in Ebola cases in areas where the outbreak had been coming under control, the World Health Organization warned on Tuesday.",
+    "The fighting, along National Road 27 in Ituri Province, has almost completely cut off seven health zones from the Ebola response for about two weeks, the WHO's Ebola Incident Manager, Catherine Smallwood, told a press conference in Geneva. Medical officials fled, no supplies or outside help reached the zones, and more than 1,000 contacts of confirmed Ebola cases were lost to follow-up. Laboratories received no samples to test, and safe burials in the community came to a halt.",
+    "\"What we expect to see is a surge in these areas that had previously come under control, and that's because of this armed conflict,\" Ms. Smallwood said. Ituri was the epicentre of the outbreak in the months after it was declared in May, and the outbreak has now passed 12,500 confirmed cases.",
+    "In Nizi, about 80 percent of the population was displaced and only two of 20 health facilities remained open, while 18 other facilities in the area were shut. A small group of 10 health workers at an Ebola treatment centre there had been compelled to bury dead Ebola patients in the hospital yard, sometimes under gunfire, Ms. Smallwood said. The fighting is between the Congolese army and the CRP, an armed group led by Thomas Lubanga, who was convicted of war crimes by the International Criminal Court in 2012.",
+    "Despite the setback, more than 3,600 people have recovered, and active transmission is now confined to five of the eight provinces previously affected. Response teams continue to monitor more than 30,000 contacts of confirmed cases every day over a 21-day period."
+   ],
+   "src": "Reporting summarized from Reuters and UN News, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/who-warns-ebola-flare-up-parts-eastern-congo-after-fighting-2026-12-08/",
+   "audio": "https://audio.yeepost.com/whocongoebola.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/whocongoebola.mp3"
+  },
+  "dfccongorefinery": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT LOUIS, MAURITIUS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 DR Congo",
+   "title": "U.S. Backs a Congolese-Owned Copper and Cobalt Refinery in Lualaba",
+   "dek": "The U.S. development finance agency will support Buenassa Resources, the country's first Congolese-owned and -led refinery \u2014 though the project still needs a state guarantee and an ore supply.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Kamoto_Mine_-_panoramio.jpg/960px-Kamoto_Mine_-_panoramio.jpg",
+   "alt": "The Kamoto copper and cobalt mine in Lualaba Province",
+   "cap": "The Kamoto mine in Lualaba Province. The U.S. development finance agency is backing a Congolese-owned refinery to process copper and cobalt at home. Photo: Martin Tuchscherer / Wikimedia Commons, CC BY-SA 3.0.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 PORT LOUIS, MAURITIUS \u00b7 Dec 8, 2026",
+   "body": [
+    "The U.S. International Development Finance Corporation will back a copper and cobalt refinery in Congo's Lualaba Province, the agency announced on Tuesday at the U.S.-Africa Business Summit in Port Louis, Mauritius.",
+    "The investment goes to Buenassa Resources, which is building what the DFC calls the country's first Congolese-owned and -led refinery. The project is meant to keep more of the value of Congo's minerals at home, by processing ore in the country instead of shipping it raw, and to create new jobs for local workers.",
+    "Washington says the deal also serves American interests by securing a strategically important source of critical minerals and advancing the Strategic Partnership Agreement the United States and Congo signed last December. Congo's mines produced nearly three-quarters of the world's cobalt last year, a key metal in rechargeable batteries.",
+    "The project still faces hurdles. Buenassa is seeking a guarantee from Congo's sovereign mining fund to unlock about $60 million in bank credit, and the company has not yet secured an ore supply. Its first phase is designed to refine 30,000 tons of copper and 5,000 tons of cobalt a year at an estimated cost of $700 million, and its chief executive has said delays have pushed the expected start from 2027 to 2031. The DFC agreed in September to put $5 million toward the project's definitive feasibility study."
+   ],
+   "src": "Reporting summarized from the U.S. International Development Finance Corporation and Semafor, Dec. 8, 2026.",
+   "url": "https://www.dfc.gov/media/press-releases/dfc-fuels-africas-growth-new-investments-us-africa-business-summit",
+   "audio": "https://audio.yeepost.com/dfccongorefinery.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dfccongorefinery.mp3"
+  },
+  "elpasohungerstrike": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "EL PASO, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Weeklong Hunger Strike Under Way at El Paso ICE Center, Detainees Say",
+   "dek": "Detainees say they are protesting prolonged detention, overcrowded conditions and deportation to countries they have never called home. ICE denies the conditions are substandard.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/El_Paso_skyline.jpg/960px-El_Paso_skyline.jpg",
+   "alt": "The El Paso skyline",
+   "cap": "El Paso, Texas, where detainees at the ICE processing center have been on hunger strike for nearly a week. Photo: Quintin Soloviev / Wikimedia Commons, CC BY 4.0.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 EL PASO, TEXAS \u00b7 Dec 8, 2026",
+   "body": [
+    "For nearly a week, immigrants held at the El Paso ICE Processing Services Center have been refusing food in protest of prolonged detention, conditions they describe as inhumane and overcrowded, and the prospect of deportation to countries they have never called home.",
+    "Most of the detainees \u2014 men and women \u2014 first refused meals on Saturday morning, a Cuban detainee who has been in immigration custody in El Paso for more than a year told El Paso Matters. Phone and visitor rights were suspended later that day, his partner said, and she was unable to speak to him for several days. When she finally reached him on Thursday, he was allowed a two-minute call and said he remained on hunger strike and had briefly been taken out of isolation to have his vital signs checked.",
+    "It is unclear how many people are taking part. The processing center held about 750 detainees in August, the latest figure available. The strike does not appear to extend to Camp East Montana, the nation's largest ICE detention center, on Fort Bliss land in far East El Paso. Similar hunger strikes are under way at at least five other ICE detention centers across the country, according to the Guardian.",
+    "In an email, an ICE spokesperson did not acknowledge the hunger strikes but said \"any allegations of subprime conditions at the El Paso Processing Center are FALSE.\" The agency said it provides water and three meals a day delivered to detainees' rooms during hunger strikes.",
+    "The protest comes as voluntary departures have surged: more than 100,000 were reported in fiscal year 2026, compared with about 9,000 in fiscal year 2024, according to the Transactional Records Access Clearinghouse at Syracuse University. At the same time, the center reported that monthly removals by the Department of Homeland Security fell 13 percent from January 2025 to 26,900 in July of this year."
+   ],
+   "src": "Reporting summarized from Texas Public Radio / El Paso Matters and KEDT, Dec. 8, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-08/complaints-over-detention-conditions-prolonged-custody-spark-weeklong-hunger-strike-at-el-paso-ice-center",
+   "audio": "https://audio.yeepost.com/elpasohungerstrike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/elpasohungerstrike.mp3"
+  },
+  "bessentiran": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. & Politics \u00b7 Iran",
+   "title": "Bessent Says Iran Is in a Depression and the Next 100 Days Will Be 'a Reckoning'",
+   "dek": "Bessent said Iran's economy will shrink 25 percent, its oil revenues have collapsed, and regime insiders are now supplying the Treasury with details of their associates' hidden wealth.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Scott_Bessent%2C_official_portrait_%282025%29.jpg",
+   "alt": "Treasury Secretary Scott Bessent",
+   "cap": "Treasury Secretary Scott Bessent, who said Iran's economy is in a depression after 100 days of the U.S. pressure campaign. Photo: U.S. Department of the Treasury / Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "Treasury Secretary Scott Bessent said on Tuesday that Iran's economy is in a depression after 100 days of the Trump administration's pressure campaign, and warned Tehran that the next 100 days would be \"a reckoning.\"",
+    "Speaking at a press conference at the Treasury Department alongside Director of National Intelligence Jay Clayton, Mr. Bessent said Iran's gross domestic product would fall 25 percent in the year ending next March, its revenues have collapsed, and the country has \"no oil on the water\" for the first time since it began exporting crude. \"Iran is in a depression, and this regime has brought it on themselves,\" he said.",
+    "\"The first 100 days of this campaign were an extraordinary demonstration of American economic power, and the next 100 will be a reckoning, a reckoning for those who thought themselves beyond its reach,\" Mr. Bessent said, calling Operation Economic Outcast \"the single greatest economic isolation campaign in modern history.\" He said members of the regime were supplying the Treasury with details of their associates' bank accounts and overseas properties.",
+    "The campaign combines military action, a naval blockade and financial pressure. More than 4,000 commercial vessels have transited the Strait of Hormuz under American military protection in recent months, carrying more than two billion barrels of crude oil from Gulf partners, Mr. Bessent said. \"The score is USA: 2 billion, Iran: 0.\" This week, the Treasury sanctioned a network of illicit shipping facilitators, and last week it moved against the United Arab Emirates branches of United Bank Limited.",
+    "Mr. Bessent said it was difficult to predict how much longer Iran's economy could survive, but insisted the pressure would continue \"until Tehran stands alone.\" He noted that Tehran has declared Wednesday a national holiday amid the mounting economic distress."
+   ],
+   "src": "Reporting summarized from the U.S. Department of the Treasury and The National News Desk, Dec. 8, 2026.",
+   "url": "https://home.treasury.gov/news/press-releases/sb0707",
+   "audio": "https://audio.yeepost.com/bessentiran.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bessentiran.mp3"
+  },
   "columbusshooting": {
    "time": "7:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 7:00 PM CST",
@@ -12778,6 +12885,10 @@
  },
  "lists": {
   "top": [
+   "whocongoebola",
+   "dfccongorefinery",
+   "elpasohungerstrike",
+   "bessentiran",
    "columbusshooting",
    "sanantoniodems",
    "harrisburgtirz",
@@ -13200,6 +13311,7 @@
    "scotus"
   ],
   "politics": [
+   "bessentiran",
    "forthoodterror",
    "columbusshooting",
    "acafraud730",
@@ -13344,6 +13456,7 @@
    "envoys"
   ],
   "business": [
+   "dfccongorefinery",
    "cerealrecall",
    "megaspeed",
    "fedmeeting",
@@ -13385,6 +13498,7 @@
    "ford"
   ],
   "houston": [
+   "elpasohungerstrike",
    "harrisburgtirz",
    "sanantoniodems",
    "whitmireaddress",
@@ -13436,6 +13550,7 @@
    "foofighters"
   ],
   "world": [
+   "whocongoebola",
    "hornbills",
    "ummslal",
    "uaersfmercenaries",
@@ -14134,6 +14249,10 @@
   "sanantoniodems": 1,
   "harrisburgtirz": 1,
   "bebsondelarue": 1,
-  "forthoodterror": 1
+  "forthoodterror": 1,
+  "whocongoebola": 1,
+  "dfccongorefinery": 1,
+  "elpasohungerstrike": 1,
+  "bessentiran": 1
  }
 }
