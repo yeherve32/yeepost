@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=consularcard</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T06:45:00-06:00</news:publication_date>
+      <news:title>DRC Embassy in Washington Opens Consular Card Registration for Congolese in the U.S.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ebolamsf</loc>
     <news:news>
       <news:publication>
