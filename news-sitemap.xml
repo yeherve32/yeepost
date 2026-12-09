@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ophydra</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Houston Task Force Seizes Record 468 Tonnes of Meth Chemicals Bound for Cartels</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=drcfrench13</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>DR Congo Frees 13 French Nationals Held in Mining Probe; Two Still Detained</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hidalgo8</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Lawyers Demand Release of 8-Year-Old Girl Held 400 Miles From Family After ICE Arrest</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=vevoshutdown</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Vevo to Shut Down After 17 Years; Music Videos Stay on YouTube</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=riyadhblast</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Missile Strikes Central Riyadh After Houthis Warn Tower; 13 Injured</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=vandyketrial</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Soldier&#x27;s Maduro-Raid Betting Trial Opens in Manhattan; Defense Says Bets Relied on Public Information</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranwardeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
+      <news:title>Senate Democrats Say Deal Near With White House to Cut Off Iran War Funds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=whocongoebola</loc>
     <news:news>
       <news:publication>
@@ -2661,61 +2738,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
       <news:title>Burna Boy Tops U.S. Afrobeats Chart as &#x27;Bigger&#x27; Debuts at No. 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tiktokdc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Quietly Used $300 Million From TikTok Settlement to Pay for His Washington Makeover, Times Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drapatyi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
-      <news:title>Ukraine&#x27;s Top General Says Front Has Stabilized and Sees &#x27;Absolutely No Reason&#x27; for Talks With Russia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sarkodie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
-      <news:title>Sarkodie Says He No Longer Feels Safe After Men Claiming to Be Security Officers Searched His Accra Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=southsudan</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
-      <news:title>IGAD Backs South Sudan&#x27;s Long-Delayed Elections as Regional Task Force Steps In</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=delaneyhall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T20:00:00-06:00</news:publication_date>
-      <news:title>Homeland Security Agrees to Buy Newark&#x27;s Delaney Hall Detention Center From GEO Group</news:title>
     </news:news>
   </url>
 </urlset>
