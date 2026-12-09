@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=fedhike</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00-06:00</news:publication_date>
+      <news:title>Fed Raises Rates a Quarter Point, Defying Trump&#x27;s Demand for a Cut</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=drcdisplaced</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00-06:00</news:publication_date>
+      <news:title>UN: 860,000 People Displaced by Renewed Fighting in Eastern Congo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=whitmirespeech</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00-06:00</news:publication_date>
+      <news:title>Whitmire Defends Houston&#x27;s ICE Policy, Citing Threat to State Funding</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icehsi60</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00-06:00</news:publication_date>
+      <news:title>ICE Says 60 Arrested in Human Smuggling Operation, Including Two Children</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texansmontgomery</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:00:00-06:00</news:publication_date>
+      <news:title>Texans Place David Montgomery on Injured Reserve, Ending His Season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hisdmiles</loc>
     <news:news>
       <news:publication>
@@ -2826,61 +2881,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T15:00:00-06:00</news:publication_date>
       <news:title>CDC Warns Four Drug-Resistant Superbugs Are Now Urgent Threats to Americans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=burundiplot</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
-      <news:title>Congo Army Alleges Rwandan Plot to Draw Burundi Into the War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusvoter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court to Hear Case on Proof-of-Citizenship Voting Laws and Last-Minute Purges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdownlooms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
-      <news:title>Congress Races to Avert a Shutdown as Friday Funding Deadline Nears</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huangtaxes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
-      <news:title>How Jensen Huang Moved Billions in Nvidia Stock Beyond the Reach of Estate Tax</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mreazi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00-06:00</news:publication_date>
-      <news:title>Mr Eazi to Throw Y2K &#x27;Sugar Daddy&#x27; Release Party as Single Drops Friday</news:title>
     </news:news>
   </url>
 </urlset>
