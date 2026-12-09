@@ -1,5 +1,135 @@
 {
  "articles": {
+  "ebolamsf": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI, DR CONGO",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Doctors Without Borders Calls Congo's Ebola Response Failures 'Unacceptable' After 200 Days",
+   "dek": "Only about one in ten new cases is on a contact list and six in ten deaths happen outside treatment centres, MSF says, as the outbreak passes 12,800 cases and questions grow over $1.6 billion spent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_05.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_05.jpg",
+   "alt": "Medical supplies arrive at Beni airport during the Ebola response",
+   "cap": "Medical logistics arrive at Beni airport for the fight against Ebola in North Kivu in 2018. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BENI \u00b7 Dec 9, 2026",
+   "body": [
+    "More progress should have been made to fix the weaknesses undermining the Ebola response in the Democratic Republic of Congo, M\u00e9decins Sans Fronti\u00e8res said, more than 200 days into the outbreak and after millions of dollars were spent. The medical charity, which has 1,400 people working on the response and supports a further 1,600 health ministry staff, called the state of surveillance \"unacceptable.\"",
+    "Only around 11 percent of new cases are listed as contacts of people with Ebola, according to the Africa Centres for Disease Control and Prevention, and only about a quarter of the contacts expected have been identified. Around 60 percent of Ebola deaths are taking place outside treatment centres, meaning infectious people are in everyday contact with others instead of being in isolation. The Congolese health authorities counted 12,840 confirmed cases and 6,384 deaths by December 6, with the virus now spreading fastest in North Kivu.",
+    "More than $1.6 billion has been disbursed for the outbreak, according to Africa CDC, but it is unclear what much of the money was spent on. Africa CDC itself has mobilised $133.96 million and disbursed $41.52 million, and an internal report concedes it had used only 27.9 percent of a $17.6 million World Bank grant by mid-October. Its director general said in October that some $700 million in funds were unaccounted for.",
+    "MSF said the response has been weakened by funding cuts to the World Health Organization and by the United States' decision not to deploy CDC experts in the field, as it did in past Ebola outbreaks. Response workers have also gone on strike over delayed pay, and the official leading the response said payments for June and July were made and August and September were being paid manually. Three vaccine candidates are now being tested in the Tumaini trial, including Moderna's mRNA-1469, first given this week. MSF wants accountability from every party involved, so that the money reaches \"where the needs are the greatest.\""
+   ],
+   "src": "Reporting summarized from Health Policy Watch, Dec. 9, 2026.",
+   "url": "https://healthpolicy-watch.news/weaknesses-in-ebola-response-unacceptable-after-200-days/",
+   "audio": "https://audio.yeepost.com/ebolamsf.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ebolamsf.mp3"
+  },
+  "abbotttexas": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Abbott Touts Border Crackdown as Hinojosa Calls ICE Raids 'Reckless' \u2014 and Both Want $7.5 Billion Back",
+   "dek": "The outgoing governor praised Operation Lone Star in Hallettsville while the governor-elect attacked federal raids in San Antonio; in Houston, the homeland security chief said the full reimbursement Texas expects is not guaranteed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Greg_Abbott_by_Gage_Skidmore.jpg/960px-Greg_Abbott_by_Gage_Skidmore.jpg",
+   "alt": "Texas Governor Greg Abbott speaking in 2012",
+   "cap": "Greg Abbott speaking at a FreePac event in Phoenix, Arizona, in 2012. Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST HOUSTON DESK \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Outgoing Republican Governor Greg Abbott was in Hallettsville on Tuesday, addressing an Operation Lone Star task force meeting and highlighting his administration's efforts to secure the southern border. He said Texans are alive today because of the initiative, calling it one of the most rewarding accomplishments of his time as governor.",
+    "Operation Lone Star was launched in March 2021 and deployed Texas Department of Public Safety troopers and National Guard personnel to combat illegal crossings, human smuggling and drug trafficking. Texas has spent at least $11 billion on border security since the operation began.",
+    "Democratic Governor-elect Gina Hinojosa, meanwhile, was in San Antonio criticizing federal immigration enforcement. She described ICE raids as \"reckless, dangerous and violent\" after Friday's shooting of a Honduran man by an immigration officer in the city. She blamed inadequate training under former Homeland Security Secretary Kristi Noem and promised to unveil policies addressing ICE operations, though she declined to give specifics or say whether she supports a proposed San Antonio City Council resolution calling for the abolition of ICE.",
+    "Current Homeland Security Secretary Markwayne Mullin defended federal immigration enforcement on Tuesday in Houston, saying the shootings are under investigation but arguing that compliance with officers' commands could have prevented them. Despite their differences, Abbott and Hinojosa agree on one thing: Texas taxpayers deserve reimbursement from Washington. Both signed a bipartisan letter last week demanding the release of federal funding. Texas is still awaiting the $7.5 billion reimbursement announced in September, with Mullin now suggesting the full amount is not guaranteed. Hinojosa takes office on January 19."
+   ],
+   "src": "Reporting summarized from NewsRadio 740 KTRH, Dec. 9, 2026.",
+   "url": "https://ktrh.iheart.com/featured/houston-texas-news/content/2026-12-09-abbott-touts-border-security-success-as-hinojosa-takes-aim-at-ice/",
+   "audio": "https://audio.yeepost.com/abbotttexas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/abbotttexas.mp3"
+  },
+  "eeocdata": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Civil Rights",
+   "title": "U.S. Ends 60 Years of Workplace Race and Sex Reporting",
+   "dek": "The EEOC voted 2-1 to scrap the EEO-1 reports employers have filed since 1966, closing the government's main window into who holds which jobs \u2014 a move civil rights advocates say will blind enforcement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg/960px-Lyndon_Johnson_signing_Civil_Rights_Act%2C_July_2%2C_1964.jpg",
+   "alt": "President Lyndon B. Johnson signs the Civil Rights Act in 1964",
+   "cap": "President Lyndon B. Johnson signs the Civil Rights Act on July 2, 1964. The EEO-1 reporting rule the EEOC has now ended dates to Title VII of that law. Photo: Cecil Stoughton, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The U.S. agency that enforces laws banning workplace discrimination on Tuesday eliminated a longstanding requirement that employers annually submit data on the race and sex of their workers, which civil rights advocates say will impede enforcement. The Republican-led Equal Employment Opportunity Commission voted 2-1 to finalize a rule ending the practice known as EEO-1 reporting, named for the forms that companies with 100 or more employees had been required to complete since 1966.",
+    "The rule also ends similar reporting requirements for unions, state and local governments, and public schools. Some states, including California, Illinois and Massachusetts, have their own data reporting requirements that are not affected. The commission and its state-level counterparts have for decades used the information to investigate discrimination complaints and to determine whether companies show a pattern of discriminatory conduct, and the agency publishes the aggregate data without identifying individual employers.",
+    "EEOC Chair Andrea Lucas, a Trump appointee, said during the meeting to approve the rule that the previous reporting requirements violated the U.S. Constitution by compelling the disclosure of data that is not necessary to enforce federal law. She said the commission will instead direct its resources \"towards evidence of actual employment practices and actual discrimination, not by requiring regulated entities to sort every employee into race and sex categories.\"",
+    "Commissioner Kalpana Kotagal, the commission's only Democrat, voted to keep the reporting requirements in place, calling the change \"a solution in search of a problem\" and warning it would weaken civil rights enforcement. The administration has said that sorting workers by race and sex can fuel discrimination, including against majority groups such as white people and men, and has sought to end the practice along with other workplace diversity, equity and inclusion policies. The effective date will not be known until the final rule appears in the Federal Register, and legal challenges are likely."
+   ],
+   "src": "Reporting summarized from Reuters and USA Today, Dec. 8\u20139, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-civil-rights-agency-ends-requirement-employers-report-data-race-sex-workers-2026-12-08/",
+   "audio": "https://audio.yeepost.com/eeocdata.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eeocdata.mp3"
+  },
+  "dangotegdr": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Nigeria",
+   "title": "Dangote Refinery Lists in Nairobi in a First for West African Companies",
+   "dek": "Kenyans bought 157.8 million depositary receipts worth KSh8.44 billion in the refinery's shares, which jumped 27 percent on their first day of trading \u2014 and the first dividends land in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cdu-dangote-lekki4.jpg/960px-Cdu-dangote-lekki4.jpg",
+   "alt": "A distilling unit at the Dangote refinery in Lekki, Nigeria",
+   "cap": "A distilling unit at the Dangote refinery in Lekki, Lagos, in 2022. Photo: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 NAIROBI \u00b7 Dec 9, 2026",
+   "body": [
+    "Dangote Petroleum Refinery and Petrochemicals has become the first Nigerian and West African company to list Global Depositary Receipts on the Nairobi Securities Exchange, marking a new link between East and West African capital markets. The formal opening-bell ceremony took place on December 8, following the start of trading on December 1, the same day the refinery's ordinary shares began trading on the Nigerian Exchange.",
+    "Kenyan investors acquired about 157.78 million receipts valued at roughly KSh8.44 billion, or about $65.4 million. Each receipt represents an interest in one ordinary share in the Nigerian refinery, letting investors gain exposure through their domestic stock market without trading directly in Nigeria. The receipts were offered at KSh53.50 each and recorded a first-day volume-weighted average price of KSh68, a gain of about 27 percent, while the underlying shares gained 19.81 percent on their Nigerian debut.",
+    "Kenyan investors who bought the receipts are expected to receive their first dividend payments in early 2027. The company declared an interim dividend of \u20a616 per ordinary share for the period ended September 30, 2026. Electronic payments are scheduled for January 29, 2027, for investors whose names appear on the register by January 15, 2027, with the payout converted into Kenyan shillings after applicable taxes and fees.",
+    "Kenya's Capital Markets Authority approved the depositary receipt programme on October 5, and its chairman, Ugas Mohammed, said the structure would expand access to investment opportunities across Africa. The refinery has a nameplate processing capacity of 650,000 barrels per day. The receipts give exposure to the Nigerian refinery itself, not to its proposed East African refinery project."
+   ],
+   "src": "Reporting summarized from BusinessDay and Serrari Group, Dec. 8\u20139, 2026.",
+   "url": "https://businessday.ng/africa/article/africa-finance-in-brief-dangote-targets-egypt-makes-history-on-nairobi-bourse/",
+   "audio": "https://audio.yeepost.com/dangotegdr.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dangotegdr.mp3"
+  },
+  "liberiaforests": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MONROVIA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Liberia",
+   "title": "Liberia Signs a $45.4 Million World Bank Deal to Turn Its Forests Into Jobs",
+   "dek": "The forest economy project aims to reach 110,000 people with community forests, 1,000 small enterprises and 500 job placements \u2014 but the money is a framework for work to come, not jobs already created.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Tropical_rainforest_near_Konimbo%2C_Liberia_%28West_Africa%29_1968.jpg/960px-Tropical_rainforest_near_Konimbo%2C_Liberia_%28West_Africa%29_1968.jpg",
+   "alt": "Rainforest in Liberia",
+   "cap": "Rainforest near Konimbo, Liberia, in 1968. Photo: gbaku, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST BUSINESS DESK \u00b7 MONROVIA \u00b7 Dec 9, 2026",
+   "body": [
+    "The Government of Liberia and the World Bank have signed a $45.4 million financing agreement for a major forestry initiative aimed at turning the country's forest resources into a stronger source of jobs, business opportunities and sustainable livelihoods for rural communities. The agreement for the Liberia Forest Economy Project was signed on Monday, December 7, at the Ministry of Finance and Development Planning in Monrovia.",
+    "The financing package comprises a $40 million concessional credit from the World Bank's International Development Association and a $5.4 million grant from the Global Partnership for Sustainable and Resilient Landscapes, known as PROGREEN, a World Bank-administered fund supported by the United Kingdom, Germany and Sweden. The World Bank's board approved the package on November 19. Finance Minister Augustine Kpehe Ngafuan signed alongside World Bank Division Director Robert Taliercio and Forestry Development Authority Managing Director Rudolph J. Merab Sr.",
+    "About 110,000 people \u2014 roughly 25,000 households \u2014 are expected to benefit, with women accounting for at least 45 percent of beneficiaries and young people at least 20 percent. The project plans to establish 10 new community forests and strengthen 10 existing ones, restore about 6,000 hectares of degraded landscapes, support about 1,000 enterprises, provide training and certification for about 900 people and facilitate around 500 job placements. The first phase covers six counties \u2014 Gbarpolu, Grand Cape Mount, Grand Bassa, Rivercess, Grand Gedeh and Sinoe \u2014 with the wider programme reaching 11 counties in two phases.",
+    "Half of Liberia's population lives within 2.5 kilometres of a forest, and seven out of every 10 households collect forest products for consumption or sale, while the forestry sector supports tens of thousands of formal jobs. The project is also meant to improve legal enforcement, transparency and digital traceability in the sector and to support management of the Gola Forest National Park. These are programme targets and expected benefits, not results already achieved: the agreement creates a financing framework, and success will be measured by what is actually delivered."
+   ],
+   "src": "Reporting summarized from The Liberian Post and The Liberian Investigator, Dec. 7\u20139, 2026.",
+   "url": "https://theliberianpost.com/world-bank-liberia-sign-45-4m-forest-deal/",
+   "audio": "https://audio.yeepost.com/liberiaforests.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/liberiaforests.mp3"
+  },
   "contactgroup": {
    "time": "5:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 5:00 AM CST",
@@ -14320,6 +14450,11 @@
  },
  "lists": {
   "top": [
+   "ebolamsf",
+   "abbotttexas",
+   "eeocdata",
+   "dangotegdr",
+   "liberiaforests",
    "contactgroup",
    "undrugafrica",
    "scotusarguments",
@@ -14801,6 +14936,7 @@
    "scotus"
   ],
   "politics": [
+   "eeocdata",
    "scotusarguments",
    "ndaawar",
    "deportmachine",
@@ -14961,6 +15097,8 @@
    "envoys"
   ],
   "business": [
+   "liberiaforests",
+   "dangotegdr",
    "transnet70",
    "nvidiateter",
    "trumpfed",
@@ -15009,6 +15147,7 @@
    "ford"
   ],
   "houston": [
+   "abbotttexas",
    "hitrun",
    "smugglingcrash",
    "hiltonindictment",
@@ -15073,6 +15212,7 @@
    "foofighters"
   ],
   "world": [
+   "ebolamsf",
    "zelenskywin",
    "undrugafrica",
    "contactgroup",
@@ -15853,6 +15993,11 @@
   "scotusarguments": 1,
   "transnet70": 1,
   "zelenskywin": 1,
-  "babsegi": 1
+  "babsegi": 1,
+  "ebolamsf": 1,
+  "abbotttexas": 1,
+  "eeocdata": 1,
+  "dangotegdr": 1,
+  "liberiaforests": 1
  }
 }
