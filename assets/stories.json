@@ -1,5 +1,139 @@
 {
  "articles": {
+  "pingafighting": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PINGA, North Kivu",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 DR Congo",
+   "title": "Residents Flee to Pinga as Army and FRN Fight for Three Days in North Kivu",
+   "dek": "Army positions at Mpety, Kibingu and Mindjendje came under attack from Sunday to Tuesday, and civilians fled for Pinga; a woman hit in the clashes died at the town's hospital.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pinga%2C_Nord_Kivu%2C_RDC_Congo.jpg/960px-Pinga%2C_Nord_Kivu%2C_RDC_Congo.jpg",
+   "alt": "The town of Pinga in North Kivu",
+   "cap": "The town of Pinga in North Kivu, where residents fled after three days of fighting between the army and the FRN. Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 PINGA, North Kivu \u00b7 Dec 9, 2026",
+   "body": [
+    "Residents fled to Pinga, in Walikale territory, after three days of fighting between the Congolese army and the Front for the Refoundation of the Nation on the boundary of Masisi and Walikale territories in North Kivu.",
+    "Heavy and light weapons fire could be heard until late on the evening of Tuesday, Dec. 8. Army positions at Mpety, Kibingu and Mindjendje came under attack on Monday and Tuesday, according to security and local sources quoted by Radio Okapi. Those sources blame the attacks on the FRN, the armed movement chaired by former president Joseph Kabila.",
+    "In the villages close to the fighting, many people left for places they considered safer, and some reached Pinga. How many have fled is not known: no figure has been given. A woman hit during the clashes died on Monday at Pinga general referral hospital, the only civilian death reported so far. Soldiers were also said to have been wounded, though no number was given.",
+    "Military sources spoke of kamikaze drones being used in the attacks, which has not been confirmed. Security sources contacted by Actualit\u00e9.cd said the army shot down an FRN drone during the fighting \u2014 by their count the fourth brought down in this part of North Kivu since early October.",
+    "The two accounts do not date the start of the fighting in the same way: Radio Okapi's sources describe clashes that began on Sunday, Dec. 6, while Actualit\u00e9.cd places the attacks on government positions on Tuesday, Dec. 8, and also names the locality of Bihendu. According to the latter, the positions that were attacked remained in the hands of the army and the Wazalendo, the local armed groups that fight alongside it, and the FRN is said to be trying to enlarge the territory it controls. On Wednesday, Dec. 9, the guns had fallen silent in Kibingu, Mindjendje and Bihendu, in a fragile calm, and the situation remains tense."
+   ],
+   "src": "Reporting summarized from KivuMedia, Radio Okapi and Actualit\u00e9.cd, Dec. 9, 2026.",
+   "url": "https://www.kivumedia.com/en/north-kivu-residents-flee-to-pinga-after-three-days-of-fighting-between-army-and-frn-on-the-masisi-walikale-boundary/",
+   "audio": "https://audio.yeepost.com/pingafighting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pingafighting.mp3"
+  },
+  "senatefunding": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress",
+   "title": "Senate Stalls on Funding Deal as Shutdown Deadline Nears",
+   "dek": "Senate Republicans postponed a procedural vote for the second time after Democrats refused to advance the package until they could read the full text \u2014 leaving Congress two days to keep the government open past Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Senate_chamber_desks.jpg/960px-Senate_chamber_desks.jpg",
+   "alt": "Desks on the floor of the United States Senate",
+   "cap": "Desks on the floor of the United States Senate. Senate Republicans postponed a procedural vote on the funding package for a second time on Wednesday. Photo: United States Senate, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Senate postponed a procedural vote on a year-end funding package for the second time on Wednesday, as Democrats refused to advance the measure until the full text of the deal is released.",
+    "The House on Wednesday overwhelmingly approved its own stopgap bill, 344\u201374, extending funding through March 19, 2027, and sending it to the Senate, where its future is uncertain.",
+    "Senate Republicans are trying to assemble a broader package that would wrap the stopgap together with the annual defense authorization bill, a five-year farm bill and extra Pentagon money, including about $12.5 billion for air-traffic-control modernization.",
+    "Democratic objections include demands to limit funding for the Iran war, a conflict that has pushed up energy costs and helped Democrats win control of Congress in November; Democrats take over the House and Senate in January.",
+    "Federal funding expires at midnight Friday. Without a deal, a shutdown would begin Saturday, Dec. 12, furloughing many civilian workers before Christmas, though essential military operations would continue with troops working without pay until back pay is issued. Prediction markets put the chance of a shutdown at roughly 26 to 30 percent.",
+    "Any funding bill needs 60 votes in the Senate, so Republicans need Democratic support."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/",
+   "audio": "https://audio.yeepost.com/senatefunding.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/senatefunding.mp3"
+  },
+  "rodeochaperone": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Rodeo",
+   "title": "Houston Rodeo Will Require Adult Chaperones for Minors After 4 P.M. in 2027",
+   "dek": "Guests 17 and younger will need a chaperone age 21 or older to enter or stay on the grounds after 4 p.m. each day of the 2027 season, which marks the event's 95th year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Houston_Livestock_Show_and_Rodeo_2014_140305-A-JE145-001.jpg/960px-Houston_Livestock_Show_and_Rodeo_2014_140305-A-JE145-001.jpg",
+   "alt": "Soldiers pose with the Houston Livestock Show and Rodeo mascot in 2014",
+   "cap": "The Houston Livestock Show and Rodeo mascot with soldiers from Fort Hood in 2014. The Rodeo's new chaperone rule takes effect with the 2027 season. Photo: Sgt. Garett Hernandez, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Houston Livestock Show and Rodeo announced a new unaccompanied-minor policy for its 2027 season: guests 17 and younger must be accompanied by a parent, legal guardian or chaperone at least 21 years old to enter or remain on the grounds after 4 p.m. each day.",
+    "Each chaperone may supervise up to five minors, must remain on the grounds and be reachable by phone, and should carry a valid government-issued photo ID; guests may be asked to show proof of age. Minors arriving after 4 p.m. without a qualifying chaperone will not be admitted, and cannot ask an unrelated adult to act as their chaperone.",
+    "Exemptions include minors with tickets to RODEOHOUSTON rodeo competitions and concerts inside NRG Stadium, livestock and commercial exhibitors, horse-show season pass holders, Junior Rodeo Committee and Gold Badge holders, working staff with credentials, and school tours arriving before 4 p.m.",
+    "Rodeo President and CEO Chris Boleman described the policy as a safety measure. The organization said it is announcing the rule months ahead of opening day so families can plan their visits. The policy becomes part of the Rodeo's Guest Code of Conduct.",
+    "The 2027 Houston Livestock Show and Rodeo marks the event's 95th season."
+   ],
+   "src": "Reporting summarized from KPRC 2, the Houston Chronicle and ABC13, Dec. 9, 2026.",
+   "url": "https://theboxhouston.com/11970707/houston-rodeo-announces-new-rules-for-minors-in-2027/",
+   "audio": "https://audio.yeepost.com/rodeochaperone.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rodeochaperone.mp3"
+  },
+  "katymomarrests": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BATON ROUGE, La.",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Katy",
+   "title": "Two More Arrested in Katy Mother's Disappearance; Grand Jury to Weigh Whether She Was Pushed Off Bridge",
+   "dek": "Louisiana State Police arrested a Baton Rouge man and booked a woman who turned herself in, as prosecutors prepare to ask a grand jury whether Christin Munn-Holliday was pushed from the Atchafalaya Basin Bridge.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Atchafalaya_Basin_Bridge%2C_I-10%2C_Whiskey_Bay.jpg/960px-Atchafalaya_Basin_Bridge%2C_I-10%2C_Whiskey_Bay.jpg",
+   "alt": "The Atchafalaya Basin Bridge on Interstate 10 in Louisiana",
+   "cap": "The Atchafalaya Basin Bridge on Interstate 10 in Louisiana, where Christin Munn-Holliday vanished after a crash on Sept. 30. Photo: MICHAELAT1, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BATON ROUGE, La. \u00b7 Dec 9, 2026",
+   "body": [
+    "Louisiana State Police have arrested two more people in the investigation into the disappearance and presumed death of Christin Munn-Holliday, a 22-year-old mother from Katy, Texas.",
+    "Detectives arrested Chadwick Howard, 39, of Baton Rouge, on Tuesday and charged him with accessory after the fact related to simple burglary. Zorreal U. Hill, 27, also of Baton Rouge, turned herself in at the East Baton Rouge Parish Jail on Wednesday morning on charges of simple burglary and obstruction of justice. Both are expected to be booked into the Iberville Parish Jail.",
+    "Hill was a passenger in the car driven by Sandrea Davis, the other driver in the Sept. 30 crash on Interstate 10 on the Atchafalaya Basin Bridge; Howard is described as the boyfriend who picked up Hill and Davis after the crash. The burglary charges relate to money believed missing from Munn-Holliday's car.",
+    "District Attorney Tony Clayton told WAFB that a grand jury will review evidence on whether Munn-Holliday was pushed off the bridge. Investigators concluded on Dec. 7 that she died in the marsh beneath the bridge, but her body has not been found.",
+    "Davis, 21, was arrested Oct. 20 for reckless operation; her charges were upgraded Monday to manslaughter, aggravated obstruction of a highway, obstruction of justice and principal to simple burglary. The investigation remains active."
+   ],
+   "src": "Reporting summarized from Louisiana State Police, FOX 26 Houston and WAFB, Dec. 9, 2026.",
+   "url": "https://lsp.org/community-outreach/news/update-additional-arrest-in-christin-munn-holliday-missing-person-case/",
+   "audio": "https://audio.yeepost.com/katymomarrests.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/katymomarrests.mp3"
+  },
+  "houstondeveloper": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Courts",
+   "title": "Houston Developer Charged With Manslaughter in Crash That Killed Two HISD Teachers",
+   "dek": "Christopher D'Agostino faces two felony manslaughter counts after a crash near West Loop South and San Felipe killed two Houston elementary school teachers on Friday afternoon.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Houston_Galleria.jpg/960px-Houston_Galleria.jpg",
+   "alt": "The Galleria in Houston",
+   "cap": "The Galleria in Houston, near West Loop South and San Felipe Street, where the crash happened on Friday afternoon. Photo: Hequals2henry, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "A Houston-area developer faces two felony manslaughter charges after a car crash that killed two Houston Independent School District elementary school teachers, the Houston Chronicle reported.",
+    "Christopher D'Agostino, principal of D'Agostino Companies, was charged in the 495th Criminal District Court and is out on a $500,000 bond, according to the Chronicle.",
+    "The crash happened near West Loop South and San Felipe Street in the late afternoon last Friday, according to Bisnow, which cited the Houston Police Department."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle, via The Real Deal, Dec. 9, 2026.",
+   "url": "https://therealdeal.com/texas/2026/12/09/houston-area-developer-faces-felony-manslaughter-charges/",
+   "audio": "https://audio.yeepost.com/houstondeveloper.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstondeveloper.mp3"
+  },
   "fedhike": {
    "time": "2:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
@@ -15674,6 +15808,11 @@
  },
  "lists": {
   "top": [
+   "pingafighting",
+   "senatefunding",
+   "rodeochaperone",
+   "katymomarrests",
+   "houstondeveloper",
    "fedhike",
    "drcdisplaced",
    "whitmirespeech",
@@ -16207,6 +16346,7 @@
    "scotus"
   ],
   "politics": [
+   "senatefunding",
    "icehsi60",
    "housefundingpass",
    "subwaysurge",
@@ -16434,6 +16574,9 @@
    "ford"
   ],
   "houston": [
+   "houstondeveloper",
+   "katymomarrests",
+   "rodeochaperone",
    "whitmirespeech",
    "hisdmiles",
    "methbust",
@@ -16511,6 +16654,7 @@
    "foofighters"
   ],
   "world": [
+   "pingafighting",
    "drcdisplaced",
    "malariareport",
    "whotruces",
@@ -17363,6 +17507,11 @@
   "drcdisplaced": 1,
   "whitmirespeech": 1,
   "icehsi60": 1,
-  "texansmontgomery": 1
+  "texansmontgomery": 1,
+  "pingafighting": 1,
+  "senatefunding": 1,
+  "rodeochaperone": 1,
+  "katymomarrests": 1,
+  "houstondeveloper": 1
  }
 }
