@@ -1,5 +1,109 @@
 {
  "articles": {
+  "deportmachine": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Deportations",
+   "title": "\u201cBanished to a Prison in Africa, Then Sent to a Homeland He Never Knew: One Man's Journey Through the Deportation Machine\u201d",
+   "dek": "The Trump administration sent Phone Chomsavanh to a prison in Eswatini under its third-country deportation policy. Now he is living with limited rights in Laos, the country of his parents, a place he had never known \u2014 as the Supreme Court hears arguments Wednesday on the practice.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mbabane_%286035476964%29.jpg/960px-Mbabane_%286035476964%29.jpg",
+   "alt": "A panoramic view of Mbabane, Eswatini",
+   "cap": "Mbabane, the executive capital of Eswatini, where the United States sent deportees under its third-country removal program. Photo: Athena Lao, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Phone Chomsavanh was deported from the United States and sent to a prison in Eswatini, in southern Africa, under the Trump administration's third-country deportation program \u2014 a country he had never visited and to which he had no ties.",
+    "After his time in the Eswatini prison, he was moved on to Laos, the country his parents came from, a homeland he had never known. He now lives there with limited rights, facing a future in a place that is foreign to him.",
+    "His story, reported by The Washington Post's David Nakamura, traces one man's path through a system that has now sent more than 29,000 people to countries other than their own since early 2025, under agreements signed with 36 countries, according to Third Country Deportation Watch, a collaboration of Refugees International and Human Rights First. Hundreds of those deportees were sent to African nations, including Eswatini, Equatorial Guinea, Liberia, Rwanda and South Sudan.",
+    "The policy reaches the Supreme Court on Wednesday in DHS v. D.V.D. The administration argues it need not give individual notice when a receiving country has given diplomatic assurances, deemed credible, that deportees will not be persecuted or tortured. The plaintiffs argue each person deserves an individual hearing, not blanket assurances. A federal judge ruled the policy unlawful in February, but the court has allowed the flights to continue while the case is heard.",
+    "A report released Dec. 8 by Democratic staff of the Senate Foreign Relations Committee found the administration does not track what happens to deportees once another government takes custody of them \u2014 a finding that cuts at the assurances on which the program rests. The report says the administration has paid more than $95 million to countries to accept deportees."
+   ],
+   "src": "Reporting summarized from The Washington Post, Dec. 9, 2026.",
+   "url": "https://wtfiscrackin.com/article/one-man-s-journey-around-the-world-in-trump-s-deportation-machine/",
+   "audio": "https://audio.yeepost.com/deportmachine.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/deportmachine.mp3"
+  },
+  "hitrun": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Harris County",
+   "title": "Deputies Hunt White Camry After Fatal Hit-and-Run Kills Motorcyclist on Spring Cypress",
+   "dek": "A motorcyclist was killed Monday night on Spring Cypress Road near Kuykendahl in northwest Harris County, and deputies say the driver fled in a white 2009 Toyota Camry.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/2024_Harley_Davidson_Road_King.jpg/960px-2024_Harley_Davidson_Road_King.jpg",
+   "alt": "A highway patrol motorcycle",
+   "cap": "A highway patrol motorcycle. The fatal hit-and-run happened Monday night on Spring Cypress Road in northwest Harris County. Photo: Hwy5806, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Harris County sheriff's deputies are searching for the driver of a white 2009 Toyota Camry after a fatal hit-and-run Monday night in northwest Harris County killed a motorcyclist.",
+    "The crash happened on Spring Cypress Road near Kuykendahl Road, according to the Harris County Precinct 4 Constable's Office. Early reports say a car struck the motorcyclist and drove away. The rider was taken to a nearby hospital, where he was pronounced dead.",
+    "Constable Mark Herman identified the suspect vehicle as a white 2009 Toyota Camry bearing Texas license plate YWC7643. Anyone with information is asked to contact Precinct 4 dispatch at 281-376-3472, referencing case number HC 2612-00939."
+   ],
+   "src": "Reporting summarized from CW39 and CrashDaily, Dec. 9, 2026.",
+   "url": "https://crashdaily.com/news/police-hunt-vehicle-in-fatal-northwest-harris-hit-/",
+   "audio": "https://audio.yeepost.com/hitrun.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hitrun.mp3"
+  },
+  "ndaawar": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress",
+   "title": "Congress Drops Trump's 'Department of War' Rename From the Defense Bill",
+   "dek": "Lawmakers left the proposed rebrand out of the near-final National Defense Authorization Act, and also cut a plan to deepen U.S.-Israeli defense cooperation \u2014 a pair of rebukes tucked into the annual Pentagon policy bill.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Defense.gov_News_Photo_030926-F-2828D-089.jpg/960px-Defense.gov_News_Photo_030926-F-2828D-089.jpg",
+   "alt": "Aerial view of the Pentagon in Arlington, Virginia",
+   "cap": "An aerial view of the Pentagon in Arlington, Virginia. Photo: Tech. Sgt. Andy Dunaway, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Congress has dropped the proposed 'Department of War' rebrand from the near-final version of the annual National Defense Authorization Act, after months of negotiations between the House and Senate. The bill does not force the administration to stop using the name, but it prevents the change from becoming permanent.",
+    "The administration rebranded the department through an executive order; Congress gave the Pentagon its name in 1949. Democrats opposed the change as a waste of taxpayer money. The party won sweeping victories in November's midterm elections and has said it will use its House and Senate majorities next year to investigate Defense Secretary Pete Hegseth.",
+    "Lawmakers also dropped Republican-backed proposals to integrate U.S. and Israeli defense industries and cement intelligence sharing, which had appeared in earlier drafts of the bill.",
+    "The bill would require the Pentagon to notify Congress when three- or four-star generals and admirals are fired. It is not yet clear whether President Trump will sign the bill as written; lawmakers are still negotiating restrictions on Iran war powers."
+   ],
+   "src": "Reporting summarized from The Washington Post, Dec. 9, 2026.",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/08/congress-rejects-trumps-department-war-rebrand-pentagon-policy-bill/",
+   "audio": "https://audio.yeepost.com/ndaawar.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ndaawar.mp3"
+  },
+  "nvidiateter": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Technology",
+   "title": "Nvidia's Top Lawyer Contradicts Huang on the Megaspeed Sales Ban",
+   "dek": "General counsel Tim Teter told House investigators he told CEO Jensen Huang \u201cright away\u201d when he blocked sales to Megaspeed in October 2025 \u2014 contradicting Huang's sworn account that he learned of the ban much later.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Jensen_huang_stanford_2026-04-09_011.jpg/960px-Jensen_huang_stanford_2026-04-09_011.jpg",
+   "alt": "Nvidia chief executive Jensen Huang speaking at Stanford University",
+   "cap": "Nvidia chief executive Jensen Huang speaks at Stanford University in April 2026. Photo: Anders Eidesvik, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Nvidia general counsel Tim Teter told House investigators he informed chief executive Jensen Huang immediately after ordering a block on sales to Megaspeed, the Singapore firm at the center of a federal chip-smuggling case, according to a transcript of his closed-door testimony released Monday by the House Foreign Affairs Committee and the Select Committee on China.",
+    "Teter said he personally ordered Megaspeed placed on Nvidia's 'no-sell' list in October 2025 after the company refused to let Nvidia inspect its facilities in Malaysia as part of a compliance check. \u201cI told him that we should do it, and he accepted it,\u201d Teter testified. \u201cHe didn't resist it at all.\u201d",
+    "Huang gave a hazier account in his own testimony a day earlier, saying he could not recall when or why Megaspeed was blacklisted and that he learned of the ban \u201cquite a bit later.\u201d He answered \u201cI don't know\u201d or \u201cI do not recall\u201d 260 times, according to the New York Post.",
+    "Teter also disputed Huang's claim that the general counsel held \u201cultimate control\u201d over export compliance, saying the compliance department reported to the legal team he oversees rather than to him personally, and that Nvidia had not physically verified every graphics processor it sold. Huang faces a classified hearing before the House Intelligence Committee on Dec. 10."
+   ],
+   "src": "Reporting summarized from The Washington Post and the New York Post, Dec. 9, 2026.",
+   "url": "https://nypost.com/2026/12/08/business/nvidia-general-counsel-surprised-ceo-jensen-huang-brought-personal-cell-to-china/",
+   "audio": "https://audio.yeepost.com/nvidiateter.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nvidiateter.mp3"
+  },
   "tpsvenezuela": {
    "time": "2:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 2:00 AM CST",
@@ -13871,6 +13975,10 @@
  },
  "lists": {
   "top": [
+   "deportmachine",
+   "hitrun",
+   "ndaawar",
+   "nvidiateter",
    "tpsvenezuela",
    "cardeportees",
    "hiltonindictment",
@@ -14335,6 +14443,8 @@
    "scotus"
   ],
   "politics": [
+   "ndaawar",
+   "deportmachine",
    "cardeportees",
    "tpsvenezuela",
    "pelosi",
@@ -14492,6 +14602,7 @@
    "envoys"
   ],
   "business": [
+   "nvidiateter",
    "trumpfed",
    "nigeriapay",
    "401krule",
@@ -14538,6 +14649,7 @@
    "ford"
   ],
   "houston": [
+   "hitrun",
    "smugglingcrash",
    "hiltonindictment",
    "katymom",
@@ -15353,6 +15465,10 @@
   "cardeportees": 1,
   "hiltonindictment": 1,
   "smugglingcrash": 1,
-  "trumpfed": 1
+  "trumpfed": 1,
+  "deportmachine": 1,
+  "hitrun": 1,
+  "ndaawar": 1,
+  "nvidiateter": 1
  }
 }
