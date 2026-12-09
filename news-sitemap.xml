@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=mikenke</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Drone Strikes Hit Displaced Families&#x27; Camp in Mikenke as South Kivu Fighting Spreads</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=whitmirefunds</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Whitmire Says Houston Risks Losing Hundreds of Millions in State Grants Over ICE Policy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dojsubpoenas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Justice Department Drops Grand Jury Subpoenas for FBI Agents in Mar-a-Lago Inquiry</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tiakola</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Tiakola&#x27;s “WpointM” Goes Platinum as His Africa Tour Opens in Casablanca</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriapay</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Nigeria Approves 30% Pay Rise for Health Workers From January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metrocharges</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
+      <news:title>Two Charged With Murder in Fatal Shooting Aboard METRO Bus Near University of Houston</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=bukavumarch</loc>
     <news:news>
       <news:publication>
@@ -2727,72 +2793,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T01:00:00-06:00</news:publication_date>
       <news:title>Five Children Killed as Landslide Buries Family Home in Ecuador</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=frnrejects</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>Congo Rebels Reject World Powers&#x27; Call to Halt Advance on Uvira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpnyc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>Trump Offers Federal Help to New York After Immigrant Chef&#x27;s Subway Killing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fogastanker</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>U.S. Forces Disable Iran-Linked Tanker in the Gulf of Oman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drugboatstrike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>U.S. Strike Kills Two on Suspected Drug Boat in the Caribbean</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zelenskyyg20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>Zelenskyy Dares Putin to Meet Him at the Florida G20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=farmbill</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
-      <news:title>Congress Reaches Deal on First Full Farm Bill Since 2018</news:title>
     </news:news>
   </url>
 </urlset>
