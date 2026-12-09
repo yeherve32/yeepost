@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=contactgroup</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>World Powers Demand Rwanda Pull Troops From Congo and Rebels Halt March on Uvira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=undrugafrica</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>UN Warns Drug Money Is Bankrolling Armed Groups Across Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusarguments</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Hears Arguments Today on Sending Deportees to Countries They Never Knew</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=transnet70</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>South Africa&#x27;s Ports Are Moving Cargo Again at 70% Capacity After the Cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zelenskywin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>Zelenskyy Says Trump Does Not Want Ukraine to Win the War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=babsegi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
+      <news:title>Baba Segi&#x27;s Wives Posts Nollywood&#x27;s Biggest Opening of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congoarmy</loc>
     <news:news>
       <news:publication>
@@ -2694,83 +2760,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T06:00:00-06:00</news:publication_date>
       <news:title>Buffalo Grocery Gunman Faces Federal Death Penalty Trial for Killing 10 Black People</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigeriaebola</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Nigeria Declares Itself Ebola-Free After 42 Days With No New Cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texasdadliberia</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>A Texas Dad Who Built a Life in Dallas Was Deported to Liberia — a Country He Had Never Seen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dangotefuel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Congo Signs Shipping Deal for Dangote Fuel as It Moves to Ease Shortages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=txvouchers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Texas School Voucher Applications Open Tuesday for a Second Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=madurotrial</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Soldier Who Made $400,000 Betting on the Maduro Raid Faces Trial This Week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fedrates</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Fed Expected to Raise Rates Again This Week, Putting Warsh at Odds With Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotustrans</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T05:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court Hears Parents&#x27; Challenge to Washington Law on Transgender Runaways</news:title>
     </news:news>
   </url>
 </urlset>
