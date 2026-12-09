@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=bukavumarch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>Thousands March in Bukavu for an Aid Corridor as War Displaces Hundreds of Thousands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=columbusnamed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>Woman Charged With Murder After Two Girls Killed Outside Columbus Elementary School</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hivusaid</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>First Real-Data Study Finds HIV Deaths Jumped 26% in Zambia After U.S. Aid Cuts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=strattonsenate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>All Three Black Women in the Senate Will Serve in Democratic Leadership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumpfedletter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>Trump Wrote Directly to Fed Officials to Push for Lower Rates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=401krule</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>Labor Department Finalizes Rule Opening 401(k)s to Private Markets and Crypto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=frankmiller</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
+      <news:title>Frank Miller, the Comics Titan Behind &#x27;The Dark Knight Returns&#x27; and &#x27;Sin City,&#x27; Dies at 69</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=cictruth</loc>
     <news:news>
       <news:publication>
@@ -2716,83 +2793,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T00:00:00-06:00</news:publication_date>
       <news:title>Congress Reaches Deal on First Full Farm Bill Since 2018</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ukraineafrica</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Ukrainian Strikes Expose the Weak Spot in Russia&#x27;s African Supply Line</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=havanaleaflets</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Small Plane Flies Over Havana Dropping Leaflets and Beef Jerky as Cuba Denounces &#x27;Provocation&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=russiafinland</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Russia Is Expanding Military Sites Near Finland, Satellite Images Show</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mexicodrone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Recovered Drone Video Shows Cartel Bombing of a Priest&#x27;s Gathering in Mexico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fbiaiwarning</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>FBI Warns Hackers Are Using AI to Automate Attacks on American Targets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texanssteelers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Boswell&#x27;s Walk-Off Field Goal Lifts Steelers Over Texans 13-10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=burnaboybigger</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T23:00:00-06:00</news:publication_date>
-      <news:title>Burna Boy Tops U.S. Afrobeats Chart as &#x27;Bigger&#x27; Debuts at No. 1</news:title>
     </news:news>
   </url>
 </urlset>
