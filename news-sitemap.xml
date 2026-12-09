@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=columbusshooting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
+      <news:title>Two Girls, 12 and 14, Killed in Shooting Outside Columbus Elementary School</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sanantoniodems</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
+      <news:title>Texas Democrats Demand Answers as Witnesses Dispute ICE Account of San Antonio Shooting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=harrisburgtirz</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
+      <news:title>Houston Council to Vote on Fourth Harrisburg Zone Expansion in Seven Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bebsondelarue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
+      <news:title>After Decades in the Shadows, Kinshasa’s Scrap-Metal Pioneer Gets His Debut Album</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=forthoodterror</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
+      <news:title>Trump Declares 2009 Fort Hood Shooting an Act of Terrorism, Raising Death Toll to 14</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tinubustatepolice</loc>
     <news:news>
       <news:publication>
