@@ -1,5 +1,161 @@
 {
  "articles": {
+  "mashaba": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 South Africa",
+   "title": "Johannesburg Has Cash for Eight Days, New Mayor Warns, Unveiling a 100-Day Rescue Plan",
+   "dek": "Herman Mashaba says South Africa's economic hub owes creditors 14 billion rand and faces a 220-billion-rand infrastructure backlog that would take 25 years to clear.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Consul_General_Christopher_Rowan_with_Mayor_Mashaba_and_former_D.C._Mayor_Athony_Williams_%282%29.jpg/960px-Consul_General_Christopher_Rowan_with_Mayor_Mashaba_and_former_D.C._Mayor_Athony_Williams_%282%29.jpg",
+   "alt": "Herman Mashaba in 2019, during his first term as mayor of Johannesburg",
+   "cap": "Herman Mashaba (center) in 2019. Photo: U.S. Embassy South Africa, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 JOHANNESBURG \u00b7 Dec 9, 2026",
+   "body": [
+    "Johannesburg's new mayor has laid bare the scale of the crisis facing South Africa's economic hub, revealing that the city has only enough cash to cover eight days of operating costs as he unveiled a 100-day rescue plan. Herman Mashaba, who returned to office on November 27, said the city owes creditors 14 billion rand and faces an infrastructure backlog of 220 billion rand, while deteriorating water, electricity and road networks keep undermining basic services.",
+    "Mashaba set out the plan on Monday after a three-day planning session with his mayoral committee and senior officials. It carries 14 commitments, including lifting revenue collection to 90 percent, reviving an operation to chase unpaid bills that recovered more than 1.3 billion rand during his first term, cutting spending that does not help deliver services, and holding a skills audit of senior and middle managers across the city's entities.",
+    "The water crisis sits at the centre of the plan. The city's network records more than 10,000 leaks and pipe bursts every month and loses an estimated 45 percent of its water, while daily demand of about 1.7 billion litres runs ahead of an available supply of about 1.5 billion litres. Mashaba promised a water crisis action plan within the first 100 days, aimed at stabilising supply across the metro within two years.",
+    "Mashaba, leader of ActionSA, was elected 170 votes to 97 over the Democratic Alliance's Helen Zille in a power-sharing deal that lets the African National Congress keep influence in the city. He previously served as mayor from 2016 to 2019. He warned that clearing the infrastructure backlog alone would take 25 years at current spending levels, and that even a full five-year term would not be enough to undo all of the damage."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 7, 2026.",
+   "url": "https://www.cnbc.africa/2026/johannesburg-has-cash-for-only-eight-days-of-spending-mayor-says",
+   "audio": "https://audio.yeepost.com/mashaba.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mashaba.mp3"
+  },
+  "hpdshooting": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Houston",
+   "title": "Houston Officer Shoots Man Who Drove Toward Police After Assault Report on Richmond Avenue",
+   "dek": "The man, shot in the arm, fled to a Bellaire Starbucks before a brief pursuit ended with his arrest; he is expected to recover.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/AldineStorefrontHoustonTX.JPG/960px-AldineStorefrontHoustonTX.JPG",
+   "alt": "A Houston Police Department patrol car outside the Aldine storefront in Greenspoint",
+   "cap": "A Houston Police Department patrol car. Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "A man is in the hospital after being shot by a Houston police officer and leading authorities on a chase early Wednesday morning. Houston Police Department Lieutenant Willkens said two patrol officers were dispatched around 1:20 a.m. to an apartment complex at 5455 Richmond Avenue in response to a call involving tracked property.",
+    "While officers were on their way, they contacted the woman who made the report. She told police the man had assaulted and choked her, provided a description of him and his vehicle, and said he might return to the property. When officers arrived, they spotted the man inside his vehicle and approached him, issuing commands. Willkens said the man appeared to be trying to hide, then drove toward the officers, swerving toward them as they tried to get out of the way.",
+    "One of the officers opened fire, possibly firing three rounds, according to preliminary information from the department. A bullet travelled through the vehicle's window, striking the man in the arm. The man fled the apartment complex, and Bellaire police later received a call reporting a gunshot victim at a Starbucks. Authorities determined the caller was the same man. When Bellaire officers arrived, he drove away again, leading police on a brief pursuit while a Houston police helicopter tracked the vehicle from above before officers helped block it at an intersection.",
+    "The man was taken to a local hospital, where he is expected to recover. Neither officer was injured. His identity and any potential charges have not been announced, and Willkens stressed that the investigation was still in its early stages."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 9, 2026.",
+   "url": "https://hendersonstar.com/stories/houston-police-officer-shoots-man-accused-of-driving-toward-officers-prompting-police-chase,2327718",
+   "audio": "https://audio.yeepost.com/hpdshooting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hpdshooting.mp3"
+  },
+  "azadmayor": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Houston",
+   "title": "A 30-Year-Old Attorney Enters the Houston Mayor's Race on Renters' Rights, Transit and Ending ICE Cooperation",
+   "dek": "Neeloy Azad, the first challenger to Mayor John Whitmire, says renters make up about 60 percent of Houston \u2014 and some supporters are calling him 'Houston's Mamdani.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Entrance%2C_City_Hall%2C_Houston%2C_Texas_1703281215_%2833759177195%29.jpg/960px-Entrance%2C_City_Hall%2C_Houston%2C_Texas_1703281215_%2833759177195%29.jpg",
+   "alt": "The entrance to Houston City Hall",
+   "cap": "The entrance to Houston City Hall. Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "A 30-year-old Houston attorney has entered the 2027 race for mayor, becoming the first challenger to incumbent John Whitmire. Neeloy Azad, whose immigrant parents are from Bangladesh, says he wants to support renters' rights, improve public transportation and end Houston's cooperation with federal immigration enforcement.",
+    "Azad's entry has drawn notice from Houston progressives, some of whom have taken to calling him Houston's version of Zohran Mamdani, the New York mayor elected in November. Azad told the Houston Press he understands the comparison but notes that the two campaigns are very different. He says his is an issues-based race, not a campaign aimed at taking down Whitmire or any other candidate.",
+    "At the centre of his platform is a renters' bill of rights. Azad acknowledges the city cannot pass a sweeping rent-control ordinance, but says it can improve tenants' quality of life, including by requiring leases to be available in tenants' native languages and making sure people facing eviction have access to legal counsel. He notes that renters make up roughly 60 percent of Houston's population. He is currently representing a friend of his father's who is being detained by immigration authorities, and he joined a lawsuit last year against the state after Governor Greg Abbott designated the Council on American-Islamic Relations a terrorist organization.",
+    "Filing for the mayor's race opens on July 17 and closes on August 16, 2027, with Election Day on November 2. City Controller Chris Hollins has been weighing a run for months but has not formally entered. Whitmire, a Democrat who served 50 years in the Texas Legislature, has indicated he plans to seek another term."
+   ],
+   "src": "Reporting summarized from the Houston Press, Dec. 8, 2026, and KPRC 2, Dec. 3, 2026.",
+   "url": "https://www.houstonpress.com/news/is-houston-ready-for-an-nyc-mamdani-style-mayor/",
+   "audio": "https://audio.yeepost.com/azadmayor.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/azadmayor.mp3"
+  },
+  "santafecompetent": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "GALVESTON COUNTY",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Galveston County",
+   "title": "Prosecutors Ask a Judge to Find the Accused Santa Fe Shooter Competent to Stand Trial After Seven Years",
+   "dek": "Two experts hired by the Galveston County district attorney say Dimitrios Pagourtzis can now stand trial; the state hospital and his defense say he cannot.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Galveston_County_Justice_Center.jpg/960px-Galveston_County_Justice_Center.jpg",
+   "alt": "The Galveston County Justice Center in Galveston, Texas",
+   "cap": "The Galveston County Justice Center. Photo: Nsaum75, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 GALVESTON COUNTY \u00b7 Dec 9, 2026",
+   "body": [
+    "Galveston County prosecutors have asked a judge to find the accused Santa Fe High School shooter competent to stand trial, filing a motion on Monday that could move a case stalled for seven years toward a courtroom. The district attorney's office says two mental health experts evaluated Dimitrios Pagourtzis and concluded he is now competent to stand trial.",
+    "The filing sets up a direct disagreement between experts. Doctors at the North Texas State Hospital, where Pagourtzis has been held since he was declared incompetent to stand trial in November 2019, have repeatedly found him incompetent, including in a recent report to the court. His defense attorney, Nicholas Poehl, said he does not agree that his client has been restored to competence, and neither does the state hospital, adding that the state's motion only gets the case to a competency trial.",
+    "Pagourtzis is accused of killing 10 people \u2014 eight students and two teachers \u2014 and wounding 13 others in the May 18, 2018 shooting at Santa Fe High School. A civil jury in 2024 found Pagourtzis and the retailer Lucky Gunner liable for the shooting. The case has remained in limbo since November 2019, when he was declared incompetent and sent to the state hospital for treatment.",
+    "For now, the filing is only a motion. A judge will have to decide whether to set a hearing or a jury trial on the question. If a jury finds Pagourtzis competent, he would be returned to the Galveston County Jail to await trial on the criminal charges. Rosie Yanas Stone, whose son Chris was killed in the shooting, told KPRC 2 she is cautiously hopeful the latest court motion could bring closure for victims' families and survivors."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 8, 2026.",
+   "url": "https://fox26houston.com/news/santa-fe-high-school-shooting-hearing-requested-after-2-doctors-determine-suspect-is-competent-stand-trial",
+   "audio": "https://audio.yeepost.com/santafecompetent.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/santafecompetent.mp3"
+  },
+  "leviscapetown": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAPE TOWN",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 South Africa",
+   "title": "Levi's Closes Its Cape Town Factory After 30 Years, and 1,350 South African Manufacturing Jobs Hang in the Balance",
+   "dek": "The Epping plant is Levi's last company-owned factory anywhere; the clothing union blames Shein and Temu, and a tyre plant in Gqeberha may follow.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Levi%27s_501_black.jpg/960px-Levi%27s_501_black.jpg",
+   "alt": "A pair of black Levi's 501 jeans",
+   "cap": "A pair of Levi's 501 jeans. Photo: Jeangagnon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 CAPE TOWN \u00b7 Dec 9, 2026",
+   "body": [
+    "Levi Strauss and Company has confirmed it will close its manufacturing and distribution facility in Epping, Cape Town, ending more than three decades of Levi's manufacturing in the city and shutting the denim maker's last company-owned manufacturing-related facility anywhere in the world. The decision, taken after a consultation process required under South African labour law, affects about 400 workers, who are expected to finish their final weeks in December.",
+    "The company said the closure followed a review of its operations, citing a changing market environment, increased competition and production costs. The Southern African Clothing and Textile Workers' Union, known as Sactwu, blames the growth of online retailers Shein and Temu, whose cheap imports it says are hurting local manufacturers. A study the union cites found the two platforms made an estimated 7.3 billion rand in South African sales in 2024, with more than 8,000 local jobs effectively lost because of their rise.",
+    "The closure lands alongside a second blow to South African manufacturing. Tyre maker Continental is considering ending production at its Gqeberha plant by early 2027, putting about 950 more jobs at risk. Together, the two decisions put roughly 1,350 jobs in the balance in a short period, reflecting a broader pattern of industrial retreat.",
+    "Sactwu says it negotiated preferential severance packages for the Levi's workers and secured a commitment from another local factory to re-employ many of them. The union is urging Levi's to sell its machinery to another South African manufacturer so the production capacity stays in the country, but the company has made no public commitment to do so."
+   ],
+   "src": "Reporting summarized from the Cape Times, Dec. 6, 2026.",
+   "url": "https://capetimes.co.za/news/2026-12-06-levis-epping-closure-adds-to-south-africas-manufacturing-jobs-crisis/",
+   "audio": "https://audio.yeepost.com/leviscapetown.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/leviscapetown.mp3"
+  },
+  "indonesiafloods": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "JAKARTA",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 Indonesia",
+   "title": "Sumatra Flood Death Toll Passes 1,000 as Rescuers Still Search for 218 Missing",
+   "dek": "Cyclone Senyar's rains have displaced about 1.1 million people across three Indonesian provinces, and the toll keeps rising as cut-off villages are reached.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/House_flooded_in_North_Tapanuli%2C_Sumatra_caused_by_Cyclone_Senyar.jpg/960px-House_flooded_in_North_Tapanuli%2C_Sumatra_caused_by_Cyclone_Senyar.jpg",
+   "alt": "A house flooded in North Tapanuli, Sumatra, after Cyclone Senyar",
+   "cap": "A flooded house in North Tapanuli, Sumatra. Photo: Indonesian National Board for Disaster Management, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 JAKARTA \u00b7 Dec 9, 2026",
+   "body": [
+    "The death toll from the floods and landslides that swept across Indonesia's Sumatra island has risen above 1,000, the country's disaster agency said, with 218 people still listed as missing. The toll has climbed almost every day since the disaster began, standing at 883 on December 6, as rescue teams reach towns and villages cut off by collapsed roads and bridges.",
+    "About 3.3 million people have been affected across the three worst-hit provinces \u2014 Aceh, North Sumatra and West Sumatra \u2014 and about 1.1 million have been displaced. The disaster agency's latest figures show extensive damage to public facilities: roughly 1,200 public buildings, including 219 health facilities, 581 schools, 434 places of worship, 290 office buildings and 145 bridges. Roads and communications links were severed in many areas, complicating relief efforts and slowing the delivery of aid.",
+    "The floods and landslides were triggered by Cyclone Senyar, a rare tropical storm that formed over the Malacca Strait and dumped extraordinary rain onto Sumatra's steep terrain, striking hardest on November 25 to 27. The governor of Aceh has warned that the next deaths may come not from the water but from starvation in villages rescuers have not yet reached, and the agency is still verifying casualty lists at the sub-district level.",
+    "President Prabowo Subianto, who visited hard-hit districts in Aceh, pledged the government's full support for relief and reconstruction and ordered an intensification of joint operations involving the military, police, the national search and rescue agency and the disaster agency. The same storm system battered other parts of Asia, with Sri Lanka reporting more than 400 deaths and Thailand about 180, taking the regional toll past 1,500."
+   ],
+   "src": "Reporting summarized from LDD News, Dec. 9, 2026.",
+   "url": "https://ldd.news/world-news/asia/indonesia-reels-from-deadly-floods/",
+   "audio": "https://audio.yeepost.com/indonesiafloods.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/indonesiafloods.mp3"
+  },
   "drcpause": {
    "time": "8:00 AM CST",
    "stamp": "Dec 9, 2026 \u00b7 8:00 AM CST",
@@ -14795,6 +14951,12 @@
  },
  "lists": {
   "top": [
+   "mashaba",
+   "hpdshooting",
+   "azadmayor",
+   "santafecompetent",
+   "leviscapetown",
+   "indonesiafloods",
    "drcpause",
    "izaguirre",
    "thaicambodia",
@@ -15460,6 +15622,7 @@
    "envoys"
   ],
   "business": [
+   "leviscapetown",
    "retatrutide",
    "agoa",
    "liberiaforests",
@@ -15512,6 +15675,9 @@
    "ford"
   ],
   "houston": [
+   "santafecompetent",
+   "azadmayor",
+   "hpdshooting",
    "izaguirre",
    "dhstexas",
    "abbotttexas",
@@ -15579,6 +15745,8 @@
    "foofighters"
   ],
   "world": [
+   "indonesiafloods",
+   "mashaba",
    "nimroz",
    "thaicambodia",
    "drcpause",
@@ -16382,6 +16550,12 @@
   "izaguirre": 1,
   "thaicambodia": 1,
   "nimroz": 1,
-  "retatrutide": 1
+  "retatrutide": 1,
+  "mashaba": 1,
+  "hpdshooting": 1,
+  "azadmayor": 1,
+  "santafecompetent": 1,
+  "leviscapetown": 1,
+  "indonesiafloods": 1
  }
 }
