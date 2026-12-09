@@ -1,5 +1,186 @@
 {
  "articles": {
+  "bukavumarch": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BUKAVU",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 South Kivu",
+   "title": "Thousands March in Bukavu for an Aid Corridor as War Displaces Hundreds of Thousands",
+   "dek": "Residents of the South Kivu capital demanded safe passage for food and medicine \u2014 and an end to the bombardments \u2014 as the UN warned that fighting has displaced more than 260,000 people since October.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1b/La_ville_de_Bukavu%2C_au_centre_la_cath%C3%A9drale_Notre-Dame_de_la_paix_de_Bukavu.jpg",
+   "alt": "The city of Bukavu, with the Cathedral of Our Lady of Peace at its center, in South Kivu, Democratic Republic of Congo",
+   "cap": "Bukavu, the capital of South Kivu, where thousands marched on Tuesday for a humanitarian corridor into war-hit areas. Photo: Chrispin Murhabazi C, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BUKAVU \u00b7 Dec 8, 2026",
+   "body": [
+    "Thousands of residents marched through Bukavu on Tuesday, calling for a humanitarian corridor into the war-hit areas of South Kivu and an end to the bombardments that have cut communities off from food and medicine.",
+    "Organized by civil society groups and civic movements, the march began in the city center and ended at the humanitarian coordination office, where demonstrators handed over a memorandum demanding safe aid access, civilian protection and renewed peace efforts. Many carried signs for the Banyamulenge community of Minembwe, which residents say is under a humanitarian blockade.",
+    "The United Nations said renewed fighting since October has displaced more than 260,000 people in North Kivu and Ituri, and nearly 600,000 people in South Kivu have been affected by successive waves of displacement and return since November. The UN also condemned the killing over the weekend of two drivers delivering Ebola-response supplies in Ituri, and called for an immediate de-escalation and unimpeded humanitarian access.",
+    "The march came days after the International Contact Group for the Great Lakes region \u2014 the European Union and ten partner countries \u2014 called for a humanitarian pause in eastern Congo, urging the Congolese authorities and the FRN rebel movement to open corridors and halt the FRN advance toward Uvira. The group also called on Rwanda to end military support for the FRN and withdraw its forces from Congolese territory."
+   ],
+   "src": "Reporting summarized from Africa-Press and the United Nations, Dec. 8, 2026.",
+   "url": "https://www.africa-press.net/en/policy/dr-congo-thousands-rally-in-bukavu-to-open-an-aid-corridor",
+   "audio": "https://audio.yeepost.com/bukavumarch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bukavumarch.mp3"
+  },
+  "columbusnamed": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "COLUMBUS, OHIO",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Ohio \u00b7 Top Story",
+   "title": "Woman Charged With Murder After Two Girls Killed Outside Columbus Elementary School",
+   "dek": "Police identified the suspect as 37-year-old Allesha De'One Young and named the victims, ages 12 and 14; classes are canceled Wednesday at the three schools touched by the shooting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Weinland_Park_Elementary_School.jpg/960px-Weinland_Park_Elementary_School.jpg",
+   "alt": "Weinland Park Elementary School in Columbus, Ohio",
+   "cap": "Weinland Park Elementary School in Columbus, Ohio. Two girls were killed in a shooting in the school parking lot on Tuesday. Photo: Carvalho.26, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 COLUMBUS, OHIO \u00b7 Dec 8, 2026",
+   "body": [
+    "A 37-year-old woman has been arrested on murder charges after two girls, ages 12 and 14, were shot dead outside Weinland Park Elementary School in Columbus, Ohio, on Tuesday afternoon, police said.",
+    "Columbus police identified the suspect as Allesha De'One Young and the victims as Miangel Brunner, 14, a student at Whetstone High School, and Maliaya Simpson, 12, a student at Dominion Middle School. Court records say Young admitted at police headquarters that she fired the shots, and the weapon was recovered at the scene.",
+    "Police said the shooting followed a fight between the girls and another student in the school parking lot, and called it a targeted attack. Officers stressed that it was not a school shooting: no one inside the elementary school was threatened, and the victims were students at other schools.",
+    "Columbus City Schools canceled classes for Wednesday, Dec. 9, at Whetstone High School, Dominion Middle School and Weinland Park Elementary School, and said grief counselors will be available to students and staff on Thursday."
+   ],
+   "src": "Reporting summarized from The Columbus Dispatch and USA Today, Dec. 8, 2026.",
+   "url": "https://www.dispatch.com/story/news/crime/2026/12/08/weinland-park-elementary-school-shooting-columbus/93148975007/",
+   "audio": "https://audio.yeepost.com/columbusnamed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/columbusnamed.mp3"
+  },
+  "hivusaid": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Health",
+   "title": "First Real-Data Study Finds HIV Deaths Jumped 26% in Zambia After U.S. Aid Cuts",
+   "dek": "At least 625 more people on HIV treatment died in USAID-supported regions of Zambia in the year after the funding freeze, researchers found \u2014 the first toll counted from actual records rather than projections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/White_House_wearing_AIDS_red_ribbon_on_2021_World_AIDS_Day.jpg/960px-White_House_wearing_AIDS_red_ribbon_on_2021_World_AIDS_Day.jpg",
+   "alt": "A red ribbon, the symbol of AIDS awareness, displayed on the White House on World AIDS Day",
+   "cap": "A red ribbon for AIDS awareness displayed on the White House on World AIDS Day. Photo: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 8, 2026",
+   "body": [
+    "Deaths among people living with HIV who were receiving treatment in USAID-supported regions of Zambia jumped 26 percent in the year after the United States froze foreign aid, according to the first study to measure the toll with real health records instead of projections.",
+    "The researchers, led by former USAID chief economist Dean Karlan, found at least 625 additional deaths among patients on treatment by April of this year. HIV tests fell by 173,000 in the first three months after the January 2025 shutdown \u2014 a 22 percent drop \u2014 and the share of pregnant women testing positive rose 14 percent between November 2025 and April 2026.",
+    "The study compared provinces where USAID ran HIV clinics with northern provinces covered by the U.S. Centers for Disease Control and Prevention, using Zambian clinic records. The paper was published by the National Bureau of Economic Research and has not yet been peer-reviewed.",
+    "The State Department told NPR it takes reports of rising mortality seriously, while noting the paper is a working paper that has not been peer-reviewed. An earlier modeling effort had estimated about 180,000 deaths across more than 50 countries in the first year of the cuts \u2014 a figure its author now says may have been an underestimate."
+   ],
+   "src": "Reporting summarized from NPR, Dec. 8, 2026.",
+   "url": "https://www.whro.org/2026-12-08/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts",
+   "audio": "https://audio.yeepost.com/hivusaid.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hivusaid.mp3"
+  },
+  "strattonsenate": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Senate",
+   "title": "All Three Black Women in the Senate Will Serve in Democratic Leadership",
+   "dek": "Senator-elect Juliana Stratton of Illinois was chosen by the incoming freshman class to represent them at the leadership table \u2014 the first freshman ever to hold a leadership post.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Juliana_Stratton_2023_%28cropped%29.jpg/960px-Juliana_Stratton_2023_%28cropped%29.jpg",
+   "alt": "Illinois Lieutenant Governor Juliana Stratton in 2023",
+   "cap": "Senator-elect Juliana Stratton of Illinois in 2023. She will be the first freshman senator to serve in Senate Democratic leadership. Photo: Sgt. Trenton Fouche, Illinois National Guard, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "All three Black women who will serve in the U.S. Senate next year will also serve in Senate Democratic leadership, after the incoming freshman class elected Senator-elect Juliana Stratton of Illinois as its representative on the leadership team.",
+    "Stratton, who replaces retiring Senator Dick Durbin, will be the first freshman senator ever to sit at the leadership table, in a new post created by incoming Majority Leader Chuck Schumer. She joins Senators Lisa Blunt Rochester of Delaware, the leadership team's first liaison to the House, and Angela Alsobrooks of Maryland, the deputy conference secretary.",
+    "Alsobrooks and Blunt Rochester, elected in 2024, were already the first Black women named to Senate Democratic leadership. Stratton's arrival in January will bring the number of Black women serving in the Senate at the same time to three for the first time in history.",
+    "Schumer called it the largest and most diverse leadership team in the caucus's history. Democrats are set to hold a 56-seat majority in the 120th Congress, which convenes in January."
+   ],
+   "src": "Reporting summarized from the U.S. Senate Democratic Caucus and The Washington Post, Dec. 8, 2026.",
+   "url": "https://www.democrats.senate.gov/newsroom/press-releases/freshman-class-selects-senator-elect-juliana-stratton-to-join-schumers-leadership-team",
+   "audio": "https://audio.yeepost.com/strattonsenate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/strattonsenate.mp3"
+  },
+  "trumpfedletter": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Federal Reserve",
+   "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+   "dek": "The president emailed members of the Federal Reserve's Board of Governors on Saturday evening, saying the U.S. should pay the lowest interest rate in the world \u2014 days before the central bank's decision.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Federal_Reserve_Chair_Kevin_Warsh_delivers_remarks_at_his_swearing-in_ceremony_in_the_East_Room_of_the_White_House%2C_Friday%2C_May_22%2C_2026._%28Cropped%29.jpg",
+   "alt": "Federal Reserve Chair Kevin Warsh speaking at his swearing-in ceremony at the White House in May 2026",
+   "cap": "Federal Reserve Chair Kevin Warsh at his swearing-in ceremony at the White House in May 2026. Photo: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "President Donald Trump wrote directly to members of the Federal Reserve's Board of Governors on Saturday evening to press for lower interest rates, The New York Times reported, in an unusual direct appeal days before the central bank's next decision.",
+    "The email, sent through presidential aide Natalie Harp, went to the Fed governors \u2014 the permanent members of the policy-setting committee that decides borrowing costs. In it, Trump repeated his longstanding view that the United States should pay the lowest interest rate in the world and said there was no inflation, according to people familiar with the matter.",
+    "The Federal Reserve is widely expected to raise its key interest rate on Wednesday, its second increase in three meetings, with traders putting the chance of a quarter-point rise at more than 90 percent. The central bank is in its usual communications blackout ahead of the decision.",
+    "The direct messages add to a series of public pressures on the Fed: last week Trump said Fed Chair Kevin Warsh had called him to praise the economy, while repeating that the central bank should be cutting rates, not raising them."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 8, 2026.",
+   "url": "https://politicalwire.com/2026/12/08/trump-wrote-to-fed-officials-to-push-for-lower-rates/",
+   "audio": "https://audio.yeepost.com/trumpfedletter.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumpfedletter.mp3"
+  },
+  "401krule": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Retirement",
+   "title": "Labor Department Finalizes Rule Opening 401(k)s to Private Markets and Crypto",
+   "dek": "The rule gives plan managers a legal safe harbor to add private equity, private credit and digital assets to retirement menus \u2014 a change that could reach more than 90 million Americans.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Deposit_Into_Piggy_Bank_Savings_Account_%286093700157%29.jpg/960px-Deposit_Into_Piggy_Bank_Savings_Account_%286093700157%29.jpg",
+   "alt": "A hand dropping a coin into a piggy bank",
+   "cap": "Saving for retirement. The Labor Department finalized a rule opening 401(k) plans to private-market investments. Photo: Ken Teegardin, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 8, 2026",
+   "body": [
+    "The U.S. Department of Labor on Tuesday finalized a rule that clears the way for 401(k) plans to offer private equity, private credit and digital assets such as cryptocurrency, ending a nearly yearlong effort to widen retirement investment options.",
+    "The final rule, 'Fiduciary Duties in Selecting Designated Investment Alternatives,' sets out the factors plan managers should weigh \u2014 performance, fees, liquidity, valuation, benchmarks and complexity \u2014 and gives fiduciaries who follow an objective, thorough and analytical process a safe harbor from lawsuits. The department said the change could expand investment options for more than 90 million Americans.",
+    "The rule puts 401(k) plans on equal footing with pension plans, which have long invested in private markets. It does not require any employer to offer the new options. It takes effect 65 days after publication in the Federal Register.",
+    "Critics have warned that private investments carry higher fees, less liquidity and less transparency than the mutual funds and index funds that dominate 401(k) menus. The rule carries out President Donald Trump's August 2025 executive order on access to alternative assets."
+   ],
+   "src": "Reporting summarized from the American Bankers Association Banking Journal and the U.S. Department of Labor, Dec. 8, 2026.",
+   "url": "https://bankingjournal.aba.com/2026/12/labor-department-finalizes-rule-allowing-private-market-alternative-asset-investments-in-401k-plans/",
+   "audio": "https://audio.yeepost.com/401krule.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/401krule.mp3"
+  },
+  "frankmiller": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 8, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Comics",
+   "title": "Frank Miller, the Comics Titan Behind 'The Dark Knight Returns' and 'Sin City,' Dies at 69",
+   "dek": "Miller, who gave Batman his brooding modern shape and turned '300' into a blockbuster, died Sunday in a New York hospital, his brother said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG/960px-Frank_Miller._Barcelona_Internacional_Comics_Convention%2C_2016.JPG",
+   "alt": "Comic book creator Frank Miller at the Barcelona International Comics Convention in 2016",
+   "cap": "Frank Miller at the Barcelona International Comics Convention in 2016. Photo: Ferran Cornell\u00e0, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 8, 2026",
+   "body": [
+    "Frank Miller, the comic book writer and artist who redefined Batman and helped drag superhero storytelling into a darker, more adult era, died Sunday at a hospital in New York. He was 69.",
+    "His brother Steve Miller said the cause was atherosclerotic cardiovascular disease. The death was announced Tuesday.",
+    "Miller broke into comics in the late 1970s and made his name on Marvel's Daredevil, where he created the assassin Elektra. At DC Comics, his 1986 'The Dark Knight Returns' reimagined a middle-aged Bruce Wayne coming out of retirement, and 'Batman: Year One' retold the hero's origin \u2014 two works that shaped how Batman is still drawn and filmed today.",
+    "His creator-owned work traveled just as far: the stark black-and-white crime saga 'Sin City' and the retelling of Thermopylae, '300,' both became major films, with Miller co-directing 'Sin City' alongside Robert Rodriguez."
+   ],
+   "src": "Reporting summarized from Reuters and The New York Times, Dec. 8, 2026.",
+   "url": "https://www.reuters.com/world/us/batman-sin-city-comic-book-writer-frank-miller-dies-69-2026-12-08/",
+   "audio": "https://audio.yeepost.com/frankmiller.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/frankmiller.mp3"
+  },
   "cictruth": {
    "time": "10:00 PM CST",
    "stamp": "Dec 8, 2026 \u00b7 10:00 PM CST",
@@ -13195,6 +13376,13 @@
  },
  "lists": {
   "top": [
+   "bukavumarch",
+   "columbusnamed",
+   "hivusaid",
+   "strattonsenate",
+   "trumpfedletter",
+   "401krule",
+   "frankmiller",
    "cictruth",
    "sademands",
    "icehungerstrikes",
@@ -13633,6 +13821,8 @@
    "scotus"
   ],
   "politics": [
+   "strattonsenate",
+   "columbusnamed",
    "columbussuspect",
    "icehungerstrikes",
    "iranwardeal",
@@ -13783,6 +13973,8 @@
    "envoys"
   ],
   "business": [
+   "401krule",
+   "trumpfedletter",
    "dfccongorefinery",
    "cerealrecall",
    "megaspeed",
@@ -13879,6 +14071,8 @@
    "foofighters"
   ],
   "world": [
+   "hivusaid",
+   "bukavumarch",
    "cictruth",
    "riyadhblast",
    "drcfrench13",
@@ -14088,6 +14282,7 @@
    "rtxspark"
   ],
   "culture": [
+   "frankmiller",
    "owambe2026",
    "vevoshutdown",
    "bebsondelarue",
@@ -14599,6 +14794,13 @@
   "sademands": 1,
   "icehungerstrikes": 1,
   "columbussuspect": 1,
-  "owambe2026": 1
+  "owambe2026": 1,
+  "bukavumarch": 1,
+  "columbusnamed": 1,
+  "hivusaid": 1,
+  "strattonsenate": 1,
+  "trumpfedletter": 1,
+  "401krule": 1,
+  "frankmiller": 1
  }
 }
