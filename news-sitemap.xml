@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=plateauresponse</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Tinubu Sends His Security Adviser to Plateau After Killings That Left 98 Dead</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=minembwe2</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Rebels Accuse Congo&#x27;s Army of Overnight Strikes on Three Minembwe Villages</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=coloradoreturn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Judge Orders U.S. to Bring Home a Mother It Deported to Ghana Despite a Court Order</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=eisenkotwatch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Knesset to Vote Within Hours on Eisenkot Government That Could Oust Netanyahu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=marketsslide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Stocks Slide as Rate-Hike Reality Collides With AI Worries; Dow Drops More Than 1,300</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=davidohof</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>Davido to Join Atlanta&#x27;s Black Music Walk of Fame as First Living African Inductee</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=leopardsstyle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T13:00:00-06:00</news:publication_date>
+      <news:title>DR Congo&#x27;s Leopards Named Among the New York Times&#x27; 65 Most Stylish People of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=unscrwanda</loc>
     <news:news>
       <news:publication>
@@ -2826,61 +2903,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T14:00:00-06:00</news:publication_date>
       <news:title>U.S. Charges Megaspeed Executive in Scheme to Funnel Nvidia AI Chips to China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uninquirykivu</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
-      <news:title>UN Inquiry Demands Safe Access to Witnesses as Congo Fighting Escalates in the Kivus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=metrocutbacks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
-      <news:title>Houston Riders Push Back as METRO Weighs Cutting Gulfton Buses and Trimming Route 54</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdchoice</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
-      <news:title>Houston ISD School Choice Applications Open Today for Magnet and Specialty Programs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotushearing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court Signals Support for Arizona&#x27;s Proof-of-Citizenship Voting Law</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=housefunding</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
-      <news:title>House to Vote Wednesday on Stopgap Funding Bill to Avert a Shutdown</news:title>
     </news:news>
   </url>
 </urlset>
