@@ -1,5 +1,130 @@
 {
  "articles": {
+  "unwithdrawal": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 Rwanda \u00b7 U.S.",
+   "title": "At the U.N., Washington and Paris Demand Rwanda Pull Its Troops Out of Congo \u2014 Now",
+   "dek": "One year after the Washington agreements, the U.S. and France told the Security Council that Kigali must withdraw its forces from eastern Congo immediately and without conditions, and end its support for the FRN rebels.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_UN_Security_Council_attends_a_UN_ECOWAS_meeting_%2833217575491%29.jpg/960px-The_UN_Security_Council_attends_a_UN_ECOWAS_meeting_%2833217575491%29.jpg",
+   "alt": "The United Nations Security Council chamber in New York",
+   "cap": "The United Nations Security Council chamber in New York. Photo: UK Mission to the UN New York / Lorey Campese, CC BY 2.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The United States and France demanded at the United Nations on Wednesday that Rwanda withdraw its forces from eastern Democratic Republic of Congo immediately and without preconditions, one year after Kigali committed to the pullout under the Washington peace agreements.",
+    "Jeffrey Bartos, the United States representative to the Security Council, said Kigali must honour the commitment it made when the DRC and Rwanda signed the Washington agreements a year ago, and France's ambassador J\u00e9r\u00f4me Bonnafont backed the same demand, calling on Rwanda to end its military support for the Front for the Restoration of the Nation (FRN), the rebel coalition that succeeded the AFC/M23. The Council heard the demands as the FRN pressed its advance toward Uvira, the strategic city on Lake Tanganyika, and after the International Contact Group for the Great Lakes had already called on December 5 for Rwandan forces to pull back.",
+    "Bartos also urged the Congolese government and the FRN to open humanitarian corridors and pause the fighting so aid can reach civilians in South Kivu, and warned that further sanctions were possible if the parties fail to meet their security commitments \u2014 a warning Washington first raised on December 9. Kinshasa told the Council that five of the six areas identified as hosting fighters from the FDLR militia remain under the control of the Rwandan army and former AFC/M23 forces, blocking its disarmament programme; Rwanda's envoy Robert Kayinamura countered by accusing the Congolese army of collaborating with the FDLR."
+   ],
+   "src": "Reporting summarized from Afreeque, Dec. 10, 2026.",
+   "url": "https://afreeque.com/en/news/washington-and-paris-demand-unconditional-rwandan-withdrawal",
+   "audio": "https://audio.yeepost.com/unwithdrawal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unwithdrawal.mp3"
+  },
+  "plateausoldiers": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Plateau State",
+   "title": "Plateau Survivors Say Soldiers Never Came as Priests Demand Justice",
+   "dek": "Survivors told the Associated Press that troops ignored their pleas during the Barkin Ladi attacks, as West African priests and former Vice President Atiku Abubakar demand answers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/TCCN_Chapel%2C_Bukuru%2C_Jos%2C_January_2023.jpg/960px-TCCN_Chapel%2C_Bukuru%2C_Jos%2C_January_2023.jpg",
+   "alt": "A church chapel in Bukuru, Jos, Plateau State, Nigeria",
+   "cap": "A chapel in Bukuru, Jos, Plateau State. Photo: DonCamillo, CC BY-SA 4.0. File photo \u2014 not one of the communities attacked.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Survivors of the attacks on Christian communities in Plateau State have told the Associated Press that soldiers never came to their rescue, even after pleas for help, as priests across West Africa demanded protection for vulnerable communities and justice for the dead.",
+    "\"As this attack was going on, we didn't see the presence of any security personnel to come to our rescue. And those nearby, when contacted, complained they couldn't come because they didn't have enough mobilization and fuel,\" said Emmanuel John, a survivor recovering from gunshot wounds to his back and arm. The Nigerian Army declined to answer the AP's questions about the testimony. Amnesty International says Nigerian security forces are overextended and reluctant to engage armed militias that might outgun them.",
+    "The attacks on December 4 in Barkin Ladi left at least 134 people dead, 155 injured and more than 1,950 displaced, according to the Justice, Development and Peace Commission of the Archdiocese of Jos. The Regional Union of Priests of West Africa, led by Fr. Peter Konteh, voiced \"profound sorrow, indignation and unequivocal condemnation\" of the attacks. Former Vice President Atiku Abubakar accused President Bola Tinubu of failing in his constitutional duty to protect Nigerians and demanded an inquiry into reports that distress calls went unanswered. Tinubu has ordered reinforcements and a full investigation."
+   ],
+   "src": "Reporting summarized from the Associated Press, ACI Africa and Aid to the Church in Need, Dec. 9\u201310, 2026.",
+   "url": "https://www.aciafrica.org/amp/news/25879/west-african-catholic-priests-demand-protection-and-justice-after-nigeria-attacks-leave-at-least-134-dead",
+   "audio": "https://audio.yeepost.com/plateausoldiers.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plateausoldiers.mp3"
+  },
+  "sb4arrests": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CLIFTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Texas Police Arrested at Least 48 People Under a Blocked Immigration Law. Many Were Deported.",
+   "dek": "A Texas Tribune investigation found officers made dozens of arrests under Senate Bill 4 while a court had barred it \u2014 all of them far from the border, and at least 29 of the people arrested were deported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/151209-RGV-Border-Fence-0715_%2832746015142%29.jpg/960px-151209-RGV-Border-Fence-0715_%2832746015142%29.jpg",
+   "alt": "A border fence in the Rio Grande Valley of Texas",
+   "cap": "A border fence in the Rio Grande Valley, Texas. Photo: CBP Photography, public domain. File photo.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Texas police arrested at least 48 people under the state's SB 4 immigration law while a federal court had barred officers from enforcing it, and at least 29 of those people were eventually deported, a Texas Tribune investigation has found.",
+    "The arrests, documented through police, jail and court records obtained in more than 100 public information requests, all took place in the interior of Texas \u2014 hundreds of miles from the border \u2014 undercutting the claim by the law's backers that it would be used mainly near the Texas-Mexico line. The small Clifton Police Department, with 10 full-time and reserve officers, accounted for more than 40 percent of the cases, the most of the eight agencies identified. The vast majority of those arrested were Hispanic men, most charged solely with illegal entry, and none was actually convicted of the SB 4 offence.",
+    "The first case the Tribune examined began with a parking stop in Clifton on February 22, 2025, when Officer Raymond Lazard turned a minor traffic stop into an illegal-entry arrest of Ramon Rivera \u2014 even though a federal court had blocked SB 4 at the time. Clifton Police Chief Chris Blanton said his officers did not know the law was blocked. SB 4, which makes crossing the Texas-Mexico border without permission a state crime, has only been continuously in effect since May, after the 5th U.S. Circuit Court of Appeals dismissed a challenge to it in April; police have since made at least 91 more arrests under the law in its first five months in force."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
+   "url": "https://garlandtimes.com/stories/texas-police-arrested-at-least-48-people-under-a-blocked-immigration-law-many-were-deported,2332229",
+   "audio": "https://audio.yeepost.com/sb4arrests.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sb4arrests.mp3"
+  },
+  "vouchers36750": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "36,750 Texas Families Applied for School Vouchers on the First Day",
+   "dek": "The comptroller says 36,750 applications and renewals for Texas Education Freedom Accounts arrived on the first day of enrollment for the 2027\u201328 school year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Texas_State_Capitol_-_Austin%2C_Texas_-_DSC08268.jpg/960px-Texas_State_Capitol_-_Austin%2C_Texas_-_DSC08268.jpg",
+   "alt": "The Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol in Austin. Photo: Daderot, CC0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "More than 36,000 Texas families applied for or renewed school vouchers on the first day of enrollment for the 2027\u201328 school year, the Texas comptroller's office announced, as the state's Education Freedom Account program opened its second year.",
+    "Comptroller Don Huffines said 36,750 applications and recertifications were received on the opening day. Students who enrol in participating private schools will qualify for $10,673 in funding; students with disabilities can qualify for up to $30,000, and homeschool students will receive $2,000. Applications remain open through March 4.",
+    "The total amount of funding available for student accounts will be decided by the 90th Texas Legislature, which convenes in about a month. The programme, known as Texas Education Freedom Accounts, helps families pay for private school or homeschool expenses, and this year's timetable was moved up so applications open alongside open enrolment at many school districts."
+   ],
+   "src": "Reporting summarized from the Texas Comptroller and FOX 26 Houston, Dec. 9, 2026.",
+   "url": "https://comptroller.texas.gov/about/media-center/news/20261209-comptroller-huffines-announces-successful-launch-of-year-2-texas-education-freedom-account-applications-1796772444284",
+   "audio": "https://audio.yeepost.com/vouchers36750.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vouchers36750.mp3"
+  },
+  "cpi": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business \u00b7 Economy \u00b7 U.S.",
+   "title": "Prices Fell in November for the First Time in Five Months as Gas Got Cheaper",
+   "dek": "The Consumer Price Index dipped 0.1% last month, helped by falling gasoline prices \u2014 but inflation is still running at 3.7% over the year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gasoline_prices_on_09-26-2026_in_Eugene%2C_Oregon.jpg/960px-Gasoline_prices_on_09-26-2026_in_Eugene%2C_Oregon.jpg",
+   "alt": "Gasoline prices posted at a station in Eugene, Oregon, in September 2026",
+   "cap": "Gasoline prices at a station in Eugene, Oregon, in September 2026. Photo: Rick Obst, CC BY 4.0. File photo.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Consumer prices fell in November for the first time in five months, the Bureau of Labor Statistics reported on Thursday, as tumbling gasoline prices eased the cost of living for American households.",
+    "The Consumer Price Index dipped 0.1% from October. But the relief is only partial: on an annual basis, prices are still up 3.7%, and the cost of everyday essentials has not come down. Prices for tech hardware, including computers, rose at a record 10.5% annual rate in the report.",
+    "The report lands a day after the Federal Reserve raised interest rates a quarter point \u2014 a move YEE Post reported on Wednesday \u2014 and gives the central bank a cooler inflation reading as it weighs what comes next."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/economy/us-inflation-cpi-consumer-prices-november",
+   "audio": "https://audio.yeepost.com/cpi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cpi.mp3"
+  },
   "nigeriaappeal": {
    "time": "8:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 8:00 AM CST",
@@ -18195,6 +18320,11 @@
  },
  "lists": {
   "top": [
+   "unwithdrawal",
+   "plateausoldiers",
+   "sb4arrests",
+   "vouchers36750",
+   "cpi",
    "nigeriaappeal",
    "rsfethiopia",
    "uaeinvestigator",
@@ -19023,6 +19153,7 @@
    "envoys"
   ],
   "business": [
+   "cpi",
    "sarail",
    "ramaphosatrade",
    "kennametal",
@@ -19098,6 +19229,8 @@
    "ford"
   ],
   "houston": [
+   "vouchers36750",
+   "sb4arrests",
    "hismilesexit",
    "parradeport",
    "espn975",
@@ -19194,6 +19327,8 @@
    "foofighters"
   ],
   "world": [
+   "plateausoldiers",
+   "unwithdrawal",
    "dakarrescue",
    "nairobwater",
    "uaeinvestigator",
@@ -20184,6 +20319,11 @@
   "hismilesexit": 1,
   "uscisaddress": 1,
   "dakarrescue": 1,
-  "sarail": 1
+  "sarail": 1,
+  "unwithdrawal": 1,
+  "plateausoldiers": 1,
+  "sb4arrests": 1,
+  "vouchers36750": 1,
+  "cpi": 1
  }
 }
