@@ -1,5 +1,105 @@
 {
  "articles": {
+  "deportkids": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Diaspora Practical \u00b7 Deportations",
+   "title": "Nearly 194,000 Children Have Had a Parent Deported in 18 Months, Researchers Estimate",
+   "dek": "A Brookings Institution analysis updated Wednesday counts the children behind the administration's deportation drive: about 257,000 had a parent detained, and about 30,500 were left with no parent in the United States \u2014 most of them U.S. citizens.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Border_Patrol_Agent_Provides_Water_to_Unaccompanied_Alien_Children_%2815206766285%29.jpg/960px-Border_Patrol_Agent_Provides_Water_to_Unaccompanied_Alien_Children_%2815206766285%29.jpg",
+   "alt": "A Border Patrol agent gives water to unaccompanied children",
+   "cap": "A U.S. Border Patrol agent gives water to unaccompanied children. A Brookings Institution analysis estimates about 194,000 children have had a parent deported since January 2025. Photo: U.S. Customs and Border Protection, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "About 194,000 children in the United States have had at least one parent deported since President Donald Trump returned to office, according to a Brookings Institution analysis updated on Wednesday \u2014 the first attempt to count the children behind the administration's deportation drive. About 257,000 children had a parent detained by Immigration and Customs Enforcement over the same period, and about 30,500 were left with no parent in the country.",
+    "The researchers, led by Brookings economist Tara Watson, matched detention records from the Deportation Data Project against Census Bureau data to estimate how many of the roughly 480,000 people detained after interior arrests between Jan. 20, 2025, and July 31, 2026, were parents living with minor children. About 145,000 of the children with a deported parent are U.S. citizens, the analysis found, and about 191,000 of the children with a detained parent are citizens. The researchers stress the figures are estimates, not a head count, because the government does not systematically record whether the people it detains have children.",
+    "If the pace of enforcement from May through July 2026 holds, the researchers project about 262,000 children will have had a parent deported by the end of this year. They call on the Department of Homeland Security to collect and publish accurate figures on detained and deported parents and their children, noting that no government agency is charged with monitoring what happens to the children left behind."
+   ],
+   "src": "Reporting summarized from The New York Times and the Brookings Institution, Dec. 9, 2026.",
+   "url": "https://www.brookings.edu/articles/the-administration-has-detained-480000-immigrants-what-do-we-know-about-their-children/",
+   "audio": "https://audio.yeepost.com/deportkids.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/deportkids.mp3"
+  },
+  "secondward": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Houston",
+   "title": "One Arrested, Two Sought After Shooting Near Buffalo Bayou in Houston's Second Ward",
+   "dek": "A person was shot at an apartment complex near Middle Street and Bayou Parkview Drive on Wednesday evening and is expected to survive; Houston police took one suspect into custody and are searching for two others.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Buffalo_Bayou_-_Downtown_Houston.jpg/960px-Buffalo_Bayou_-_Downtown_Houston.jpg",
+   "alt": "Buffalo Bayou in downtown Houston",
+   "cap": "Buffalo Bayou in downtown Houston. A person was shot near the bayou in the Second Ward on Wednesday evening and is expected to survive; one suspect was arrested. Photo: Bry0909, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "One person was shot near Buffalo Bayou in Houston's Second Ward on Wednesday evening, and police have arrested one suspect while searching for two others.",
+    "The shooting happened at about 7:30 p.m. near Middle Street and Bayou Parkview Drive, police said, and the person was shot at a nearby apartment complex. The victim is expected to survive, Houston police Lt. Larry Crowson said.",
+    "Police did not immediately release the names of the victim or the suspect in custody, and the investigation was continuing into the night."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KPRC 2 / Click2Houston, Dec. 9, 2026.",
+   "url": "https://fetchlens.com/story/102695-one-arrested-two-sought-after-second-ward-shooting",
+   "audio": "https://audio.yeepost.com/secondward.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/secondward.mp3"
+  },
+  "crossfire": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Justice Department",
+   "title": "Declassified FBI Report Flags 13 Employees for Possible Misconduct in Trump-Russia Probe",
+   "dek": "The White House released a nearly 450-page FBI internal affairs report on Crossfire Hurricane on Wednesday; it says agents pursued the 2016 investigation despite thin evidence and that the team intercepted Michael Flynn's calls after he became national security adviser.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/FBI_Headquarters_Building%2C_Washington%2C_D.C_LCCN2013634628.tif/lossy-page1-960px-FBI_Headquarters_Building%2C_Washington%2C_D.C_LCCN2013634628.tif.jpg",
+   "alt": "The J. Edgar Hoover Building, headquarters of the FBI, in Washington",
+   "cap": "The J. Edgar Hoover Building, headquarters of the FBI, in Washington. A newly declassified FBI internal affairs report flags 13 employees for possible misconduct in the 2016 Crossfire Hurricane investigation. Photo: Carol M. Highsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The White House on Wednesday declassified and released a nearly 450-page FBI internal affairs report on Crossfire Hurricane, the bureau's 2016 investigation into whether Donald Trump's campaign coordinated with Russia, concluding that 13 FBI employees may have engaged in misconduct and referring them for possible discipline.",
+    "The report, written by the FBI Inspection Division's Internal Affairs Section and completed in 2023, was found by FBI Director Kash Patel in a safe in the bureau's human resources department, according to a White House official. It cites investigative deficiencies tied to court proceedings, failures of supervision and, in one case, a lack of candor under oath. Front-line agents told investigators they were pressed to keep pursuing the case despite what one called extraordinarily thin proof, and that supervisors withheld exculpatory statements and overstated the reliability of former British intelligence officer Christopher Steele, whose dossier fed the investigation.",
+    "The report also says the Crossfire Hurricane team intercepted calls by Michael Flynn while he was serving as Trump's national security adviser in early 2017, though it is unclear whether the contents of the calls were monitored. The release came through the White House Government Transparency Task Force, and Senator Chuck Grassley said more material from the investigation still needs to be made public."
+   ],
+   "src": "Reporting summarized from Just the News, Fox News and the Daily Caller, Dec. 9, 2026.",
+   "url": "https://dailycaller.com/2026/12/09/fbi-probe-russiagate-hoax-unearthed-documents",
+   "audio": "https://audio.yeepost.com/crossfire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/crossfire.mp3"
+  },
+  "zinoleeskyep": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Zinoleesky's 'Euphoria' Debuts at No. 9 on Spotify's Global Top Albums Chart",
+   "dek": "The Nigerian singer's latest EP lands in the top 10 of Spotify's Top Albums Debut Global chart, another international milestone in a Detty December season packed with Afrobeats releases.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Band_performs_live_on_stage_with_bright_lights_at_music_festival_in_summer.jpg/960px-Band_performs_live_on_stage_with_bright_lights_at_music_festival_in_summer.jpg",
+   "alt": "A band performs live on stage under bright lights",
+   "cap": "A band performs live on stage. Zinoleesky's Euphoria EP debuted at No. 9 on Spotify's Top Albums Debut Global chart. Photo: Shixart1985, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 LAGOS \u00b7 Dec 9, 2026",
+   "body": [
+    "Nigerian singer Zinoleesky has scored another international milestone as his latest project, the Euphoria EP, debuted at No. 9 on Spotify's Top Albums Debut Global chart.",
+    "The global top-10 debut underlines the worldwide reception for the EP, which arrived as Zinoleesky charts his course as an independent artist. Listeners across multiple markets have embraced the project, reinforcing his standing as one of Nigeria's leading voices in the new generation of Afrobeats.",
+    "The milestone lands in the middle of the Detty December season, when Afrobeats dominates party playlists and year-end charts across Lagos, Accra and the diaspora."
+   ],
+   "src": "Reporting summarized from TooXclusive and Spotify chart data, Dec. 9, 2026.",
+   "url": "http://blog.gotchscape.com/2026/12/zinoleesky-scores-global-spotify-debut.html",
+   "audio": "https://audio.yeepost.com/zinoleeskyep.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zinoleeskyep.mp3"
+  },
   "hisddelay": {
    "time": "10:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
@@ -16830,6 +16930,10 @@
  },
  "lists": {
   "top": [
+   "deportkids",
+   "secondward",
+   "crossfire",
+   "zinoleeskyep",
    "hisddelay",
    "cubancar",
    "nigeriajournalists",
@@ -17408,6 +17512,7 @@
    "scotus"
   ],
   "politics": [
+   "crossfire",
    "abastrips",
    "stocktrade",
    "fisa702",
@@ -17657,6 +17762,7 @@
    "ford"
   ],
   "houston": [
+   "secondward",
    "hisddelay",
    "daca",
    "metrobuscharges",
@@ -17743,6 +17849,7 @@
    "foofighters"
   ],
   "world": [
+   "deportkids",
    "nigeriajournalists",
    "cubancar",
    "israelrepeal",
@@ -17997,6 +18104,7 @@
    "rtxspark"
   ],
   "culture": [
+   "zinoleeskyep",
    "raedioajebo",
    "obamasongs",
    "raedio",
@@ -18654,6 +18762,10 @@
   "cubancar": 1,
   "nigeriajournalists": 1,
   "stocktrade": 1,
-  "abastrips": 1
+  "abastrips": 1,
+  "deportkids": 1,
+  "secondward": 1,
+  "crossfire": 1,
+  "zinoleeskyep": 1
  }
 }
