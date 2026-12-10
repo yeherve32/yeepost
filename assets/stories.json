@@ -1,5 +1,160 @@
 {
  "articles": {
+  "eritreaukvisa": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Visas",
+   "title": "Britain Bars All Eritrean Visitors in a First for an Entire Country",
+   "dek": "The ban, in force from 3 p.m. London time on Thursday, covers holidays, family visits and business trips. Work, family and study visas are untouched \u2014 but relatives of Eritreans in Britain can no longer come to visit.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Asmara_City_Eritrea.jpg",
+   "alt": "Asmara, the capital of Eritrea",
+   "cap": "Asmara, the capital of Eritrea. Photo: Robel Weldeab, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Britain has suspended visitor visas for all Eritrean nationals, the first time any British government has imposed a blanket visa ban on an entire country. The Home Office announced the measure on Thursday, and it took effect at 3 p.m. London time.",
+    "The suspension covers holidays, family visits and business trips. Eritreans can still apply for work, family and study visas, and those already living in Britain keep their status and can still extend their stay or apply to settle. What they lose, for now, is the chance for relatives to visit them.",
+    "Home Secretary Shabana Mahmood said the step answers Eritrea's refusal to take back its own nationals \u2014 foreign criminals and failed asylum seekers \u2014 for enforced and escorted returns. \u201cLet this stand as a warning to other countries,\u201d she said. The ban stays in place until Eritrea shows what the Home Office called \u201csustained improvements in returns co-operation.\u201d",
+    "The government points to the Channel crossings: Eritreans are the most common nationality arriving in Britain on small boats, nearly one in six, and 6,952 Eritrean asylum seekers arrived in the year to June 2026, most of them by boat. Only 337 were returned over the same period, though about 84 percent of Eritrean asylum claims are approved \u2014 the second-highest rate of any nationality. By contrast, only 294 Eritreans received visitor visas in the year to September, about 0.01 percent of all visitors. Mahmood had warned Asmara in October that it faced the toughest visa penalties; Eritrea stopped issuing temporary travel documents for returns in March. The same threat persuaded Angola, Namibia and the Democratic Republic of Congo to co-operate, and temporary curbs on Congo were lifted once repatriation flights resumed."
+   ],
+   "src": "Reporting summarized from the BBC, The Times and Sky News, Dec. 10, 2026.",
+   "url": "https://www.thetimes.com/uk/politics/article/eritreans-banned-uk-asylum-seekers-gd9dp7ltw",
+   "audio": "https://audio.yeepost.com/eritreaukvisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eritreaukvisa.mp3"
+  },
+  "scotusthirdcountry": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Deportations",
+   "title": "Supreme Court Signals It Will Let Third-Country Deportations Stand \u2014 the Fight Is Over 24 Hours' Notice",
+   "dek": "In nearly two hours of argument, the justices pressed both sides on a policy that has sent about 29,000 migrants to 31 countries, including Cameroon, Congo and South Sudan \u2014 but the migrants' own lawyer conceded they can be sent abroad.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg/960px-Supreme_Court_of_the_United_States_%28Washington_D.C.%29.jpg",
+   "alt": "The United States Supreme Court building in Washington",
+   "cap": "The United States Supreme Court building in Washington. Photo: TgsVenom, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Supreme Court's conservative majority signalled on Wednesday that it could let President Donald Trump's third-country deportation policy stand, even as justices on both sides pressed the administration over how little warning migrants get before they are flown to countries they have never lived in.",
+    "At issue in Department of Homeland Security v. D.V.D. is a policy under which the government sends migrants to countries other than their homeland when their homeland will not take them back. Federal law has long allowed that, but only if the government makes sure the person will not be persecuted or tortured there. The Trump administration changed how that check is made: instead of letting migrants raise a fear of torture, which starts a legal review, the State Department now accepts blanket assurances from the receiving country that no one sent there will be tortured.",
+    "The sharpest exchanges were over notice. Several justices questioned the administration giving migrants as little as 24 hours \u2014 in some cases six \u2014 before removal. \u201cWhy would 24-hour bare-bones notice of the sort you're providing be sufficient?\u201d Justice Neil Gorsuch asked Solicitor General D. John Sauer. Justice Brett Kavanaugh pressed him on why 72 hours would hurt the government. Matthew Adams, the lawyer for the migrants, told the court his clients do not contest that they can be removed to a third country \u2014 the fight, he said, is over notice and a chance to be heard. In his personal opinion, he said, two weeks would be needed.",
+    "About 29,000 migrants have been sent to 31 countries under the policy, according to human rights groups, most of them to Mexico but thousands to countries in Latin America and Africa, including Cameroon, the Democratic Republic of Congo and South Sudan. Challengers say deportees, many without criminal records, have been assaulted, imprisoned or sent onward to the very countries from which immigration judges had granted them protection. The White House says only people whose home countries will not accept them are sent to third countries, including dangerous criminals and people with final removal orders. A ruling is expected by the end of June 2027."
+   ],
+   "src": "Reporting summarized from CNN and Reuters, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways",
+   "audio": "https://audio.yeepost.com/scotusthirdcountry.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusthirdcountry.mp3"
+  },
+  "unemploymentoffline": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business \u00b7 Jobs",
+   "title": "Unemployment Portals Still Down in 10 States, Including Texas, as Fed Chief Warns AI Attacks Threaten the Financial System",
+   "dek": "The sites were offline again on Thursday morning after a six-day wave of AI-enabled attacks that began Dec. 4. Federal Reserve Chair Kevin Warsh warned the same day that \u201cbad actors\u201d are using the new technology to disrupt the financial system \u2014 though he did not tie his warning to the state attacks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Texas_Workforce_Commission_%2854986345982%29.jpg/960px-Texas_Workforce_Commission_%2854986345982%29.jpg",
+   "alt": "The Texas Workforce Commission in Austin",
+   "cap": "The Texas Workforce Commission in Austin, which runs the state's unemployment portal. Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Unemployment benefit websites were offline again on Thursday morning in 10 states, including Texas, after a wave of AI-enabled cyberattacks that began last Friday. The sites were down in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, Utah and Wyoming, according to CNN.",
+    "At least 17 states have had their unemployment insurance systems targeted in the past week, and at least seven took their portals offline to protect claimants. The Associated Press, citing a government official briefed by the U.S. Labor Department, reported that the attacks drove a surge of claims filed under the names of dead people, along with unusual changes to claimants' email and banking information. The Labor Department has opened a criminal investigation.",
+    "In Texas, the Workforce Commission has not said what caused the outage, when the portal will return, or whether the reported account takeovers are connected to the shutdown. Claimants have been directed to file by phone for days.",
+    "The outages coincided with a warning from the top of the financial system. Federal Reserve Chair Kevin Warsh, speaking on Wednesday after the Fed raised its benchmark rate, said central bankers were working across the government to defend critical infrastructure against \u201cforeign actors that want to do us harm.\u201d \u201cWe're right to be concerned that bad actors are using these new technologies to disrupt the U.S. financial system,\u201d Warsh said, adding that cybersecurity comes up immediately whenever he asks bankers about the economy. He named no attacker, disclosed no breach of Fed systems, and did not refer to the state attacks in his remarks."
+   ],
+   "src": "Reporting summarized from CNN, The Associated Press and Fox News, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+   "audio": "https://audio.yeepost.com/unemploymentoffline.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unemploymentoffline.mp3"
+  },
+  "congoculture": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Diaspora \u00b7 Congo",
+   "title": "From Brussels to Tokyo, Congolese Culture Takes the Stage in Five Acts",
+   "dek": "A photography show on Kolwezi's cobalt miners opens in Brussels, Congolese gospel takes top honours in Paris, Swahili is celebrated in Japan \u2014 and Kinshasa prepares two festivals for 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Kinshasa_city_from_above%2C_2020.jpg/960px-Kinshasa_city_from_above%2C_2020.jpg",
+   "alt": "Kinshasa seen from above",
+   "cap": "Kinshasa seen from above. The city hosts the Me Ya Be dance festival in April 2027. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "From Thursday, a Brussels gallery hosts \u201cLe Congo sur le fil,\u201d an exhibition of photographs by Nathan Bushiru, a photographer born in Bukavu in 1998 and based in Lubumbashi, who turned his lens on the artisanal cobalt miners of Kolwezi. The show runs at Le Poste in partnership with G\u00e9opolis and the NGO Justice et Paix.",
+    "In France, Congolese gospel took top honours at the Shine Gospel Awards on Dec. 4 in Croissy-Beaubourg, near Paris. David Ize won Male Artist of the Year, Jonathan Gambela took Album and Worship of the Year, Priscilia Twambi won Female Artist of the Year, and the group Makoma received an honorary award.",
+    "In Japan, Swahili \u2014 one of the Democratic Republic of Congo's four national languages \u2014 was celebrated at the 36th Swahili Speech Contest, held Nov. 29 at Soka University with representatives of the Congolese embassy in attendance. The contest promotes Swahili and cultural exchange between Africa and Japan.",
+    "Back home, Kinshasa is preparing two festivals. The Jacques Bana Yanga Company announced the 16th edition of the Me Ya Be International Dance Festival for April 15\u201329, 2027, with more than 10 countries expected. And organisers of the Gungu National Festival, in a statement on Dec. 9, asked for the release of 245,000 dollars to cover the commitments of the festival's 26th edition, according to coordinator C\u00e9lestin Faso Mushigo."
+   ],
+   "src": "Reporting summarized from CGDC \u2014 La Voix de la Diaspora, Dec. 10, 2026.",
+   "url": "https://cgdc-rdc.com/articles/629e54f7-2cc5-4e98-997c-f02a728e1aa5?lang=en",
+   "audio": "https://audio.yeepost.com/congoculture.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoculture.mp3"
+  },
+  "seoulimpeach": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SEOUL",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 South Korea",
+   "title": "South Korea's Parliament Impeaches Its Top Judge for the First Time in Modern History",
+   "dek": "Chief Justice Jo Hee-de was suspended 169\u20134 after a bitter fight over martial-law cases. The Constitutional Court now has 180 days to decide whether to remove him \u2014 but he turns 70, the mandatory retirement age, in June.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg/960px-Korea-Seoul-Yeouido-National_Assembly_Building-01.jpg",
+   "alt": "The National Assembly Building in Yeouido, Seoul",
+   "cap": "The National Assembly Building in Yeouido, Seoul. Photo: Alain Seguin, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "South Korea's parliament voted on Thursday to impeach Supreme Court Chief Justice Jo Hee-de, the first time in the country's modern history that a chief justice has been impeached. The motion passed 169 to 4, with three abstentions and four invalid ballots, in a vote attended by 180 of the National Assembly's 299 members.",
+    "The ruling Democratic Party pushed the motion through despite a boycott and a physical attempt by the main opposition People Power Party to block the vote. Opposition lawmakers staged a sit-in at the chamber entrance from Wednesday afternoon, and several were hurt in scuffles with parliamentary security.",
+    "Jo, 69, is suspended from his duties while the Constitutional Court tries the case. The court has up to 180 days to rule, and removing him requires the votes of at least six justices. Senior Justice Cheon Dae-yeob serves as acting chief justice in the meantime. The proceedings could run past June, when Jo reaches the mandatory retirement age of 70.",
+    "The motion cited six grounds, including Jo's alleged failure to protect judicial independence during the martial-law bid and alleged irregularities in handling President Lee Jae-myung's election-law case, along with a standoff over his refusal to name a new Supreme Court justice nominee after the presidential office rejected his recommendation. The dispute turns on how the courts have handled cases linked to former President Yoon Suk Yeol's December 2024 martial-law declaration. Jo called the grounds unjust and warned they risk infringing on the independence of judicial power."
+   ],
+   "src": "Reporting summarized from Reuters and Yonhap, Dec. 10, 2026.",
+   "url": "https://www.reuters.com/world/asia-pacific/south-korea-parliament-votes-impeach-supreme-court-chief-justice-2026-12-10/",
+   "audio": "https://audio.yeepost.com/seoulimpeach.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/seoulimpeach.mp3"
+  },
+  "cooperiran": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Iran",
+   "title": "Top U.S. Commander Warned 13 Days Before the Iran War: There Was No Plan for the Day After",
+   "dek": "Adm. Brad Cooper's Feb. 15 email, newly disclosed by The New York Times, laid out four ways the war could end \u2014 and called a friendly Iran the least likely. Ten months on, the war has landed on one of the two outcomes he warned Washington to fear.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/USS_Abraham_Lincoln_%28CVN-72%29_underway_in_the_Atlantic_Ocean_on_30_January_2019_%28190130-N-PW716-1312%29.JPG/960px-USS_Abraham_Lincoln_%28CVN-72%29_underway_in_the_Atlantic_Ocean_on_30_January_2019_%28190130-N-PW716-1312%29.JPG",
+   "alt": "The aircraft carrier USS Abraham Lincoln underway in the Atlantic Ocean",
+   "cap": "The aircraft carrier USS Abraham Lincoln underway in 2019. Adm. Cooper proposed a surrender ceremony aboard the carrier if the war ended. Photo: U.S. Navy / Mass Communication Specialist 3rd Class Clint Davis, public domain.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Thirteen days before the United States and Israel went to war with Iran, the American commander who would run the war warned the president's senior advisers that there was no viable plan for what would come after the strikes. The previously undisclosed email, dated Feb. 15, was reviewed by The New York Times and reported on Wednesday.",
+    "Adm. Brad Cooper, the head of U.S. Central Command, wrote to the White House at the request of Gen. Dan Caine, the chairman of the Joint Chiefs of Staff. At Defense Secretary Pete Hegseth's direction, the message was forwarded to Vice President JD Vance, Secretary of State Marco Rubio and Chief of Staff Susie Wiles. It is not clear whether President Trump himself saw it.",
+    "\u201cIf strikes against Iran are ordered, I believe we need a more rigorous planning effort on how we proactively pursue desired end state(s) that U.S.G. is seeking,\u201d Cooper wrote in the message, headed \u201cDAY AFTER THOUGHTS/RECOMMENDATION.\u201d \u201cOtherwise, we risk being left in a position that could be ugly,\u201d he warned \u2014 with either \u201ca new really bad Iran\u201d or \u201ca long-simmering conflict and failed state.\u201d He laid out four possible outcomes: a popular uprising producing a friendly Iran, which he called the most unlikely; a harder-line regime surviving; a collapse into a failed state; or a weakened, pragmatic Iran willing to negotiate, which he called the most desirable and attainable \u2014 but only if Washington acted proactively to shape it. \u201cRight now (to my knowledge), there is NO plan that has viability to shape our desired outcomes,\u201d he wrote. He even urged planning for \u201can official surrender or truce ceremony at a venue of our choosing, i.e. U.S.S. Abraham Lincoln.\u201d",
+    "Ten months later, the war has landed on one of the two outcomes Cooper warned about. A hard-line regime remains in place under a new supreme leader, Mojtaba Khamenei, the slain leader's son, named on March 8; hostilities are still flaring and no diplomatic solution is in sight. Cooper also warned against repeating \u201cthe mistakes of de-Baathification\u201d and noted that the Islamic Revolutionary Guard Corps \u201cis critical to almost every aspect of governing Iran and will endure in some form.\u201d Mr. Trump, meanwhile, has rejected calls to pull American troops out of the war, as Congress debates whether to keep paying for it."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 9, 2026, via Iran Times.",
+   "url": "https://www.irantimes.com/news/top-commander-pushed-for-more-planning-in-secret-message-before-war",
+   "audio": "https://audio.yeepost.com/cooperiran.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cooperiran.mp3"
+  },
   "iceattic": {
    "time": "10:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
@@ -18473,6 +18628,12 @@
  },
  "lists": {
   "top": [
+   "eritreaukvisa",
+   "scotusthirdcountry",
+   "unemploymentoffline",
+   "congoculture",
+   "seoulimpeach",
+   "cooperiran",
    "iceattic",
    "pearsallstrike",
    "hinojosaice",
@@ -19117,6 +19278,8 @@
    "scotus"
   ],
   "politics": [
+   "scotusthirdcountry",
+   "eritreaukvisa",
    "uscisaddress",
    "shutdownlurch",
    "visavargas",
@@ -19312,6 +19475,7 @@
    "envoys"
   ],
   "business": [
+   "unemploymentoffline",
    "cpi",
    "sarail",
    "ramaphosatrade",
@@ -19490,6 +19654,8 @@
    "foofighters"
   ],
   "world": [
+   "cooperiran",
+   "seoulimpeach",
    "f16lockon",
    "kinshasacritique",
    "plateausoldiers",
@@ -19768,6 +19934,7 @@
    "rtxspark"
   ],
   "culture": [
+   "congoculture",
    "coblagos",
    "flavourmmuo",
    "twobabafaze",
@@ -20495,6 +20662,12 @@
   "hinojosaice": 1,
   "kinshasacritique": 1,
   "f16lockon": 1,
-  "vopakdeerpark": 1
+  "vopakdeerpark": 1,
+  "eritreaukvisa": 1,
+  "scotusthirdcountry": 1,
+  "unemploymentoffline": 1,
+  "congoculture": 1,
+  "seoulimpeach": 1,
+  "cooperiran": 1
  }
 }
