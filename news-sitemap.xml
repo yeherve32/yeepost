@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=kogischool</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
+      <news:title>Gunmen Kill a Teacher and Abduct 25 Students in Attack on a School in Nigeria&#x27;s Kogi State</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=waterforward</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
+      <news:title>Fifteen African Countries Present Water Plans in Abu Dhabi as World Bank Pushes a $10 Billion Water Drive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonrent</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
+      <news:title>Houston-Area Rents Fall About 2 Percent From Last Year as New Apartments Pile Up</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nvidia10q</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
+      <news:title>Nvidia Files Its Delayed Quarterly Report, Warning of Probes, Lawsuits and Possible Export Penalties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lululemon</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
+      <news:title>Lululemon Will Quit Selling Shoes as U.S. Sales Slump and It Cuts Its Outlook Again</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=dojjudges</loc>
     <news:news>
       <news:publication>
@@ -2793,94 +2848,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
       <news:title>Congress Reaches Deal on Aviation Safety Bill After the 2025 Midair Collision That Killed 67</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=eurwandahub</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>Five European Nations Want to Send Rejected Asylum Seekers to Rwanda. The Last Time It Was Tried, Almost No One Stayed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=canadaoust</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>U.S. Plans to Remove Canada&#x27;s Military From Key American-Led Exercises, The Times Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=acafraud</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>31 Charged in $730 Million Health Insurance Fraud; Prosecutors Say Some Wore Wigs to Get Broker Licenses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=roscoes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>Roscoe&#x27;s House of Chicken &#x27;N Waffles Closes All Six Restaurants After 51 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hudsonvatican</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>Jennifer Hudson Sings Aretha Franklin for Pope Leo XIV — and Gets Him to Spell &#x27;Respect&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=stormshadow</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>Britain Will Send Ukraine More Storm Shadow Missiles From January, Burnham Says as Zelenskyy Visits London</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texansanderson</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>DeMeco Ryans Stands by Dropping Will Anderson Jr. Into Coverage on the Play That Cost the Texans the Game</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kratomban</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
-      <news:title>DEA Bans Concentrated Synthetic Kratom Chemicals, but Spares the Leaf</news:title>
     </news:news>
   </url>
 </urlset>
