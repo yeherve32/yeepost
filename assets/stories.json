@@ -1,5 +1,130 @@
 {
  "articles": {
+  "hisddelay": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "Houston ISD's Elected Trustees Urge State Board to Delay Vote on Superintendent Mike Miles' Resignation",
+   "dek": "The elected trustees say they have been shut out of the process and want the state-appointed Board of Managers to hold off on Thursday's vote on Miles' resignation and an interim replacement \u2014 hours after Miles sent principals a farewell letter defending his reforms.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/HoustonLamarHighSchool.JPG/960px-HoustonLamarHighSchool.JPG",
+   "alt": "Lamar High School in Houston",
+   "cap": "Lamar High School in Houston. Houston ISD's elected trustees want the state-appointed board to delay Thursday's vote on Superintendent Mike Miles' resignation. Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 HOUSTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Houston ISD's elected trustees urged the state-appointed Board of Managers on Wednesday to postpone votes on Superintendent Mike Miles' resignation and the appointment of an interim superintendent, escalating a power struggle over who runs Texas' largest school district. The votes are on the board's closed-session agenda for its Thursday meeting.",
+    "The trustees, who held a press conference at 5 p.m. on Wednesday, said they had been kept out of the conversations and had not seen the resignation agreement or been told who might be appointed. Trustee Felicity Pereyra said Miles could leave midyear without a payout, but the managers could instead use a separate release agreement that includes severance.",
+    "Miles, who was appointed when the state took over the district in June 2023, confirmed to The Texas Tribune by text that he plans to resign, and sent principals a farewell letter on Wednesday urging them to protect the reforms he says transformed the district and warning that \u201crumors and false narratives\u201d will emerge in the coming years. The district told families on Dec. 4 that the board would consider his resignation, and the board of managers has begun preparing for the elected board to resume control as early as January."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Houston Public Media and The Texas Tribune, Dec. 9, 2026.",
+   "url": "https://www.kansascitydailytribune.com/stories/power-struggle-at-houston-isd-elected-trustees-urge-state-appointed-board-to-back-off,2329558",
+   "audio": "https://audio.yeepost.com/hisddelay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisddelay.mp3"
+  },
+  "cubancar": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BANGUI",
+   "cat": "world",
+   "kicker": "World \u00b7 Diaspora Practical \u00b7 Deportations",
+   "title": "\u2018We Fear for Our Lives\u2019: Cubans Deported by the U.S. to Central African Republic Say They Are Stranded Without Papers",
+   "dek": "Nine Cubans sent to a country they had never set foot in say they have no visas, no legal status and no passports \u2014 and that armed patrols demand $100 to $200 every time they step outside.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bangui_Shopping_District.jpg/960px-Bangui_Shopping_District.jpg",
+   "alt": "A shopping district in Bangui, capital of the Central African Republic",
+   "cap": "A shopping district in Bangui, the capital of the Central African Republic, where Cuban deportees say they are stranded without papers or legal status. Photo: Afrika Force, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BANGUI \u00b7 Dec 9, 2026",
+   "body": [
+    "Nine Cuban migrants deported by the United States to the Central African Republic say they have been left stranded in the capital, Bangui, with no visas, no documents and no clear legal status, according to a BBC investigation published on Wednesday. Eight of the nine said they had been given no paperwork explaining their status, and four said their passports were still in the United States.",
+    "The deportees are being held in three guesthouses used as holding facilities, behind razor wire and under a nighttime curfew. They told the BBC that leaving the premises was risky because armed security patrols stop migrants who cannot show documents and demand money. \u201cThe day-to-day here is precarious, everything is full of uncertainty, we have fear for our lives,\u201d Eric Gonzalez-Pe\u00f1a, one of the deportees, told the BBC. He said he was shackled on a deportation flight from Texas in October after fleeing Cuba seven years earlier. The U.S. State Department rates the Central African Republic \u201cLevel 4 \u2014 Do Not Travel,\u201d warning of violent crime, kidnapping and terrorism.",
+    "The removals are part of the Trump administration's third-country deportation program, under which more than 25,000 people have been sent to countries where they have no ties since early 2025, the BBC reported. On Wednesday the U.S. Supreme Court heard arguments in a challenge to the policy, which asks whether people must be told where they are being sent and given a fair chance to object. A separate account published by USA TODAY described Yasmany Moreno, a Cuban who lived in Florida for nearly a decade, being jailed on arrival in the Central African Republic after a 36-hour flight with stops in Senegal and Sierra Leone."
+   ],
+   "src": "Reporting summarized from BBC News Africa and USA TODAY, Dec. 9, 2026.",
+   "url": "https://montageafrica.com/2026/12/09/we-fear-for-our-lives-cuban-migrants-deported-by-us-to-africa-left-in-limbo/",
+   "audio": "https://audio.yeepost.com/cubancar.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cubancar.mp3"
+  },
+  "nigeriajournalists": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Press Freedom",
+   "title": "Two Nigerian Journalists Granted Bail After a Month in Custody Over Reports on Government Spending",
+   "dek": "Fisayo Soyombo and Daniel Ojukwu face cyberstalking charges under Nigeria's Cybercrimes Act for 2023 reporting on alleged misuse of public funds \u2014 a case press advocates call a warning ahead of January's election.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AbujaNationalMosque.jpg/960px-AbujaNationalMosque.jpg",
+   "alt": "The National Mosque in Abuja, Nigeria",
+   "cap": "The National Mosque in Abuja, where a Federal High Court granted bail to two Nigerian investigative journalists after about a month in custody. Photo: Shiraz Chakera, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 ABUJA \u00b7 Dec 9, 2026",
+   "body": [
+    "A Federal High Court in Abuja granted bail on Tuesday to two Nigerian investigative journalists who had spent about a month in custody over articles alleging irregularities in government spending, the BBC reported. Fisayo Soyombo, founder of the Foundation for Investigative Journalism, and reporter Daniel Ojukwu were released to their lawyers on bond for 48 hours while they meet their bail conditions.",
+    "The two face cyberstalking charges under Section 24(2)(a) of Nigeria's Cybercrimes Act, linked to reporting published nearly three years ago. Ojukwu faces five counts and Soyombo one, each carrying up to 10 years in prison or a fine of at least 25 million naira. Both deny the allegations. They were first charged with 12 counts, including criminal defamation and conspiracy; prosecutors dropped seven after the defence challenged the court's jurisdiction.",
+    "The case began in October 2023, when Ojukwu visited a primary school in Lagos where government records showed six classrooms and a skills-acquisition centre should have been built. He reported that 147.1 million naira \u2014 about \u00a380,000 \u2014 had been paid to a company, Enseno Global Ventures Limited, yet the promised facilities were not there. Adejoke Orelope-Adefulire, the presidential aide whose office's spending the reporting examined, disputes the allegations; her lawyer told the BBC the contracts were competitively tendered and contractors were paid only after completing the work. Ojukwu, who has asthma, collapsed in court on Dec. 1 and was carried out unconscious on a stretcher. The Committee to Protect Journalists says it has identified at least 17 journalists detained or charged under the amended law, and the case is being watched closely ahead of Nigeria's presidential election in January 2027."
+   ],
+   "src": "Reporting summarized from BBC News Africa, Dec. 9, 2026.",
+   "url": "https://www.cinnamon.news/article/they-exposed-alleged-corruption-now-two-nigerian-journalists/",
+   "audio": "https://audio.yeepost.com/nigeriajournalists.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriajournalists.mp3"
+  },
+  "stocktrade": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress",
+   "title": "House Votes 296-126 to Ban Top Officials From Buying Stocks",
+   "dek": "The Stop Insider Trading Act would bar members of Congress, the president, the vice president and Supreme Court justices \u2014 and their families \u2014 from buying individual stocks, but it still faces an uncertain path in the Senate.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/New_York_Stock_Exchange_Broad_Street_facade.jpg/960px-New_York_Stock_Exchange_Broad_Street_facade.jpg",
+   "alt": "The facade of the New York Stock Exchange on Broad Street",
+   "cap": "The New York Stock Exchange on Broad Street. The House voted 296-126 to bar top government officials from buying individual stocks. Photo: Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The House of Representatives passed legislation on Wednesday to ban lawmakers, presidents, vice presidents and Supreme Court justices from buying individual stocks, responding to longstanding voter concerns about insider trading by senior government officials. The Stop Insider Trading Act, sponsored by Rep. Bryan Steil, Republican of Wisconsin and chairman of the House Administration Committee, passed 296-126, with 83 Democrats joining nearly all Republicans, in one of Steil's final victories before he leaves office at the end of the year.",
+    "The bill would prohibit the covered officials \u2014 along with their spouses and dependent children \u2014 from buying publicly traded stocks while in office, and would require at least seven days' advance public notice of any sale, with penalties for failing to comply. Officials could still hold stocks they already own, and diversified funds would be exempt. The measure would take effect 180 days after enactment.",
+    "A more far-reaching alternative from Rep. Anna Paulina Luna, Republican of Florida, fell short the same day, receiving 242 votes to 177 \u2014 below the two-thirds support it needed under the fast-track procedure. Her bill would have covered a wider range of officials and barred trades in cryptocurrencies and other products. The Steil bill now moves to the Senate, where it faces an uncertain future with just weeks remaining before a new Congress is seated."
+   ],
+   "src": "Reporting summarized from The Associated Press, Reuters and NPR, Dec. 9, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
+   "audio": "https://audio.yeepost.com/stocktrade.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/stocktrade.mp3"
+  },
+  "abastrips": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Education",
+   "title": "Education Department Strips the American Bar Association of Its Power to Accredit Law Schools",
+   "dek": "The department ended the ABA's 74-year role as the federally recognized law-school accreditor, effective immediately, saying its accreditation arm lacked independence and was too slow to drop diversity requirements.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Reading_Room%2C_Langdell_Hall%2C_Harvard_University%2C_Cambridge_MA.jpg/960px-Reading_Room%2C_Langdell_Hall%2C_Harvard_University%2C_Cambridge_MA.jpg",
+   "alt": "The Reading Room of Langdell Hall at Harvard Law School",
+   "cap": "The Reading Room of Langdell Hall at Harvard Law School. The Education Department ended the American Bar Association's 74-year role as the federally recognized accreditor of law schools. Photo: John Phelan, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The U.S. Department of Education on Wednesday stripped the American Bar Association of its authority to accredit law schools, ending a role the organization has held for 74 years. In a letter, Under Secretary of Education Nicholas Kent told the ABA that its status as the government's designated law school accreditor was \u201cterminated, effective immediately.\u201d",
+    "The department said it found 26 instances in which the ABA violated federal regulations, faulting its accreditation division for lacking sufficient independence from the association's other entities and for being too slow to repeal diversity, equity and inclusion requirements. The move follows an April 2025 executive order in which President Donald Trump directed Education Secretary Linda McMahon to consider suspending or terminating the ABA's federal recognition; department staff had recommended denying its renewal application in August.",
+    "Law schools will have 18 months to secure alternative accreditation, and students will keep their eligibility for federal student aid during the transition, the department said. Most law schools also hold accreditation through their universities or regional agencies. The ABA's accreditation council said the revocation has no legal basis and would be appealed."
+   ],
+   "src": "Reporting summarized from The Associated Press, Reuters, CNN and The Wall Street Journal, Dec. 9, 2026.",
+   "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+   "audio": "https://audio.yeepost.com/abastrips.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/abastrips.mp3"
+  },
   "daca": {
    "time": "9:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 9:00 PM CST",
@@ -16705,6 +16830,11 @@
  },
  "lists": {
   "top": [
+   "hisddelay",
+   "cubancar",
+   "nigeriajournalists",
+   "stocktrade",
+   "abastrips",
    "daca",
    "grandinga",
    "israelrepeal",
@@ -17278,6 +17408,8 @@
    "scotus"
   ],
   "politics": [
+   "abastrips",
+   "stocktrade",
    "fisa702",
    "pardonreview",
    "stocktrading",
@@ -17525,6 +17657,7 @@
    "ford"
   ],
   "houston": [
+   "hisddelay",
    "daca",
    "metrobuscharges",
    "houstonrent",
@@ -17610,6 +17743,8 @@
    "foofighters"
   ],
   "world": [
+   "nigeriajournalists",
+   "cubancar",
    "israelrepeal",
    "ghanadrug",
    "sudanhamdok",
@@ -18514,6 +18649,11 @@
   "daca": 1,
   "grandinga": 1,
   "israelrepeal": 1,
-  "fisa702": 1
+  "fisa702": 1,
+  "hisddelay": 1,
+  "cubancar": 1,
+  "nigeriajournalists": 1,
+  "stocktrade": 1,
+  "abastrips": 1
  }
 }
