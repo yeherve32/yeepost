@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://yeepost.com/?story=congounsc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:00:00-06:00</news:publication_date>
-      <news:title>U.S. and France Demand Rwanda Pull Its Troops Out of Congo — Now, and Without Conditions</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://yeepost.com/?story=essenceatlanta</loc>
     <news:news>
       <news:publication>
