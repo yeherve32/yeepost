@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=eritreaukvisa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>Britain Bars All Eritrean Visitors in a First for an Entire Country</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusthirdcountry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>Supreme Court Signals It Will Let Third-Country Deportations Stand — the Fight Is Over 24 Hours&#x27; Notice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unemploymentoffline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>Unemployment Portals Still Down in 10 States, Including Texas, as Fed Chief Warns AI Attacks Threaten the Financial System</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congoculture</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>From Brussels to Tokyo, Congolese Culture Takes the Stage in Five Acts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=seoulimpeach</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>South Korea&#x27;s Parliament Impeaches Its Top Judge for the First Time in Modern History</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cooperiran</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
+      <news:title>Top U.S. Commander Warned 13 Days Before the Iran War: There Was No Plan for the Day After</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=iceattic</loc>
     <news:news>
       <news:publication>
@@ -2804,61 +2870,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
       <news:title>Wizkid and Ayra Starr to Close Flytime Fest as Lagos Counts Down to Detty December</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigerians157</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
-      <news:title>157 Nigerians Now Listed by U.S. for Deportation in &#x27;Worst of the Worst&#x27; Register</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hrwiceforce</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
-      <news:title>Human Rights Watch Says ICE Repeatedly Used Excessive Force as Arrests Surged</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fedmeeting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
-      <news:title>Fed Opens Its Final Meeting of 2026 With a Rate Hike All but Certain for Wednesday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdownvote</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
-      <news:title>Senate Postpones Shutdown Vote as House Republicans Prepare a Narrower Funding Plan</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=microsoftai</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T11:00:00-06:00</news:publication_date>
-      <news:title>Microsoft Urges Congress to Ban the Most Dangerous AI Before a &#x27;Crisis&#x27;</news:title>
     </news:news>
   </url>
 </urlset>
