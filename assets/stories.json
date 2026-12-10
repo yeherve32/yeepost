@@ -1,5 +1,140 @@
 {
  "articles": {
+  "sudanstarvation": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "world",
+   "kicker": "World \u00b7 Sudan \u00b7 Africa",
+   "title": "Starvation Is Being Used as a Weapon of War in Sudan, Investigators Warn",
+   "dek": "A new investigation blames both Sudan's army and the RSF for exploiting hunger \u2014 with the siege of El Fasher the clearest case \u2014 as the U.N. warns new famine declarations are near.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/ElFasherDarfurSudan_RomanDeckert18022015.jpg/960px-ElFasherDarfurSudan_RomanDeckert18022015.jpg",
+   "alt": "Women displaced by the conflict sell charcoal at a market in El Fasher, North Darfur",
+   "cap": "Women displaced by the conflict sell charcoal at a market in El Fasher, North Darfur, in 2015. Photo: Roman Deckert, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Starvation is being used as a weapon of war in Sudan, investigators have warned, in findings that blame both sides of the country's civil war for turning hunger into a tactic against civilians.",
+    "The investigation, by the Centre for Information Resilience, says the government-aligned Sudanese Armed Forces exploited food shortages, but judges their paramilitary enemies, the Rapid Support Forces, even more culpable. Researchers drew on satellite imagery, social media posts and on-the-ground accounts from civilians and aid workers.",
+    "The clearest case, the report says, is the Rapid Support Forces' siege of El Fasher, the capital of North Darfur state. From May 2024 until late October 2025, the paramilitary group carried out what investigators call a deliberate and discriminatory campaign of siege and starvation against civilians in the city and the areas around it, trapping an estimated 260,000 people, half of them children. Residents were reduced to eating livestock feed and animal skins, and staple grains cost up to 460 percent more in El Fasher than elsewhere in Sudan. Famine was declared in the city in September 2025.",
+    "The report documents 94 attacks on civilian infrastructure during the siege, hitting hospitals, markets, residential areas, displacement camps and water and power facilities, and authenticated videos of RSF fighters threatening to block food deliveries. It says such acts engage the legal prohibitions on starving civilians as a method of warfare under international humanitarian law.",
+    "Britain's Africa minister, Kirsty McNeill, called the use of starvation an affront to shared humanity, saying hunger had become a deliberate tactic inflicted on innocent civilians rather than an inevitable consequence of war. Senior United Nations officials warned this week that new areas of Sudan are expected to be declared at risk of famine shortly. In an interview published on Thursday, RSF leader Mohamed Hamdan Dagalo acknowledged abuses in El Fasher but denied personal responsibility and said his forces had punished perpetrators."
+   ],
+   "src": "Reporting summarized from The Guardian, via LiveDigest, Dec. 10, 2026.",
+   "url": "https://livedigest.news/world/starvation-weapon-of-war-sudan",
+   "audio": "https://audio.yeepost.com/sudanstarvation.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudanstarvation.mp3"
+  },
+  "uncongosexual": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 United Nations",
+   "title": "U.N. Condemns Sexual Violence and Forced Returns in Eastern Congo as Aid Falls Short",
+   "dek": "The U.N. mission chief told the Security Council that 95 cases of conflict-related sexual violence were recorded since September \u2014 and that displaced people are being sent back into combat zones.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Indonesian_MONUSCO_Peacekeepers_have_a_discussion_with_a_local_during_a_Patrol_in_Ituri_Province.jpg/960px-Indonesian_MONUSCO_Peacekeepers_have_a_discussion_with_a_local_during_a_Patrol_in_Ituri_Province.jpg",
+   "alt": "Indonesian MONUSCO peacekeepers talk with a local resident during a patrol in Ituri Province",
+   "cap": "Indonesian MONUSCO peacekeepers talk with a local resident during a patrol in Ituri Province in April 2025. Photo: MONUSCO Photos, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The United Nations has condemned sexual violence and the forced return of displaced people to combat areas in eastern Democratic Republic of Congo, warning that the most vulnerable are paying the heaviest price as fighting spreads.",
+    "James Swan, the head of the U.N. mission in Congo, MONUSCO, told the Security Council in New York on Wednesday that the U.N. Joint Human Rights Office had recorded 95 cases of conflict-related sexual violence since he last briefed the Council in September. The victims are women and girls, and the real number is higher, he warned, because such violence is systematically under-reported and many cases are never documented.",
+    "Swan pointed to two other practices: the destruction of civilians' livelihoods, and the forced return, to places where fighting is under way, of people who had fled in search of shelter and protection. These violations of international humanitarian law must stop, he said, though in the remarks reported he did not say who was responsible for sending displaced people back, or where it had happened.",
+    "Aid is not keeping up, Swan told the Council. The 2026 humanitarian response plan is only 53 percent funded \u2014 enough to help 8.1 million of the 18.5 million people in need across the country, fewer than half. A real cessation of hostilities would make it easier for aid workers to reach the people most at risk, he added, naming among other places Minembwe, in the highlands of South Kivu, and Walikale, in North Kivu.",
+    "In Geneva on the same day, the U.N. High Commissioner for Human Rights, Volker T\u00fcrk, said at his end-of-year press conference that the U.N. is worried by the advance towards Uvira, a South Kivu town on the shore of Lake Tanganyika, by the Front for the Refoundation of the Nation, the rebel movement led by former president Joseph Kabila. Nearly 600,000 people in South Kivu have been affected since November by successive waves of displacement and return, the U.N. says, and renewed fighting has driven more than 260,000 people from their homes in North Kivu and Ituri since October. The violence is also weighing on the fight against the Ebola epidemic in the east, with medical and aid workers coming under fire. The Security Council is due to decide on renewing MONUSCO's mandate before December 20."
+   ],
+   "src": "Reporting summarized from KivuMedia, Dec. 10, 2026.",
+   "url": "https://www.kivumedia.com/en/eastern-drc-un-condemns-sexual-violence-and-forced-return-of-displaced-people-to-combat-areas/",
+   "audio": "https://audio.yeepost.com/uncongosexual.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/uncongosexual.mp3"
+  },
+  "rsfjournalists": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "world",
+   "kicker": "World \u00b7 Press Freedom",
+   "title": "35 Journalists Killed Worldwide in 2026, the Fewest in 20 Years \u2014 but RSF Warns the Drop Is Misleading",
+   "dek": "Reporters Without Borders counted 35 work-related killings in the year to December 1, down 49 percent \u2014 yet 474 journalists are detained and drones are now the main threat in war zones.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Post-election_press_conference%2C_Ankara%2C_15_May_2023.jpg/960px-Post-election_press_conference%2C_Ankara%2C_15_May_2023.jpg",
+   "alt": "Journalists with cameras at a post-election press conference in Ankara in 2023",
+   "cap": "Journalists with cameras at a post-election press conference in Ankara in 2023. Photo: OSCE Parliamentary Assembly, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Thirty-five journalists were killed worldwide because of their work in the year to December 1, 2026, the lowest toll in 20 years, Reporters Without Borders said on Wednesday \u2014 though the press freedom group warned the decline masks persistent threats.",
+    "The annual round-up from the Paris-based organisation, known as RSF, counts 35 journalists, including professionals, non-professionals and media contributors, killed between December 1, 2025, and December 1, 2026, for seeking to report the news \u2014 a figure down 49 percent from the previous year. The October 2025 ceasefire in Gaza was the main reason battlefield deaths fell so sharply, RSF said, and the drop is misleading because unusually heavy losses in 2023 to 2025 inflated the earlier totals.",
+    "Latin America was the most dangerous region in 2026, accounting for 18 of the 35 deaths, or 51 percent, with Mexico the deadliest single country at nine journalists killed. Five journalists were killed in 11 days in November alone, including three in Latin America, a reminder that the danger has not gone away.",
+    "The report also warns of new threats. Drones now account for most journalist attacks in Ukraine and have been used against reporters in the Middle East, while at least 451 journalists covering protests were obstructed or subjected to physical violence in 28 countries during 2026. In France, RSF documented 83 journalists and media professionals subjected to violence, threats or attempts to obstruct their reporting between September 29 and November 21.",
+    "As of December 1, RSF counted 474 journalists deprived of their freedom worldwide, including 116 in China, 49 in Russia \u2014 among them 28 foreign nationals, 27 of them Ukrainian and one Japanese \u2014 while Israel detained 22 Palestinian journalists. The organisation also listed 16 hostages held by non-state actors and 141 missing people, including 50 classified as forcibly disappeared. The findings were published on the eve of Human Rights Day, marked every year on December 10."
+   ],
+   "src": "Reporting summarized from Reporters Without Borders, Reuters and Le Monde, Dec. 10, 2026.",
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/10/with-35-journalists-killed-worldwide-in-2026-reporters-without-borders-warns-of-a-misleading-decline_6799964_19.html",
+   "audio": "https://audio.yeepost.com/rsfjournalists.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rsfjournalists.mp3"
+  },
+  "shutdownsenate": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Shutdown",
+   "title": "Senate Blocks the Bigger Funding Package, Leaving a Shutdown to a Friday Vote on the House Stopgap",
+   "dek": "The Senate voted 45-50 against advancing the year-end deal on Wednesday night. Funding runs out at midnight Friday \u2014 and the House bill is now the only path left.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/The_dome_of_the_United_States_Capitol_building.jpg/960px-The_dome_of_the_United_States_Capitol_building.jpg",
+   "alt": "The dome of the United States Capitol building at dusk",
+   "cap": "The dome of the United States Capitol building at dusk. Photo: peakfocus.agency, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Senate blocked the bigger year-end funding package on Wednesday night, leaving Congress with just two days to avert a government shutdown when federal money runs out at midnight on Friday.",
+    "The procedural vote failed 45 to 50, far short of the 60 votes needed to advance the package Senate Majority Leader John Thune had brought to the floor. The broader deal would have combined a stopgap measure funding the government into the spring with the annual defense authorization bill, a five-year farm bill, a renewal of surveillance powers used by U.S. spy agencies and additional money for the Pentagon to build up weapons stockpiles.",
+    "Senate Democrats refused to proceed without seeing the final legislative text, and pressed for limits on offensive military operations against Iran as part of the funding fight. Senate Democratic Leader Chuck Schumer said there was no bipartisan agreement on the package's scope, substance or path forward, while Thune, expressing frustration, called the vote simply a vote to proceed.",
+    "Hours earlier on Wednesday, the House had passed its own stripped-down stopgap bill by 344 votes to 74, funding most agencies through March 19, with full-year money for the Department of Veterans Affairs, military construction projects and the legislative branch. Thune late on Wednesday set up a Friday vote on the House-passed bill, which now looks like the only remaining path to keeping the government open.",
+    "The Senate bill still needs 60 votes, so Democratic support will again be decisive, and it is unclear whether Democrats will get a vote on language barring money from being used for offensive operations against Iran. Speaker Mike Johnson committed to keeping the House in session next week if the Senate is still working. Unless both chambers pass the same bill, much of the government will shut down on Saturday, December 12, furloughing many civilian employees while troops and other essential workers stay on the job without pay."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 10, 2026.",
+   "url": "https://www.wvlt.tv/2026/12/09/house-passes-short-term-government-funding-bill-avoid-looming-shutdown/",
+   "audio": "https://audio.yeepost.com/shutdownsenate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/shutdownsenate.mp3"
+  },
+  "rubiozelensky": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Ukraine \u00b7 State Department",
+   "title": "Rubio Calls Zelensky 'Ungrateful' After Kyiv Questions U.S. Support for Ukraine",
+   "dek": "At a year-end press conference, the secretary of state said Ukraine 'would not exist' without American help \u2014 after Zelensky said Washington does not want Kyiv to win.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Marco_Rubio_meets_with_Egyptian_Foreign_Minister_Badr_Abdelatty_at_the_Department_of_State_in_Washington%2C_D.C._on_July_30%2C_2025.jpg/960px-Marco_Rubio_meets_with_Egyptian_Foreign_Minister_Badr_Abdelatty_at_the_Department_of_State_in_Washington%2C_D.C._on_July_30%2C_2025.jpg",
+   "alt": "Secretary of State Marco Rubio at the Department of State in July 2025",
+   "cap": "Secretary of State Marco Rubio at the Department of State in Washington in July 2025. Photo: Freddie Everett / U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Secretary of State Marco Rubio called President Volodymyr Zelensky of Ukraine ungrateful on Wednesday, escalating a war of words between Washington and Kyiv after the Ukrainian leader questioned whether the Trump administration wants Ukraine to win its war with Russia.",
+    "Rubio was speaking at a marathon, more than two-hour year-end press conference at the State Department. Responding to Zelensky's remarks, he said it was, frankly, an ungrateful statement if that was what the Ukrainian president had said about the American president and country, adding that the United States has provided more assistance to Ukraine than any country in the world.",
+    "Rubio added that Ukraine, as a sovereign nation state, would not exist were it not for the support of the United States under the previous administration, the current administration and the first Trump administration, and said the only expressions he would recommend Zelensky make towards the United States were ones of appreciation and of gratitude.",
+    "Zelensky had said in an interview with Politico on Tuesday that the Trump administration's decision to delay the supply of air defense systems to Kyiv has cost the lives of Ukrainian civilians, and that he does not believe Trump wants Ukraine to be victorious over Russia. He said the United States has the power to stop Russia but that he does not see the will, and questioned whether Trump or President Vladimir Putin was the boss after Putin was invited to the G20 summit in Miami while Ukrainian representatives were left out.",
+    "The exchange comes as Kyiv faces a new threat: the Pentagon has drafted a memorandum that would suspend all of its support to Ukraine and withdraw troops from Europe if the government shuts down later this week. Rubio sought to downplay the administration's refusal to invite Zelensky to the G20, saying the agenda is entirely driven by economics. The clash echoes the disastrous Oval Office meeting between Trump and Zelensky in February 2025, which ended with Vice President JD Vance accusing the Ukrainian leader of ingratitude."
+   ],
+   "src": "Reporting summarized from USA Today, Fox News and CNN, Dec. 10, 2026.",
+   "url": "https://www.usatoday.com/story/news/world/2026/12/09/marco-rubio-says-zelenskyy-is-ungrateful/93161773007/",
+   "audio": "https://audio.yeepost.com/rubiozelensky.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rubiozelensky.mp3"
+  },
   "essenceatlanta": {
    "time": "2:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
@@ -19065,6 +19200,11 @@
  },
  "lists": {
   "top": [
+   "sudanstarvation",
+   "uncongosexual",
+   "rsfjournalists",
+   "shutdownsenate",
+   "rubiozelensky",
    "essenceatlanta",
    "pillayprize",
    "marketsdeepen",
@@ -19731,6 +19871,8 @@
    "scotus"
   ],
   "politics": [
+   "rubiozelensky",
+   "shutdownsenate",
    "coloradoreturn",
    "mangioneruling",
    "stockbanpass",
@@ -20115,6 +20257,9 @@
    "foofighters"
   ],
   "world": [
+   "rsfjournalists",
+   "uncongosexual",
+   "sudanstarvation",
    "pillayprize",
    "eisenkotwatch",
    "minembwe2",
@@ -21153,6 +21298,11 @@
   "davidohof": 1,
   "essenceatlanta": 1,
   "pillayprize": 1,
-  "marketsdeepen": 1
+  "marketsdeepen": 1,
+  "sudanstarvation": 1,
+  "uncongosexual": 1,
+  "rsfjournalists": 1,
+  "shutdownsenate": 1,
+  "rubiozelensky": 1
  }
 }
