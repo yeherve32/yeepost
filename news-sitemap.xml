@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=unscrwanda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>U.S. and France Demand Rwanda Pull Its Troops Out of Congo Now, One Year After the Washington Accords</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=parrahernandez</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>Houston Man Run Over by an ICE Agent Now Faces Deportation, Advocates Warn</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=colombiaupdate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>Second Victim Dies After Drone Attack on Colombia&#x27;s President; Manhunt Under Way in Pasto</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nvidprobes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>Nvidia Discloses Federal Probes and a Grand-Jury Subpoena as Huang Takes a $1 Salary</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=stockbanpass</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>House Passes Ban on Lawmakers, the President and Justices Buying Stocks, 296-126</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mangioneruling</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
+      <news:title>Judge Rules Mangione Must Face a State Murder Trial Despite His Federal Guilty Plea</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=eritreaukvisa</loc>
     <news:news>
       <news:publication>
@@ -2815,61 +2881,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T13:00:00-06:00</news:publication_date>
       <news:title>House to Vote Wednesday on Stopgap Funding Bill to Avert a Shutdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plateau134</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
-      <news:title>Plateau Death Toll Now Put at 134 as Church and Aid Groups Count the Cost</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ukunscseats</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
-      <news:title>Britain Backs Permanent African Seats on the UN Security Council</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icedeportlpr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
-      <news:title>ICE Vows to Deport Green-Card Holder Who Killed an NYPD Detective in a Drug-Impaired Crash</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=auonlineviolence</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
-      <news:title>One in Four Women Surveyed in Five African Countries Has Faced Online Violence, AU Brief Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dettydecember</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T12:00:00-06:00</news:publication_date>
-      <news:title>Wizkid and Ayra Starr to Close Flytime Fest as Lagos Counts Down to Detty December</news:title>
     </news:news>
   </url>
 </urlset>
