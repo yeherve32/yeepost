@@ -1,5 +1,57 @@
 {
  "articles": {
+  "i45griggs": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Traffic \u00b7 I-45",
+   "title": "Woman Killed in 18-Wheeler Crash That Shut Down I-45 at Griggs Road for Hours",
+   "dek": "The northbound Gulf Freeway was closed at Griggs Road on Thursday morning after a three-vehicle crash involving an 18-wheeler; TxDOT said lanes would reopen as the truck was cleared and cleanup finished.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/2019-07-19_14_39_09_View_south_along_Interstate_45_%28North_Freeway%29_near_Exit_64_on_the_north_edge_of_Houston%2C_Harris_County%2C_Texas_from_an_airplane_landing_at_George_Bush_Intercontinental_Airport.jpg/960px-thumbnail.jpg",
+   "alt": "Interstate 45 in Houston",
+   "cap": "Interstate 45 in Houston. Photograph: Famartin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A woman was killed on Thursday morning in a crash involving an 18-wheeler on the northbound I-45 Gulf Freeway at Griggs Road in southeast Houston, shutting down all of the freeway's northbound main lanes for hours.",
+    "The Harris County Sheriff's Office said at 10:32 a.m. that three vehicles, one of them an 18-wheeler, were involved in the crash and that there was a possible fatality. Houston TranStar had first listed the incident at 10:16 a.m.",
+    "By 12:55 p.m., TxDOT Houston described the crash as fatal and said all northbound main lanes at Griggs Road remained blocked, with TxDOT crews and a heavy-duty wrecker on the scene. Once the truck was cleared, hazmat crews were to continue the cleanup, and the plan was to open some lanes.",
+    "As of early Thursday afternoon, officials had not said how many people died, released the woman's name or age, described any other injuries, or said what caused the crash."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, via The Houston, and TxDOT Houston, Dec. 10, 2026.",
+   "url": "https://www.thehouston.org/news/woman-killed-in-houston-crash-on-i-45-at-griggs-road",
+   "audio": "https://audio.yeepost.com/i45griggs.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/i45griggs.mp3"
+  },
+  "epsteintrump": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Epstein Files",
+   "title": "Trump Calls Epstein Files Enforcement Bill 'Time Wasted' as Five Days Remain to Sign It",
+   "dek": "Asked at the White House about the Epstein Files Transparency Act II, the president said Congress had better things to do \u2014 leaving the bill, passed nearly unanimously, to become law without his signature if he does not act by December 16.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b5/2026_Donald_Trump_profile_on_December_2_%28cropped%29.jpg",
+   "alt": "President Donald Trump",
+   "cap": "President Donald Trump. Photograph: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President Donald Trump said on Thursday that the Epstein Files Transparency Act II, the bill Congress passed to force the release of more records about the late sex offender Jeffrey Epstein, was a waste of Congress's time. Speaking to reporters at the White House, he said he was looking at the measure but that lawmakers had better things to do, calling it \"a lot of time wasted.\"",
+    "The bill passed the House by 419 votes to 4 and the Senate unanimously on December 2, and it was presented to the president on December 4. Under the Constitution, he has 10 days, not counting Sundays, to sign it or veto it; if he does nothing, it becomes law on its own \u2014 a deadline that falls on December 16, leaving five days as of Thursday.",
+    "The measure would let survivors, state attorneys general and members of Congress sue the Justice Department over Epstein records it has withheld. The department opposed the bill, saying it could violate court orders and expose victims' identities. Its sponsor, Representative Thomas Massie of Kentucky, replied on social media that the president \"must sign\" it.",
+    "The bill follows a New York Times analysis that found dozens of records missing from the department's public release, including FBI interview summaries, most of about 12 hours of filmed interviews Steve Bannon recorded with Epstein, and records tied to an unverified tip about Trump. Senator Ron Wyden has separately given the department until January 3 to explain why no record exists of its interview with Epstein's longtime personal banker. The Justice Department calls its release \"herculean transparency\" and says the claims about Trump are unfounded and false."
+   ],
+   "src": "Reporting summarized from Reuters, The Independent, the Washington Examiner and Mediaite, Dec. 10, 2026.",
+   "url": "https://www.reuters.com/world/us/trump-says-he-is-looking-epstein-files-enforcement-bill-2026-12-10/",
+   "audio": "https://audio.yeepost.com/epsteintrump.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/epsteintrump.mp3"
+  },
   "ghanamahama": {
    "time": "4:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
@@ -19330,6 +19382,8 @@
  },
  "lists": {
   "top": [
+   "i45griggs",
+   "epsteintrump",
    "ghanamahama",
    "headstart",
    "missouritraffic",
@@ -20006,6 +20060,7 @@
    "scotus"
   ],
   "politics": [
+   "epsteintrump",
    "missouritraffic",
    "headstart",
    "rubiozelensky",
@@ -20290,6 +20345,7 @@
    "ford"
   ],
   "houston": [
+   "i45griggs",
    "essenceatlanta",
    "parrahernandez",
    "vopakdeerpark",
@@ -21448,6 +21504,8 @@
   "headstart": 1,
   "missouritraffic": 1,
   "wrappedafrica": 1,
-  "twobabablackface": 1
+  "twobabablackface": 1,
+  "i45griggs": 1,
+  "epsteintrump": 1
  }
 }
