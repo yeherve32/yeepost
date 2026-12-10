@@ -1,5 +1,55 @@
 {
  "articles": {
+  "dangotevision": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Nigeria",
+   "title": "Dangote Unveils a $60 Billion African Expansion, Targeting $150 Billion in Revenue by 2030",
+   "dek": "Africa's richest man plans new refineries in Kenya and Egypt, a bigger Lekki plant and 10 gigawatts of power \u2014 a bet that the continent can stop importing the fuel and fertiliser it consumes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Column-Dangote-refinery-nig2.jpg/960px-Column-Dangote-refinery-nig2.jpg",
+   "alt": "A distillation column at the Dangote refinery in Lekki, Lagos",
+   "cap": "A distillation column at the Dangote Petroleum Refinery in Lekki, Lagos. The group plans to expand the refinery to 1.4 million barrels a day as part of a roughly $60 billion African expansion. Photo: FrankvEck / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Dangote Group has unveiled a roughly $60 billion investment programme to expand its refining, fertiliser, petrochemical, power and mining operations across Africa, raising its annual revenue target from $100 billion to $150 billion by 2030. Aliko Dangote, the group's president and chief executive, announced the plan on Tuesday at the relaunch of the company's Vision 2030 strategy in Lagos, saying the higher target reflected concrete projects already being advanced rather than distant aspirations.",
+    "Refining is the centrepiece. The Dangote Petroleum Refinery in Lekki, Lagos, would grow to 1.4 million barrels a day, with new refineries planned in Kenya and Egypt, each of about 700,000 barrels a day, alongside more fertiliser lines in Nigeria and Ethiopia. About $45 billion of the spending is earmarked for refining and petrochemicals, which management expects to generate more than 70 percent of revenue by 2030. The group also plans to invest in up to 10 gigawatts of electricity generation and in storage and pipeline projects across West Africa, Cameroon, Namibia and the Djibouti\u2013Ethiopia corridor, to move fuel and goods between markets.",
+    "Management expects to finish 2026 with revenue of about $38 billion, up from $18.5 billion in 2025, and is targeting annual earnings before interest, taxes, depreciation and amortisation of about $45 billion by 2030. The programme is a plan, not money already secured \u2014 the company expects internally generated cash to fund more than half of it \u2014 and its stated aim is to cut Africa's dependence on imported fuel, fertiliser and other industrial goods."
+   ],
+   "src": "Reporting summarized from Lagos Business News, Africa Briefing and National Monitor, Dec. 9\u201310, 2026.",
+   "url": "https://lagosbusinessnews.ng/2026/12/10/dangote-unveils-60bn-investment-plan-targets-150bn-revenue-by-2030/",
+   "audio": "https://audio.yeepost.com/dangotevision.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dangotevision.mp3"
+  },
+  "nkmissiles": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SEOUL",
+   "cat": "world",
+   "kicker": "World \u00b7 Asia \u00b7 North Korea",
+   "title": "North Korea Fires Ballistic Missiles Into the East Sea, Its First Launch in 39 Days",
+   "dek": "Several short-range missiles flew more than 800 kilometres \u2014 the longest flight of their kind this year \u2014 days before President Trump hosts China's leader in Florida.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pyongyang_Skyline_-_01.jpg/960px-Pyongyang_Skyline_-_01.jpg",
+   "alt": "The Pyongyang skyline",
+   "cap": "Pyongyang, North Korea. The missiles were launched from the Pyongyang area on Wednesday, South Korea's military said. Photo: Jan Engelhardt / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "North Korea fired several short-range ballistic missiles from the Pyongyang area into the East Sea on Wednesday afternoon, South Korea's Joint Chiefs of Staff said, ending a 39-day pause in ballistic testing. The launches were detected at about 4:30 p.m. local time, and at least one missile flew more than 800 kilometres before falling into the sea \u2014 the longest flight for a weapon of that class this year, and the North's 19th ballistic launch of 2026.",
+    "South Korea's presidential National Security Office convened an emergency meeting and called the launch a violation of United Nations Security Council resolutions, which bar North Korea from any launch using ballistic missile technology, demanding that Pyongyang stop immediately. Japan's Defence Ministry said at least two apparent ballistic missiles were detected, and its coast guard warned vessels in the area. The United States military said the launches posed no immediate threat to American personnel or territory.",
+    "The timing drew attention in Seoul and Washington: the test came days after Kim Jong Un's first state visit to China, during US\u2013South Korean deterrence talks in Washington, and just before President Trump is due to host China's Xi Jinping in Miami. South Korean analysts cited by Yonhap said the missiles appeared to be KN-23-type weapons flown at extended range, though the military has not confirmed the type, and the exact number of missiles is still being analysed. North Korean state media had not mentioned the launches as of Thursday morning in Seoul."
+   ],
+   "src": "Reporting summarized from Korea JoongAng Daily, Yonhap and Chosun Biz, Dec. 9, 2026.",
+   "url": "https://www.koreajoongangdaily.com/korea/jcs-confirms-that-north-korea-fired-ballistic-missile-toward-east-sea/13014798",
+   "audio": "https://audio.yeepost.com/nkmissiles.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nkmissiles.mp3"
+  },
   "drccontractors": {
    "time": "3:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
@@ -17427,6 +17477,8 @@
  },
  "lists": {
   "top": [
+   "dangotevision",
+   "nkmissiles",
    "drccontractors",
    "pearsallhunger",
    "haiticarrefour",
@@ -18221,6 +18273,7 @@
    "envoys"
   ],
   "business": [
+   "dangotevision",
    "sokotofire",
    "grandinga",
    "meatpackers",
@@ -18378,6 +18431,7 @@
    "foofighters"
   ],
   "world": [
+   "nkmissiles",
    "iranmedical",
    "taganrogstrike",
    "haiticarrefour",
@@ -19323,6 +19377,8 @@
   "pearsallhunger": 1,
   "haiticarrefour": 1,
   "taganrogstrike": 1,
-  "iranmedical": 1
+  "iranmedical": 1,
+  "dangotevision": 1,
+  "nkmissiles": 1
  }
 }
