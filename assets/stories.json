@@ -1,5 +1,128 @@
 {
  "articles": {
+  "drccontractors": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Africa \u00b7 DR Congo",
+   "title": "UN experts document foreign contractors fighting beside Congo's army as Rwanda names Erik Prince",
+   "dek": "Private military firms have helped plan operations, coordinate artillery and drone strikes, and recruit fighters, UN experts found \u2014 as world powers demand the drones and mercenaries stop.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/An_element_of_the_FARDC,_Congolese_National_Armed_Forces,_on_patrol_in_Goma._(8776416801).jpg/960px-An_element_of_the_FARDC,_Congolese_National_Armed_Forces,_on_patrol_in_Goma._(8776416801).jpg",
+   "alt": "Congolese army soldiers on patrol in Goma",
+   "cap": "Congolese army soldiers on patrol in Goma. UN experts documented foreign contractors supporting the Congolese armed forces in North and South Kivu. Photo: MONUSCO Photos / Wikimedia Commons, CC BY-SA 2.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Foreign military contractors have been documented operating alongside Congolese forces in eastern Democratic Republic of the Congo, Al Jazeera reported on Thursday, as fighting intensifies around the strategic city of Uvira near the Burundi border. A report by the United Nations Group of Experts, submitted to the Security Council in June, documented foreign private military companies involved in military planning and front-line operations supporting the Armed Forces of the Democratic Republic of the Congo in North and South Kivu.",
+    "In South Kivu, the experts found, contractors helped coordinate artillery and drone attacks and provided intelligence to Congolese forces, and their presence between January and March 2026 coincided with an escalation in drone attacks and ground offensives. The Front for the Refoundation of the Nation \u2014 the alliance led by former president Joseph Kabila that includes the Congo River Alliance and its M23 rebel movement \u2014 has accused Kinshasa of using drones operated by mercenaries to attack civilians, naming American businessman Erik Prince and his company, Vectus Global.",
+    "Prince, a former United States Marine officer who founded Blackwater, signed a five-year contract with the DRC's Ministry of Finance in December 2024, potentially worth between $100 million and $200 million, according to the Global Initiative Against Transnational Organised Crime. The UN experts found his arrangements, through Vectus Global and Quantum Global, went beyond border security into specialised military support, including strategic advice, air assets and the recruitment of former foreign military personnel. Rwanda's foreign minister, Olivier Nduhungirehe, told Al Jazeera that \u201cmercenaries are on the ground\u201d, accusing them of operating drones to attack civilians and alleging that Prince was leading the groups and recruiting fighters from around the world. The Congolese government has repeatedly denied hiring mercenaries, saying foreign personnel are in the country to train its armed forces, and the International Contact Group for the Great Lakes Region on Dec. 5 condemned the escalation and urged all parties to refrain from using drones and private military contractors."
+   ],
+   "src": "Reporting summarized from Al Jazeera, Dec. 10, 2026.",
+   "url": "https://234radio.com/who-are-the-foreign-military-contractors-operating-in-eastern-drc/",
+   "audio": "https://audio.yeepost.com/drccontractors.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drccontractors.mp3"
+  },
+  "pearsallhunger": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PEARSALL",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Texas",
+   "title": "Detainees say a hunger strike has begun at the Pearsall ICE center. ICE says there is none.",
+   "dek": "Detainees at the South Texas ICE Processing Center say they began refusing meals on Dec. 9 to protest long detentions and conditions; the agency says three meals a day are served and no strike is under way.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ursula_(detention_center)_1.png/960px-Ursula_(detention_center)_1.png",
+   "alt": "Detainees inside a Texas immigration processing center",
+   "cap": "Detainees at the Ursula processing center in McAllen, Texas, in June 2018. Detainees at the Pearsall center say they began refusing meals on Dec. 9. Photo: U.S. Customs and Border Protection, public domain.",
+   "byline": "YEE POST STAFF \u00b7 PEARSALL \u00b7 Dec 9, 2026",
+   "body": [
+    "Detainees at the South Texas ICE Processing Center in Pearsall say they began refusing meals on Dec. 9 to protest how long they have been held and conditions inside, Texas Public Radio reported. U.S. Immigration and Customs Enforcement says there is no hunger strike at the facility: \u201cThere is NO hunger strike at the Pearsall Detention Center,\u201d the agency told the station.",
+    "The dispute matters because under ICE's own detention standards, a detainee who goes 72 hours without eating is treated as being on a hunger strike and referred for medical evaluation \u2014 a mark that would arrive over the weekend if the meal refusals continue. Texas Public Radio said it confirmed that two detainees it interviewed are in ICE custody at the facility. A four-page letter dated Nov. 30, addressed to Sen.-elect James Talarico and carrying 92 detainee signatures, listed stays of 10 days to 29 months.",
+    "ICE said detainees receive three meals a day, clean water, clothing, bedding, toiletries and access to medical, dental and mental health services. GEO Group, the private contractor that runs the facility, said it \u201cstrongly refutes these allegations, which are false,\u201d and pointed to around-the-clock medical care, dietitian-approved meals, recreation and access to legal services. Pearsall is the latest of several sites where detainees have reported refusing food over bond denials and conditions; earlier this month, detainees at seven detention sites were reported to be refusing meals, and ICE disputed most of those accounts."
+   ],
+   "src": "Reporting summarized from Texas Public Radio and Immigration Analytics, Dec. 9, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/09/pearsall-hunger-strike-ice/",
+   "audio": "https://audio.yeepost.com/pearsallhunger.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pearsallhunger.mp3"
+  },
+  "haiticarrefour": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT-AU-PRINCE",
+   "cat": "world",
+   "kicker": "World \u00b7 Americas \u00b7 Haiti",
+   "title": "Hundreds flee Haiti's Carrefour as anti-gang offensive expands",
+   "dek": "Residents walked for days to escape heavy shooting and drone attacks, saying gangs beat people and charged them up to $200 to leave \u2014 as Haitian and Salvadoran forces, backed by Erik Prince's Vectus Global, press the assault.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_Port-au-Prince_from_Hotel_Montana.jpg/960px-View_of_Port-au-Prince_from_Hotel_Montana.jpg",
+   "alt": "A view of Port-au-Prince, Haiti",
+   "cap": "A view of Port-au-Prince from the Hotel Montana in 2007. Hundreds of residents have fled Carrefour, on the capital's outskirts, as an anti-gang offensive intensifies. Photo: Elena Heredero / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST STAFF \u00b7 PORT-AU-PRINCE \u00b7 Dec 9, 2026",
+   "body": [
+    "Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti's capital, Port-au-Prince, as local and foreign forces step up their attack against gangs that have long controlled the area, The Associated Press reported on Wednesday. Human rights activists warned that civilians are being caught in the crossfire.",
+    "Haitians on the run told the AP on Wednesday that they walked for several days to flee heavy shooting and drone attacks, saying gangs were beating people and charging them money as they tried to leave. Marc Antoine Simon, a 42-year-old carpenter with two children, said he and his sons, ages 11 and 15, walked four days; he said he was forced to pay $150 to get out, and accused gangs of charging people more than $200 before they were allowed to leave. Many of those fleeing were settling in the Champ de Mars public park in downtown Port-au-Prince.",
+    "The exodus began after troops from El Salvador landed in Carrefour about a week ago to try to oust gangs from the area. Carrefour is a key crossroads that connects the capital to Haiti's southern region, and a powerful gang leader known as Krisla, who leads the Ti Bois gang, has a tight grip on it. The operation is one of several launched by Haitian police and soldiers working with Salvadoran troops and Vectus Global, a private security firm founded by former U.S. Navy SEAL and Blackwater founder Erik Prince. Reuters reported that Haitian and Salvadoran forces had already secured a power facility and a coast guard base in Carrefour earlier in the week."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 9, 2026.",
+   "url": "https://www.compuserve.com/news/world/story/0001/20261209/c2727e9b081822b8e861b4d227416a71",
+   "audio": "https://audio.yeepost.com/haiticarrefour.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/haiticarrefour.mp3"
+  },
+  "taganrogstrike": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TAGANROG",
+   "cat": "world",
+   "kicker": "World \u00b7 Europe \u00b7 Ukraine War",
+   "title": "Ukrainian strike kills eight in the Russian city of Taganrog",
+   "dek": "A missile and drone attack wounded 78 people and damaged apartment buildings, part of a college campus and a factory, the Rostov governor said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Port_of_Taganrog.jpg/960px-Port_of_Taganrog.jpg",
+   "alt": "An aerial view of the port of Taganrog, Russia",
+   "cap": "An aerial view of the port of Taganrog, on the Sea of Azov. A Ukrainian missile and drone attack killed eight people in the city on Wednesday. Photo: MrPanyGoff / Wikimedia Commons, CC0.",
+   "byline": "YEE POST STAFF \u00b7 TAGANROG \u00b7 Dec 9, 2026",
+   "body": [
+    "A Ukrainian missile and drone attack killed eight people and wounded 78 on Wednesday in the southern Russian city of Taganrog, regional governor Yuri Slyusar said, Reuters reported. The daytime attack damaged four multi-storey apartment buildings, part of a college campus and part of a factory, and more than 50 cars were damaged, according to an initial assessment.",
+    "Slyusar, the governor of the Rostov region, was shown in a Telegram post visiting a hospital in the city and chairing a meeting on tackling the aftermath of the attack. Earlier in the day, he had called the strike a \u201cmajor tragedy\u201d; state news agency TASS cited Russia's health ministry as saying 27 people had been hospitalised, 10 of them in critical condition.",
+    "Taganrog, a port city on the Sea of Azov near Russia's internationally recognised border with Ukraine, has come under regular attack during the war, which is now in its fifth year. Both Russia and Ukraine say they do not target civilians or civilian sites."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 9, 2026.",
+   "url": "https://www.reuters.com/world/eight-killed-ukrainian-attack-russias-taganrog-governor-says-2026-12-09/",
+   "audio": "https://audio.yeepost.com/taganrogstrike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/taganrogstrike.mp3"
+  },
+  "iranmedical": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "world",
+   "kicker": "World \u00b7 Middle East \u00b7 Iran",
+   "title": "U.S. economic war is driving a medical care crisis in Iran",
+   "dek": "Sanctions, blockades and war with the United States and Israel have left a health system once regarded as the region's strongest struggling to provide care, with drugs scarce and prices soaring.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Dr.As%27di_Pharmacy_5.JPG/960px-Dr.As%27di_Pharmacy_5.JPG",
+   "alt": "A pharmacy in Iran",
+   "cap": "A pharmacy in Iran. Medicine prices have soared and some treatments have become hard to find as sanctions and a blockade squeeze supplies. Photo: Sonia Sevilla / Wikimedia Commons, CC0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The United States' economic war against Iran is driving a crisis in the country's medical-care system, The New York Times reported on Thursday. Iran's health system was once considered one of the best in the Middle East, but war with the United States and Israel, sanctions and blockades have left it reeling.",
+    "The impact is felt most acutely in the availability of life-saving medications and advanced medical equipment. While humanitarian aid is theoretically exempt from many international sanctions, the reality of financial blockades makes it nearly impossible for Iranian hospitals to process payments for imports, and the scarcity of drugs \u2014 from chemotherapy agents to basic antibiotics \u2014 has left patients and providers in a precarious position. Doctors also cannot maintain or upgrade diagnostic equipment such as MRI and CT scanners, for lack of spare parts and technical support from international manufacturers.",
+    "Medication prices are soaring and some treatments have become hard to find, The Associated Press reported, with some medicines more than tripling in price as the war grinds on. Airstrikes damaged more than 40 pharmaceutical factories, including some producing cancer treatments, Iranian officials said, and insurance companies have fallen as much as nine months behind on payments to pharmacies. Iran produces more than 80 percent of its medicines domestically, according to official statistics, but many rely on imported raw materials \u2014 and the American naval blockade in place since June has cut off shipping."
+   ],
+   "src": "Reporting summarized from The New York Times and The Associated Press, Dec. 10, 2026.",
+   "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+   "audio": "https://audio.yeepost.com/iranmedical.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iranmedical.mp3"
+  },
   "bokoadamawa": {
    "time": "2:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
@@ -17304,6 +17427,11 @@
  },
  "lists": {
   "top": [
+   "drccontractors",
+   "pearsallhunger",
+   "haiticarrefour",
+   "taganrogstrike",
+   "iranmedical",
    "bokoadamawa",
    "sokotofire",
    "hernandezdaca",
@@ -17901,6 +18029,7 @@
    "scotus"
   ],
   "politics": [
+   "pearsallhunger",
    "dojdropsubpoenas",
    "nycsubway",
    "hernandezdaca",
@@ -18249,6 +18378,10 @@
    "foofighters"
   ],
   "world": [
+   "iranmedical",
+   "taganrogstrike",
+   "haiticarrefour",
+   "drccontractors",
    "bokoadamawa",
    "rubiog20",
    "deportkids",
@@ -19185,6 +19318,11 @@
   "sokotofire": 1,
   "hernandezdaca": 1,
   "nycsubway": 1,
-  "dojdropsubpoenas": 1
+  "dojdropsubpoenas": 1,
+  "drccontractors": 1,
+  "pearsallhunger": 1,
+  "haiticarrefour": 1,
+  "taganrogstrike": 1,
+  "iranmedical": 1
  }
 }
