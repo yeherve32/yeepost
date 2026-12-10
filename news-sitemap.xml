@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=daca</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
+      <news:title>Paxton Asks a Federal Judge to End DACA Nationwide in His Final Weeks as Texas Attorney General</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=grandinga</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s National Assembly Approves the Legal Framework for Grand Inga, the Giant Congo River Dam</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=israelrepeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
+      <news:title>Israel&#x27;s Parliament Repeals a Key Part of Netanyahu&#x27;s Judicial Overhaul, a Day Before the Vote to Oust Him</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fisa702</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
+      <news:title>House and Senate Split on Defense Bill as Rival Texts Carry Competing Plans for Warrantless Surveillance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sudanhamdok</loc>
     <news:news>
       <news:publication>
@@ -2771,83 +2815,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T22:00:00-06:00</news:publication_date>
       <news:title>Beach Boys Co-Founder Mike Love Died of Cardiac Arrest and Cancer, Report Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sanantonioupdate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>San Antonio ICE Shooting Victim Now Critical but Stable as City Police Open a Separate Criminal Inquiry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdfirings</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>Houston ISD Fires 160 Teachers and Cuts Programs as Enrollment Keeps Falling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zelenskylondon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>Zelensky Wins Pledge of Storm Shadow Missiles in London and Warns Russia Sees Britain as an Enemy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=housingwatchdog</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>Housing Watchdog Ends 150 Mortgage Fraud Investigations After Funding Cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=chinatrade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>China&#x27;s Trade Surplus Nears a Record as Exports Surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kennedyhonors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>Kennedy Center Honors Moves to a Sports Arena as Trump&#x27;s Renovation Shuts the Opera House</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=brooklyn13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
-      <news:title>Second Teen Now Faces Murder Charge in Subway Beating Death of Brooklyn Chef</news:title>
     </news:news>
   </url>
 </urlset>
