@@ -1,5 +1,109 @@
 {
  "articles": {
+  "congounsc": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 United Nations",
+   "title": "U.S. and France Demand Rwanda Pull Its Troops Out of Congo \u2014 Now, and Without Conditions",
+   "dek": "At the U.N. Security Council on Thursday, Washington and Paris told Kigali to withdraw its forces from eastern Congo immediately, a year after the Washington agreements \u2014 as the rebels who seized Uvira met Burundi's president.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/United_Nations_HQ.jpg/960px-United_Nations_HQ.jpg",
+   "alt": "United Nations headquarters in New York",
+   "cap": "United Nations headquarters in New York, where the Security Council met on Thursday. Photo: Dendodge, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The United States and France demanded on Thursday that Rwanda withdraw its forces from the eastern Democratic Republic of the Congo immediately and without preconditions, in a Security Council session one year after the Washington agreements that were supposed to end the fighting.",
+    "Jeffrey Bartos, the U.S. representative, said Kigali had committed to the withdrawal under the agreements signed a year earlier and must now carry it out, echoing Security Council Resolution 2773, adopted in February 2025, which also calls on the Rwanda Defence Force to end its military support for the M23 rebels. France's ambassador, J\u00e9r\u00f4me Bonnafont, made the same demand and called on the Council to stay ready to act if the rebel advance in South Kivu continues.",
+    "The demand follows the rebels' capture of Uvira, a strategic city on Lake Tanganyika near the Burundian border, which the Council condemned. Washington said the rebels, now calling themselves the National Revolutionary Front, must withdraw at least 75 kilometres from Uvira under the Doha framework, and urged both sides to open humanitarian corridors and pause the fighting so aid can reach civilians.",
+    "The rebels, led by former president Joseph Kabila's coalition, said their representatives met Burundi's President \u00c9variste Ndayishimiye in Gitega on December 8 to discuss the humanitarian situation and mutual guarantees of non-belligerence. Burundi has not confirmed the meeting. Kinshasa says five of six areas holding Rwandan Hutu FDLR fighters remain under Rwandan and rebel control, blocking its disarmament programme \u2014 a dispute at the heart of the stalled peace process."
+   ],
+   "src": "Reporting summarized from Afreeque and Dem\u00f3crata, Dec. 10, 2026.",
+   "url": "https://afreeque.com/en/news/washington-and-paris-demand-unconditional-rwandan-withdrawal",
+   "audio": "https://audio.yeepost.com/congounsc.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congounsc.mp3"
+  },
+  "essenceatlanta": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ATLANTA",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Culture \u00b7 ESSENCE Festival",
+   "title": "ESSENCE Festival Is Moving to Atlanta \u2014 and Houston Loses Its Bid",
+   "dek": "The biggest celebration of Black culture in America will spend Fourth of July weekend in Atlanta from 2027, under a multiyear deal announced Thursday. Houston, which hosted the festival once before, was in the running until the end.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Crowd_at_the_Essence_Festival_of_Culture_presented_by_Coke_Cola%2C_070326-24.jpg/960px-Crowd_at_the_Essence_Festival_of_Culture_presented_by_Coke_Cola%2C_070326-24.jpg",
+   "alt": "Crowd at the ESSENCE Festival of Culture in New Orleans in July 2026",
+   "cap": "The crowd at the ESSENCE Festival of Culture in New Orleans, July 3, 2026. Photo: LaShawnda Jones for Harvest Photo and WikiPortraits, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The ESSENCE Festival of Culture is moving to Atlanta in 2027, ending Houston's bid to bring the celebration back to Texas. Organizers announced on Thursday that the festival will run July 1\u20134 under a multiyear partnership with the city, after more than three decades in New Orleans.",
+    "Atlanta Mayor Andre Dickens and ESSENCE leaders announced the deal at City Hall on Thursday morning, after the festival was unveiled on CBS Mornings. The festival will spread across downtown near Mercedes-Benz Stadium, State Farm Arena and the Georgia World Congress Center, with a walkable ESSENCE Village and events in Atlanta neighborhoods. Organizers pledged to direct 35 percent of vendor and production spending to local small and minority-owned businesses.",
+    "Houston was among the cities in the running. Mayor John Whitmire and Houston First chief Michael Heckman confirmed on November 25 that talks had accelerated, and the city hoped to host a festival it staged once before \u2014 in 2006, when Hurricane Katrina forced it out of New Orleans. Baltimore, Chicago, Detroit, Memphis, Nashville, New York and Philadelphia were also in the mix.",
+    "The move follows a bitter split with New Orleans, where the festival's seven-year contract expired this fall amid disputes over vendor payments and financial support. New Orleans unveiled plans on Wednesday to replace it with a new event, the ONYX Festival, over the same Fourth of July weekend. ESSENCE said its Atlanta edition will include expanded family programming and separate festivals for authors, film, creators and podcasts, with lineups and venues to be announced in the new year."
+   ],
+   "src": "Reporting summarized from The Associated Press, NOLA.com and The Baltimore Banner, Dec. 10, 2026.",
+   "url": "https://www.nola.com/news/essence-fest-new-city/article_d27e6241-0eb6-4eb4-b15b-24816e83a57f.html",
+   "audio": "https://audio.yeepost.com/essenceatlanta.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/essenceatlanta.mp3"
+  },
+  "pillayprize": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OSLO",
+   "cat": "world",
+   "kicker": "World \u00b7 Nobel Peace Prize",
+   "title": "Navi Pillay Receives the Nobel Peace Prize \u2014 and Uses It to Defend the World's Courts",
+   "dek": "The 85-year-old South African jurist, who defended Nelson Mandela and led the U.N.'s human rights office, accepted the prize in Oslo in a red sari \u2014 and condemned attacks on the International Criminal Court by the world's biggest powers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Navi_Pillay_June_2014.jpg/960px-Navi_Pillay_June_2014.jpg",
+   "alt": "Navi Pillay in June 2014",
+   "cap": "Navi Pillay at the United Nations Human Rights Council in June 2014. Photo: U.S. Mission Geneva / Eric Bridiers, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "South African jurist Navi Pillay received the 2026 Nobel Peace Prize in Oslo on Thursday, honored for a life devoted to international law at a ceremony held on the anniversary of Alfred Nobel's death.",
+    "Pillay, 85, was presented with the gold medal, a diploma and 12 million Swedish kronor \u2014 about $1.2 million \u2014 at Oslo City Hall, in the presence of King Haakon and Crown Princess Ingrid Alexandra. Wearing a red sari with gold motifs, she recalled her grandparents, brought from India to South Africa under the indentured labour system Mahatma Gandhi called a form of semi-slavery, and said living through apartheid's defeat had taught her that change is possible.",
+    "In her Nobel lecture, Pillay condemned attacks on the International Criminal Court by major powers, including the United States and Russia, and asked citizens around the world to rally in defense of justice and human rights. The award was seen as a rebuke to leaders who have attacked the court: the Trump administration imposed institutional sanctions on the ICC the day after her prize was announced in October, over its investigations into the U.S. and its allies, including Israel.",
+    "Pillay was the first non-white woman to serve on South Africa's High Court, defended an imprisoned Nelson Mandela as a lawyer, served as a judge at the International Criminal Court and as the U.N. High Commissioner for Human Rights, and led a U.N. commission that found Israel committed genocide in Gaza. The ceremony was marked by the absence of Israel, whose embassy in Oslo declined its invitation, and by a dispute over the committee itself: its chairman, J\u00f8rgen Watne Frydnes, presented the prize even though his parliamentary group declined to renominate him \u2014 the first time in the prize's 125-year history that a sitting chair has not been renominated."
+   ],
+   "src": "Reporting summarized from Reuters and The Associated Press, Dec. 10, 2026.",
+   "url": "https://www.reuters.com/world/nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-2026-12-10/",
+   "audio": "https://audio.yeepost.com/pillayprize.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pillayprize.mp3"
+  },
+  "marketsdeepen": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "business",
+   "kicker": "Business \u00b7 Markets",
+   "title": "Stocks Slide Harder After the Fed Hike: Dow Down 1,400 as Traders Price in Another Rise",
+   "dek": "Wall Street's sell-off deepened on Thursday as November inflation came in hot enough to keep the Federal Reserve on its hiking path \u2014 and a paused AI data center sent Caterpillar tumbling.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/960px-Wall_Street_-_New_York_Stock_Exchange.jpg",
+   "alt": "The New York Stock Exchange on Wall Street at night",
+   "cap": "The New York Stock Exchange on Wall Street. Photo: Carlos Delgado, CC BY-SA, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "U.S. stocks slid hard on Thursday, a day after the Federal Reserve raised interest rates, as fresh inflation data convinced traders that more hikes are coming. The Dow Jones Industrial Average fell more than 1,400 points, or 2.8 percent, at one point, with the S&P 500 and the Nasdaq each down about 2.6 percent. All 30 Dow stocks were in the red at one point.",
+    "The November Consumer Price Index rose 3.7 percent from a year earlier, matching expectations, while core prices stayed stubbornly high. Weekly continuing unemployment claims fell to a three-and-three-quarter-year low, a sign of labor-market strength that gives the Fed more room to tighten. Traders raised the odds of another quarter-point hike at the Fed's January meeting to about 80 percent, from 74 percent a day earlier.",
+    "Caterpillar led the Dow lower, down about 7 percent at one point, after Barclays warned that its backlog may include billions of dollars in orders from an Nscale data center in West Virginia whose construction has been paused over financing problems. Homebuilders and building suppliers also fell, as higher rates threaten to push mortgage rates up and weigh on housing demand. Bitcoin dropped more than 4 percent.",
+    "The slide extends Wednesday's rout, when the Dow fell as much as 587 points intraday before recovering to end flat after the Fed raised its benchmark rate by a quarter point to 4\u20134.25 percent \u2014 its second hike of the year \u2014 and signaled at least two more increases in 2027. Fed Chair Kevin Warsh's hawkish language on persistent inflation caught Wall Street by surprise."
+   ],
+   "src": "Reporting summarized from Barchart, the Motley Fool, CBS News and Investopedia, Dec. 10, 2026.",
+   "url": "https://www.barchart.com/story/news/9229285/stocks-slump-on-ai-funding-concerns-and-fears-of-tighter-fed-policy",
+   "audio": "https://audio.yeepost.com/marketsdeepen.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/marketsdeepen.mp3"
+  },
   "plateauresponse": {
    "time": "1:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
@@ -18987,6 +19091,10 @@
  },
  "lists": {
   "top": [
+   "congounsc",
+   "essenceatlanta",
+   "pillayprize",
+   "marketsdeepen",
    "plateauresponse",
    "minembwe2",
    "coloradoreturn",
@@ -19850,6 +19958,7 @@
    "envoys"
   ],
   "business": [
+   "marketsdeepen",
    "marketsslide",
    "nvidprobes",
    "unemploymentoffline",
@@ -19929,6 +20038,7 @@
    "ford"
   ],
   "houston": [
+   "essenceatlanta",
    "parrahernandez",
    "vopakdeerpark",
    "hinojosaice",
@@ -20032,6 +20142,8 @@
    "foofighters"
   ],
   "world": [
+   "pillayprize",
+   "congounsc",
    "eisenkotwatch",
    "minembwe2",
    "plateauresponse",
@@ -21066,6 +21178,10 @@
   "coloradoreturn": 1,
   "eisenkotwatch": 1,
   "marketsslide": 1,
-  "davidohof": 1
+  "davidohof": 1,
+  "congounsc": 1,
+  "essenceatlanta": 1,
+  "pillayprize": 1,
+  "marketsdeepen": 1
  }
 }
