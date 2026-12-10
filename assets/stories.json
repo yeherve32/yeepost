@@ -1,5 +1,130 @@
 {
  "articles": {
+  "bigbendwall": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "EL PASO",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Border Wall",
+   "title": "Trump Administration Sues Texas Landowners for Access to Survey Land for the Big Bend Border Wall",
+   "dek": "The Justice Department has filed seven condemnation suits seeking access to private land along the Rio Grande to survey for a 30-foot steel border wall \u2014 including 639 acres owned by an 88-year-old veteran, offered $100 for a year of access.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rio_Grande_in_Big_Bend_NP.jpg/960px-Rio_Grande_in_Big_Bend_NP.jpg",
+   "alt": "The Rio Grande winds through Big Bend National Park in Texas",
+   "cap": "The Rio Grande in Big Bend National Park. The Trump administration has filed seven lawsuits seeking access to private land along the river to survey for a border wall. Photo: Glysiak, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 EL PASO \u00b7 Dec 9, 2026",
+   "body": [
+    "The Trump administration has gone to court to force access to seven properties along the Rio Grande in Texas' Big Bend region so it can survey the land for border wall construction, according to recent legal filings. The Justice Department filed the first condemnation suit on Thursday, Dec. 3, against Concepcion Prieto, an 88-year-old veteran, seeking a 12-month easement to survey and test 639 acres of his land between Ruidosa and Candelaria. The government offered him $100 for the access. Five more suits were filed Tuesday in the Western District of Texas against landowners in Hudspeth and Presidio counties, and a seventh was filed early Wednesday.",
+    "Bill Guerra-Addington, 70, an outspoken opponent of the wall and a plaintiff in a lawsuit seeking to halt construction, is among those targeted: the government wants access to 880 acres of a farm and ranch property in Hudspeth County that has been in his family for more than a century. The other properties in Presidio County range from 20 to 2,260 acres. Customs and Border Protection plans a 30-foot steel wall west of Big Bend National Park and Big Bend Ranch State Park along the Rio Grande, while using vehicle barriers and detection technology inside the parks instead of a wall.",
+    "The government has waived dozens of laws, including the Endangered Species Act and the National Environmental Policy Act, to speed construction. A federal judge halted barrier construction in Hudspeth, Presidio and Brewster counties on Oct. 2, but the Supreme Court cleared the way on Nov. 9 for work to continue while the case proceeds. Construction has already resumed in Hudspeth County on properties where owners granted access, according to Marfa Public Radio. Once surveys are complete, the government typically tries to negotiate a purchase \u2014 and can invoke eminent domain if owners refuse to sell. Advocates expect more suits to follow."
+   ],
+   "src": "Reporting summarized from Inside Climate News, Dec. 9, 2026.",
+   "url": "https://tspantx.com/trump-administration-takes-landowners-to-court-over-big-bend-wall/",
+   "audio": "https://audio.yeepost.com/bigbendwall.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bigbendwall.mp3"
+  },
+  "dickinsonwarrant": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DICKINSON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Dickinson",
+   "title": "Murder Warrant Issued for 19-Year-Old in Fatal Shooting of Dickinson Teen",
+   "dek": "Dickinson police say they have a murder warrant for Channen Lemelle Williams, 19, in the shooting of 17-year-old Journey Edwards on Green Isle Avenue late Friday night; he was first sought as a person of interest and was not found when officers searched a home on the same street.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dickinson_Texas_City_Hall.jpg/960px-Dickinson_Texas_City_Hall.jpg",
+   "alt": "Dickinson City Hall in Dickinson, Texas",
+   "cap": "Dickinson City Hall. Dickinson police have a murder warrant for a 19-year-old in the fatal shooting of a 17-year-old girl on Green Isle Avenue. Photo: Nsaum75, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 DICKINSON \u00b7 Dec 9, 2026",
+   "body": [
+    "Dickinson police have obtained a murder warrant for 19-year-old Channen Lemelle Williams in the fatal shooting of 17-year-old Journey Edwards, the department said Wednesday. Officers responded to a report of shots fired on Green Isle Avenue near FM 517 just before midnight Friday, Dec. 4, and found Edwards wounded. She was taken to a hospital, where she died.",
+    "Williams was first identified as a person of interest the following day. On Saturday, La Marque police and a Texas City police SWAT team helped Dickinson officers serve a search warrant at a home on Green Isle Avenue, but Williams was not inside, police said. Details of what led to the shooting remain unclear, and police have not said where Williams may be.",
+    "Edwards' grandmother, Betty Jones, told FOX 26 that Williams was a friend of her granddaughter and pleaded for him to come forward so the family can get answers. Anyone with information about Williams' whereabouts or the shooting is asked to call the Dickinson Police Department at 281-337-6349 or Galveston County Crime Stoppers at 409-763-8477."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KPRC 2 / Click2Houston, Dec. 9, 2026.",
+   "url": "https://fox26houston.com/news/dickinson-texas-shooting-royalty-update-2026",
+   "audio": "https://audio.yeepost.com/dickinsonwarrant.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dickinsonwarrant.mp3"
+  },
+  "galvestonattack": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GALVESTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Galveston",
+   "title": "Suspect Arrested in Galveston Attack Caught on Camera; Victim Remains in Intensive Care",
+   "dek": "Galveston police have arrested 34-year-old Justin Miller on an aggravated assault charge after an argument on 21st Street last Saturday night left Elizar Salazar critically injured; his daughter says he remains in intensive care and intubated.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Galveston_March_2022_17_%28Strand_Historic_District%29.jpg/960px-Galveston_March_2022_17_%28Strand_Historic_District%29.jpg",
+   "alt": "The Strand Historic District in Galveston, Texas",
+   "cap": "The Strand Historic District in Galveston. A man was arrested after an attack on 21st Street, a few blocks from The Strand, left another man in intensive care. Photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 GALVESTON \u00b7 Dec 9, 2026",
+   "body": [
+    "An arrest has been made in a weekend attack in Galveston that was caught on camera and left a man in intensive care, police said. Justin Miller, 34, of Galveston, was arrested and charged with aggravated assault causing serious bodily injury, according to the Galveston Municipal Police Association. He is being held on a $150,000 bond.",
+    "The attack happened last Saturday night on 21st Street, a few blocks from The Strand. In the video, two men argue outside a business; Miller shoves the other man, the argument escalates, and the victim falls to the ground before Miller flees the scene, police said.",
+    "The victim, Elizar Salazar, remains in critical condition in intensive care and is intubated, his daughter Angela Salazar told FOX 26. Police had been searching for the suspect since the weekend before the arrest was announced."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 9, 2026.",
+   "url": "https://fox26houston.com/news/galveston-attack-suspect-arrested-following-weekend-attack-victim-remains-icu",
+   "audio": "https://audio.yeepost.com/galvestonattack.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/galvestonattack.mp3"
+  },
+  "twobabafaze": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "2Baba and Faze Reunite for 'Thank God,' a New Afrobeats Song About Gratitude and Love",
+   "dek": "The two Nigerian stars \u2014 once bandmates in Plantashun Boiz \u2014 have teamed up on a feel-good Afrobeats track that thanks God for a partner whose love never wavers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2baba.jpg/960px-2baba.jpg",
+   "alt": "Nigerian singer 2Baba",
+   "cap": "2Baba. He has reunited with fellow Plantashun Boiz star Faze for a new Afrobeats song, 'Thank God.' Photo: One Africa Music Fest, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 LAGOS \u00b7 Dec 9, 2026",
+   "body": [
+    "Nigerian music stars 2Baba and Faze have reunited for a new Afrobeats song titled 'Thank God,' released this week. The track is a feel-good record built around gratitude, romantic devotion and the happiness of finding a special someone, according to MAD Nigeria.",
+    "Through the lyrics, the duo thank God for a partner whose affection and love remain unwavering, celebrating a cherished relationship in heartfelt expressions of love and appreciation. The song dwells on the joy of exclusivity \u2014 the singers thanking God that their partner belongs to them and sees only them \u2014 and calls the partner everything and a shining star.",
+    "2Baba, formerly known as 2Face Idibia, and Faze first rose to fame together in the group Plantashun Boiz, one of the acts that carried Nigerian pop to a wider audience in the early 2000s. Their reunion arrives as Afrobeats continues its run on the world's charts, with Nigerian stars filling stadiums and streaming lists far beyond Lagos."
+   ],
+   "src": "Reporting summarized from MAD Nigeria, Dec. 9, 2026.",
+   "url": "https://mad.tv/nigeria/news/2baba-and-faze-reunite-for-new-song-thank-god/",
+   "audio": "https://audio.yeepost.com/twobabafaze.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/twobabafaze.mp3"
+  },
+  "zandi": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Workplace Rights",
+   "title": "Trump's EEOC Nominee Won't Say It Is Illegal to Fire Workers for Getting Pregnant",
+   "dek": "In written answers to the Senate committee weighing his nomination, Matthew Zandi declined to say firing a worker for becoming pregnant is illegal \u2014 even though a 1978 law explicitly bars it. The panel votes Thursday on advancing him to the full Senate.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/West_Front_of_Capitol_Sunset_%288365553030%29.jpg/960px-West_Front_of_Capitol_Sunset_%288365553030%29.jpg",
+   "alt": "The west front of the United States Capitol at sunset",
+   "cap": "The United States Capitol at sunset. The Senate committee weighing Matthew Zandi's nomination to the Equal Employment Opportunity Commission votes Thursday on advancing him. Photo: USCapitol, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Matthew Zandi, President Donald Trump's nominee to serve on the Equal Employment Opportunity Commission, declined in written answers to the Senate committee weighing his nomination to say that it is illegal to fire workers for becoming pregnant \u2014 even though a 1978 law explicitly says so, according to The New York Times, which viewed his responses.",
+    "Asked by Senator Patty Murray of Washington whether it is illegal to fire a covered employee under Title VII because the employee becomes pregnant, Zandi wrote: 'It would be improper for me to pre-decide without a thorough review of the facts and circumstances surrounding this important issue.' At his confirmation hearing before the Senate Health, Education, Labor and Pensions Committee, he also declined to say whether the Pregnant Workers Fairness Act requires accommodations for IVF treatment and breastfeeding, or whether workers can be fired for having an abortion or using an IUD \u2014 citing his current job at the Justice Department, where he is special counsel and chief of staff in the Civil Rights Division, and litigation over some of the issues.",
+    "The Pregnancy Discrimination Act of 1978, part of Title VII of the Civil Rights Act, made it illegal to fire, demote or otherwise discriminate against women because they are, were or intend to become pregnant. Legal experts told the Times that Zandi's answers were out of step with longstanding precedent, and Murray said he has 'no business enforcing America's anti-discrimination laws' if he cannot say so. The committee is scheduled to vote Thursday on whether to advance his nomination to the full Senate. If confirmed to the third and final Republican seat, Zandi would give the commission three Republican members and one Democrat."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 9, 2026.",
+   "url": "https://world-today-journal.com/trump-nominee-wont-say-if-women-can-be-fired-for-getting-pregnant/",
+   "audio": "https://audio.yeepost.com/zandi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zandi.mp3"
+  },
   "deportkids": {
    "time": "11:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 11:00 PM CST",
@@ -16930,6 +17055,11 @@
  },
  "lists": {
   "top": [
+   "bigbendwall",
+   "dickinsonwarrant",
+   "galvestonattack",
+   "twobabafaze",
+   "zandi",
    "deportkids",
    "secondward",
    "crossfire",
@@ -17512,6 +17642,7 @@
    "scotus"
   ],
   "politics": [
+   "zandi",
    "crossfire",
    "abastrips",
    "stocktrade",
@@ -17762,6 +17893,9 @@
    "ford"
   ],
   "houston": [
+   "galvestonattack",
+   "dickinsonwarrant",
+   "bigbendwall",
    "secondward",
    "hisddelay",
    "daca",
@@ -18104,6 +18238,7 @@
    "rtxspark"
   ],
   "culture": [
+   "twobabafaze",
    "zinoleeskyep",
    "raedioajebo",
    "obamasongs",
@@ -18766,6 +18901,11 @@
   "deportkids": 1,
   "secondward": 1,
   "crossfire": 1,
-  "zinoleeskyep": 1
+  "zinoleeskyep": 1,
+  "bigbendwall": 1,
+  "dickinsonwarrant": 1,
+  "galvestonattack": 1,
+  "twobabafaze": 1,
+  "zandi": 1
  }
 }
