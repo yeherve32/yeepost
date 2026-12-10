@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=dangotevision</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:00:00-06:00</news:publication_date>
+      <news:title>Dangote Unveils a $60 Billion African Expansion, Targeting $150 Billion in Revenue by 2030</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nkmissiles</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T04:00:00-06:00</news:publication_date>
+      <news:title>North Korea Fires Ballistic Missiles Into the East Sea, Its First Launch in 39 Days</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=drccontractors</loc>
     <news:news>
       <news:publication>
