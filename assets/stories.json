@@ -1,5 +1,105 @@
 {
  "articles": {
+  "daca": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BROWNSVILLE",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Paxton Asks a Federal Judge to End DACA Nationwide in His Final Weeks as Texas Attorney General",
+   "dek": "The filing asks Judge Andrew Hanen to terminate the program that shields about half a million people brought to the U.S. as children \u2014 including more than 82,000 Texans \u2014 and to lift the stay that has protected longtime recipients since 2021.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/NoBanNoWall_SF_20170204-1706.jpg/960px-NoBanNoWall_SF_20170204-1706.jpg",
+   "alt": "Demonstrators at an immigration rally in San Francisco",
+   "cap": "Demonstrators at an immigration rally in San Francisco. Texas is asking a federal judge to end DACA nationwide. Photo: Pax Ahimsa Gethen, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BROWNSVILLE \u00b7 Dec 9, 2026",
+   "body": [
+    "Outgoing Texas Attorney General Ken Paxton asked a federal judge on Tuesday to end the Deferred Action for Childhood Arrivals program nationwide, in one of his final moves before leaving office. Paxton led eight other states in asking U.S. District Judge Andrew Hanen in Brownsville to issue a final ruling in Texas' eight-year legal challenge and terminate the Obama-era program, which gives qualifying immigrants who came to the United States as children work permits and temporary protection from deportation.",
+    "The motion asks Hanen to strike down the 2022 federal rule that codified the program, vacate it nationwide, and lift the stay that has let people who received DACA before 2021 keep renewing their status. About 436,000 people held DACA as of June 30, 2026, according to federal data compiled by the National Immigration Forum, and 82,410 of them lived in Texas at the end of 2025. The Trump administration told the states it does not oppose a neutral motion for judgment.",
+    "Paxton, who lost his bid for the U.S. Senate and did not seek reelection, leaves office in January, when Democrat Nathan Johnson takes over. He has dropped several high-profile lawsuits ahead of the handoff. No ruling has been issued, and existing DACA protections remain in place until a judge acts."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, El Paso Matters and Newsmax, Dec. 9, 2026.",
+   "url": "https://www.texastribune.org/2026/12/09/daca-challenge-texas-paxton-immigration/",
+   "audio": "https://audio.yeepost.com/daca.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/daca.mp3"
+  },
+  "grandinga": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 DR Congo",
+   "title": "Congo's National Assembly Approves the Legal Framework for Grand Inga, the Giant Congo River Dam",
+   "dek": "All 347 lawmakers present voted for the bill governing the 44,000-megawatt hydroelectric complex on the Congo River; the text now goes to the Senate for a second reading.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Barrage_Inga_%284028379271%29.jpg/960px-Barrage_Inga_%284028379271%29.jpg",
+   "alt": "The Inga barrage on the Congo River",
+   "cap": "The Inga barrage on the Congo River, photographed in 2009. The National Assembly has approved the legal framework for the Grand Inga complex at the site. Photo: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 KINSHASA \u00b7 Dec 9, 2026",
+   "body": [
+    "The National Assembly of the Democratic Republic of the Congo unanimously approved on Tuesday the bill establishing the legal framework for the Grand Inga hydroelectric complex, a project that would dwarf every other dam on earth. All 347 lawmakers present voted in favour of the text, according to Le Potentiel.",
+    "The bill sets out regulated governance for the complex, a division of responsibilities between the state and its partners, and environmental and social protection measures. It now goes to the Senate for a second reading before it can become law.",
+    "The Inga site on the Congo River has an estimated energy capacity of more than 44,000 megawatts \u2014 more than a quarter of the country's estimated hydroelectric potential. The project has been discussed for decades; the government presented the bill in November, and ministers say the framework is meant to give the state control of the site and protect the capital invested in it."
+   ],
+   "src": "Reporting summarized from Le Potentiel, Afreeque and CGDC, Dec. 9, 2026.",
+   "url": "https://afreeque.com/en/news/dr-congo-mps-establish-legal-framework-for-grand-inga",
+   "audio": "https://audio.yeepost.com/grandinga.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/grandinga.mp3"
+  },
+  "israelrepeal": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JERUSALEM",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel",
+   "title": "Israel's Parliament Repeals a Key Part of Netanyahu's Judicial Overhaul, a Day Before the Vote to Oust Him",
+   "dek": "The Knesset voted 65-44 to cancel a 2025 law that changed how Israel's judges are chosen, the first major step by Gadi Eisenkot's bloc to undo the outgoing government's legacy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Knesset_Building_%28South_Side%29.JPG/960px-Knesset_Building_%28South_Side%29.JPG",
+   "alt": "The Knesset building in Jerusalem",
+   "cap": "The Knesset building in Jerusalem. Lawmakers voted 65-44 to repeal a 2025 law that changed how Israel's judges are chosen. Photo: Beny Shlevich, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 JERUSALEM \u00b7 Dec 9, 2026",
+   "body": [
+    "Israel's parliament on Wednesday repealed a central part of Prime Minister Benjamin Netanyahu's judicial overhaul, the first major step by rival Gadi Eisenkot's bloc to reverse the outgoing government's legacy. The Knesset voted 65-44 to cancel a 2025 law that changed the makeup of the committee that selects Israel's judges.",
+    "The repeal came one day before a confidence vote in which Eisenkot's proposed government will seek the Knesset's approval \u2014 a vote that could end Netanyahu's tenure as prime minister, after he lost his parliamentary majority in the October 27 election. Eisenkot moved closer to forming a government on Wednesday by reaching a coalition agreement with the ultra-Orthodox United Torah Judaism party, which had long been allied with Netanyahu.",
+    "Repealing the judicial overhaul was among Eisenkot's key campaign promises. His bloc has already used its parliamentary majority to replace the Knesset speaker, and the coalition agreement calls for a state commission of inquiry into the failures surrounding the October 7, 2023, Hamas-led attack."
+   ],
+   "src": "Reporting summarized from CNN and The Associated Press, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/middleeast/israel-netanyahu-judicial-repeal-intl",
+   "audio": "https://audio.yeepost.com/israelrepeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/israelrepeal.mp3"
+  },
+  "fisa702": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 9, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress",
+   "title": "House and Senate Split on Defense Bill as Rival Texts Carry Competing Plans for Warrantless Surveillance",
+   "dek": "The Senate's version of the $1.15 trillion defense bill includes a three-year extension of the Section 702 surveillance program; the House bill leaves it out, and the House plans a separate vote as soon as Thursday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/National_Security_Agency%2C_2013.jpg/960px-National_Security_Agency%2C_2013.jpg",
+   "alt": "The National Security Agency headquarters at Fort Meade, Maryland, photographed from the air",
+   "cap": "The National Security Agency headquarters at Fort Meade, Maryland, photographed from the air in 2013. The Senate's defense bill would extend the Section 702 surveillance program for three years. Photo: Trevor Paglen, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The House and Senate released rival versions of the $1.15 trillion annual defense policy bill within hours of each other on Tuesday night, breaking up what had been billed as a bicameral deal \u2014 and the biggest gap between them is the future of the government's warrantless surveillance program.",
+    "The Senate's 3,701-page version, released by Armed Services Chairman Roger Wicker and ranking member Jack Reed, includes a three-year extension of Section 702 of the Foreign Intelligence Surveillance Act, which lets intelligence agencies collect the communications of foreigners abroad without a warrant \u2014 and sweeps in Americans' messages in the process. The House's 4,110-page bill, filed by Chairman Mike Rogers, carries no FISA renewal; the House plans a separate vote on its own three-year extension, H.R. 11245, as soon as Thursday.",
+    "Both bills would require an FBI attorney, rather than just a supervisor, to sign off on searches of Americans' communications. The program's statutory authority lapsed on June 12, after the Senate refused to take up a House-passed renewal, though surveillance continues under court certifications that run until March. A bipartisan group of 46 House members has warned leaders against renewing the program inside a must-pass bill without reforms, and Senate leaders want the defense bill folded into a year-end package with government funding, which runs out Friday."
+   ],
+   "src": "Reporting summarized from The New York Times, Politico and The Hill, Dec. 9, 2026.",
+   "url": "https://policyquant.com/news/ndaa-deal-splinters-senate-rival-text-fisa-702-house-rules-2026/",
+   "audio": "https://audio.yeepost.com/fisa702.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fisa702.mp3"
+  },
   "sudanhamdok": {
    "time": "8:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 8:00 PM CST",
@@ -16605,6 +16705,10 @@
  },
  "lists": {
   "top": [
+   "daca",
+   "grandinga",
+   "israelrepeal",
+   "fisa702",
    "sudanhamdok",
    "metrobuscharges",
    "ghanadrug",
@@ -17174,6 +17278,7 @@
    "scotus"
   ],
   "politics": [
+   "fisa702",
    "pardonreview",
    "stocktrading",
    "senatevote",
@@ -17356,6 +17461,7 @@
    "envoys"
   ],
   "business": [
+   "grandinga",
    "meatpackers",
    "lululemon",
    "nvidia10q",
@@ -17419,6 +17525,7 @@
    "ford"
   ],
   "houston": [
+   "daca",
    "metrobuscharges",
    "houstonrent",
    "metroboxie",
@@ -17503,6 +17610,7 @@
    "foofighters"
   ],
   "world": [
+   "israelrepeal",
    "ghanadrug",
    "sudanhamdok",
    "waterforward",
@@ -18402,6 +18510,10 @@
   "senatevote": 1,
   "stocktrading": 1,
   "meatpackers": 1,
-  "pardonreview": 1
+  "pardonreview": 1,
+  "daca": 1,
+  "grandinga": 1,
+  "israelrepeal": 1,
+  "fisa702": 1
  }
 }
