@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=sudanstarvation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00-06:00</news:publication_date>
+      <news:title>Starvation Is Being Used as a Weapon of War in Sudan, Investigators Warn</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uncongosexual</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00-06:00</news:publication_date>
+      <news:title>U.N. Condemns Sexual Violence and Forced Returns in Eastern Congo as Aid Falls Short</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rsfjournalists</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00-06:00</news:publication_date>
+      <news:title>35 Journalists Killed Worldwide in 2026, the Fewest in 20 Years — but RSF Warns the Drop Is Misleading</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=shutdownsenate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00-06:00</news:publication_date>
+      <news:title>Senate Blocks the Bigger Funding Package, Leaving a Shutdown to a Friday Vote on the House Stopgap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rubiozelensky</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:00:00-06:00</news:publication_date>
+      <news:title>Rubio Calls Zelensky &#x27;Ungrateful&#x27; After Kyiv Questions U.S. Support for Ukraine</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=essenceatlanta</loc>
     <news:news>
       <news:publication>
@@ -2881,28 +2936,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
       <news:title>Trump’s Communications Director Steven Cheung Will Leave the White House in the New Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plateautroops</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:00:00-06:00</news:publication_date>
-      <news:title>Tinubu Orders Troop Surge and a New Offensive After Plateau Killings; Toll Counts Differ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uksocialban</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:00:00-06:00</news:publication_date>
-      <news:title>Britain Sets May 26, 2027 Start for Under-16 Social Media Ban Covering About 200 Sites</news:title>
     </news:news>
   </url>
 </urlset>
