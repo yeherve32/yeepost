@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=unwithdrawal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
+      <news:title>At the U.N., Washington and Paris Demand Rwanda Pull Its Troops Out of Congo — Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=plateausoldiers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
+      <news:title>Plateau Survivors Say Soldiers Never Came as Priests Demand Justice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sb4arrests</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
+      <news:title>Texas Police Arrested at Least 48 People Under a Blocked Immigration Law. Many Were Deported.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=vouchers36750</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
+      <news:title>36,750 Texas Families Applied for School Vouchers on the First Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cpi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
+      <news:title>Prices Fell in November for the First Time in Five Months as Gas Got Cheaper</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=nigeriaappeal</loc>
     <news:news>
       <news:publication>
@@ -2804,105 +2859,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T10:00:00-06:00</news:publication_date>
       <news:title>Supreme Court Weighs Last-Minute Voter Purges in Case With 2028 Stakes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sanantonioquestions</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>Questions Grow Over San Antonio ICE Shooting as Wounded Man Remains in Hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdtrustees</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>HISD&#x27;s Elected Trustees Say They Are Being Shut Out as the Takeover Nears Its End</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=accordsyearone</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>A Year After the Washington Accords, Congo&#x27;s Minerals Move — but the Peace Does Not</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tinubug20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>Tinubu Warned to Brace for an &#x27;Unpredictable&#x27; Trump at the G20 as Plateau Killings Mount</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hinojosalocal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>Hinojosa Signals a Shift on Local Control as She Prepares to Take Office</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thirdcountryreport</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>U.S. Spent $40 Million Deporting About 300 People to &#x27;Third Countries&#x27; It Barely Monitors, Senate Report Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pentagonukraine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>Pentagon Drafts Order to Halt Ukraine Aid and Pull Troops From Europe if the Government Shuts Down</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=schumeragenda</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:00-06:00</news:publication_date>
-      <news:title>Schumer Sets Democratic Agenda: Stock-Trading Ban, Medicaid Restoration, Dreamers in the First 100 Days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=aocsenate2028</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:45:00-06:00</news:publication_date>
-      <news:title>Ocasio-Cortez Announces 2028 Senate Run to Succeed Schumer</news:title>
     </news:news>
   </url>
 </urlset>
