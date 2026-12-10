@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=drccontractors</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
+      <news:title>UN experts document foreign contractors fighting beside Congo&#x27;s army as Rwanda names Erik Prince</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pearsallhunger</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
+      <news:title>Detainees say a hunger strike has begun at the Pearsall ICE center. ICE says there is none.</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=haiticarrefour</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
+      <news:title>Hundreds flee Haiti&#x27;s Carrefour as anti-gang offensive expands</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=taganrogstrike</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
+      <news:title>Ukrainian strike kills eight in the Russian city of Taganrog</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranmedical</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
+      <news:title>U.S. economic war is driving a medical care crisis in Iran</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=bokoadamawa</loc>
     <news:news>
       <news:publication>
