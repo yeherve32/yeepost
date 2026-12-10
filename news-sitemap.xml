@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=bigbendwall</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
+      <news:title>Trump Administration Sues Texas Landowners for Access to Survey Land for the Big Bend Border Wall</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dickinsonwarrant</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
+      <news:title>Murder Warrant Issued for 19-Year-Old in Fatal Shooting of Dickinson Teen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=galvestonattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
+      <news:title>Suspect Arrested in Galveston Attack Caught on Camera; Victim Remains in Intensive Care</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=twobabafaze</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
+      <news:title>2Baba and Faze Reunite for &#x27;Thank God,&#x27; a New Afrobeats Song About Gratitude and Love</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zandi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
+      <news:title>Trump&#x27;s EEOC Nominee Won&#x27;t Say It Is Illegal to Fire Workers for Getting Pregnant</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=deportkids</loc>
     <news:news>
       <news:publication>
@@ -2683,83 +2738,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T01:00:00-06:00</news:publication_date>
       <news:title>New York Times Sues Musk&#x27;s SpaceX AI Unit, Saying Grok Was Trained on Millions of Its Articles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=harris287g</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Harris County Picks the Narrowest ICE Jail Deal the Law Allows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigeriatrade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Nigeria&#x27;s Trade Surplus Jumps 63% to N9.57 Trillion as Exports Climb</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=baidoa80</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Nearly 80 Soldiers Killed as Baidoa Fighting Enters a Second Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=goldfields</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Northern Star Rejects Gold Fields&#x27; Sweetened $25.9 Billion Takeover Bid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpiranroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Trump Says Iran Is &#x27;Very Much at the End of the Road&#x27;: &#x27;We Don&#x27;t Need to Deal With Iran Anymore&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sydneyspy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Sydney Man Arrested Over Alleged Spying for China, Accused of Dossiers on Activists and Officials</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=japangdp</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T00:00:00-06:00</news:publication_date>
-      <news:title>Japan&#x27;s Economy Shrank More Than First Thought as Exports Weakened</news:title>
     </news:news>
   </url>
 </urlset>
