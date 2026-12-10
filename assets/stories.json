@@ -1,5 +1,158 @@
 {
  "articles": {
+  "iceattic": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "ICE Finds a Man Deported Six Times Hiding in a Houston Attic as Whitmire Pulls Back on Police Help",
+   "dek": "Fox News cameras rolled as officers pulled the man from beneath boxes and carpet. His name, nationality and criminal record have not been made public, and no statement from ICE has been released.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/32/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_Arlington%2C_Virginia%2C_Feb._11%2C_2025_-_13.jpg",
+   "alt": "U.S. Immigration and Customs Enforcement officers during an enforcement operation",
+   "cap": "Immigration and Customs Enforcement officers during an enforcement operation in Arlington, Virginia, in February 2025. Photo: U.S. Immigration and Customs Enforcement, public domain.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Fox News correspondent Brooke Taylor posted exclusive video on Wednesday of immigration officers breaching a home in Houston and finding a man hiding in the attic, beneath two boxes and a piece of carpet. Taylor said the man had been deported six times and had \"self deported\" twice more.",
+    "The footage shows officers in tactical gear leading a handcuffed man out of a garage to a waiting vehicle. Taylor said her full report will air on Fox News on Thursday.",
+    "The arrest comes weeks after Houston Mayor John Whitmire signed an executive order directing Houston police to stop contacting federal immigration officers over nonviolent offences such as traffic stops. Under the order, signed on November 6, police contact ICE only when someone is arrested for a jailable offence and also has an administrative ICE warrant. Whitmire stood by the order in his State of the City speech on Tuesday.",
+    "Much about the arrest itself remains unconfirmed. The man's name, nationality and criminal record have not been made public, and no statement from ICE or the Department of Homeland Security had been released as of Thursday morning. The date and address of the arrest have not been released either."
+   ],
+   "src": "Reporting summarized from Fox News, via The Federal Examiner, Dec. 10, 2026.",
+   "url": "https://thefederalexaminer.com/us/ice-houston-attic-arrest-deported-six-times-whitmire",
+   "audio": "https://audio.yeepost.com/iceattic.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iceattic.mp3"
+  },
+  "pearsallstrike": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "PEARSALL",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Detainees at Pearsall Say They Are on Hunger Strike. ICE Says There Is None",
+   "dek": "Men held at the South Texas ICE Processing Center say they began refusing meals on Wednesday over long detention and conditions inside. ICE and the private company that runs the facility deny a strike is under way.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg/960px-Detention_center_at_U.S._Immigration_Station_Angel_Island.jpg",
+   "alt": "The detention center at the U.S. Immigration Station on Angel Island",
+   "cap": "The detention center at the historic U.S. Immigration Station on Angel Island, California. File photo: E bailey, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Detainees at the South Texas ICE Processing Center in Pearsall began collectively refusing meals on Wednesday to protest how long they have been held and the conditions inside, according to interviews with two men detained there and family members of other detainees, reported by Texas Public Radio.",
+    "In phone interviews from inside the centre, detainees described finding worms in their food, concerns about the quality of the drinking water, inadequate medical care and deteriorating sanitary conditions. A four-page letter dated November 30, signed by 92 detainees and obtained by the station, raised the same complaints. One detainee, Aaron Duval Ramirez, estimated that as many as 600 detainees across six dormitories were taking part, a figure the station said it has not independently verified.",
+    "U.S. Immigration and Customs Enforcement denied on Wednesday that a hunger strike was taking place at the facility, which is operated by the private prison company GEO Group. \"There is NO hunger strike at the Pearsall Detention Center,\" an ICE spokesperson told the station. ICE said detainees receive three meals a day, clean water, clothing, bedding, toiletries and access to medical, dental and mental health services. GEO Group said it \"strongly refutes these allegations, which are false.\"",
+    "The dispute turns on more than a label. Under ICE's own detention standards, a detainee who goes 72 hours without eating is treated as being on a hunger strike and referred for medical evaluation. If the meal refusals the detainees describe continue, that mark would arrive over the weekend, and ICE's denial would then have to square with its own medical files. The station said ICE has not answered whether detainees have collectively refused meals."
+   ],
+   "src": "Reporting summarized from Texas Public Radio, Dec. 9, 2026.",
+   "url": "https://tspantx.com/detainees-at-pearsall-immigration-detention-center-say-they-are-on-hunger-strike-ice-denies-protest/",
+   "audio": "https://audio.yeepost.com/pearsallstrike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pearsallstrike.mp3"
+  },
+  "hinojosaice": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Hinojosa Says She Will Roll Out a Plan to Rein In ICE in Texas",
+   "dek": "The governor-elect, speaking in San Antonio after a Honduran man was shot by an ICE officer, promised policies to protect Texans from what she called 'reckless, dangerous and violent ICE raids.'",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gina_Hinojosa_in_February_2026.png",
+   "alt": "Texas Governor-elect Gina Hinojosa",
+   "cap": "Texas Governor-elect Gina Hinojosa in February 2026. Photo: Tashara Parker, CC BY 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Incoming Texas Governor Gina Hinojosa says she is working on a plan to rein in the authority of U.S. Immigration and Customs Enforcement in the state, after Jos\u00e9 Marcos Izaguirre was shot and hospitalized in a federal immigration raid on San Antonio's North Side last week.",
+    "Hinojosa was in San Antonio on Tuesday, meeting local officials about disaster preparedness, when she told reporters she intends to roll out policy changes aimed at protecting Texans from \"reckless, dangerous and violent ICE raids.\" \"We will be rolling out what I will do when I am governor,\" she said. She blamed inadequate training under former Homeland Security Secretary Kristi Noem and said ICE agents should be held to the same standards as other law enforcement: no masks, significant training, badge numbers, body cameras and accountability for misconduct.",
+    "Izaguirre, a 48-year-old Honduran man who was hired to paint a gym, was shot on Friday, December 4, after two ICE officers chased him through a parking lot. Four witnesses told The Washington Post that an officer shot him from about 40 feet away as he fled on foot, not during a struggle as federal officials described it. The San Antonio Police Department is conducting its own investigation, while Homeland Security leads a federal one.",
+    "Hinojosa will not be sworn in until January 19, and she cannot order federal agents to change how they operate. But she can stop the state from helping them: she has pledged to use the state's licensing power to stop private prison companies from holding children in immigration detention in Texas, and she has said she would sign bills Democrats have already filed, including measures to repeal the 2025 law requiring most sheriffs to partner with ICE. A majority of the San Antonio City Council also backs a resolution calling on Congress to abolish ICE, filed on Tuesday by Councilman Jalen McKee-Rodriguez."
+   ],
+   "src": "Reporting summarized from the San Antonio Report, Dec. 10, 2026.",
+   "url": "https://www.kwbu.org/news-from-across-texas/2026-12-10/after-san-antonio-shooting-hinojosa-says-plans-are-coming-to-rein-in-ices-role-in-texas",
+   "audio": "https://audio.yeepost.com/hinojosaice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hinojosaice.mp3"
+  },
+  "kinshasacritique": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 Rwanda \u00b7 U.S.",
+   "title": "Kinshasa Says Washington's Mediation Is Too Even-Handed as Tshisekedi Orders a Review of the Accords",
+   "dek": "One year after the Washington agreements, Congo criticises a U.S. approach that puts both governments on an equal footing, while Washington says it will not shrink the U.N. mission.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MONUSCO_peacekeepers_from_Indonesia_organized_a_long-term_security_patrol_in_Nyabiondo.jpg/960px-MONUSCO_peacekeepers_from_Indonesia_organized_a_long-term_security_patrol_in_Nyabiondo.jpg",
+   "alt": "MONUSCO peacekeepers from Indonesia on a security patrol in Nyabiondo, DR Congo",
+   "cap": "MONUSCO peacekeepers from Indonesia on a long-term security patrol in Nyabiondo, DR Congo. Photo: MONUSCO Photos, CC BY-SA 2.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Democratic Republic of Congo is criticising the United States' mediation of its agreements with Rwanda, one year after the two countries signed the Washington accords, saying Washington's approach places both governments on an equal footing in terms of responsibility even though United Nations reports cite Rwandan support for the M23 rebels.",
+    "The criticism, reported by Le Potentiel, followed a U.S. call at the Security Council for both countries to honour their commitments, with the prospect of sanctions against those responsible for further breaches. Kinshasa says it has taken charge of 806 people linked to the FDLR militia, including 213 fighters, as part of the disarmament process, but says five of the six areas identified as hosting FDLR fighters remain under the control of the Rwandan army and former AFC/M23 forces.",
+    "President F\u00e9lix Tshisekedi has asked the Congolese government to assess how far the Washington accords have been implemented and how far each side has honoured its commitments. A report with recommendations, led by Prime Minister Judith Suminwa, must be submitted before December 15, according to Actualit\u00e9.cd.",
+    "The Security Council must also decide the future of MONUSCO, the U.N. peacekeeping mission, before its mandate expires on December 20. Washington reportedly does not want to reduce the mission's resources, according to RFI, and the U.S. representative, Jeff Bartos, defended maintaining its capabilities and powers. Kinshasa wants the next mandate strengthened for civilian protection and ceasefire monitoring, within the ceiling of 11,500 troops. Mission chief James Swan warned that the fronts in North and South Kivu are fragile, that the ADF armed group killed more than 200 civilians last month, and that an Ebola outbreak in the east could surpass the West African epidemic of 2013 to 2016."
+   ],
+   "src": "Reporting summarized from Afreeque, Dec. 10, 2026.",
+   "url": "https://afreeque.com/en/news/dr-congo-says-us-mediation-with-rwanda-is-too-balanced",
+   "audio": "https://audio.yeepost.com/kinshasacritique.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasacritique.mp3"
+  },
+  "f16lockon": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Iran \u00b7 F-16",
+   "title": "U.S. Pilot Mistakenly 'Locked On' to the Downed F-16 Without a Visual Check, Sources Say",
+   "dek": "Two sources tell CNN another American pilot identified the jet as an enemy aircraft by radar and locked on without first seeing it, as officials warn the crowded skies near Iran are growing more dangerous.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/A_USAF_F-16_pilot_breaking_right_on_final_approach_over_northern_Las_Vegas.jpg/960px-A_USAF_F-16_pilot_breaking_right_on_final_approach_over_northern_Las_Vegas.jpg",
+   "alt": "A U.S. Air Force F-16 on final approach over northern Las Vegas",
+   "cap": "A U.S. Air Force F-16 on final approach over northern Las Vegas. Photo: Master Sgt. Benjamin Bloker, U.S. Air Force, public domain.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The American F-16 fighter jet that went down in the Strait of Hormuz on Friday appears to have been brought down after another American pilot mistakenly identified it as an enemy aircraft and \"locked on\" to it with a radar system, without first making a visual identification, two sources familiar with the matter told CNN.",
+    "The episode, which the Trump administration has branded \"incorrect targeting,\" has highlighted the pressures on the U.S. military as it carries out operations in a dangerous and crowded airspace near Iran, U.S. officials told CNN. The investigation into the incident remains ongoing.",
+    "The pilot ejected on December 4 and was rescued by an unmanned American vessel in the strait. U.S. Central Command said on December 6 that a preliminary assessment found the jet was lost to \"incorrect targeting\" by another American aircraft. Iran first claimed its air defences had shot the jet down, then reversed itself and blamed American friendly fire."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/f-16-loss-friendly-fire-risks-crowded-skies-hormuz",
+   "audio": "https://audio.yeepost.com/f16lockon.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/f16lockon.mp3"
+  },
+  "vopakdeerpark": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "DEER PARK",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Deer Park",
+   "title": "Chemical Incident at Vopak Terminal in Deer Park, With Few Details Released",
+   "dek": "The terminal reported a chemical incident at 5 a.m. on Thursday and said an update would come when it is resolved. It did not say what chemical was involved.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Oil_refinery_in_Houston_2018a.jpg/960px-Oil_refinery_in_Houston_2018a.jpg",
+   "alt": "An oil refinery in Houston",
+   "cap": "An oil refinery in Houston. File photo: Antony-22, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Vopak Terminal Deer Park is responding to a chemical incident at its facility at 2759 Independence Parkway in Deer Park, east of Houston. In a Community Awareness Emergency Response message, the company said the incident occurred at 5 a.m. on Thursday.",
+    "The facility did not provide any further details about the incident or what chemical was involved. The company said an update will be posted on the emergency response system when the incident is resolved, according to FOX 26 Houston."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 10, 2026.",
+   "url": "https://fox26houston.com/news/vopak-terminal-deer-park-responds-chemical-incident-facility",
+   "audio": "https://audio.yeepost.com/vopakdeerpark.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vopakdeerpark.mp3"
+  },
   "unwithdrawal": {
    "time": "9:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 9:00 AM CST",
@@ -18320,6 +18473,12 @@
  },
  "lists": {
   "top": [
+   "iceattic",
+   "pearsallstrike",
+   "hinojosaice",
+   "kinshasacritique",
+   "f16lockon",
+   "vopakdeerpark",
    "unwithdrawal",
    "plateausoldiers",
    "sb4arrests",
@@ -19229,6 +19388,10 @@
    "ford"
   ],
   "houston": [
+   "vopakdeerpark",
+   "hinojosaice",
+   "pearsallstrike",
+   "iceattic",
    "vouchers36750",
    "sb4arrests",
    "hismilesexit",
@@ -19327,6 +19490,8 @@
    "foofighters"
   ],
   "world": [
+   "f16lockon",
+   "kinshasacritique",
    "plateausoldiers",
    "unwithdrawal",
    "dakarrescue",
@@ -20324,6 +20489,12 @@
   "plateausoldiers": 1,
   "sb4arrests": 1,
   "vouchers36750": 1,
-  "cpi": 1
+  "cpi": 1,
+  "iceattic": 1,
+  "pearsallstrike": 1,
+  "hinojosaice": 1,
+  "kinshasacritique": 1,
+  "f16lockon": 1,
+  "vopakdeerpark": 1
  }
 }
