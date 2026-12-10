@@ -1,5 +1,130 @@
 {
  "articles": {
+  "unemploymentcyber": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Jobs",
+   "title": "Cyberattacks Hit Unemployment Systems in at Least 17 States; Texas Portal Offline for Days",
+   "dek": "At least seven states took their unemployment benefit portals offline after a wave of attacks that began Dec. 4 \u2014 and Texas claimants have been sent to the phones for days while the Workforce Commission stays silent on the cause.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Austin_August_2019_06_%28Texas_Workforce_Commission%29.jpg/960px-Austin_August_2019_06_%28Texas_Workforce_Commission%29.jpg",
+   "alt": "The Texas Workforce Commission building in Austin",
+   "cap": "The Texas Workforce Commission building in Austin. The agency's unemployment portal has been offline for days under 'emergency maintenance' after users reported their accounts were taken over. Photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 AUSTIN \u00b7 Dec 9, 2026",
+   "body": [
+    "Cyberattacks have hit the unemployment insurance systems of at least 17 states since Friday, Dec. 4, forcing at least seven states to take their benefit portals offline, according to the Associated Press and The Washington Post. The affected states include Texas, where the Texas Workforce Commission's online systems have been down for days under what the agency calls emergency maintenance \u2014 after users reported their accounts had been taken over, with login details changed and multi-factor authentication settings modified without their authorization.",
+    "The U.S. Department of Labor has opened a criminal investigation, USA Today reported. The Washington Post, citing state officials on a Labor Department call, reported that an analysis by an interstate fraud-prevention group found a spike in unemployment benefit applications filed using the identities of dead people. The Associated Press found benefit portals offline in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin at one point on Wednesday, though it is not clear every outage is linked to the attacks. No group has claimed responsibility, and the Labor Department has not publicly responded.",
+    "In Texas, the Workforce Commission has not confirmed what caused the outage, when systems will return, or whether the reported account takeovers are connected to the maintenance shutdown. Claimants have been directed to the agency's phone lines to file claims or check payment status \u2014 Tele-Serv at 800-558-8321 and the Tele-Center at 800-939-6631, Monday through Friday from 8 a.m. to 6 p.m. The agency's notice says the disruption affects Unemployment Benefits Services, Employer Benefit Services, Unemployment Tax Services, Unemployment Tax Registration and WorkInTexas."
+   ],
+   "src": "Reporting summarized from The Associated Press, The Washington Post and USA Today, Dec. 9, 2026.",
+   "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
+   "audio": "https://audio.yeepost.com/unemploymentcyber.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unemploymentcyber.mp3"
+  },
+  "dacaresponse": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BROWNSVILLE",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "DACA's Defenders Answer Paxton's Bid to End the Program, Saying His Office Misrepresented Their Position",
+   "dek": "Lawyers for DACA recipients responded Wednesday to Texas' request for a final judgment ending the program nationwide \u2014 and accused the attorney general's office of misrepresenting their opposition as Paxton prepares to leave office.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DACA_rally_SF_20170905-8255.jpg/960px-DACA_rally_SF_20170905-8255.jpg",
+   "alt": "Supporters of DACA rally in San Francisco",
+   "cap": "Supporters rally in defense of DACA. Lawyers for recipients answered Texas' request for a final judgment ending the program on Wednesday, accusing the attorney general's office of misrepresenting their opposition. Photo: Pax Ahimsa Gethen, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 BROWNSVILLE \u00b7 Dec 9, 2026",
+   "body": [
+    "Lawyers defending Deferred Action for Childhood Arrivals recipients answered on Wednesday to Texas' request for a final judgment ending the program nationwide \u2014 and accused the attorney general's office of misrepresenting their opposition. Thomas Saenz, president and general counsel of the Mexican American Legal Defense and Educational Fund, said Paxton's office misrepresented the defenders' position in seeking an immediate ruling from U.S. District Judge Andrew Hanen in Brownsville.",
+    "Paxton filed the motion on Tuesday, Dec. 8, in one of his final moves before leaving office in January, asking Hanen to terminate the Obama-era program, declare its deportation protections independently unlawful, vacate the 2022 rule that codified it, and lift the stay that has protected current recipients since 2021. Texas was joined by Alabama, Arkansas, Kansas, Louisiana, Mississippi, Nebraska, South Carolina and West Virginia. The Trump administration told the states it does not oppose a neutral motion for judgment; the recipients and New Jersey, which intervened to defend the program, did not agree to the relief sought.",
+    "About 436,000 people hold active DACA protections nationwide, including more than 80,000 in Texas, according to U.S. Citizenship and Immigration Services data. New applicants have been blocked since 2021, while current recipients can still renew. In January 2025, a federal appeals court agreed with Hanen that DACA broke federal law but limited the ruling to Texas. Immigrant advocates warned the move could throw hundreds of thousands of lives into chaos: FWD.us president Todd Schulte called the filing 'outrageous,' and Paxton's successor, Democrat Nathan Johnson, has called many of the outgoing attorney general's late moves 'political stunts' that he will drop after taking office."
+   ],
+   "src": "Reporting summarized from Baptist News Global, ChitaChatter and MigraPrep, Dec. 9, 2026.",
+   "url": "https://baptistnews.com/article/paxton-throws-a-hail-mary-against-daca-before-he-walks-out-the-door/",
+   "audio": "https://audio.yeepost.com/dacaresponse.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dacaresponse.mp3"
+  },
+  "rubiog20": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Rubio Explains Why Trump Invited Nigeria and Kenya to the G20 \u2014 and Why South Africa Was Left Out",
+   "dek": "The secretary of state said the Miami summit is about economics, not geopolitics \u2014 and confirmed Nigeria was formally invited, rebutting claims President Tinubu was merely tagging along with the African Union delegation.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2f/2026_Marco_Rubio_%28cropped%29.jpg",
+   "alt": "U.S. Secretary of State Marco Rubio in 2026",
+   "cap": "Secretary of State Marco Rubio. He said Nigeria and Kenya were invited to next week's G20 summit in Miami because of their economic weight, while South Africa was excluded after a diplomatic row. Photo: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Secretary of State Marco Rubio has explained why President Donald Trump invited Nigeria and Kenya to next week's G20 leaders' summit in Miami \u2014 the only two African countries invited as guests. Speaking at his end-of-year press conference in Washington on Wednesday, Rubio said the summit, scheduled for Dec. 14 and 15, was designed to address global economic issues rather than geopolitical conflicts, and that Nigeria and Kenya were invited because of what they bring to that agenda.",
+    "'For example, in this particular year we've invited Kenya and Nigeria to come and be a part of it,' Rubio said, pointing to the summit's three priorities under the U.S. presidency of the G20: removing regulatory barriers to economic growth, securing affordable energy supplies, and promoting innovation in artificial intelligence and other emerging technologies. Nigeria, Africa's most populous country and one of its largest economies, has significant interests in all three areas, given its vast energy resources, expanding technology sector and ongoing economic reforms.",
+    "Rubio also confirmed that Nigeria was formally invited, rebutting claims on social media that President Bola Ahmed Tinubu had only sought to tag along on the African Union delegation. Tinubu and his wife, Remi, departed Abuja for the summit on Wednesday afternoon. South Africa, a founding member of the G20 and host of the 2025 summit, was excluded following a diplomatic row with Washington. The invitation also comes amid diplomatic tensions between Nigeria and the United States over allegations of religious persecution in the country."
+   ],
+   "src": "Reporting summarized from People's Voice Nigeria, Dec. 10, 2026.",
+   "url": "https://peoplesvoice.ng/2026/12/10/why-trump-invited-tinubu-to-g20-summit-in-miami-us-secretary-of-state-rubio/",
+   "audio": "https://audio.yeepost.com/rubiog20.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rubiog20.mp3"
+  },
+  "icewatchdog": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "Watchdog: ICE Lost Track of Misconduct Complaints as Reports Surged, Including 30,000 Emails in Five Months",
+   "dek": "A federal inspector general found the ICE office that investigates wrongdoing used a shared email inbox to handle an estimated 30,000 misconduct emails \u2014 and kept no complete or reliable data on the allegations for nearly a year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Department_of_Homeland_Security_%28DHS%29_Secretary_Kristi_Noem_visits_the_U.S._Immigration_and_Customs_Enforcement_Headquarters_in_Washington%2C_D.C.%2C_March_18%2C_2025_-_2.jpg/960px-thumbnail.jpg",
+   "alt": "Homeland Security Secretary Kristi Noem visits ICE headquarters in Washington",
+   "cap": "Homeland Security Secretary Kristi Noem visits U.S. Immigration and Customs Enforcement headquarters in Washington. A federal watchdog found the agency's misconduct office struggled to track complaints as reports surged. Photo: U.S. Department of Homeland Security, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "Immigration and Customs Enforcement's internal watchdog office struggled to keep track of misconduct allegations over the last year, according to a federal watchdog report reviewed by CNN. The report from the Department of Homeland Security's inspector general, which has not been publicly released, found that the agency's Office of Professional Responsibility \u2014 which investigates accusations of wrongdoing and policy violations \u2014 did not maintain 'complete or reliable data on allegations' from August 2025 to May 2026.",
+    "Between January and May, the office used a shared email inbox to 'receive and review an estimated 30,000 emails from employees or the public related to excessive use-of-force and other misconduct concerns,' the report found \u2014 a significant increase from previous years. The findings come as ICE has faced increased scrutiny over a series of aggressive confrontations with the public and multiple fatal shootings by federal agents. Last week, an ICE officer shot a Honduran immigrant during an encounter at a shopping center in San Antonio, Texas, leaving the man intubated at a local hospital and prompting calls from local officials for an investigation.",
+    "The report is part of a series of inspector general audits reviewing ICE's investigative processes related to use of force and misconduct. CNN reached out to ICE and the Department of Homeland Security for comment."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/politics/ice-struggled-track-misconduct-allegations-watchdog-report",
+   "audio": "https://audio.yeepost.com/icewatchdog.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icewatchdog.mp3"
+  },
+  "flavourmmuo": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Flavour Goes Reflective on 'Mm\u1ee5\u1ecd,' an Eight-Song Project About Spirit Over the Physical",
+   "dek": "The Nigerian highlife star's new project \u2014 its title the Igbo word for spirit \u2014 arrives as the week's flagship African release, leading a busy run of new music from Lagos to Accra.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Flavour_N%27abania.jpg",
+   "alt": "Nigerian highlife star Flavour",
+   "cap": "Flavour. His new eight-song project, 'Mm\u1ee5\u1ecd (Spirituality over Physicality),' is out this week. Photo: Ameyaw Debrah, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 LAGOS \u00b7 Dec 10, 2026",
+   "body": [
+    "Nigerian highlife star Flavour has released a new eight-song project, 'Mm\u1ee5\u1ecd (Spirituality over Physicality),' led by its title track and including 'Igwe,' 'Odogwu Commander' and 'Eyes on the Prize.' The title takes its name from mm\u1ee5\u1ecd, the Igbo word for spirit, and the project is described as reflective Afro-highlife \u2014 a record built on feeling and message rather than the club. It arrived in stages: QNC News reported on Friday that the project was already out on some platforms, while Apple Music lists it for Thursday, Dec. 10.",
+    "Flavour, from Enugu State in southeastern Nigeria, has built a career on highlife that travels \u2014 blending Igbo-language songwriting with modern Afrobeats production and filling arenas from Lagos to London. 'Mm\u1ee5\u1ecd' continues that run, arriving as African music closes a packed December, with Detty December crowds gathering in Lagos and new releases landing almost daily.",
+    "The project leads a busy week for African music. Ghana's Yaw Tog delivers his album 'YOUNGRY' on Friday, Dec. 11, dancehall veteran Samini returns the same day with 'Eno Abena,' and Okyeame Kwame opens the week's Ghanaian releases on Thursday with 'Love Letter,' featuring Sir Kwame Bota. From South Africa, Major League DJz release 'Barefoot Rhythms,' a nine-song collaboration, on Friday."
+   ],
+   "src": "Reporting summarized from Afroyard, Dec. 10, 2026.",
+   "url": "https://afroyard.net/new-african-music-this-week-9-12-december-2026/",
+   "audio": "https://audio.yeepost.com/flavourmmuo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/flavourmmuo.mp3"
+  },
   "bigbendwall": {
    "time": "12:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 12:00 AM CST",
@@ -17055,6 +17180,11 @@
  },
  "lists": {
   "top": [
+   "unemploymentcyber",
+   "dacaresponse",
+   "rubiog20",
+   "icewatchdog",
+   "flavourmmuo",
    "bigbendwall",
    "dickinsonwarrant",
    "galvestonattack",
@@ -17642,6 +17772,7 @@
    "scotus"
   ],
   "politics": [
+   "icewatchdog",
    "zandi",
    "crossfire",
    "abastrips",
@@ -17893,6 +18024,8 @@
    "ford"
   ],
   "houston": [
+   "dacaresponse",
+   "unemploymentcyber",
    "galvestonattack",
    "dickinsonwarrant",
    "bigbendwall",
@@ -17983,6 +18116,7 @@
    "foofighters"
   ],
   "world": [
+   "rubiog20",
    "deportkids",
    "nigeriajournalists",
    "cubancar",
@@ -18238,6 +18372,7 @@
    "rtxspark"
   ],
   "culture": [
+   "flavourmmuo",
    "twobabafaze",
    "zinoleeskyep",
    "raedioajebo",
@@ -18906,6 +19041,11 @@
   "dickinsonwarrant": 1,
   "galvestonattack": 1,
   "twobabafaze": 1,
-  "zandi": 1
+  "zandi": 1,
+  "unemploymentcyber": 1,
+  "dacaresponse": 1,
+  "rubiog20": 1,
+  "icewatchdog": 1,
+  "flavourmmuo": 1
  }
 }
