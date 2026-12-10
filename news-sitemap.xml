@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=visavargas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>Judge Orders State Department to Decide 44,000 Blocked Immigrant Visa Cases by Next March</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=parradeport</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>Houston Man Run Over by an ICE Agent Is in “Imminent Danger” of Deportation, Advocates Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africastartups</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>African Startups Raised $3.28 Billion in 11 Months, With Nigeria Taking the Biggest Share</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=huanghearing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>Nvidia&#x27;s Jensen Huang Returns to Capitol Hill for a Closed-Door Hearing as Trump Watches the Reaction</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kyivdrones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>Russia&#x27;s Jet-Powered Drones Bring Fear and Darkness to Kyiv as Air Defenses Run Short</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texansinjuries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
+      <news:title>Texans Place David Montgomery on Injured Reserve as the Offensive Line Thins Around C.J. Stroud</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=nigerianssa</loc>
     <news:news>
       <news:publication>
@@ -2837,94 +2903,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T07:00:00-06:00</news:publication_date>
       <news:title>AI Discoveries Alarm the NSA Over the Encryption That Protects Banking and Government</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kenyacourt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Kenya&#x27;s High Court Voids the $2.5 Billion U.S. Health Deal Over Public Participation and Data Privacy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=saucewalka</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Sauce Walka Accused of Keeping Most of a Woman&#x27;s $1 Million in Sex-Trafficking Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=metrobusshooting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>One Man Dead After Shooting Aboard a METRO Bus in Houston&#x27;s Third Ward</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icecolorado</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Three U.S. Citizens Targeted in a Week as ICE Activity Escalates in Colorado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=qatarummslal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Qatar Condemns Iran for Attack on Its Gas Carrier Umm Slal in the Gulf</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=irannotalks</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Iran&#x27;s Nuclear Chief Says the Supreme Leader Has Not Authorized Nuclear Talks With the U.S.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdownsplit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>House and Senate Split as Friday Funding Deadline Nears and Shutdown Looms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nasdaqovernight</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T06:00:00-06:00</news:publication_date>
-      <news:title>Nasdaq Opens the Market to the Night as 23-Hour Trading Begins</news:title>
     </news:news>
   </url>
 </urlset>
