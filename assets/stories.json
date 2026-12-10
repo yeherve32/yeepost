@@ -1,31 +1,5 @@
 {
  "articles": {
-  "congounsc": {
-   "time": "2:00 PM CST",
-   "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
-   "breaking": false,
-   "status": "complete",
-   "kind": "news-summary",
-   "loc": "NEW YORK",
-   "cat": "world",
-   "kicker": "Congo Briefing \u00b7 United Nations",
-   "title": "U.S. and France Demand Rwanda Pull Its Troops Out of Congo \u2014 Now, and Without Conditions",
-   "dek": "At the U.N. Security Council on Thursday, Washington and Paris told Kigali to withdraw its forces from eastern Congo immediately, a year after the Washington agreements \u2014 as the rebels who seized Uvira met Burundi's president.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/United_Nations_HQ.jpg/960px-United_Nations_HQ.jpg",
-   "alt": "United Nations headquarters in New York",
-   "cap": "United Nations headquarters in New York, where the Security Council met on Thursday. Photo: Dendodge, public domain, via Wikimedia Commons.",
-   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
-   "body": [
-    "The United States and France demanded on Thursday that Rwanda withdraw its forces from the eastern Democratic Republic of the Congo immediately and without preconditions, in a Security Council session one year after the Washington agreements that were supposed to end the fighting.",
-    "Jeffrey Bartos, the U.S. representative, said Kigali had committed to the withdrawal under the agreements signed a year earlier and must now carry it out, echoing Security Council Resolution 2773, adopted in February 2025, which also calls on the Rwanda Defence Force to end its military support for the M23 rebels. France's ambassador, J\u00e9r\u00f4me Bonnafont, made the same demand and called on the Council to stay ready to act if the rebel advance in South Kivu continues.",
-    "The demand follows the rebels' capture of Uvira, a strategic city on Lake Tanganyika near the Burundian border, which the Council condemned. Washington said the rebels, now calling themselves the National Revolutionary Front, must withdraw at least 75 kilometres from Uvira under the Doha framework, and urged both sides to open humanitarian corridors and pause the fighting so aid can reach civilians.",
-    "The rebels, led by former president Joseph Kabila's coalition, said their representatives met Burundi's President \u00c9variste Ndayishimiye in Gitega on December 8 to discuss the humanitarian situation and mutual guarantees of non-belligerence. Burundi has not confirmed the meeting. Kinshasa says five of six areas holding Rwandan Hutu FDLR fighters remain under Rwandan and rebel control, blocking its disarmament programme \u2014 a dispute at the heart of the stalled peace process."
-   ],
-   "src": "Reporting summarized from Afreeque and Dem\u00f3crata, Dec. 10, 2026.",
-   "url": "https://afreeque.com/en/news/washington-and-paris-demand-unconditional-rwandan-withdrawal",
-   "audio": "https://audio.yeepost.com/congounsc.mp3",
-   "audio_fr": "https://audio.yeepost.com/fr/congounsc.mp3"
-  },
   "essenceatlanta": {
    "time": "2:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 2:00 PM CST",
@@ -19091,7 +19065,6 @@
  },
  "lists": {
   "top": [
-   "congounsc",
    "essenceatlanta",
    "pillayprize",
    "marketsdeepen",
@@ -20143,7 +20116,6 @@
   ],
   "world": [
    "pillayprize",
-   "congounsc",
    "eisenkotwatch",
    "minembwe2",
    "plateauresponse",
@@ -21179,7 +21151,6 @@
   "eisenkotwatch": 1,
   "marketsslide": 1,
   "davidohof": 1,
-  "congounsc": 1,
   "essenceatlanta": 1,
   "pillayprize": 1,
   "marketsdeepen": 1
