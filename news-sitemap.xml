@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ghanamahama</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:00:00-06:00</news:publication_date>
+      <news:title>Mahama Begins Three-Day State Visit to Burkina Faso as West African Neighbours Talk Security and Trade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=headstart</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:00:00-06:00</news:publication_date>
+      <news:title>Thousands of Immigrant Children Could Lose Head Start as Administration Proposes Citizenship Checks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=missouritraffic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:00:00-06:00</news:publication_date>
+      <news:title>Missouri Traffic Stops of Hispanic Drivers Rose Nearly 30% as ICE Partnerships Spread, Investigation Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=wrappedafrica</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:00:00-06:00</news:publication_date>
+      <news:title>Africa Streamed Its Own Music More Than Ever in 2026 as Asake Ruled Nigeria&#x27;s Charts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=twobabablackface</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:00:00-06:00</news:publication_date>
+      <news:title>2Baba Says He and Blackface Have Settled Their 20-Year Feud — and a Plantashun Boiz Reunion Is Possible</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=sudanstarvation</loc>
     <news:news>
       <news:publication>
@@ -2903,39 +2958,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
       <news:title>Check the Pantry: 22 Berry Cereals Recalled Over a Choking Risk From Hard Clumps</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=whitmireaddress</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
-      <news:title>Whitmire Touts Public Safety Gains in State of the City, Warns Immigration Raids Are Hurting Houston Workers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rwandadoha</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
-      <news:title>Rwanda Draws a Line Between the Washington and Doha Peace Tracks in the Congo War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cheungout</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:00:00-06:00</news:publication_date>
-      <news:title>Trump’s Communications Director Steven Cheung Will Leave the White House in the New Year</news:title>
     </news:news>
   </url>
 </urlset>
