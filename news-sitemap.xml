@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=nigeriaappeal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>Nigeria Asks Washington for Help After Fresh Plateau Attacks Kill More Than 80</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rsfethiopia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>Sudan Takes Claim of RSF Buildup in Ethiopia to the U.N., Warning of a Wider War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uaeinvestigator</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>UAE Pressed the U.N. to Investigate the Expert Who Tracked Its Flights to Chad, Documents Show</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nairobwater</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>Nairobi Could Run Out of Water by April 8, 2027, as Its Main Dam Falls Below Half Full</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hismilesexit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>As HISD&#x27;s Board Meets to Vote on Miles, the Cost of the Takeover Comes Into Focus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uscisaddress</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>Moved? Tell USCIS Within 10 Days — the Post Office Does Not Count</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dakarrescue</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>Senegal&#x27;s Navy Rescues 194 Migrants Off Dakar as Atlantic Route Deaths Pass 7,300</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sarail</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
+      <news:title>South Africa Signs a $1 Billion BRICS Bank Loan to Rebuild Its Passenger Rail</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=frnburundi</loc>
     <news:news>
       <news:publication>
@@ -2815,94 +2903,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T08:45:00-06:00</news:publication_date>
       <news:title>Ocasio-Cortez Announces 2028 Senate Run to Succeed Schumer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=homeownership</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Black Homeownership Falls by a Record Margin in Harris County</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cancercounty</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Harris County Cancer Study Left Out 58,600 Patients, Chronicle Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=civicus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>East African Governments Share Tactics to Crush Dissent, CIVICUS Warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=minnesotadetainer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>ICE Lodges Detainer for Man Charged in Killing of Minnesota Police Chief</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icedetention</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Judge Orders Release of Man Held by ICE for 22 Months, Calling Detention Excessive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=turkiyesummit</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Africa–Türkiye Summit in Tripoli Postponed With No New Date</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=boosie</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Boosie Badazz Cleared in Houston Felony Assault Case; $5 Million Civil Suit Remains</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=afdsaxonywin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00-06:00</news:publication_date>
-      <news:title>Far-Right AfD Wins Leadership of a German State for the First Time Since World War II</news:title>
     </news:news>
   </url>
 </urlset>
