@@ -1,5 +1,135 @@
 {
  "articles": {
+  "ghanamahama": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OUAGADOUGOU",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 West Africa",
+   "title": "Mahama Begins Three-Day State Visit to Burkina Faso as West African Neighbours Talk Security and Trade",
+   "dek": "Ghana's president arrived in Ouagadougou on Thursday for talks with Captain Ibrahim Traor\u00e9 on security, railways, port access and resource sovereignty, in a visit both sides call a step toward a stronger region.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/HE_John_Dramani_Mahama%2C_President_of_the_Republic_of_Ghana_%2815419961859%29.jpg/960px-HE_John_Dramani_Mahama%2C_President_of_the_Republic_of_Ghana_%2815419961859%29.jpg",
+   "alt": "President John Dramani Mahama of Ghana",
+   "cap": "President John Dramani Mahama of Ghana. Photograph: Chatham House, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President John Dramani Mahama of Ghana arrived in Ouagadougou on Thursday, December 10, for a three-day state visit to Burkina Faso, where he was received with full military honours at the airport by the country's leader, Captain Ibrahim Traor\u00e9.",
+    "The two leaders held talks at the presidential complex in Koulouba, with security cooperation, railway development, access to Ghana's ports, agriculture, resource sovereignty and value addition on the agenda, along with educational exchanges. Ghana's foreign minister, Samuel Okudzeto Ablakwa, had arrived a day earlier to prepare the visit, which officials described as a historic engagement.",
+    "Mahama was also due to address a special session of Burkina Faso's People's National Assembly on Thursday, before a state dinner hosted by Traor\u00e9. On Friday he will be the guest of honour at Burkina Faso's National Proclamation Day celebrations and parade, and the visit ends on Saturday with tours of the TexForce textile factory and the International Oils and Fats plant.",
+    "The visit comes as Burkina Faso, under Traor\u00e9 since a takeover in September 2022, has reoriented its diplomacy toward sovereignty and reduced dependence on traditional partners. Mahama has said peace, security and prosperity in West Africa are closely linked, and the two sides are expected to sign strategic agreements before he returns to Accra on Saturday."
+   ],
+   "src": "Reporting summarized from Ghana Guardian and Africa Briefing, Dec. 10, 2026.",
+   "url": "https://ghanaguardian.com/mahama-starts-three-day-burkina-faso-visit-for-talks-with-traore/",
+   "audio": "https://audio.yeepost.com/ghanamahama.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanamahama.mp3"
+  },
+  "headstart": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Head Start",
+   "title": "Thousands of Immigrant Children Could Lose Head Start as Administration Proposes Citizenship Checks",
+   "dek": "A proposed rule released Thursday would require a Head Start child and at least one parent to prove U.S. citizenship or qualified immigrant status \u2014 barring asylum seekers, TPS holders and U.S.-citizen children of undocumented parents.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Child_and_adult_play_with_picture_cards_on_a_classroom_rug.jpg/960px-Child_and_adult_play_with_picture_cards_on_a_classroom_rug.jpg",
+   "alt": "A child and an adult play with picture cards on a classroom rug",
+   "cap": "A child and an adult play with picture cards on a classroom rug. Photograph: Shixart1985, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Trump administration is moving to bar thousands of immigrant children from Head Start preschools, releasing a proposed rule on Thursday that would require a child and at least one parent to prove they are U.S. citizens or qualified immigrants before the child can enrol.",
+    "The rule would keep out children who are in the country without legal status, but it would also bar many young immigrants who are here legally, including those applying for asylum and those holding Temporary Protected Status, which is granted to people who cannot safely return to their home countries. Children who are U.S. citizens but whose parents lack legal status would also be unable to enrol.",
+    "Health and Human Services officials estimate that about 5,000 children could no longer enrol in Head Start if the rule takes effect, and another 2,000 babies and expectant mothers would lose access to Early Head Start. The public will have 30 days to comment once the proposal is published in the Federal Register on Friday.",
+    "The proposal arrives alongside a final rule loosening many of the programme's quality standards, after an August rewrite drew more than 40,000 public comments, many in opposition. Advocates for low-income families say adding immigration checks to a programme built for the nation's neediest children will shut out families it was created to serve; the new rules could still face legal challenges."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 10, 2026.",
+   "url": "https://www.wptf.com/2026/12/10/trump-administration-proposes-a-rule-barring-some-immigrant-kids-from-head-start-preschools/",
+   "audio": "https://audio.yeepost.com/headstart.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/headstart.mp3"
+  },
+  "missouritraffic": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ST. LOUIS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration Enforcement",
+   "title": "Missouri Traffic Stops of Hispanic Drivers Rose Nearly 30% as ICE Partnerships Spread, Investigation Finds",
+   "dek": "Arrests of Hispanic drivers after traffic stops climbed far faster than for Black or white drivers across 443 Missouri agencies, and arrests leading to ICE detention rose more than ninefold in 19 months.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Police_Car_Missouri_Highway_Patrol_%2815177420427%29.jpg/960px-Police_Car_Missouri_Highway_Patrol_%2815177420427%29.jpg",
+   "alt": "A Missouri Highway Patrol car",
+   "cap": "A Missouri Highway Patrol car. Photograph: Tony Hisgett, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Arrests of Hispanic drivers after traffic stops in Missouri rose by nearly 30 percent from 2024 to 2025, far outpacing increases for Black and white drivers, according to an investigation by St. Louis Public Radio.",
+    "The investigation, which examined data from 443 Missouri agencies that reported in both years, traces how an ordinary traffic stop can end in federal immigration custody. Statewide, arrests that led to ICE detention rose more than ninefold over 19 months as dozens of local agencies signed agreements with federal immigration authorities.",
+    "Those agreements, known as 287(g) partnerships, let local officers work with Immigration and Customs Enforcement. Missouri has become one of the states where the partnerships have spread fastest, and the investigation found the pattern reaching well beyond the state's largest cities.",
+    "The investigation was published as the Supreme Court weighs the government's power to deport migrants to third countries with little notice, and as federal courts see a surge in petitions challenging immigration detention."
+   ],
+   "src": "Reporting summarized from St. Louis Public Radio, via Immigration Daybook, Dec. 10, 2026.",
+   "url": "https://immigrationdaybook.com/en/2026-12-10",
+   "audio": "https://audio.yeepost.com/missouritraffic.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/missouritraffic.mp3"
+  },
+  "wrappedafrica": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Africa Streamed Its Own Music More Than Ever in 2026 as Asake Ruled Nigeria's Charts",
+   "dek": "Spotify's year-end Wrapped data shows local music consumption up 44 percent in Nigeria and 49 percent in Kenya, with Asake Nigeria's most-streamed artist, Tems its most-exported, and Black Sherif topping Ghana for a fifth straight year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Asake_performing_in_a_Toronto_concert_%282024%29.png/960px-Asake_performing_in_a_Toronto_concert_%282024%29.png",
+   "alt": "Asake performing in concert in Toronto in 2024",
+   "cap": "Asake performing in Toronto in 2024. Photograph: Mensah Memories, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "African listeners streamed more of their own music this year, according to Spotify's 2026 Wrapped data, with local music consumption rising 44 percent in Nigeria, 49 percent in Kenya and 17 percent in South Africa over the past year.",
+    "In Nigeria, Asake was the year's most-streamed artist, ahead of Wizkid and Seyi Vibez, placing seven songs among the country's ten most-streamed and four albums in its top ten. His collaboration with Wizkid, \"Jogodo,\" was Nigeria's most-streamed song, and his album M$NEY its most-streamed album. Tems was Nigeria's most-exported artist, ahead of Burna Boy, Rema, Wizkid and Ayra Starr.",
+    "Ghana's chart belonged to Black Sherif for a fifth year in a row, with Asake second and Kweku Smoke third. In South Africa, amapiano's Kabza De Small and Kelvin Momo followed Drake at the top, while in Kenya, Drake led again, with Bien the highest-ranked Kenyan artist in third and Dave and Tems' \"Raindance\" the most-streamed song.",
+    "The year also brought a milestone for the continent's music: Rema's \"Calm Down,\" with Selena Gomez, became the first African song to pass two billion streams on Spotify, a mark it reached on Sunday. Spotify's head of music for sub-Saharan Africa, Phiona Okumu, said the figures show local artists and sounds reaching more listeners at home and abroad."
+   ],
+   "src": "Reporting summarized from African Arts Journal, Dec. 10, 2026.",
+   "url": "https://africanartsjournal.com/2026/12/10/spotify-wrapped-2026-africas-own-music-grows-at-home-but-drake-still-tops-two-markets/",
+   "audio": "https://audio.yeepost.com/wrappedafrica.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/wrappedafrica.mp3"
+  },
+  "twobabablackface": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "2Baba Says He and Blackface Have Settled Their 20-Year Feud \u2014 and a Plantashun Boiz Reunion Is Possible",
+   "dek": "The Nigerian star told TVC he spoke with his former bandmate about two weeks ago and that they have 'squashed our beef,' raising hopes of a collaboration \u2014 though he stressed a reunion would need every member's agreement.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2face_Idibia.png",
+   "alt": "2Baba, also known as 2face Idibia",
+   "cap": "2Baba, also known as 2face Idibia. Photograph: NdaniTV, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Nigerian music star 2Baba has said he has settled his long-running feud with former Plantashun Boiz bandmate Blackface, ending a disagreement that stretched for more than two decades.",
+    "Speaking on TVC Entertainment, 2Baba \u2014 born Innocent Ujah Idibia \u2014 said the pair spoke about two weeks ago and put their differences behind them. \"Me and Blackface are cool. I spoke to him about two weeks ago. He is good. We have squashed our beef,\" he said.",
+    "The singer said he hopes the two will record together again and raised the possibility of a Plantashun Boiz reunion, the group he formed with Blackface and Faze that defined Nigerian pop in the early 2000s before splitting in 2004. \"Hopefully, we will collaborate soon. There might also be a Plantashun Boiz reunion because our fans are still looking forward to that. But I can't decide that alone,\" he said.",
+    "No statement from Blackface has been reported, so the reconciliation rests for now on 2Baba's account, and there is no confirmed collaboration or reunion date. The disclosure still landed as big news for fans who have waited years for the trio to share a stage again."
+   ],
+   "src": "Reporting summarized from ThisDay and GNA TV, Dec. 10, 2026.",
+   "url": "https://thisday.com.ng/we-don-squash-our-beef-2baba-announces-reconciliation-with-blackface/",
+   "audio": "https://audio.yeepost.com/twobabablackface.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/twobabablackface.mp3"
+  },
   "sudanstarvation": {
    "time": "3:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 3:00 PM CST",
@@ -19200,6 +19330,11 @@
  },
  "lists": {
   "top": [
+   "ghanamahama",
+   "headstart",
+   "missouritraffic",
+   "wrappedafrica",
+   "twobabablackface",
    "sudanstarvation",
    "uncongosexual",
    "rsfjournalists",
@@ -19871,6 +20006,8 @@
    "scotus"
   ],
   "politics": [
+   "missouritraffic",
+   "headstart",
    "rubiozelensky",
    "shutdownsenate",
    "coloradoreturn",
@@ -20257,6 +20394,7 @@
    "foofighters"
   ],
   "world": [
+   "ghanamahama",
    "rsfjournalists",
    "uncongosexual",
    "sudanstarvation",
@@ -20546,6 +20684,8 @@
    "rtxspark"
   ],
   "culture": [
+   "twobabablackface",
+   "wrappedafrica",
    "davidohof",
    "leopardsstyle",
    "congoculture",
@@ -21303,6 +21443,11 @@
   "uncongosexual": 1,
   "rsfjournalists": 1,
   "shutdownsenate": 1,
-  "rubiozelensky": 1
+  "rubiozelensky": 1,
+  "ghanamahama": 1,
+  "headstart": 1,
+  "missouritraffic": 1,
+  "wrappedafrica": 1,
+  "twobabablackface": 1
  }
 }
