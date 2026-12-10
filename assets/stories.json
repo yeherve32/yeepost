@@ -1,5 +1,129 @@
 {
  "articles": {
+  "bokoadamawa": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "YOLA",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Nigeria",
+   "title": "Boko Haram kills 14 in Adamawa village raid; girl, 9, abducted",
+   "dek": "Gunmen stormed Mbalwaha in Hong council area before dawn Tuesday, burning more than 40 homes and shops \u2014 the latest in a string of raids on the same communities.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nigerian_Army_Boko_Haram_demonstration.jpg/960px-Nigerian_Army_Boko_Haram_demonstration.jpg",
+   "alt": "Soldiers during a demonstration of force against Boko Haram",
+   "cap": "Soldiers during a 2016 demonstration of force against Boko Haram in Niger. The Mbalwaha raid is the latest in a series of attacks on communities in Hong, Adamawa State. Photo: VOA / Nicolas Pinault, public domain.",
+   "byline": "YEE POST STAFF \u00b7 YOLA \u00b7 Dec 9, 2026",
+   "body": [
+    "Suspected Boko Haram fighters killed 14 people and abducted a nine-year-old girl in an early-morning raid on Mbalwaha community in Hong Local Government Area of Adamawa State on Tuesday, Dec. 8, local officials said. Four people were injured and more than 40 houses, business premises and food stores were set on fire.",
+    "Hong council chairman Dr Sa'ad Aliyu Yerima confirmed the attack in a telephone interview with Daily Trust on Wednesday, saying the attackers arrived in large numbers on motorcycles, opened fire and torched homes, forcing residents to flee into the bush and neighbouring villages. Most of the victims, largely young people, were given a mass burial on Wednesday, attended by the Adamawa State House of Assembly Speaker, Bathiya Wesley.",
+    "Displaced residents are sheltering at Government Secondary School in Hong while awaiting relief supplies the Adamawa State Emergency Management Agency said would arrive Thursday. The raid is the latest in a series on Hong communities \u2014 two days earlier, suspected Boko Haram gunmen attacked three villages in the same council area, killing at least seven people and abducting 10. In a separate attack the same day, gunmen stormed a school in Kogi State, killing a teacher and abducting 19 students, police said."
+   ],
+   "src": "Reporting summarized from Daily Trust, QNC News and Afreeque, Dec. 9, 2026.",
+   "url": "https://trustradio.com.ng/en/boko-haram-kills-14-in-adamawa",
+   "audio": "https://audio.yeepost.com/bokoadamawa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bokoadamawa.mp3"
+  },
+  "sokotofire": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SOKOTO",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Nigeria",
+   "title": "Fire guts Sokoto's Illela market, destroying about 1,550 shops",
+   "dek": "The blaze broke out around 2 a.m. Wednesday at the cross-border trading hub near the Niger border; traders say losses run into millions of naira, and the cause is still unknown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ogbe-Ogonogo_Market_Asaba.jpg/960px-Ogbe-Ogonogo_Market_Asaba.jpg",
+   "alt": "Traders and stalls at a market in Nigeria",
+   "cap": "A market in Asaba, Nigeria. The fire at Illela International Market in Sokoto destroyed an estimated 1,550 shops. Photo: Idoghor Melody / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 SOKOTO \u00b7 Dec 9, 2026",
+   "body": [
+    "An early-morning fire destroyed an estimated 1,550 shops at Illela International Market in Sokoto State on Wednesday, Dec. 9, leaving hundreds of traders counting losses running into millions of naira, Daily Trust reported. The blaze broke out at about 2 a.m. and was still burning at around 10 a.m., spreading through several sections of the market.",
+    "Traders said the blouse section alone lost 817 shops, all completely burnt, with sellers of children's clothing, plastic goods and rice among the hardest hit. The market's traders chairman said the exact number of affected shops was still unknown but believed to be more than 1,000 permanent and temporary stalls. The cause of the fire had not been established.",
+    "Illela market is a key hub for cross-border commerce, drawing traders from Niger Republic, Benin Republic, Mali and Ghana. Former Vice-President Atiku Abubakar blamed the scale of the destruction on the lack of an effective firefighting response, saying there was no functioning fire service vehicle at the market when the fire broke out. The Illela council chairman confirmed the incident and described the losses as monumental."
+   ],
+   "src": "Reporting summarized from Daily Trust, QNC News and Afreeque, Dec. 9, 2026.",
+   "url": "https://qncnews.com/2026/12/09/fire-razes-hundreds-of-shops-at-illela-market-in-sokoto/",
+   "audio": "https://audio.yeepost.com/sokotofire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sokotofire.mp3"
+  },
+  "hernandezdaca": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FORT SMITH",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "A DACA recipient's DUI cost him his protection \u2014 now both parties in his Arkansas county want him freed",
+   "dek": "Gerardo Hernandez, 31, was detained at an immigration appointment in Fort Smith on Nov. 30. A single 2019 DUI conviction bars him from renewing DACA \u2014 and his green-card case offers no shield while it is pending.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/DSC_0036_%2843064981642%29.jpg/960px-DSC_0036_%2843064981642%29.jpg",
+   "alt": "Demonstrators rally in support of immigrants in Philadelphia",
+   "cap": "Demonstrators rally in support of immigrants in Philadelphia in June 2018. A DACA recipient's 2019 DUI conviction bars him from renewing his protection. Photo: Michael Stokes / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST STAFF \u00b7 FORT SMITH \u00b7 Dec 9, 2026",
+   "body": [
+    "Gerardo Hernandez, 31, who came to the United States from El Salvador as a child, was detained on Nov. 30 at an immigration appointment in Fort Smith, Arkansas, and is being held at the Winn Correctional Center in Louisiana pending immigration proceedings, the Associated Press reported. His family says a single drunken-driving conviction in 2019 kept him from renewing his DACA protection, and he was in the process of applying for a green card.",
+    "Under a 2022 federal regulation, one misdemeanor conviction for driving under the influence disqualifies a person from DACA, whatever the sentence \u2014 a rule that dates back to the program's original 2012 guidance. ICE told a Little Rock station that Hernandez is a \u201ccriminal illegal alien\u201d convicted of DUI in August 2019 and lacks documents to remain in the country. His sister told the station he paid his fines, completed his classes and had no other offences.",
+    "The case has drawn unusual bipartisan attention in Yell County, where both the Republican and Democratic county parties have pledged money to his family. The county Republican chairman told the AP he supports deporting \u201chardened criminals\u201d but that Hernandez \u201cwas doing everything the right way.\u201d A green-card application does not itself protect someone from arrest while it is pending, and Hernandez has a court date on Dec. 14."
+   ],
+   "src": "Reporting summarized from The Associated Press and THV11, Dec. 8, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/08/daca-dui-bar-arkansas-ice-arrest/",
+   "audio": "https://audio.yeepost.com/hernandezdaca.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hernandezdaca.mp3"
+  },
+  "nycsubway": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 New York",
+   "title": "Trump administration urges Mamdani to accept federal agents for NYC subways after chef's killing",
+   "dek": "Attorney General Todd Blanche called the city's added police and National Guard troops \u201cinsufficient\u201d after the fatal beating of Liang Jie Cai, a 42-year-old Chinese immigrant chef, on Thanksgiving Eve.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ft_Hamilton_F_NYC_Subway_Station_by_David_Shankbone.JPG/960px-Ft_Hamilton_F_NYC_Subway_Station_by_David_Shankbone.JPG",
+   "alt": "A New York City subway station in Brooklyn",
+   "cap": "A subway station in Brooklyn, New York. The fatal beating took place on a D train at Fort Hamilton Parkway. Photo: David Shankbone / Wikimedia Commons, CC BY 2.5.",
+   "byline": "YEE POST STAFF \u00b7 NEW YORK \u00b7 Dec 9, 2026",
+   "body": [
+    "The Trump administration on Wednesday urged New York City Mayor Zohran Mamdani to accept federal agents to patrol the city's subway system, CNN reported, calling local leaders' efforts to add more police officers and National Guard troops \u201cinsufficient\u201d amid growing outrage after the fatal beating of a Chinese chef. In a letter to Mamdani, U.S. Attorney General Todd Blanche said he wanted to \u201cmake New York City safe again\u201d and cited several recent violent attacks on the subway.",
+    "Liang Jie Cai, 42, a Chinese immigrant known as \u201cJacky,\u201d was attacked on a northbound D train in Brooklyn around 9:20 p.m. on Nov. 25, Thanksgiving Eve, when two people approached him and struck him multiple times, police said. He died of his injuries days later, and his death has been ruled a homicide. Two teenage boys, ages 13 and 17, face murder charges; the 13-year-old and a 15-year-old girl are due back in Family Court on Dec. 10.",
+    "Reported major crime in the subway system has risen to 2,039 incidents through November, up close to 4 percent from the same period of 2025, according to NYPD statistics, and Liang's killing was one of 10 homicides in the transit system this year, compared with four in all of 2025. His death has prompted rallies and condemnation, including from President Donald Trump, who called the attack \u201cviolent\u201d and \u201cvicious.\u201d The NYPD said it added 100 officers to its daily transit deployment."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/nycsubway.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nycsubway.mp3"
+  },
+  "dojdropsubpoenas": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Justice",
+   "title": "Justice Department drops subpoenas for FBI agents in Mar-a-Lago search probe",
+   "dek": "Prosecutors told a court Tuesday they had rescinded the subpoenas and have \u201cno current plans\u201d to call the agents before a grand jury in the \u201cgrand conspiracy\u201d investigation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/U.S._Department_of_Justice_%28DOJ%29_%2853840386529%29.jpg/960px-U.S._Department_of_Justice_%28DOJ%29_%2853840386529%29.jpg",
+   "alt": "The Robert F. Kennedy Department of Justice Building in Washington",
+   "cap": "The Robert F. Kennedy Department of Justice Building in Washington, headquarters of the Justice Department. Photo: Ajay Suresh / Wikimedia Commons, CC BY 2.0.",
+   "byline": "YEE POST STAFF \u00b7 WASHINGTON \u00b7 Dec 9, 2026",
+   "body": [
+    "The Justice Department is backing down on subpoenas it issued to current and former FBI agents involved in the 2022 search of Mar-a-Lago, CNN reported, in a move that pulls back part of the so-called \u201cgrand conspiracy\u201d investigation into foes of President Donald Trump. The department disclosed the withdrawal in a court filing Tuesday night.",
+    "\u201cOn December 7, 2026, the United States rescinded the subpoenas requesting Witnesses' scheduled grand jury testimonies, and it rescinded any authorization for those testimonies to occur,\u201d the filing said, adding that prosecutors have \u201cno current plans to conduct those grand jury testimonies.\u201d The agents' testimony had been sought for the investigation into Trump's foes; the administration opposed a request for clarification and says the subpoenas' withdrawal makes that request moot."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 9, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/politics/doj-drops-grand-conspiracy-probe-subpoenas-mar-a-lago?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/dojdropsubpoenas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dojdropsubpoenas.mp3"
+  },
   "unemploymentcyber": {
    "time": "1:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 1:00 AM CST",
@@ -17180,6 +17304,11 @@
  },
  "lists": {
   "top": [
+   "bokoadamawa",
+   "sokotofire",
+   "hernandezdaca",
+   "nycsubway",
+   "dojdropsubpoenas",
    "unemploymentcyber",
    "dacaresponse",
    "rubiog20",
@@ -17772,6 +17901,9 @@
    "scotus"
   ],
   "politics": [
+   "dojdropsubpoenas",
+   "nycsubway",
+   "hernandezdaca",
    "icewatchdog",
    "zandi",
    "crossfire",
@@ -17960,6 +18092,7 @@
    "envoys"
   ],
   "business": [
+   "sokotofire",
    "grandinga",
    "meatpackers",
    "lululemon",
@@ -18116,6 +18249,7 @@
    "foofighters"
   ],
   "world": [
+   "bokoadamawa",
    "rubiog20",
    "deportkids",
    "nigeriajournalists",
@@ -19046,6 +19180,11 @@
   "dacaresponse": 1,
   "rubiog20": 1,
   "icewatchdog": 1,
-  "flavourmmuo": 1
+  "flavourmmuo": 1,
+  "bokoadamawa": 1,
+  "sokotofire": 1,
+  "hernandezdaca": 1,
+  "nycsubway": 1,
+  "dojdropsubpoenas": 1
  }
 }
