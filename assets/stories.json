@@ -1,5 +1,154 @@
 {
  "articles": {
+  "visavargas": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "Africa \u00b7 Immigration \u00b7 Visas",
+   "title": "Judge Orders State Department to Decide 44,000 Blocked Immigrant Visa Cases by Next March",
+   "dek": "The order covers visas refused under the 75-country freeze, including for Nigerians, Brazilians and Colombians \u2014 and the judge said the department's slow pace suggested an effort to frustrate her earlier ruling.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Thurgood_Marshall_United_States_Courthouse_002.jpg/960px-Thurgood_Marshall_United_States_Courthouse_002.jpg",
+   "alt": "The Thurgood Marshall U.S. Courthouse in lower Manhattan",
+   "cap": "The Thurgood Marshall U.S. Courthouse in lower Manhattan. The order came from the U.S. District Court for the Southern District of New York. Photo: Kidfly182 / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A federal judge in New York has ordered the State Department to decide tens of thousands of immigrant visa applications that were refused under the Trump administration's freeze on visas for 75 countries, setting a March 19, 2027 deadline and requiring weekly progress reports starting December 21.",
+    "Judge Jeannette A. Vargas of the U.S. District Court for the Southern District of New York ruled on Wednesday that the department must take \u201call reasonable steps\u201d to complete adjudication of the 44,274 applications refused solely because of the policy between January 14 and August 21, 2026. She struck the policy down as unlawful on August 21, but the department's own figures showed it had reconsidered only 6,106 of the cases \u2014 about 14 percent \u2014 by December 3. The order covers immigrant visas, the kind used to enter as a permanent resident through family or employment petitions, for nationals of countries including Nigeria, Brazil and Colombia. It does not guarantee approval \u2014 officers may still refuse a case on another lawful ground \u2014 and it does not cover tourist or student visas.",
+    "Vargas was sharply critical of the department's handling of her August ruling, pointing to delays in guidance to consulates, a worldwide training pause and slow reprocessing, and concluding the record suggested \u201cat best\u201d a failure to act in good faith and that the facts \u201cindicate an intent to frustrate this Court's judgment.\u201d The government had argued that an appeals court stay blocked any timetable; Vargas rejected that, saying the part of her judgment striking down the policy itself was never stayed. The case is Catholic Legal Immigration Network, Inc. v. Rubio. The administration's appeal is still pending before the Second Circuit."
+   ],
+   "src": "Reporting summarized from Bloomberg Law, Dec. 10, 2026.",
+   "url": "https://news.bgov.com/in-house-counsel/state-department-gets-spring-deadline-to-process-withheld-visas",
+   "audio": "https://audio.yeepost.com/visavargas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/visavargas.mp3"
+  },
+  "parradeport": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration",
+   "title": "Houston Man Run Over by an ICE Agent Is in \u201cImminent Danger\u201d of Deportation, Advocates Say",
+   "dek": "Miguel Parra-Hernandez, whose leg was broken in three places when an agent drove over him in October, was moved to a detention center this month \u2014 even as prosecutors say he is a key witness against the agent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Houston%2C_Texas_Skyline_2017.jpg/960px-Houston%2C_Texas_Skyline_2017.jpg",
+   "alt": "The Houston skyline",
+   "cap": "The Houston skyline. Parra-Hernandez was struck while driving to a construction job in Houston and is now held at a detention center in Montgomery County. Photo: Jason Villanueva / Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A Houston man who was run over by an immigration agent in October is in imminent danger of being deported, immigrant advocates said Wednesday, calling for his release from detention. Miguel Parra-Hernandez was struck on October 10 at Clay and Highway 6 as he drove to work at a construction site, according to the immigrant-led civil rights group FIEL Houston, which held a news conference Wednesday morning.",
+    "Parra-Hernandez was not the intended target of the enforcement operation, federal authorities have acknowledged. His leg was broken in three places and he underwent multiple surgeries while under constant supervision by immigration officers. He was hospitalized until December 2, when he was transferred to the Joe Corley Processing Center in Montgomery County. The agent accused of running him over, 33-year-old Mario Alberto Morales, was indicted by a grand jury on October 30 on a charge of aggravated assault with a deadly weapon.",
+    "His immigration lawyer, Kim Bruno, said District Attorney Sean Teare has tried to expedite Parra-Hernandez's release because he is a crime victim and is expected to be a primary witness when the case against Morales goes to trial. \u201cIs Miguel Parra in imminent danger of being deported? The answer is yes,\u201d FIEL executive director Cesar Espinosa said. The intended target of the October operation, Jose Mendoza-Cervantes, had been dead since 2017, Teare confirmed."
+   ],
+   "src": "Reporting summarized from the Houston Press, Dec. 10, 2026.",
+   "url": "https://www.houstonpress.com/news/injured-houston-man-is-in-imminent-danger-of-deportation/",
+   "audio": "https://audio.yeepost.com/parradeport.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/parradeport.mp3"
+  },
+  "africastartups": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Startups",
+   "title": "African Startups Raised $3.28 Billion in 11 Months, With Nigeria Taking the Biggest Share",
+   "dek": "Nigeria attracted $877 million \u2014 more than any other country on the continent \u2014 as mergers and acquisitions more than doubled, new data show.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lagos_skyline.jpg/960px-Lagos_skyline.jpg",
+   "alt": "The Lagos skyline",
+   "cap": "The Lagos skyline. Nigeria attracted $877 million in startup funding in the first 11 months of 2026, more than any other African country. Photo: Clara Sanchiz / Wikimedia Commons, CC BY-SA 2.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "African startups raised $3.28 billion in the first 11 months of 2026, according to new figures from TechCabal Insights, with Nigeria attracting more of that money than any other country on the continent.",
+    "Nigeria raised $877 million between January and November, the report found. In North Africa, Egypt led with $551 million, followed by Morocco with $210 million; South Africa topped the southern region with $440 million, Kenya led East Africa with $327 million, and Benin recorded $345 million. Ghana raised $75 million and Tanzania $92 million, while startups operating across several African countries together raised $136 million. In November alone, South African fintech Yoco raised $100 million in debt financing, Kenya's One Acre Fund received $10 million to support small-scale farmers, and Egypt's Enza and South Africa's Lumepay each raised $6 million.",
+    "The report also recorded a sharp rise in deals: 128 mergers and acquisitions took place across Africa's technology sector between January and November, more than double the 62 recorded in the same period of 2025."
+   ],
+   "src": "Reporting summarized from NewsNGR and TechCabal Insights, Dec. 10, 2026.",
+   "url": "https://www.newsngr.com.ng/2026/12/african-startups-raise-3-28bn-in-11-months-nigeria-leads-with-877m/",
+   "audio": "https://audio.yeepost.com/africastartups.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africastartups.mp3"
+  },
+  "huanghearing": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business \u00b7 Tech \u00b7 Nvidia",
+   "title": "Nvidia's Jensen Huang Returns to Capitol Hill for a Closed-Door Hearing as Trump Watches the Reaction",
+   "dek": "The chief executive, whose pay was cut to $1 this week, faces the House Intelligence Committee on Thursday after two bruising public appearances last week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/960px-US_Capitol_west_side.JPG",
+   "alt": "The west side of the U.S. Capitol in Washington",
+   "cap": "The U.S. Capitol in Washington. Huang is due before the House Intelligence Committee on Thursday for a closed-door, classified hearing. Photo: Martin Falbisoner / Wikimedia Commons, CC BY-SA 3.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Nvidia chief executive Jensen Huang returns to Capitol Hill on Thursday for a closed-door, classified hearing before the House Permanent Select Committee on Intelligence, days after the company cut his annual pay to $1 and disclosed a widening set of legal probes.",
+    "President Donald Trump has been keeping close tabs on the largely negative reaction to Huang's two appearances before lawmakers last week, asking people around him how they thought the chief executive performed, according to people familiar with the conversations. Huang was grilled by senators over alleged ties between Nvidia and Chinese interests, and the company has since disclosed a grand-jury subpoena and investigations by the Securities and Exchange Commission, the Justice Department and the Commerce Department.",
+    "Thursday's session is classified, and it follows a week in which Huang's public testimony drew bipartisan criticism and the White House publicly defended him."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-trump",
+   "audio": "https://audio.yeepost.com/huanghearing.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/huanghearing.mp3"
+  },
+  "kyivdrones": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KYIV",
+   "cat": "world",
+   "kicker": "World \u00b7 Europe \u00b7 Ukraine",
+   "title": "Russia's Jet-Powered Drones Bring Fear and Darkness to Kyiv as Air Defenses Run Short",
+   "dek": "With Patriot interceptors in short supply, the capital's residents face a new weapon that arrives faster and hits harder \u2014 including a strike on a Christmas tree in St. Sophia Square.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Saint_Sophia_Cathedral_Kiev.jpg/960px-Saint_Sophia_Cathedral_Kiev.jpg",
+   "alt": "St. Sophia Cathedral in Kyiv",
+   "cap": "St. Sophia Cathedral in Kyiv. A Russian drone targeted a Christmas tree in St. Sophia Square days before this report. Photo: Daniel Kraft / Wikimedia Commons, CC BY-SA 3.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Russia's jet-powered drones are bringing fear and darkness to Kyiv, striking the Ukrainian capital with a weapon that is faster, harder to shoot down and increasingly aimed at the places where people gather, CNN reported on Thursday.",
+    "Days earlier, a Russian drone targeted a Christmas tree in Zaporizhzhia, injuring families who had come to see it. In Kyiv, a drone struck outside the National Opera building on December 2, killing the troupe's bassist, torching dozens of cars and sending shrapnel into the German embassy. The next day, the Oasis shopping mall was hit by a huge jet-powered Geran-5 \u2014 essentially a low-cost missile \u2014 killing five people, some of them on their way to work or rushing to the shelter of the metro system.",
+    "The strikes come as Ukraine's air defenses are stretched thin, with Patriot interceptors in short supply, leaving the capital exposed to a campaign that has put new pressure on the Western alliance to keep its support ahead of the threat."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/europe/ukraine-kyiv-russia-drones-strikes-intl",
+   "audio": "https://audio.yeepost.com/kyivdrones.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kyivdrones.mp3"
+  },
+  "texansinjuries": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "Houston & Texas \u00b7 Sports \u00b7 Texans",
+   "title": "Texans Place David Montgomery on Injured Reserve as the Offensive Line Thins Around C.J. Stroud",
+   "dek": "Montgomery's first season in Houston is over after a foot injury, and starting left tackle Aireontae Ersery is out with a groin strain as the 5-7 Texans visit Washington.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/NRG_Stadium_SBLI_Outside.jpg/960px-NRG_Stadium_SBLI_Outside.jpg",
+   "alt": "NRG Stadium in Houston",
+   "cap": "NRG Stadium in Houston, home of the Texans. The team visits Washington on Sunday with its backfield and offensive line hit by injuries. Photo: VOA News - B Allen / Wikimedia Commons, public domain.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Houston Texans have placed running back David Montgomery on injured reserve, ending his first season with the team after a foot injury suffered in Sunday's 13-10 loss to the Pittsburgh Steelers. Montgomery will spend six weeks in a walking boot, head coach DeMeco Ryans said.",
+    "Woody Marks is expected to handle most of the backfield work, with Emari Demercado also in the mix and Jawhar Jordan restored to the practice squad. The injuries do not stop there: starting left tackle Aireontae Ersery suffered a grade 2 groin strain and has been ruled out against Washington, and veteran right tackle Trent Brown underwent surgery for a dislocated finger, though he is expected back later this season. Blake Fisher is expected to return to the game-day roster after being inactive for disciplinary reasons in two straight games.",
+    "The 5-7 Texans visit the Washington Commanders on Sunday, December 13, with their playoff hopes fading and quarterback C.J. Stroud facing another reshuffled line."
+   ],
+   "src": "Reporting summarized from Athlon Sports and ESPN, Dec. 10, 2026.",
+   "url": "https://athlonsports.com/nfl/c-j-stroud-has-new-challenge-after-texans-offensive-line-shakeups",
+   "audio": "https://audio.yeepost.com/texansinjuries.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texansinjuries.mp3"
+  },
   "nigerianssa": {
    "time": "5:00 AM CST",
    "stamp": "Dec 10, 2026 \u00b7 5:00 AM CST",
@@ -17672,6 +17821,12 @@
  },
  "lists": {
   "top": [
+   "visavargas",
+   "parradeport",
+   "africastartups",
+   "huanghearing",
+   "kyivdrones",
+   "texansinjuries",
    "nigerianssa",
    "rajoelinarejects",
    "bordertrailer",
@@ -18284,6 +18439,7 @@
    "scotus"
   ],
   "politics": [
+   "visavargas",
    "pearsallhunger",
    "dojdropsubpoenas",
    "nycsubway",
@@ -18476,6 +18632,8 @@
    "envoys"
   ],
   "business": [
+   "huanghearing",
+   "africastartups",
    "huangpay",
    "afdbdfc",
    "ramaphosaagoa",
@@ -18545,6 +18703,7 @@
    "ford"
   ],
   "houston": [
+   "parradeport",
    "espn975",
    "bordertrailer",
    "dacaresponse",
@@ -18639,6 +18798,7 @@
    "foofighters"
   ],
   "world": [
+   "kyivdrones",
    "blacksea",
    "rajoelinarejects",
    "nigerianssa",
@@ -18862,6 +19022,7 @@
    "world1"
   ],
   "sports": [
+   "texansinjuries",
    "texansmontgomery",
    "mngomeni",
    "texansanderson",
@@ -19598,6 +19759,12 @@
   "afdbdfc": 1,
   "espn975": 1,
   "huangpay": 1,
-  "blacksea": 1
+  "blacksea": 1,
+  "visavargas": 1,
+  "parradeport": 1,
+  "africastartups": 1,
+  "huanghearing": 1,
+  "kyivdrones": 1,
+  "texansinjuries": 1
  }
 }
