@@ -1,5 +1,158 @@
 {
  "articles": {
+  "plateauresponse": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Plateau State",
+   "title": "Tinubu Sends His Security Adviser to Plateau After Killings That Left 98 Dead",
+   "dek": "Maj. Gen. Adeyinka Famadewa arrived in Jos on Thursday to meet survivors and leaders in Barkin Ladi, as the president ordered a review of military deployments in the state.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Jos%2C_Plateau_State_Capital.jpg/960px-Jos%2C_Plateau_State_Capital.jpg",
+   "alt": "A view of Jos, the capital of Plateau State",
+   "cap": "Jos, the capital of Plateau State, where President Tinubu's security adviser arrived on Thursday. Photo: Ibjaja055, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President Bola Tinubu has sent his Homeland Security Adviser, retired Maj. Gen. Adeyinka Famadewa, to Plateau State after attacks on communities in Barkin Ladi Local Government Area that community leaders say killed 98 people and destroyed more than 2,000 homes.",
+    "Famadewa arrived in Jos on Thursday with Abiodun Essiet, the president's senior special assistant on community engagement for the North-Central region. The delegation is to meet Governor Caleb Mutfwang, traditional rulers, religious and political leaders, and families in the affected communities, and to visit the attacked areas.",
+    "The visit follows Tinubu's order for a review of military deployments, commanders and troop operations in Plateau, and for intelligence agencies to identify those financing and supplying the attackers. Defence Minister Christopher Musa said additional troops were being deployed after the governor briefed the president in Abuja on Monday.",
+    "The Berom Youth Moulders Association put the toll at 98 dead, 11 people missing and more than 2,000 houses destroyed in attacks on communities in the Gashish and Ropp districts last Thursday and Friday. The army chief, Waidi Shaibu, toured Barkin Ladi on Wednesday."
+   ],
+   "src": "Reporting summarized from Radio Nigeria, Punch and Premium Times, Dec. 10, 2026.",
+   "url": "https://radionigeria.gov.ng/2026/12/10/tinubu-sends-homeland-security-adviser-to-plateau-over-recent-killings/",
+   "audio": "https://audio.yeepost.com/plateauresponse.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plateauresponse.mp3"
+  },
+  "minembwe2": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MINEMBWE",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 South Kivu",
+   "title": "Rebels Accuse Congo's Army of Overnight Strikes on Three Minembwe Villages",
+   "dek": "The FRN says drones and heavy artillery hit Gakangara, Nyaruhinga and Mukoko overnight. The claims have not been independently confirmed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fizi_DRC_PHOTO_DU_JOUR_DU_VENDREDI_17_SEPTEMBRE_2021.jpg/960px-Fizi_DRC_PHOTO_DU_JOUR_DU_VENDREDI_17_SEPTEMBRE_2021.jpg",
+   "alt": "A mobile military court hearing in Minembwe, South Kivu",
+   "cap": "A mobile military court hearing in Minembwe in 2021, with support from the UN mission in Congo (file photo). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Front for the Refoundation of the Nation, the rebel alliance led by former president Joseph Kabila, has accused Congo's army and its allies of bombing three inhabited localities in Minembwe, South Kivu, overnight from Tuesday into Wednesday.",
+    "FRN spokesperson Lawrence Kanyuka said the strikes hit Gakangara, Nyaruhinga and Mukoko in Fizi territory, using combat drones and 82, 107 and 120 mm shells, and were still under way when he spoke. He also accused Burundian soldiers of taking part in firing on positions in the Ruzizi Plain \u2014 a claim Burundi's army denied earlier this week.",
+    "The accusations have not been independently verified, and the Congolese army has not responded publicly to this latest claim. The FRN says movement restrictions on Minembwe residents are worsening humanitarian conditions in the area, home to Banyamulenge and other communities.",
+    "The claim comes two days after the army said it had struck FRN positions in Mutarule, Bwegera, Luvungi and Kamanyola, and a day after the United Nations Security Council heard that fighting in eastern Congo is spreading even as diplomats press both sides to honour the Washington Accords."
+   ],
+   "src": "Reporting summarized from Afreeque, based on Imvaho Nshya and Kivu Morning Post, Dec. 10, 2026.",
+   "url": "https://afreeque.com/en/news/minembwe-south-kivu-fardc-accused-of-striking-populated-areas",
+   "audio": "https://audio.yeepost.com/minembwe2.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minembwe2.mp3"
+  },
+  "coloradoreturn": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER",
+   "cat": "politics",
+   "kicker": "America \u00b7 Diaspora Practical \u00b7 Deportations",
+   "title": "Judge Orders U.S. to Bring Home a Mother It Deported to Ghana Despite a Court Order",
+   "dek": "A federal judge in Colorado called ICE's seizure of the Guinean mother of three 'dishonorable' and said the agency must take every step to return her \u2014 a week after the Supreme Court heard arguments on third-country deportations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Byron_G._Rogers_Federal_Building_and_US_Courthouse_from_Champa_St_and_19th_St_2023-05-13.jpg/960px-Byron_G._Rogers_Federal_Building_and_US_Courthouse_from_Champa_St_and_19th_St_2023-05-13.jpg",
+   "alt": "The Byron G. Rogers Federal Building and U.S. Courthouse in Denver",
+   "cap": "The Byron G. Rogers Federal Building and U.S. Courthouse in Denver, where Judge William J. Mart\u00ednez ordered the government to return I.D. to Colorado. Photo: Xnatedawgx, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A federal judge in Colorado has ordered the United States government to take all available steps to bring home a woman it deported to Ghana in October, after finding that immigration officers unlawfully detained and removed her in defiance of a court order.",
+    "U.S. District Judge William J. Mart\u00ednez issued the order on Dec. 3 in the case of I.D., a mother of three from Guinea who has lived in the United States since 2001 and has no criminal history. An immigration judge ordered her removed to Guinea in 2013 but granted her protection from being sent there, finding she was likely to face persecution.",
+    "ICE agents seized her on Sept. 23, moments after she dropped her daughter at school. According to the judge's order, an officer in civilian clothing shattered her car window and tried to pull her through it, leaving her cut and bruised, before about 20 agents subdued her. The next day, the judge barred the government from removing her \u2014 but ICE had already moved her through California and Texas to Louisiana, and on Oct. 12 deported her to Ghana, a country where she has no ties. The court was not told until Oct. 14.",
+    "Mart\u00ednez wrote that 'the extraordinarily violent manner in which ICE took I.D. into custody in this case truly shocks the judicial conscience,' and called the agency's conduct during the litigation 'dishonorable.' He ruled the removal violated immigration law, administrative procedure and her constitutional due process rights, and barred ICE from detaining her again without a hearing. At a status conference on Dec. 8, a senior ICE officer testified that little had been done to arrange her return before Dec. 7; the judge ordered the government back to court on Thursday with an official who can explain the process."
+   ],
+   "src": "Reporting summarized from Law Week Colorado, Dec. 10, 2026.",
+   "url": "https://www.lawweekcolorado.com/article/colorado-judge-orders-government-to-return-deported-woman-as-supreme-court-weighs-third-country-removals/",
+   "audio": "https://audio.yeepost.com/coloradoreturn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/coloradoreturn.mp3"
+  },
+  "eisenkotwatch": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "JERUSALEM",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel \u00b7 Knesset",
+   "title": "Knesset to Vote Within Hours on Eisenkot Government That Could Oust Netanyahu",
+   "dek": "The speeches are done and the vote is expected within hours, but as of early Thursday afternoon in the U.S., the Knesset had not yet voted.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Gadi_Eisenkot_%28cropped%29.jpg",
+   "alt": "Gadi Eisenkot",
+   "cap": "Gadi Eisenkot, the former military chief seeking to become Israel's prime minister. Photo: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Israel's parliament is expected to vote within hours on whether to approve a new government led by former military chief Gadi Eisenkot, a vote that could end Benjamin Netanyahu's long tenure as prime minister. As of early Thursday afternoon in the United States, the vote had not yet taken place.",
+    "Both men have already addressed the Knesset in what the BBC described as a fiery and bad-tempered session. Netanyahu called the proposed coalition a 'government of lies,' while Eisenkot told lawmakers the country needed a 'new chapter.' Eisenkot's proposed coalition holds 54 of the Knesset's 120 seats and needs a simple majority; Mansour Abbas, leader of the United Arab List, has said he will support it.",
+    "If the confidence vote passes, Eisenkot would become Israel's 15th prime minister and his ministers would be sworn in immediately. If it fails, Netanyahu stays on as caretaker prime minister. The vote follows an October 27 election that left neither side with a majority, and a deal on Wednesday that brought the ultra-Orthodox United Torah Judaism party into Eisenkot's coalition."
+   ],
+   "src": "Reporting summarized from the BBC and Reuters, Dec. 10, 2026.",
+   "url": "https://www.bbc.com/news/live/c63rg2x951qwt",
+   "audio": "https://audio.yeepost.com/eisenkotwatch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eisenkotwatch.mp3"
+  },
+  "marketsslide": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Markets \u00b7 Federal Reserve",
+   "title": "Stocks Slide as Rate-Hike Reality Collides With AI Worries; Dow Drops More Than 1,300",
+   "dek": "The S&P 500 and Nasdaq each fell more than 2.3 percent a day after the Fed raised rates, as an AI infrastructure firm paused a data-center project and fresh inflation data pointed to more hikes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/New_York_Stock_Exchange_trading_floor_on_Wall_Street%2C_New_York%2C_New_York_LCCN2011634218.tif/lossy-page1-960px-New_York_Stock_Exchange_trading_floor_on_Wall_Street%2C_New_York%2C_New_York_LCCN2011634218.tif.jpg",
+   "alt": "The trading floor of the New York Stock Exchange",
+   "cap": "The trading floor of the New York Stock Exchange. Photo: Carol M. Highsmith, public domain, via Wikimedia Commons / Library of Congress.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Wall Street's major indexes slid on Thursday, with the Dow Jones Industrial Average dropping more than 1,300 points, as investors reckoned with both a longer rate-hike cycle and doubts about the financing behind the artificial-intelligence boom.",
+    "The S&P 500 and the tech-heavy Nasdaq each fell more than 2.3 percent, and the Dow tumbled 2.6 percent. The selling followed AI infrastructure company Nscale's announcement that it would pause construction on a data-center project in West Virginia, citing project financing, while new inflation data strengthened traders' bets on further rate increases from the Federal Reserve.",
+    "The drop came a day after the Fed raised its benchmark rate a quarter point, to 4 to 4.25 percent, defying President Donald Trump's demand for a cut, and signalled two more increases next year. Nvidia's delayed quarterly filing, which disclosed government investigations and financing questions around some of its data-center partners, added to the pressure on AI shares."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
+   "audio": "https://audio.yeepost.com/marketsslide.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/marketsslide.mp3"
+  },
+  "davidohof": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ATLANTA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Davido to Join Atlanta's Black Music Walk of Fame as First Living African Inductee",
+   "dek": "The Nigerian superstar was confirmed for the Walk of Fame's 2027 class, with the ceremony set for February 11, 2027 \u2014 a year after the 2026 event was postponed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Davido9.jpg/960px-Davido9.jpg",
+   "alt": "Davido performing in concert",
+   "cap": "Davido in concert at Reggae Geel in 2022. Photo: Peter Verwimp, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Nigerian superstar Davido is to be inducted into Atlanta's Black Music & Entertainment Walk of Fame, becoming the first living African \u2014 and the first international artist \u2014 to receive the honour.",
+    "Davido, whose full name is David Adedeji Adeleke, was announced as an inductee for the Walk of Fame's 2026 class in May. The 2026 ceremony was postponed because of scheduling conflicts with the FIFA World Cup, and on Dec. 9 a new announcement confirmed him among the 2027 class, with the ceremony scheduled for Feb. 11, 2027, in Atlanta.",
+    "The Walk of Fame, an Atlanta cultural landmark, honours people and organisations that have made significant contributions to Black music, entertainment and culture. Davido's induction adds another international milestone to a career that has carried Afrobeats from Lagos to arenas around the world."
+   ],
+   "src": "Reporting summarized from JSAM Industry, Dec. 10, 2026.",
+   "url": "https://jsamindustry.com.ng/davido-makes-history-first-living-african-and-international-artist-inducted-into-atlantas-black-music-entertainment-walk-of-fame/",
+   "audio": "https://audio.yeepost.com/davidohof.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidohof.mp3"
+  },
   "unscrwanda": {
    "time": "12:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 12:00 PM CST",
@@ -18781,10 +18934,66 @@
    "status": "complete",
    "kind": "news-summary",
    "loc": "SAN FRANCISCO"
+  },
+  "leopardsstyle": {
+   "audio": "https://audio.yeepost.com/leopardsstyle.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/leopardsstyle.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Houston",
+   "title": "DR Congo's Leopards Named Among the New York Times' 65 Most Stylish People of 2026",
+   "dek": "They waited 52 years to return to the World Cup. When they finally landed in Houston, the Leopards did it in tailored black suits with leopard-print sashes \u2014 and the New York Times named them one of the 65 Most Stylish People of 2026.",
+   "img": "assets/leopards-style-hero.jpg",
+   "alt": "A Leopard in the arrival suit, leopard panel and gold brooch on show",
+   "cap": "A Leopard in the leopard-print arrival suit at Houston airport, June 2026. Photo supplied to YEE Post.",
+   "byline": "YEE POST CULTURE DESK \u00b7 Dec 10, 2026",
+   "body": [
+    "When the Democratic Republic of Congo's national football team stepped off the plane in Houston on June 11\u201312, 2026, they did not look like a team arriving for a football tournament. They looked like a runway show that had wandered into an airport terminal.",
+    "Black tailored suits. A bold leopard-print panel swept diagonally across the chest. A gold leopard brooch on the lapel. Matching leopard-print travel bags. The players of Les L\u00e9opards \u2014 back at a World Cup for the first time since 1974, when the country competed as Zaire \u2014 had turned a routine arrival into the most talked-about fashion moment of the tournament.",
+    {
+     "img": "assets/leopards-escalator-houston.jpg",
+     "cap": "The Leopards ride the escalator at the Houston airport in their arrival suits. Photo supplied to YEE Post.",
+     "alt": "The Leopards ride the escalator at the Houston airport in their arrival suits"
+    },
+    "The verdict from the fashion press was about as unanimous as these things get \u2014 and the credit that carried the most weight came from Radio Times, which ranked DR Congo No. 1 in its ranking of the World Cup's best-dressed squads, calling it possibly \u201cthe best entrance to any football-related endeavour we've ever seen.\u201d Kodd Magazine called the Congolese squad the tournament's \u201cundisputed style leader.\u201d Boutique Magazine said they \u201cwon the style stakes by a country mile.\u201d The Baobab newsletter put it more simply: DRC had won \u201cthe World Cup (of Fashion).\u201d",
+    "The recognition reached the New York Times, too. In \u201cThe 65 Most Stylish People of 2026,\u201d published December 7, 2026, Vanessa Friedman named the Congolese men's soccer team one of the 65 \u2014 its entry is titled \u201cThe Congolese Soccer Team\u201d \u2014 and singled out their arrival at the World Cup in leopard-embellished suits as one of the style moments the paper most relished that year. The entry tells the story of the suits' designer, Alvin Mak, a self-taught 30-year-old who drew on Congolese La Sape culture to create them. The Times presents the 65 as a set, not a ranked countdown, so the team carries no number on the list.",
+    "The suits were designed by Congolese designer Alvin Junior Mak, of the label JMAKxPARIS. The look was deliberate in every detail: an homage to the Leopards of 1974, the first sub-Saharan African team to reach a World Cup, and a tribute to La Sape \u2014 the Soci\u00e9t\u00e9 des Ambianceurs et des Personnes \u00c9l\u00e9gantes, the century-old Congolese culture of elegant dressing born on both banks of the Congo River, in Kinshasa and Brazzaville. The leopard itself is a historic symbol of power in Congo, and the animal the team is named for.",
+    {
+     "img": "assets/leopards-brooch-detail.jpg",
+     "cap": "Detail: the gold leopard brooch on the lapel of the arrival suit. Photo supplied to YEE Post.",
+     "alt": "Close-up of the gold leopard brooch on the lapel of the arrival suit"
+    },
+    "The arrival was the end of a long road. The team's preparations had been thrown into chaos by an Ebola outbreak at home: the planned training camp in Kinshasa was scrapped, and the squad spent 21 days in isolation in Belgium before being cleared to travel. They were among the last teams to arrive in the United States, landing at George Bush Intercontinental Airport in Houston, where they were based for the tournament \u2014 training at SaberCats Stadium and greeted at their Galleria hotel by screaming fans from Houston's Congolese diaspora.",
+    {
+     "img": "assets/leopards-players-houston.jpg",
+     "cap": "Leopards players in Houston in the arrival suits. Photo supplied to YEE Post.",
+     "alt": "Two Leopards players in Houston in the arrival suits"
+    },
+    "And the style was not the only thing that held up. In their Group K opener in Houston on June 17, the Leopards held Cristiano Ronaldo's Portugal to a 1\u20131 draw, Yoane Wissa scoring with a header just before halftime for Congo's first-ever World Cup point. They went on to face Colombia in Guadalajara and Uzbekistan in Atlanta before their run ended against England \u2014 but by then, the suits had already done their work.",
+    "It is good that Congolese taste and flair are being recognized on a stage this big. Africans have long known the Congolese way of dressing well \u2014 sharp tailoring, bold color, clothes worn with pride and precision, style treated as identity rather than decoration. La Sape has been saying it for a hundred years. In Houston, in the summer of 2026, the rest of the world finally heard it."
+   ],
+   "src": "The New York Times; Radio Times; Reuters; Kodd Magazine; Sports Illustrated.",
+   "url": "https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html",
+   "url2": "https://www.si.com/onsi/athlete-lifestyle/the-new-york-times-has-spoken-these-sports-stars-owned-fashion-in-2026",
+   "url2label": "Sports Illustrated: the sports picks on the NYT list",
+   "url3": "https://www.reuters.com/sports/soccer/dr-congos-world-cup-journey-begins-houston-amid-smiles-hope-2026-06-12/",
+   "url3label": "Reuters: the Houston arrival",
+   "stamp": "Dec 10, 2026 \u00b7 1:00 PM CST",
+   "time": "1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston"
   }
  },
  "lists": {
   "top": [
+   "plateauresponse",
+   "minembwe2",
+   "coloradoreturn",
+   "eisenkotwatch",
+   "marketsslide",
+   "davidohof",
+   "leopardsstyle",
    "unscrwanda",
    "parrahernandez",
    "colombiaupdate",
@@ -19441,6 +19650,7 @@
    "scotus"
   ],
   "politics": [
+   "coloradoreturn",
    "mangioneruling",
    "stockbanpass",
    "scotusthirdcountry",
@@ -19640,6 +19850,7 @@
    "envoys"
   ],
   "business": [
+   "marketsslide",
    "nvidprobes",
    "unemploymentoffline",
    "cpi",
@@ -19821,6 +20032,9 @@
    "foofighters"
   ],
   "world": [
+   "eisenkotwatch",
+   "minembwe2",
+   "plateauresponse",
    "colombiaupdate",
    "unscrwanda",
    "cooperiran",
@@ -20103,6 +20317,8 @@
    "rtxspark"
   ],
   "culture": [
+   "davidohof",
+   "leopardsstyle",
    "congoculture",
    "coblagos",
    "flavourmmuo",
@@ -20843,6 +21059,13 @@
   "colombiaupdate": 1,
   "nvidprobes": 1,
   "stockbanpass": 1,
-  "mangioneruling": 1
+  "mangioneruling": 1,
+  "leopardsstyle": 1,
+  "plateauresponse": 1,
+  "minembwe2": 1,
+  "coloradoreturn": 1,
+  "eisenkotwatch": 1,
+  "marketsslide": 1,
+  "davidohof": 1
  }
 }
