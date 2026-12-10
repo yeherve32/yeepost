@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=dojjudges</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Former Immigration Judges Say the Justice Department Threatened Them and Told Them to Lie</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=minembwedrones</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Drone Strikes in Minembwe Kill Two Civilians as Banyamulenge Renew Pleas for Protection</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=colombiadrone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Colombia&#x27;s President Says a Drone Attack That Killed One Person Was Aimed at Him</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=shutdownfight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Republicans Split Over Shutdown Strategy as the Senate Chases a Broader Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=broadcomq4</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Broadcom&#x27;s Revenue Nearly Doubles as AI Chip Sales Surge 245 Percent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rubionvidia</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T18:00:00-06:00</news:publication_date>
+      <news:title>Rubio Says He Is &#x27;100% Confident&#x27; He Did His Job on Nvidia Dangers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=unscpositions</loc>
     <news:news>
       <news:publication>
@@ -2815,72 +2881,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T19:00:00-06:00</news:publication_date>
       <news:title>DEA Bans Concentrated Synthetic Kratom Chemicals, but Spares the Leaf</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pentagonmemo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>Draft Pentagon Memo Would Cut Off Ukraine Aid and Pull Troops From Europe if the Government Shuts Down</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=unclenearest</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>Uncle Nearest Founders Charged With Defrauding Investors of More Than $250 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=iceweekend</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>ICE Says Weekend Arrests Swept Up Sex Offenders, Traffickers and Violent Criminals — Including One in Houston</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kenyatelecom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>Kenya Court Orders an 85% Cut in the Fee Phone Networks Charge Each Other to Connect Calls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=romantelescope</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>NASA Releases the First Images From Its New Roman Space Telescope</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=manhattanquake</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00-06:00</news:publication_date>
-      <news:title>Magnitude 3.7 Earthquake Rattles the Coast Off Manhattan Beach</news:title>
     </news:news>
   </url>
 </urlset>
