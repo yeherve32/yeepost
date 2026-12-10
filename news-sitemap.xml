@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=i45griggs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00-06:00</news:publication_date>
+      <news:title>Woman Killed in 18-Wheeler Crash That Shut Down I-45 at Griggs Road for Hours</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=epsteintrump</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00-06:00</news:publication_date>
+      <news:title>Trump Calls Epstein Files Enforcement Bill &#x27;Time Wasted&#x27; as Five Days Remain to Sign It</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ghanamahama</loc>
     <news:news>
       <news:publication>
@@ -2903,61 +2925,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
       <news:title>House Bills Would Trade U.S. Farm and Mineral Deals for Peace in the Horn of Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sudancivilians</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
-      <news:title>Nearly 10,000 Civilians Killed in Sudan in the First Ten Months of 2026, U.N.-Led Monitors Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusdvd</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court to Hear Case on Sending Migrants to Countries That Are Not Their Own</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gazastorms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
-      <news:title>Storms Flood More Than 100,000 Tents in Gaza as Winter Bears Down on 220,000 Displaced People</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=opmfiring</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
-      <news:title>Trump Administration Moves to Speed Up Firing of Underperforming Federal Workers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cerealrecall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00-06:00</news:publication_date>
-      <news:title>Check the Pantry: 22 Berry Cereals Recalled Over a Choking Risk From Hard Clumps</news:title>
     </news:news>
   </url>
 </urlset>
