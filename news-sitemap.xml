@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=sudanhamdok</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Sudan Could Become a Failed State ‘Worse Than Somalia,’ Its Former Prime Minister Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metrobuscharges</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Two Charged With Murder in Deadly Shooting Aboard a METRO Bus Near the University of Houston</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanadrug</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Ghana and the Netherlands Will Set Up a Joint Anti-Drug Trafficking Headquarters in Accra</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senatevote</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Senate Test Vote Fails, and Thune Turns to the House Funding Bill to Avert a Shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=stocktrading</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>House Votes 296-126 to Bar Lawmakers, Presidents and Justices From Buying Stocks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=meatpackers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Agriculture Department Opens a Wide Review of JBS and National Beef Over Competition in the Beef Market</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pardonreview</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
+      <news:title>Trump Orders a Review of the Pardon Industry He Helped Create</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kogischool</loc>
     <news:news>
       <news:publication>
@@ -2771,83 +2848,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T21:00:00-06:00</news:publication_date>
       <news:title>Second Teen Now Faces Murder Charge in Subway Beating Death of Brooklyn Chef</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ebolapeak</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Ebola Deaths Hit a Three-Month High as Violence Threatens to Push Congo&#x27;s Outbreak Out of Control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plateau120</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Plateau Death Toll Passes 120 as Police Chief Visits Villages Hit by Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=harrisjail</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Harris County Jail Is Now Texas&#x27;s Largest Mental Health Provider. Leaders Want That to Change</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mngomeni</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Former Bafana Bafana Midfielder Thando Mngomeni Found Murdered in Johannesburg</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpdonors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Team Raised More Than $250 Million From Secret Donors in His First Year Back, Times Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpdcmoney</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Says He Is Paying for His Washington Projects. He Is Actually Using Public Money, Times Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=aviationsafety</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:00:00-06:00</news:publication_date>
-      <news:title>Congress Reaches Deal on Aviation Safety Bill After the 2025 Midair Collision That Killed 67</news:title>
     </news:news>
   </url>
 </urlset>
