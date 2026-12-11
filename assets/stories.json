@@ -1,5 +1,155 @@
 {
  "articles": {
+  "hrwuvira": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UVIRA, DR CONGO",
+   "audio": "https://audio.yeepost.com/hrwuvira.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hrwuvira.mp3",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 Human Rights",
+   "title": "Human Rights Watch Warns New Rebel Offensive Near Uvira Is Again Putting Civilians at Risk",
+   "dek": "Exactly a year after M23 captured Uvira, the group is advancing again under Joseph Kabila's FRN coalition \u2014 and Human Rights Watch says heavy artillery in populated areas and armed drones are raising the danger for civilians who had only just returned home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Shores_of_lake_Tanganyika_-_Uvira_%2821062605105%29.jpg/960px-Shores_of_lake_Tanganyika_-_Uvira_%2821062605105%29.jpg",
+   "alt": "The shore of Lake Tanganyika at Uvira in South Kivu, DR Congo",
+   "cap": "The shore of Lake Tanganyika at Uvira, South Kivu. Photograph: MONUSCO Photos / Abel Kavanagh, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Human Rights Watch warned on Friday that a new offensive by the Front for the Refoundation of the Nation (FRN) \u2014 the political-military coalition led by former president Joseph Kabila that incorporates the M23 rebel group \u2014 is again endangering civilians around Uvira in eastern Congo, exactly one year after M23 captured the city.",
+    "The rights group said civilian casualties are escalating amid renewed use of heavy artillery in populated areas and wide use of armed drones, with little independent reporting from the front. Aid groups say at least 1,725 people, most of them children, have crossed from the Uvira area into neighboring Burundi since Nov. 30, and the Red Cross counted 397 weapon-wounded patients admitted to hospitals it supports in Bukavu, Uvira and Fizi between Oct. 1 and Nov. 29.",
+    "M23 seized Uvira on Dec. 10, 2025, six days after Congo and Rwanda signed peace agreements brokered by the Trump administration, then withdrew on Jan. 17 under U.S. pressure \u2014 a departure that exposed residents to abuses by Wazalendo militias backed by the Congolese army, Human Rights Watch said. The group said Rwanda's control of M23 makes it a party to the conflict, and that Congolese authorities can likewise be held accountable for abuses by their own forces and allied militias."
+   ],
+   "src": "Reporting summarized from Human Rights Watch, Dec. 11, 2026, with displacement figures from the International Rescue Committee and the International Committee of the Red Cross.",
+   "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+  },
+  "diawaramali": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/diawaramali.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/diawaramali.mp3",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Deportations",
+   "title": "Judge Won't Order U.S. to Bring Back Man Deported to Mali Despite Court Ban \u2014 For Now",
+   "dek": "Moussa Diawara was flown from Texas to Ghana and then on to Bamako, the one country a 2012 ruling barred the government from sending him to. A federal judge said the records raise real questions, but not yet proof officials knowingly routed him there.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/A%C3%AFd_in_Bamako_city.jpg/960px-A%C3%AFd_in_Bamako_city.jpg",
+   "alt": "A street scene in Bamako, the capital of Mali",
+   "cap": "Bamako, the capital of Mali, where Moussa Diawara ended up after his removal. Photograph: Fatss75, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal judge in Washington has declined, for now, to order the U.S. government to bring back Moussa Diawara, a man removed to Ghana who then ended up in Mali \u2014 the one country a 2012 immigration ruling barred him from being sent to. U.S. District Judge Jia M. Cobb denied his emergency request on Dec. 10 without prejudice, meaning he can file it again.",
+    "Diawara won withholding of removal to Mali in 2012. He was placed on a flight from Texas on July 30, 2026, that reached Ghana on Aug. 1 under a diplomatic arrangement for third-country nationals, and on Aug. 5 he was flown from Ghana to Bamako. Documents conflict: a flight medical summary listed his destination as Mali and a baggage tag was marked for Mali, while a Homeland Security notice named Ghana as the country of removal and the government says the Mali entries may have been administrative errors.",
+    "In a 26-page opinion, Judge Cobb held that her court has jurisdiction and could in principle order the government to facilitate a return, but said Diawara has not yet shown he is likely to prove officials knowingly routed him to Mali. 'There is smoke here,' she wrote, but the court needs more than smoke for such extraordinary relief. She stressed the ruling is not a finding that the government acted properly, and said she would promptly schedule a status conference."
+   ],
+   "src": "Reporting summarized from the Dec. 10, 2026 memorandum opinion in Diawara v. Mullin, No. 26-cv-3440, as reported Dec. 11, 2026.",
+   "url": "https://country-explainer.com/news/united-states/for-now-us-won-t-have-to-bring-deported-man-back-from-mali-court-rules"
+  },
+  "tsuminster": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "audio": "https://audio.yeepost.com/tsuminster.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tsuminster.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Texas Southern \u00b7 HBCU Football",
+   "title": "Texas Southern Hires Mike Minter as Head Football Coach Ahead of Its Centennial Year",
+   "dek": "The Tigers' board approved the former Carolina Panthers safety and longtime Campbell head coach as the 20th head coach in program history, athletics director Ashley Robinson's first football hire since arriving in August.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Texas_Southern_University_Entrance.jpg/960px-Texas_Southern_University_Entrance.jpg",
+   "alt": "The entrance to Texas Southern University in Houston",
+   "cap": "The entrance to Texas Southern University in Houston. Photograph: 2C2K Photography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Texas Southern University has hired Mike Minter as its head football coach, Vice President and Athletics Director Ashley Robinson announced Thursday after the Board of Regents approved the hire. Minter, 52, becomes the 20th head coach in the history of the Houston HBCU's program.",
+    "Minter arrives with a 10-year NFL career spent entirely with the Carolina Panthers, two national championships as a safety at Nebraska, and 11 seasons as head coach at Campbell, where he went 49-66 from 2013 to 2023. He had been a defensive analyst at Western Michigan since 2024, and was chosen over USC assistant head coach Anthony Jones Jr., the other finalist. The Houston Chronicle reported he is expected to sign a four-year contract worth $1.3 million.",
+    "He replaces Cris Dishman, who was dismissed Nov. 23 after three seasons and a 14-19 record; the Tigers finished 3-8 overall and 2-6 in SWAC play in 2026. The hire is Robinson's first football coaching appointment since he took over the athletics department in August, and it comes as Texas Southern prepares to celebrate its centennial in 2027."
+   ],
+   "src": "Reporting summarized from Texas Southern University Athletics, HBCU Gameday and FOX 26 Houston, Dec. 10-11, 2026.",
+   "url": "https://admin.tsusports.com/news/2026/12/10/mike-minter-named-texas-southern-head-football-coach.aspx"
+  },
+  "ngxloss": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/ngxloss.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ngxloss.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Nigeria \u00b7 Markets",
+   "title": "Nigeria's Stock Exchange Suffers Its Largest One-Day Loss on Record",
+   "dek": "The NGX All-Share Index fell 2.70 percent on Thursday, erasing 6.12 trillion naira in market value \u2014 more than the previous record set in November 2025 \u2014 as heavyweight industrial stocks tumbled.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/4e/NSE_Headquarters.jpg",
+   "alt": "The headquarters of the Nigerian Stock Exchange in Lagos",
+   "cap": "The Nigerian Exchange headquarters in Lagos. Photograph: usman kadiri, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigeria's stock market recorded its largest single-day loss on Thursday, with the NGX All-Share Index falling 6,304.39 points, or 2.70 percent, to 227,347.46, according to market reporting published Friday. Market capitalisation dropped to 220.86 trillion naira from 226.99 trillion \u2014 a 6.12 trillion naira loss that exceeds the previous one-day record of 4.64 trillion naira set on Nov. 11, 2025.",
+    "Broker reporting attributed the sharp fall chiefly to heavyweight declines, with Dangote Cement down about 10 percent and Dangote Refinery down more than 4 percent. The sell-off came as the stop rate on Nigeria's 364-day Treasury bill rose to 17.75 percent at the Dec. 9 auction, its third consecutive increase and the highest since January, drawing money toward government paper.",
+    "The drop is a jolt for Nigerian savers and for diaspora investors who have poured money into Lagos-listed stocks during the market's long rally, including the record Dangote Refinery listing earlier this month. Analysts note the figures rest on broker and market reports that differ in places, and the exchange's official daily report remains the final word on Thursday's close."
+   ],
+   "src": "Reporting summarized from Nigerian market reports published Dec. 11, 2026.",
+   "url": "https://www.themeridian50.com/2026/12/11/ngx-record-n6-12trn-loss-tbill-17-75-mtn-ihs-south-africa-clearance/"
+  },
+  "yemiparadise": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/yemiparadise.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/yemiparadise.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Yemi Alade Teams Up With French-Congolese Singer Singuila on 'Paradise'",
+   "dek": "The Nigerian Afropop star's new collaboration with Singuila bridges Anglophone and Francophone African pop \u2014 a pairing Houston's diaspora, split between both worlds, will hear as home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Yemi_Alade_in_Sydney_2019.jpg/960px-Yemi_Alade_in_Sydney_2019.jpg",
+   "alt": "Nigerian singer Yemi Alade performing in Sydney in 2019",
+   "cap": "Yemi Alade performing in Sydney in 2019. Photograph: PingerNg, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigerian Afropop star Yemi Alade has released 'Paradise,' a new collaboration with French-Congolese singer Singuila, out Friday on streaming platforms. The track pairs Alade's melodic Afropop with Singuila's Francophone R&B, in a romantic duet that moves between English and French.",
+    "Singuila, born in Suresnes to Congolese parents and a star of French-language R&B for two decades, is one of the defining voices of the Congolese diaspora in Europe. Alade, meanwhile, remains one of Afrobeats' most decorated women, known for singing across English, French, Swahili and Portuguese and for collaborations that deliberately cross Africa's language lines.",
+    "The pairing lands in the middle of Detty December, the festive season when diaspora fans in Houston and beyond build their holiday playlists \u2014 and when a song that speaks to both the Nigerian and Congolese sides of the community needs no translation."
+   ],
+   "src": "Reporting summarized from Nigerian music press release coverage, Dec. 11, 2026.",
+   "url": "https://web.val9ja.com/music/yemi-alade-paradise-ft-singuila/"
+  },
+  "jackkangaroo": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SPRING, TEXAS",
+   "audio": "https://audio.yeepost.com/jackkangaroo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jackkangaroo.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Houston After Dark",
+   "title": "Jack the Kangaroo Is Back Home After a Nighttime Stroll Through a Spring Neighborhood",
+   "dek": "Harris County Precinct 4 deputies spent Thursday night tracking a kangaroo hopping through the Highlandgate Drive area of Spring. By morning, the constable's office declared the case closed: Jack is home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Red_Kangaroos_at_Sturt_National_Park_NSW.jpg/960px-Red_Kangaroos_at_Sturt_National_Park_NSW.jpg",
+   "alt": "Red kangaroos in Sturt National Park, New South Wales, Australia",
+   "cap": "Red kangaroos in Australia (file photograph \u2014 not Jack). Photograph: PotMart186, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A kangaroo named Jack took an unauthorized nighttime stroll through a Spring neighborhood on Thursday night, drawing Harris County Precinct 4 constable deputies to the 22300 block of Highlandgate Drive after residents reported the animal hopping through the area.",
+    "Deputies with Constable Mark Herman's office responded and tracked Jack through the neighborhood, warning locals to keep their distance while they worked to reunite him with his owner. Exotic animals like kangaroos can legally be kept in parts of Texas with the right permits, but a loose one in a subdivision still makes for an unusual night shift.",
+    "By Friday morning the constable's office had closed the case with an update headlined 'Jack is back,' announcing that the hopping fugitive was home with his owner. No injuries were reported \u2014 to residents, deputies, or Jack."
+   ],
+   "src": "Reporting summarized from KHOU 11, FOX 26 Houston and KXXV, Dec. 10-11, 2026.",
+   "url": "https://www.khou.com/article/life/animals/kangaroo-loose-harris-county-neighborhood-deputies/285-4b122431-5207-43af-b917-9e108e7addc6"
+  },
   "burunditroops": {
    "time": "1:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
@@ -20401,6 +20551,12 @@
  },
  "lists": {
   "top": [
+   "hrwuvira",
+   "diawaramali",
+   "tsuminster",
+   "ngxloss",
+   "yemiparadise",
+   "jackkangaroo",
    "burunditroops",
    "unemploymentprobe",
    "immjudges",
@@ -21119,6 +21275,7 @@
    "scotus"
   ],
   "politics": [
+   "diawaramali",
    "mamdanirejects",
    "immjudges",
    "housewarpowers",
@@ -21338,6 +21495,7 @@
    "envoys"
   ],
   "business": [
+   "ngxloss",
    "huangapology",
    "stocksslide",
    "huangfollow",
@@ -21422,6 +21580,8 @@
    "ford"
   ],
   "houston": [
+   "jackkangaroo",
+   "tsuminster",
    "unemploymentprobe",
    "jaydengomez",
    "hisdmilesout",
@@ -21535,6 +21695,7 @@
    "foofighters"
   ],
   "world": [
+   "hrwuvira",
    "burunditroops",
    "grossiiran",
    "ssudanfamine",
@@ -21833,6 +21994,7 @@
    "rtxspark"
   ],
   "culture": [
+   "yemiparadise",
    "grammyvoting",
    "maeroep",
    "rushdieattacker",
@@ -22645,6 +22807,12 @@
   "immjudges": 1,
   "mamdanirejects": 1,
   "huangapology": 1,
-  "grammyvoting": 1
+  "grammyvoting": 1,
+  "hrwuvira": 1,
+  "diawaramali": 1,
+  "tsuminster": 1,
+  "ngxloss": 1,
+  "yemiparadise": 1,
+  "jackkangaroo": 1
  }
 }
