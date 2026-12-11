@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ssudanfamine</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00-06:00</news:publication_date>
+      <news:title>Record 8.7 Million in South Sudan Face Severe Hunger as Famine Risk Looms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jaydengomez</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00-06:00</news:publication_date>
+      <news:title>Authorities Search for Missing 12-Year-Old Last Seen on a School Bus in Northeast Harris County</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hisdmilesout</loc>
     <news:news>
       <news:publication>
@@ -2870,83 +2892,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
       <news:title>Two Charged With Murder in Fatal Shooting Aboard METRO Bus Near University of Houston</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bukavumarch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>Thousands March in Bukavu for an Aid Corridor as War Displaces Hundreds of Thousands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=columbusnamed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>Woman Charged With Murder After Two Girls Killed Outside Columbus Elementary School</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hivusaid</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>First Real-Data Study Finds HIV Deaths Jumped 26% in Zambia After U.S. Aid Cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=strattonsenate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>All Three Black Women in the Senate Will Serve in Democratic Leadership</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpfedletter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>Trump Wrote Directly to Fed Officials to Push for Lower Rates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=401krule</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>Labor Department Finalizes Rule Opening 401(k)s to Private Markets and Crypto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=frankmiller</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
-      <news:title>Frank Miller, the Comics Titan Behind &#x27;The Dark Knight Returns&#x27; and &#x27;Sin City,&#x27; Dies at 69</news:title>
     </news:news>
   </url>
 </urlset>
