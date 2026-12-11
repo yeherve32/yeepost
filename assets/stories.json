@@ -1,31 +1,5 @@
 {
  "articles": {
-  "texasdasice": {
-   "time": "10:00 PM CST",
-   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
-   "breaking": false,
-   "status": "complete",
-   "kind": "news-summary",
-   "loc": "HOUSTON",
-   "cat": "houston",
-   "kicker": "Houston \u00b7 Texas \u00b7 ICE & the Courts",
-   "title": "Texas Prosecutors Take On ICE Over Deadly Force, Citing a Lack of Trust",
-   "dek": "Harris County\u2019s district attorney has won a grand jury indictment of an ICE officer accused of running over a pedestrian, and is investigating the fatal shooting of a Houston man in July \u2014 as prosecutors in San Antonio and Austin open their own inquiries.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/ICE_Arrest.jpg/960px-ICE_Arrest.jpg",
-   "alt": "U.S. Immigration and Customs Enforcement agents",
-   "cap": "U.S. Immigration and Customs Enforcement agents. Photograph: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
-   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
-   "body": [
-    "Local prosecutors in three Texas cities are investigating federal immigration officers who used deadly force this year, stepping in amid skepticism that the Trump administration can be trusted to hold its own agents accountable, the Texas Tribune reported Thursday.",
-    "In Harris County, District Attorney Sean Teare has secured a grand jury indictment accusing an ICE officer of running over a fleeing pedestrian with his unmarked SUV in October. Teare is also investigating the fatal shooting of Lorenzo Salgado Araujo on a Houston street in July \u2014 an inquiry his office estimates will cost $2.5 million over three years.",
-    "In Bexar County, District Attorney Joe Gonzales assigned veteran investigators to work with San Antonio police after an ICE officer shot a fleeing Honduran man last week. In Austin, Travis County District Attorney Jos\u00e9 Garza is working with city police on the September shooting that wounded Wilber Rafael Garces Perez during a vehicle chase.",
-    "Homeland Security Secretary Markwayne Mullin, in Houston on Tuesday, said federal authorities could be counted on to investigate their own agents properly. Teare disagreed: \u201cI would argue that right now, local DAs are the only check that we\u2019re seeing against these use-of-force cases,\u201d he told the Tribune."
-   ],
-   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
-   "url": "https://www.sacurrent.com/news/texas-news/local-prosecutors-take-on-ice-over-use-of-deadly-force-in-texas-citing-lack-of-trust/",
-   "audio": "https://audio.yeepost.com/texasdasice.mp3",
-   "audio_fr": "https://audio.yeepost.com/fr/texasdasice.mp3"
-  },
   "hisdmilesout": {
    "time": "10:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
@@ -20127,7 +20101,6 @@
  },
  "lists": {
   "top": [
-   "texasdasice",
    "hisdmilesout",
    "lebanontps",
    "hemedti",
@@ -21133,7 +21106,6 @@
   ],
   "houston": [
    "hisdmilesout",
-   "texasdasice",
    "thcstate",
    "texastariffs",
    "luciodate",
@@ -22334,7 +22306,6 @@
   "thcstate": 1,
   "goldcup2027": 1,
   "maeroep": 1,
-  "texasdasice": 1,
   "hisdmilesout": 1,
   "lebanontps": 1,
   "hemedti": 1,
