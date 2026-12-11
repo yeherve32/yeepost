@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=malawihealth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Malawi&#x27;s Hospitals Are Running Out of Medicine as the Dollar Shortage Bites</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasdaspice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Texas Prosecutors Take On ICE Over Deadly Force, Saying Washington Cannot Be Trusted to Police Itself</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=flutterwavechina</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Flutterwave Says It Moves More Than $3 Billion a Month Between Nigeria and China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanamusicfriday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Ghana Music Friday: Sarkodie&#x27;s Prayer, Kwesi Arthur&#x27;s EP and Yaw Tog&#x27;s Album Land at Once</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=obamacentergold</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Designers of the Obama Presidential Center Win America&#x27;s Top Architecture Prize</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fidelityipo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Fidelity Bank Ghana&#x27;s GH¢1.6 Billion Share Offer Closes Today After a Two-Day Extension</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyaloancap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
+      <news:title>Kenya Moves to Cap Interest on Defaulted Digital Loans at the Amount Still Owed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hrwuvira</loc>
     <news:news>
       <news:publication>
@@ -2859,61 +2936,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
       <news:title>Nvidia&#x27;s Top Lawyer Contradicts Huang on the Megaspeed Sales Ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tpsvenezuela</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
-      <news:title>Appeals Court Rules Trump Administration Unlawfully Stripped 600,000 Venezuelans of Deportation Protections</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cardeportees</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
-      <news:title>“We Fear for Our Lives”: Cubans Deported by the U.S. to Africa Left in Limbo, With No Papers and No Status</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hiltonindictment</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
-      <news:title>Galveston County Grand Jury Indicts Mother in 2023 Fatal Shooting of Friendswood Teen Ethan Riley</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=smugglingcrash</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
-      <news:title>El Paso Man Indicted After Smuggling Crash on I-10 Left a Migrant Paralyzed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumpfed</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
-      <news:title>Trump Wrote Directly to Fed Officials to Push for Lower Rates Days Before Rate Decision</news:title>
     </news:news>
   </url>
 </urlset>
