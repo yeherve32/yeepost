@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=burunditroops</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Burundi Sends More Troops to Hold Uvira as France Warns the U.N. to Be Ready to Act</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unemploymentprobe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Federal Criminal Investigation Opens Into AI Attacks That Knocked Out Unemployment Systems in 17 States</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=immjudges</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Appeals Court Skeptical as Justice Department Says It Can Fire Immigration Judges Without Cause</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mamdanirejects</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Mamdani Turns Down Trump&#x27;s Offer of Federal Troops for the Subway, Citing City and State Surge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=huangapology</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Nvidia&#x27;s Huang Apologizes for ‘Poor Judgment,’ Admits Chips Were Diverted to China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=grammyvoting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
+      <news:title>Grammy Final Voting Opens With Six Nigerian Acts on the Ballot</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=faucitexts</loc>
     <news:news>
       <news:publication>
@@ -2782,94 +2848,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T02:00:00-06:00</news:publication_date>
       <news:title>Trump Wrote Directly to Fed Officials to Push for Lower Rates Days Before Rate Decision</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ocha860k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>UN Says 860,000 Civilians Uprooted by Renewed Fighting in Eastern Congo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dhstexas75b</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>DHS Secretary Says Texas May Not Get $7.5 Billion in Border Security Reimbursements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sandoval</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>Harris County Deputy Elias Sandoval Killed in Motorcycle Crash on I-69 in Porter</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thcban</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>Federal THC Ban Takes Effect Friday; What It Means for Texans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonhomeless</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>Houston&#x27;s Homelessness Count Falls, but 311 Complaints and Police Citations Climb</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=katymom</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>State Police Say Missing Katy Mother Died in Louisiana Marsh; Body Still Not Found</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gutierrez</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>ICE Says It Detained a U.S. Citizen in Denver by Mistake</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pelosi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
-      <news:title>Nancy Pelosi Delivers Farewell Address, Closing Nearly 40 Years in Congress</news:title>
     </news:news>
   </url>
 </urlset>
