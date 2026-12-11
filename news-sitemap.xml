@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hisdmilesout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
+      <news:title>HISD Board Accepts Mike Miles’ Resignation and Names Kasey Bailey Interim Superintendent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lebanontps</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
+      <news:title>U.S. Ends Deportation Protections for Lebanese Nationals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hemedti</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
+      <news:title>Sudan’s Paramilitary Chief Denies Responsibility for El-Fasher Atrocities in Rare Interview</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=shutdowncr</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
+      <news:title>Shutdown Threat Dims as Senate Prepares Friday Vote on House Stopgap</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ebolacases13000</loc>
     <news:news>
       <news:publication>
@@ -2903,61 +2947,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T23:00:00-06:00</news:publication_date>
       <news:title>Frank Miller, the Comics Titan Behind &#x27;The Dark Knight Returns&#x27; and &#x27;Sin City,&#x27; Dies at 69</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cictruth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
-      <news:title>Congo&#x27;s Churches Propose a Truth Commission to Heal the Nation&#x27;s Wounds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sademands</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
-      <news:title>Texas Democrats Demand Answers on San Antonio ICE Shooting as District Attorney Opens Own Probe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icehungerstrikes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
-      <news:title>Hundreds on Hunger Strike at Eight ICE Detention Centers, Protesting Conditions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=columbussuspect</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
-      <news:title>Suspect in Custody After Two Girls Killed in Shooting Outside Columbus Elementary School</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=owambe2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
-      <news:title>“Nakupenda” Leads the Soundtrack of Nigeria&#x27;s Owambe Parties in Spotify Wrapped 2026</news:title>
     </news:news>
   </url>
 </urlset>
