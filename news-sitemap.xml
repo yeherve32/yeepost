@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=icedas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>Texas Prosecutors Take On ICE Over Deadly Force, Saying Federal Probes Cannot Be Trusted</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mozambique54000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>Attacks in Northern Mozambique Displace More Than 54,000 People, U.N. Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=huangchips</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>Nvidia&#x27;s Huang Admits Chips Were Diverted to China in Closed-Door House Hearing</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=chavezlawsuits</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>New Lawsuits Accuse César Chávez of Sexually Abusing Children at Farmworker Compound</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=crainexecution</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>Florida Executes Willie Seth Crain Jr. for the 1998 Killing of 7-Year-Old Amanda Brown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=williamson</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
+      <news:title>Former Newsom Chief of Staff Dana Williamson Sentenced to Two Years in Federal Prison</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=eisenkotwin</loc>
     <news:news>
       <news:publication>
@@ -2892,61 +2958,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T20:00:00-06:00</news:publication_date>
       <news:title>Bessent Says Iran Is in a Depression and the Next 100 Days Will Be &#x27;a Reckoning&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=columbusshooting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
-      <news:title>Two Girls, 12 and 14, Killed in Shooting Outside Columbus Elementary School</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sanantoniodems</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
-      <news:title>Texas Democrats Demand Answers as Witnesses Dispute ICE Account of San Antonio Shooting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=harrisburgtirz</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
-      <news:title>Houston Council to Vote on Fourth Harrisburg Zone Expansion in Seven Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bebsondelarue</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
-      <news:title>After Decades in the Shadows, Kinshasa’s Scrap-Metal Pioneer Gets His Debut Album</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=forthoodterror</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
-      <news:title>Trump Declares 2009 Fort Hood Shooting an Act of Terrorism, Raising Death Toll to 14</news:title>
     </news:news>
   </url>
 </urlset>
