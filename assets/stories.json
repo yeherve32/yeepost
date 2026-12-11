@@ -1,5 +1,133 @@
 {
  "articles": {
+  "ebolacases13000": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAKAR",
+   "cat": "world",
+   "kicker": "World \u00b7 Congo \u00b7 Ebola Outbreak",
+   "title": "Congo's Ebola Cases Pass 13,000 as Death Toll Nears 6,500 and Fighting Blocks the Response",
+   "dek": "Government figures released Thursday put confirmed infections at 13,037 and deaths at 6,495, with North Kivu now driving more than half of new cases as attacks on clinics continue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Beni_Territory%2C_North_Kivu_Province%2C_DR_Congo-_During_the_rainy_season%2C_the_road_condition_between_the_towns_of_Beni_and_Butembo_is_a_daily_challenge_for_the_MONUSCO_Force_and_the_Congolese_security_forces.jpg/960px-thumbnail.jpg",
+   "alt": "A road between Beni and Butembo in North Kivu province, DR Congo",
+   "cap": "The road between Beni and Butembo in North Kivu, the province now driving Congo's Ebola outbreak. Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Confirmed Ebola cases in the Democratic Republic of Congo have passed 13,000, government data released on Thursday showed, with 6,495 people dead \u2014 making it the second-largest Ebola outbreak ever recorded.",
+    "The outbreak, caused by the rare Bundibugyo species of the virus, was declared in mid-May in Ituri province in the northeast and has since spread to eight of Congo's 26 provinces. Four provinces have gone 42 days without a new case, but infections are still rising fast in North Kivu, which now accounts for more than half of new cases, and in neighbouring Ituri.",
+    "The World Health Organization warned this week that insecurity could trigger a resurgence in areas where the outbreak had been brought under control. The United Nations says 119 attacks on health care have been documented since May, and the WHO chief has asked the Security Council for a six-month humanitarian truce so health teams can reach patients.",
+    "Only the 2014\u20132016 West African epidemic, which infected more than 28,600 people and killed over 11,000, was larger. There is still no approved vaccine or specific treatment for the Bundibugyo species, though a Moderna vaccine candidate entered trials in Congo this week."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 10, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/",
+   "audio": "https://audio.yeepost.com/ebolacases13000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ebolacases13000.mp3"
+  },
+  "carflight": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Immigration \u00b7 Third-Country Deportations",
+   "title": "U.S. Deportation Flight Carrying Iranians and Afghans Leaves for Central African Republic",
+   "dek": "The flight left Louisiana on Thursday evening carrying people from Iran, Afghanistan, Turkey and Georgia \u2014 many of them granted 'withholding of removal' \u2014 to a country the State Department says Americans should not visit for any reason.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bangui_Mpoko_Int._Airport_in_Dec_2016.jpg/960px-Bangui_Mpoko_Int._Airport_in_Dec_2016.jpg",
+   "alt": "Bangui M'Poko International Airport in the Central African Republic",
+   "cap": "Bangui M'Poko International Airport in the Central African Republic. Photograph: Minakadmc, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A United States deportation flight headed to the Central African Republic took off from Alexandria, Louisiana, on Thursday evening, lawyers told Agence France-Presse, carrying nationals from Iran, Afghanistan, Turkey and Georgia.",
+    "Those aboard are mainly people granted 'withholding of removal' \u2014 a status an immigration judge gives to people who would face persecution or torture if sent home, but which the administration says does not stop it from sending them to a third country. At least two Iranian women were among those on the flight, their lawyer said.",
+    "\"We fear they will ultimately be forced to return to the countries they originally fled,\" their attorney, Emily Trostle, told AFP. The flight was due to stop in Ghana, itself a hub for third-country deportations, just after 1 p.m. GMT on Friday.",
+    "The BBC reported this week that nine Cubans already deported to the Central African Republic described being left without visas or documents stating their legal status, and said armed patrols demanded 100 to 200 dollars from them each time they went out. The Supreme Court heard arguments on Wednesday on whether the third-country deportation policy is lawful."
+   ],
+   "src": "Reporting summarized from Agence France-Presse, Dec. 10, 2026.",
+   "url": "https://us.afpnews.com/article/?us-deportation-flight-carrying-iranians-en-route-to-cafrican-republic,B6VM263",
+   "audio": "https://audio.yeepost.com/carflight.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/carflight.mp3"
+  },
+  "thcstate": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, Texas",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Texas \u00b7 Hemp & THC",
+   "title": "Texas Regulators Say They Will Not Enforce Friday's Federal THC Ban",
+   "dek": "In a joint notice Thursday, the state's health and alcohol agencies told hemp businesses that Texas rules stay in place \u2014 even as the federal 0.4-milligram cap takes effect Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Hemp_plants-cannabis_sativa-field.JPG/960px-Hemp_plants-cannabis_sativa-field.JPG",
+   "alt": "A field of hemp plants",
+   "cap": "A hemp field. Photograph: Nabokov, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Texas regulators told hemp businesses on Thursday that state agencies will not enforce the new federal ban on hemp-derived THC products scheduled to take effect on Friday, December 11.",
+    "In a joint notice signed by Texas Department of State Health Services Interim Commissioner Imelda Garcia and Texas Alcoholic Beverage Commission Executive Director James Person, the two agencies said existing Texas laws remain in effect and they will keep administering and enforcing current state rules unless lawmakers or a court direct otherwise.",
+    "The notice also warned businesses that the federal change 'may have implications for certain business activities, including the interstate sale and shipment of affected products, financing, and other business operations,' and urged licensees to consult legal counsel, saying Texas cannot determine how federal authorities will enforce the law.",
+    "Under the new federal definition, finished hemp products containing more than 0.4 milligrams of combined total THC per container no longer qualify as lawful hemp \u2014 a limit most THC gummies, drinks and oils on Texas shelves cannot meet. Texas still allows products with up to 0.3 percent delta-9 THC by dry weight, and the Texas Hemp Business Council says the federal ban threatens 350,000 jobs nationwide."
+   ],
+   "src": "Reporting summarized from the DFW Daily Brief and USA Today, Dec. 10, 2026.",
+   "url": "https://dfwdailybrief.com/texas-dshs-tabc-hemp-notice-federal-ban-dfw/",
+   "audio": "https://audio.yeepost.com/thcstate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/thcstate.mp3"
+  },
+  "goldcup2027": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Soccer \u00b7 Gold Cup 2027",
+   "title": "Gold Cup Returns to Houston in 2027, With Matches at Reliant and Shell Energy Stadiums",
+   "dek": "Concacaf announced Thursday that Houston will host 2027 Gold Cup matches at two stadiums \u2014 one of only two metro areas with two venues \u2014 as the tournament runs June 17 to July 11.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Reliant_Stadium_Aerial.JPG/960px-Reliant_Stadium_Aerial.JPG",
+   "alt": "An aerial view of Reliant Stadium in Houston",
+   "cap": "An aerial view of Reliant Stadium in Houston. Photograph: LoneStarMike, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Concacaf announced on Thursday that Houston's Reliant Stadium and Shell Energy Stadium will host matches during the 2027 Gold Cup, the region's flagship men's national team tournament, which runs from June 17 to July 11, 2027.",
+    "Reliant Stadium will host Gold Cup matches for a record ninth time, having staged games in 2005, 2007, 2009, 2011, 2019, 2021, 2023 and 2025 \u2014 including the sold-out 2025 final, when Mexico beat the United States 2-1. Shell Energy Stadium will host for an eighth consecutive tournament, a streak dating back to 2013.",
+    "Houston is one of only two metropolitan areas selected to host matches at multiple venues, and the 2027 edition will mark the city's 12th consecutive Gold Cup. The tournament will feature 16 national teams in a new format, with the final venue to be revealed on December 17 and the official draw on April 8, 2027."
+   ],
+   "src": "Reporting summarized from Concacaf and USA Today, Dec. 10, 2026.",
+   "url": "https://www.concacaf.com/competitions/gold-cup/news/concacaf-sets-stage-for-2027-gold-cup-with-exciting-new-format-and-dates",
+   "audio": "https://audio.yeepost.com/goldcup2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/goldcup2027.mp3"
+  },
+  "maeroep": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Amapiano",
+   "title": "South Africa's Maero Steps Out Solo With Six-Track Amapiano EP 'Paradise'",
+   "dek": "The MFR Souls producer's new EP, out Thursday via Sony Music Entertainment Africa, runs about 46 minutes and features MDU aka TRP, Djy Vino and Xduppy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Piano_keys_close_up.jpg/960px-Piano_keys_close_up.jpg",
+   "alt": "Close-up of piano keys",
+   "cap": "Piano keys \u2014 amapiano takes its name from the isiZulu word for 'the pianos.' Photograph: Puikstekend, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "South African amapiano producer Maero released his new EP, 'Paradise,' on Thursday, December 10, through Ero Space, distributed by Sony Music Entertainment Africa.",
+    "The six-track project runs about 46 minutes. It opens with 'Igama,' featuring Rory Diamondz, then moves through 'Uav' with Djy Vino and the title track 'Paradise,' featuring MDU aka TRP, before 'Euphoria' with Djy Biza and MDU aka TRP, 'Tsekeleke' with Benzoo, Optimist Music ZA and Xduppy, and closer 'Wavey' with Tycoon.",
+    "Maero is one half of the Katlehong duo MFR Souls. The EP follows his appearance alongside Tman Xpress, MaWhoo and Bassie on 'Angikaze Ngihluleke,' released on December 4 \u2014 the same day Benzoo, who features on 'Tsekeleke,' released his own 11-track album, 'Sebamthotsi.'"
+   ],
+   "src": "Reporting summarized from QNC News, Dec. 10, 2026.",
+   "url": "https://qncnews.com/2026/12/11/maero-presents-six-track-paradise-ep-for-amapiano-listeners/",
+   "audio": "https://audio.yeepost.com/maeroep.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/maeroep.mp3"
+  },
   "luciodate": {
    "time": "8:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
@@ -19869,6 +19997,11 @@
  },
  "lists": {
   "top": [
+   "ebolacases13000",
+   "carflight",
+   "thcstate",
+   "goldcup2027",
+   "maeroep",
    "luciodate",
    "texastariffs",
    "visavetting",
@@ -20566,6 +20699,7 @@
    "scotus"
   ],
   "politics": [
+   "carflight",
    "visavetting",
    "williamson",
    "crainexecution",
@@ -20861,6 +20995,7 @@
    "ford"
   ],
   "houston": [
+   "thcstate",
    "texastariffs",
    "luciodate",
    "icedas",
@@ -20970,6 +21105,7 @@
    "foofighters"
   ],
   "world": [
+   "ebolacases13000",
    "mozambique54000",
    "eisenkotwin",
    "ghanamahama",
@@ -21219,6 +21355,7 @@
    "world1"
   ],
   "sports": [
+   "goldcup2027",
    "texansinjuries",
    "texansmontgomery",
    "mngomeni",
@@ -21262,6 +21399,7 @@
    "rtxspark"
   ],
   "culture": [
+   "maeroep",
    "rushdieattacker",
    "donmclean",
    "kidjomorehope",
@@ -22050,6 +22188,11 @@
   "visavetting": 1,
   "rushdieattacker": 1,
   "huangfollow": 1,
-  "stocksslide": 1
+  "stocksslide": 1,
+  "ebolacases13000": 1,
+  "carflight": 1,
+  "thcstate": 1,
+  "goldcup2027": 1,
+  "maeroep": 1
  }
 }
