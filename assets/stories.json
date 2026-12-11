@@ -1,5 +1,187 @@
 {
  "articles": {
+  "comececongoeu": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS, BELGIUM",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Diaspora Hub \u00b7 Peace Process",
+   "title": "Europe's Bishops Tell the EU to Use Every Tool It Has for Peace in Congo",
+   "dek": "COMECE, the Catholic Church's voice in the European Union, warned Friday that the eastern Congo conflict is hardening \u2014 and backed the Congolese churches' call for an inclusive dialogue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Displaced_people_set_camp_in_Goma_outskirts_%287703444064%29.jpg/960px-Displaced_people_set_camp_in_Goma_outskirts_%287703444064%29.jpg",
+   "alt": "Displaced people setting up camp on the outskirts of Goma",
+   "cap": "Displaced people camp on the outskirts of Goma. Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The secretariat of COMECE, the Commission of the Bishops' Conferences of the European Union, issued a statement on Friday expressing deep concern over the crisis in the Democratic Republic of Congo, and in particular the worsening humanitarian and security situation in the east. With the second anniversary of the takeover of Goma by the AFC \u2014 the Congo River Alliance, whose main armed component is the M23 movement \u2014 approaching on January 27, the bishops warned of a growing risk that the conflict becomes further entrenched.",
+    "Their message to Brussels was direct: the European Union, they said, has an important responsibility to make full and coherent use of its political, diplomatic and economic instruments in pursuit of a just and lasting peace in the DRC. It is a repeat, and a sharpening, of the February 2025 appeal by COMECE's president, Archbishop Mariano Crociata, for stronger and more decisive European action.",
+    "The statement also threw its weight behind the initiative of Congo's own churches \u2014 the National Episcopal Conference of Congo (CENCO) and the Church of Christ in Congo (ECC) \u2014 for an integrated and inclusive dialogue bringing together Congolese representatives, regional mediators, the United Nations and the parties to the Doha and Washington processes. COMECE urged the EU to actively support that process, protect civilians and address the conflict's underlying causes.",
+    "As Christmas approaches, the bishops expressed solidarity with the Congolese people, particularly those hit by violence and displacement. For Congolese families in Houston and across the diaspora watching two peace tracks \u2014 Washington and Doha \u2014 produce paper while fighting continues in the Kivus, Friday's statement is one more capital being told, in public, that statements are no longer enough."
+   ],
+   "src": "Reporting summarized from COMECE, Dec. 11, 2026.",
+   "url": "https://www.comece.eu/comece-urges-the-eu-to-step-up-efforts-for-peace-in-the-democratic-republic-of-the-congo/",
+   "audio": "https://audio.yeepost.com/comececongoeu.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/comececongoeu.mp3"
+  },
+  "nigeriaremit1bn": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Economy \u00b7 Remittances",
+   "title": "Nigeria Now Receives $1 Billion a Month From Its Diaspora \u2014 and Wants $1.5 Billion",
+   "dek": "Central bank governor Olayemi Cardoso told senators monthly remittances have risen from about $200 million to $1 billion, with a new target set for mid-2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/CBN_Building_Abuja.jpg/960px-CBN_Building_Abuja.jpg",
+   "alt": "The Central Bank of Nigeria building in Abuja",
+   "cap": "The Central Bank of Nigeria in Abuja. Photograph: Umabruka, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Money sent home by Nigerians abroad has reached about $1 billion a month, Central Bank of Nigeria governor Olayemi Cardoso told the Senate committee on banking, insurance and other financial institutions this week \u2014 up from roughly $200 million a month. The bank, having hit its first target, has now set a new one: $1.5 billion a month by the end of June 2027.",
+    "Cardoso presented the milestone as part of a broader turn: lower inflation, stronger reserves, a steadier foreign-exchange market and rising investor confidence, with a positive outlook for 2027. Committee chairman Senator Adetokunbo Abiru noted headline inflation had eased from 14.63 percent in September to 14.06 percent in October, even as he pressed banks to cut lending rates.",
+    "Behind the official number is a familiar diaspora story. Houston is home to one of the largest Nigerian communities in the United States, and the monthly transfers that pay school fees, rent, hospital bills and small-business stock back home have quietly become one of Nigeria's most reliable sources of foreign exchange \u2014 steadier, officials argue, than oil receipts in a volatile year.",
+    "The target also raises the practical question every sender asks: how much of each transfer survives fees and exchange-rate margins. A central bank chasing $1.5 billion a month has every reason to keep formal channels cheap and fast \u2014 which is where the diaspora's bargaining power now sits."
+   ],
+   "src": "Reporting summarized from Punch and This Day reporting, Dec. 11, 2026.",
+   "url": "https://punchng.com/2027-cbn-upbeat-on-economy-targets-1-5bn-monthly-remittances/",
+   "audio": "https://audio.yeepost.com/nigeriaremit1bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriaremit1bn.mp3"
+  },
+  "voluntarydepart9899": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Courts",
+   "title": "Nearly 10,000 Voluntary Departures in One Month: Immigration Courts Set a 30-Year Record",
+   "dek": "Judges ordered 9,899 voluntary departures in October and more than 80,000 removals \u2014 95 percent of decisions ended in an order to leave, TRAC reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/6_16_25_Immigration_court_watch_autonomous_support_Chicago.jpg/960px-6_16_25_Immigration_court_watch_autonomous_support_Chicago.jpg",
+   "alt": "Immigration court watch supporters in Chicago",
+   "cap": "Immigration court watch in Chicago, June 2025. Photograph: Paul Goyette, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Immigration judges ordered 9,899 voluntary departures in October 2026 \u2014 the most in the immigration court's documented 30-year history, and more than ten times the 918 ordered in October 2024 \u2014 according to a Transactional Records Access Clearinghouse (TRAC) report summarized Friday by the National Immigration Forum. Judges also ordered more than 80,000 removals that month. In all, 95 percent of court decisions ended in an order to leave the country, and only 5 percent allowed the person to remain; the previous peak was about 87 percent in early 2019.",
+    "The distinction matters. Unlike a removal order, which can bar reentry for years or for life, voluntary departure carries no legal bar to returning to the United States \u2014 which is why the option can look, on paper, like the least bad door. TRAC also found that removals tied to criminal activity fell from 26 percent of removal orders in October 2013 to 1 percent in October 2026.",
+    "Analysts cited the firing of immigration judges viewed as uncooperative with the administration's deportation agenda, rapid hiring of new judges, and a new ability to decide cases without hearings. The expanded no-bond detention policy may be adding pressure to accept voluntary departure, they argued \u2014 whether because of detention conditions or because people sign paperwork they do not fully understand. Immigration attorneys said many people lack lawyers and that asylum seekers are not receiving meaningful hearings; the Department of Homeland Security said everyone receives due process and those with no right to be in the country will be removed. In 12 states, every case decided in October ended in removal or voluntary departure.",
+    "For Houston's immigrant families, the practical lesson is the one lawyers repeat: never sign departure paperwork without understanding exactly what it waives, and get counsel before the hearing, not after it. The numbers say the courtroom is now the fastest-moving part of the system."
+   ],
+   "src": "Reporting summarized from the National Immigration Forum policy bulletin and TRAC, Dec. 11, 2026.",
+   "url": "https://forumtogether.org/article/policy-bulletin-friday-december-11-2026/",
+   "audio": "https://audio.yeepost.com/voluntarydepart9899.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/voluntarydepart9899.mp3"
+  },
+  "lagosparisfefe": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "culture",
+   "kicker": "Diaspora Hub \u00b7 Culture \u00b7 Music",
+   "title": "A French-Nigerian Singer Gets His Passport Back \u2014 and Sings at Home for the First Time in 30 Years",
+   "dek": "The Lagos Featuring Paris Festival closes Friday honoring Fefe, born and raised in France, whose new Nigerian passport reconnected him with a heritage a decade of expired papers had kept at a distance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/The_Magestic_National_theater_Lagos.jpg/960px-The_Magestic_National_theater_Lagos.jpg",
+   "alt": "The National Theatre in Lagos",
+   "cap": "The National Theatre, Lagos. Photograph: 4toscenethesis, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A cultural exchange initiative, the Lagos Featuring Paris Festival, is seeking to strengthen musical and cultural relations between Nigeria and France while creating international opportunities for artistes from both countries. The festival, which opened with a cocktail reception at the JK Randle Centre in Onikan, Lagos, climaxes on Friday with performances by French-Nigerian singer Fefe and other Nigerian and French artistes.",
+    "Convened by Wale Gbadamosi, the festival features four French artistes \u2014 Ta\u00efky, Ana\u00efs Cardo, Fefe and Hypnose \u2014 alongside four Nigerian musicians. Gbadamosi says the initiative is inspired by the growing international popularity of Nigerian music and the need to create opportunities for French artistes, particularly those exploring Afrobeat, to connect with Nigerian audiences; subsequent editions are expected to expand beyond music into film, fashion and other creative industries.",
+    "The emotional center of the week was Fefe himself. Born and raised in France, he had not visited Nigeria for about ten years after his Nigerian passport expired. Organizers presented him with a new Nigerian passport \u2014 a gesture Gbadamosi described as reconnecting the artiste with his Nigerian heritage. Fefe, whose Nigerian name is Babatunde and who performs mainly in French, called the festival a significant personal milestone: despite a music career of more than 30 years, he had never performed in Nigeria until this week's accompanying programme, and he said he hopes to collaborate in Yoruba and Pidgin.",
+    "For diaspora readers, the story lands because it is about paperwork as much as music. A passport is the document that decides whether 'home' is a place you can actually go \u2014 and on Friday night in Lagos, one singer finally could."
+   ],
+   "src": "Reporting summarized from Radio Nigeria (FRCN), Dec. 11, 2026.",
+   "url": "https://radionigeria.frcn.gov.ng/news/lagos-featuring-paris-festival-boosts-nigeria-france-music-collaboration",
+   "audio": "https://audio.yeepost.com/lagosparisfefe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lagosparisfefe.mp3"
+  },
+  "lumumbaantwerp": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ANTWERP, BELGIUM",
+   "cat": "culture",
+   "kicker": "Diaspora Hub \u00b7 Culture \u00b7 Memory",
+   "title": "In Antwerp, the Diaspora Gathers to Honor Lumumba, Okito and Mpolo, 65 Years On",
+   "dek": "The University of Antwerp hosts a Saturday commemoration led by the Mwinda Kitoko association \u2014 music, poetry, talks and workshops on memory, recognition and discrimination.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Statue_de_Patrice_%C3%89m%C3%A9rite_Lumumba_-_Bamako.jpg/960px-Statue_de_Patrice_%C3%89m%C3%A9rite_Lumumba_-_Bamako.jpg",
+   "alt": "A statue of Patrice Lumumba",
+   "cap": "Statue of Patrice Lumumba in Bamako. Photograph: Rgaudin, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "On Saturday, December 12, the University of Antwerp will host a commemoration of Patrice Emery Lumumba, Joseph Okito and Maurice Mpolo, sixty-five years after their assassination. The initiative comes from the diaspora association Mwinda Kitoko, represented by Billy Kalonji, and will bring together researchers, artists and citizens around the transmission of memory, historical recognition and the fight against discrimination. Music, poetry, talks and participatory workshops are on the programme.",
+    "The setting is part of the meaning. Belgium was the colonial power in Congo, and its universities and museums still hold much of the archive \u2014 and many of the arguments \u2014 about what happened in 1961. A commemoration organized by Congolese diaspora voices, inside a Belgian university, is both a memorial and a claim: that the story will be told by the descendants as well as the institutions.",
+    "It also lands in a week when Congo's present is again being argued over in European capitals \u2014 the same Friday, the EU bishops' commission COMECE urged Brussels to use every political, diplomatic and economic instrument it has for peace in the east. Memory and current policy are not separate conversations for the diaspora; they are the same one, held in two rooms.",
+    "For Congolese families in Houston, Antwerp is far away and familiar at once: another city where the diaspora does the work of keeping names alive. Lumumba, Okito and Mpolo will be spoken aloud on Saturday \u2014 which, 65 years on, is precisely the point."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora, Dec. 11, 2026.",
+   "url": "https://cgdc-rdc.com/articles/0ffb7eae-e1c4-4af1-b21b-852d039be5a1?lang=en",
+   "audio": "https://audio.yeepost.com/lumumbaantwerp.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lumumbaantwerp.mp3"
+  },
+  "dettyretained": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Culture \u00b7 Detty December",
+   "title": "Detty December Is Worth Hundreds of Billions of Naira. How Much Does Lagos Keep?",
+   "dek": "BusinessDay asks the harder question behind the homecoming season: diaspora visitors now drive most festive spending, but spending is not the same as value retained.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2013_party_Lekki_Lagos_Nigeria_12997712545.jpg/960px-2013_party_Lekki_Lagos_Nigeria_12997712545.jpg",
+   "alt": "A party in Lekki, Lagos",
+   "cap": "A party in Lekki, Lagos. Photograph: T. Obi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Afrobeats, a confident creative industry and a returning diaspora have turned Lagos in December into an international entertainment and tourism destination. The harder question for 2026, BusinessDay argued on Friday, is how much of that money and goodwill the city actually retains. The phrase Detty December gained wider recognition in 2016, when musician Mr Eazi used it to promote a Lagos concert, but the season grew from older Christmas homecoming traditions \u2014 and Ghana's 2019 Year of Return helped turn December into a regional diaspora circuit.",
+    "The scale is no longer in doubt. MO Africa Company estimated Lagos tourism and entertainment activity at 111.5 billion naira during the 2024 festive period, involving roughly 1.2 million visitors; its later report, The Economics of Euphoria, estimated consumer spending at 396.54 billion naira over 55 days to January 10, 2026, involving about 3.6 million participants. Diaspora visitors accounted for 55 percent of spending, and the United States overtook the United Kingdom as the largest source market for returnees. The estimates cover different periods and are not directly comparable \u2014 and they measure spending, not value retained by Lagos businesses.",
+    "The 2026 state calendar lists more than 30 events, including Wizkid at Detty December Fest on December 18 and the Lagos Culture Village from December 16 to 20. One Lagos hotel group told BusinessDay its 2026 festive rates were 25 to 35 percent higher than a year earlier. In 2025, hospitality and accommodation took 175.4 billion naira \u2014 44.2 percent of estimated consumer spending \u2014 ahead of entertainment and nightlife at 129.5 billion and food and dining at 51.2 billion.",
+    "BusinessDay's proposed scorecard goes beyond celebrity performances, crowds and spending: jobs created, local contracts, opportunities for emerging artists, spending beyond the island, and improvements to cultural sites and infrastructure. For Houston's Nigerian families booking December flights, it is a useful mirror \u2014 the homecoming is real, the money is real, and the question of who keeps it is the one that decides what the season builds."
+   ],
+   "src": "Reporting summarized from BusinessDay, Dec. 11, 2026.",
+   "url": "https://businessday.ng/features/article/when-december-comes-home/",
+   "audio": "https://audio.yeepost.com/dettyretained.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dettyretained.mp3"
+  },
+  "africastartups328": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Technology \u00b7 Africa",
+   "title": "African Startups Raised $3.28 Billion in Eleven Months, With Nigeria Again in Front",
+   "dek": "TechCabal Insights counts $877 million for Nigerian startups from January to November \u2014 and a mergers wave more than double last year's.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Aerial_view_of_victoria_island_in_Lagos%2C_Nigeria_with_habours_for_yatches.jpg/960px-Aerial_view_of_victoria_island_in_Lagos%2C_Nigeria_with_habours_for_yatches.jpg",
+   "alt": "Aerial view of Victoria Island, Lagos",
+   "cap": "Victoria Island, Lagos. Photograph: Ayorinde Ogundele, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "African startups raised $3.28 billion in the first eleven months of 2026, according to new data published by TechCabal Insights on Thursday, with Nigeria again attracting more money than any other country on the continent. Nigerian startups raised $877 million between January and November, comfortably ahead of Egypt on $551 million and South Africa on $440 million.",
+    "Benin ranked fourth with $345 million, ahead of Kenya on $327 million and Morocco on $210 million, while Tanzania raised $92 million and Ghana $75 million. Startups operating across several African markets raised a further $136 million, and Cameroon led Central Africa with $1.5 million, just ahead of Angola on $1.2 million \u2014 a reminder of how thin the funding map still is for the region Houston's Congolese and Cameroonian families call home.",
+    "November delivered $255 million, well below the $590 million recorded in November 2025, but the month still produced several large transactions. South African fintech Yoco raised $100 million in debt financing from Victory Park Capital to provide more working capital for small businesses, the largest deal of the month; Kenya-based One Acre Fund received $10 million in debt financing to support small-scale farmers, Egyptian fintech Enza raised $6 million in seed funding, and South African cross-border payments startup Lumepay secured another $6 million.",
+    "Mergers and acquisitions also gathered pace, with TechCabal Insights recording 128 transactions between January and November 2026, more than double the 62 recorded in the same period of 2025. Read alongside this week's reporting on the shutdowns left by the last boom, the picture is of a sector consolidating: fewer, larger deals, more debt, and buyers picking up what the easy-money years built."
+   ],
+   "src": "Reporting summarized from TechCabal Insights data via QNC News, Dec. 11, 2026.",
+   "url": "https://qncnews.com/2026/12/11/african-startups-raise-3-28-billion-dollars-in-eleven-months-as-nigeria-leads/",
+   "audio": "https://audio.yeepost.com/africastartups328.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africastartups328.mp3"
+  },
   "fallybrussels20": {
    "time": "12:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
@@ -22298,6 +22480,13 @@
  },
  "lists": {
   "top": [
+   "comececongoeu",
+   "nigeriaremit1bn",
+   "voluntarydepart9899",
+   "lagosparisfefe",
+   "lumumbaantwerp",
+   "dettyretained",
+   "africastartups328",
    "fallybrussels20",
    "icelocator21700",
    "guineanreturndays",
@@ -23090,6 +23279,7 @@
    "scotus"
   ],
   "politics": [
+   "voluntarydepart9899",
    "guineanreturndays",
    "icelocator21700",
    "venezuelatps",
@@ -23317,6 +23507,9 @@
    "envoys"
   ],
   "business": [
+   "africastartups328",
+   "dettyretained",
+   "nigeriaremit1bn",
    "africastartupshutdowns",
    "saduraloffer",
    "mamamoney26",
@@ -23542,6 +23735,7 @@
    "foofighters"
   ],
   "world": [
+   "comececongoeu",
    "iccdrcseat",
    "kinshasabreathalyzer",
    "muyumbadiplomacy",
@@ -23863,6 +24057,8 @@
    "rtxspark"
   ],
   "culture": [
+   "lumumbaantwerp",
+   "lagosparisfefe",
    "rumbamarathonkin",
    "fallybrussels20",
    "newmusicfridaydec11",
@@ -24764,6 +24960,13 @@
   "texaspowertriple": 1,
   "rumbamarathonkin": 1,
   "africastartupshutdowns": 1,
-  "hisdbasketballclassic": 1
+  "hisdbasketballclassic": 1,
+  "comececongoeu": 1,
+  "nigeriaremit1bn": 1,
+  "voluntarydepart9899": 1,
+  "lagosparisfefe": 1,
+  "lumumbaantwerp": 1,
+  "dettyretained": 1,
+  "africastartups328": 1
  }
 }
