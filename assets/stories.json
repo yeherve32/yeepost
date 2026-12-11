@@ -1,5 +1,187 @@
 {
  "articles": {
+  "glencorecongo": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "business",
+   "kicker": "Congo Briefing \u00b7 Business \u00b7 Critical Minerals",
+   "title": "Glencore's $9 Billion Congo Copper-Cobalt Sale to a U.S.-Backed Consortium Slips to March",
+   "dek": "The Swiss miner now aims to announce the sale of 40 percent of Kamoto and Mutanda by the end of March 2027, after due diligence took longer than expected.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bingham_Canyon_Mine_%281%29_-_Salt_Lake_County%2C_Utah_-_May_11%2C_2012.jpg/960px-Bingham_Canyon_Mine_%281%29_-_Salt_Lake_County%2C_Utah_-_May_11%2C_2012.jpg",
+   "alt": "An open-pit copper mine seen from above",
+   "cap": "An open-pit copper mine. Photograph: David Ratledge, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Glencore is aiming to announce by the end of March 2027 the sale of a 40 percent stake in its two big Congolese copper and cobalt operations, Kamoto Copper Company and Mutanda Mining, to the U.S.-backed Orion Critical Mineral Consortium, chief executive Gary Nagle told investors on Monday, December 7. The deal is taking longer than the company hoped, he acknowledged, because of its complexity.",
+    "The two sides signed a non-binding memorandum in February 2026 valuing the combined assets at about $9 billion. The consortium brings together Orion Resource Partners, Abu Dhabi's ADQ and the U.S. International Development Finance Corporation, and the sale would deepen Washington's stake in Congolese critical minerals \u2014 the copper and cobalt that feed electric vehicles, wind turbines and other energy-transition technology.",
+    "Definitive agreements and regulatory approvals are still outstanding, and Glencore would keep operational management. The company also told investors it expects Congo's cobalt export suspension to run through the first quarter of 2027, with the quota system resuming in the second quarter, and it cut its expected 2026 cobalt sales by about 5,000 tonnes because of the pace of quota implementation.",
+    "For Congo, the transaction is another test of whether its mineral wealth brings lasting local benefit. Kinshasa has been pressing for more local processing of strategic resources, and the arrival of a U.S.-backed owner in two flagship mines will be watched closely in the diaspora and at home alike."
+   ],
+   "src": "Reporting summarized from Reuters and MINING.COM, Dec. 7, 2026.",
+   "url": "https://www.mining.com/glencore-trims-copper-outlook-but-eyes-output-rebound/",
+   "audio": "https://audio.yeepost.com/glencorecongo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/glencorecongo.mp3"
+  },
+  "muyumbadiplomacy": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Diplomacy \u00b7 Diaspora",
+   "title": "'A Doctrine Does Not Replace a State': Muyumba Challenges Kinshasa as Its Diplomatic Conference Closes",
+   "dek": "As Congo's 13th Diplomatic Conference ends Friday with a first foreign-policy doctrine in view, former Senate foreign-affairs chair Francine Muyumba warns that influence abroad starts with strong institutions at home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Kinshasa_%26_Brazzaville_-_ISS007-E-6305_lrg.jpg/960px-Kinshasa_%26_Brazzaville_-_ISS007-E-6305_lrg.jpg",
+   "alt": "Kinshasa and Brazzaville seen from the International Space Station",
+   "cap": "Kinshasa and Brazzaville from orbit. Photograph: NASA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Congo's 13th Diplomatic Conference closes in Kinshasa on Friday, December 11, after five days organized by the foreign ministry \u2014 whose full name now includes the Congolese diaspora \u2014 under the theme of moving from 'indispensable' to 'unavoidable': a Congolese diplomacy of influence and results. The gathering, the first since February 2022, is meant to assess the country's external action, mobilize the diaspora and give Congo, for the first time, a reference text setting out its foreign-policy doctrine.",
+    "In a column published on the eve of the closing, honorary senator Francine Furaha Muyumba Nkanga, a former chair of the Senate foreign-relations commission, warned that adopting a doctrine cannot paper over the fragilities of the state. Diplomatic power, she argued, is not decreed; it flows from solid institutions, control of territory, economic vitality and national cohesion.",
+    "Muyumba set five tests: a state policy debated in both chambers of Parliament, with the opposition, former foreign ministers and researchers heard, rather than a text written by one camp; concrete results instead of diplomatic activism, since after years of summits and texts peace has not returned; local transformation of strategic resources, with a local-processing clause in every resource agreement checked annually by Parliament; a legal statute for diplomats covering merit recruitment, training, rotation and decent pay, after ambassadors have stayed in post for more than twenty years; and verifiable indicators \u2014 peace restored, minerals processed at home, investment actually disbursed \u2014 reported to Parliament each year.",
+    "'A state's international standing begins inside its own borders,' she concluded, arguing that diplomacy only multiplies power built first at home. For Congolese abroad, whose ministry now carries their name, the question is whether the doctrine that emerges from Kinshasa this week will be measured by those tests."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Dec. 11, 2026.",
+   "url": "https://www.reporter.cd/xiii%e1%b5%89-conference-diplomatique-de-kinshasa-francine-muyumba-interpelle-lexecutif-sur-les-fondamentaux-de-laction-exterieure/",
+   "audio": "https://audio.yeepost.com/muyumbadiplomacy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/muyumbadiplomacy.mp3"
+  },
+  "kinshasabreathalyzer": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Kinshasa \u00b7 Road Safety",
+   "title": "Kinshasa to Test Breathalyzer Checks in December \u2014 and Drivers Fear Another Shakedown",
+   "dek": "Provincial transport minister J\u00e9sus-No\u00ebl Sheke says a first batch of breath tests has arrived; drivers in Limete and Matete ask who will police the police.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ici_un_embouteillage_%C3%A0_Kinshasa_%2815135583779%29.jpg/960px-Ici_un_embouteillage_%C3%A0_Kinshasa_%2815135583779%29.jpg",
+   "alt": "A traffic jam in Kinshasa",
+   "cap": "A traffic jam in Kinshasa. Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Kinshasa will begin a test phase of breathalyzer checks on its roads this December, provincial transport and urban-mobility minister J\u00e9sus-No\u00ebl Sheke announced on Friday, December 11, at the launch of Vodacom Congo's fourth road-safety campaign. A first batch of breath tests has already been received, he said, arguing that drivers' condition is among the main causes of crashes in the capital and urging road users not to see the measure as harassment but as prevention meant to protect lives.",
+    "The checks sit inside a wider provincial package: vehicle technical inspections, compulsory helmets for motorcycle riders known as wewa, and new road signs, all aimed at cutting accidents as year-end travel intensifies.",
+    "Drivers interviewed in Limete and at the Wenze stop in Matete were wary. A motorcycle-taxi driver said stress and gridlock make alcohol a calming aid for many drivers; a taxi driver on the Matete\u2013Limete line feared more harassment and more jams; another said plainly that drivers do not trust the traffic police, expecting the checks to become another chance to take money from drivers' pockets. Others backed the principle: one young man at Wenze said most Kinshasa drivers drink every day and many would be arrested on the first day if the measure were truly applied, and another accepted the checks could reduce drink-driving crashes.",
+    "Those interviewed asked for transparent test results, oversight of the officers enforcing the rules and sanctions applied without distinction. The minister has not yet said what penalties a positive test will carry, or which roads the test phase will target first \u2014 the details, drivers say, will decide whether the measure saves lives or simply adds a toll."
+   ],
+   "src": "Reporting summarized from MediaCongo, Dec. 11, 2026.",
+   "url": "https://www.mediacongo.net/article-actualite-170518_kinshasa_les_controles_d_alcoolemie_annonces_pour_decembre_suscitent_la_mefiance_des_conducteurs.html",
+   "audio": "https://audio.yeepost.com/kinshasabreathalyzer.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasabreathalyzer.mp3"
+  },
+  "davidoohbebe": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Davido Brings the Old 30BG Family Back Together on 'Oh Bebe'",
+   "dek": "Mayorkun, Peruzzi and Dremo headline the midnight single, with Davido and The Flowolf featured \u2014 a decade after Davido Music Worldwide was founded.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Davido_performing_at_the_Lagos_city_Marathon_gala_2020.jpeg",
+   "alt": "Davido performing in Lagos",
+   "cap": "Davido performing at the Lagos City Marathon gala in 2020. Photograph: Kaizenify, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Davido has reunited his old crew on record: the new single 'Oh Bebe' arrived under the 30BG name at midnight on Friday, December 11, carrying Mayorkun, Peruzzi and Dremo as headline voices, with Davido himself in the featured credit beside The Flowolf \u2014 a decade after Davido Music Worldwide was established.",
+    "The reunion reaches back to the era when the camp ruled Nigerian pop with posse cuts such as 'Mind' and 'On God', released under the label name in 2018 and 2019. This time the 30BG nickname moves to the front, even though none of Mayorkun, Peruzzi or Dremo appears on the roster the label lists today.",
+    "Produced by Fresh VDM, the record rides an easy mid-tempo bounce built for December playlists. A visualizer released with the song shows the crew crowded around a mixing desk, dancing for each other as the hook calls out to a bebe in a way a crowd can sing back after one listen.",
+    "Davido teased the release on December 2, declaring the December season had arrived, and this week credited Peruzzi with helping him earn more than $30 million across his career. 'Oh Bebe' is out now on streaming platforms \u2014 a nostalgia hit with a fresh coat of paint for the generation that grew up on the crew anthems, in Houston and everywhere the diaspora is dancing this month."
+   ],
+   "src": "Reporting summarized from QNC News, Dec. 11, 2026.",
+   "url": "https://qncnews.com/2026/12/11/davido-reunites-30bg-family-on-new-single-oh-bebe/",
+   "audio": "https://audio.yeepost.com/davidoohbebe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidoohbebe.mp3"
+  },
+  "newmusicfridaydec11": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 New Music Friday",
+   "title": "New Music Friday: Rema Links With Rich The Kid, Teni Throws a Party Pack, Burna Boy Says 'Hello'",
+   "dek": "December 11 brings a cross-border Rema collaboration, a five-track Teni EP and a Burna Boy\u2013Tiakola link-up, alongside the Davido crew record.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/DAP_thrills_crowds_on_stage_at_Nativeland_music_festival%2C_Lagos%2C_December_2016.jpg/960px-DAP_thrills_crowds_on_stage_at_Nativeland_music_festival%2C_Lagos%2C_December_2016.jpg",
+   "alt": "A performer on stage at a Lagos music festival",
+   "cap": "On stage at the Nativeland music festival in Lagos. Photograph: Omeresansutherland, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "This week's New Music Friday, December 11, is stacked for the December dance floor. Beyond the Davido-led 30BG record 'Oh Bebe', Rema reconnects with American rapper Rich The Kid on 'When I Go', a cross-border collaboration that folds Rema's Afrobeats style into Rich The Kid's rap delivery.",
+    "Teni's five-track EP 'Teni's Party Pack' is built for movement, featuring Shoday on 'ISSA VIBE', Timaya on 'WHINE AM' and Seyi Vibez on 'AROMANCIA', with Teni carrying the other two tracks herself. And Burna Boy joins French singer Tiakola and producer Skread on 'Hello', released through No Limit \u2014 Afrobeats meeting French urban sounds in a global-facing December release that will land hard with francophone listeners in Houston.",
+    "The rest of the Friday rush was already in YEE Post's earlier editions: Tempoe putting Omah Lay and Victony on 'Listen to My Voice', FOLA and Olamide teaming again on 'swagged out', Mr Eazi's 'Sugar Daddy', and Blaqbonez expanding his album into the 'NOMADINHO: 4TH PRIME DELUXE' edition with JAE5 on 'PRESSURE $$$'.",
+    "For diaspora playlists heading into the weekend, the through-line is collaboration across borders \u2014 Lagos to Paris, Benin City to Atlanta \u2014 exactly the sound December parties from Houston to Kinshasa are built on."
+   ],
+   "src": "Reporting summarized from NBG Africa, Dec. 11, 2026.",
+   "url": "https://nbgafrica.com/new-music-friday-december-11-2026-releases/",
+   "audio": "https://audio.yeepost.com/newmusicfridaydec11.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/newmusicfridaydec11.mp3"
+  },
+  "texasnuclearuh": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Energy \u00b7 Jobs",
+   "title": "Texas Awards Up to $345 Million in Nuclear Grants \u2014 With the University of Houston on the List",
+   "dek": "Fourteen projects share the first round of the state nuclear fund, from Dow's Long Mott reactors to a $690,000 UH grant for superconducting-magnet testing tools.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/University_of_Houston_February_2019_03_%28University_of_Houston_Science_Center%29.jpg/960px-University_of_Houston_February_2019_03_%28University_of_Houston_Science_Center%29.jpg",
+   "alt": "The University of Houston Science Center",
+   "cap": "The University of Houston Science Center. Photograph: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Governor Greg Abbott has announced grants of up to $345 million to 14 projects in the first round of the Texas Advanced Nuclear Development Fund, created by the 89th Legislature through House Bill 14 with $350 million \u2014 described by the state as the largest nuclear investment in the country. The awards, announced December 9, support new advanced reactors, expanded nuclear manufacturing and a domestic nuclear fuel supply chain in Texas.",
+    "Three construction projects share up to $276 million: up to $116 million to Dow Chemical for the Long Mott Generating Station in Calhoun County, up to $110 million to Blue Energy and Brother 1 for a phased gas-to-nuclear plant at the Port of Victoria, and up to $50 million to Fermi America for Project Matador in Carson County. Eleven development and supply-chain projects share up to $69 million.",
+    "Houston is on that second list: the University of Houston in Harris County receives up to $690,000 for quality-assurance tools to test high-temperature superconducting magnets, the kind used in fusion and reactor work, while Texas A&M's engineering experiment station gets up to $690,000 for heat-pipe testing and operator training. The fund drew 78 applications seeking more than $1.6 billion, so the first round commits nearly the whole appropriation.",
+    "The grants are reimbursements stated as maximums, and a construction grant does not replace federal licensing. For Houston families watching energy jobs, the signal is where Texas is placing its bets: reactors on the Gulf Coast, manufacturing and fuel supply in state, and university labs \u2014 including UH \u2014 training the workforce."
+   ],
+   "src": "Reporting summarized from the Office of the Texas Governor, Dec. 9, 2026.",
+   "url": "https://gov.texas.gov/news/post/governor-abbott-announces-up-to-345-million-in-advanced-nuclear-awards",
+   "audio": "https://audio.yeepost.com/texasnuclearuh.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasnuclearuh.mp3"
+  },
+  "andersonpayton": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Houston Texans \u00b7 Community",
+   "title": "Will Anderson Jr. Named the Texans' Walter Payton Man of the Year Club Winner",
+   "dek": "Houston's defensive end is one of 32 club winners for the NFL's most prestigious honor, recognizing excellence on the field and impact in the community.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Reliantstadium.jpg/960px-Reliantstadium.jpg",
+   "alt": "The Texans' home stadium in Houston",
+   "cap": "The Texans' home stadium in Houston. Photograph: eschipul, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Houston Texans have named defensive end Will Anderson Jr. the team's club winner for the 2026 Walter Payton NFL Man of the Year Award, the honor the league calls its most prestigious, recognizing a player for excellence on the field and a significant positive impact in the community. Anderson follows linebacker Azeez Al-Shaair and safety Jalen Pitre as Houston's previous nominees.",
+    "All 32 club winners were unveiled on Thursday, December 10, and will be honored during Super Bowl week in Los Angeles; the national winner will be announced at NFL Honors on February 13, 2027. As a club winner, Anderson will wear a Walter Payton Man of the Year helmet decal from this week through the end of the season.",
+    "Fans can back him in the annual Charity Challenge at NFL.com/ManOfTheYear or on X with the hashtag #WPMOYChallenge and his last name; voting runs until January 11, 2027, and the nominee with the most support earns an additional $35,000 donation to the charity of his choice.",
+    "Anderson also remains a frontrunner for NFL Defensive Player of the Year. For Houston, the nomination puts one of the Texans' young leaders in the league's community spotlight \u2014 the part of the season that outlasts the standings."
+   ],
+   "src": "Reporting summarized from the Houston Texans and the NFL, Dec. 10, 2026.",
+   "url": "https://www.houstontexans.com/news/will-anderson-jr-named-houston-texans-club-winner-for-2026-walter-payton-nfl-man-of-the-year-award",
+   "audio": "https://audio.yeepost.com/andersonpayton.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/andersonpayton.mp3"
+  },
   "fdlr806au": {
    "time": "9:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 9:00 AM CST",
@@ -21753,6 +21935,13 @@
  },
  "lists": {
   "top": [
+   "glencorecongo",
+   "muyumbadiplomacy",
+   "kinshasabreathalyzer",
+   "davidoohbebe",
+   "newmusicfridaydec11",
+   "texasnuclearuh",
+   "andersonpayton",
    "fdlr806au",
    "ituri65k",
    "houstonweekendstorms",
@@ -22749,6 +22938,7 @@
    "envoys"
   ],
   "business": [
+   "glencorecongo",
    "africaratecuts",
    "congofundplenary",
    "congofuelprices",
@@ -22845,6 +23035,7 @@
    "ford"
   ],
   "houston": [
+   "texasnuclearuh",
    "houstonweekendstorms",
    "randpaulice",
    "texasdaspice",
@@ -22963,6 +23154,8 @@
    "foofighters"
   ],
   "world": [
+   "kinshasabreathalyzer",
+   "muyumbadiplomacy",
    "punchmonkey",
    "ituri65k",
    "fdlr806au",
@@ -23236,6 +23429,7 @@
    "world1"
   ],
   "sports": [
+   "andersonpayton",
    "goldcup2027",
    "texansinjuries",
    "texansmontgomery",
@@ -23280,6 +23474,8 @@
    "rtxspark"
   ],
   "culture": [
+   "newmusicfridaydec11",
+   "davidoohbebe",
    "motherlandlagos",
    "saminenoabena",
    "kaywisemoney",
@@ -24156,6 +24352,13 @@
   "congofundplenary": 1,
   "motherlandlagos": 1,
   "africaratecuts": 1,
-  "punchmonkey": 1
+  "punchmonkey": 1,
+  "glencorecongo": 1,
+  "muyumbadiplomacy": 1,
+  "kinshasabreathalyzer": 1,
+  "davidoohbebe": 1,
+  "newmusicfridaydec11": 1,
+  "texasnuclearuh": 1,
+  "andersonpayton": 1
  }
 }
