@@ -1,5 +1,180 @@
 {
  "articles": {
+  "congounchina": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "audio": "https://audio.yeepost.com/congounchina.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congounchina.mp3",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 United Nations \u00b7 South Kivu",
+   "title": "China and Russia Back Kinshasa at the U.N. as Fighting Cuts the Ruzizi Plain Road for a Fifth Day",
+   "dek": "Beijing and Moscow are calling for the FDLR to be disarmed, Resolution 2773 implemented and an immediate ceasefire, while FRN and Congolese forces keep fighting near Sange and National Road 5 stays cut.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/United_Nations_Security_Council_in_New_York_City.JPG/960px-United_Nations_Security_Council_in_New_York_City.JPG",
+   "alt": "The United Nations Security Council chamber in New York",
+   "cap": "The U.N. Security Council chamber in New York. Photograph: MusikAnimal, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "China and Russia have thrown their weight behind Kinshasa's peace efforts at the United Nations, calling for the FDLR militia to be disarmed, for Security Council Resolution 2773 to be implemented and for an immediate ceasefire in eastern Congo, Tanzania Times reported on Friday.",
+    "On the ground in South Kivu, fighting between the Front for the Refoundation of the Nation \u2014 the FRN, formerly the M23 movement \u2014 and the Congolese army, the FARDC, has continued for five days in the Ruzizi plain, about three kilometres from Sange. National Road 5 remains cut off and facilities in the area have reportedly been looted.",
+    "Mo\u00efse Nyarugabo, a senior FRN figure associated with former president Joseph Kabila, urged the sides to try peace and said President F\u00e9lix Tshisekedi has the power to organize dialogue and reconciliation \u2014 a rare public opening from the rebel camp even as the guns have not stopped."
+   ],
+   "src": "Reporting summarized from Tanzania Times via NewsBoulevard, Dec. 11, 2026.",
+   "url": "https://newsboulevard.com/news/china-and-russia-step-into-the-democratic-republic-of-congos-crisis-cSyXHMbsxMFjKiJpsKA6"
+  },
+  "nigeriainec2027": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "audio": "https://audio.yeepost.com/nigeriainec2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriainec2027.mp3",
+   "cat": "world",
+   "kicker": "World \u00b7 Nigeria \u00b7 Elections 2027",
+   "title": "Nigeria's Election Commission Will Recruit 1.41 Million Staff and Add 57,000 Voting Devices for 2027",
+   "dek": "INEC is cutting voters per accreditation device from 1,250 to 850, upgrading results uploads to flag arithmetic errors and decentralising voter-card collection across 8,838 areas.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Voters_queue_to_cast_their_vote_at_Pantami%2C_Gombe.jpg/960px-Voters_queue_to_cast_their_vote_at_Pantami%2C_Gombe.jpg",
+   "alt": "Voters queueing to cast their ballots in Gombe, Nigeria",
+   "cap": "Voters queue to cast their vote at Pantami, Gombe. Photograph: Iyusuf615, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigeria's electoral commission, INEC, has set out sweeping preparations for the 2027 general elections, reducing the number of registered voters assigned to each BVAS accreditation device from 1,250 to 850 and procuring 57,000 additional units, SBM Intelligence reported on Friday.",
+    "The commission says it has tested accreditation and results transmission in two polling units in every ward, and is upgrading its results-uploading system to flag arithmetic errors. It also plans to recruit more than 1.41 million ad hoc staff and decentralise permanent voter card collection across 8,838 registration areas.",
+    "INEC Chairman Joash Amupitan urged security agencies to remain neutral and respect human rights, and called on journalists to tackle AI-driven election misinformation through proper verification. SBM's own polling shows the trust gap he faces: 44.2 percent of respondents had little or no confidence the commission would conduct a free and fair election."
+   ],
+   "src": "Reporting summarized from SBM Intelligence, Dec. 11, 2026.",
+   "url": "https://sbmintelligence.substack.com/p/inec-trims-bvas-queues-and-teaches"
+  },
+  "ghanatextilepark": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "audio": "https://audio.yeepost.com/ghanatextilepark.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanatextilepark.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Ghana \u00b7 Jobs",
+   "title": "Ghana Wants to Turn Accra's Agbogbloshie Waste Site Into a Textile Park Worth 120,000 Jobs",
+   "dek": "Finance Minister Ato Forson says the cleared land can hold two or three garment parks of at least 60,000 jobs each, part of a $1 billion textile plan running to 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Agbogbloshie%2C_Ghana_-_September_2019.jpg/960px-Agbogbloshie%2C_Ghana_-_September_2019.jpg",
+   "alt": "The Agbogbloshie site in Accra, Ghana",
+   "cap": "Agbogbloshie, Accra, in September 2019. Photograph: Muntaka Chasant, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ghana's government plans to turn the cleared Agbogbloshie waste site in Accra into a garment and textile industrial park that ministers say could create up to 120,000 jobs, The Herald Ghana and Sweet FM reported this week after a joint ministerial inspection of the site on Tuesday, December 8.",
+    "Finance Minister Dr Cassiel Ato Forson said a single garment and textile park could generate at least 60,000 jobs and that the Agbogbloshie land could hold two or three such facilities. 'Even if we do two, it's 120,000 jobs,' he said, describing the project as part of President John Dramani Mahama's New Economy Policy, now before Parliament, which commits $1 billion to textiles and garments between 2027 and 2030.",
+    "Trade Minister Elizabeth Ofosu-Adjare said the park could be operational within 12 months of construction starting, with residents around Agbogbloshie prioritised for jobs and training of up to six months, including for people who have never used a sewing machine. Local Government Minister Mahama Ayariga urged the Trade Ministry to take over cleared sections now, warning that delay could leave the reclaimed land open to encroachment."
+   ],
+   "src": "Reporting summarized from The Herald Ghana and Sweet FM, Dec. 10, 2026.",
+   "url": "https://theheraldghana.com/agbogbloshie-redevelopment-targets-120000-jobs-as-government-plans-textile-industrial-park/"
+  },
+  "sacryptolicences": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRETORIA, SOUTH AFRICA",
+   "audio": "https://audio.yeepost.com/sacryptolicences.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sacryptolicences.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 South Africa \u00b7 Crypto",
+   "title": "South Africa Has Approved 350 Crypto Licences \u2014 and 145 Applicants Walked Away",
+   "dek": "The FSCA says 24 applications were declined and 76 remain under consideration, while 111 investigations into unlicensed crypto businesses have been opened.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Johannesburg_skyline_2017.jpg/960px-Johannesburg_skyline_2017.jpg",
+   "alt": "The Johannesburg skyline in South Africa",
+   "cap": "Johannesburg skyline, 2017. Photograph: Mark Hillary, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "South Africa's Financial Sector Conduct Authority has approved 350 crypto asset service provider licences out of 595 applications as at December 1, the regulator said in figures published on December 10 and reported by Fintech Magazine Africa on Friday.",
+    "A further 24 applications were declined, while 145 were withdrawn after applicants discussed their business models with the regulator, leaving 76 under consideration. Declines centred on fit-and-proper requirements: operational ability, where applicants gave no clear business plans, and competency, where they could not show the required knowledge of crypto assets. Firms that were declined or withdrew may reapply, but may not offer crypto services in the meantime.",
+    "Enforcement is running alongside licensing. The FSCA has opened 111 investigations into unlicensed crypto businesses, closing 97 without action because the firms had stopped trading or were dormant, with 14 still open. It restated that a licence does not make crypto legal tender and that the Reserve Bank does not recognise crypto assets as currency."
+   ],
+   "src": "Reporting summarized from Fintech Magazine Africa, Dec. 11, 2026.",
+   "url": "https://fintechmagazine.africa/2026/12/11/south-africas-fsca-approves-350-crypto-licences-with-145-applicants-walking-away/"
+  },
+  "tempoevoice": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/tempoevoice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tempoevoice.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Tempoe Steps Out From Behind the Boards With Omah Lay and Victony on 'Listen To My Voice'",
+   "dek": "The producer-turned-artist steers the session while Omah Lay and Victony handle vocal duties on a new Afrobeats record released Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Altec_RS124_compressor_%281960s%29%2C_Abbey_Road_Studios.jpg/960px-Altec_RS124_compressor_%281960s%29%2C_Abbey_Road_Studios.jpg",
+   "alt": "Studio equipment at Abbey Road Studios",
+   "cap": "A 1960s Altec compressor at Abbey Road Studios. Photograph: Josephenus P. Riley, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Tempoe has linked up with Omah Lay and Victony on a new Afrobeats record titled 'Listen To My Voice', released on Friday, December 11, DopeExclusive reported. The producer and recording artist steers the session, with the other two handling vocal duties.",
+    "Omah Lay brings the soulful delivery and emotional songwriting he is known for, while Victony leans on melody and versatility \u2014 a combination that gives the collaboration three familiar names in one release, arriving as a single rather than a full body of work.",
+    "There is history between the three, and the song gives listeners another chance to hear that chemistry play out. It also fits neatly into Tempoe's current run, where he keeps stepping from behind the boards into the spotlight as an artist in his own right."
+   ],
+   "src": "Reporting summarized from DopeExclusive, Dec. 11, 2026.",
+   "url": "https://dopexclusive.com/music/tempoe-listen-to-my-voice-ft-omah-lay-victony/"
+  },
+  "kaywisemoney": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/kaywisemoney.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kaywisemoney.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "DJ Kaywise Teams Up With Terry Apala, Peruzzi and Yung Willis on 'Money'",
+   "dek": "Terry Apala brings his Apala-infused Yoruba sound and Peruzzi his run of hits to the new single, produced by Yung Willis and released Friday morning.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Sharon_using_Pioneer_turntable_%2814919022420%29.jpg/960px-Sharon_using_Pioneer_turntable_%2814919022420%29.jpg",
+   "alt": "A DJ using a Pioneer turntable",
+   "cap": "A DJ at a Pioneer turntable. Photograph: Gene Wang, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Award-winning Nigerian disc jockey and music entrepreneur DJ Kaywise has teamed up with Terry Apala, Peruzzi and Yung Willis on a new song titled 'Money', released on Friday morning, December 11, Val9ja reported.",
+    "Terry Apala is recognised for his unique Apala-inspired sound and creative fusion of traditional Yoruba music with contemporary Afrobeats, a vocal style that has helped him establish a special identity in the Nigerian music industry. Peruzzi has delivered popular songs such as 'Majesty', 'For Your Pocket' and 'Somebody Baby'.",
+    "Yung Willis, a Nigerian record producer and music creator, handles production on the release, which brings the different musical styles of the artists together in one collaboration for fans of Nigerian Afrobeats."
+   ],
+   "src": "Reporting summarized from Val9ja, Dec. 11, 2026.",
+   "url": "https://web.val9ja.com/music/dj-kaywise-money-ft-terry-apala-peruzzi-yung-willis/"
+  },
+  "organprocurement": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/organprocurement.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/organprocurement.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Health \u00b7 Texas",
+   "title": "Trump Administration Moves to Shut Down 14 Organ Procurement Organizations, Including in Parts of Texas",
+   "dek": "CMS says the groups failed minimum performance standards; donations will not stop, but each organization will be replaced unless it successfully appeals.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Surgeons_in_the_operating_room.jpg/960px-Surgeons_in_the_operating_room.jpg",
+   "alt": "Surgeons at work in an operating room",
+   "cap": "Surgeons in the operating room. Photograph: unknown photographer, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Trump administration said on Thursday that it is moving to shut down 14 organ procurement organizations that were not meeting minimum performance standards, CNN reported on Friday. The organizations will no longer be able to coordinate organ recovery from deceased donors and match patients who need transplants.",
+    "The groups managed organ donation programs in New Mexico, Alaska, Hawaii, Georgia, South Carolina, Maryland, Washington and parts of North Carolina, New York, Mississippi, Southern California, Texas, Tennessee and South Florida. A spokesperson for the Centers for Medicare & Medicaid Services told CNN that organ donations in those areas will not stop, but each organization will be replaced unless it successfully appeals.",
+    "CMS evaluates the country's 56 organ procurement organizations on donation and transplant rates. More than 49,000 transplants were performed in 2025, while nearly 110,000 people are on the national waiting list and 12 people die each day waiting for an organ. The Association of Organ Procurement Organizations warned the move raises serious concerns about the stability of the nation's transplant system."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/health/organ-procurement-organizations-decertified"
+  },
   "kenyachinaexports": {
    "time": "5:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
@@ -21051,6 +21226,13 @@
  },
  "lists": {
   "top": [
+   "congounchina",
+   "nigeriainec2027",
+   "ghanatextilepark",
+   "sacryptolicences",
+   "tempoevoice",
+   "kaywisemoney",
+   "organprocurement",
    "kenyachinaexports",
    "ghanabishops",
    "eucotedivoire",
@@ -21795,6 +21977,7 @@
    "scotus"
   ],
   "politics": [
+   "organprocurement",
    "randpaulstock",
    "jackyliang",
    "diawaramali",
@@ -22017,6 +22200,8 @@
    "envoys"
   ],
   "business": [
+   "sacryptolicences",
+   "ghanatextilepark",
    "kenyachinaexports",
    "kenyaloancap",
    "fidelityipo",
@@ -22223,6 +22408,8 @@
    "foofighters"
   ],
   "world": [
+   "nigeriainec2027",
+   "congounchina",
    "eucotedivoire",
    "ghanabishops",
    "mahamagrandcross",
@@ -22528,6 +22715,8 @@
    "rtxspark"
   ],
   "culture": [
+   "kaywisemoney",
+   "tempoevoice",
    "blaqbonezdeluxe",
    "folaswagged",
    "mreazisugar",
@@ -23373,6 +23562,13 @@
   "eucotedivoire": 1,
   "folaswagged": 1,
   "blaqbonezdeluxe": 1,
-  "randpaulstock": 1
+  "randpaulstock": 1,
+  "congounchina": 1,
+  "nigeriainec2027": 1,
+  "ghanatextilepark": 1,
+  "sacryptolicences": 1,
+  "tempoevoice": 1,
+  "kaywisemoney": 1,
+  "organprocurement": 1
  }
 }
