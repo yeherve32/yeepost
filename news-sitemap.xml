@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=fallybrussels20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>Fally Ipupa Closes His 20th Year With Two Brussels Nights — the Eagle Comes Home to the Diaspora</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=icelocator21700</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>Families Can&#x27;t Find Them: Judge Gives ICE Until Tuesday to Explain Why 21,700 Detainees Vanished From the Locator</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=guineanreturndays</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Weeks Is Not Acceptable&#x27;: Judge Presses ICE to Fly the Guinean Mother Back From Ghana in Days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texaspowertriple</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>Data Centers Could Triple Texas Power Demand by 2032, ERCOT Audit Finds — and Drink 4.4 Billion Gallons a Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rumbamarathonkin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa Throws a Three-Day Rumba Marathon for Five Years of UNESCO Heritage — Reddy Amisi Headlines Saturday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africastartupshutdowns</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>After the $10 Billion Boom, the Shutdowns: BBC Investigation Asks What Africa&#x27;s Startup Winter Leaves Behind</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hisdbasketballclassic</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
+      <news:title>A New Tradition Honors Two HISD Basketball Legends as the Season Tips Off</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=usafricadeals59</loc>
     <news:news>
       <news:publication>
@@ -2958,50 +3035,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
       <news:title>CIA Is Sharing Secret Intelligence on China&#x27;s AI With U.S. Tech Companies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=charlottedilley</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
-      <news:title>Girl, 7, Who Wrote to Trump From ICE Detention Is Free With Her Mother After Six Weeks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=irvinggirl</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
-      <news:title>Texas Custody Order Clashes With Federal Detention as 8-Year-Old Girl Remains in ICE Custody</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=columbusarraign</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
-      <news:title>Mother Arraigned on Murder Charges in Shooting of Two Girls Outside Columbus Elementary School</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kingdomtower</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:00:00-06:00</news:publication_date>
-      <news:title>Houthi Strike on Riyadh&#x27;s Kingdom Tower Disrupts Flights in Third Hit on the Capital in a Week</news:title>
     </news:news>
   </url>
 </urlset>
