@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=congounchina</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>China and Russia Back Kinshasa at the U.N. as Fighting Cuts the Ruzizi Plain Road for a Fifth Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriainec2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>Nigeria&#x27;s Election Commission Will Recruit 1.41 Million Staff and Add 57,000 Voting Devices for 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanatextilepark</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>Ghana Wants to Turn Accra&#x27;s Agbogbloshie Waste Site Into a Textile Park Worth 120,000 Jobs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sacryptolicences</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>South Africa Has Approved 350 Crypto Licences — and 145 Applicants Walked Away</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tempoevoice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>Tempoe Steps Out From Behind the Boards With Omah Lay and Victony on &#x27;Listen To My Voice&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kaywisemoney</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>DJ Kaywise Teams Up With Terry Apala, Peruzzi and Yung Willis on &#x27;Money&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=organprocurement</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
+      <news:title>Trump Administration Moves to Shut Down 14 Organ Procurement Organizations, Including in Parts of Texas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kenyachinaexports</loc>
     <news:news>
       <news:publication>
@@ -2892,72 +2969,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T06:00:00-06:00</news:publication_date>
       <news:title>Liberia Signs a $45.4 Million World Bank Deal to Turn Its Forests Into Jobs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=contactgroup</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>World Powers Demand Rwanda Pull Troops From Congo and Rebels Halt March on Uvira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=undrugafrica</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>UN Warns Drug Money Is Bankrolling Armed Groups Across Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusarguments</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court Hears Arguments Today on Sending Deportees to Countries They Never Knew</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=transnet70</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>South Africa&#x27;s Ports Are Moving Cargo Again at 70% Capacity After the Cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zelenskywin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>Zelenskyy Says Trump Does Not Want Ukraine to Win the War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=babsegi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T05:00:00-06:00</news:publication_date>
-      <news:title>Baba Segi&#x27;s Wives Posts Nollywood&#x27;s Biggest Opening of 2026</news:title>
     </news:news>
   </url>
 </urlset>
