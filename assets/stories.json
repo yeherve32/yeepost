@@ -1,5 +1,183 @@
 {
  "articles": {
+  "eisenkotwin": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": true,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "JERUSALEM",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel \u00b7 Knesset Vote",
+   "title": "Eisenkot Sworn In as Israel's Prime Minister as Knesset Votes Netanyahu Out",
+   "dek": "The Knesset voted 58 to 50 to approve a minority government led by former military chief Gadi Eisenkot, ending Benjamin Netanyahu's nearly two-decade hold on the premiership.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Gadi_Eisenkot_1_%28cropped%29.jpg",
+   "alt": "Gadi Eisenkot",
+   "cap": "Gadi Eisenkot, Israel's new prime minister. Photograph: Elad Malka, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Former military chief Gadi Eisenkot was sworn in as Israel's prime minister on Thursday after the Knesset voted 58 to 50 to approve his government, ousting Benjamin Netanyahu from power and ending the tenure of the country's longest-serving premier.",
+    "Eisenkot, 66, leads a minority government \u2014 the first in Israeli history installed without a majority \u2014 assembled over six weeks of negotiations after an inconclusive election in late October. His coalition draws on his centrist Yashar party, the ultra-Orthodox United Torah Judaism party, which broke its long alliance with Netanyahu, and support from the Arab-led Ra'am party, which backed the government without joining it.",
+    "Netanyahu, 77, who has held the premiership for more than 19 of the past 30 years, vowed from the opposition benches to fight every day to bring the new government down, calling it evil and dangerous. Eisenkot told the Knesset it was a good night, an evening of hope, and pledged a government for all of Israel's citizens.",
+    "The new government's first major test comes in March, when it must pass a budget by March 31 or face new elections. Eisenkot has pledged to reverse the de facto annexation policy in the occupied West Bank pursued under Netanyahu, while maintaining settlement expansion and the military occupation, according to the coalition agreement."
+   ],
+   "src": "Reporting summarized from The Wall Street Journal, CNN and The Times, Dec. 10, 2026.",
+   "url": "https://www.wsj.com/world/middle-east/israeli-lawmakers-vote-to-oust-netanyahu-from-power-aead8732",
+   "audio": "https://audio.yeepost.com/eisenkotwin.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eisenkotwin.mp3"
+  },
+  "almendarez": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Crime \u00b7 Harris County",
+   "title": "Second Man Convicted in Killing of Deputy Almendarez Gets Life Without Parole",
+   "dek": "A Harris County jury found Fredarius Clark guilty of capital murder on Thursday in the 2022 shooting of off-duty Deputy Darren Almendarez, killed as he confronted men stealing his truck's catalytic converter.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Harris_County_Criminal_Courts_Building.jpg/960px-Harris_County_Criminal_Courts_Building.jpg",
+   "alt": "The Harris County Criminal Courts Building in Houston",
+   "cap": "The Harris County Criminal Courts Building in Houston, where Fredarius Clark was tried. Photograph: i_am_jim, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A Harris County jury found Fredarius Clark guilty of capital murder on Thursday in the fatal shooting of Harris County Deputy Darren Almendarez, and Clark was sentenced to life in prison without the possibility of parole.",
+    "Almendarez was off duty in March 2022, leaving a Joe V's grocery store on FM 1960 in north Harris County with his wife, when he saw three people trying to steal the catalytic converter from his truck. When he approached, the suspects opened fire, striking him multiple times; he fired back, hitting at least two of them, before dying at a hospital.",
+    "Clark, 24, was the second of the three accused men to be convicted. Joshua Stewart was convicted of capital murder in April 2026 and also received life without parole. The third suspect, Fredrick Tardy, remains in custody, with his trial scheduled for February.",
+    "A year after Almendarez's death, Texas Governor Greg Abbott signed the Deputy Darren Almendarez Act, which increased criminal penalties for catalytic converter theft."
+   ],
+   "src": "Reporting summarized from KPRC 2 (Click2Houston) and FOX 26 Houston, Dec. 10, 2026.",
+   "url": "https://fox26houston.com/news/fredarius-clark-trial-officer-death-houston-harris-county",
+   "audio": "https://audio.yeepost.com/almendarez.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/almendarez.mp3"
+  },
+  "tpsscotus": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 TPS",
+   "title": "Trump Asks Supreme Court to Halt Protections for Hundreds of Thousands of Venezuelans",
+   "dek": "The administration returned to the Supreme Court on Thursday, asking the justices to pause a lower-court ruling that restored temporary protected status for Venezuelans; the ruling takes effect December 15 unless the court intervenes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Columns_of_the_Supreme_Court_Building_%2851844437263%29.jpg/960px-Columns_of_the_Supreme_Court_Building_%2851844437263%29.jpg",
+   "alt": "Columns of the United States Supreme Court building",
+   "cap": "Columns of the United States Supreme Court building. Photograph: USCapitol, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Trump administration asked the Supreme Court on Thursday to pause a lower-court ruling that restored temporary humanitarian protections for hundreds of thousands of Venezuelans, returning to the justices over the president's effort to end the program.",
+    "A federal appeals court had ruled that the administration unlawfully stripped about 600,000 Venezuelans of temporary protected status. That ruling is set to take effect on December 15 unless the Supreme Court intervenes.",
+    "Temporary protected status lets people from countries facing war or disaster live and work legally in the United States. The administration has moved to end the protections for Venezuelans, while immigrant advocates say the terminations leave families who have lived in the country for years at risk of deportation."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/trump-urges-supreme-court-to-halt-tps-for-venezuelans?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/tpsscotus.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tpsscotus.mp3"
+  },
+  "kidjomorehope": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Ang\u00e9lique Kidjo",
+   "title": "Ang\u00e9lique Kidjo Announces 'MORE HOPE!!' Deluxe Edition, Now the Most Grammy-Nominated African Artist Ever",
+   "dek": "The Beninese icon will release the expanded edition of her Grammy-nominated album HOPE!! on December 18, with six new tracks featuring Norah Jones, Emeli Sand\u00e9 and the Soweto Gospel Choir \u2014 and a new remix of her Ayra Starr collaboration.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/76/Ang%C3%A9lique_Kidjo_2023.jpg",
+   "alt": "Ang\u00e9lique Kidjo",
+   "cap": "Ang\u00e9lique Kidjo in 2023. Photograph: Library of Congress Life, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Five-time Grammy winner Ang\u00e9lique Kidjo announced on Thursday a deluxe edition of her acclaimed album HOPE!!, titled MORE HOPE!!, arriving December 18 on Parlophone and Warner Music.",
+    "The expanded edition adds six recordings, including Unstoppable, written by Grammy-winning singer and producer Leon Thomas; Best, featuring South Africa's Soweto Gospel Choir and French jazz pianist Philippe Saisse; Halo, featuring Emeli Sand\u00e9; You Can, featuring Norah Jones; and a new remix of her Grammy-nominated collaboration with Ayra Starr, Aye Kan (Are You Coming Back?).",
+    "The announcement comes with three new Grammy nominations for Kidjo, bringing her career total to 19 \u2014 the most of any African artist in history. The original HOPE!!, released in April, featured collaborations with Pharrell Williams, Quavo, Davido, Fally Ipupa and Diamond Platnumz, among others.",
+    "Kidjo, from Benin, is one of Africa's most decorated artists, and the deluxe edition extends a year that has already brought her three Grammy nominations and a growing catalogue of cross-continental collaborations."
+   ],
+   "src": "Reporting summarized from Shore Fire Media (Parlophone / Warner Music), Dec. 10, 2026.",
+   "url": "https://shorefire.com/releases/entry/angelique-kidjo-announces-more-hope-deluxe-edition",
+   "audio": "https://audio.yeepost.com/kidjomorehope.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kidjomorehope.mp3"
+  },
+  "donmclean": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PALM SPRINGS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Obituary",
+   "title": "'American Pie' Singer Don McLean Dies at 81",
+   "dek": "The singer-songwriter whose 1971 epic turned the deaths of Buddy Holly, Ritchie Valens and the Big Bopper into 'the day the music died' died Thursday in Palm Springs of cardiac arrest.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Don_McLean_1976.JPG",
+   "alt": "Don McLean in 1976",
+   "cap": "Don McLean in 1976. Photograph: Herbert S. Gart, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Don McLean, the singer-songwriter whose 1971 song American Pie became a lasting anthem for a generation, died on Thursday at a hospital in Palm Springs, California. He was 81.",
+    "McLean died of cardiac arrest brought on by complications of heart disease, his brand manager, Kirt Webster, said in a statement.",
+    "American Pie, an eight-and-a-half-minute eulogy for the American dream, opens on the day the music died \u2014 the 1959 plane crash that killed Buddy Holly, Ritchie Valens and J.P. the Big Bopper Richardson \u2014 and became one of the most dissected songs in popular music.",
+    "McLean also wrote Vincent, his tribute to the painter Vincent van Gogh, and his songs have been covered for decades, keeping American Pie a staple of radio and film long after its release."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/entertainment/don-mclean-death?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/donmclean.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/donmclean.mp3"
+  },
+  "iranvoterebuke": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Iran",
+   "title": "House Votes to Rebuke Trump's Iran War as Four Republicans Break Ranks",
+   "dek": "The House voted Thursday for a fourth time to rein in the president's war powers in Iran, with four Republicans joining Democrats in what is likely a final rebuke before Democrats take over Congress.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/United_States_Capitol_at_night_%2853385131597%29.jpg/960px-United_States_Capitol_at_night_%2853385131597%29.jpg",
+   "alt": "The United States Capitol at night",
+   "cap": "The United States Capitol at night. Photograph: John Brighenti, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The House of Representatives voted on Thursday for a fourth time to rein in President Donald Trump's war powers in Iran, offering what is likely a final rebuke of the conflict before Democrats take control of Congress.",
+    "Only four Republicans joined Democrats in the vote \u2014 Representatives Thomas Massie, Brian Fitzpatrick, Nancy Mace and Warren Davidson \u2014 fewer than in the last such vote in September. Massie, Fitzpatrick and Mace have only weeks left in Congress; Davidson won re-election by a little more than three points.",
+    "Seven Republicans were absent from the Thursday evening vote. The measure follows months of debate over the war in Iran, which voters cited as a major issue when Democrats won a large midterm victory in November \u2014 a result many Republicans blame in part on the conflict."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/house-votes-trump-iran-rebuke?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/iranvoterebuke.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iranvoterebuke.mp3"
+  },
+  "trumcrimeorder": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Crime \u00b7 Executive Order",
+   "title": "Trump Signs Violent-Crime Order, Creating a Federal Task Force in 25 Cities",
+   "dek": "The executive order, signed Thursday, sets up the National Compact to Defeat Violent Crime, a joint effort between the Justice Department and state governors against armed robbery, assault and other violent offenses.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/President_Donald_Trump_signing_executive_orders_%2804%29.jpg/960px-President_Donald_Trump_signing_executive_orders_%2804%29.jpg",
+   "alt": "President Donald Trump signing executive orders",
+   "cap": "President Donald Trump signing executive orders. Photograph: The Trump White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President Donald Trump signed an executive order on Thursday establishing the National Compact to Defeat Violent Crime, a joint effort between the Justice Department and state governors to combat violent offenses such as armed robbery and physical assault.",
+    "The order calls for a federal task force in 25 cities, the White House said, as the administration pitches a law-and-order message ahead of the new Congress.",
+    "The signing comes as the administration prepares a law-and-order pitch to FBI graduates, with the White House touting a drop in murders in American cities; in Chicago, robberies and carjackings have fallen sharply this year even as the homicide rate has risen more than 6 percent, according to the report."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 10, 2026.",
+   "url": "https://foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities",
+   "audio": "https://audio.yeepost.com/trumcrimeorder.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumcrimeorder.mp3"
+  },
   "i45griggs": {
    "time": "5:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 5:00 PM CST",
@@ -3662,7 +3840,7 @@
   "fedhike": {
    "time": "2:00 PM CST",
    "stamp": "Dec 9, 2026 \u00b7 2:00 PM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
    "loc": "WASHINGTON",
@@ -19382,6 +19560,13 @@
  },
  "lists": {
   "top": [
+   "eisenkotwin",
+   "almendarez",
+   "tpsscotus",
+   "kidjomorehope",
+   "donmclean",
+   "iranvoterebuke",
+   "trumcrimeorder",
    "i45griggs",
    "epsteintrump",
    "ghanamahama",
@@ -20060,6 +20245,9 @@
    "scotus"
   ],
   "politics": [
+   "trumcrimeorder",
+   "iranvoterebuke",
+   "tpsscotus",
    "epsteintrump",
    "missouritraffic",
    "headstart",
@@ -20345,6 +20533,7 @@
    "ford"
   ],
   "houston": [
+   "almendarez",
    "i45griggs",
    "essenceatlanta",
    "parrahernandez",
@@ -20450,6 +20639,7 @@
    "foofighters"
   ],
   "world": [
+   "eisenkotwin",
    "ghanamahama",
    "rsfjournalists",
    "uncongosexual",
@@ -20740,6 +20930,8 @@
    "rtxspark"
   ],
   "culture": [
+   "donmclean",
+   "kidjomorehope",
    "twobabablackface",
    "wrappedafrica",
    "davidohof",
@@ -21506,6 +21698,13 @@
   "wrappedafrica": 1,
   "twobabablackface": 1,
   "i45griggs": 1,
-  "epsteintrump": 1
+  "epsteintrump": 1,
+  "eisenkotwin": 1,
+  "almendarez": 1,
+  "tpsscotus": 1,
+  "kidjomorehope": 1,
+  "donmclean": 1,
+  "iranvoterebuke": 1,
+  "trumcrimeorder": 1
  }
 }
