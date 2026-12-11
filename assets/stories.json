@@ -1,5 +1,160 @@
 {
  "articles": {
+  "icedas": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Immigration \u00b7 Harris County",
+   "title": "Texas Prosecutors Take On ICE Over Deadly Force, Saying Federal Probes Cannot Be Trusted",
+   "dek": "District attorneys in Harris, Bexar and Travis counties are investigating federal immigration officers' use of deadly force this year \u2014 and in Houston, the district attorney has already won a grand jury indictment against an ICE officer.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Downtown_Houston_skyline.jpg/960px-Downtown_Houston_skyline.jpg",
+   "alt": "Downtown Houston skyline",
+   "cap": "Downtown Houston. Photograph: Jerry Steinfield, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Locally elected Democratic prosecutors in three Texas counties are investigating federal immigration officers who used deadly force in their communities this year, stepping in amid skepticism that the Trump administration can be trusted to hold its own agents accountable.",
+    "In Harris County, District Attorney Sean Teare has secured a grand jury indictment accusing a U.S. Immigration and Customs Enforcement officer of running over a fleeing pedestrian with an unmarked SUV in October. Teare is also investigating the fatal shooting of Lorenzo Salgado Araujo on a Houston street in July \u2014 an inquiry his office estimates will cost $2.5 million over three years.",
+    "In Bexar County, District Attorney Joe Gonzales assigned veteran investigators to work with San Antonio police after an ICE agent shot a fleeing Honduran man last week. In Travis County, District Attorney Jos\u00e9 Garza is working with Austin police on a September ICE-involved shooting that wounded Wilber Rafael Garces Perez during a vehicle chase.",
+    "\"I would argue that right now, local DAs are the only check that we're seeing against these use-of-force cases for ICE,\" Teare told The Texas Tribune this week. Homeland Security Secretary Markwayne Mullin said during a Tuesday event in Houston that federal authorities can be counted on to properly investigate use-of-force cases involving ICE agents."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
+   "url": "https://www.sacurrent.com/news/texas-news/local-prosecutors-take-on-ice-over-use-of-deadly-force-in-texas-citing-lack-of-trust/",
+   "audio": "https://audio.yeepost.com/icedas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icedas.mp3"
+  },
+  "mozambique54000": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MAPUTO, Mozambique",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Mozambique",
+   "title": "Attacks in Northern Mozambique Displace More Than 54,000 People, U.N. Says",
+   "dek": "More than half of the people forced to flee the militant attacks in Cabo Delgado province since late November are children, the United Nations said, as aid groups race to reach them.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Mozambique_Base_Map.png",
+   "alt": "Map of Mozambique",
+   "cap": "Map of Mozambique. Map: JRC (ECHO, EC), CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A wave of attacks by militants in northern Mozambique has displaced more than 54,000 people since late November, the United Nations humanitarian agency said on Wednesday.",
+    "Between Nov. 28 and Dec. 7, at least 54,880 people from 9,906 households were displaced across Balama, Namuno and Montepuez districts in Cabo Delgado province, the U.N. Office for the Coordination of Humanitarian Affairs said, describing \"escalating violence.\" More than half of those forced to flee were children.",
+    "At least 17 people were killed in the attacks, according to security monitoring reports. Islamic State-linked militants have launched attacks on towns and villages in the region since around 2017.",
+    "U.N. deputy spokesperson Farhan Haq said humanitarian groups and the government are increasing assistance, but the 2026 Mozambique humanitarian appeal for $534 million is only about 45 percent funded."
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 10, 2026.",
+   "url": "https://www.kcau9.com/news/international/ap-attacks-by-militants-in-northern-mozambique-displace-more-than-54000-people-un-says/",
+   "audio": "https://audio.yeepost.com/mozambique54000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mozambique54000.mp3"
+  },
+  "huangchips": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business \u00b7 Technology \u00b7 Nvidia",
+   "title": "Nvidia's Huang Admits Chips Were Diverted to China in Closed-Door House Hearing",
+   "dek": "Jensen Huang told the House Intelligence Committee that Nvidia chips \"have been diverted to China,\" and outlined a plan to keep ownership of the systems it sells abroad \u2014 breaking with his past statements to Congress as federal probes into the company's sales deepen.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Gigabyte_GeForce_RTX_3090_Eagle_OC_24G%2C_24576_MiB_GDDR6X_Front_20201114_DSC5880.jpg/960px-Gigabyte_GeForce_RTX_3090_Eagle_OC_24G%2C_24576_MiB_GDDR6X_Front_20201114_DSC5880.jpg",
+   "alt": "A Nvidia GeForce RTX graphics card",
+   "cap": "A GeForce RTX 3090 graphics card. Photograph: PantheraLeo1359531, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Nvidia chief executive Jensen Huang admitted on Thursday that some of the company's artificial intelligence chips have been diverted to China, telling a closed-door House Intelligence Committee hearing, \"Regrettably, Nvidia chips have been diverted to China.\"",
+    "Huang, 63, appeared in a secure room on Capitol Hill for a nearly three-hour classified session \u2014 his third round of questioning by the committee \u2014 flanked by police, a bodyguard and other Nvidia personnel. He declined to take questions from reporters as he entered and left.",
+    "The admission breaks with Huang's past two statements to Congress and comes two days after federal charges were brought against a Chinese executive working with Megaspeed and two other businessmen accused of conspiring to divert Nvidia's sophisticated microchips.",
+    "Nvidia has disclosed that it faces federal probes and a grand-jury subpoena over its chip sales, and the company has cut Huang's pay to $1 as the investigations continue.",
+    "Huang also outlined a major overhaul of how Nvidia sells chips overseas: the company will supply complete, integrated computer systems to regional cloud providers and retain ownership of them for their entire useful life, conduct periodic physical inspections and use software to verify chip locations. Cloud providers will have to disclose their end users and obtain Commerce Department licenses where required. \"Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed,\" Huang said. \"A cloud provider cannot resell systems it does not own.\""
+   ],
+   "src": "Reporting summarized from the New York Post, CNN and MarketWatch, Dec. 10, 2026.",
+   "url": "https://nypost.com/2026/12/10/us-news/jensen-huang-to-admit-nvidia-chips-have-been-diverted-to-china-before-house-intelligence-committee/",
+   "audio": "https://audio.yeepost.com/huangchips.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/huangchips.mp3"
+  },
+  "chavezlawsuits": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 California \u00b7 Labor",
+   "title": "New Lawsuits Accuse C\u00e9sar Ch\u00e1vez of Sexually Abusing Children at Farmworker Compound",
+   "dek": "Two women who say they were abused as children at La Paz, the farmworker movement's headquarters, have sued the United Farm Workers and two affiliated foundations, accusing them of concealing the late labor leader's abuse for decades.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Cesar_Chavez%2C_1966.jpg/960px-Cesar_Chavez%2C_1966.jpg",
+   "alt": "C\u00e9sar Ch\u00e1vez in 1966",
+   "cap": "C\u00e9sar Ch\u00e1vez in 1966. Photograph: Los Angeles Times, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Two women have filed separate lawsuits in Kern County Superior Court alleging that the late labor leader C\u00e9sar Ch\u00e1vez sexually abused them when they were younger than 10, while they lived at La Paz, the farmworker movement's headquarters in California's Tehachapi Mountains, in the 1970s and 1980s.",
+    "The lawsuits, filed Dec. 8 and announced this week, name the United Farm Workers of America, the C\u00e9sar Ch\u00e1vez Foundation and the UFW Foundation as defendants. The women, proceeding anonymously as Jane Doe 1 and Jane Doe 2, allege the organizations knew about Ch\u00e1vez's conduct and \"actively concealed the systemic abuse perpetrated by Ch\u00e1vez.\" One woman alleges Ch\u00e1vez raped, molested and groomed her; the other describes grooming and unwanted attention.",
+    "A third woman told The New York Times that Ch\u00e1vez subjected her to grooming behavior when she was a child living at La Paz. Ch\u00e1vez, who died in 1993, is not named as a defendant. The women are seeking damages under California law, including claims of negligence and sexual harassment.",
+    "The accusations follow a New York Times investigation published in March that documented allegations involving teenage girls, and a lawsuit filed in September by a woman who alleges Ch\u00e1vez raped her in 1973. United Farm Workers co-founder Dolores Huerta has also publicly accused Ch\u00e1vez of sexually assaulting her. The organizations named in the new lawsuits did not immediately respond to requests for comment, and USA TODAY said it has not independently corroborated the allegations."
+   ],
+   "src": "Reporting summarized from USA TODAY and The Wall Street Journal, Dec. 10, 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/09/cesar-chavez-child-sex-abuse-allegations/93165257007/",
+   "audio": "https://audio.yeepost.com/chavezlawsuits.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/chavezlawsuits.mp3"
+  },
+  "crainexecution": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Florida \u00b7 Death Penalty",
+   "title": "Florida Executes Willie Seth Crain Jr. for the 1998 Killing of 7-Year-Old Amanda Brown",
+   "dek": "Crain, 80, was pronounced dead at 6:12 p.m. after lethal injection, becoming the 22nd person executed in Florida this year \u2014 a state record \u2014 and the 42nd in the United States in 2026.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Central_Florida_Reception_Center.jpg",
+   "alt": "A Florida Department of Corrections facility",
+   "cap": "A Florida Department of Corrections facility. Photograph: Florida Department of Corrections, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Florida executed Willie Seth Crain Jr., 80, by lethal injection on Thursday, Dec. 10. Crain, who was pronounced dead at 6:12 p.m. ET, was convicted of the 1998 kidnapping and murder of 7-year-old Amanda Brown, the daughter of a woman he had just met in Tampa.",
+    "Prosecutors said Crain, who had previously been convicted of raping five girls under the age of 11, raped Amanda before killing her and dumping her body into a nearby bay. Her body was never found. Jurors deliberated for two hours before voting unanimously to recommend the death penalty.",
+    "Crain maintained his innocence until the end, recently telling the Tampa Bay Times, \"I'm going to be executed for something I didn't do.\" Amanda's mother, Kathryn Harris, said she decided not to attend the execution because she did not want to hear him insist on his innocence one more time. \"It hasn't happened yet,\" she said of finding relief after decades of pain.",
+    "The execution was Florida's 22nd this year, a state record, and the 50th under outgoing Gov. Ron DeSantis. It was the 42nd execution in the United States this year, and likely the last."
+   ],
+   "src": "Reporting summarized from USA TODAY, Dec. 10, 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/10/willie-crain-florida-execution-amanda-brown/93180515007/",
+   "audio": "https://audio.yeepost.com/crainexecution.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/crainexecution.mp3"
+  },
+  "williamson": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SACRAMENTO, Calif.",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 California \u00b7 Politics",
+   "title": "Former Newsom Chief of Staff Dana Williamson Sentenced to Two Years in Federal Prison",
+   "dek": "Dana Williamson pleaded guilty to siphoning $225,000 from a dormant campaign account, cheating the government out of more than $500,000 in taxes and lying to federal investigators.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/California_State_Capitol%2C_June_2019.jpg/960px-California_State_Capitol%2C_June_2019.jpg",
+   "alt": "The California State Capitol in Sacramento",
+   "cap": "The California State Capitol in Sacramento. Photograph: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Dana Williamson, 53, the former chief of staff to California Gov. Gavin Newsom, was sentenced on Thursday to two years in federal prison for her part in a corruption scheme that siphoned money from a dormant campaign account.",
+    "Chief U.S. District Judge Troy L. Nunley also ordered Williamson to pay $729,523 in restitution \u2014 $225,000 to the victim of the fraud and $504,523 to the Internal Revenue Service \u2014 and to surrender on Jan. 21. She will serve three years of supervised release after prison.",
+    "Williamson pleaded guilty in May to conspiracy to commit bank fraud and wire fraud, subscribing to a false tax return and making false statements to a federal agent. Prosecutors said she and two co-conspirators routed $225,000 from the dormant campaign account of then-Health and Human Services Secretary Xavier Becerra to his longtime aide Sean McCluskie, disguising the payments as income to McCluskie's wife for work that was never performed.",
+    "Prosecutors also said Williamson claimed fraudulent business expenses \u2014 including private jet travel, luxury hotels, home furnishings and designer handbags \u2014 that cheated the federal government out of more than $500,000 in taxes. The judge rejected her request for home detention, saying he had to consider deterrence and the impact of her crimes on public trust in government."
+   ],
+   "src": "Reporting summarized from the U.S. Department of Justice and CalMatters, Dec. 10, 2026.",
+   "url": "https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-sentenced-2-years-prison",
+   "audio": "https://audio.yeepost.com/williamson.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/williamson.mp3"
+  },
   "eisenkotwin": {
    "time": "6:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 6:00 PM CST",
@@ -19560,6 +19715,12 @@
  },
  "lists": {
   "top": [
+   "icedas",
+   "mozambique54000",
+   "huangchips",
+   "chavezlawsuits",
+   "crainexecution",
+   "williamson",
    "eisenkotwin",
    "almendarez",
    "tpsscotus",
@@ -20245,6 +20406,9 @@
    "scotus"
   ],
   "politics": [
+   "williamson",
+   "crainexecution",
+   "chavezlawsuits",
    "trumcrimeorder",
    "iranvoterebuke",
    "tpsscotus",
@@ -20453,6 +20617,7 @@
    "envoys"
   ],
   "business": [
+   "huangchips",
    "marketsdeepen",
    "marketsslide",
    "nvidprobes",
@@ -20533,6 +20698,7 @@
    "ford"
   ],
   "houston": [
+   "icedas",
    "almendarez",
    "i45griggs",
    "essenceatlanta",
@@ -20639,6 +20805,7 @@
    "foofighters"
   ],
   "world": [
+   "mozambique54000",
    "eisenkotwin",
    "ghanamahama",
    "rsfjournalists",
@@ -21705,6 +21872,12 @@
   "kidjomorehope": 1,
   "donmclean": 1,
   "iranvoterebuke": 1,
-  "trumcrimeorder": 1
+  "trumcrimeorder": 1,
+  "icedas": 1,
+  "mozambique54000": 1,
+  "huangchips": 1,
+  "chavezlawsuits": 1,
+  "crainexecution": 1,
+  "williamson": 1
  }
 }
