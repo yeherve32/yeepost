@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=faucitexts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
+      <news:title>Rand Paul Releases 1,000 Pages of Fauci Texts and Emails, Including a &#x27;Nice Feet&#x27; Note to an Aide</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=housewarpowers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
+      <news:title>House Passes Fourth Iran War Powers Resolution in a 213-208 Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=grossiiran</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
+      <news:title>Nuclear Watchdog Chief Calls the War With Iran a &#x27;Waste of Time&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lotterywins</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
+      <news:title>Two Jackpots in Two Days: Illinois Wins $783 Million, Then Oregon Takes $128 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=ssudanfamine</loc>
     <news:news>
       <news:publication>
@@ -2826,72 +2870,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T01:00:00-06:00</news:publication_date>
       <news:title>Nancy Pelosi Delivers Farewell Address, Closing Nearly 40 Years in Congress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mikenke</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Drone Strikes Hit Displaced Families&#x27; Camp in Mikenke as South Kivu Fighting Spreads</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=whitmirefunds</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Whitmire Says Houston Risks Losing Hundreds of Millions in State Grants Over ICE Policy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dojsubpoenas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Justice Department Drops Grand Jury Subpoenas for FBI Agents in Mar-a-Lago Inquiry</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tiakola</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Tiakola&#x27;s “WpointM” Goes Platinum as His Africa Tour Opens in Casablanca</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigeriapay</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Nigeria Approves 30% Pay Rise for Health Workers From January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=metrocharges</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T00:00:00-06:00</news:publication_date>
-      <news:title>Two Charged With Murder in Fatal Shooting Aboard METRO Bus Near University of Houston</news:title>
     </news:news>
   </url>
 </urlset>
