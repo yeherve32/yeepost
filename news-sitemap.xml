@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=passportdata</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Passport Data of Millions Was Exposed by Flaws in Nigeria, Ghana, Ethiopia and Zambia Systems, Researcher Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=randpaulice</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Rand Paul Says ICE Shootings Cost Republicans Texas — and Demands an Apology for Killing Unarmed People</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=graceafropean</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Belgian-Congolese Singer Grace Releases Debut EP &#x27;AFROPEAN&#x27;, a Story of Identity Between Two Worlds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sudanburhan</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Sudan&#x27;s Burhan Rejects an Imposed Truce, Saying the RSF Must Hand Over Its Weapons First</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mahamagrandcross</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Burkina Faso Gives Ghana&#x27;s Mahama Its Highest Honour as He Urges ECOWAS-Sahel Dialogue</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mreazisugar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Mr Eazi&#x27;s &#x27;Sugar Daddy&#x27; Is Out, Blending Afrobeats With Classic Colombian Cumbia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jackyliang</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
+      <news:title>Chef Jacky Liang Dreamed of Bringing His Son to America. A Subway Beating Ended That Dream.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=malawihealth</loc>
     <news:news>
       <news:publication>
@@ -2892,50 +2969,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T04:00:00-06:00</news:publication_date>
       <news:title>Afghanistan Launches Retaliatory Strikes on Pakistan, Saying 24 Were Killed or Wounded</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=deportmachine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
-      <news:title>“Banished to a Prison in Africa, Then Sent to a Homeland He Never Knew: One Man&#x27;s Journey Through the Deportation Machine”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hitrun</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
-      <news:title>Deputies Hunt White Camry After Fatal Hit-and-Run Kills Motorcyclist on Spring Cypress</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ndaawar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
-      <news:title>Congress Drops Trump&#x27;s &#x27;Department of War&#x27; Rename From the Defense Bill</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nvidiateter</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T03:00:00-06:00</news:publication_date>
-      <news:title>Nvidia&#x27;s Top Lawyer Contradicts Huang on the Megaspeed Sales Ban</news:title>
     </news:news>
   </url>
 </urlset>
