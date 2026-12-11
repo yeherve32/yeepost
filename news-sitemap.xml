@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=comececongoeu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>Europe&#x27;s Bishops Tell the EU to Use Every Tool It Has for Peace in Congo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriaremit1bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>Nigeria Now Receives $1 Billion a Month From Its Diaspora — and Wants $1.5 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=voluntarydepart9899</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>Nearly 10,000 Voluntary Departures in One Month: Immigration Courts Set a 30-Year Record</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lagosparisfefe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>A French-Nigerian Singer Gets His Passport Back — and Sings at Home for the First Time in 30 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lumumbaantwerp</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>In Antwerp, the Diaspora Gathers to Honor Lumumba, Okito and Mpolo, 65 Years On</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dettyretained</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>Detty December Is Worth Hundreds of Billions of Naira. How Much Does Lagos Keep?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africastartups328</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
+      <news:title>African Startups Raised $3.28 Billion in Eleven Months, With Nigeria Again in Front</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=fallybrussels20</loc>
     <news:news>
       <news:publication>
@@ -2958,83 +3035,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T13:00:00-06:00</news:publication_date>
       <news:title>World Bank Launches $670 Million Africa RISE Irrigation Program for 40 Million People</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=methbust</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>Houston Task Force Seizes Record 468,000 Kilograms of Meth Chemicals Bound for Mexican Cartels</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusdvdsignal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court Signals It Will Let Third-Country Deportations Continue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=afghanstrikes</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>Afghanistan Says It Struck a Pakistani Spy Agency Facility, Escalating the Border Conflict</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=aoc2m</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>Ocasio-Cortez Raises $2 Million in 12 Hours for Her Senate Bid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=subwaysurge</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>New York Floods the Subway With Police and National Guard After a Chef&#x27;s Killing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=saudinuclearvote</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>Senate Lets Trump&#x27;s Saudi Nuclear Deal Stand, 50-49</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ciaaiintel</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00-06:00</news:publication_date>
-      <news:title>CIA Is Sharing Secret Intelligence on China&#x27;s AI With U.S. Tech Companies</news:title>
     </news:news>
   </url>
 </urlset>
