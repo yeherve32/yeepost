@@ -879,7 +879,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Thursday, December 10, 2026</b> &nbsp;·&nbsp; 7:00 PM CST</span>
+    <span class="date-line"><b>Thursday, December 10, 2026</b> &nbsp;·&nbsp; 8:00 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1227,7 +1227,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Thursday, December 10, 2026 · 7:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Thursday, December 10, 2026 · 8:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -3326,10 +3326,15 @@ function applyFilter(targetId){
   if(sv) sv.hidden = !inSection;
   document.getElementById('noResults').classList.toggle('hidden', visible>0);
   if(inSection) return;
-  // Scroll to the requested section (its heading clears the sticky nav via
-  // scroll-margin-top in the CSS); default target is the front-page grid.
-  var target = (typeof targetId === 'string' && document.getElementById(targetId)) || document.getElementById('frontGrid');
-  if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  // Scroll only when a section was explicitly requested (a tab click or a
+  // section link passes its heading id). A plain render — the first load
+  // after the stories arrive, or typing in search — must NOT move the page:
+  // the old fallback scrolled every fresh load down to the front grid, so
+  // the masthead and the breaking-news bar slid out of view.
+  if(typeof targetId === 'string' && targetId){
+    var target = document.getElementById(targetId);
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  }
 }
 // Tab click: mark the tab active in both the desktop bar and the phone menu,
 // apply its filter, then scroll straight to the top of that section.
