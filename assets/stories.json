@@ -1,5 +1,161 @@
 {
  "articles": {
+  "pasadenaisdinsurance": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PASADENA, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Diaspora Practical \u00b7 Schools",
+   "title": "Three Months After Backing Down, Pasadena ISD Brings Back the Insurance Switch Its Workers Fought",
+   "dek": "Trustees could vote Tuesday to move employees to TRS-ActiveCare in 2027 and lock the district in for five years. What families would actually pay is still not in the board memo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/PasadenaMemorialHighTexas.JPG/960px-PasadenaMemorialHighTexas.JPG",
+   "alt": "Pasadena Memorial High School in Pasadena, Texas",
+   "cap": "Pasadena Memorial High School, Pasadena, Texas. Photograph: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Pasadena Independent School District is again considering a major change to its employees' health insurance, less than three months after backing away from a similar proposal that drew opposition from staff, KPRC 2 reported Friday. A board memorandum says trustees could vote Tuesday, December 15, to move the district from its self-funded plan to the Teacher Retirement System of Texas' TRS-ActiveCare program, effective September 1, 2027, with the district committed for five years.",
+    "Administrators say the district's health insurance fund has run a deficit for several years as health care costs rise. The district says it sent a request for proposals to 882 vendors and received only two responses, both significantly more expensive than projected TRS-ActiveCare premiums for 2027-28. The recommended transition would cost the district an estimated $17 million in the first year, and Pasadena ISD would keep contributing $322 a month toward each enrolled employee's coverage.",
+    "What the memorandum does not say is how much employees themselves would pay for individual or family coverage. That silence is the heart of the fight: when the district considered the switch in September, the proposal would have more than tripled premiums for some families, and administrators withdrew it after employee pushback. A district webpage still lists a January 1, 2027 start date, eight months earlier than the new memo, and KPRC 2 has asked whether its premium figures are leftovers from the withdrawn plan.",
+    "For the teachers, aides, bus drivers and cafeteria workers who keep a Houston-area district running \u2014 many of them immigrant and diaspora families for whom a family premium is a second rent \u2014 Tuesday's 5:30 p.m. meeting is where the missing numbers have to appear. A five-year commitment made without them would repeat September's mistake at larger scale."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 11, 2026.",
+   "url": "https://houstonnewsnetwork.com/pasadena-isd-revives-health-insurance-switch-after-employee-backlash",
+   "audio": "https://audio.yeepost.com/pasadenaisdinsurance.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pasadenaisdinsurance.mp3"
+  },
+  "missouricityebike": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MISSOURI CITY, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Diaspora Practical \u00b7 Family Safety",
+   "title": "Helmets Under 17, No Phones, Fines to $500: Missouri City's New E-Bike Rules Are Now in Effect",
+   "dek": "The Houston-area suburb acted after a fatal crash involving a 14-year-old. Parents of the youngest riders can be held responsible when a child rides without a helmet.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Hakim_Owiny_%28dressed_in_a_black_Tshirt_and_green_helmet%29_01.jpg/960px-Hakim_Owiny_%28dressed_in_a_black_Tshirt_and_green_helmet%29_01.jpg",
+   "alt": "A rider wearing a green bicycle helmet",
+   "cap": "A rider in a helmet. Photograph: BalukuBrian, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Missouri City riders of e-bikes, electric scooters, hoverboards and electric skateboards face new safety rules after the City Council approved a micromobility ordinance that took effect Tuesday, December 8, Houston Public Media and local outlets reported Friday. The ordinance amends Chapter 58 of the city code, covers electric devices rather than gas-powered ones, and makes violations a misdemeanor punishable by a fine of up to $500 per offense.",
+    "Anyone under 17 must wear a properly fitted, securely fastened helmet. Children under 10 may not ride or operate a covered device without a helmet and adult supervision \u2014 and if a child that young is found riding without one, the ordinance presumes the parent or guardian permitted it, making the adult legally responsible unless the presumption is rebutted. Riders may not hold or use a phone on a public way, must yield to pedestrians on sidewalks, slow down and warn before passing, and stop completely before crossing a roadway. At night, devices need the lights and reflectors Texas law requires.",
+    "The ordinance follows the fatal e-bike collision involving a 14-year-old in the Missouri City area, and council members said the city is not looking at a total ban. Assistant Police Chief Jazton Heard said staff will focus on education before citations are issued, and several officials want to revisit the rules in a few months.",
+    "For Houston-area families \u2014 including the many diaspora households in Fort Bend County where an e-bike is a teenager's first independence and sometimes a parent's ride to work \u2014 the practical message is simple: a fitted helmet for every young rider, an adult beside the youngest, and no phone in hand. The $500 fine is the part nobody wants to learn about from a citation."
+   ],
+   "src": "Reporting summarized from Houston Public Media and the Missouri City-Stafford Journal, Dec. 11, 2026.",
+   "url": "https://missouricitystaffordjournal.com/articles/missouri-city-council-passes-e-bike-scooter-safety-rules-mxhc948c",
+   "audio": "https://audio.yeepost.com/missouricityebike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/missouricityebike.mp3"
+  },
+  "nigeriastatepolice": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Africa \u00b7 Nigeria",
+   "title": "Nigeria Ends Six Decades of Centralized Policing: States Can Now Build Their Own Police",
+   "dek": "President Tinubu signed the constitutional amendment Tuesday. Vice-President Shettima says state forces will sharpen intelligence \u2014 but no state force starts on day one.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Police_vehicle_by_the_roadside_in_Abuja.jpg/960px-Police_vehicle_by_the_roadside_in_Abuja.jpg",
+   "alt": "A police vehicle by the roadside in Abuja, Nigeria",
+   "cap": "A police vehicle in Abuja, Nigeria. Photograph: Kritzolina, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigeria has taken its biggest step yet toward decentralized policing. President Bola Tinubu on Tuesday, December 8, signed the Constitution of the Federal Republic of Nigeria (Sixth Alteration) Act, 2026, moving policing from the Exclusive Legislative List, where only the National Assembly could act, to the Concurrent List shared with the states. All 36 state Houses of Assembly ratified the change, the presidency said, well past the constitutional threshold.",
+    "Vice-President Kashim Shettima said this week that State Police Services will strengthen intelligence gathering, improve security response and enhance public safety as the country begins the transition. The framework creates two levels: a Federal Police Service operating nationwide, and state services exercising policing responsibilities within their jurisdictions. An APC leader cautioned that the amendment does not automatically make governors chief security officers.",
+    "Nothing changes on the street yet. The federal police remain the default agency in every state until a state service is lawfully established and certified operational, and Tinubu has given Attorney-General Lateef Fagbemi 14 days to deliver a draft National Policing Bill covering command, recruitment, training, funding and oversight. A working-group member said states could need at least a year to prepare.",
+    "For Houston's large Nigerian diaspora, whose families back home live with the kidnapping and banditry headlines, the reform is the one long demanded in every hometown association meeting: police who know the terrain and answer closer to home. The test now is whether the unwritten rules \u2014 and state budgets \u2014 can deliver that without creating 36 new instruments of local power."
+   ],
+   "src": "Reporting summarized from Freedom Online, Plus Media and Channels TV reporting, Dec. 11, 2026.",
+   "url": "https://freedomonline.com.ng/shettima-says-state-police-will-strengthen-intelligence-gathering-and-improve-security/",
+   "audio": "https://audio.yeepost.com/nigeriastatepolice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriastatepolice.mp3"
+  },
+  "ghanafidelityipo": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Economy \u00b7 Ghana",
+   "title": "After the Cyberattacks Froze the Apps, Fidelity Bank Ghana's $135 Million IPO Closed Friday",
+   "dek": "Regulators gave investors two extra days when banking apps and payments went down. The listing, pushed to December 21, is now a test of confidence in Ghana's digital money.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ghana_Commerical_Bank_in_Accra.jpg/960px-Ghana_Commerical_Bank_in_Accra.jpg",
+   "alt": "A commercial bank building in Accra, Ghana",
+   "cap": "A bank in Accra, Ghana. Photograph: Elegant Machines, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Applications for Fidelity Bank Ghana's GH\u00a21.6 billion initial public offering closed at 4 p.m. Friday, December 11, after the Securities and Exchange Commission approved a two-working-day extension for investors hit by disruptions to banking apps and digital payments. The offer, opened November 30 at GH\u00a210 a share with a 500-share minimum, had been due to close Wednesday; the bank announced the extension in a December 8 notice.",
+    "The disruption began in late November, when cyberattacks targeted Ghana's financial sector. The Bank of Ghana temporarily cut daily transaction limits on bank accounts and mobile money wallets, capped mobile money agents and ordered longer branch hours, while saying there was no indication customer deposits had been compromised. Fidelity customers reported failed transfers from November 25, and the bank said it deliberately took some services offline as a precaution against fraud.",
+    "The offer comprises 160 million shares \u2014 25 million new shares worth GH\u00a2250 million and 135 million existing shares sold by current shareholders \u2014 valuing the bank at about GH\u00a27.86 billion after the offer. Fidelity expects roughly GH\u00a2233 million in fresh capital for digital platforms, 20 new branches and cybersecurity, with allotment December 14-15 and a Ghana Stock Exchange listing now targeted for December 21.",
+    "For Ghanaian families in Houston who send money home by phone and hold accounts they manage from Texas, the episode cuts both ways: the attacks showed how fragile the rails can be, and the regulator's extension showed a system willing to bend its calendar rather than shut ordinary investors out. December 21 will show whether the market agrees."
+   ],
+   "src": "Reporting summarized from SweetFM Online and Sable Africa, Dec. 11, 2026.",
+   "url": "https://www.sweetfmonline.com/article/fidelity-bank-ipo-closes-today-after-two-day-extension",
+   "audio": "https://audio.yeepost.com/ghanafidelityipo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanafidelityipo.mp3"
+  },
+  "kennedycenteraccess": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 U.S. Politics \u00b7 Latest",
+   "title": "'Unparalleled Access': Documents Say the Kennedy Center Sold Sponsors a Path to Trump Officials",
+   "dek": "A $6 million brochure promised private dinners and networking with ambassadors and congressional leaders. The center rejects the claim that it sells access.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kennedy_Center_Lights_Washington_DC.jpg/960px-Kennedy_Center_Lights_Washington_DC.jpg",
+   "alt": "The Kennedy Center in Washington at night",
+   "cap": "The Kennedy Center in Washington. Photograph: GonzoQueen, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Kennedy Center offered sponsors access to Trump administration officials and members of Congress when soliciting donations, according to documents released Thursday by Democratic lawmakers and reported by CNN Friday. One internal document showed that in January the performing arts institution created a brochure seeking $6 million for international programming for America's 250th anniversary, promising in exchange unparalleled access to the center's highest-profile patrons and administration contacts, including a private dinner with then-president Richard Grenell.",
+    "Another sponsorship proposal emailed the same month listed networking opportunities with ambassadors, congressional leaders and industry executives among the benefits of a donation. The documents, first reported by the Washington Post, also include a transaction report showing a $5 million donation from an account in Kazakhstan in December 2025 for naming and redesigning the terrace lounge, with invitations to its opening to be extended to members of the administration and Congress.",
+    "The four Democratic lawmakers called it a reckless pattern of donations solicited from shady donors and foreign governments in exchange for access. A Kennedy Center spokesperson told CNN the center rejects the claim that it sells access to government officials, saying its sponsorship benefits resemble those of cultural institutions nationwide. A White House official praised President Trump's dedication to bringing the center back from the brink of collapse.",
+    "CNN has reported that the Trump takeover, including placing his name on the building in December 2025, led to a drastic drop in donation pledges. For arts audiences \u2014 including the African and diaspora artists for whom the Kennedy Center stage has been a national arrival \u2014 the documents sharpen the question of whether the house is being run as a cultural institution or as a room where proximity itself is the product."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/kennedy-center-donations-trump?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/kennedycenteraccess.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kennedycenteraccess.mp3"
+  },
+  "natalieharpfed": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Latest",
+   "title": "The Aide, the Email and the Rate Hike: Natalie Harp's Unorthodox Appeal to the Federal Reserve",
+   "dek": "Trump's top aide emailed Fed governors his demand for rate cuts during their blackout. The Fed raised rates anyway, and questions about Harp herself are piling up.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/North_Fa%C3%A7ade_White_House.JPG/960px-North_Fa%C3%A7ade_White_House.JPG",
+   "alt": "The north facade of the White House",
+   "cap": "The White House in Washington. Photograph: Nishkid64, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Natalie Harp, a top aide to President Donald Trump, emailed the Federal Reserve's Board of Governors over the weekend passing along Trump's arguments that they should cut interest rates, CNN reported. The email matched verbatim a Truth Social post Trump sent Tuesday evening addressed to members of the Federal Reserve Board, a person familiar with the matter told CNN, which called the direct appeal during the Fed's blackout period highly unorthodox.",
+    "It did not work. The Fed raised rates Wednesday by a quarter point, bringing the benchmark to a range between 4 and 4.25 percent in its battle against inflation, and Fed Chair Kevin Warsh said the email was not that consequential. Asked about it, a White House official told CNN the Fed is totally political and should know the facts; the Fed declined to comment.",
+    "The episode lands on top of a New York magazine investigation published Monday that expanded on unanswered questions about whether Harp has told the truth about having cancer and having been saved by a law Trump championed, including inconsistencies between descriptions of leukemia and bone cancer. The White House did not respond to CNN's request for comment Wednesday. Harp, the president's executive assistant, types many of his social media posts as he dictates them and has become an informational gatekeeper.",
+    "For households in Houston and everywhere else watching mortgage and credit-card rates, the substance matters more than the palace intrigue: a White House pressing the central bank in public, a central bank raising rates anyway, and borrowing costs that stay high while the argument plays out."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10-11, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/natalie-harp-trump-health?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/natalieharpfed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/natalieharpfed.mp3"
+  },
   "tpskaganstay": {
    "time": "4:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
@@ -23051,6 +23207,12 @@
  },
  "lists": {
   "top": [
+   "pasadenaisdinsurance",
+   "missouricityebike",
+   "nigeriastatepolice",
+   "ghanafidelityipo",
+   "kennedycenteraccess",
+   "natalieharpfed",
    "tpskaganstay",
    "milwaukeedawa",
    "sanchezrelease",
@@ -23872,6 +24034,7 @@
    "scotus"
   ],
   "politics": [
+   "natalieharpfed",
    "senateshutdownstep",
    "sanchezrelease",
    "milwaukeedawa",
@@ -24107,6 +24270,7 @@
    "envoys"
   ],
   "business": [
+   "ghanafidelityipo",
    "principal401koutage",
    "ethiopiabondvote",
    "angolaafdbloan",
@@ -24216,6 +24380,8 @@
    "ford"
   ],
   "houston": [
+   "missouricityebike",
+   "pasadenaisdinsurance",
    "texasunemploymentemergency",
    "hisdbasketballclassic",
    "texaspowertriple",
@@ -24340,6 +24506,7 @@
    "foofighters"
   ],
   "world": [
+   "nigeriastatepolice",
    "trumpeisenkotverdict",
    "kyivgeneral",
    "tigrayhrw62",
@@ -24671,6 +24838,7 @@
    "rtxspark"
   ],
   "culture": [
+   "kennedycenteraccess",
    "kongolema",
    "lumumbaantwerp",
    "lagosparisfefe",
@@ -25604,6 +25772,12 @@
   "texasunemploymentemergency": 1,
   "kongolema": 1,
   "principal401koutage": 1,
-  "senateshutdownstep": 1
+  "senateshutdownstep": 1,
+  "pasadenaisdinsurance": 1,
+  "missouricityebike": 1,
+  "nigeriastatepolice": 1,
+  "ghanafidelityipo": 1,
+  "kennedycenteraccess": 1,
+  "natalieharpfed": 1
  }
 }
