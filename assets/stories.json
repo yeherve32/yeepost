@@ -1,5 +1,187 @@
 {
  "articles": {
+  "usafricadeals59": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT LOUIS, MAURITIUS",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business \u00b7 U.S.-Africa",
+   "title": "U.S.-Africa Summit Closes With $5.9 Billion in Deals \u2014 Including a Congo Copper-Cobalt Refinery",
+   "dek": "The Mauritius meeting ended with more deals than its last edition, a U.S. finance framework with the African Development Bank, and support for a Congolese-owned refinery in Lualaba.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Port_Louis_harbour%2C_Mauritius_from_the_mountain_Le_Pouce.jpg/960px-Port_Louis_harbour%2C_Mauritius_from_the_mountain_Le_Pouce.jpg",
+   "alt": "Port Louis harbour in Mauritius seen from Le Pouce mountain",
+   "cap": "Port Louis harbour, Mauritius, from Le Pouce. Photograph: carrotmadman6, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The 18th U.S.-Africa Business Summit has ended in Mauritius with $5.9 billion in commercial deals, investment commitments and partnerships, up from more than $4 billion at the previous edition, organizers said as the four-day meeting closed Wednesday. About $1 billion is earmarked for potential private-sector projects in Mauritius itself.",
+    "More than 2,500 participants attended, including 101 American companies and more than 600 African firms from 42 countries. The U.S. delegation was led by Under Secretary of State for Political Affairs Allison Hooker. A framework signed Monday between the U.S. International Development Finance Corporation and the African Development Bank will explore joint financing, guarantees and risk-sharing for energy, infrastructure, agriculture, food security and health, with Washington saying it is committed to mobilizing $13 billion for Africa.",
+    "For Congo, the concrete item was DFC support for a copper and cobalt refinery in Lualaba Province through Buenassa Resources, a Congolese-owned and led venture \u2014 the kind of local processing Kinshasa has been demanding instead of exporting raw ore. The DFC will also work with Congolese lender FPM to widen funding for microfinance institutions, savings cooperatives and small businesses.",
+    "Other announcements included a Mauritius Africa-Asia Cable linking the island to Google's America-India Connect initiative, a proposed liquefied natural gas terminal of about $400 million, $50 million from Coca-Cola over three years and 5,000 Google Career Certificates. For the diaspora, the test now is delivery: deals announced at summits only matter when refineries, cables and loans actually arrive."
+   ],
+   "src": "Reporting summarized from Radarr Africa, Dec. 11, 2026.",
+   "url": "https://radarr.africa/us-africa-summit-in-mauritius-closes-with-5-9bn-in-deals/",
+   "audio": "https://audio.yeepost.com/usafricadeals59.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/usafricadeals59.mp3"
+  },
+  "congodelist": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS, BELGIUM",
+   "cat": "business",
+   "kicker": "Congo Briefing \u00b7 Business \u00b7 Finance",
+   "title": "Europe Moves to Take Congo Off Its High-Risk Money-Laundering List",
+   "dek": "The European Commission adopted the removal on December 7 after Congo left the FATF grey list in October \u2014 but the change is not yet in force, and extra scrutiny still applies until it is.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlaymont_EU_Building-Brussels.jpg/960px-Berlaymont_EU_Building-Brussels.jpg",
+   "alt": "The Berlaymont building, headquarters of the European Commission in Brussels",
+   "cap": "The Berlaymont, headquarters of the European Commission in Brussels. Photograph: acediscovery, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The European Union has moved to remove the Democratic Republic of Congo from its list of high-risk jurisdictions for money laundering and terrorist financing, a step that could ease the extra compliance checks applied to transactions involving Congo. The European Commission announced the decision on December 7 as part of a revision that also removes Algeria, C\u00f4te d'Ivoire, Namibia and Monaco, while adding Iraq, Kuwait and Papua New Guinea.",
+    "The move follows the Financial Action Task Force's October plenary, where C\u00f4te d'Ivoire and Congo were removed from increased monitoring after successful on-site assessments. Congo, which committed to work with the FATF and the Central African Action Group against Money Laundering in October 2022, completed a national risk assessment, adopted an anti-money-laundering strategy, assigned supervisors across covered non-financial sectors and strengthened its financial intelligence unit. The Central Bank of Congo welcomed the EU decision on December 9.",
+    "Timing matters. The Commission's delegated regulation must still pass scrutiny by the European Parliament and the Council, and the revised list applies only 20 days after publication in the EU's Official Journal \u2014 likely in early 2027. Until then, Congo stays on the list and existing obligations continue to apply to each transaction.",
+    "For Congolese families and businesses moving money between Europe and home, delisting will not change bank fees overnight. What it changes is the automatic extra scrutiny tied to the listing \u2014 one less reason for a transfer, a trade payment or an investment to be delayed or refused."
+   ],
+   "src": "Reporting summarized from Frontier Africa Reports, STEP and the European Commission, Dec. 7-10, 2026.",
+   "url": "https://news.frontierafricareports.com/article/eu-removes-four-african-countries-high-risk",
+   "audio": "https://audio.yeepost.com/congodelist.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congodelist.mp3"
+  },
+  "iccdrcseat": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "THE HAGUE, NETHERLANDS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Justice \u00b7 The Hague",
+   "title": "A Congolese Woman Takes a Seat on the ICC Victims' Fund Board",
+   "dek": "Jeanne d'Arc Kajuru Kamukere will serve two years on the Trust Fund for Victims board, after Congo and Botswana agreed to share the African seat.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/International_Criminal_Court_2022.jpg/960px-International_Criminal_Court_2022.jpg",
+   "alt": "The International Criminal Court building in The Hague",
+   "cap": "The International Criminal Court in The Hague. Photograph: Choinowski, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Jeanne d'Arc Kajuru Kamukere of the Democratic Republic of Congo has been elected to the Board of Directors of the International Criminal Court's Trust Fund for Victims, the Assembly of States Parties confirmed at the close of its 25th session in The Hague, held from November 30 to December 7. She will serve a two-year term, starting this December.",
+    "The seat is shared. Four African countries had put forward candidates \u2014 Congo, Botswana, Tanzania and South Africa \u2014 and Kinshasa and Gaborone agreed to take turns within the same four-year term: Kajuru Kamukere sits first, and Botswana's Zeinub Kebonang takes over for the following two years. Brazil's M\u00f4nica Jacqueline Sifuentes was elected for a full four-year term. Congo's justice ministry credits the deal to Minister Guillaume Ngefa, who lobbied African counterparts during the session.",
+    "Kajuru Kamukere was born in Bukavu, South Kivu, in 1989, according to the curriculum vitae filed with her candidacy \u2014 a detail that matters in a country where the east has borne the worst of the violence the court was created to judge. The Trust Fund for Victims, set up under the Rome Statute, supports victims of crimes within the court's jurisdiction, including in Congo.",
+    "The election does not automatically guarantee new funding for Congo; decisions remain subject to the fund's governance rules. But for Congolese victims' groups and the diaspora that advocates for them, having a Congolese voice inside the room where reparations and assistance are decided is a concrete gain."
+   ],
+   "src": "Reporting summarized from the ICC Assembly of States Parties and KivuMedia, Dec. 7-11, 2026.",
+   "url": "https://www.kivumedia.com/en/icc-drc-wins-a-seat-on-the-board-of-the-trust-fund-for-victims-for-two-years/",
+   "audio": "https://audio.yeepost.com/iccdrcseat.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iccdrcseat.mp3"
+  },
+  "waymohouston70": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Transport \u00b7 Third Ward",
+   "title": "Waymo's Driverless Cars Now Reach the Third Ward, TSU and the East End",
+   "dek": "The robotaxi service has grown to 70 square miles of central Houston, adding the Second, Third and Fifth Wards, both universities, the East End and River Oaks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Waymo_Self-Driving_Car_%2854983869212%29.jpg/960px-Waymo_Self-Driving_Car_%2854983869212%29.jpg",
+   "alt": "A Waymo self-driving car on a city street",
+   "cap": "A Waymo self-driving car. Photograph: ajay_suresh, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Waymo has expanded its Houston footprint to 70 square miles of central Houston, effective immediately, InnovationMap and CultureMap reported on December 11. The new map adds the Second, Third and Fifth Wards \u2014 including the University of Houston and Texas Southern University \u2014 as well as the East End and River Oaks, plus more of the Heights and Oak Forest.",
+    "The expansion adds about 20 square miles and is part of a broader rollout across five cities in Texas and Florida, where Waymo is adding more than 230 square miles of service. Houston's map started at about 25 square miles inside part of the 610 Loop, grew to nearly 50 square miles in May with EaDo, the Texas Medical Center and NRG Stadium, and opened to anyone with the app in August, after Waymo said it had welcomed more than 100,000 riders in Houston since February.",
+    "For Black Houston and the African diaspora neighborhoods east of downtown, the geography is the story: driverless service long concentrated in wealthier west-side areas now reaches TSU, Third Ward and the East End on the same app. Riders still cannot take freeway trips, which remain paused in every market.",
+    "The questions that follow are practical ones families ask of any new service: what a ride costs against Metro or a rideshare, how pickup points work on neighborhood streets, and whether the map keeps growing toward the southwest Houston corridors where much of the diaspora lives."
+   ],
+   "src": "Reporting summarized from InnovationMap and CultureMap Houston, Dec. 11, 2026.",
+   "url": "https://houston.innovationmap.com/waymo-houston-map-2678688972.html",
+   "audio": "https://audio.yeepost.com/waymohouston70.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/waymohouston70.mp3"
+  },
+  "blacktexansbills": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Legislature \u00b7 Black Texans",
+   "title": "Ahead of the New Texas Session, Lawmakers File Bills on Black Maternal Health and History",
+   "dek": "Pre-filed proposals for the 90th Legislature, opening January 12, target racial disparities \u2014 alongside fights over Medicaid, wages and school vouchers that will shape Houston neighborhoods.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2025_Texas_State_Capitol_dome_01.jpg/960px-2025_Texas_State_Capitol_dome_01.jpg",
+   "alt": "The dome of the Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol dome in Austin. Photograph: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ahead of Texas' 90th legislative session, which begins January 12, 2027, state lawmakers have pre-filed legislation specifically addressing Black Texans, the Houston Defender reported this week. The proposals focus on racial disparities, including Black maternal health and historical preservation.",
+    "The pre-filing period opened November 9, and the wider early agenda reaches directly into Houston's Black neighborhoods, from Third Ward to Sunnyside and Acres Homes: expanding Medicaid, raising the state minimum wage from $7.25, repealing the private school voucher program, increasing public education funding and restricting automated license plate readers. Houston-area Black lawmakers are among those pursuing health-care affordability and public education bills, in a Harris County where Black residents are about 20.5 percent of the population.",
+    "Specific proposals include a Medicaid expansion bill from Senator Judith Zaffirini, a similar constitutional amendment from Houston Representative Lauren Ashley Simmons, and an alternative marketplace-coverage plan from Senator Borris Miles. On wages, Representative Armando Walle's bill would set a $15 minimum wage from September 2027, with an identical proposal from Simmons. On vouchers, repeal bills have been filed in both chambers before the education savings account program completes its first school year.",
+    "None of it is law, and the session will be politically divided, with Democrats poised to control the House and Republicans retaining their Senate majority after November's elections. For diaspora families weighing health coverage, school choice and paychecks, the pre-files are the first map of what Austin will argue about in January."
+   ],
+   "src": "Reporting summarized from the Houston Defender, Dec. 3-11, 2026.",
+   "url": "https://spotontexas.com/tx-politics/5593876/reporter-message-black-texans-in.html",
+   "audio": "https://audio.yeepost.com/blacktexansbills.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blacktexansbills.mp3"
+  },
+  "mamamoney26": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAPE TOWN, SOUTH AFRICA",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Remittances \u00b7 Money",
+   "title": "Sending Money Home From One App: Capitec and Mama Money Reach 26 Countries",
+   "dek": "The bank-fintech partnership has processed more than 100,000 cross-border transfers, averaging about 8.3 sends a year per client \u2014 at fees far below the bank average for Africa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Paying_with_cash_and_phone_during_a_transaction_in_a_modern_setting.jpg/960px-Paying_with_cash_and_phone_during_a_transaction_in_a_modern_setting.jpg",
+   "alt": "A person paying with cash and a phone",
+   "cap": "Paying with cash and phone. Photograph: Shixart1985, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Capitec clients can now send money to family and friends in 26 African countries directly through the bank's app, powered by fintech Mama Money's cross-border payments network, the two companies said in a joint statement this week. Bank-to-bank transfers are available to 13 of those countries, while recipients elsewhere can collect cash or receive money in a mobile wallet \u2014 a route for people without bank accounts.",
+    "The partnership, launched in August 2025, has processed more than 100,000 cross-border transactions. Between October 2025 and September 2026, clients using the service made an average of 8.3 transfers a year, at an average of R1,202 each, and more than half kept using it. When the programme began, the effective fee was 5.42 percent, against a World Bank average of 16.7 percent for money sent into Sub-Saharan Africa through a bank and 8.78 percent across all channels.",
+    "The model is the point: Capitec offers international transfers without building the payment infrastructure, regulatory capabilities and payout networks itself, while Mama Money provides the rails, foreign-exchange pricing, compliance and sanctions screening. The partnership was named Ecosystem Collaboration of the Year at the 2026 SA FinTech Awards.",
+    "For diaspora senders everywhere, including Houston families wiring money to Congo, Nigeria or Ghana for the holidays, the lesson travels: the cheapest corridor is usually the one where a bank app, a specialist fintech and a mobile wallet meet \u2014 and where the fee is shown before the send button is pressed."
+   ],
+   "src": "Reporting summarized from ITWeb and Connecting Africa, Dec. 10-11, 2026.",
+   "url": "https://www.itweb.co.za/article/capitec-mama-money-collab-gains-momentum/o1Jr5qxPRRzqKdWL",
+   "audio": "https://audio.yeepost.com/mamamoney26.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mamamoney26.mp3"
+  },
+  "saduraloffer": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRETORIA, SOUTH AFRICA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Trade",
+   "title": "South Africa Offers Washington a Minerals and Gas Deal to Reset Ties \u2014 and Pretoria Is Alarmed",
+   "dek": "A letter proposing the 'Doral Accords' would give the U.S. first offer on critical minerals and up to $31 billion in LNG purchases, the Financial Times reports \u2014 possibly without presidential approval.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Main_Street_Entrance_to_Parliament%2C_in_Cape_Town.jpg/960px-Main_Street_Entrance_to_Parliament%2C_in_Cape_Town.jpg",
+   "alt": "Entrance to Parliament in Cape Town, South Africa",
+   "cap": "Parliament in Cape Town. Photograph: Husskeyy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "South Africa has proposed major concessions on critical minerals and up to $31 billion of U.S. liquefied natural gas purchases as it seeks to mend relations with Washington and secure an invitation to the G20 summit in Miami, the Financial Times reported on Friday, citing a letter from Roelf Meyer, South Africa's ambassador to the United States.",
+    "The letter proposes a new agreement called the 'Doral Accords', to be signed at the summit at the Trump National Doral resort, aiming to reset the economic relationship. It would give the U.S. the right of first offer on South African exports of chrome, manganese, vanadium and platinum-group metals, and suggests South Africa could buy up to 3 million metric tons of U.S. LNG a year over 20 years. It also asks Washington to delay by six months the planned end of South Africa's duty-free access under the African Growth and Opportunity Act, to allow time to negotiate a broader trade pact.",
+    "The context is pressure: the U.S. said last month it would suspend South Africa, AGOA's largest beneficiary, from the trade program on January 1, 2027, after about $1.7 billion of South African goods entered under AGOA in 2025. President Cyril Ramaphosa told Parliament this week that losing preferential access should be a wake-up call to diversify export markets.",
+    "But three people familiar with the matter told the FT the letter appeared to have been sent without approval from Ramaphosa or Foreign Minister Ronald Lamola, causing alarm in Pretoria, where officials and mining executives dismissed the terms as legally impossible and politically toxic. Whether the offer stands is now the question hanging over South Africa's trade diplomacy."
+   ],
+   "src": "Reporting summarized from Reuters via CNBC Africa and the Financial Times, Dec. 11, 2026.",
+   "url": "https://www.cnbc.africa/2026/south-africa-offers-us-minerals-deal-lng-buys-to-reset-ties-ft-reports",
+   "audio": "https://audio.yeepost.com/saduraloffer.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/saduraloffer.mp3"
+  },
   "glencorecongo": {
    "time": "10:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 10:00 AM CST",
@@ -21935,6 +22117,13 @@
  },
  "lists": {
   "top": [
+   "usafricadeals59",
+   "congodelist",
+   "iccdrcseat",
+   "waymohouston70",
+   "blacktexansbills",
+   "mamamoney26",
+   "saduraloffer",
    "glencorecongo",
    "muyumbadiplomacy",
    "kinshasabreathalyzer",
@@ -22938,6 +23127,10 @@
    "envoys"
   ],
   "business": [
+   "saduraloffer",
+   "mamamoney26",
+   "congodelist",
+   "usafricadeals59",
    "glencorecongo",
    "africaratecuts",
    "congofundplenary",
@@ -23035,6 +23228,8 @@
    "ford"
   ],
   "houston": [
+   "blacktexansbills",
+   "waymohouston70",
    "texasnuclearuh",
    "houstonweekendstorms",
    "randpaulice",
@@ -23154,6 +23349,7 @@
    "foofighters"
   ],
   "world": [
+   "iccdrcseat",
    "kinshasabreathalyzer",
    "muyumbadiplomacy",
    "punchmonkey",
@@ -24359,6 +24555,13 @@
   "davidoohbebe": 1,
   "newmusicfridaydec11": 1,
   "texasnuclearuh": 1,
-  "andersonpayton": 1
+  "andersonpayton": 1,
+  "usafricadeals59": 1,
+  "congodelist": 1,
+  "iccdrcseat": 1,
+  "waymohouston70": 1,
+  "blacktexansbills": 1,
+  "mamamoney26": 1,
+  "saduraloffer": 1
  }
 }
