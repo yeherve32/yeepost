@@ -1,5 +1,104 @@
 {
  "articles": {
+  "faucitexts": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Senate \u00b7 COVID-19",
+   "title": "Rand Paul Releases 1,000 Pages of Fauci Texts and Emails, Including a 'Nice Feet' Note to an Aide",
+   "dek": "The Senate Homeland Security Committee published years of messages between Dr. Anthony Fauci and his longtime aide Patricia Conrad, as its chairman accuses her of deleting federal records \u2014 a charge her lawyer calls a gross distortion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Anthony_Fauci_in_2023_02_%28cropped%29.jpg/960px-Anthony_Fauci_in_2023_02_%28cropped%29.jpg",
+   "alt": "Dr. Anthony Fauci in 2023",
+   "cap": "Dr. Anthony Fauci in 2023. Sen. Rand Paul released more than 1,000 pages of messages between Fauci and his longtime aide. Photograph: Christopher Michel, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Sen. Rand Paul, the outgoing chairman of the Senate Homeland Security and Governmental Affairs Committee, released more than 1,000 pages of texts, emails and photographs exchanged between Dr. Anthony Fauci and his longtime special assistant Patricia Conrad, in a final salvo in his two-year investigation into the former infectious-disease chief and the origins of COVID-19.",
+    "The messages, spanning April 2015 to December 2022, show frequent and often personal exchanges: selfies from Fauci's office and the barber's chair, Italian greetings of \u201cBellissima\u201d and \u201cCiao bello,\u201d and a July 2018 photograph of Conrad's feet soaking in a hotel bathtub, to which Fauci replied \u201cNice feet.\u201d In a November 2019 email, Fauci asked Conrad to complete his mandatory ethics training for him, including a course on sexual harassment in the workplace.",
+    "Paul singled out messages he said showed Fauci asking for communications to be erased, including a December 2015 email in which Conrad wrote that she had \u201cdeleted a ton\u201d of his emails. Conrad invoked her Fifth Amendment rights at a closed-door deposition in September when asked whether she had deleted work-related communications; Fauci invoked the Fifth 111 times before the same panel in July. Conrad's lawyer said Paul had \u201cgrossly distorted a professional relationship and friendship spanning 20 years,\u201d and Democrats on the committee note that invoking the Fifth is a constitutional protection, not evidence of wrongdoing. Paul has referred Fauci to the Justice Department for possible contempt of Congress."
+   ],
+   "src": "Reporting summarized from The New York Times, CNN, Fox News and the New York Post, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/anthony-fauci-rand-paul-messages",
+   "audio": "https://audio.yeepost.com/faucitexts.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/faucitexts.mp3"
+  },
+  "housewarpowers": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Congress \u00b7 Iran",
+   "title": "House Passes Fourth Iran War Powers Resolution in a 213-208 Vote",
+   "dek": "By 213 votes to 208, the House told the president to pull U.S. forces out of hostilities against Iran without Congress's authorization \u2014 the fourth such vote this year, with four Republicans joining Democrats.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/CAPDUSK.jpg/960px-CAPDUSK.jpg",
+   "alt": "The United States Capitol at dusk",
+   "cap": "The United States Capitol at dusk. The House voted 213-208 on Thursday to direct the president to pull U.S. forces out of Iran. Photograph: 54conphotos, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The House of Representatives on Thursday approved a war powers resolution aimed at reining in President Donald Trump's ability to wage war on Iran, by a vote of 213 to 208 \u2014 the fourth time this year the House has passed such a measure.",
+    "The resolution, introduced by Rep. Thomas Massie, a Kentucky Republican, with Rep. Ro Khanna, a California Democrat, directs the president to remove U.S. armed forces from hostilities against Iran unless Congress formally authorizes continued military action. Four Republicans \u2014 Warren Davidson of Ohio, Brian Fitzpatrick of Pennsylvania, Nancy Mace of South Carolina and Massie \u2014 voted with Democrats; seven lawmakers did not vote.",
+    "The measure now heads to the Senate, where its fate is uncertain: the Senate rejected the previous House-passed version in November. The Trump administration has dismissed such votes as unconstitutional and argued they could endanger American troops in the field. The conflict, which began with U.S. and Israeli attacks on Feb. 28, is in its tenth month, and Thursday's vote is likely the House's final rebuke before Democrats take control of Congress in January with a majority of more than 260 seats."
+   ],
+   "src": "Reporting summarized from Fox News, CNN and the New York Post, Dec. 10, 2026.",
+   "url": "https://foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority",
+   "audio": "https://audio.yeepost.com/housewarpowers.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/housewarpowers.mp3"
+  },
+  "grossiiran": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Iran \u00b7 Nuclear",
+   "title": "Nuclear Watchdog Chief Calls the War With Iran a 'Waste of Time'",
+   "dek": "Rafael Grossi, the head of the International Atomic Energy Agency, said a 2025 attack set back Iran's nuclear program \u2014 but the months of war since have not \u2014 as he positions himself to lead the United Nations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rafael_Mariano_Grossi_%2800110002%29_%2851192184415%29.jpg/960px-Rafael_Mariano_Grossi_%2800110002%29_%2851192184415%29.jpg",
+   "alt": "Rafael Grossi, director general of the International Atomic Energy Agency",
+   "cap": "Rafael Grossi, director general of the International Atomic Energy Agency. He said the war with Iran has achieved nothing like the June 2025 strikes on its nuclear sites. Photograph: IAEA Imagebank, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The chief of the world's nuclear inspection agency said the war with Iran has been a \u201cwaste of time,\u201d arguing that a 2025 attack set back Tehran's nuclear program while the months of fighting since have achieved no comparable result. Rafael Grossi, director general of the International Atomic Energy Agency, made the remarks in an interview Wednesday in Washington as he campaigns to become the next secretary-general of the United Nations.",
+    "Grossi praised the June 2025 U.S. bombing of Natanz, Fordo and Isfahan as a clear military victory, but said the war that began in late February has not delivered a similar setback to Iran's nuclear program. He said Iran's three principal nuclear facilities have stayed largely untouched throughout 2026, and that diplomatic engagement, including recent talks with Iranian Foreign Minister Abbas Araghchi, has stalled.",
+    "The assessment cuts against the case made by the war's supporters in Washington, where the House on Thursday passed a resolution calling on the president to pull U.S. forces out of Iran without congressional authorization. Grossi, who has led the IAEA since 2019, also discussed the race for the U.N.'s top job, noting strong straw-poll support despite opposition from Russia and China."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 10, 2026.",
+   "url": "https://www.briev.ai/story/iaea-chief-says-ongoing-war-with-iran-has-achieved-d0410aea/",
+   "audio": "https://audio.yeepost.com/grossiiran.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/grossiiran.mp3"
+  },
+  "lotterywins": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "stories",
+   "kicker": "Stories \u00b7 Lottery",
+   "title": "Two Jackpots in Two Days: Illinois Wins $783 Million, Then Oregon Takes $128 Million",
+   "dek": "A Mega Millions ticket sold at a Casey's store in Wood River, Illinois, matched all six numbers Tuesday for $783 million \u2014 the game's 11th-largest jackpot \u2014 and a Powerball player in Oregon won $128 million the next night.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mega_Millions_lottery_tickets.JPG/960px-Mega_Millions_lottery_tickets.JPG",
+   "alt": "Mega Millions lottery tickets",
+   "cap": "Mega Millions lottery tickets. An Illinois ticket won Tuesday's $783 million jackpot; an Oregon ticket won Wednesday's $128 million Powerball. Photograph: Lieutenant Ramathorn, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Lottery players in two states struck it rich on back-to-back nights. A Mega Millions ticket sold at a Casey's General Store in Wood River, Illinois, matched all six numbers in Tuesday's drawing to win the $783 million jackpot, the 11th-largest in the game's history, with a cash option of $328.8 million.",
+    "The winning numbers were 29, 32, 42, 45 and 57, with the gold Mega Ball 15. The drawing ended a run of more than four months without a jackpot winner and marked the fourth Mega Millions jackpot of the year. The winner has not been identified and, under Illinois law, may choose to remain anonymous.",
+    "One night later, a Powerball player in Oregon won the $128 million jackpot, with the choice of the prize paid over 30 installments or a lump sum estimated at $53.9 million before taxes. The winning numbers were 11, 19, 46, 47 and 60, with the red Powerball 5. Both jackpots have now reset \u2014 Mega Millions to $50 million for Friday's drawing and Powerball to $20 million for Saturday's."
+   ],
+   "src": "Reporting summarized from Fox Business and the New York Post, Dec. 10, 2026.",
+   "url": "https://www.foxbusiness.com/lifestyle/lucky-illinois-lottery-player-lands-massive-783-million-mega-millions-jackpot",
+   "audio": "https://audio.yeepost.com/lotterywins.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lotterywins.mp3"
+  },
   "ssudanfamine": {
    "time": "11:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 11:00 PM CST",
@@ -20152,6 +20251,10 @@
  },
  "lists": {
   "top": [
+   "faucitexts",
+   "housewarpowers",
+   "grossiiran",
+   "lotterywins",
    "ssudanfamine",
    "jaydengomez",
    "hisdmilesout",
@@ -20860,6 +20963,8 @@
    "scotus"
   ],
   "politics": [
+   "housewarpowers",
+   "faucitexts",
    "shutdowncr",
    "lebanontps",
    "carflight",
@@ -21270,6 +21375,7 @@
    "foofighters"
   ],
   "world": [
+   "grossiiran",
    "ssudanfamine",
    "hemedti",
    "ebolacases13000",
@@ -21631,6 +21737,7 @@
    "rocktree"
   ],
   "stories": [
+   "lotterywins",
    "uberbirth",
    "story1",
    "story2",
@@ -22366,6 +22473,10 @@
   "hemedti": 1,
   "shutdowncr": 1,
   "ssudanfamine": 1,
-  "jaydengomez": 1
+  "jaydengomez": 1,
+  "faucitexts": 1,
+  "housewarpowers": 1,
+  "grossiiran": 1,
+  "lotterywins": 1
  }
 }
