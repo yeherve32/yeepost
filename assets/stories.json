@@ -1,5 +1,155 @@
 {
  "articles": {
+  "kenyachinaexports": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "audio": "https://audio.yeepost.com/kenyachinaexports.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyachinaexports.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Kenya \u00b7 Trade",
+   "title": "Kenya's Exports to China Jump 30 Percent as Zero Tariffs Open a Market of 1.4 Billion People",
+   "dek": "Avocado oil shipments surged 840 percent and coffee exports doubled in the first ten months of the year, China's ambassador says, crediting Beijing's duty-free access for 53 African countries.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Avocados_post_harvest.jpg/960px-Avocados_post_harvest.jpg",
+   "alt": "Freshly harvested avocados",
+   "cap": "Avocados after harvest. Photograph: Ms Kabintie, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Kenya's exports to China rose 30 percent in the first ten months of 2026, China's ambassador to Kenya, Guo Haiyan, told journalists in Nairobi this week, crediting the zero-tariff treatment Beijing extended in May to 53 African countries with which it has diplomatic ties.",
+    "The gains were sharpest in farm products: exports of Kenyan avocado oil surged 840 percent, aquatic products rose 350 percent, and coffee exports doubled year on year, Guo said. The arrangement grants duty-free access to the Chinese market for the great majority of Kenyan goods, opening a consumer market of more than 1.4 billion people to Kenyan agriculture, manufacturing and value-added exports. Kenyan trade officials had earlier reported a 73 percent increase in export earnings between May and October.",
+    "The imbalance behind the numbers is still stark. China's foreign ministry put two-way trade in 2025 at about 10.29 billion dollars, of which China imported only about 230 million dollars of goods from Kenya while exporting more than 10 billion dollars to it. Guo said China remains Kenya's largest trading partner and source of imports, with cooperation expanding into solar power, new energy, the digital economy and agricultural technology, and she signaled Beijing wants to deepen the partnership in 2027, Kenya's election year. For Kenyan families in Houston and the wider diaspora, the story is whether duty-free access can finally turn a one-way trade relationship into export jobs at home."
+   ],
+   "src": "Reporting summarized from The Standard via TNX Africa and Capital FM, Dec. 11, 2026.",
+   "url": "https://www.tnx.africa/business/article/2001564056/kenyas-exports-to-china-jump-30pc-under-new-trade-pact"
+  },
+  "ghanabishops": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "audio": "https://audio.yeepost.com/ghanabishops.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanabishops.mp3",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Ghana \u00b7 Democracy",
+   "title": "Ghana's Catholic Bishops Reject 'Prophetic' Calls for a Mahama Third Term: 'The Pulpit Is Not a Campaign Platform'",
+   "dek": "The bishops say Article 66 of the 1992 Constitution allows no one more than two terms as president, and they urge President Mahama to say so plainly himself.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Holy_Spirit_Cathedral_Accra_01.jpg/960px-Holy_Spirit_Cathedral_Accra_01.jpg",
+   "alt": "Holy Spirit Cathedral in Accra, Ghana",
+   "cap": "Holy Spirit Cathedral, Accra. Photograph: Adoscam, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ghana's Catholic bishops have rejected calls for President John Dramani Mahama to remain in office beyond two terms, warning religious leaders not to use prophecy to promote political ambitions and insisting that Ghana is a constitutional democracy, not a theocracy.",
+    "In a statement issued December 7 and signed by the conference president, Bishop Matthew Kwasi Gyamfi, the Ghana Catholic Bishops' Conference said Article 66 of the 1992 Constitution sets a four-year presidential term and bars anyone from being elected president more than twice, a limit designed to prevent power becoming concentrated in one person. The bishops said they oppose any attempt to amend or manipulate the Constitution to give Mr. Mahama a third term, and they criticized declarations by some religious leaders that God had ordained him to govern beyond 2028.",
+    "Mr. Mahama served from 2012 to 2017 and is now in a second term running to January 2029 after winning the December 2024 election. The bishops urged him to reaffirm his support for the two-term limit, asked the governing National Democratic Congress to discourage the third-term campaign, and argued that respecting the limit would strengthen, not diminish, his legacy. Other church leaders, including the Methodist and Presbyterian heads, echoed the warning. For Ghanaians in Houston and across the diaspora, the fight is over whether one of West Africa's most stable democracies keeps the rule that has governed every transfer of power since 1992."
+   ],
+   "src": "Reporting summarized from ACI Africa and the Ghanaian Times, Dec. 8, 2026.",
+   "url": "https://www.aciafrica.org/amp/news/25833/catholic-bishops-in-ghana-oppose-attempts-to-extend-presidential-term-limit"
+  },
+  "eucotedivoire": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABIDJAN, C\u00d4TE D'IVOIRE",
+   "audio": "https://audio.yeepost.com/eucotedivoire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eucotedivoire.mp3",
+   "cat": "world",
+   "kicker": "Africa \u00b7 C\u00f4te d'Ivoire \u00b7 Security",
+   "title": "EU Pledges More Security Support to C\u00f4te d'Ivoire, With \u20ac35 Million in Military Aid and a \u20ac143.5 Million Cocoa Package",
+   "dek": "Kaja Kallas told President Ouattara in Abidjan that the EU, C\u00f4te d'Ivoire's leading security partner, is ready to do more as extremist violence spreads from the Sahel.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cocoa_Pods_%28Theobroma_cacao%29.jpg/960px-Cocoa_Pods_%28Theobroma_cacao%29.jpg",
+   "alt": "Cocoa pods on a tree",
+   "cap": "Cocoa pods. Photograph: Sannidhishetty, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The European Union will expand its security support to C\u00f4te d'Ivoire, EU foreign policy chief Kaja Kallas pledged in Abidjan this week after talks with President Alassane Ouattara, calling the bloc the country's leading security partner as violent extremism in the central Sahel threatens its neighbours.",
+    "Through the European Peace Facility, the EU has already committed 35 million euros in military assistance to C\u00f4te d'Ivoire and is ready to do more, Kallas said, alongside 14 million euros invested in the International Academy for the Fight Against Terrorism at Jacqueville. The visit, her first official trip to the country, also covered expanding trade and investment, transport infrastructure and digital connectivity under the Global Gateway strategy.",
+    "The economic half of the package matters as much as the military half: a Team Europe initiative is putting 143.5 million euros into transforming C\u00f4te d'Ivoire's cocoa value chain, aimed at raising farmers' incomes and creating jobs for young people, just as new EU deforestation rules begin to bite on cocoa exports. Kallas also defended keeping communication channels open with the Sahel's military juntas through tailored relationships. For Ivorian families in Houston and the diaspora, the stakes run from the security of the northern border to the price of the cocoa harvest back home."
+   ],
+   "src": "Reporting summarized from the European External Action Service and Ivoire News Report, Dec. 8-10, 2026.",
+   "url": "https://www.eeas.europa.eu/eeas/cote-divoire-press-point-high-representativevice-president-kaja-kallas_en"
+  },
+  "folaswagged": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/folaswagged.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/folaswagged.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "FOLA Teams Up With Olamide on 'swagged out', a Breezy Afrobeats Single Built for the December Dance Floor",
+   "dek": "Crisp percussion, sleek synth lines and Olamide's rapid-fire flow: the three-minute track pairs FOLA's smooth hooks with streetwise verses.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Olamide_Live_In_Concert.jpg/960px-Olamide_Live_In_Concert.jpg",
+   "alt": "Olamide performing live in concert",
+   "cap": "Olamide live in concert. Photograph: Ebronkers, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "FOLA has released a new Afrobeats single, 'swagged out', featuring Olamide, a breezy, confident track that lands in the middle of the December party season.",
+    "The three-minute-six-second song builds on the melodic sensibility of FOLA's recent releases, blending crisp percussion with sleek synth lines, while Olamide's signature rapid-fire flow adds a dynamic edge. The result is a seamless fusion of smooth vocal hooks and streetwise verses, made as much for club play as for late-night listening.",
+    "The pairing is a familiar Afrobeats formula done well: a rising melodic voice carrying the hook, and one of the genre's most reliable hitmakers supplying the swagger. For Houston's Nigerian community heading into Detty December playlists and holiday parties, 'swagged out' is an easy add."
+   ],
+   "src": "Reporting summarized from HitzTV, Dec. 11, 2026.",
+   "url": "https://hitztv.com.ng/music-fola-ft-olamide-swagged-out/"
+  },
+  "blaqbonezdeluxe": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "audio": "https://audio.yeepost.com/blaqbonezdeluxe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blaqbonezdeluxe.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Blaqbonez Drops 'MS TWISTY' From the Deluxe Edition of NOMADHINO: 4TH PRIME",
+   "dek": "A crisp two-minute-twenty sprint of Afrobeats swagger, the new track shows the rapper-turned-singer's tighter, dance-floor-ready side.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Blaqbonez_at_his_London_concert_2022.jpg/960px-Blaqbonez_at_his_London_concert_2022.jpg",
+   "alt": "Blaqbonez performing at his London concert in 2022",
+   "cap": "Blaqbonez at his London concert, 2022. Photograph: Chika Ezechi, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Blaqbonez has released 'MS TWISTY', the latest single from the deluxe edition of his album NOMADHINO: 4TH PRIME, a crisp two-minute-twenty-second sprint of Afrobeats swagger.",
+    "The track builds on the rapper-turned-singer's signature blend of punchy verses and melodic hooks, showing a tighter, more dance-floor-ready side of his evolving sound while nodding to the gritty lyrical flair that earned him a devoted following. It is one of three additional tracks on the deluxe edition, alongside 'PRESSURE $$$' with British producer JAE5 and 'BETTER THAN EVA', released through Chocolate City Music.",
+    "Deluxe editions have become Afrobeats' December weapon, refreshing an album just as Detty December playlists are set. With 'MS TWISTY', Blaqbonez makes his case for a spot on them, in Houston as much as in Lagos."
+   ],
+   "src": "Reporting summarized from HitzTV and NaijaGuddys, Dec. 11, 2026.",
+   "url": "https://hitztv.com.ng/music-blaqbonez-ms-twisty/"
+  },
+  "randpaulstock": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/randpaulstock.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/randpaulstock.mp3",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Nvidia",
+   "title": "Rand Paul Demanded a Stock-Trading Ban \u2014 After Quietly Buying Nvidia Shares Amid the Spy Scandal",
+   "dek": "The Kentucky senator bought Nvidia stock three times in early November, after the scandal broke and Congress signaled an investigation. The trades were legal and disclosed, which is exactly the problem, ethics watchers say.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/New_York_Stock_Exchange_August_2017_04.jpg/960px-New_York_Stock_Exchange_August_2017_04.jpg",
+   "alt": "The New York Stock Exchange building",
+   "cap": "The New York Stock Exchange. Photograph: Arild V\u00e5gen, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Senator Rand Paul has been adamant that Congress should ban stock trading by lawmakers, the president and the judiciary alike, writing on Monday: ban stock trading across all branches of government. The next day he was on Fox Business lamenting the damage to Nvidia's share price from chief executive Jensen Huang's admissions and the possible diversion of restricted chips to China.",
+    "What Paul did not mention in either forum, CNN reports, is that he had purchased thousands of dollars of Nvidia shares on three separate occasions in early November, after the spy scandal broke and Congress had signaled its intent to investigate. His disclosure puts the purchases between about 3,003 and 45,000 dollars in total. The trades are legal and were disclosed publicly, but ethics experts say they underline why congressional trading in industries lawmakers oversee has sparked bipartisan outrage. Totally legal, and that is the problem, said Delaney Marsco of the Campaign Legal Center.",
+    "At least 40 House and Senate members have disclosed Nvidia purchases or sales since January 2025, CNN found. The House passed a bill on Wednesday restricting the president, vice president and members of Congress from future stock trading, though Democrats say it falls short of the outright ban they plan in January, and it would not force officials to sell existing holdings. A Paul spokesperson said about 99 percent of the senator's investments are in mutual funds, that the few individual holdings are long-term, and that the Nvidia purchase has fallen about 25 percent since it was made."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/stock-trade-ban-nvidia-scandal-vis?cid=external-feeds_iluminar_meta"
+  },
   "passportdata": {
    "time": "4:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 4:00 AM CST",
@@ -20901,6 +21051,12 @@
  },
  "lists": {
   "top": [
+   "kenyachinaexports",
+   "ghanabishops",
+   "eucotedivoire",
+   "folaswagged",
+   "blaqbonezdeluxe",
+   "randpaulstock",
    "passportdata",
    "randpaulice",
    "graceafropean",
@@ -21639,6 +21795,7 @@
    "scotus"
   ],
   "politics": [
+   "randpaulstock",
    "jackyliang",
    "diawaramali",
    "mamdanirejects",
@@ -21860,6 +22017,7 @@
    "envoys"
   ],
   "business": [
+   "kenyachinaexports",
    "kenyaloancap",
    "fidelityipo",
    "flutterwavechina",
@@ -22065,6 +22223,8 @@
    "foofighters"
   ],
   "world": [
+   "eucotedivoire",
+   "ghanabishops",
    "mahamagrandcross",
    "sudanburhan",
    "passportdata",
@@ -22368,6 +22528,8 @@
    "rtxspark"
   ],
   "culture": [
+   "blaqbonezdeluxe",
+   "folaswagged",
    "mreazisugar",
    "graceafropean",
    "obamacentergold",
@@ -23205,6 +23367,12 @@
   "sudanburhan": 1,
   "mahamagrandcross": 1,
   "mreazisugar": 1,
-  "jackyliang": 1
+  "jackyliang": 1,
+  "kenyachinaexports": 1,
+  "ghanabishops": 1,
+  "eucotedivoire": 1,
+  "folaswagged": 1,
+  "blaqbonezdeluxe": 1,
+  "randpaulstock": 1
  }
 }
