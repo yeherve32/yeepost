@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hrwuvira</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Human Rights Watch Warns New Rebel Offensive Near Uvira Is Again Putting Civilians at Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=diawaramali</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Judge Won&#x27;t Order U.S. to Bring Back Man Deported to Mali Despite Court Ban — For Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tsuminster</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Texas Southern Hires Mike Minter as Head Football Coach Ahead of Its Centennial Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ngxloss</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Nigeria&#x27;s Stock Exchange Suffers Its Largest One-Day Loss on Record</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=yemiparadise</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Yemi Alade Teams Up With French-Congolese Singer Singuila on &#x27;Paradise&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jackkangaroo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T02:00:00-06:00</news:publication_date>
+      <news:title>Jack the Kangaroo Is Back Home After a Nighttime Stroll Through a Spring Neighborhood</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=burunditroops</loc>
     <news:news>
       <news:publication>
