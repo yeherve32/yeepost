@@ -1,5 +1,159 @@
 {
  "articles": {
+  "luciodate": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAMERON COUNTY, Texas",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Texas \u00b7 Death Penalty",
+   "title": "Texas Sets April 8 Execution Date for Melissa Lucio Despite Innocence Claims",
+   "dek": "A Cameron County judge signed the death warrant Thursday, two days after the district attorney asked for the date \u2014 even though that same prosecutor once acknowledged that evidence was withheld at her trial.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Old_Cameron_County_Courthouse.jpg/960px-Old_Cameron_County_Courthouse.jpg",
+   "alt": "Old Cameron County Courthouse in Brownsville, Texas",
+   "cap": "The old Cameron County Courthouse in Brownsville, Texas. Photograph: 25or6to4, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A Cameron County judge on Thursday set April 8, 2027, as the execution date for Melissa Lucio, the Texas mother whose conviction in the death of her 2-year-old daughter has been questioned by state lawmakers and by the judge who oversaw her 2008 trial.",
+    "District Judge Gabriela Garcia signed the death warrant two days after Cameron County District Attorney Luis Saenz asked the court to set the date \u2014 despite Saenz having previously signed a joint statement with Lucio's lawyers acknowledging that prosecutors withheld key evidence at her trial. The trial judge later found that Lucio is actually innocent.",
+    "Lucio has spent nearly two decades on death row. Her execution was first set for April 27, 2022, but the Texas Court of Criminal Appeals stayed it two days beforehand. Her lawyers say the case was built on a coerced confession and a flawed finding about how her daughter died; the state has maintained that the child died from abuse.",
+    "Her April 8 date would be the third execution in a single week in Texas, with two others set for April 6 and 7 and a fourth scheduled in May. Justice Samuel Alito extended Lucio's deadline to ask the U.S. Supreme Court to review her case to January 22, 2027."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
+   "url": "https://www.reflector.com/news/national/texas-inmate-melissa-lucio-s-execution-date-set-for-april-amid-long-running-claims-of/article_46c7722c-fb56-533f-8454-eea03a34071d.html",
+   "audio": "https://audio.yeepost.com/luciodate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/luciodate.mp3"
+  },
+  "texastariffs": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Texas \u00b7 Trade",
+   "title": "Trump's Tariffs Have Cost Texas $47 Billion Since March 2025, Analysis Finds",
+   "dek": "October alone cost the state $2.72 billion \u2014 the second-highest monthly total on record \u2014 as the bill lands hardest on the Texas businesses that trade with the world.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Bayport_Container_Terminal_Aerial_-_Near_Houston_%2843373625235%29.jpg/960px-Bayport_Container_Terminal_Aerial_-_Near_Houston_%2843373625235%29.jpg",
+   "alt": "Aerial view of the Bayport Container Terminal near Houston",
+   "cap": "The Bayport Container Terminal near Houston. Photograph: formulanone, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President Donald Trump's tariffs have cost Texas $47 billion since March 2025, according to an analysis of federal trade data by the small-business coalition We Pay the Tariffs, reported by Houston Public Media on Wednesday.",
+    "The group put the October cost at $2.72 billion, the second-highest monthly total since the tariffs took effect. The analysis draws on U.S. Census Bureau and Bureau of Economic Analysis trade data.",
+    "The tariff fight is now a political priority in Washington: incoming Senate Majority Leader Chuck Schumer has named repealing the tariffs one of the Democratic Senate's first acts after the party takes control in January.",
+    "Homeland Security Secretary Markwayne Mullin, meanwhile, told Texas officials this week that $7.5 billion in federal border-security reimbursements the state is expecting may not come \u2014 a second financial blow landing in the same week."
+   ],
+   "src": "Reporting summarized from Houston Public Media, Dec. 9, 2026.",
+   "url": "https://www.thehouston.org/news/cost-to-texas-of-presidential-tariffs-since-march-2025-hits-47-billion",
+   "audio": "https://audio.yeepost.com/texastariffs.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texastariffs.mp3"
+  },
+  "visavetting": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Visas",
+   "title": "Trump Orders Tougher Vetting for Visa Applicants, Targeting 'Hostility Toward Americans'",
+   "dek": "A new executive order tells visa officers to weigh whether applicants harbor hostility toward the United States or have supported extremism, fraud or sex crimes \u2014 the latest tightening of who gets to come to America.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/1e/U.S_passport_visa_2012_001.jpg",
+   "alt": "A U.S. passport with a visa stamp",
+   "cap": "A U.S. passport with a visa. Photograph: public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "President Donald Trump has signed an executive order tightening the vetting of foreign nationals seeking visas to enter the United States, Fox News reported Thursday, requiring officers to consider whether applicants harbor hostility toward Americans or have engaged in or expressed support for criminal conduct.",
+    "The order, titled \"Protecting Americans from Foreign Extremism, Violence, and Fraud,\" directs the State Department and U.S. Citizenship and Immigration Services to strengthen screening. Visa officers must weigh hostility toward American citizens, culture, government and institutions, as well as support for sex crimes against women or children, human trafficking, violence against law enforcement and public officials, and fraud against the government or taxpayers.",
+    "The White House pointed to past cases to justify the move, including a Philippine national admitted on a visa and the Saudi military officer who killed three U.S. sailors in the 2019 attack at Naval Air Station Pensacola. \"The federal government has a responsibility to thoroughly vet and know who is coming into our country,\" White House spokeswoman Lauren Bis said.",
+    "The order also requires USCIS to revise its guidance for green-card applications, and it delegates presidential authority under the Immigration and Nationality Act to the secretary of state to carry the directive out. It follows a year in which the State Department has revoked more than 250,000 visas in a broad vetting crackdown."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 10, 2026.",
+   "url": "https://foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
+   "audio": "https://audio.yeepost.com/visavetting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/visavetting.mp3"
+  },
+  "rushdieattacker": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Books \u00b7 Courts",
+   "title": "Salman Rushdie's Attacker Gets 10 More Years in Federal Prison",
+   "dek": "Hadi Matar will serve 30 years in federal prison for the 2022 stabbing, with 10 of those years added after his 25-year state sentence ends.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Salman_Rushdie%2C_2024.jpg/960px-Salman_Rushdie%2C_2024.jpg",
+   "alt": "Author Salman Rushdie",
+   "cap": "Salman Rushdie in 2024. Photograph: Elena Ternovaja, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The man who stabbed author Salman Rushdie onstage at a western New York cultural center in 2022 will serve an additional 10 years in federal prison after his 25-year state sentence ends, a federal judge said Thursday.",
+    "U.S. District Judge Richard J. Arcara sentenced 29-year-old Hadi Matar to 30 years in federal prison, with 20 of those years running at the same time as his state sentence. Matar was convicted in state court of attempted murder and assault for the attack, which left Rushdie blind in one eye.",
+    "Rushdie, 79, was about to deliver a lecture at the Chautauqua Institution in August 2022 when Matar rushed the stage and stabbed him repeatedly. The attack drew worldwide condemnation and renewed attention to the fatwa issued against Rushdie decades earlier over his novel \"The Satanic Verses.\""
+   ],
+   "src": "Reporting summarized from CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/us/salman-rushdie-attack-federal-case-sentence?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/rushdieattacker.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rushdieattacker.mp3"
+  },
+  "huangfollow": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "Business \u00b7 Technology \u00b7 Nvidia",
+   "title": "Lawmakers Call Huang's Testimony a 'Counterintelligence Catastrophe' as Nvidia Chief Apologizes",
+   "dek": "Jensen Huang told the House Intelligence Committee he showed 'poor judgment' and pledged to remake how Nvidia sells chips abroad \u2014 but lawmakers from both parties said his answers did not ease their fears.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jensen_Huang_%28cropped%29_%282024%29.jpg/960px-Jensen_Huang_%28cropped%29_%282024%29.jpg",
+   "alt": "Nvidia chief executive Jensen Huang",
+   "cap": "Nvidia chief executive Jensen Huang in 2024. Photograph: Peter Dasilva, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Lawmakers from both parties expressed alarm Thursday after Nvidia chief executive Jensen Huang's latest closed-door testimony before the House Intelligence Committee, saying he failed to allay their national security concerns about the company's chips reaching China.",
+    "The panel's top Democrat said the devices Huang brought into China have still not been examined by federal officials, calling the scandal \"a counterintelligence catastrophe.\" In prepared remarks obtained by CNN, Huang apologized for \"poor judgment\" and outlined an overhaul of how Nvidia does business overseas.",
+    "Under the new model, Nvidia will keep ownership of the computer systems it supplies abroad \u2014 leasing hardware to regional cloud providers instead of selling it \u2014 so it can see where every system is and who is using it, and it will carry out periodic physical inspections.",
+    "Huang admitted in the hearing that Nvidia chips were diverted to China, a day after the company disclosed federal probes and a grand-jury subpoena. Nvidia shares fell 5.5 percent on Thursday as the broader market sold off."
+   ],
+   "src": "Reporting summarized from CNN and The New York Times, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/huangfollow.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/huangfollow.mp3"
+  },
+  "stocksslide": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "business",
+   "kicker": "Business \u00b7 Markets \u00b7 Wall Street",
+   "title": "Stocks Plunge as Fed's Rate Path and AI Funding Fears Rattle Wall Street",
+   "dek": "The S&P 500 fell 2.9 percent Thursday \u2014 its worst day since November 20 \u2014 as sticky inflation and a hawkish Fed outlook collided with doubts about the AI buildout.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/NY_stock_exchange_interior_LC-USZ62-94123.jpg",
+   "alt": "The trading floor of the New York Stock Exchange",
+   "cap": "The trading floor of the New York Stock Exchange. Photograph: Library of Congress, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Wall Street suffered a broad selloff on Thursday, with the S&P 500 falling 2.9 percent to 7,046.57 \u2014 its deepest one-day drop since November 20 \u2014 while the Dow Jones Industrial Average plunged 1,586 points, or 3.1 percent, and the Nasdaq fell 3 percent.",
+    "November's consumer-price report showed inflation at 3.7 percent from a year earlier, matching forecasts but far above the Federal Reserve's 2 percent target. It landed a day after the Fed raised its benchmark rate to 4.00\u20134.25 percent and signaled two more increases in 2027, and traders now see a roughly 75 percent chance of another hike in January.",
+    "The selloff was not just about rates. Shares of Nvidia fell 5.5 percent after the chipmaker warned its data-center partners were struggling to raise capital, and AI data-center builder Nscale paused construction on a West Virginia project meant for Anthropic while it sorts out financing. All 11 sectors of the S&P 500 ended lower, and 94 percent of its stocks fell.",
+    "President Trump blamed the Fed on social media, writing that it \"just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars.\" The dollar rose to its highest since early 2025 as investors sought safety."
+   ],
+   "src": "Reporting summarized from The Wall Street Journal and Reuters, Dec. 10, 2026.",
+   "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31",
+   "audio": "https://audio.yeepost.com/stocksslide.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/stocksslide.mp3"
+  },
   "icedas": {
    "time": "7:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 7:00 PM CST",
@@ -19715,6 +19869,12 @@
  },
  "lists": {
   "top": [
+   "luciodate",
+   "texastariffs",
+   "visavetting",
+   "rushdieattacker",
+   "huangfollow",
+   "stocksslide",
    "icedas",
    "mozambique54000",
    "huangchips",
@@ -20406,6 +20566,7 @@
    "scotus"
   ],
   "politics": [
+   "visavetting",
    "williamson",
    "crainexecution",
    "chavezlawsuits",
@@ -20617,6 +20778,8 @@
    "envoys"
   ],
   "business": [
+   "stocksslide",
+   "huangfollow",
    "huangchips",
    "marketsdeepen",
    "marketsslide",
@@ -20698,6 +20861,8 @@
    "ford"
   ],
   "houston": [
+   "texastariffs",
+   "luciodate",
    "icedas",
    "almendarez",
    "i45griggs",
@@ -21097,6 +21262,7 @@
    "rtxspark"
   ],
   "culture": [
+   "rushdieattacker",
    "donmclean",
    "kidjomorehope",
    "twobabablackface",
@@ -21878,6 +22044,12 @@
   "huangchips": 1,
   "chavezlawsuits": 1,
   "crainexecution": 1,
-  "williamson": 1
+  "williamson": 1,
+  "luciodate": 1,
+  "texastariffs": 1,
+  "visavetting": 1,
+  "rushdieattacker": 1,
+  "huangfollow": 1,
+  "stocksslide": 1
  }
 }
