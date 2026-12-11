@@ -1,5 +1,186 @@
 {
  "articles": {
+  "tpskaganstay": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Hub \u00b7 Diaspora Practical \u00b7 Immigration",
+   "title": "For 600,000 Venezuelans, the Reprieve Is Paused Again: Supreme Court Keeps TPS Termination in Place for Now",
+   "dek": "Justice Elena Kagan's administrative stay stops a lower-court ruling that would have restored Temporary Protected Status on Tuesday. Challengers must respond by December 18 \u2014 and families who had begun to plan around restoration are back in limbo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Exterior_of_Supreme_Court_Building_20240601.jpg/960px-Exterior_of_Supreme_Court_Building_20240601.jpg",
+   "alt": "The exterior of the U.S. Supreme Court building in Washington",
+   "cap": "The U.S. Supreme Court building in Washington. Photograph: \u9890\u56ed\u5c45, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Supreme Court on Friday temporarily kept in place the Trump administration's decision to strip humanitarian deportation protections from some 600,000 Venezuelan migrants in the United States, Reuters reported. Justice Elena Kagan issued an administrative stay pausing a judge's ruling that administration officials lacked the authority to end the Temporary Protected Status, or TPS, granted under President Joe Biden.",
+    "The stay gives the justices more time to decide whether to put the lower-court ruling on hold while litigation continues, and it preserves the status quo the court had already allowed earlier. Without the stay, the ruling restoring protections was due to take effect on Tuesday, after a federal appeals court upheld it on December 8. Kagan ordered the challengers, including TPS holders and an advocacy group, to respond to the administration's request by December 18.",
+    "TPS lets migrants from countries struck by war, natural disaster or other catastrophes live and work in the United States while it is unsafe to return home. The Biden administration designated Venezuela for TPS in 2021 and 2023 and announced an extension of the 2023 designation to October 2026 shortly before President Donald Trump returned to office; former Homeland Security Secretary Kristi Noem then rescinded that extension and moved to end the designations.",
+    "U.S. District Judge Edward Chen ruled last year that Noem had violated the federal law governing agency actions, and the San Francisco-based 9th U.S. Circuit Court of Appeals upheld that ruling. For Houston's Venezuelan community and others across the diaspora watching TPS fights for their own countries, Friday's order is a reminder that a courtroom win is not protection until it survives the emergency docket."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 11, 2026.",
+   "url": "https://www.reuters.com/legal/government/supreme-court-maintains-trump-decision-end-venezuelan-deportation-protections-2026-12-11/",
+   "audio": "https://audio.yeepost.com/tpskaganstay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tpskaganstay.mp3"
+  },
+  "milwaukeedawa": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MILWAUKEE",
+   "cat": "politics",
+   "kicker": "Diaspora Hub \u00b7 Community Safety",
+   "title": "Gunfire After Friday Prayer at a Milwaukee Islamic Center: One Worshipper and the Gunman Dead, Another Person Wounded",
+   "dek": "Police say the shooting at the Milwaukee Islamic Da'wa Center is over, but officials were still sorting out what happened late Friday afternoon. Mosques across the area are heightening security.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Milwaukee_August_2022_053_%28skyline%29.jpg/960px-Milwaukee_August_2022_053_%28skyline%29.jpg",
+   "alt": "The Milwaukee skyline",
+   "cap": "Milwaukee, Wisconsin. Photograph: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "At least one victim was killed and the gunman is also dead after a shooting Friday at the Milwaukee Islamic Da'wa Center, law enforcement officials told CNN, with the mayor's office telling the Associated Press there were possibly multiple victims. A person who answered CNN's call to the center confirmed there had been a shooting but said it was finished and could give no further information.",
+    "Worshippers had just finished prayer when the gunfire rang out, one witness told CNN affiliate WISN; the center listed an afternoon prayer just after 2 p.m. Central. A witness said he believed he saw the attacker on the ground wearing a bulletproof vest, and a second person, described as a security guard, was also down, WISN reported. The Milwaukee County Sheriff's Office said deputies rendered aid to an injured person but gave no further details, and an FBI agent was seen at the scene.",
+    "Jeff Fleming, a spokesperson for Mayor Cavalier Johnson, said there appeared to be multiple victims and that officials were still sorting out many issues; he did not know whether the shooter had been taken into custody at that stage. Police described a large presence and an active incident.",
+    "The Council on American-Islamic Relations said it was monitoring the situation, and the Islamic Society of Milwaukee said it was working with its security teams and local law enforcement to heighten security at mosques in the area. For Muslim and immigrant congregations from Milwaukee to Houston, a Friday prayer ending in gunfire is the fear every house of worship now plans around."
+   ],
+   "src": "Reporting summarized from CNN and the Associated Press, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/milwaukeedawa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/milwaukeedawa.mp3"
+  },
+  "sanchezrelease": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "EL PASO, TEXAS",
+   "cat": "politics",
+   "kicker": "Diaspora Hub \u00b7 Diaspora Practical \u00b7 Immigration",
+   "title": "Eleven Months in Detention, Then a Judge Said Enough: A Soccer Mother Ordered Freed From ICE Custody in El Paso",
+   "dek": "Irma Sanchez-Hernandez was detained at her son's tournament in January and faced removal to Guyana, a country she has no ties to. A Texas federal judge ruled her detention illegal and her deportation not foreseeable.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bridge_of_the_Americas_and_US_Border_Station_at_El_Paso_Texas%2C_aerial_view.jpg/960px-Bridge_of_the_Americas_and_US_Border_Station_at_El_Paso_Texas%2C_aerial_view.jpg",
+   "alt": "Aerial view of the Bridge of the Americas and the U.S. border station at El Paso, Texas",
+   "cap": "The Bridge of the Americas at El Paso, Texas. Photograph: NPS staff, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal judge has ordered Wisconsin mother Irma Sanchez-Hernandez released from immigration custody, 11 months after agents detained her in Minneapolis while she was there for her son's soccer tournament, the Milwaukee Journal Sentinel reported. The December 10 ruling that her detention was illegal followed a last-ditch administration attempt to send the Mexico native to Guyana, in South America.",
+    "Sanchez-Hernandez was expected to be released Friday from detention in El Paso, her attorney Norma Islas said, likely in the afternoon. ICE agents detained her on January 10 while she and her son Martin Sanchez, 19, were in the Minneapolis area for a tournament with his Madison-based elite youth squad; Sanchez made his professional debut with Forward Madison FC in August.",
+    "Judge David Guaderrama, in the Western District of Texas, said Homeland Security attorneys gave no indication the government had a viable path to remove her to Guyana or another country, and that she had spent far longer in custody than the six months the Supreme Court has called a reasonable length for immigration detention. In July an immigration judge had granted her withholding of removal, finding a provable risk of persecution if she returned to Mexico \u2014 which is why the government turned to a third country. Human Rights First estimates almost 30,000 people have been deported to third-country destinations.",
+    "Islas said she had fully expected the government to send her client to Guyana. The judge found the government had only a vague intention, had not gotten Guyana to accept her, and had done nothing in the month after promising the court a departure within about a month. Sanchez-Hernandez was held first at Camp East Montana on Fort Bliss and then at the El Paso Processing Center, and her attorney said officers pressured her to sign deportation paperwork with threats of countries from South America to Africa to the Middle East."
+   ],
+   "src": "Reporting summarized from the Milwaukee Journal Sentinel via the Journal Sentinel, Dec. 11, 2026.",
+   "url": "https://www.jsonline.com/story/news/local/2026/12/11/judge-orders-madison-soccer-players-mom-released-from-ice-custody/93191958007/",
+   "audio": "https://audio.yeepost.com/sanchezrelease.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanchezrelease.mp3"
+  },
+  "texasunemploymentemergency": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Diaspora Practical \u00b7 Jobs",
+   "title": "Texas Unemployment Site Still Down Friday as Maryland Declares an Emergency Over the AI-Linked Attacks",
+   "dek": "The Texas Workforce Commission is telling claimants to call for service while its benefits tools are offline. At least 17 states have been targeted in a week, and a federal criminal investigation is under way.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/2025_Texas_State_Capitol_04.jpg/960px-2025_Texas_State_Capitol_04.jpg",
+   "alt": "The Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol in Austin. Photograph: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Maryland became the first state to declare a state of emergency after a suspected AI-involved attack took several states' unemployment websites offline, CNN reported Friday, and Texas claimants remained locked out of their own system. The Texas Workforce Commission said it was working with the state's Cyber Command on a cyber incident involving unemployment benefits tools, advising people to call for service while online systems are unavailable; the website was down with a maintenance notice Friday afternoon.",
+    "A federal criminal investigation is under way after apparent cyberattacks took down unemployment websites in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin. A private-sector cybersecurity source briefed on some cases told CNN there was AI tool involvement in some, if not all, of the attacks. The Labor Department said no federal cyber infrastructure had been compromised, and its inspector general is leading the criminal investigation.",
+    "At least 17 states have been targeted in the past week, a government official told the Associated Press, citing Labor Department information. Maryland Governor Wes Moore signed a state of emergency Friday and deployed National Guard cybersecurity specialists; Maryland officials said roughly 90 percent of current claimants had submitted required materials before the shutdown and would receive checks this week, with retroactive benefits and backdated claims promised once the system returns.",
+    "The human cost is the point for Houston families living paycheck to paycheck: one McKinney, Texas, claimant told the AP she could not request her roughly $750 biweekly payment and did not know whether she could pay her utility bill on time. Experts advise claimants, once sites return, to check that passwords, bank details, email addresses and contact information have not been changed. The attacks came weeks after 14 states sued over the termination of more than $45 million in grants meant to modernize unemployment systems and prevent fraud."
+   ],
+   "src": "Reporting summarized from CNN with Associated Press reporting, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/texasunemploymentemergency.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasunemploymentemergency.mp3"
+  },
+  "kongolema": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Diaspora Hub",
+   "title": "'Kongo Lema' \u2014 the Kongo Shines Bright: A Teacher and His Student Record the Sounds the World Has Rarely Heard",
+   "dek": "Kiazi Malonga and Hyacinte Massamba's new album draws on rhythms from different Kongo peoples and regions, treating tradition as something living rather than something behind glass.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cultural_drumming_performance.jpg/960px-Cultural_drumming_performance.jpg",
+   "alt": "A cultural drumming performance",
+   "cap": "A traditional drumming performance. Photograph: Zasan Doshiyak, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "There is a remarkable sense of history, connection and cultural pride behind Kongo Lema, the new collaborative album from Kiazi Malonga and Hyacinte Massamba, FindYourSounds reported Friday. The title translates as 'The Kongo Shines Bright,' and the record is built as an expression of Congolese musical traditions and of keeping ancestral sounds alive for future generations.",
+    "More than a meeting of two musicians, the project grows out of years of mentorship and brotherhood: Massamba has been one of Malonga's principal teachers, shaping his development as a Ngoma drummer, composer and cultural practitioner. Their collaboration honors knowledge passed between generations while letting both artists contribute their own perspectives.",
+    "The album's particular ambition is range. Drawing from rhythms and traditions associated with different ethnic groups and regions of the Kongo, it brings attention to musical communities whose sounds have rarely received professional recording or wider exposure \u2014 grounded in cultural preservation, but never confined by it.",
+    "Rather than treating tradition as something to be protected behind glass, Malonga and Massamba approach it as living and evolving, giving these traditions room to reach new audiences. For Houston's Congolese diaspora, where rumba and gospel fill the halls but the older drum languages of home are harder to hear, Kongo Lema is a statement of heritage, collaboration and continuity."
+   ],
+   "src": "Reporting summarized from FindYourSounds, Dec. 11, 2026.",
+   "url": "https://findyoursounds.com/kiazi-malonga-and-hyacinte-massamba-bring-congolese-musical-traditions-to-life-on-new-album-kongo-lema/",
+   "audio": "https://audio.yeepost.com/kongolema.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kongolema.mp3"
+  },
+  "principal401koutage": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "DES MOINES, IOWA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Diaspora Practical \u00b7 Money",
+   "title": "Nine Days Locked Out of Their Own Retirement: Principal Financial's Cyber Outage Leaves Millions Unable to Touch Their 401(k)s",
+   "dek": "The Iowa giant serves 42,000 retirement plans covering more than 11 million participants. It says savings are secure and still invested \u2014 but balances, contributions and hardship withdrawals remain out of reach.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Iowa_Women_of_Achievement_Bridge_%28westward_view%29.jpg/960px-Iowa_Women_of_Achievement_Bridge_%28westward_view%29.jpg",
+   "alt": "The Iowa Women of Achievement Bridge in Des Moines",
+   "cap": "Des Moines, Iowa. Photograph: Gwennie-nyan, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Customers have been locked out of their retirement accounts at Principal Financial for nine days, CNN reported Friday, in the latest cybersecurity disruption to daily life. The outage at the Iowa-based giant, with $625 billion in retirement assets, means tens of thousands or perhaps millions of Americans have been unable for more than a week to view 401(k) balances, change contributions, take distributions or start hardship withdrawals.",
+    "Principal serves 42,000 retirement plans covering more than 11 million eligible participants, and a provider this large going dark for this long is rare. The company did not answer questions about the nature of the incident or when systems will return to normal, saying only that bringing systems back safely requires rigorous security checks and that it will not sacrifice security for speed. Its share price fell 6 percent Friday after a 9 percent plunge the day before.",
+    "Principal said it detected suspicious activity late on December 2, took some back-end systems offline, and on December 3 took customer-facing systems down out of an abundance of caution. It stresses that retirement savings are secure and remain invested, with core trading and asset management operating. On Friday it said ACH payments were back for pension and annuity customers, though physical checks remained delayed because it cannot print and mail them.",
+    "The company urged patience and vigilance against phishing, and said it will contact individuals if it determines personal information was affected \u2014 a shift from earlier language that no customer data impact had been found. Financial planners advise customers to build a paper trail now, keeping statements and screenshots to audit accounts when access returns, and to go through their employer for urgent withdrawals. The outage has already drawn a proposed class-action lawsuit and mandatory SEC disclosures from client companies including McCormick and American Express."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/investing/millions-of-customers-locked-out-of-their-savings-after-service-disruption-at-401-k-investment-firm?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/principal401koutage.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/principal401koutage.mp3"
+  },
+  "senateshutdownstep": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Latest",
+   "title": "Senate Takes a Key Step Toward Averting a Midnight Shutdown \u2014 but Holds From Both Parties Still Block a Final Vote",
+   "dek": "The short-term funding bill into March is expected to pass before the deadline, yet no final vote time was set Friday afternoon, with daylight-saving and Iran-war language holding it up.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/US_Capitol_Building_after_sunset.jpg/960px-US_Capitol_Building_after_sunset.jpg",
+   "alt": "The U.S. Capitol Building after sunset",
+   "cap": "The U.S. Capitol after sunset. Photograph: Jackson Lanier, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Senate moved closer Friday to averting a government shutdown at midnight, taking a critical procedural step toward funding the government into March, CNN reported. Still, a somewhat downbeat Majority Leader John Thune said senators from both parties were delaying quick passage of the short-term funding measure, and no time for a final vote had been set, though the bill was expected to pass before the deadline at day's end.",
+    "One Republican hold is tied to adding language to get rid of daylight saving time, something President Donald Trump has demanded but which faces strong opposition inside the Republican conference and is not expected to be adopted. Trump weighed in Friday afternoon praising Senator Rick Scott's Sunshine Protection Act, while saying he did not want it to pull the Senate's attention from keeping the government open.",
+    "Democrats, meanwhile, have a hold related to still-unsettled Iran war language aimed at ending offensive action in that conflict, and other holds from both parties were possible. An objection from any single senator is enough to prevent the Senate from quickly moving to a final vote.",
+    "Thune said the Senate wants to process several judicial confirmations, a package of executive nominations and the long-stalled farm bill, which cleared the House Friday morning, next week. He raised doubts that Democrats would agree to expedite the annual defense policy bill, the National Defense Authorization Act, which Democrats blocked earlier this year and which remains entangled with the Iran language dispute. For federal workers and the families who depend on federal services in Houston and beyond, the difference between a procedural step and a passed bill is the difference between a paycheck and a shutdown notice."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/senateshutdownstep.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/senateshutdownstep.mp3"
+  },
   "fardcburundiplot": {
    "time": "3:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
@@ -22870,6 +23051,13 @@
  },
  "lists": {
   "top": [
+   "tpskaganstay",
+   "milwaukeedawa",
+   "sanchezrelease",
+   "texasunemploymentemergency",
+   "kongolema",
+   "principal401koutage",
+   "senateshutdownstep",
    "fardcburundiplot",
    "tigrayhrw62",
    "ethiopiabondvote",
@@ -23684,6 +23872,10 @@
    "scotus"
   ],
   "politics": [
+   "senateshutdownstep",
+   "sanchezrelease",
+   "milwaukeedawa",
+   "tpskaganstay",
    "pacificstrike2",
    "farmbillsnap",
    "jacksonvilleicechase",
@@ -23915,6 +24107,7 @@
    "envoys"
   ],
   "business": [
+   "principal401koutage",
    "ethiopiabondvote",
    "angolaafdbloan",
    "ecowasabujasummit",
@@ -24023,6 +24216,7 @@
    "ford"
   ],
   "houston": [
+   "texasunemploymentemergency",
    "hisdbasketballclassic",
    "texaspowertriple",
    "blacktexansbills",
@@ -24477,6 +24671,7 @@
    "rtxspark"
   ],
   "culture": [
+   "kongolema",
    "lumumbaantwerp",
    "lagosparisfefe",
    "rumbamarathonkin",
@@ -25402,6 +25597,13 @@
   "kyivgeneral": 1,
   "netflixworldcup": 1,
   "trumpeisenkotverdict": 1,
-  "pacificstrike2": 1
+  "pacificstrike2": 1,
+  "tpskaganstay": 1,
+  "milwaukeedawa": 1,
+  "sanchezrelease": 1,
+  "texasunemploymentemergency": 1,
+  "kongolema": 1,
+  "principal401koutage": 1,
+  "senateshutdownstep": 1
  }
 }
