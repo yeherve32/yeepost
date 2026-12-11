@@ -1,5 +1,155 @@
 {
  "articles": {
+  "burunditroops": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UVIRA, DR CONGO",
+   "audio": "https://audio.yeepost.com/burunditroops.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burunditroops.mp3",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 DR Congo \u00b7 Burundi",
+   "title": "Burundi Sends More Troops to Hold Uvira as France Warns the U.N. to Be Ready to Act",
+   "dek": "Burundi is reinforcing its troops fighting alongside Congo's army in South Kivu, and its military says the advance by Joseph Kabila's rebel front has been stopped short of Uvira \u2014 as France told the Security Council it must be ready to act if the offensive goes on.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Uvira%2C_Uvira_Territory%2C_South_Kivu_Province%2C_DR_Congo.jpg/960px-Uvira%2C_Uvira_Territory%2C_South_Kivu_Province%2C_DR_Congo.jpg",
+   "alt": "Uvira, on the shore of Lake Tanganyika in South Kivu province, DR Congo",
+   "cap": "Uvira, on Lake Tanganyika in South Kivu, the city Kabila's rebel front is advancing on. Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Burundi is committing more troops to fight alongside the Congolese army in South Kivu, DW reported, as the offensive by the Front for the Refoundation of the Nation (FRN) \u2014 the movement led by former president Joseph Kabila \u2014 pushes toward Uvira, the strategic city on Lake Tanganyika opposite Burundi.",
+    "Burundian military spokesman Brig. Gen. Gaspard Baratuza said on Dec. 8 that Burundian and Congolese troops had halted the FRN advance short of the city. The FRN, announced on Oct. 12 and described as the successor of the AFC/M23 coalition, has advanced through the Ruzizi plain, taking Luvungi, Luberizi, Lemera and Mulenge, while fighting continues in Kalehe and Fizi and a new front has opened in southern Lubero in North Kivu.",
+    "At the U.N. Security Council's quarterly briefing on Congo on Dec. 9, France's ambassador, J\u00e9r\u00f4me Bonnafont, said the Council must be ready to take its responsibilities if the offensive continues, Radio Okapi reported. U.N. envoy James Swan told the Council that no cessation of hostilities had been achieved despite mediation led by the African Union, Qatar and the United States \u2014 a year after the Washington Accords were signed, and days after the International Contact Group for the Great Lakes demanded the FRN halt and Rwanda withdraw its support."
+   ],
+   "src": "Reporting summarized from DW and Radio Okapi, Dec. 10, 2026.",
+   "url": "https://paral.news/a/en/2026-12-10/burundi-reinforces-frn-france-unsc-dec2026.html"
+  },
+  "unemploymentprobe": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/unemploymentprobe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unemploymentprobe.mp3",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Jobs",
+   "title": "Federal Criminal Investigation Opens Into AI Attacks That Knocked Out Unemployment Systems in 17 States",
+   "dek": "Unemployment websites in nine states, including Texas, went dark this week in suspected AI-driven attacks, and a federal criminal investigation is now under way \u2014 with officials warning some workers' paychecks could be delayed just before Christmas.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Exhibitors_at_the_Career_Fair_%2830983205220%29.jpg/960px-Exhibitors_at_the_Career_Fair_%2830983205220%29.jpg",
+   "alt": "Job seekers at a career fair",
+   "cap": "Job seekers at a career fair. The attacks hit the systems jobless workers rely on for benefits. Photograph: German Embassy London, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal criminal investigation is under way after suspected AI-involved cyberattacks knocked unemployment systems offline in at least nine states, including Texas, CNN reported. The Labor Department confirmed the open investigation on Thursday, and its inspector general said the department is acting in coordination with its federal and state partners.",
+    "At least 17 states have been targeted by AI attacks in the past week, a government official told the Associated Press. The sites hit include Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin. Maryland took its BEACON system offline to protect user data, and New Jersey officials said the personal information of 112 people was compromised.",
+    "Officials in several states warned that employee paychecks might be delayed because of the outages, which arrived two weeks before Christmas, when about 1.7 million Americans were receiving unemployment benefits. A private-sector cybersecurity source briefed on the cases told CNN that AI tools were involved in some, if not all, of the attacks \u2014 unfolding so quickly across state systems that officials believe humans could not have done it alone."
+   ],
+   "src": "Reporting summarized from CNN and the Associated Press, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk"
+  },
+  "immjudges": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/immjudges.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/immjudges.mp3",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "Appeals Court Skeptical as Justice Department Says It Can Fire Immigration Judges Without Cause",
+   "dek": "The full Federal Circuit heard the case of two fired immigration judges on Thursday, and the Justice Department told the court it could fire judges for refusing unlawful \u201csecret instructions\u201d \u2014 a claim that drew gasps and could reach the Supreme Court.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Howard_T._Markey_National_Courts_Building.jpg/960px-Howard_T._Markey_National_Courts_Building.jpg",
+   "alt": "The Howard T. Markey National Courts Building in Washington, home of the U.S. Court of Appeals for the Federal Circuit",
+   "cap": "The Howard T. Markey National Courts Building in Washington, home of the U.S. Court of Appeals for the Federal Circuit. Photograph: APK, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The U.S. Court of Appeals for the Federal Circuit on Thursday heard the case of two former assistant chief immigration judges, Megan Jackler and Brandon Jaroch, who were fired in February 2025 without the notice and cause that civil service law usually requires. The full court \u2014 sitting en banc, a rare move \u2014 pressed the Justice Department's lawyer hard, and none of the 11 judges openly embraced the government's position, the Washington Post reported.",
+    "Justice Department attorney Mark Freeman told the court the government can fire immigration judges at will, and that if the case goes further it will argue that all inferior officers should be removable at will. Asked whether laws barring firings over age, race, religion or whistleblowing would still protect such workers, Freeman indicated the department would likely argue they would not. Judge Timothy Dyk asked how it could be consistent with due process to give judges secret instructions they must follow under threat of removal.",
+    "More than 100 immigration judges have been fired since the firings began, and the fired judges' lawyer, Nathaniel Zelinsky, said about 700,000 federal workers \u2014 including assistant U.S. attorneys and Veterans Affairs doctors \u2014 could lose their protections if the government wins. The case, Jackler v. Merit Systems Protection Board, will likely reach the Supreme Court, which has taken an expansive view of presidential power."
+   ],
+   "src": "Reporting summarized from The Washington Post and Bloomberg Law, Dec. 11, 2026.",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/"
+  },
+  "mamdanirejects": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "audio": "https://audio.yeepost.com/mamdanirejects.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mamdanirejects.mp3",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 New York \u00b7 Subways",
+   "title": "Mamdani Turns Down Trump's Offer of Federal Troops for the Subway, Citing City and State Surge",
+   "dek": "Mayor Zohran Mamdani said he told President Trump directly that New York does not need federal National Guard troops in its subways, pointing to 100 more NYPD officers and state Guard troops at 35 more stations after the fatal beating of a Chinese chef.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/R211_A_Train_025.jpg/960px-R211_A_Train_025.jpg",
+   "alt": "An R211 subway train in New York City",
+   "cap": "A New York City subway train. The mayor says city police and state Guard troops are enough for the system. Photograph: Kidfly182, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "New York City Mayor Zohran Mamdani said on Wednesday that he declined the Trump administration's offer to send federal National Guard troops into the subway system, telling reporters he spoke with President Donald Trump directly and said the city does not need federal assistance.",
+    "The mayor's announcement came the same day Attorney General Todd Blanche wrote to Mamdani saying the city and state response was an insufficient solution and offering federal agents \u2014 U.S. Marshals and personnel from the FBI, the Drug Enforcement Administration and the Bureau of Alcohol, Tobacco, Firearms and Explosives. Blanche cited recent violent attacks, including the fatal beating of Liang Jie Cai, a 42-year-old Chinese immigrant known as Jacky, and urged Mamdani to ask the governor to request federal help: \u201cAll you have to do is ask.\u201d",
+    "Mamdani pointed to the surge already under way: the NYPD has added 100 officers to daily transit patrols, and Gov. Kathy Hochul is sending National Guard troops to 35 more stations, on top of more than 500 soldiers already in the system, through at least the end of the holiday season. Mamdani also apologized on Wednesday night to Asian American groups for his late response to Liang's killing, and thanked Trump for granting visas to Liang's family."
+   ],
+   "src": "Reporting summarized from CNN and the New York Post, Dec. 10, 2026.",
+   "url": "https://nypost.com/2026/12/10/us-news/mamdani-apologizes-for-late-response-to-killing-of-jacky-liang-on-nyc-subway/"
+  },
+  "huangapology": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "audio": "https://audio.yeepost.com/huangapology.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/huangapology.mp3",
+   "cat": "business",
+   "kicker": "Business \u00b7 Tech \u00b7 Nvidia",
+   "title": "Nvidia's Huang Apologizes for \u2018Poor Judgment,\u2019 Admits Chips Were Diverted to China",
+   "dek": "Jensen Huang told the House Intelligence Committee his affair with a woman U.S. officials believe was a Chinese spy and his handling of his devices were mistakes \u2014 but lawmakers from both parties said his testimony left their national security concerns unanswered.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Jensen_huang_stanford_2026-04-30_005.jpg/960px-Jensen_huang_stanford_2026-04-30_005.jpg",
+   "alt": "Nvidia chief executive Jensen Huang",
+   "cap": "Nvidia chief executive Jensen Huang. He told lawmakers his affair and his handling of his devices were mistakes. Photograph: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nvidia chief executive Jensen Huang apologized on Thursday for exercising \u201cpoor judgment about security,\u201d returning to Capitol Hill for a classified, nearly three-hour interview with the House Intelligence Committee investigating how the company's most advanced chips reached China.",
+    "In prepared opening remarks, Huang said his affair with former Megaspeed executive Alice Huang \u2014 who U.S. officials suspect of having connections to Chinese intelligence \u2014 was a serious personal mistake, and that bringing his personal devices into China and leaving them unattended around her reflected poor judgment about security. \u201cI should have been more careful,\u201d he said. \u201cI'm sorry.\u201d He also acknowledged that, regrettably, Nvidia chips have been diverted to China.",
+    "Huang unveiled a new security framework for sales of Nvidia's latest Vera Rubin chips, saying the company will now retain ownership of the hardware it supplies abroad and lease it to regional cloud providers, with periodic physical inspections. But lawmakers from both parties said the testimony did not allay their concerns: the panel's top Democrat called the affair a counterintelligence catastrophe, and the Republican chairman said he was disappointed at Huang's inability to answer questions. It was Huang's third appearance before Congress in the widening probe."
+   ],
+   "src": "Reporting summarized from the Associated Press and CNN, Dec. 10, 2026.",
+   "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress"
+  },
+  "grammyvoting": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "audio": "https://audio.yeepost.com/grammyvoting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/grammyvoting.mp3",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Grammys",
+   "title": "Grammy Final Voting Opens With Six Nigerian Acts on the Ballot",
+   "dek": "Final-round voting for the 2027 Grammys opened on Thursday, with Tems leading the African nominees on four nods and Nigerian acts holding four of the five places for Best African Music Performance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Grammy_Award_trophies_-_Kenny_Rogers_%22The_Gambler%22_%28cropped%29.jpg/960px-Grammy_Award_trophies_-_Kenny_Rogers_%22The_Gambler%22_%28cropped%29.jpg",
+   "alt": "Grammy Award trophies",
+   "cap": "Grammy Award trophies. Nigerian acts hold four of the five Best African Music Performance nominations. Photograph: prayitnophotography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Final-round voting for the 69th Grammy Awards opened on Thursday, Dec. 10, with six Nigerian acts on the ballot, and Recording Academy members have until Jan. 7 to vote. The ceremony takes place at the Crypto.com Arena in Los Angeles on Feb. 7, 2027.",
+    "Tems leads the African nominees with four nominations, including Best African Music Performance for \u201cBig Daddy\u201d and Best Global Music Album for her album. Nigerians hold four of the five places for Best Global Music Album \u2014 Davido's \u201cOriad\u00e9,\u201d Ayra Starr's \u201cStarrgirl,\u201d Tems' album and \u201cHOPE!!\u201d by Benin's Ang\u00e9lique Kidjo \u2014 with Brazil's Anitta completing the list.",
+    "Asake has two entries in Best African Music Performance, \u201cGratitude\u201d and \u201cJogodo,\u201d his song with Wizkid, facing Tems, Kidjo and Ayra Starr's \u201cAye Kan,\u201d plus King Ayisoba and Rocky Dawuni. Burna Boy is nominated for Best Global Music Performance for \u201cDai Dai\u201d with Shakira. Fans cannot vote: only Academy members decide, and nothing will be known until the ceremony."
+   ],
+   "src": "Reporting summarized from The Radar and DidiLawren, Dec. 10, 2026.",
+   "url": "https://theradar.ng/entertainment/grammy-final-round-voting-opens-on-10-december-with-six-nigerians-on-the-ballot"
+  },
   "faucitexts": {
    "time": "12:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 12:00 AM CST",
@@ -20251,6 +20401,12 @@
  },
  "lists": {
   "top": [
+   "burunditroops",
+   "unemploymentprobe",
+   "immjudges",
+   "mamdanirejects",
+   "huangapology",
+   "grammyvoting",
    "faucitexts",
    "housewarpowers",
    "grossiiran",
@@ -20963,6 +21119,8 @@
    "scotus"
   ],
   "politics": [
+   "mamdanirejects",
+   "immjudges",
    "housewarpowers",
    "faucitexts",
    "shutdowncr",
@@ -21180,6 +21338,7 @@
    "envoys"
   ],
   "business": [
+   "huangapology",
    "stocksslide",
    "huangfollow",
    "huangchips",
@@ -21263,6 +21422,7 @@
    "ford"
   ],
   "houston": [
+   "unemploymentprobe",
    "jaydengomez",
    "hisdmilesout",
    "thcstate",
@@ -21375,6 +21535,7 @@
    "foofighters"
   ],
   "world": [
+   "burunditroops",
    "grossiiran",
    "ssudanfamine",
    "hemedti",
@@ -21672,6 +21833,7 @@
    "rtxspark"
   ],
   "culture": [
+   "grammyvoting",
    "maeroep",
    "rushdieattacker",
    "donmclean",
@@ -22477,6 +22639,12 @@
   "faucitexts": 1,
   "housewarpowers": 1,
   "grossiiran": 1,
-  "lotterywins": 1
+  "lotterywins": 1,
+  "burunditroops": 1,
+  "unemploymentprobe": 1,
+  "immjudges": 1,
+  "mamdanirejects": 1,
+  "huangapology": 1,
+  "grammyvoting": 1
  }
 }
