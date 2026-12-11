@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=tpskaganstay</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>For 600,000 Venezuelans, the Reprieve Is Paused Again: Supreme Court Keeps TPS Termination in Place for Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=milwaukeedawa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>Gunfire After Friday Prayer at a Milwaukee Islamic Center: One Worshipper and the Gunman Dead, Another Person Wounded</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sanchezrelease</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>Eleven Months in Detention, Then a Judge Said Enough: A Soccer Mother Ordered Freed From ICE Custody in El Paso</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasunemploymentemergency</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>Texas Unemployment Site Still Down Friday as Maryland Declares an Emergency Over the AI-Linked Attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kongolema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Kongo Lema&#x27; — the Kongo Shines Bright: A Teacher and His Student Record the Sounds the World Has Rarely Heard</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=principal401koutage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>Nine Days Locked Out of Their Own Retirement: Principal Financial&#x27;s Cyber Outage Leaves Millions Unable to Touch Their 401(k)s</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senateshutdownstep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T16:00:00-06:00</news:publication_date>
+      <news:title>Senate Takes a Key Step Toward Averting a Midnight Shutdown — but Holds From Both Parties Still Block a Final Vote</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=fardcburundiplot</loc>
     <news:news>
       <news:publication>
