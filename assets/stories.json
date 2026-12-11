@@ -1,5 +1,56 @@
 {
  "articles": {
+  "ssudanfamine": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JUBA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 South Sudan \u00b7 Hunger",
+   "title": "Record 8.7 Million in South Sudan Face Severe Hunger as Famine Risk Looms",
+   "dek": "A new U.N.-backed hunger analysis projects a record 8.7 million South Sudanese in severe food insecurity during next year\u2019s lean season, with eight areas at risk of famine and 111,000 people facing catastrophic hunger.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SouthSudan.jpg",
+   "alt": "Map of South Sudan showing food insecurity phase classifications",
+   "cap": "The Integrated Food Security Phase Classification\u2019s map of South Sudan. Photograph: United Nations Integrated Food Security Phase Classification, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during the April-to-July 2027 lean season, the U.N. food, children\u2019s and food aid agencies said Thursday, releasing the latest Integrated Food Security Phase Classification analysis.",
+    "The projection \u2014 58 percent of the population analysed, about 900,000 more than the same season in 2026 \u2014 includes 2.78 million people in emergency conditions and 111,000 facing catastrophe, the IPC\u2019s most severe level, up from 73,000 a year earlier. About 2.2 million children under five are expected to suffer acute malnutrition, including 681,000 severely.",
+    "Eight areas in five counties \u2014 Akobo, Uror, Nyirol, Luakpiny/Nasir and Ulang \u2014 face a risk of famine between April and July 2027 under a reasonable worst-case scenario in which conflict escalates, flooding cuts off communities and humanitarian access is lost. No famine has been declared. Findings for Nyirol County are under independent review by the IPC Famine Review Committee, with conclusions expected by Dec. 22.",
+    "The agencies blamed conflict and displacement, erratic rainfall and prolonged dry spells, economic instability and declining humanitarian assistance, and warned that without an immediate scale-up of aid more families would be pushed into catastrophic hunger. The South Sudanese government said it was aware of the severity in Nyirol and was awaiting the committee\u2019s findings."
+   ],
+   "src": "Reporting summarized from UNICEF and Reuters, Dec. 10, 2026.",
+   "url": "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child",
+   "audio": "https://audio.yeepost.com/ssudanfamine.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ssudanfamine.mp3"
+  },
+  "jaydengomez": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Harris County \u00b7 Missing Child",
+   "title": "Authorities Search for Missing 12-Year-Old Last Seen on a School Bus in Northeast Harris County",
+   "dek": "Jayden Gomez, a Jones Middle School student, was last seen on a school bus in the Kenswick area wearing a gray Nike hoodie, faded blue jeans and white Nike Air Force shoes. The constable\u2019s office asks anyone with information to call 281-376-3472.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Thomas_Built_Buses_Saf-T-Liner_C2_Yellow_School_Bus.jpg/960px-Thomas_Built_Buses_Saf-T-Liner_C2_Yellow_School_Bus.jpg",
+   "alt": "A yellow school bus",
+   "cap": "A school bus. The missing boy was last seen on a school bus in northeast Harris County. Photograph: Christinac84, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Authorities are searching for 12-year-old Jayden Gomez, who was last seen on a school bus in northeast Harris County, the Harris County Precinct 4 Constable\u2019s Office said.",
+    "Gomez, a student at Jones Middle School, was last seen in the Kenswick area wearing a gray Nike hoodie, faded blue jeans and white Nike Air Force shoes. He is about 5 feet tall and weighs about 140 pounds, the constable\u2019s office said.",
+    "Anyone who has seen Jayden or has information about where he is should contact Constable Mark Herman\u2019s office immediately at 281-376-3472, the office said."
+   ],
+   "src": "Reporting summarized from KHOU 11 and Click2Houston (KPRC 2), Dec. 10, 2026.",
+   "url": "https://www.khou.com/article/news/local/texas-missing/jayden-gomez-missing-kenswick-school-bus/285-4b56182b-febf-4434-aa51-af9f2875d2a3",
+   "audio": "https://audio.yeepost.com/jaydengomez.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jaydengomez.mp3"
+  },
   "hisdmilesout": {
    "time": "10:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
@@ -20101,6 +20152,8 @@
  },
  "lists": {
   "top": [
+   "ssudanfamine",
+   "jaydengomez",
    "hisdmilesout",
    "lebanontps",
    "hemedti",
@@ -21105,6 +21158,7 @@
    "ford"
   ],
   "houston": [
+   "jaydengomez",
    "hisdmilesout",
    "thcstate",
    "texastariffs",
@@ -21216,6 +21270,7 @@
    "foofighters"
   ],
   "world": [
+   "ssudanfamine",
    "hemedti",
    "ebolacases13000",
    "mozambique54000",
@@ -22309,6 +22364,8 @@
   "hisdmilesout": 1,
   "lebanontps": 1,
   "hemedti": 1,
-  "shutdowncr": 1
+  "shutdowncr": 1,
+  "ssudanfamine": 1,
+  "jaydengomez": 1
  }
 }
