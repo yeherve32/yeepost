@@ -1,5 +1,186 @@
 {
  "articles": {
+  "fallybrussels20": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS, BELGIUM",
+   "cat": "culture",
+   "kicker": "Diaspora Hub \u00b7 Culture \u00b7 Congolese Music",
+   "title": "Fally Ipupa Closes His 20th Year With Two Brussels Nights \u2014 the Eagle Comes Home to the Diaspora",
+   "dek": "The Kinshasa-born rumba star plays ING Arena on Friday and Saturday, capping a year that took Congolese music from the Stade de France to London's O2 and a No. 1 album in France.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Fally_Ipupa_au_Cameroun_2021.jpg/960px-Fally_Ipupa_au_Cameroun_2021.jpg",
+   "alt": "Fally Ipupa performing in Cameroon in 2021",
+   "cap": "Fally Ipupa in Cameroon, 2021. Photograph: Charlyneros, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Fally Ipupa brings the celebration of twenty years of solo career to Brussels this weekend, playing the ING Arena \u2014 the former Palais 12 at Brussels Expo \u2014 on Friday and Saturday night. Promoters bill the two dates as twenty years of career, twenty years of legend, and for the Congolese diaspora in Belgium they are the homecoming at the end of an extraordinary year.",
+    "In April the Kinshasa-born singer, who came up through Koffi Olomid\u00e9's Quartier Latin before going solo in 2006, released XX, his eighth studio album, built to mark the anniversary. It reached No. 1 on France's Top Albums chart, making him, by the reporting around the release, the first African artist still living in Africa to take that place. A second, 51-track volume, XX: D\u00e9lirium, followed in September, leaning back into his rumba roots.",
+    "The live year matched the records: two historic concerts at the Stade de France in May, two nights at London's O2 Arena in October, Artist of the Year at the 2026 AFRIMMA Awards, and a film debut in Rumba Royale, chosen to represent the DR Congo at the 2027 Oscars. Brussels, where he has filled arenas before, gets the finale twice over.",
+    "For Houston's Congolese families, the meaning travels easily: rumba carried from Bandalungwa to the biggest rooms in Europe, in French and Lingala, without sanding off its roots. No setlist has been published for the Brussels nights \u2014 the classics, from Droit Chemin to Tokooos to XX, will have to speak for themselves."
+   ],
+   "src": "Reporting summarized from The Beats of Africa, RTBF and ING Arena listings, Dec. 11, 2026.",
+   "url": "https://thebeatsofafrica.com/beats-news/explore/fally-ipupa-brussels-ing-arena-two-nights/",
+   "audio": "https://audio.yeepost.com/fallybrussels20.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallybrussels20.mp3"
+  },
+  "icelocator21700": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BOSTON, MASSACHUSETTS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 ICE Detention",
+   "title": "Families Can't Find Them: Judge Gives ICE Until Tuesday to Explain Why 21,700 Detainees Vanished From the Locator",
+   "dek": "Since mid-September, people with final removal orders no longer appear in ICE's public detainee database. A Boston judge, after the government missed a deadline, wants an answer by Dec. 15.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Suffolk_County_Courthouse_Boston.jpg/960px-Suffolk_County_Courthouse_Boston.jpg",
+   "alt": "Suffolk County Courthouse in Boston, Massachusetts",
+   "cap": "The Suffolk County Courthouse in Boston. Photograph: Swampyank, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal judge in Boston has given the Department of Homeland Security until Tuesday, Dec. 15, to explain why Immigration and Customs Enforcement should not be ordered to put thousands of detained people back on its public detainee locator, Law360 reported. The order came after the government missed a filing deadline in the case, Greater Boston Legal Services v. Mullin.",
+    "According to the complaint, on or about Sept. 15 the Online Detainee Locator System stopped showing custody information for anyone with an administratively final order of removal \u2014 except at a detention center in Adelanto, California, and temporary holding sites in Minneapolis, New York City and suburban Chicago, where separate court orders require prompt listing. Using ICE's own July figures, the plaintiffs estimate about 21,700 of the 66,904 people held on an average day had final orders: roughly a third of everyone in custody, invisible to a relative or lawyer searching for them.",
+    "ICE has not publicly confirmed the policy. In September the agency told the Associated Press that people with final orders were being prioritized for deportation, and DHS said detained people have several ways to communicate with family and lawyers. The plaintiffs answer that a final order is not always the end: a person can still move to reopen a case, seek a stay of removal or petition a federal appeals court \u2014 and each step depends on counsel knowing where the client is held.",
+    "If DHS offers no reason the court accepts, one likely outcome is an order restoring final-order detainees to the locator nationwide while the case continues, as courts have already required at the four excepted sites; the government could appeal. For Houston families with a loved one in detention, the practical point is immediate: a search that returns nothing since September does not prove the person was deported or released."
+   ],
+   "src": "Reporting summarized from Law360 via Immigration Analytics and the Associated Press, Dec. 11, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/11/ice-detainee-locator-show-cause/",
+   "audio": "https://audio.yeepost.com/icelocator21700.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icelocator21700.mp3"
+  },
+  "guineanreturndays": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DENVER, COLORADO",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Third-Country Deportations",
+   "title": "'Weeks Is Not Acceptable': Judge Presses ICE to Fly the Guinean Mother Back From Ghana in Days",
+   "dek": "I.D. lived in America since she was 14, held protection from removal, and was put on a charter to a country she had never seen. On Thursday the judge demanded a timeline \u2014 and set another hearing for Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Denver%2C_Colorado_skyline.jpg/960px-Denver%2C_Colorado_skyline.jpg",
+   "alt": "The Denver, Colorado skyline",
+   "cap": "Denver, Colorado. Photograph: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal judge in Denver told the government on Thursday that bringing a deported mother back to the United States is a matter of days, not weeks. U.S. District Judge William J. Martinez pressed ICE officials for a concrete timeline to return a woman identified only as I.D., roughly a day after the Supreme Court heard arguments on sending immigrants to third countries they have no ties to.",
+    "I.D., born in Guinea, has lived in the United States since late 2001, when she arrived at 14. She works in health care, has no criminal record, and was under an order of supervision that gave her work authorization. Thirteen years ago she asked for protection because she feared for her safety in Guinea, and the government granted a withholding order, agreeing not to deport her there.",
+    "On Sept. 23, after dropping her 9-year-old child at school in Centennial, she was detained by ICE officers waiting near a gym; her attorney says uncontested filings show officers took her identification and credit cards. Within 24 hours she was moved through El Paso, Texas, and Louisiana onto a private charter flight to Ghana \u2014 a country near Guinea that she had never visited \u2014 arriving without a passport or identification. Her lawyer told the court she is not in detention in Ghana but in hiding, because she does not feel safe there.",
+    "At Thursday's hearing, a government lawyer said a parole application to bring her back was under review. Martinez answered that his order was not about approving parole but about facilitating her return immediately, noting that charter planes come back pretty empty and it would not be difficult to put her on one. An ICE official said the lack of identification made it a State Department matter and could not name who at headquarters ordered the deportation. The judge warned he would not hesitate to escalate, including ordering a top ICE chief to appear in person, and set another hearing for Monday."
+   ],
+   "src": "Reporting summarized from Colorado Public Radio via Colorado Express, Dec. 11, 2026.",
+   "url": "https://coloradoexpres.com/local-news/denver-federal-judge-orders-ice-to-return-deported-woman-to-u-s-after-ghana-flight",
+   "audio": "https://audio.yeepost.com/guineanreturndays.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/guineanreturndays.mp3"
+  },
+  "texaspowertriple": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Energy \u00b7 Data Centers",
+   "title": "Data Centers Could Triple Texas Power Demand by 2032, ERCOT Audit Finds \u2014 and Drink 4.4 Billion Gallons a Year",
+   "dek": "More than 400 proposed facilities say they could draw 180 gigawatts by 2032, against a state record of about 91. Only 18 of 362 audited projects were disqualified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/String_of_Electrical_Pylons_in_Webster%2C_Texas.jpg/960px-String_of_Electrical_Pylons_in_Webster%2C_Texas.jpg",
+   "alt": "A string of electrical pylons in Webster, Texas",
+   "cap": "Electrical pylons in Webster, Texas. Photograph: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "New data centers seeking to connect to the Texas grid say they could consume 25.8 gigawatts of electricity in 2027 \u2014 enough to power more than 6 million homes on a hot summer day, and a 28 percent jump over the state's record demand \u2014 and more than 180 gigawatts by 2032, tripling that record. The figures come from two reports ERCOT, the operator of the Texas grid, released on Thursday, built on surveys of more than 400 potential facilities.",
+    "One report summarized what medium and large data center projects could mean for the grid, water supplies and local communities, drawing on self-reported answers from 465 developers. The second audited the first batch of large projects seeking to advance toward connection \u2014 an audit the governor ordered before any were advanced. Only 18 of 362 projects failed verification and were disqualified; the remaining 344, representing 180 gigawatts of requested demand, were cleared to keep moving toward full energization.",
+    "About three-quarters of the surveyed facilities want to draw 131 gigawatts from the grid and be connected by the end of 2028. Developers say they plan to invest $4 trillion in their projects, about $1.5 trillion of it benefiting Texas companies and residents. They also report they will use about 4.4 billion gallons of water a year once fully built \u2014 with about a quarter of respondents saying they do not yet know how much water they will consume.",
+    "For Houston households, the stakes are practical: a grid asked to triple its record load in six years is a grid where summer reliability, electricity prices and water planning in fast-growing counties all become the same conversation. ERCOT stresses the numbers are what developers say they want, not a forecast of what will actually be built \u2014 but the audit cleared nearly everything put in front of it."
+   ],
+   "src": "Reporting summarized from Houston Public Media and the Texas Tribune via KEDT, Dec. 11, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-11/data-centers-could-boost-texas-energy-consumption-by-28-in-2027-and-triple-it-by-2032",
+   "audio": "https://audio.yeepost.com/texaspowertriple.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texaspowertriple.mp3"
+  },
+  "rumbamarathonkin": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Congo \u00b7 Rumba",
+   "title": "Kinshasa Throws a Three-Day Rumba Marathon for Five Years of UNESCO Heritage \u2014 Reddy Amisi Headlines Saturday",
+   "dek": "Concerts, workshops and exhibitions run Dec. 11-13 across the capital's museums, honouring Wendo, Grand Kall\u00e9, Franco, Tabu Ley and Papa Wemba.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bakolo_Music_International%2C_the_oldest_traditional_congolese_rumba_music_group_during_a_rehearsal_In_Kinshasa.jpg/960px-Bakolo_Music_International%2C_the_oldest_traditional_congolese_rumba_music_group_during_a_rehearsal_In_Kinshasa.jpg",
+   "alt": "Bakolo Music International, a traditional Congolese rumba group, rehearsing in Kinshasa",
+   "cap": "Bakolo Music International in rehearsal in Kinshasa. Photograph: Vu Prod., CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Kinshasa is celebrating five years since Congolese rumba joined UNESCO's intangible cultural heritage list with a three-day Rumba Marathon, running Friday through Sunday across the National Rumba Museum, the National Museum of the DR Congo and the contemporary art museum in Limete. The second edition of the event mixes concerts, workshops, conferences, screenings and exhibitions, and honours the pioneers \u2014 Wendo, Grand Kall\u00e9, Franco, Tabu Ley and Papa Wemba.",
+    "On Saturday night, Reddy Amisi, one of the emblematic voices of the Congolese scene, headlines a gala at the Cabaret Rumba in the heart of the capital, organized by Ba\u00eflo Canto for the anniversary. Tickets are set at $150 with a dress code, a sign of how the celebration is being staged: solemn, proud, and priced like the heritage it claims to be.",
+    "The timing is deliberate. Rumba was inscribed by UNESCO on Dec. 14, 2021, jointly for the two Congos, and this month the argument around it has turned from honour to economics: a colloquium at the University of Lubumbashi on Dec. 3-4 adopted a declaration of six commitments to build lasting value around the music, closing with a Rumba Parade concert on Dec. 5.",
+    "While Fally Ipupa fills an arena in Brussels this same weekend, Kinshasa is making the other half of the point \u2014 that the source itself is alive, taught, archived and danced at home. For the diaspora watching from Houston, it is one story told from both ends of the flight."
+   ],
+   "src": "Reporting summarized from Ouragan.cd via Rumba & Soukous Actu and Cheetah Vinyl, Dec. 11, 2026.",
+   "url": "https://rumba-soukous-blog.pages.dev/posts/2026-12-11-reddy-amisi-electrise-le-cabaret-rumba-pour-lunesco/",
+   "audio": "https://audio.yeepost.com/rumbamarathonkin.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rumbamarathonkin.mp3"
+  },
+  "africastartupshutdowns": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Africa \u00b7 Startups",
+   "title": "After the $10 Billion Boom, the Shutdowns: BBC Investigation Asks What Africa's Startup Winter Leaves Behind",
+   "dek": "Twiga, Copia, 54gene, Dash \u2014 heavily funded names have closed or entered administration. Experts now want African pension money, not just foreign venture capital, behind the next wave.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Skyline_of_Nairobi_08.jpg/960px-Skyline_of_Nairobi_08.jpg",
+   "alt": "The skyline of Nairobi, Kenya",
+   "cap": "Nairobi, Kenya. Photograph: Cynthia Omondi, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "African startups raised an estimated $10 billion in the investment boom of 2021 and 2022, according to the research firm Briter Bridges. Barely four years later, a BBC Africa investigation published Friday finds a sector reckoning with the other side of that money: heavily funded companies shut down, in administration, or scaled back, as operating costs rose, investor appetite cooled, and business models built for rapid expansion met the demand for profit.",
+    "Kenya shows the pattern clearly. A Business Daily analysis counts at least 13 Kenyan startups shut down, in administration or facing winding-up proceedings over the past five years, after collectively raising about $717 million. Twiga Foods, which built a distribution network linking farmers and suppliers to retailers, raised about $185 million before its main operating business and parent entered administration in 2026. Copia Kenya, which delivered e-commerce to rural and underserved customers, raised about $123 million, struggled with logistics, warehousing and delivery costs, and its collapse cost more than 1,000 jobs before liquidation proceedings.",
+    "The map is wider than Kenya. In Nigeria, health technology company 54gene raised about $45 million to expand African representation in genetic research, then wound down in 2023 amid financial difficulties and internal disagreements. Ghanaian fintech Dash raised about $86 million and shut down in October 2023. Vendease withdrew from Ghana rather than finance the expansion its model required. Survivors are adapting: Kenyan insurtech Lami Technologies restructured toward serving insurance agents and brokers while cutting costs.",
+    "The investigation's prescription is about who funds the next wave. Experts call for greater participation by African investors, including pension funds and insurers, which the OECD figures cited put at about $775 billion in collective assets \u2014 most of it parked in traditional instruments. For diaspora readers who send money home and sometimes invest it, the lesson is plain: a big funding round is not a business, and the companies still standing are the ones that learned to earn revenue before the cheap money ran out."
+   ],
+   "src": "Reporting summarized from a BBC Africa investigation via iPulse24, Dec. 11, 2026.",
+   "url": "https://www.ipulse24.com/africas-10-billion-startup-boom-faces-test-as-major-companies-shut-down/",
+   "audio": "https://audio.yeepost.com/africastartupshutdowns.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africastartupshutdowns.mp3"
+  },
+  "hisdbasketballclassic": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 Basketball",
+   "title": "A New Tradition Honors Two HISD Basketball Legends as the Season Tips Off",
+   "dek": "Houston ISD hosted the inaugural Clarence Stubblefield/Doc Evans Basketball Classic, bringing its players together for more than a night of competition.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Randolph_High_School_Ro-Hawks_basketball_130111-F-NX489-114.jpg/960px-Randolph_High_School_Ro-Hawks_basketball_130111-F-NX489-114.jpg",
+   "alt": "High school basketball players in action",
+   "cap": "High school basketball in Texas. Photograph: Petty Officer 2nd Class Joshua Rodriguez, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "To kick off the 2026-2027 basketball season, Houston ISD hosted the inaugural Clarence Stubblefield/Doc Evans Basketball Classic, the Houston Defender reported on Friday. The event brought together HISD basketball players for more than just a night of competition: it gave the district an opportunity to recognize two influential figures in its basketball history, and to put their names on a tradition meant to return every year.",
+    "The timing gives the gesture weight. HISD is a district in transition \u2014 its state-appointed board accepted Superintendent Mike Miles's resignation on Thursday night and named Chief of Schools Kasey Bailey interim superintendent, with elected trustees expected to regain voting power in the coming weeks. A classic named for the coaches and mentors who built the district's game is, among other things, a statement about what stays constant while leadership changes.",
+    "For Houston families \u2014 including the diaspora families whose children fill HISD gyms from the southwest side to the East End \u2014 school basketball is one of the places the city actually meets itself. Naming the season's opening classic for two legends tells young players that the program they are joining has a lineage, and that the people who built it are remembered by name."
+   ],
+   "src": "Reporting summarized from the Houston Defender, Dec. 11, 2026.",
+   "url": "https://spotontexas.com/gulf-coast/5593874/a-new-tradition-honors-two-hisd.html",
+   "audio": "https://audio.yeepost.com/hisdbasketballclassic.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdbasketballclassic.mp3"
+  },
   "usafricadeals59": {
    "time": "11:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 11:00 AM CST",
@@ -22117,6 +22298,13 @@
  },
  "lists": {
   "top": [
+   "fallybrussels20",
+   "icelocator21700",
+   "guineanreturndays",
+   "texaspowertriple",
+   "rumbamarathonkin",
+   "africastartupshutdowns",
+   "hisdbasketballclassic",
    "usafricadeals59",
    "congodelist",
    "iccdrcseat",
@@ -22902,6 +23090,8 @@
    "scotus"
   ],
   "politics": [
+   "guineanreturndays",
+   "icelocator21700",
    "venezuelatps",
    "frpparoleend",
    "organprocurement",
@@ -23127,6 +23317,7 @@
    "envoys"
   ],
   "business": [
+   "africastartupshutdowns",
    "saduraloffer",
    "mamamoney26",
    "congodelist",
@@ -23228,6 +23419,8 @@
    "ford"
   ],
   "houston": [
+   "hisdbasketballclassic",
+   "texaspowertriple",
    "blacktexansbills",
    "waymohouston70",
    "texasnuclearuh",
@@ -23670,6 +23863,8 @@
    "rtxspark"
   ],
   "culture": [
+   "rumbamarathonkin",
+   "fallybrussels20",
    "newmusicfridaydec11",
    "davidoohbebe",
    "motherlandlagos",
@@ -24562,6 +24757,13 @@
   "waymohouston70": 1,
   "blacktexansbills": 1,
   "mamamoney26": 1,
-  "saduraloffer": 1
+  "saduraloffer": 1,
+  "fallybrussels20": 1,
+  "icelocator21700": 1,
+  "guineanreturndays": 1,
+  "texaspowertriple": 1,
+  "rumbamarathonkin": 1,
+  "africastartupshutdowns": 1,
+  "hisdbasketballclassic": 1
  }
 }
