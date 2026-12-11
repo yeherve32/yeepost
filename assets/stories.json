@@ -1,5 +1,161 @@
 {
  "articles": {
+  "frpparoleend": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Family Reunification",
+   "title": "Family Reunification Parole Ends Today for Seven Countries, Including Haiti \u2014 and the 60-Day Notices Are Coming",
+   "dek": "The Department of Homeland Security is terminating the parole programs for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans and Salvadorans as of Friday, December 11. Nothing ends for an individual today: parole runs out 60 days after each person's own termination notice, unless a green-card application was already on file.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jacob_K._Javits_Federal_Office_Building%2C_Manhattan%2C_New_York_%287237338684%29.jpg/960px-Jacob_K._Javits_Federal_Office_Building%2C_Manhattan%2C_New_York_%287237338684%29.jpg",
+   "alt": "The Jacob K. Javits Federal Office Building in Manhattan, home to a USCIS field office",
+   "cap": "The Jacob K. Javits Federal Office Building in Manhattan, which houses a USCIS field office. Photograph: Ken Lund, Creative Commons, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Department of Homeland Security is terminating the Family Reunification Parole programs on Friday, December 11, 2026, covering nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras and their immediate family members, according to a Federal Register notice published Friday.",
+    "The programs \u2014 the Cuban process from 2007, the Haitian process from 2014, and the five added in 2023 \u2014 let certain people with approved family petitions enter the United States and wait here for an immigrant visa to become available. USCIS estimates about 12,300 people still held a valid initial grant of parole as of June.",
+    "No one's parole ends on December 11 itself. USCIS says it will send individual termination notices, and parole for each affected person ends 60 days after the date on that notice. Anyone who properly filed Form I-485, the green-card application, so that USCIS received it on or before December 11 keeps parole while that application is pending.",
+    "The new notice replaces a December 2025 termination that a federal judge in Boston blocked in January, and it answers that ruling point by point with individual written notices and the 60-day runway. Work authorization tied to the parole is also being revoked under the notice. Families who came through these programs should watch their USCIS account and mail closely, because the 60-day clock runs from the individual notice, not from Friday."
+   ],
+   "src": "Reporting summarized from the Federal Register notice 2026-25224 and the USCIS announcement, Dec. 11, 2026.",
+   "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+   "audio": "https://audio.yeepost.com/frpparoleend.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/frpparoleend.mp3"
+  },
+  "congoidcard": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Kinshasa \u00b7 National ID",
+   "title": "Congo Is Getting a National ID Card at Last: Ghana's Margins Group Wins a 15-Year Deal, Registration Starts in Kinshasa This Month",
+   "dek": "After more than three decades without an official identity document, the Democratic Republic of Congo has signed a 15-year partnership with the company behind Ghana's Ghana Card. The first card is free, and enrollment begins with a Kinshasa pilot in December.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Monument_de_l%27unit%C3%A9_nationale_RD_Congo.jpg/960px-Monument_de_l%27unit%C3%A9_nationale_RD_Congo.jpg",
+   "alt": "The National Unity Monument at Place Royale in the Gombe commune of Kinshasa",
+   "cap": "The National Unity Monument at Place Royale in Gombe, Kinshasa. Photograph: Fiston bamela, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Democratic Republic of Congo has chosen Ghana's Margins ID Group as its partner to build a national identification system, under a 15-year public-private partnership with the Office National d'Identification de la Population, known as ONIP, Ghanaian and Congolese outlets reported this week.",
+    "Through its subsidiary MIDSA, Margins will design, build, finance and co-operate the biometric system before eventually transferring it to the Congolese state, which keeps sovereignty over the population register and citizens' personal data. Margins built Ghana's national ID, the Ghana Card, which has registered more than 92 percent of Ghana's adults, and launched The Gambia's unified system in June.",
+    "Registration is scheduled to begin in Kinshasa this month with a national launch and a pilot, then expand across the provinces in phases. Every eligible Congolese citizen is to receive a first national identity card free of charge \u2014 ending more than three decades in which Congo had no official state-issued document proving a citizen's identity.",
+    "For the diaspora, the practical questions are still open: exact enrollment sites, opening dates and the documents required have not yet been announced, and nothing yet says how Congolese living abroad \u2014 including in Houston \u2014 will register. The agreement itself was signed on June 1, with a financing agreement for the central site following on October 21."
+   ],
+   "src": "Reporting summarized from the Ghanaian Times, MyJoyOnline and Biometric Update, Dec. 2026.",
+   "url": "https://ghanaiantimes.com.gh/margins-id-group-secures-15-year-drc-national-id-contract/",
+   "audio": "https://audio.yeepost.com/congoidcard.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoidcard.mp3"
+  },
+  "nigeriasapolice": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG, SOUTH AFRICA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 South Africa",
+   "title": "Nigeria Accuses South African Police of Killing Its Citizen and Demands Justice \u2014 Again",
+   "dek": "Consul General Ninikanwa Okey-Uche says Peter Nonso Nnondu was shot while fleeing across a river after a drug search that found nothing, and that 120 Nigerians have been killed in South Africa in four years with no one brought to justice. South African police say an inquest is open and the cause of death is not yet established.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Johannesburg_view_topofCC_02.jpg/960px-Johannesburg_view_topofCC_02.jpg",
+   "alt": "A view over Johannesburg, South Africa, from the Carlton Centre",
+   "cap": "Johannesburg seen from the Carlton Centre. Photograph: Adamina, Creative Commons, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigeria has accused South African police of killing one of its citizens during a drug-related arrest and is demanding that those responsible be brought to justice, the Nigerian High Commission said this week, in reporting carried by BBC News Africa and the Ghanaian Times.",
+    "Consul General Ninikanwa Okey-Uche said Peter Nonso Nnondu was arrested in Mthatha, in the Eastern Cape, on suspicion of possessing drugs, but that none were found on him. She said officers told him to drive to a police station for verification of his vehicle; fearing detention, he got out of the car and tried to flee across a river, and officers shot him dead. His body was found floating in the Mthatha River three days later, and a case has been opened at Madeira Police Station.",
+    "South African police have confirmed a body was recovered from the river and say an inquest docket is open, with a post-mortem still to establish the cause of death \u2014 so Nigeria's account of a police shooting is not yet confirmed by forensic findings.",
+    "The death lands amid rising tension over xenophobic violence and protests demanding that undocumented migrants leave South Africa. Okey-Uche said at least 120 Nigerians have been killed in the country over the last four years and not one person has been brought to justice \u2014 a figure from the High Commission that has not been independently verified. The consulate urged Nigerians in South Africa to stay calm and let diplomatic and legal processes run."
+   ],
+   "src": "Reporting summarized from BBC News Africa via the Ghanaian Times and the Dawn Herald, Dec. 10-11, 2026.",
+   "url": "https://ghanaiantimes.com.gh/nigeria-seeks-justice-over-citizen-killed-by-south-african-police/",
+   "audio": "https://audio.yeepost.com/nigeriasapolice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriasapolice.mp3"
+  },
+  "saminenoabena": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Ghana",
+   "title": "Samini Is Back for December: Ghana's Dancehall Veteran Drops 'ENO ABENA'",
+   "dek": "The new single, produced by Mix Master Garzy and released Friday through DogSled Music Group, blends Samini's old Batman identity with his current sound \u2014 and he has teased it as a potential Christmas hit.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Emmanuel_Andrews_Sammini_2.jpg/960px-Emmanuel_Andrews_Sammini_2.jpg",
+   "alt": "Ghanaian dancehall artist Samini on stage",
+   "cap": "Samini on stage. Photograph: Esthee2010, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ghanaian dancehall and reggae veteran Samini released a new single, 'ENO ABENA', on Friday, December 11, through DogSled Music Group, the partner behind his newly launched Samini Music imprint.",
+    "The track, produced by Mix Master Garzy, runs just under three minutes. Samini had hinted it would blend elements of his former Batman identity with his current Samini sound, and teased it as a potential Christmas hit \u2014 raising expectations among fans eager to hear that older side of the dancehall veteran again. He has not said who Abena is.",
+    "The release follows his ORIGIN8A album and singles such as 'CHAANA' and 'Far Away', and it lands in a crowded Ghanaian New Music Friday, alongside new work from Sarkodie, Kwesi Arthur, Yaw Tog and Kweku Smoke.",
+    "'ENO ABENA' is out now on Audiomack, Spotify, Apple Music and other streaming platforms."
+   ],
+   "src": "Reporting summarized from Ghanamotion, Halmblog and AfroYard, Dec. 11, 2026.",
+   "url": "https://www.ghanamotion.com/samini-eno-abena/",
+   "audio": "https://audio.yeepost.com/saminenoabena.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/saminenoabena.mp3"
+  },
+  "globalselloff": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "business",
+   "kicker": "Business \u00b7 Markets \u00b7 AI",
+   "title": "The Sell-Off Goes Global: Asia and Europe Fall After the Dow's Near-1,600-Point Drop",
+   "dek": "South Korea's Kospi tumbled 5.4 percent and Japan's Nikkei lost 3.8 percent on Friday as fears grew that the Federal Reserve's rate path could derail the AI boom that has powered the bull market.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Korea_exchange.JPG/960px-Korea_exchange.JPG",
+   "alt": "The Korea Exchange building in Busan, South Korea",
+   "cap": "The Korea Exchange in Busan. Photograph: hyolee2, Creative Commons, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A sell-off in global tech stocks continued on Friday, as growing concerns that the Federal Reserve could derail the AI bonanza weighed on markets from Seoul to Frankfurt, CNN reported.",
+    "Major indexes in Asia fell sharply, following a Thursday sell-off in the United States that sent the Dow tumbling nearly 1,600 points. South Korea's Kospi \u2014 dominated by memory chip makers SK Hynix and Samsung \u2014 tumbled 5.4 percent, while Japan's Nikkei 225 lost 3.8 percent. Europe's benchmark Stoxx 600 was trading about 1.3 percent lower, and U.S. stock futures were roughly flat early Friday after cutting bigger losses.",
+    "The Federal Reserve raised interest rates on Wednesday and indicated further hikes in 2027 to tame stubborn inflation. Nvidia, the roughly $3 trillion company at the center of the AI boom, was up slightly in pre-market trading Friday after falling 5.5 percent Thursday, effectively erasing all its gains since chief executive Jensen Huang was reinstated.",
+    "For Houston families watching retirement accounts and remittance budgets alike, the week is a reminder that the same AI trade that lifted portfolios all year can reverse fast when rates and scandal hit at once."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/globalselloff.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/globalselloff.mp3"
+  },
+  "cubaexileoffer": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HAVANA, CUBA",
+   "cat": "world",
+   "kicker": "World \u00b7 Cuba \u00b7 United States",
+   "title": "Washington Is Pressing Cuba's Leaders to Accept Exile in T\u00fcrkiye \u2014 or Risk Military Action, the Times Reports",
+   "dek": "Between three and six senior Cuban figures, including President Miguel D\u00edaz-Canel and Ra\u00fal Castro, have reportedly been approached. Havana's leaders do not want to leave and doubt the threat is credible, and neither government has confirmed the account.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitolio_%28Cuba%2C_La_Habana%2C_2017%29.jpg/960px-Capitolio_%28Cuba%2C_La_Habana%2C_2017%29.jpg",
+   "alt": "The Capitolio building in Havana, Cuba",
+   "cap": "The Capitolio in Havana. Photograph: Jan Almeida B., CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Trump administration is pressing several of Cuba's top officials to accept exile in T\u00fcrkiye and has signaled the United States could use military force if they refuse, The New York Times reported on Friday, citing multiple people familiar with the outreach.",
+    "The proposal was reportedly made to between three and six senior figures, including President Miguel D\u00edaz-Canel, former president Ra\u00fal Castro, and Ra\u00fal Guillermo Rodr\u00edguez Castro, a grandson of Ra\u00fal Castro who serves as an envoy. The military option officials have pointed to would resemble this year's operation in Venezuela, in which U.S. special operations forces captured President Nicol\u00e1s Maduro and brought him to the United States for prosecution.",
+    "The plan has run into significant obstacles, the report said: Cuba's leaders do not want to leave and believe the threat of force lacks credibility while the United States is at war with Iran and domestic political support is in question. Current and former U.S. officials told the newspaper Havana has signaled at least one official is willing to leave Cuba, though not necessarily for T\u00fcrkiye.",
+    "President Trump said on December 8 there is 'a good chance' Cuba's government could be overthrown and that Havana is talking to Washington. No invasion order has been reported, and neither the U.S. nor the Cuban government has publicly confirmed the exile account, which currently rests on the Times' reporting alone."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 11, 2026.",
+   "url": "https://gsmglobalnews.com/ja/article/d20261211-cubaexile1.html",
+   "audio": "https://audio.yeepost.com/cubaexileoffer.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cubaexileoffer.mp3"
+  },
   "congounchina": {
    "time": "6:00 AM CST",
    "stamp": "Dec 11, 2026 \u00b7 6:00 AM CST",
@@ -21226,6 +21382,12 @@
  },
  "lists": {
   "top": [
+   "frpparoleend",
+   "congoidcard",
+   "nigeriasapolice",
+   "saminenoabena",
+   "globalselloff",
+   "cubaexileoffer",
    "congounchina",
    "nigeriainec2027",
    "ghanatextilepark",
@@ -21977,6 +22139,7 @@
    "scotus"
   ],
   "politics": [
+   "frpparoleend",
    "organprocurement",
    "randpaulstock",
    "jackyliang",
@@ -22200,6 +22363,7 @@
    "envoys"
   ],
   "business": [
+   "globalselloff",
    "sacryptolicences",
    "ghanatextilepark",
    "kenyachinaexports",
@@ -22408,6 +22572,9 @@
    "foofighters"
   ],
   "world": [
+   "cubaexileoffer",
+   "nigeriasapolice",
+   "congoidcard",
    "nigeriainec2027",
    "congounchina",
    "eucotedivoire",
@@ -22715,6 +22882,7 @@
    "rtxspark"
   ],
   "culture": [
+   "saminenoabena",
    "kaywisemoney",
    "tempoevoice",
    "blaqbonezdeluxe",
@@ -23569,6 +23737,12 @@
   "sacryptolicences": 1,
   "tempoevoice": 1,
   "kaywisemoney": 1,
-  "organprocurement": 1
+  "organprocurement": 1,
+  "frpparoleend": 1,
+  "congoidcard": 1,
+  "nigeriasapolice": 1,
+  "saminenoabena": 1,
+  "globalselloff": 1,
+  "cubaexileoffer": 1
  }
 }
