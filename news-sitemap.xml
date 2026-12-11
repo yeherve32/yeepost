@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ebolacases13000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s Ebola Cases Pass 13,000 as Death Toll Nears 6,500 and Fighting Blocks the Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=carflight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
+      <news:title>U.S. Deportation Flight Carrying Iranians and Afghans Leaves for Central African Republic</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=thcstate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
+      <news:title>Texas Regulators Say They Will Not Enforce Friday&#x27;s Federal THC Ban</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=goldcup2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
+      <news:title>Gold Cup Returns to Houston in 2027, With Matches at Reliant and Shell Energy Stadiums</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=maeroep</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
+      <news:title>South Africa&#x27;s Maero Steps Out Solo With Six-Track Amapiano EP &#x27;Paradise&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=luciodate</loc>
     <news:news>
       <news:publication>
@@ -2903,83 +2958,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T22:00:00-06:00</news:publication_date>
       <news:title>“Nakupenda” Leads the Soundtrack of Nigeria&#x27;s Owambe Parties in Spotify Wrapped 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ophydra</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Houston Task Force Seizes Record 468 Tonnes of Meth Chemicals Bound for Cartels</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drcfrench13</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>DR Congo Frees 13 French Nationals Held in Mining Probe; Two Still Detained</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hidalgo8</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Lawyers Demand Release of 8-Year-Old Girl Held 400 Miles From Family After ICE Arrest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=vevoshutdown</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Vevo to Shut Down After 17 Years; Music Videos Stay on YouTube</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=riyadhblast</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Missile Strikes Central Riyadh After Houthis Warn Tower; 13 Injured</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=vandyketrial</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Soldier&#x27;s Maduro-Raid Betting Trial Opens in Manhattan; Defense Says Bets Relied on Public Information</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=iranwardeal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
-      <news:title>Senate Democrats Say Deal Near With White House to Cut Off Iran War Funds</news:title>
     </news:news>
   </url>
 </urlset>
