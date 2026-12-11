@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=eisenkotwin</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>Eisenkot Sworn In as Israel&#x27;s Prime Minister as Knesset Votes Netanyahu Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=almendarez</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>Second Man Convicted in Killing of Deputy Almendarez Gets Life Without Parole</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tpsscotus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>Trump Asks Supreme Court to Halt Protections for Hundreds of Thousands of Venezuelans</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kidjomorehope</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>Angélique Kidjo Announces &#x27;MORE HOPE!!&#x27; Deluxe Edition, Now the Most Grammy-Nominated African Artist Ever</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=donmclean</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>&#x27;American Pie&#x27; Singer Don McLean Dies at 81</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=iranvoterebuke</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>House Votes to Rebuke Trump&#x27;s Iran War as Four Republicans Break Ranks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumcrimeorder</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
+      <news:title>Trump Signs Violent-Crime Order, Creating a Federal Task Force in 25 Cities</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=i45griggs</loc>
     <news:news>
       <news:publication>
@@ -2870,61 +2947,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T19:00:00-06:00</news:publication_date>
       <news:title>Trump Declares 2009 Fort Hood Shooting an Act of Terrorism, Raising Death Toll to 14</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tinubustatepolice</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
-      <news:title>Tinubu Signs State Police Into Law, Ending Decades of Federal-Only Policing in Nigeria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uaersfmercenaries</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
-      <news:title>UAE Trained Colombian Mercenaries Fighting for Sudan&#x27;s RSF and Gave Them Orders, Human Rights Watch Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ummslal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
-      <news:title>Qatari Gas Carrier Struck and Set Ablaze in the Strait of Hormuz; Qatar Blames Iran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=acafraud730</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
-      <news:title>31 Foreign Nationals Charged in $730 Million Obamacare Enrollment Fraud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hornbills</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00-06:00</news:publication_date>
-      <news:title>House Bills Would Trade U.S. Farm and Mineral Deals for Peace in the Horn of Africa</news:title>
     </news:news>
   </url>
 </urlset>
