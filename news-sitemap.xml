@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=luciodate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Texas Sets April 8 Execution Date for Melissa Lucio Despite Innocence Claims</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texastariffs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Trump&#x27;s Tariffs Have Cost Texas $47 Billion Since March 2025, Analysis Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=visavetting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Trump Orders Tougher Vetting for Visa Applicants, Targeting &#x27;Hostility Toward Americans&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rushdieattacker</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Salman Rushdie&#x27;s Attacker Gets 10 More Years in Federal Prison</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=huangfollow</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Lawmakers Call Huang&#x27;s Testimony a &#x27;Counterintelligence Catastrophe&#x27; as Nvidia Chief Apologizes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=stocksslide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
+      <news:title>Stocks Plunge as Fed&#x27;s Rate Path and AI Funding Fears Rattle Wall Street</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=icedas</loc>
     <news:news>
       <news:publication>
@@ -2914,50 +2980,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T21:00:00-06:00</news:publication_date>
       <news:title>Senate Democrats Say Deal Near With White House to Cut Off Iran War Funds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=whocongoebola</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:00:00-06:00</news:publication_date>
-      <news:title>WHO Warns Fighting in Eastern Congo Risks a Surge in Ebola Cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dfccongorefinery</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:00:00-06:00</news:publication_date>
-      <news:title>U.S. Backs a Congolese-Owned Copper and Cobalt Refinery in Lualaba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=elpasohungerstrike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:00:00-06:00</news:publication_date>
-      <news:title>Weeklong Hunger Strike Under Way at El Paso ICE Center, Detainees Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bessentiran</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:00:00-06:00</news:publication_date>
-      <news:title>Bessent Says Iran Is in a Depression and the Next 100 Days Will Be &#x27;a Reckoning&#x27;</news:title>
     </news:news>
   </url>
 </urlset>
