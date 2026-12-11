@@ -1,5 +1,213 @@
 {
  "articles": {
+  "fardcburundiplot": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA, DR CONGO",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Diaspora Hub \u00b7 Peace Process",
+   "title": "Kinshasa Says Kabila's Rebels Plan to Attack Burundi \u2014 Hours After They Claimed Its Neutrality",
+   "dek": "The Congolese army says intelligence points to a plot discussed in Kigali to strike Burundi from Congolese soil. It offered no public evidence, and neither Rwanda nor the rebels had responded \u2014 but the charge lands as fighting closes on Uvira.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/2010-03-07-Kinshasa_depuis_Brazzaville.jpg/960px-2010-03-07-Kinshasa_depuis_Brazzaville.jpg",
+   "alt": "Kinshasa seen across the Congo River from Brazzaville",
+   "cap": "Kinshasa from Brazzaville. Photograph: Karin Lakeman, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Congo's army says it has credible intelligence of a plan by the Front for the Refoundation of the Nation and its AFC-M23 allies to attack neighboring Burundi from Congolese territory. In a statement issued in Kinshasa, army spokesman Maj. Gen. Sylvain Ekenge tied the alleged plot to Rwanda and to rebels led by former president Joseph Kabila, saying it was discussed last weekend in Kigali, where senior Rwandan official Gen. James Kabarebe allegedly gave instructions and warned that a war entering Burundi would spill back into Rwanda.",
+    "The accusation is the mirror image of the rebels' own claim a day earlier that Burundi had promised them neutrality. Kinshasa connects its charge to strikes on Mutarule, Bwegera, Luvungi and Kamanyola in the Ruzizi plain, which it says were fired from inside Congo, not from Burundi, in response to rebel offensives. The rebels, for their part, accuse Burundi of combat-drone strikes around Minembwe and say a Burundian drone crashed at Kiliba.",
+    "The weakest point is proof. The army statement presents no public evidence of the Kigali meeting or the plan, and neither Rwanda nor Kabila had responded, so the allegation stands untested. Burundi's army has separately denied that its soldiers fired into Congo near the Kamanyola-Luvungi bridge.",
+    "For Congolese families in Houston, the danger is escalation by accusation. Burundian troops fight alongside Kinshasa, at least 1,725 people have crossed from the Uvira area into Burundi since November 30, and the International Contact Group has already demanded the rebels halt their advance on Uvira. A claimed cross-border plot, believed or not, gives every capital a reason to harden."
+   ],
+   "src": "Reporting summarized from The Informer (Uganda) with additional Associated Press reporting, Dec. 11, 2026.",
+   "url": "https://www.informer.co.ug/tension-mounts-as-drc-reveals-a-plan-by-rebels-to-attack-burundi/",
+   "audio": "https://audio.yeepost.com/fardcburundiplot.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fardcburundiplot.mp3"
+  },
+  "tigrayhrw62": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ADDIS ABABA, ETHIOPIA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Africa \u00b7 Ethiopia",
+   "title": "In Tigray, a Market at Noon, Then Two Days of Shells: Rights Group Counts at Least 62 Civilian Casualties",
+   "dek": "Human Rights Watch says Ethiopian and allied forces shelled Alamata and Maichew in late September without distinguishing homes from military targets, and that Tigrayan forces also fired into populated areas. Both sides were asked to respond. Neither did.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Landscape_With_Sunflowers%2C_Tigray_Region%2C_Northern_Ethiopia_%283133343323%29.jpg/960px-Landscape_With_Sunflowers%2C_Tigray_Region%2C_Northern_Ethiopia_%283133343323%29.jpg",
+   "alt": "A sunflower landscape in the Tigray region of northern Ethiopia",
+   "cap": "Tigray region, northern Ethiopia. Photograph: A. Davey, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "At least 62 civilians were killed or wounded when Ethiopian government and allied forces shelled the southern Tigray towns of Alamata and Maichew in late September, Human Rights Watch said Friday, calling for the attacks to be investigated as possible war crimes. The group based its findings on remote interviews with 31 witnesses and three aid and medical workers, plus satellite imagery, photographs and video.",
+    "In Alamata, an artillery strike hit a busy market around midday on September 26, killing at least eight people. Residents and health workers told investigators at least 44 civilians died over two days of shelling before Ethiopian forces captured the town on September 28. The next day, Tigray People's Liberation Front forces fired heavy artillery into a populated neighborhood \u2014 an attack the group says should also be investigated as indiscriminate.",
+    "In Maichew, about 61 kilometers north, residential areas were shelled on September 28 and 29. A doctor at Lemlem Karl Hospital said the facility received 21 civilian casualties, including six deaths, while restrictions on medical supplies and a suspended regional budget hampered treatment.",
+    "The fighting, which resumed in August and widened in September, has undermined the 2022 Pretoria peace agreement. Human Rights Watch sent its preliminary findings to the Ethiopian government and the TPLF on December 7 and received no response. For Ethiopia's diaspora, including families in Houston, the report is another documented minimum \u2014 not a full toll \u2014 from a war that has again closed in on civilians."
+   ],
+   "src": "Reporting summarized from Addis Standard and Reuters reporting of Human Rights Watch, Dec. 11, 2026.",
+   "url": "https://addisstandard.com/hrw-says-ethiopian-forces-tplf-shelling-killed-and-wounded-at-least-62-civilians-in-two-tigray-towns-calls-attacks-possible-war-crimes/",
+   "audio": "https://audio.yeepost.com/tigrayhrw62.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tigrayhrw62.mp3"
+  },
+  "ethiopiabondvote": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "ADDIS ABABA, ETHIOPIA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Economy \u00b7 Ethiopia",
+   "title": "Ethiopia's Bondholders Decide Today Whether Three Years of Default End",
+   "dek": "Holders of the defaulted $1 billion Eurobond must accept $880 million in new 6.15 percent bonds due in 2029, plus cash for missed coupons. If 75 percent consent, settlement follows on December 18.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/AddisView_%28cropped%29.jpg/960px-AddisView_%28cropped%29.jpg",
+   "alt": "A view of Addis Ababa, Ethiopia",
+   "cap": "Addis Ababa, Ethiopia. Photograph: DaneyWiki, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ethiopia's long debt standoff reaches its deadline Friday. Holders of the country's defaulted $1 billion Eurobond, originally due in December 2024, have until 5 p.m. New York time to accept an exchange into $880 million of new amortizing bonds maturing July 15, 2029 \u2014 a 12 percent cut in principal, at a 6.15 percent coupon, with about $99 million in cash covering three missed coupons.",
+    "The exchange needs consent from holders of at least 75 percent of the principal to bind everyone. An ad hoc creditor committee representing roughly 45 percent had already signaled support, and settlement is targeted for December 18, with a December 31 longstop date. Fitch on December 9 gave the proposed bond an expected B-minus rating while keeping Ethiopia itself at Restricted Default, promising an upgrade only on success.",
+    "Ethiopia missed a coupon in December 2023 and has restructured under the G20 Common Framework since. Success would end the standalone default on its only international bond and reopen a path \u2014 slowly \u2014 to commercial markets. Failure leaves the default in place and Addis Ababa shut out until creditors agree again.",
+    "For the diaspora, the vote is not abstract. A normalized rating shapes the cost of everything from imports to the remittance economy, and the new-money warrants attached to the deal give holders rights in a future bond of up to $1 billion. Whether creditors take the haircut will be announced, the ministry says, as soon as practicable after the deadline."
+   ],
+   "src": "Reporting summarized from the Ethiopian Ministry of Finance announcement, Fitch Ratings and Capital Ethiopia reporting, Dec. 11, 2026.",
+   "url": "https://brics24.news/ethiopia-eurobond-exchange-deadline-11-december-880m-new-bonds-6-15/",
+   "audio": "https://audio.yeepost.com/ethiopiabondvote.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ethiopiabondvote.mp3"
+  },
+  "farmbillsnap": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Food \u00b7 Congress",
+   "title": "The House Passes a Farm Bill at Last \u2014 and Delays Steep Food-Stamp Cuts for Two Years",
+   "dek": "The 376-to-43 vote sends the first full farm bill since 2018 toward the Senate. For Houston families on SNAP, the headline is time: cost-shifting cuts passed in 2025 are postponed, not repealed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Wheat_On_Sunset_%28163435719%29.jpeg/960px-Wheat_On_Sunset_%28163435719%29.jpeg",
+   "alt": "Wheat in a field at sunset",
+   "cap": "Wheat at sunset. Photograph: Florian Reveillion, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "For the first time in nearly a decade, both chambers of Congress are poised to send a farm bill to the president. The House passed the bipartisan legislation 376 to 43 on Friday, and the Senate is expected to take it up next week. The last full farm bill passed in 2018; its programs have run on temporary extensions since 2023.",
+    "For everyday households, the central provision is a two-year delay in dramatic reductions to the Supplemental Nutrition Assistance Program, or SNAP. Those cuts, shifting program costs onto states, were enacted in 2025 as part of the so-called One Big, Beautiful Bill Act. Postponing them was a major Democratic win \u2014 and a source of revolt among conservative hardliners who called it a reversal of a key Republican victory.",
+    "The bill also carries hundreds of billions of dollars for farmer aid such as crop insurance, mandatory country-of-origin labeling for certain beef products, and year-round E15 gasoline \u2014 the last pitting corn growers against the petroleum industry, with Texas Rep. Chip Roy securing a later vote that could reverse it.",
+    "In Houston, where diaspora families stretch grocery budgets against rent and remittances, two years is real money and real planning room. But a delay is not a repeal: the cost shift returns unless a future Congress acts, and states, including Texas, will eventually have to decide how much of the bill they can carry."
+   ],
+   "src": "Reporting summarized from USA TODAY, Dec. 11, 2026.",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/11/farm-bill-passes-house-snap-cuts-delayed/93189472007/",
+   "audio": "https://audio.yeepost.com/farmbillsnap.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/farmbillsnap.mp3"
+  },
+  "kyivgeneral": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KYIV, UKRAINE",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine War",
+   "title": "A General Killed by a Car Bomb in Kyiv, 25 Dead on Buses in Zaporizhzhia \u2014 as Washington and Moscow Announce Holiday Ceasefires",
+   "dek": "Ukraine blamed Russia for one of the highest-profile assassinations of the war. The same day, Trump and Putin agreed to two temporary truces around the New Year. Kyiv has not confirmed them.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/TroieshchynaSkyline.jpg/960px-TroieshchynaSkyline.jpg",
+   "alt": "The Troieshchyna skyline in Kyiv, Ukraine",
+   "cap": "Kyiv, Ukraine. Photograph: Skoropadsky, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ukrainian authorities blamed Moscow after a car bombing in Kyiv killed Brig. Gen. Serhii Sirchenko and three others on Friday, in what appears to be one of the highest-profile Russian assassinations of the war. Two of the other victims were also in the military and the fourth was a former National Guard member. Prosecutors classified the explosion as a terrorist attack, and the security service opened a criminal investigation.",
+    "The same day, officials said at least 25 people were killed in Zaporizhzhia when a municipal bus and a minibus were hit in two separate Russian attacks. President Volodymyr Zelensky called the bus attack barbaric. Overnight air raids elsewhere killed at least five people and injured 18, and Moscow said its air defenses repelled 22 drones over the capital.",
+    "Against that backdrop, Washington and Moscow announced two temporary holiday ceasefires after a call between President Donald Trump and President Vladimir Putin: December 31 to just after midnight on January 2, and January 6 to just after midnight on January 8. Kyiv had yet to confirm. Trump then spoke with Zelensky for about 50 minutes, with Secretary of State Marco Rubio and envoys Jared Kushner and Steve Witkoff present.",
+    "The sequence captures the war's two tracks at once \u2014 assassination and mass-casualty strikes on the ground, truce announcements on the phone. Whether the holiday pauses hold, and whether Kyiv accepts terms negotiated without it, will decide if Friday was a turning point or another day of escalation dressed as diplomacy."
+   ],
+   "src": "Reporting summarized from CNN and Fox News, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/europe/ukraine-general-car-explosion-kyiv-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/kyivgeneral.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kyivgeneral.mp3"
+  },
+  "netflixworldcup": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 World Cup \u00b7 Media",
+   "title": "Netflix Takes the World Cup From Fox: U.S. Rights for 2030 and 2034 Go Behind a Paywall",
+   "dek": "FIFA's deal, reported at $3.5 billion to $4 billion, ends Fox's run of three tournaments. For diaspora fans who watched the Leopards free over the air, the next World Cups will cost a subscription.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Saputo_Stadium_Impact_New_York_2012-07-28.jpg/960px-Saputo_Stadium_Impact_New_York_2012-07-28.jpg",
+   "alt": "Fans at a soccer stadium in North America",
+   "cap": "A North American soccer stadium. Photograph: Gates of Ale, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Netflix has landed the U.S. television rights to the 2030 and 2034 men's World Cups, beating Fox and Amazon in a bidding war reported at between $3.5 billion and $4 billion. The deal had not been officially announced Friday, but Fox said FIFA had informed it that it lost, and a Netflix source confirmed an announcement was expected soon.",
+    "Fox aired the last three tournaments in the United States, including last summer's record-setting matches across North America, and argued that hiding the game behind an exclusive paywall reduces accessibility and raises costs for American consumers. The National Association of Broadcasters called FIFA's decision a sucker punch to fans. Netflix, which already holds rights to next year's women's tournament and will stream the 2030 men's event in Spain, plans to include the World Cup in all plans, including its lowest-priced tier at $8.99 a month.",
+    "For Houston's diaspora, the shift is personal. Congolese, Nigerian, Ghanaian and Cameroonian families who gathered around free broadcast television for their national teams will now need a streaming subscription \u2014 and reliable internet \u2014 to follow them in 2030.",
+    "The money explains FIFA's choice; the access question will follow it. A tournament that built momentum as a shared, free national ritual becomes a product inside a platform, and the fans who made it loudest will be asked to pay at the door."
+   ],
+   "src": "Reporting summarized from CNN and Bloomberg reporting, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/netflixworldcup.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/netflixworldcup.mp3"
+  },
+  "trumpeisenkotverdict": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JERUSALEM",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel \u00b7 Washington",
+   "title": "'It Was Time, Don't You Think?' Trump Delivers His Verdict on Netanyahu's Exit",
+   "dek": "The president expressed relief as Gadi Eisenkot's minority coalition won a 58-to-50 confidence vote. Hamas celebrated, the Palestinian Authority hoped for a partner, and Europe congratulated the new government.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Knesset_Menorah_P5200006.JPG/960px-Knesset_Menorah_P5200006.JPG",
+   "alt": "The Knesset Menorah in Jerusalem",
+   "cap": "The Knesset Menorah, Jerusalem. Photograph: Deror avi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "President Donald Trump seemed to express relief that Israel had moved on from Prime Minister Benjamin Netanyahu after lawmakers approved a minority coalition led by former military chief Gadi Eisenkot in a 58-to-50 Knesset confidence vote on Thursday evening. It was time, don't you think, Trump told Axios as Eisenkot looked poised to secure the office. The White House declined to elaborate.",
+    "Reactions split along familiar lines. Hamas celebrated the removal of a prime minister who had made the group's destruction a central focus and warned it would resist future efforts. Hussein al-Sheikh, vice president of the Palestinian Authority, said he hoped for a genuine partner and a peace of the brave based on a two-state solution.",
+    "In Europe, French President Emmanuel Macron congratulated Eisenkot and called for cooperation based on democracy and pluralism. EU foreign policy chief Kaja Kallas said she hoped the new government would open a new chapter and help end the humanitarian crisis in Gaza.",
+    "Eisenkot's coalition must now consolidate a narrow majority and implement its governing agreements. The relief in Washington is real, but a 58-seat minority government inherits the same wars, the same Gaza file, and a predecessor whose exit the American president greeted like a long-delayed appointment."
+   ],
+   "src": "Reporting summarized from Fox News and Axios reporting, Dec. 11, 2026.",
+   "url": "https://foxnews.com/world/trump-renders-verdict-netanyahu-exit",
+   "audio": "https://audio.yeepost.com/trumpeisenkotverdict.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumpeisenkotverdict.mp3"
+  },
+  "pacificstrike2": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Military \u00b7 Drug War",
+   "title": "U.S. Strike in the Eastern Pacific Kills Two Aboard an Alleged Narco-Trafficking Vessel",
+   "dek": "Southern Command said confirmed intelligence tied the low-profile boat to established trafficking routes. It is the latest in a controversial campaign of lethal strikes at sea.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/USS_Gabrielle_Giffords_%28LCS-10%29_USNS_Burlington_%28T-EPF-10%29_with_other_ships_off_Ecuador_7_November_2020.png/960px-USS_Gabrielle_Giffords_%28LCS-10%29_USNS_Burlington_%28T-EPF-10%29_with_other_ships_off_Ecuador_7_November_2020.png",
+   "alt": "U.S. Navy ships operating off Ecuador in the Pacific",
+   "cap": "U.S. Navy ships off Ecuador. Photograph: U.S. Navy, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The U.S. military announced Friday that it conducted a deadly strike on a low-profile vessel in the Eastern Pacific, killing two people. Southern Command said Joint Task Force Western Hemisphere executed the lethal, kinetic strike on December 11 along established narco-trafficking routes, and that confirmed intelligence revealed the vessel's active involvement in narco-trafficking. Footage showed the boat targeted before exploding.",
+    "The strike continues the Trump administration's controversial policy of lethal attacks against vessels of alleged narco-terrorists. Southern Command noted a similar strike on Saturday killed two aboard a go-fast vessel in the Caribbean.",
+    "No names, cargo details or independent verification accompanied Friday's announcement. The campaign's legal basis and its toll remain contested, even as each new strike is announced in the same language of confirmed intelligence.",
+    "For coastal and diaspora communities watching the drug war widen from interdiction to killing at sea, the question is no longer whether the strikes will continue, but what evidence the public will ever be shown for the people they kill."
+   ],
+   "src": "Reporting summarized from Fox News reporting of U.S. Southern Command, Dec. 11, 2026.",
+   "url": "https://foxnews.com/politics/us-military-strikes-vessel-eastern-pacific-kills-two-alleged-narco-terrorists",
+   "audio": "https://audio.yeepost.com/pacificstrike2.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pacificstrike2.mp3"
+  },
   "frnburundineutral": {
    "time": "2:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 2:00 PM CST",
@@ -22662,6 +22870,14 @@
  },
  "lists": {
   "top": [
+   "fardcburundiplot",
+   "tigrayhrw62",
+   "ethiopiabondvote",
+   "farmbillsnap",
+   "kyivgeneral",
+   "netflixworldcup",
+   "trumpeisenkotverdict",
+   "pacificstrike2",
    "frnburundineutral",
    "eulomeborgstam",
    "tinubususbacking",
@@ -23468,6 +23684,8 @@
    "scotus"
   ],
   "politics": [
+   "pacificstrike2",
+   "farmbillsnap",
    "jacksonvilleicechase",
    "voluntarydepart9899",
    "guineanreturndays",
@@ -23697,6 +23915,7 @@
    "envoys"
   ],
   "business": [
+   "ethiopiabondvote",
    "angolaafdbloan",
    "ecowasabujasummit",
    "africastartups328",
@@ -23927,6 +24146,10 @@
    "foofighters"
   ],
   "world": [
+   "trumpeisenkotverdict",
+   "kyivgeneral",
+   "tigrayhrw62",
+   "fardcburundiplot",
    "togovisarecord",
    "tinubususbacking",
    "eulomeborgstam",
@@ -24208,6 +24431,7 @@
    "world1"
   ],
   "sports": [
+   "netflixworldcup",
    "andersonpayton",
    "goldcup2027",
    "texansinjuries",
@@ -25170,6 +25394,14 @@
   "togovisarecord": 1,
   "ecowasabujasummit": 1,
   "angolaafdbloan": 1,
-  "jacksonvilleicechase": 1
+  "jacksonvilleicechase": 1,
+  "fardcburundiplot": 1,
+  "tigrayhrw62": 1,
+  "ethiopiabondvote": 1,
+  "farmbillsnap": 1,
+  "kyivgeneral": 1,
+  "netflixworldcup": 1,
+  "trumpeisenkotverdict": 1,
+  "pacificstrike2": 1
  }
 }
