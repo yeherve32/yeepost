@@ -1,5 +1,135 @@
 {
  "articles": {
+  "texasdasice": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Texas \u00b7 ICE & the Courts",
+   "title": "Texas Prosecutors Take On ICE Over Deadly Force, Citing a Lack of Trust",
+   "dek": "Harris County\u2019s district attorney has won a grand jury indictment of an ICE officer accused of running over a pedestrian, and is investigating the fatal shooting of a Houston man in July \u2014 as prosecutors in San Antonio and Austin open their own inquiries.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/ICE_Arrest.jpg/960px-ICE_Arrest.jpg",
+   "alt": "U.S. Immigration and Customs Enforcement agents",
+   "cap": "U.S. Immigration and Customs Enforcement agents. Photograph: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "Local prosecutors in three Texas cities are investigating federal immigration officers who used deadly force this year, stepping in amid skepticism that the Trump administration can be trusted to hold its own agents accountable, the Texas Tribune reported Thursday.",
+    "In Harris County, District Attorney Sean Teare has secured a grand jury indictment accusing an ICE officer of running over a fleeing pedestrian with his unmarked SUV in October. Teare is also investigating the fatal shooting of Lorenzo Salgado Araujo on a Houston street in July \u2014 an inquiry his office estimates will cost $2.5 million over three years.",
+    "In Bexar County, District Attorney Joe Gonzales assigned veteran investigators to work with San Antonio police after an ICE officer shot a fleeing Honduran man last week. In Austin, Travis County District Attorney Jos\u00e9 Garza is working with city police on the September shooting that wounded Wilber Rafael Garces Perez during a vehicle chase.",
+    "Homeland Security Secretary Markwayne Mullin, in Houston on Tuesday, said federal authorities could be counted on to investigate their own agents properly. Teare disagreed: \u201cI would argue that right now, local DAs are the only check that we\u2019re seeing against these use-of-force cases,\u201d he told the Tribune."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
+   "url": "https://www.sacurrent.com/news/texas-news/local-prosecutors-take-on-ice-over-use-of-deadly-force-in-texas-citing-lack-of-trust/",
+   "audio": "https://audio.yeepost.com/texasdasice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasdasice.mp3"
+  },
+  "hisdmilesout": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Schools \u00b7 HISD",
+   "title": "HISD Board Accepts Mike Miles\u2019 Resignation and Names Kasey Bailey Interim Superintendent",
+   "dek": "The state-appointed Board of Managers voted unanimously Thursday evening to end Miles\u2019 three-year run leading Houston\u2019s public schools, approving a $738,000 lump-sum payout \u2014 over the objections of the elected trustees, who said they were shut out of the process.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mike_Miles_Open_Congress_Austin_2023.jpg",
+   "alt": "Houston ISD Superintendent Mike Miles speaking at an event in Austin in 2023",
+   "cap": "Houston ISD Superintendent Mike Miles at Open Congress 2023 in Austin. Photograph: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Houston Independent School District Board of Managers unanimously accepted the resignation of Superintendent Mike Miles on Thursday evening, ending his three-year tenure leading the state-run district, FOX 26 reported.",
+    "The board approved a resignation and release agreement ending Miles\u2019 employment effective immediately. Under the agreement, Miles will receive a lump-sum settlement payment of $738,000 and about $83,000 in prorated salary for the remainder of his contract, according to ABC13.",
+    "The board named Kasey Bailey, the district\u2019s current chief of schools, as interim superintendent, effective at midnight Friday. She will lead the district as it prepares to hand power back to an elected school board.",
+    "The vote came after the district\u2019s elected trustees \u2014 who are due to regain power as the state takeover winds down \u2014 urged the appointed board to delay, saying they had been shut out of talks on both the payout and the interim appointment. In a statement, the board said accepting the resignation now \u201cis the right decision for HISD and will allow for a smooth transition in leadership.\u201d"
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 10, 2026.",
+   "url": "https://fox26houston.com/news/houston-isd-board-managers-accepts-superintendent-mike-miles-resignation",
+   "audio": "https://audio.yeepost.com/hisdmilesout.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdmilesout.mp3"
+  },
+  "lebanontps": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Immigration \u00b7 TPS",
+   "title": "U.S. Ends Deportation Protections for Lebanese Nationals",
+   "dek": "The Homeland Security Department said Lebanon no longer qualifies for Temporary Protected Status, ending deportation protection and work permits for about 11,000 Lebanese nationals in 60 days.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Beirut_skyline_from_O_Monot_hotel.jpg/960px-Beirut_skyline_from_O_Monot_hotel.jpg",
+   "alt": "The Beirut skyline",
+   "cap": "The Beirut skyline, seen from the O Monot hotel in April 2019. Photograph: Laura C Ellis, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The United States is terminating humanitarian deportation protections for Lebanese nationals, the Department of Homeland Security said in a Federal Register notice on Thursday.",
+    "Homeland Security Secretary Markwayne Mullin said Lebanon \u201cno longer continues to meet the conditions for designation\u201d for Temporary Protected Status, and that allowing beneficiaries to remain was \u201ccontrary to our national interest.\u201d The designation, first granted in November 2024, will end 60 days after the notice is published.",
+    "About 11,000 Lebanese nationals were covered by the designation, according to a 2024 estimate. The department said armed conflict in southern Lebanon had eased and there was no serious threat to their personal safety \u2014 even as the State Department still warns Americans against all travel to Lebanon.",
+    "Lebanon joins a long list of countries whose TPS designations the Trump administration has ended since returning to office, including Somalia, Syria, Venezuela, Haiti, Honduras, Nicaragua and Afghanistan."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 10, 2026.",
+   "url": "https://www.reuters.com/world/middle-east/us-terminating-deportation-protections-lebanese-nationals-2026-12-10/",
+   "audio": "https://audio.yeepost.com/lebanontps.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lebanontps.mp3"
+  },
+  "hemedti": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "EL-FASHER, Sudan",
+   "cat": "world",
+   "kicker": "World \u00b7 Sudan \u00b7 Darfur",
+   "title": "Sudan\u2019s Paramilitary Chief Denies Responsibility for El-Fasher Atrocities in Rare Interview",
+   "dek": "Mohamed Hamdan Dagalo, known as Hemedti, told the Associated Press he \u2018did my duty\u2019 and blamed others for the killing of more than 6,000 people in three days in El-Fasher, where AP journalists found unmarked graves and a largely deserted city.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Mohamed_Hamdan_Dagalo_2022_%28cropped%29.jpg",
+   "alt": "Mohamed Hamdan Dagalo, known as Hemedti",
+   "cap": "Mohamed Hamdan Dagalo, known as Hemedti, in 2022. Photograph: Russian Government, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The commander of Sudan\u2019s paramilitary Rapid Support Forces denied personal responsibility for atrocities in the Darfur city of El-Fasher, in a rare interview with the Associated Press during the news agency\u2019s first visit to the region since the city fell in October 2025.",
+    "The United Nations says paramilitary forces killed more than 6,000 people in El-Fasher in three days, including at least 460 at Saudi Hospital. AP journalists who reached the largely deserted city found a shrapnel-pocked hospital hallway, unmarked graves and trenches where survivors said hundreds were gunned down as they fled.",
+    "\u201cI did my duty. I did not fall short. I tried to prevent the war,\u201d Mohamed Hamdan Dagalo, widely known as Hemedti, told the AP in Nyala, the RSF\u2019s de facto capital, in an hour-long interview conducted on November 18 and published Thursday. He acknowledged abuses had been committed, said fighters responsible had been punished \u2014 naming a commander known as the \u2018butcher of El-Fasher\u2019 as imprisoned \u2014 and called for an international investigation.",
+    "Dagalo also denied that the RSF receives weapons from the United Arab Emirates or any other state, saying its arms came from captured arsenals \u2014 a claim AP noted conflicts with findings by conflict specialists who have documented modern drones reaching the paramilitary force. He held out little hope for peace: \u201cKnowing these people, they won\u2019t accept peace. So certainly, the alternative to peace is war.\u201d"
+   ],
+   "src": "Reporting summarized from The Associated Press, Dec. 10, 2026.",
+   "url": "https://voiceofmscs.com/news/takeaways-from-aps-rare-trip-to-sudans-darfur-region-and-an-interview-with-the-paramilitary-chief/",
+   "audio": "https://audio.yeepost.com/hemedti.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hemedti.mp3"
+  },
+  "shutdowncr": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 10, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Politics \u00b7 Government Funding",
+   "title": "Shutdown Threat Dims as Senate Prepares Friday Vote on House Stopgap",
+   "dek": "Senate Majority Leader John Thune relented and will put the House-passed bill funding the government through March 19 to a vote Friday, after Democrats and some Republicans blocked his broader year-end package.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/John_Thune%2C_official_portrait%2C_111th_Congress_%28cropped%29.jpg/960px-John_Thune%2C_official_portrait%2C_111th_Congress_%28cropped%29.jpg",
+   "alt": "Senate Majority Leader John Thune",
+   "cap": "Senate Majority Leader John Thune. Photograph: United States Senate/John Klemmer, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 10, 2026",
+   "body": [
+    "The Senate is expected to vote Friday on a bill that funds the government through March 19 and avoids a shutdown, after Majority Leader John Thune abandoned his push to attach the funding to a much larger year-end package, USA Today reported Thursday.",
+    "The House passed the short-term funding bill 344-74 on Wednesday. But Thune had hoped to move it alongside the farm bill, the annual Pentagon policy bill and aviation safety legislation. On Wednesday night, Democrats \u2014 and a handful of Republicans \u2014 blocked that broader package in a 45-50 procedural vote.",
+    "\u201cWe play the hand we\u2019re dealt, and we\u2019re going to keep the government open,\u201d Thune told reporters Thursday. Senate Democratic Leader Chuck Schumer called the House bill \u201ca viable solution,\u201d and several Democrats who had demanded language curbing the Iran war signaled they would let the stopgap pass and fight that battle on the defense bill instead.",
+    "Passing the bill will need the help of about a half-dozen Democrats. If it clears the Senate and President Donald Trump signs it before funding expires at midnight Friday, it would avert the fourth partial shutdown since Trump returned to office in January 2025."
+   ],
+   "src": "Reporting summarized from USA Today, Dec. 10, 2026.",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/",
+   "audio": "https://audio.yeepost.com/shutdowncr.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/shutdowncr.mp3"
+  },
   "ebolacases13000": {
    "time": "9:00 PM CST",
    "stamp": "Dec 10, 2026 \u00b7 9:00 PM CST",
@@ -19997,6 +20127,11 @@
  },
  "lists": {
   "top": [
+   "texasdasice",
+   "hisdmilesout",
+   "lebanontps",
+   "hemedti",
+   "shutdowncr",
    "ebolacases13000",
    "carflight",
    "thcstate",
@@ -20699,6 +20834,8 @@
    "scotus"
   ],
   "politics": [
+   "shutdowncr",
+   "lebanontps",
    "carflight",
    "visavetting",
    "williamson",
@@ -20995,6 +21132,8 @@
    "ford"
   ],
   "houston": [
+   "hisdmilesout",
+   "texasdasice",
    "thcstate",
    "texastariffs",
    "luciodate",
@@ -21105,6 +21244,7 @@
    "foofighters"
   ],
   "world": [
+   "hemedti",
    "ebolacases13000",
    "mozambique54000",
    "eisenkotwin",
@@ -22193,6 +22333,11 @@
   "carflight": 1,
   "thcstate": 1,
   "goldcup2027": 1,
-  "maeroep": 1
+  "maeroep": 1,
+  "texasdasice": 1,
+  "hisdmilesout": 1,
+  "lebanontps": 1,
+  "hemedti": 1,
+  "shutdowncr": 1
  }
 }
