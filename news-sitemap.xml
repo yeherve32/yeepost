@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=tshisekedination</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>On Monday, Tshisekedi Faces Congress — and a Country at War — for His State of the Nation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=monarchsurveillance</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>A Camera in the Therapy Room: Houston Families Face a Mid-Year Move Over Texas Surveillance Rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congostadiuminspect</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>Two Players Dead in Five Days: Congo Will Inspect All Eight League Stadiums</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congoegyptports</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa Signs Port Deals With Egypt — and Studies the 350 Kilometres to Matadi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mbatapetition300k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>300,000 Signatures by Christmas: The Ruling Coalition Petitions for a New Constitution — and Asks the Diaspora to Sign</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriastocks1384</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>Five Red Days in Lagos: Nigerian Stocks Lose ₦13.84 Trillion in a Week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nbcabsatanzania</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>Absa Folds Its Two Tanzanian Banks Into One — the Country&#x27;s Third-Largest Lender</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=laflock138</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
+      <news:title>Los Angeles Votes 14–0 to Take Down Its 138 Flock Plate Cameras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congostateofsiege15</loc>
     <news:news>
       <news:publication>
@@ -3299,61 +3387,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T04:00:00-06:00</news:publication_date>
       <news:title>North Korea Fires Ballistic Missiles Into the East Sea, Its First Launch in 39 Days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=drccontractors</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
-      <news:title>UN experts document foreign contractors fighting beside Congo&#x27;s army as Rwanda names Erik Prince</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pearsallhunger</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
-      <news:title>Detainees say a hunger strike has begun at the Pearsall ICE center. ICE says there is none.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=haiticarrefour</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
-      <news:title>Hundreds flee Haiti&#x27;s Carrefour as anti-gang offensive expands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=taganrogstrike</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
-      <news:title>Ukrainian strike kills eight in the Russian city of Taganrog</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=iranmedical</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
-      <news:title>U.S. economic war is driving a medical care crisis in Iran</news:title>
     </news:news>
   </url>
 </urlset>
