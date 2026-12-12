@@ -1,5 +1,180 @@
 {
  "articles": {
+  "hcadrunoffturnout": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Diaspora Practical \u00b7 Housing",
+   "title": "One Percent of Harris County Will Decide Who Values Your Home: HCAD Runoff Is Saturday",
+   "dek": "Only 29,484 early ballots were cast in a county of about 2.76 million voters. Two appraisal-board seats \u2014 and the values behind property-tax bills \u2014 are decided Saturday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Voted_early%2C_July_8%2C_2020.jpg/960px-Voted_early%2C_July_8%2C_2020.jpg",
+   "alt": "An early-voting sticker in Texas",
+   "cap": "Early voting in Texas. Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Harris County voters go back to the polls Saturday, December 12, for a runoff that almost nobody voted in early: 29,484 early ballots in a county of about 2.76 million registered voters, roughly one percent turnout, Houston Public Media reported Friday. Polls are open 7 a.m. to 7 p.m. at more than 120 vote centers, and any registered Harris County voter can cast a ballot whether or not they voted in November.",
+    "The two races are for Places 2 and 3 on the board of the Harris Central Appraisal District, known as HCAD \u2014 the agency that appraises property values used to calculate property taxes. Claudio Gutierrez faces Jourdyn Wilson for Place 2, and Ericka McCrutcheon faces Jesus Nieto for Place 3, after no candidate won a majority on November 3. The winners take office January 1, 2027, ahead of the next appraisal cycle.",
+    "For Houston families \u2014 including diaspora homeowners and renters whose landlords pass tax costs through \u2014 the appraisal board helps shape how fairly homes are valued and how protests are handled. With turnout this low, a few hundred votes in a neighborhood can decide a countywide seat. Locations and wait times are at HarrisVotes.com."
+   ],
+   "src": "Reporting summarized from Houston Public Media and the Harris County Clerk's Office, Dec. 11, 2026.",
+   "url": "https://treekal.com/news/harris-county-hcad-runoff-election-is-saturday-turnout-only-1-during-91551",
+   "audio": "https://audio.yeepost.com/hcadrunoffturnout.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hcadrunoffturnout.mp3"
+  },
+  "baytownflocklicense": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BAYTOWN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Public Safety",
+   "title": "No Charges, but No Badge Ever Again: Baytown Detective Who Falsified Flock Camera Logs Surrenders His License",
+   "dek": "Prosecutors declined criminal charges against former detective Ken Pascual in exchange for the permanent surrender of his peace-officer license, Baytown police said Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Flock_Safety_ALPR_Camera_%28Automated_License_Plate_Reader%29_%2854490802773%29.jpg/960px-Flock_Safety_ALPR_Camera_%28Automated_License_Plate_Reader%29_%2854490802773%29.jpg",
+   "alt": "A Flock Safety automated license-plate reader camera",
+   "cap": "A Flock Safety license-plate reader camera. Photograph: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A former Baytown police detective accused of misusing the department's Flock license-plate reader system will not face criminal charges, but he must permanently surrender his Texas peace-officer license, the Baytown Police Department announced Friday, according to FOX 26 Houston and KPRC 2. The Harris County District Attorney's Public Integrity Unit told the department Thursday that charges against former detective Ken Pascual were declined in exchange for that surrender.",
+    "Baytown police said their investigation, opened after a complaint on July 6, found that department policy for the automated license-plate system was violated and that fraudulent data had been entered into search logs. The case was presented to prosecutors on August 31 for possible charges of tampering with a government document and misuse of official information, including access to criminal-justice databases for non-law-enforcement purposes. Pascual resigned during the investigation.",
+    "Prosecutors said factual and legal issues affected the likelihood of a successful prosecution. For Houston-area drivers \u2014 in a region where Flock cameras now watch many neighborhood entrances \u2014 the case is a concrete example of both the power of the system and the thin line between an internal policy violation and a crime. The surrender means Pascual can never work as a Texas peace officer again."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KPRC 2 / Click2Houston, Dec. 11, 2026.",
+   "url": "https://fox26houston.com/news/baytown-texas-flock-misuse-update-2026",
+   "audio": "https://audio.yeepost.com/baytownflocklicense.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baytownflocklicense.mp3"
+  },
+  "cheddararrestaccra": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Ghana \u00b7 Diaspora Hub",
+   "title": "Chaos in Cantonments: Ghana's 'Cheddar' Detained and Released as Bailiffs Enforce a Court Order",
+   "dek": "Video of Nana Kwame Bediako's standoff with officers spread across Ghanaian social media Friday. What began as 'National Security' reports traces to a property-possession fight dating to 2013.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Accra_Skyline_-_Ghana.jpg/960px-Accra_Skyline_-_Ghana.jpg",
+   "alt": "The Accra skyline in Ghana",
+   "cap": "The Accra skyline, Ghana. Photograph: Synth85, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nana Kwame Bediako, the businessman and New Force Movement leader known across Ghana as Cheddar, was arrested and briefly detained Friday in Accra after a confrontation with court bailiffs and police officers enforcing a High Court possession order at a Cantonments property linked to his company, Wonda World Estates, Ghanaian outlets reported. He was later released, and video of the tense standoff with his security detail spread widely on social media.",
+    "Early reports attributed the operation to National Security operatives, but the context that emerged Friday was a court-ordered repossession, not a national-security action. The dispute traces to a July 2013 memorandum between the La Traditional Council and Wonda World Estates, under which land at Cantonments was leased in exchange for cash and two apartments on completion. The council's account says Bediako and his lawyer resisted the exercise; Citi News reported he was taken into custody with his lawyers present and later released.",
+    "Bediako, who contested Ghana's 2024 presidential election and won 84,478 votes, built his profile through real estate and the New Africa Foundation. As of Friday evening, neither Ghana Police nor the New Force had issued an official statement, and it remained unclear whether bailiffs secured the property \u2014 a reminder, for diaspora investors watching Ghana property from Houston, of how contested land titles can turn physical even at the top of the market."
+   ],
+   "src": "Reporting summarized from Channel One News / Citi News, MyJoyOnline and Graphic Online, Dec. 11, 2026.",
+   "url": "https://channelonenewsonline.com/2026/12/11/nana-kwame-bediako-picked-up-by-national-security-operatives-later-released/",
+   "audio": "https://audio.yeepost.com/cheddararrestaccra.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cheddararrestaccra.mp3"
+  },
+  "crayonapologymavin": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "'No Words to Excuse My Outburst': Crayon Apologizes to Don Jazzy and Rema After the Royalty War",
+   "dek": "Nine months after accusing Mavin Records of withholding his earnings, the singer asked forgiveness Friday \u2014 and credited therapy and grief for his mother.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/230131-N-DK722-1040_-_Nigerian_Navy_Band%2C_NAVEUR-NAVAF_Band%2C_perform_for_Nigeria_NTCHQ_in_Lagos.jpg/960px-230131-N-DK722-1040_-_Nigerian_Navy_Band%2C_NAVEUR-NAVAF_Band%2C_perform_for_Nigeria_NTCHQ_in_Lagos.jpg",
+   "alt": "Musicians performing in Lagos, Nigeria",
+   "cap": "Musicians performing in Lagos, Nigeria. Photograph: Petty Officer 2nd Class Andrea Rumple, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigerian singer Crayon, born Charles Chukwu, apologized Friday to Mavin Records founder Don Jazzy, to Rema, to his former labelmates and to fans, nine months after a public rupture over royalties, ThisDay and Premium Times reported. In a statement on X, he addressed Don Jazzy as his former boss and wrote that there are no words to excuse his outburst, hoping the apology would be warmly received.",
+    "In March, Crayon had accused Mavin of withholding payments, alleging the label collected about 200 million dollars without giving him his share, and aimed disparaging posts at Don Jazzy, chief operating officer Tega Oghenejobo and Rema, whose friendship he later declared over. The fight resurfaced in November before Friday's reversal. Crayon, who left Mavin earlier in 2026 to record independently under Olodum Entertainment, linked his struggles to the death of his mother, Evelyn Chukwu, in July 2025, and said therapy helped him reflect.",
+    "As of Friday evening, Don Jazzy, Rema and Mavin Records had not publicly responded. For Afrobeats fans in Houston and across the diaspora, the apology does not settle the underlying royalty question \u2014 no settlement was announced \u2014 but it closes, for now, one of the genre's most painful public feuds between artists who once called each other family."
+   ],
+   "src": "Reporting summarized from ThisDay and Premium Times, Dec. 11, 2026.",
+   "url": "https://thisday.com.ng/crayon-seeks-forgiveness-from-don-jazzy-rema-after-royalty-dispute/",
+   "audio": "https://audio.yeepost.com/crayonapologymavin.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/crayonapologymavin.mp3"
+  },
+  "jospastortrafficking": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS, NIGERIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Justice",
+   "title": "Two Years for Seven Children: Plateau Pastor Jailed for Selling Minors Under the Guise of Adoption",
+   "dek": "A Jos court found Dayo Bernard recruited children with promises of schooling, then transferred them for money \u2014 including a million naira for two boys.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jos_2.jpg/960px-Jos_2.jpg",
+   "alt": "Jos, Plateau State, Nigeria",
+   "cap": "Jos, Plateau State, Nigeria. Photograph: Gwanki, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A Nigerian court has sentenced Pastor Dayo Bernard to two years in prison and a fine of 250,000 naira for trafficking seven children in Plateau State, Premium Times reported Friday. Justice Ibrahim Galadima of the National Industrial Court in Jos held that Bernard deceived, recruited and trafficked the children from Kanke and Bokkos local government areas to Jos to sell them to intending buyers, in violation of Nigeria's 2015 anti-trafficking law.",
+    "Prosecutors said Bernard promised parents and guardians education, housing and better living conditions. The court examined his own handwritten statement describing commercial transfers \u2014 two children from Bokkos to another pastor for one million naira, four children for 1.2 million naira, and another child for 320,000 naira \u2014 and rejected the defense that informal care agreements and orphanage letterheads made the transfers lawful. Thirteen children were found during the investigation, and the judge ordered a certified copy of the judgment sent to the anti-trafficking agency NAPTIP.",
+    "The sentence \u2014 two years on the count of conviction \u2014 will strike many readers as light against the facts the court accepted. For diaspora families who send money home for children's schooling and care, the case is also a warning about how easily charitable language can be used to move children across state lines for cash."
+   ],
+   "src": "Reporting summarized from Premium Times, Dec. 11, 2026.",
+   "url": "https://www.ghananews.net/story/nigerian-pastor-jailed-for-two-years-over-trafficking-of-seven-childre-f90f5127",
+   "audio": "https://audio.yeepost.com/jospastortrafficking.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jospastortrafficking.mp3"
+  },
+  "organdonationtexas": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Health \u00b7 Diaspora Practical",
+   "title": "Texas's LifeGift Is on the List: U.S. Moves to Shut 10 Organ-Donation Groups, Nearly One in Five",
+   "dek": "Federal officials say the groups arranged fewer transplants than expected. Patient advocates warn the disruption itself could cost lives while replacements are found.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Organ_Donation_Memorial%2C_City_Hospital_-_2022-10-30_-_Andy_Mabbett_-_01.jpg/960px-Organ_Donation_Memorial%2C_City_Hospital_-_2022-10-30_-_Andy_Mabbett_-_01.jpg",
+   "alt": "An organ donation memorial at a hospital",
+   "cap": "An organ donation memorial. Photograph: Andy Mabbett, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The federal government is moving to decertify 10 organ procurement organizations \u2014 nearly one in five of the 56 groups that coordinate organ donation and transplants in the United States \u2014 including LifeGift, which serves Texas, USA Today and CNN reported. The Centers for Medicare and Medicaid Services announced the action Thursday in its annual performance review, and clarified the list Friday; transitions may take until late 2027 or early 2028.",
+    "The groups landed in the bottom tier under a 2020 overhaul that tied recertification to donation and transplant rates, handling fewer transplants than expected. Another 21 organizations must compete to keep their service areas. The Association of Organ Procurement Organizations warned that with nearly two-thirds of donation areas facing possible transitions, the disruption is unprecedented and threatens the stability of the transplant system. Only one group had previously been fully decertified, for safety failures in Florida.",
+    "For Houston families on transplant waiting lists \u2014 in a medical center that draws patients from across the diaspora \u2014 nothing changes overnight: the decertifications cannot proceed until a rule finalized in October takes effect January 4, 2027, and replacements must be in place. But who coordinates a donor offer at 2 a.m. is exactly the kind of invisible system families feel only when it stumbles."
+   ],
+   "src": "Reporting summarized from USA Today, CNN and Becker's Hospital Review, Dec. 11, 2026.",
+   "url": "https://www.usatoday.com/story/news/health/2026/12/11/unperforming-organ-procurement-groups-closing-trump/93188480007/",
+   "audio": "https://audio.yeepost.com/organdonationtexas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/organdonationtexas.mp3"
+  },
+  "kellypentagoncourt": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Courts",
+   "title": "'An Accurate Statement of the Law': Court Blocks Pentagon From Punishing Sen. Kelly Over 'Illegal Orders' Video",
+   "dek": "A divided appeals court ruled 2-1 Friday that demoting the retired Navy captain for his speech likely violated the First Amendment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mark_Kelly_Official_Portrait_119th.jpg/960px-Mark_Kelly_Official_Portrait_119th.jpg",
+   "alt": "Senator Mark Kelly of Arizona",
+   "cap": "Senator Mark Kelly of Arizona. Photograph: John Shinkle, U.S. Senate Photographic Services, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A federal appeals court ruled Friday that the Pentagon cannot punish Senator Mark Kelly for appearing in a video reminding service members they must refuse illegal orders, CNN and the Washington Post reported. The D.C. Circuit panel voted 2-1 to keep in place a lower court's order blocking Defense Secretary Pete Hegseth from censuring and demoting Kelly, a retired Navy captain and former astronaut, while his lawsuit continues.",
+    "Judge Florence Pan wrote for the majority that punishing a military retiree for criticizing the government in a civilian setting is incompatible with the First Amendment's protection of political speech, and that the video's central message \u2014 that service members can and must refuse illegal orders \u2014 is an accurate statement of military policy and the law. The government had argued Kelly's words implied troops need not follow lawful orders; the court rejected that reading.",
+    "Kelly was one of six Democratic lawmakers, all veterans of the military or intelligence community, in the November 2025 video, released amid criticism of National Guard deployments in U.S. cities and lethal strikes on suspected drug boats. The Pentagon declined to comment. For immigrant families in Houston with children in uniform, the ruling protects a principle they hear at naturalization ceremonies: the oath runs to the Constitution, not to any one commander."
+   ],
+   "src": "Reporting summarized from CNN and The Washington Post, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/mark-kelly-cant-be-punished-video-soldiers?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/kellypentagoncourt.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kellypentagoncourt.mp3"
+  },
   "pasadenaisdinsurance": {
    "time": "5:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 5:00 PM CST",
@@ -23207,6 +23382,13 @@
  },
  "lists": {
   "top": [
+   "hcadrunoffturnout",
+   "baytownflocklicense",
+   "cheddararrestaccra",
+   "crayonapologymavin",
+   "jospastortrafficking",
+   "organdonationtexas",
+   "kellypentagoncourt",
    "pasadenaisdinsurance",
    "missouricityebike",
    "nigeriastatepolice",
@@ -24034,6 +24216,7 @@
    "scotus"
   ],
   "politics": [
+   "kellypentagoncourt",
    "natalieharpfed",
    "senateshutdownstep",
    "sanchezrelease",
@@ -24380,6 +24563,9 @@
    "ford"
   ],
   "houston": [
+   "organdonationtexas",
+   "baytownflocklicense",
+   "hcadrunoffturnout",
    "missouricityebike",
    "pasadenaisdinsurance",
    "texasunemploymentemergency",
@@ -24506,6 +24692,8 @@
    "foofighters"
   ],
   "world": [
+   "jospastortrafficking",
+   "cheddararrestaccra",
    "nigeriastatepolice",
    "trumpeisenkotverdict",
    "kyivgeneral",
@@ -24838,6 +25026,7 @@
    "rtxspark"
   ],
   "culture": [
+   "crayonapologymavin",
    "kennedycenteraccess",
    "kongolema",
    "lumumbaantwerp",
@@ -25778,6 +25967,13 @@
   "nigeriastatepolice": 1,
   "ghanafidelityipo": 1,
   "kennedycenteraccess": 1,
-  "natalieharpfed": 1
+  "natalieharpfed": 1,
+  "hcadrunoffturnout": 1,
+  "baytownflocklicense": 1,
+  "cheddararrestaccra": 1,
+  "crayonapologymavin": 1,
+  "jospastortrafficking": 1,
+  "organdonationtexas": 1,
+  "kellypentagoncourt": 1
  }
 }
