@@ -1,5 +1,205 @@
 {
  "articles": {
+  "passportonlinefirst": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Passports \u00b7 Naturalization",
+   "title": "Naturalized Citizens Can Now Apply for a First U.S. Passport Entirely Online",
+   "dek": "The America.gov pilot opened Friday to naturalized adults and some former passport holders \u2014 more than 3 million people in the first phase, with everyone else still applying in person.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Spain%2C_South_Korea%2C_Australia%2C_and_Mexico_U.S._passport_stamps.jpg/960px-Spain%2C_South_Korea%2C_Australia%2C_and_Mexico_U.S._passport_stamps.jpg",
+   "alt": "Entry stamps in a United States passport",
+   "cap": "Stamps in a U.S. passport. Photograph: Michael Grabois, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "For the first time, eligible Americans can apply for a first United States passport entirely online, the General Services Administration and the State Department announced on Friday. The service runs through America.gov: applicants check eligibility, sign in through Login.gov, complete the application, upload a passport photo from a smartphone and submit the required oath by secure video recording, with no printed form, appointment or visit to an acceptance facility.",
+    "The first phase is narrow, and it matters who is in it. It covers adults who became citizens through naturalization and hold a Certificate of Naturalization, and people who previously held a valid passport but cannot renew by mail on Form DS-82. Applicants must be at least 18, be physically in the United States and hold identification Login.gov accepts. The State Department estimates more than 3 million people could qualify initially; U.S.-born first-time applicants and anyone under 18 still apply in person. Standard fees still apply \u2014 $130 for an adult passport book, plus a $35 execution fee.",
+    "Secretary of State Marco Rubio said the launch came ahead of schedule, and officials say the goal is to reach every eligible American by the summer 2027 travel season, with the pilot running through November 20, 2027. For naturalized Houstonians who have waited to travel on an American passport \u2014 to see family, or to bring children home to meet grandparents \u2014 the practical step is to start at America.gov/passport and answer the eligibility questions before paying anyone to help."
+   ],
+   "src": "Reporting summarized from the U.S. General Services Administration, USA Today, Nextgov/FCW and The Washington Post, Dec. 11, 2026.",
+   "url": "https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026",
+   "audio": "https://audio.yeepost.com/passportonlinefirst.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/passportonlinefirst.mp3"
+  },
+  "sunnysideshooting": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Sunnyside \u00b7 Police",
+   "title": "A Fight Outside a Sunnyside Store Ends in Gunfire; the Shooter Stayed and Claims Self-Defense",
+   "dek": "A man was shot about 5 p.m. Friday on Cullen Boulevard and taken to hospital in critical condition, Houston police said; no one involved has been identified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Houston_night.jpg/960px-Houston_night.jpg",
+   "alt": "Houston at night",
+   "cap": "Houston at night. Photograph: eflon, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A man was shot Friday evening outside a convenience store in Houston's Sunnyside neighborhood, at 9421 Cullen Boulevard near Wilmington Street, Houston police said. The shooting was reported at about 5 p.m., and the wounded man was taken to a hospital in critical condition, KPRC 2 and FOX 26 Houston reported.",
+    "Police said their preliminary investigation indicates the shooting stemmed from a fight between two people that lasted several minutes, after which one broke away and drew a gun. The person who fired remained at the scene, was being questioned by police and claimed he acted in self-defense. Police have not identified those involved, and FOX 26 said there were no details about any suspects.",
+    "Sunnyside is one of Houston's historic Black neighborhoods, and a Friday-evening shooting on its main corridor lands in a community that has heard promises about safety for years. For now the facts are narrow \u2014 a fight, a gun, a man in critical condition and a self-defense claim investigators have yet to test \u2014 and YEE Post will update this story as police release names and a charging decision."
+   ],
+   "src": "Reporting summarized from KPRC 2 Click2Houston and FOX 26 Houston, Dec. 11, 2026.",
+   "url": "https://fox26houston.com/news/houston-sunnyside-cullen-shooting-2026-december",
+   "audio": "https://audio.yeepost.com/sunnysideshooting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sunnysideshooting.mp3"
+  },
+  "rittenhousevisa": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 State Department",
+   "title": "The Official Who Boasted of Revoking Visas Is Charged With Stealing Visa and Passport Records",
+   "dek": "Joseph Rittenhouse, a senior adviser in the Bureau of Consular Affairs until this week, was arrested in Washington on a misdemeanor theft charge and released; the filing does not say what records were taken.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_10.jpg/960px-Exterior_of_the_United_States_Department_of_State_Harry_S._Truman_Building%2C_Washington%2C_D.C.%2C_spring_2024_-_10.jpg",
+   "alt": "The U.S. Department of State building in Washington",
+   "cap": "The Harry S. Truman Building, headquarters of the U.S. Department of State, Washington. Photograph: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A State Department political appointee who boasted on social media about revoking visas as part of the Trump administration's immigration crackdown has been charged with stealing government data, including visa and passport information, The Washington Post reported on Friday. Joseph Rittenhouse, a senior adviser in the Bureau of Consular Affairs until this week, was arrested in Washington and released on his own recognizance; the department says he no longer works there.",
+    "Federal prosecutors in the Eastern District of Pennsylvania charged Rittenhouse with one misdemeanor count of theft of government property. The filing alleges that on or about December 18, 2025, he willfully stole records and information from the Consular Consolidated Database \u2014 the system that houses visa and passport data, including biometric and financial information on citizens and noncitizens, and feeds vetting by Homeland Security, the FBI and other agencies. The charge carries a maximum of one year, and the filing does not say what records were taken, how many, or who received them. Rittenhouse is presumed innocent, and he is due in federal court in Philadelphia on Monday.",
+    "For immigrant families, the database at issue is not an abstraction: it holds what applicants handed over to prove who they are. The unanswered questions \u2014 whose records, and where they went \u2014 are the ones that matter, and neither the department nor prosecutors have answered them yet."
+   ],
+   "src": "Reporting summarized from The Washington Post, Politico and court records, Dec. 11, 2026.",
+   "url": "https://nypost.com/2026/12/11/us-news/ex-state-dept-official-charged-with-stealing-from-governments-visa-and-passport-database/",
+   "audio": "https://audio.yeepost.com/rittenhousevisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rittenhousevisa.mp3"
+  },
+  "lagosdiasporabill": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Diaspora",
+   "title": "Lagos Wins a National Migration Award \u2014 and Sends Its Diaspora Bill to the Assembly",
+   "dek": "The proposed Diaspora and Migration Strategy Bill, developed with the International Organization for Migration, would give Lagos a legal framework for the Nigerians it keeps asking to come home and invest.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/A_rare_skyline_from_Oshodi_Isolo_Lagos_MG_20240531_192015.jpg/960px-A_rare_skyline_from_Oshodi_Isolo_Lagos_MG_20240531_192015.jpg",
+   "alt": "The Lagos skyline from Oshodi-Isolo",
+   "cap": "Lagos skyline from Oshodi-Isolo. Photograph: Tofunmi24, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Lagos State has won a national award for excellence in migration governance, presented at the 11th National Migration Dialogue in Abuja on December 7, Punch reported on Friday. Dr. Jermaine Sanwo-Olu, executive secretary of the Lagos State Office of Diaspora Affairs, received the special recognition award on behalf of the state at a conference themed around moving from policy to action on coordinated migration governance and sustainable reintegration.",
+    "The award came with a legislative step. Sanwo-Olu disclosed that the proposed Lagos State Diaspora and Migration Strategy Bill \u2014 developed with the International Organization for Migration \u2014 has been approved by the State Executive Council and forwarded to the House of Assembly. The bill would establish a legal framework for managing migration and diaspora affairs in Nigeria's commercial capital, the city most returning Nigerians land in and most remittance-funded projects are built in.",
+    "For Nigerians in Houston, the test is practical rather than ceremonial: whether a diaspora law makes it easier to register a business, protect land bought from abroad, or get a state office to answer when a family member is stranded. The bill still needs the Assembly's approval, and its text will decide whether the award marks a turning point or another plaque."
+   ],
+   "src": "Reporting summarized from Punch and the Lagos State Office of Diaspora Affairs, Dec. 7-11, 2026.",
+   "url": "https://www.lagosdiaspora.ng/post/lagos-receives-national-recognition-for-excellence-in-migration-governance-advances-legislative-and",
+   "audio": "https://audio.yeepost.com/lagosdiasporabill.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lagosdiasporabill.mp3"
+  },
+  "kenyamaternal143": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Kenya \u00b7 Health",
+   "title": "120,000 Mothers and Newborns, Four Dry Counties: U.S. and UNICEF Send $1.1 Million in Maternity Equipment to Kenya",
+   "dek": "The equipment goes to 470 facilities in Garissa, Isiolo, Mandera and Wajir, where as few as 22 percent of births are attended by skilled workers, against 89 percent nationally.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Obs_Gyn_surgeon_at_Pumwani_maternity_Hospital_Nairobi.jpg/960px-Obs_Gyn_surgeon_at_Pumwani_maternity_Hospital_Nairobi.jpg",
+   "alt": "A surgeon at Pumwani Maternity Hospital in Nairobi",
+   "cap": "An obstetric surgeon at Pumwani Maternity Hospital, Nairobi. Photograph: David Nefasaulo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "More than 120,000 mothers and newborns in four of Kenya's arid counties are set to benefit from maternal and child health equipment worth 143 million Kenyan shillings \u2014 about $1.1 million \u2014 supplied by the United States government and UNICEF, Capital FM and Kenyan outlets reported on Friday. Health Cabinet Secretary Aden Duale released the consignment on December 10 for distribution to 470 health facilities in Garissa, Isiolo, Mandera and Wajir.",
+    "The supplies target the emergencies that kill mothers where help is far away: 2,000 uterine balloon tamponades and 240 anti-shock garments to control severe bleeding after childbirth, 14 fetal heart monitors, 24 patient monitors and hundreds of pulse oximeters. The need is stark \u2014 skilled birth attendance is 22 percent in Wajir, 26 percent in Mandera, 37 percent in Garissa and 48 percent in Isiolo, against a national average of 89 percent, according to the U.S. Embassy in Nairobi.",
+    "The donation supports Kenya's Every Woman Every Newborn Everywhere acceleration plan for 2026 to 2028. For Kenyan families in Houston sending money home for hospital bills, equipment like this is the difference between a clinic that can stop a hemorrhage and one that can only refer a mother down a long road. Whether it reaches all 470 facilities \u2014 and stays maintained \u2014 is the part to watch."
+   ],
+   "src": "Reporting summarized from Capital FM, Nairobi News and the U.S. Embassy in Nairobi, Dec. 10-11, 2026.",
+   "url": "https://capitalfm.africa/us-unicef-donate-sh143mn-maternal-health-equipment-to-four-counties/",
+   "audio": "https://audio.yeepost.com/kenyamaternal143.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyamaternal143.mp3"
+  },
+  "germanabujavisa": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Visas",
+   "title": "Germany Closes Its Abuja Visa Section for Two Months; Applicants Must Go to Lagos",
+   "dek": "The embassy says construction work will shut the section through December and January, with no reopening date beyond the end of January \u2014 peak season for students and family visits.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Place_in_Abuja%2C_Nigeria_200.jpg/960px-Place_in_Abuja%2C_Nigeria_200.jpg",
+   "alt": "A place in Abuja, Nigeria",
+   "cap": "Abuja, Nigeria. Photograph: Sadauki11, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The German Embassy in Abuja has closed its Visa and Passport Section throughout December 2026 and January 2027 for construction work, Punch reported on Friday, citing a notice the embassy posted on its official X account. Applicants who would normally use Abuja are directed to the German Consulate General in Lagos, and the embassy gave no specific reopening date beyond the end of January.",
+    "The closure affects Nigerians seeking German visas for tourism, education, employment and family reunification during the busiest travel weeks of the year. The embassy handles visa applications only to a limited extent \u2014 Lagos already carries most applicants \u2014 but for people in the capital and the north, the change means a trip to Lagos instead of a trip across Abuja. The embassy said it had announced the planned interruption in October to give applicants advance notice.",
+    "German missions in Nigeria have also warned applicants against relying on agents or unofficial intermediaries \u2014 a warning worth repeating whenever a closure creates a market for shortcuts. Families in Houston helping relatives apply from Nigeria should book through the Lagos consulate directly and expect longer waits while Abuja's caseload moves south."
+   ],
+   "src": "Reporting summarized from Punch and News Central TV, Dec. 11, 2026.",
+   "url": "https://newscentraltv.com/german-embassy-suspends-abuja-visa-services/",
+   "audio": "https://audio.yeepost.com/germanabujavisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/germanabujavisa.mp3"
+  },
+  "africanyouthsurvey": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG, SOUTH AFRICA",
+   "cat": "tech",
+   "kicker": "Africa \u00b7 Youth \u00b7 Social Media",
+   "title": "Six in Ten Young Africans Want Social Media Banned for Under-16s \u2014 Even as Facebook Becomes Their Top News Source",
+   "dek": "The African Youth Survey interviewed 4,901 people aged 18 to 24 in 16 countries; support reached 66 percent in Congo and 77 percent in Rwanda.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/A_young_boy_is_photographed_at_a_charging_bank_of_mobile_phones_in_the_town_of_Ragaele%2C_shortly_after_it_was_captured_by_Burundian_troops_belonging_to_the_African_Union_Mission_in_Somalia%2C_on_%2815230350570%29.jpg/960px-thumbnail.jpg",
+   "alt": "A young boy at a mobile phone charging bank in Somalia",
+   "cap": "A young boy at a mobile phone charging bank in Ragaele, Somalia. Photograph: AMISOM Public Information, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Six in ten young Africans support a government ban on social media for children aged 16 and under, according to the second phase of the African Youth Survey 2026, released in Johannesburg this week and reported by the Mail and Guardian and other outlets on Friday. The survey, commissioned by the Ichikowitz Family Foundation and conducted by PSB Insights, interviewed 4,901 young people aged 18 to 24 across 16 countries, including Congo, Nigeria, Ghana and Kenya.",
+    "The finding comes from the most connected generation on the continent: 65 percent use social media to stay in touch with friends, 58 percent read and share news there, and Facebook, at 55 percent, has overtaken television as their leading news source, ahead of TikTok at 49 percent and WhatsApp at 45 percent. Yet 60 percent back a ban for under-16s \u2014 41 percent strongly \u2014 with support at 77 percent in Rwanda, 75 percent in Liberia, 73 percent in Ethiopia, 67 percent in Ghana and 66 percent in the Democratic Republic of Congo. Sixty-one percent say a child's first smartphone should come between 16 and 18, and 22 percent say the world would be better off without social media at all.",
+    "For diaspora parents in Houston raising children between two countries' rules \u2014 Australia's under-16 restrictions are a year old, and Britain's start in 2027 \u2014 the survey says the argument at home is the same one happening in Kinshasa, Lagos and Accra. Young Africans are not asking to leave the platforms; they are asking governments to draw the line for children that families struggle to draw alone."
+   ],
+   "src": "Reporting summarized from the African Youth Survey 2026, the Mail and Guardian and ITEdgeNews, Dec. 10-11, 2026.",
+   "url": "https://www.itedgenews.africa/young-africans-back-social-media-ban-for-children-as-facebook-overtakes-tv-as-top-news-source-survey-finds/",
+   "audio": "https://audio.yeepost.com/africanyouthsurvey.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africanyouthsurvey.mp3"
+  },
+  "measles17cdc": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Health \u00b7 Measles",
+   "title": "The CDC Now Counts 17 Measles Deaths, Matching the States After Months of Dispute",
+   "dek": "The federal dashboard jumped from 13 to 17 on Friday, with more than 7,800 confirmed cases in 2026 \u2014 over three times last year's total.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Measles_vaccination_in_the_Democratic_Republic_of_Congo.jpg/960px-Measles_vaccination_in_the_Democratic_Republic_of_Congo.jpg",
+   "alt": "Measles vaccination in the Democratic Republic of Congo",
+   "cap": "Measles vaccination in the Democratic Republic of Congo. Photograph: CDC Global, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Centers for Disease Control and Prevention updated its measles death count to 17 on Friday, matching state health departments after months of controversy in which Health Secretary Robert F. Kennedy Jr. cast doubt on some of the deaths, Reuters and CNN reported. The federal dashboard had reported 12 deaths until Thursday, when it rose to 13, then jumped to 17 on Friday afternoon under a standard case definition accepted from state epidemiologists.",
+    "The deaths were reported by five states \u2014 nine in Pennsylvania, four in Wisconsin, two in New York, one in Virginia and one in Indiana. Confirmed cases approached 7,900 across 45 states and Washington, D.C., as of December 10, more than three times the total reported last year, and the weekly increase alone was 885 cases. Three measles deaths were reported in all of 2025.",
+    "For Houston families \u2014 including diaspora parents deciding on vaccinations before Christmas travel to countries where measles still circulates \u2014 the practical point is that the count dispute is over and the outbreak is not. The numbers now say plainly what state officials said for months: this is the largest measles year in recent American memory, and it is still growing."
+   ],
+   "src": "Reporting summarized from Reuters, CNN, USA Today and The Washington Post, Dec. 11, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/cdc-updates-measles-death-count-17-match-state-reports-2026-12-11/",
+   "audio": "https://audio.yeepost.com/measles17cdc.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/measles17cdc.mp3"
+  },
   "kigaliwashington": {
    "time": "10:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
@@ -24107,6 +24307,14 @@
  },
  "lists": {
   "top": [
+   "passportonlinefirst",
+   "sunnysideshooting",
+   "rittenhousevisa",
+   "lagosdiasporabill",
+   "kenyamaternal143",
+   "germanabujavisa",
+   "africanyouthsurvey",
+   "measles17cdc",
    "kigaliwashington",
    "houstonloadlaw",
    "abujalokojachristmas",
@@ -24970,6 +25178,9 @@
    "scotus"
   ],
   "politics": [
+   "measles17cdc",
+   "rittenhousevisa",
+   "passportonlinefirst",
    "scotusprosecutors",
    "senateshutdownpass",
    "milwaukeetargeted",
@@ -25325,6 +25536,7 @@
    "ford"
   ],
   "houston": [
+   "sunnysideshooting",
    "houstonloadlaw",
    "greenspointshooting",
    "organdonationtexas",
@@ -25456,6 +25668,9 @@
    "foofighters"
   ],
   "world": [
+   "germanabujavisa",
+   "kenyamaternal143",
+   "lagosdiasporabill",
    "cubasafepassage",
    "sudansanctions2841",
    "ethiopialand",
@@ -25786,6 +26001,7 @@
    "mlblockout"
   ],
   "tech": [
+   "africanyouthsurvey",
    "ciaaiintel",
    "uksocialban",
    "microsoftai",
@@ -26786,6 +27002,14 @@
   "egyptimf23": 1,
   "sudansanctions2841": 1,
   "cubasafepassage": 1,
-  "scotusprosecutors": 1
+  "scotusprosecutors": 1,
+  "passportonlinefirst": 1,
+  "sunnysideshooting": 1,
+  "rittenhousevisa": 1,
+  "lagosdiasporabill": 1,
+  "kenyamaternal143": 1,
+  "germanabujavisa": 1,
+  "africanyouthsurvey": 1,
+  "measles17cdc": 1
  }
 }
