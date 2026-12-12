@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=masisikibabi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>Heavy Fighting Erupts Again in Masisi as Wazalendo Battle the FRN at Kibabi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=milwaukeemosque</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>A Guard Gave His Life at the Mosque Door: Milwaukee Mourns Dawud Alston</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonmalone</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>In West Houston, a Son Is Accused of Stabbing His Mother, Running Her Over Twice and Hitting Three Officers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kongocentraloil</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>The Oil Province That Got $4 Million of the $34 Million It Was Owed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=marchespublics</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>Ten Days to Answer, or the Contract Is Approved: Congo Rewrites How the State Buys</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zozodose</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:00:00-06:00</news:publication_date>
+      <news:title>Two Kings, One Track: Zozo Machine and Gaz Mawete Take &#x27;DOSE&#x27; to No. 3 in Kinshasa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hrwuvirafighting</loc>
     <news:news>
       <news:publication>
@@ -3497,28 +3563,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T18:00:00-06:00</news:publication_date>
       <news:title>Trump Signs Violent-Crime Order, Creating a Federal Task Force in 25 Cities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=i45griggs</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00-06:00</news:publication_date>
-      <news:title>Woman Killed in 18-Wheeler Crash That Shut Down I-45 at Griggs Road for Hours</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=epsteintrump</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00-06:00</news:publication_date>
-      <news:title>Trump Calls Epstein Files Enforcement Bill &#x27;Time Wasted&#x27; as Five Days Remain to Sign It</news:title>
     </news:news>
   </url>
 </urlset>
