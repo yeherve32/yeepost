@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=kigaliwashington</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>Kigali Tells Washington to Enforce the Congo Deal Evenly, as the FDLR Row Deepens</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonloadlaw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>Tie It Down or Pay Up: Houston&#x27;s New Load Law Gives Drivers 120 Days Before Tickets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=abujalokojachristmas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>Christmas on the Abuja-Lokoja Road: Nigeria Orders Barriers Down and Bad Sections Patched First</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ethiopialand</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>After Fifty Years, Ethiopia Opens Its Land to Private Ownership</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=egyptimf23</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>Egypt Clears the IMF&#x27;s Final Reviews and Unlocks $2.3 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sudansanctions2841</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>The Security Council Extends Sudan Sanctions for Two More Months — and No Wider</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cubasafepassage</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>Cuban Leaders Are Asking Washington for Safe Passage, a U.S. Official Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=scotusprosecutors</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
+      <news:title>The Supreme Court Will Decide Whether Trump Can Keep Unconfirmed Prosecutors in Charge</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=milwaukeetargeted</loc>
     <news:news>
       <news:publication>
@@ -3101,50 +3189,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T22:00:00-06:00</news:publication_date>
       <news:title>Education Department Strips the American Bar Association of Its Power to Accredit Law Schools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=daca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
-      <news:title>Paxton Asks a Federal Judge to End DACA Nationwide in His Final Weeks as Texas Attorney General</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=grandinga</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
-      <news:title>Congo&#x27;s National Assembly Approves the Legal Framework for Grand Inga, the Giant Congo River Dam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=israelrepeal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
-      <news:title>Israel&#x27;s Parliament Repeals a Key Part of Netanyahu&#x27;s Judicial Overhaul, a Day Before the Vote to Oust Him</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fisa702</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
-      <news:title>House and Senate Split on Defense Bill as Rival Texts Carry Competing Plans for Warrantless Surveillance</news:title>
     </news:news>
   </url>
 </urlset>
