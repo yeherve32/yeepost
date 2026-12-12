@@ -1,5 +1,205 @@
 {
  "articles": {
+  "kinshasafloodwarn": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Kinshasa",
+   "title": "\u201cI Did Not Come to Mourn the Dead, but to Spare Them\u201d: A Kinshasa Lawmaker Warns the Floods Are Coming",
+   "dek": "Citing a December 9 weather alert for above-normal rain through February, Deputy Eric Tshikuma is demanding a national contingency plan before the water rises \u2014 in a country already fighting its worst cholera outbreak in decades.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_%28DRC%29.jpg/960px-Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_%28DRC%29.jpg",
+   "alt": "The Congo River seen from Kinshasa",
+   "cap": "The Congo River from Kinshasa. Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "\u201cI am not speaking this afternoon to mourn the dead, but to spare them.\u201d With that line, national deputy Eric Tshikuma Mwimbayi, elected from Kinshasa's Funa district, opened an information motion in the National Assembly on Friday, warning that Congo faces above-normal rainfall and flood risk from December 2026 through February 2027. He cited a December 9 alert from METTELSAT, the national meteorology and satellite remote-sensing agency, naming Kinshasa alongside Bukavu, Kisangani, Goma, Kananga, Mbuji-Mayi, Matadi and Mbandaka, in a season when El Ni\u00f1o conditions are expected to persist into February.",
+    "Tshikuma warned that flooding would land on top of a health emergency: nearly 68,000 suspected cholera cases and about 600 deaths since January, by the official figures he cited. He also flagged a budget trap \u2014 the 2027 budget deputies have just voted takes effect only on January 1, while the risk period begins now, as the 2026 fiscal year closes. In April 2025, more than 30,000 households were counted among flood victims in Kinshasa alone, and in Selembao commune, authorities have recorded more than 77 erosion heads.",
+    "His motion asks the government for a costed national contingency plan for December to February, clearing of drains and collectors in at-risk zones, a map of vulnerable neighborhoods, reception sites for threatened households, and pre-positioned cholera supplies. This weekend he says he will walk Selembao, Makala and Bumbu with mayors and neighborhood chiefs to list the most threatened sites, for transmission to the government on Monday. For Congolese families in Houston watching home from afar, the question he posed is the whole story: whether the alert, this time, comes before the action \u2014 or after the water."
+   ],
+   "src": "Reporting summarized from PyramideActu and Actualit\u00e9 en Bref, Dec. 11-12, 2026.",
+   "url": "https://pyramideactu.net/2026/12/12/assemblee-nationale-eric-tshikuma-alerte-sur-les-risques-dinondations-et-exige-des-mesures-preventives-du-gouvernement/",
+   "audio": "https://audio.yeepost.com/kinshasafloodwarn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasafloodwarn.mp3"
+  },
+  "atikumiamitrucks": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "cat": "politics",
+   "kicker": "Diaspora Hub \u00b7 Nigeria \u00b7 Miami",
+   "title": "Ad Trucks in Miami, a Fight Over Nigeria's Name: Ruling Party Accuses Atiku of Attacking the Country's Image",
+   "dek": "Nigeria's APC says advertising trucks circling the G20 summit venue in Florida, paid for through a Washington lobbying firm engaged by Atiku Abubakar, are an attack on all Nigerians \u2014 not just on President Tinubu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Miami%2C_Florida%2C_Skyline.jpg/960px-Miami%2C_Florida%2C_Skyline.jpg",
+   "alt": "The Miami skyline",
+   "cap": "Miami, Florida. Photograph: Wilfredo Rodr\u00edguez, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Nigeria's ruling All Progressives Congress has accused former vice president Atiku Abubakar of undermining the country's international reputation by sponsoring an advertising campaign against President Bola Tinubu around the venue of the G20 Leaders' Summit in Miami. In a statement on Friday, APC national publicity secretary Felix Morka called the deployment of advertising trucks and billboards near Trump National Doral \u2014 where the summit is scheduled for December 14 and 15 \u2014 an attack on the state and people of Nigeria, describing it as odious and unpatriotic.",
+    "The controversy followed an announcement by Von Batten-Montague-York, a Washington-based lobbying firm engaged by Atiku, which said on Thursday that it had deployed advertising trucks, billboards and campaign personnel around the summit venue to draw the attention of Americans, foreign leaders and international journalists to allegations about Tinubu's past legal troubles in the United States in the 1980s and 1990s. Tinubu traveled to the United States on December 9 for the gathering, at President Donald Trump's invitation.",
+    "The APC questioned why the allegations were being publicized in America when Atiku is already litigating several cases against the president in Nigerian and U.S. courts. For Nigerians in the diaspora \u2014 including Houston's large Nigerian community \u2014 the quarrel lands close to home: a domestic political rivalry, fought with billboards on American streets, over who gets to define Nigeria's name abroad."
+   ],
+   "src": "Reporting summarized from Premium Times reporting via ThisDay and NewsNGR, Dec. 11-12, 2026.",
+   "url": "https://thisday.com.ng/its-attack-on-all-nigerians-apc-blasts-atiku-over-miami-campaign-against-tinubu/",
+   "audio": "https://audio.yeepost.com/atikumiamitrucks.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/atikumiamitrucks.mp3"
+  },
+  "kenyaremit502": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Economy \u00b7 Remittances",
+   "title": "Kenyans Abroad Are Sending Less Home: Remittances Slip to $5.02 Billion as U.S. Inflows Cool",
+   "dek": "Central Bank of Kenya figures show diaspora remittances fell 1.1 percent in the year to October, led by reduced sending from the United States and Saudi Arabia \u2014 just as Kenya's import bill climbs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nairobi_skyline_P1000019.jpg/960px-Nairobi_skyline_P1000019.jpg",
+   "alt": "The Nairobi skyline",
+   "cap": "Nairobi skyline. Photograph: Lmwangi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Money sent home by Kenyans living and working abroad has come under pressure. The Central Bank of Kenya's December monetary policy report, released Thursday, shows diaspora remittances of about $5.02 billion in the twelve months to October 2026, down from about $5.08 billion a year earlier \u2014 a decline of roughly $59 million, or 1.1 percent. January-to-October inflows also slipped slightly, from $4.213 billion in 2025 to $4.199 billion in 2026.",
+    "The bank attributed the slowdown mainly to reduced inflows from the United States and Saudi Arabia, partly cushioned by money from other countries. Remittances are a pillar of Kenya's foreign-exchange earnings, helping finance imports, support household consumption and strengthen the balance of payments \u2014 so even a small percentage slip is felt in the homes that depend on regular transfers.",
+    "The timing sharpens the squeeze. Goods imports rose 19.3 percent in the year to October, to about $28.31 billion, while goods exports rose 16.1 percent to about $14.95 billion, widening the trade deficit. The central bank now projects Kenya's current-account deficit will widen to 3.5 percent of gross domestic product in 2026, from 2.1 percent in 2025, citing the larger trade gap and slower remittance growth. For Kenyan families in Houston and across America, the numbers are a quiet ledger of a harder year abroad."
+   ],
+   "src": "Reporting summarized from People Daily Digital, reporting Central Bank of Kenya figures, Dec. 12, 2026.",
+   "url": "https://peopledaily.digital/business/why-kenyans-abroad-are-sending-less-money-home-despite-rising-remittance-inflows",
+   "audio": "https://audio.yeepost.com/kenyaremit502.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaremit502.mp3"
+  },
+  "ricemilitarymother": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Rice Military \u00b7 Police",
+   "title": "In Rice Military, a Son Is Accused of Stabbing His Mother, Running Her Over Twice, Then Striking Three Officers",
+   "dek": "Houston police say the woman was still pinned under the SUV when officers arrived on Malone Street Friday evening. She is expected to survive; her son is in custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Houston_Police_DWI_Dodge_Charger.jpg/960px-Houston_Police_DWI_Dodge_Charger.jpg",
+   "alt": "A Houston police vehicle",
+   "cap": "A Houston police vehicle. Photograph: ArtisticOperations, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A man is in custody after Houston police say he stabbed his mother several times and ran her over twice with an SUV before striking three officers while trying to flee, in the Rice Military neighborhood on Friday evening. Officers responded around 6:30 p.m. to the 700 block of Malone Street, near Rose Street, after a report of a crash and a woman pinned under a vehicle. She was still pinned when officers arrived.",
+    "Investigators said the man and his mother had been arguing when he allegedly attacked her with a knife inside a residence, then ran her over twice outside. As he tried to leave, reversing, he struck three officers: one was knocked down and the vehicle ran over his arm, and he was taken to a hospital with what police described as minor injuries; the other two officers were not seriously hurt. The SUV also crashed into another residence's property, causing damage.",
+    "The mother was transported to a nearby hospital with major injuries but is expected to survive, police said. The department's Family Violence Division is investigating, and officers are consulting the district attorney's office about charges. Police had not released the names of those involved in the information available Friday night."
+   ],
+   "src": "Reporting summarized from ABC13 Houston (KTRK) reporting via Houston Stringer, Dec. 11, 2026.",
+   "url": "https://www.houstonstringer.com/2026/12/11/man-accused-of-stabbing-mother-running-her-over-with-suv-before-striking-3-officers/",
+   "audio": "https://audio.yeepost.com/ricemilitarymother.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ricemilitarymother.mp3"
+  },
+  "texasgold500": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "business",
+   "kicker": "Houston & Texas \u00b7 Business & Economy \u00b7 Gold",
+   "title": "Texas Now Owns Nearly Half a Billion Dollars in Gold \u2014 334 Bars in Its Own Vault",
+   "dek": "Acting Comptroller Don Huffines says the purchase, paid from the state's rainy-day fund and delivered in five armored shipments to Leander, is the first gold Texas has owned in its own name in modern history.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/400-oz-Gold-Bars-AB-01.jpg/960px-400-oz-Gold-Bars-AB-01.jpg",
+   "alt": "400-ounce gold bars",
+   "cap": "400-ounce gold bars. Photograph: Chepry, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Texas has taken delivery of nearly $500 million in gold, now secured in the vault of the Texas Bullion Depository in Leander, Acting Comptroller Don Huffines announced on Friday. The gold arrived in five armored shipments totaling about 133,000 troy ounces \u2014 334 standard 400-ounce bars refined to at least 99.5 percent purity \u2014 held in an account in the name of the state of Texas. Huffines said the purchase marks the first time in modern history Texas has owned gold in the state's name, and the first time state-owned gold has ever been held in the state's own depository.",
+    "The gold was bought at Huffines' direction by the Texas Treasury Safekeeping Trust Company, which the comptroller chairs, using assets of the state's Economic Stabilization Fund \u2014 the rainy-day fund. The purchase represents less than 2 percent of that fund's roughly $27.5 billion, and Huffines framed it as insurance against a weakening dollar, saying he does not trust U.S. fiat currency.",
+    "The depository itself is a Texas first: established by the Legislature in 2015 and opened in 2018, it is the nation's first and only state-administered precious metals depository, and until this month it had held metal for individuals and institutions but never for the state itself. For Houston families who send money across borders and watch the dollar's value move their remittances, the state's own hedge is a striking signal from Austin."
+   ],
+   "src": "Reporting summarized from the Texas Comptroller's office announcement, Dec. 11, 2026, and FOX 26 Houston and USA Today reporting, Dec. 11-12, 2026.",
+   "url": "https://comptroller.texas.gov/about/media-center/news/20261211-comptroller-don-huffines-takes-delivery-of-nearly-half-a-billion-dollars-in-gold-the-first-gold-owned-by-the-state-in-modern-history-1796934664310?utm_source=chatgpt.com",
+   "audio": "https://audio.yeepost.com/texasgold500.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasgold500.mp3"
+  },
+  "akwuegbunff": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOS, NIGERIA",
+   "cat": "sports",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Football",
+   "title": "\u201cI'll Restore Nigeria's Pride in Football\u201d: Ex-Super Eagle Benedict Akwuegbu Bids to Lead the NFF",
+   "dek": "At 52, the former international who played in seven countries and now runs a club and academy in Jos says no candidate understands players' psychology better than a man who wore every national-team shirt.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Informal_football_game_in_national_stadium_Nigeria_01.jpg/960px-Informal_football_game_in_national_stadium_Nigeria_01.jpg",
+   "alt": "A football game at Nigeria's national stadium",
+   "cap": "Football at Nigeria's national stadium. Photograph: Oluwatoyinp, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Benedict Akwuegbu, the former Nigeria international, has declared his intention to lead the Nigeria Football Federation, vowing to restore the country's pride in local and international football if elected. Akwuegbu, 52, is one of the few former internationals who stayed close to the game after retirement: in Jos, Plateau State, his name is synonymous with grassroots football development, where he owns a football club and runs a football academy.",
+    "His playing r\u00e9sum\u00e9 is his argument. His youth international career began in 1989 at the FIFA U17 World Cup, and he went on to feature for the Flying Eagles and the Super Eagles. \u201cI am one of the few Nigerians who has featured for all the national teams, and that means a lot to me,\u201d he told Sports Vanguard. \u201cThat is why I have an advantage over other candidates. I don't think there is anyone out there who will understand players' psychology more than myself, because I know what to do to motivate players for better results.\u201d",
+    "His long club career took him to France, Belgium, Austria, Switzerland, Greece, China and England, and he says he will revive the Nigeria Professional Football League and take it to new heights. \u201cThe NPFL is our identity,\u201d he said. \u201cIf the league is not well, it reflects on the national team.\u201d He promised an all-inclusive regime in which stakeholders, and ex-internationals in particular, are assigned roles according to their abilities: \u201cI am here for change.\u201d"
+   ],
+   "src": "Reporting summarized from Vanguard (Sports Vanguard), Dec. 12, 2026.",
+   "url": "https://www.vanguardngr.com/2026/12/ill-restore-nigerias-pride-in-football-akwuegbu/",
+   "audio": "https://audio.yeepost.com/akwuegbunff.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/akwuegbunff.mp3"
+  },
+  "baloyirhino55": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "VRYHEID, SOUTH AFRICA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 South Africa \u00b7 Wildlife",
+   "title": "55 Years for a Rhino's Horn: South African Court Jails Poacher Who Held Guards at Gunpoint",
+   "dek": "Betwell Lot Baloyi, 27, pleaded guilty to killing a white rhino cow on a KwaZulu-Natal farm and cutting off her horn. Prosecutors hope the sentence deters the syndicates behind the trade.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Southern_White_Rhino_at_Hluhluwe%E2%80%93Imfolozi_Park%2C_KwaZulu-Natal%2C_South_Africa_%2816_July_2018%29%2C_side_view.jpg/960px-Southern_White_Rhino_at_Hluhluwe%E2%80%93Imfolozi_Park%2C_KwaZulu-Natal%2C_South_Africa_%2816_July_2018%29%2C_side_view.jpg",
+   "alt": "A southern white rhino in KwaZulu-Natal",
+   "cap": "A southern white rhino at Hluhluwe\u2013Imfolozi Park, KwaZulu-Natal. Photograph: N2e, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A 27-year-old man has been sentenced to an effective 55 years in prison for killing a white rhino, stealing its horn and committing several firearm-related offences on a farm in northern KwaZulu-Natal. Betwell Lot Baloyi was sentenced in the Vryheid Regional Court after pleading guilty to charges relating to the killing of the endangered animal and the possession of its horn and firearms, detailing his own role in his guilty plea.",
+    "Baloyi said he and his co-accused went to a farm in the Paulpietersburg area in the early hours of July 25, 2025, where they held two security guards on duty at gunpoint. A rhino cow was shot dead and the group cut off her main horn, National Prosecuting Authority spokesperson Natasha Ramkisson-Kara said. Prosecutor Andre Symington addressed the court on the prevalence of rhino poaching.",
+    "Baloyi received sentences ranging from three to 15 years for offences including conspiracy to kill an endangered species, possession of a rhino horn, illegal firearm and ammunition possession, robbery with aggravating circumstances and two counts of kidnapping, plus 15 years for possession of a prohibited firearm and 15 years for a semi-automatic firearm. With some sentences running concurrently, the effective term is 55 years, and he was declared unfit to possess a firearm. The NPA welcomed the prosecution, saying it hoped the sentence would deter poaching syndicates and those seeking to profit from the illegal wildlife trade."
+   ],
+   "src": "Reporting summarized from TimesLIVE reporting via Metro Lens, Dec. 12, 2026.",
+   "url": "https://www.metro-lens.com/post/man-sentenced-to-effective-55-years-for-killing-rhino-in-kwazulu-natal",
+   "audio": "https://audio.yeepost.com/baloyirhino55.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baloyirhino55.mp3"
+  },
+  "baricexplosion": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BARI\u010c, SERBIA",
+   "cat": "world",
+   "kicker": "World \u00b7 Serbia \u00b7 Explosion",
+   "title": "A Fireball Over Bari\u010d: Massive Explosion Rocks Serbian Town Home to an Explosives Factory",
+   "dek": "Video geolocated by CNN shows a fireball and mushroom cloud rising from the industrial area southwest of Belgrade. Residents were urged to evacuate over fears of secondary explosions; the cause is unknown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2026-06-06_Danube_and_Belgrade_seen_from_Zemun_1.jpg/960px-2026-06-06_Danube_and_Belgrade_seen_from_Zemun_1.jpg",
+   "alt": "Belgrade and the Danube seen from Zemun",
+   "cap": "Belgrade and the Danube seen from Zemun. Photograph: Alexkom000, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A massive explosion rocked an area outside Serbia's capital home to a major explosives manufacturer overnight into Saturday, video geolocated by CNN shows. The blast appeared to originate from the industrial area of Bari\u010d, about 24 kilometers \u2014 15 miles \u2014 southwest of Belgrade. In the video, a large fireball can be seen erupting into the sky, followed shortly after by a mushroom cloud of smoke, and Reuters reported the blast was heard for kilometres around.",
+    "The industrial area of Bari\u010d is home to Prva Iskra, which says on its website that it is one of only a handful of factories in the world with its own technology for the production of high explosives, including TNT. The factory is about 1,500 meters from where the video was taken, and CNN's analysis shows the explosion originating in the direction of the Prva Iskra factory, based on the address listed on its website. The immediate cause of the explosion is unknown.",
+    "There were no immediate reports of casualties. Municipal authorities urged Bari\u010d residents to evacuate due to fears of secondary explosions, warning others to remain indoors, Reuters reported, citing local N1 TV. CNN said it had emailed Prva Iskra for comment and that there was no reply when it called a number listed on the company's website early Saturday local time."
+   ],
+   "src": "Reporting summarized from CNN and Reuters, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/12/europe/explosion-serbia-explosives-manufacturer-intl-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/baricexplosion.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baricexplosion.mp3"
+  },
   "bakolecardiff": {
    "time": "12:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
@@ -24482,6 +24682,14 @@
  },
  "lists": {
   "top": [
+   "kinshasafloodwarn",
+   "atikumiamitrucks",
+   "kenyaremit502",
+   "ricemilitarymother",
+   "texasgold500",
+   "akwuegbunff",
+   "baloyirhino55",
+   "baricexplosion",
    "bakolecardiff",
    "passporthack6",
    "galvestonhope21",
@@ -25360,6 +25568,7 @@
    "scotus"
   ],
   "politics": [
+   "atikumiamitrucks",
    "measles17cdc",
    "rittenhousevisa",
    "passportonlinefirst",
@@ -25606,6 +25815,8 @@
    "envoys"
   ],
   "business": [
+   "texasgold500",
+   "kenyaremit502",
    "egyptimf23",
    "botswanasolar",
    "ghanafidelityipo",
@@ -25718,6 +25929,7 @@
    "ford"
   ],
   "houston": [
+   "ricemilitarymother",
    "houstonrainweekend",
    "terryhersheybike",
    "bocachicaspacex",
@@ -25854,6 +26066,9 @@
    "foofighters"
   ],
   "world": [
+   "baricexplosion",
+   "baloyirhino55",
+   "kinshasafloodwarn",
    "kagambimountain",
    "passporthack6",
    "germanabujavisa",
@@ -26162,6 +26377,7 @@
    "world1"
   ],
   "sports": [
+   "akwuegbunff",
    "bakolecardiff",
    "blackchallengetrophy",
    "aliboxinglaw",
@@ -27206,6 +27422,14 @@
   "bocachicaspacex": 1,
   "terryhersheybike": 1,
   "kagambimountain": 1,
-  "houstonrainweekend": 1
+  "houstonrainweekend": 1,
+  "kinshasafloodwarn": 1,
+  "atikumiamitrucks": 1,
+  "kenyaremit502": 1,
+  "ricemilitarymother": 1,
+  "texasgold500": 1,
+  "akwuegbunff": 1,
+  "baloyirhino55": 1,
+  "baricexplosion": 1
  }
 }
