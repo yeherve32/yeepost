@@ -1,5 +1,155 @@
 {
  "articles": {
+  "masisikibabi": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MASISI",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 North Kivu \u00b7 Masisi",
+   "title": "Heavy Fighting Erupts Again in Masisi as Wazalendo Battle the FRN at Kibabi",
+   "dek": "Violent clashes opposed Wazalendo fighters allied with the Congolese army to FRN rebels around the Kawele hills in Kibabi, Masisi territory, on Saturday, Radio Okapi reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hills_of_Masisi.jpg/960px-Hills_of_Masisi.jpg",
+   "alt": "The green hills of Masisi territory in North Kivu",
+   "cap": "The hills of Masisi, North Kivu (file photograph). Photograph: MONUSCO/Pooja Chawda, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Violent fighting broke out again on Saturday, December 12, in Masisi territory, North Kivu, where Wazalendo fighters allied with the Armed Forces of the Democratic Republic of Congo clashed with rebels of the Front for the Refoundation of the Nation around the Kawele hills, in the Kibabi 1er grouping, Radio Okapi reported, citing local sources.",
+    "The clashes add another front to a week of renewed violence in the east. Fighting has also intensified since December 9 in villages around Minembwe, in Fizi territory, South Kivu, between Congolese forces and their Wazalendo allies on one side and Twirwaneho and FRN fighters on the other, according to Congolese reporting.",
+    "No consolidated casualty toll from Saturday's Masisi fighting had been communicated in the sources consulted by Saturday afternoon in Houston. The renewed battles come as Parliament has just extended the state of siege in North Kivu and Ituri by fifteen days from December 13, and two days before President Tshisekedi's State of the Nation address, where the security situation in the east is expected to dominate."
+   ],
+   "src": "Reporting summarized from Radio Okapi, via Africain.info, Dec. 12, 2026.",
+   "url": "https://www.africain.info/news=12024372",
+   "audio": "https://audio.yeepost.com/masisikibabi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/masisikibabi.mp3"
+  },
+  "milwaukeemosque": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MILWAUKEE",
+   "cat": "politics",
+   "kicker": "U.S. \u00b7 Milwaukee \u00b7 Houses of Worship",
+   "title": "A Guard Gave His Life at the Mosque Door: Milwaukee Mourns Dawud Alston",
+   "dek": "A 19-year-old gunman livestreamed a targeted attack on Milwaukee's Islamic Dawah Center during Friday prayer, killing volunteer guard Dawud Alston, 21, before an armed congregant stopped him, police and CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Milwaukee_January_2024_34_%28Milwaukee_skyline%29.jpg/960px-Milwaukee_January_2024_34_%28Milwaukee_skyline%29.jpg",
+   "alt": "The Milwaukee skyline in winter",
+   "cap": "Milwaukee, Wisconsin (file photograph). Photograph: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A gunman livestreamed himself opening fire as worshipers finished afternoon prayer at the Milwaukee Islamic Dawah Center on Friday, killing one person and injuring another before an armed witness fatally shot him, CNN reported. Police believe the shooting at the center, on the city's north side, was a targeted attack on the area's Muslim community; multiple firearms and ballistic armor bearing a swastika were recovered, and FBI counterterrorism agents are examining the suspect's past.",
+    "The man killed was Dawud (David) Alston, 21, described by the center as a security guard who gave his life protecting the community. Alston, who had come from Chicago to pray, was volunteering at the security post for the first time on Friday, having taken the place of the regular guard. He moved toward the gunman as the shooting began, and community leaders said his stand gave a second armed congregant the moment needed to stop the attacker, whose actions police called heroic and said prevented multiple casualties.",
+    "More than $700,000 had been raised by Saturday afternoon for funeral and burial costs, the injured survivor's medical expenses and support for affected families. The attack comes as the Council on American-Islamic Relations counts more than 70 anti-Muslim hate incidents targeting mosques or Islamic institutions in 2026, up from 33 in 2025. Police departments in cities including San Diego, New York and Los Angeles increased patrols around mosques, and President Donald Trump on Saturday praised the bystander who stopped the shooter. The center, which has served Milwaukee for 30 years and runs a food pantry that has helped 25,000 families, said prayers have not stopped."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/12/us/milwaukee-mosque-shooting-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/milwaukeemosque.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/milwaukeemosque.mp3"
+  },
+  "houstonmalone": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 West Houston \u00b7 Family Violence",
+   "title": "In West Houston, a Son Is Accused of Stabbing His Mother, Running Her Over Twice and Hitting Three Officers",
+   "dek": "Officers answering a report of a woman pinned beneath a vehicle on Malone Street on Friday evening found a family attack, police said; the mother is in critical condition and her son is in custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Medical_Towers_--_Houston%2C_Texas.jpg/960px-Medical_Towers_--_Houston%2C_Texas.jpg",
+   "alt": "A Houston medical tower",
+   "cap": "Houston, Texas (file photograph). Photograph: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A man is in custody after allegedly stabbing his mother several times, running her over twice with an SUV and hitting three Houston police officers while trying to flee, authorities said, according to Click2Houston reporting published Saturday.",
+    "Officers responded around 6:30 p.m. Friday to the 700 block of Malone Street in west Houston after a report of a woman pinned beneath a vehicle, and realized on arrival that the incident was more than a vehicle crash, Houston Police Lieutenant A. Ali said. Investigators said the man stabbed his mother inside a home before running her over twice; he was still at the scene when officers arrived and allegedly tried to escape in the SUV, striking three officers and damaging another resident's property.",
+    "One officer suffered minor injuries and the other two were not hurt. The woman was taken to a hospital in critical condition. Police have not released the names of the mother or the son, and investigators have not determined what led to the attack. The department's Family Violence Division is investigating with the Harris County District Attorney's Office to determine possible charges."
+   ],
+   "src": "Reporting summarized from Click2Houston, via Garland Times, Dec. 12, 2026.",
+   "url": "https://garlandtimes.com/stories/son-accused-of-attacking-mother-with-knife-and-suv-hits-3-officers-while-attempting-to-flee,2339203",
+   "audio": "https://audio.yeepost.com/houstonmalone.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonmalone.mp3"
+  },
+  "kongocentraloil": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MOANDA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Congo \u00b7 Oil Money",
+   "title": "The Oil Province That Got $4 Million of the $34 Million It Was Owed",
+   "dek": "A new CREFDL study says Kongo-Central received only about $4 million of the $34.1 million in oil revenue due to it between 2020 and 2023 \u2014 a $30.1 million shortfall for the province where Congo's oil is pumped.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LostHillsPumpjacksSunset.JPG/960px-LostHillsPumpjacksSunset.JPG",
+   "alt": "Oil pumpjacks at sunset",
+   "cap": "Oil pumpjacks at sunset (file photograph). Photograph: Arne H\u00fcckelheim, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Kongo-Central, the western province where Congo's oil is extracted around Moanda, received only about $4 million of the $34.1 million in oil revenue it was owed between 2020 and 2023, leaving a shortfall of $30.1 million, according to a study by the Centre de recherche en finances publiques et d\u00e9veloppement local, carried out with the Carter Center and CENADEP and presented this week.",
+    "CREFDL's national coordinator, Val\u00e9ry Madianga, said the five oil levies examined brought in $854.8 million over the four years, of which Kongo-Central's share comes to $34.1 million under Article 221 of the public finance law, which returns part of national revenue to the producing province \u2014 split 60 percent to the provincial government and 40 percent to the local authorities concerned under a March 2023 interministerial order.",
+    "The report also follows the money that did arrive: between May 2023 and May 2024 the province received $9 million, of which $4.1 million went to the running costs of the administration rather than development projects, and of Moanda's three sectors, only La Mer and Assolongo received payments, and not before August 2025. CREFDL is asking the central government to apply the law in full and set up a mechanism to clear the arrears. No response from the central or provincial government had been reported by Friday, December 11."
+   ],
+   "src": "Reporting summarized from KivuMedia and Enquete.cd on the CREFDL report, Dec. 11\u201312, 2026.",
+   "url": "https://www.kivumedia.com/en/kongo-central-province-received-4-million-dollars-of-34-million-owed-in-oil-revenue-crefdl-report-says/",
+   "audio": "https://audio.yeepost.com/kongocentraloil.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kongocentraloil.mp3"
+  },
+  "marchespublics": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Congo \u00b7 Public Contracts",
+   "title": "Ten Days to Answer, or the Contract Is Approved: Congo Rewrites How the State Buys",
+   "dek": "The National Assembly has declared admissible a 96-article bill replacing Congo's 2010 public-procurement law, with budget discipline, faster approvals and a reserved share for Congolese small businesses.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Adolphe_Muzito_%284997782517%29.jpg",
+   "alt": "Budget Minister Adolphe Muzito",
+   "cap": "Adolphe Muzito, the budget minister who defended the procurement bill (file photograph). Photograph: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's National Assembly on Friday, December 11, declared admissible the government's bill reforming the law on public procurement and sent it to the economic and financial commission for detailed examination, with support from the political, administrative and legal commission. No date has been announced for the vote.",
+    "Defended by Deputy Prime Minister and Budget Minister Adolphe Muzito, the text counts 96 articles against 85 in the law of April 27, 2010 that it would replace. It attacks slow contract awards, delays in carrying out works and the limited access of Congolese small and medium businesses to public orders. Among its headline changes: no contract financed by the public treasury without budget credits reserved in advance, with proof attached to the file; the competent authority will have ten calendar days to rule on a file, after which its silence counts as tacit approval; and an end to sole-source contracts based on simple memorandums of understanding.",
+    "The bill, adopted by the government on September 30 and prepared with the procurement regulator, the business federation, civil society and lenders including the World Bank and the International Monetary Fund, also requires contracting authorities to reserve a share of their annual contract value for Congolese micro, small and medium businesses and startups. After the National Assembly, the text must still pass the Senate and be promulgated by President Tshisekedi. In the same Friday sitting, deputies unanimously adopted the sovereign investment fund bill and approved the harmonized military programming text for 2027\u20132030."
+   ],
+   "src": "Reporting summarized from KivuMedia, Nouveau M\u00e9dia and Congo Press, Dec. 12, 2026.",
+   "url": "https://www.kivumedia.com/rdc-la-reforme-des-marches-publics-jugee-recevable-a-l-assemblee-nationale-dix-jours-pour-approuver-un-dossier/",
+   "audio": "https://audio.yeepost.com/marchespublics.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/marchespublics.mp3"
+  },
+  "zozodose": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Kinshasa Charts",
+   "title": "Two Kings, One Track: Zozo Machine and Gaz Mawete Take 'DOSE' to No. 3 in Kinshasa",
+   "dek": "Zozo Machine's first solo album IDENTITE swept the top of the Congo-Kinshasa Apple Music chart on release day, with his Gaz Mawete collaboration 'DOSE' landing at No. 3 behind only his own songs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg/960px-Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg",
+   "alt": "A studio microphone",
+   "cap": "A studio microphone (file photograph). Photograph: Shixart1985, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Two of Congolese music's young kings share one billing on 'DOSE,' the collaboration between Zozo Machine King and Gaz Mawete that arrived with Zozo's album IDENTITE on December 11 through Le Kode. Official audio presents Zozo Machine as lead artist featuring Gaz Mawete, while store billing credits both men jointly.",
+    "Listeners in Congo-Kinshasa responded immediately: on release day the track reached No. 3 on Apple Music there, with only Zozo's own 'NAA..' and 'EBELE TE' ranked above it, and 'CELIBATAIRE' with Khonee completed a top-four sweep for the album \u2014 a concentration of chart places rarely seen in a single release day. IDENTITE, seventeen tracks with guests including Gaz Mawete, Khonee, Djina and Bioman, is Zozo's first solo album after his years in the duo MPR alongside Yuma Dash.",
+    "The official audio description tags 'DOSE' as R&B and Afrobeat, broadening the album beyond straight rap territory \u2014 and giving Kinshasa's December playlists, and the diaspora's, one more anthem for the season."
+   ],
+   "src": "Reporting summarized from TrendyHipHop, Dec. 12, 2026.",
+   "url": "https://www2.trendyhiphop.com/songs/zozo-machine-king-gaz-mawete-dose/",
+   "audio": "https://audio.yeepost.com/zozodose.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zozodose.mp3"
+  },
   "hrwuvirafighting": {
    "time": "4:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
@@ -27432,6 +27582,12 @@
  },
  "lists": {
   "top": [
+   "masisikibabi",
+   "milwaukeemosque",
+   "houstonmalone",
+   "kongocentraloil",
+   "marchespublics",
+   "zozodose",
    "hrwuvirafighting",
    "ukeritreavisa",
    "kinshasandobo700",
@@ -28428,6 +28584,7 @@
    "scotus"
   ],
   "politics": [
+   "milwaukeemosque",
    "iceselfinvestigate",
    "vance2028gop",
    "passportchildsupport",
@@ -28688,6 +28845,8 @@
    "envoys"
   ],
   "business": [
+   "marchespublics",
+   "kongocentraloil",
    "nigeriacrypto3",
    "operapaidabroad",
    "diasporainvesting",
@@ -28831,6 +28990,7 @@
    "ford"
   ],
   "houston": [
+   "houstonmalone",
    "hcadpolls7pm",
    "houstonstormsun",
    "hisdtsusurvey",
@@ -28983,6 +29143,7 @@
    "foofighters"
   ],
   "world": [
+   "masisikibabi",
    "mambasaadf219",
    "kinshasandobo700",
    "ukeritreavisa",
@@ -29381,6 +29542,7 @@
    "rtxspark"
   ],
   "culture": [
+   "zozodose",
    "burnatiakolahello",
    "remawizkidchart",
    "kalambaybisengo",
@@ -30509,6 +30671,12 @@
   "hcadpolls7pm": 1,
   "burnatiakolahello": 1,
   "nigeriacrypto3": 1,
-  "mambasaadf219": 1
+  "mambasaadf219": 1,
+  "masisikibabi": 1,
+  "milwaukeemosque": 1,
+  "houstonmalone": 1,
+  "kongocentraloil": 1,
+  "marchespublics": 1,
+  "zozodose": 1
  }
 }
