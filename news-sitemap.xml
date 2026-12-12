@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=kibirizisange</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Night Shelling at Kibirizi: The Fight for the Hills Above Sange Tests Congo&#x27;s Last Line Before Uvira</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fdlrkitona</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>No Camp at Kitona: Kigali Rejects Kinshasa&#x27;s FDLR Plan and Calls It Disinformation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mcccongo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Washington Opens a Reform Door for Congo: MCC Picks Kinshasa for a Threshold Program, With $30 Million to $40 Million Envisaged</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kongooil34</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Four Million Out of Thirty-Four: Congo&#x27;s Oil Province Says the Money It Was Owed Never Arrived</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congoprocure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Ten Days, Then Silence Means Yes: Congo&#x27;s Parliament Takes Up a Procurement Law Built to End the Waiting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zozoidentite</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>One Album, the Whole Top Four: Zozo Machine&#x27;s IDENTITE Takes Over Kinshasa&#x27;s Chart on Day One</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jamhurirains</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Rain Over Nyayo: Kenya Grounds Its 44-Aircraft Jamhuri Display and Cancels the Music</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=warriitakpe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
+      <news:title>Three Days After the Trains Came Back, Nigeria Suspends the Warri–Itakpe Line Again</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=plasticnairobi</loc>
     <news:news>
       <news:publication>
@@ -9,7 +97,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>Fifteen More Days of Emergency Rule: Parliament Extends the State of Siege in North Kivu and Ituri</news:title>
+      <news:title>A Seat at the Plastic Table: Young Africans Can Apply for Funded Places at the UN Talks in Nairobi</news:title>
     </news:news>
   </url>
   <url>
@@ -3288,149 +3376,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T08:00:00-06:00</news:publication_date>
       <news:title>South Africa Signs a $1 Billion BRICS Bank Loan to Rebuild Its Passenger Rail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=frnburundi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>Kabila&#x27;s Rebel Movement Says Burundi Promised to Stay Neutral in Congo War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=imfdebt</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>Africa&#x27;s Debt to the IMF Has More Than Doubled as U.S. Aid Collapses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kennametal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>U.S. Toolmaker Kennametal to Buy Tungsten From Uganda in Critical-Minerals Shift</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ramaphosatrade</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>Ramaphosa Tells Parliament South Africa&#x27;s Sovereignty Is Non-Negotiable in U.S. Trade Talks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=coblagos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>Lagos Hosts the First Hollywood World Premiere Ever Held on African Soil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=putinpresser</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>Putin Talks Nukes and Ukraine at Marathon Year-End News Conference — and Thanks Melania Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdownlurch</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T07:00:00-06:00</news:publication_date>
-      <news:title>A Divided Congress Lurches Toward a Weekend Shutdown as Funding Runs Out Friday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=visavargas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>Judge Orders State Department to Decide 44,000 Blocked Immigrant Visa Cases by Next March</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=parradeport</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>Houston Man Run Over by an ICE Agent Is in “Imminent Danger” of Deportation, Advocates Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=africastartups</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>African Startups Raised $3.28 Billion in 11 Months, With Nigeria Taking the Biggest Share</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huanghearing</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>Nvidia&#x27;s Jensen Huang Returns to Capitol Hill for a Closed-Door Hearing as Trump Watches the Reaction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kyivdrones</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>Russia&#x27;s Jet-Powered Drones Bring Fear and Darkness to Kyiv as Air Defenses Run Short</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texansinjuries</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
-      <news:title>Texans Place David Montgomery on Injured Reserve as the Offensive Line Thins Around C.J. Stroud</news:title>
     </news:news>
   </url>
 </urlset>
