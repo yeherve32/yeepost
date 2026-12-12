@@ -1,5 +1,180 @@
 {
  "articles": {
+  "hisdgradingdec": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 Diaspora Practical",
+   "title": "One Week Left: HISD's Grading Cycle Closes December 18, Report Cards Follow January 8",
+   "dek": "Houston ISD families have one school week left before winter recess; classes resume January 5 after a staff workday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Looscan_Elementary_School_Houston.jpg/960px-Looscan_Elementary_School_Houston.jpg",
+   "alt": "Looscan Elementary School in Houston",
+   "cap": "Looscan Elementary School, Houston, Texas (file photograph). Photograph: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Houston ISD families have one school week left in the current grading cycle. The district calendar puts its final day on Friday, December 18, and report cards for that period are scheduled for Friday, January 8, after classes resume, the Houston Standard reported on December 12.",
+    "For families arranging child care, the district lists winter recess from December 21 through January 1. Monday, January 4, is a staff professional development day, and students begin the next cycle on Tuesday, January 5.",
+    "For Houston's African and immigrant families \u2014 many juggling shift work, travel and relatives visiting for the holidays \u2014 the dates matter now: December 18 is the last day grades close, and January 5, not January 4, is the first day back in class."
+   ],
+   "src": "Reporting summarized from the Houston Standard, Dec. 12, 2026, citing the Houston ISD district calendar.",
+   "url": "https://houstonstandard.com/story/2026-12-12-hisd-grading-cycle-report-cards-january",
+   "audio": "https://audio.yeepost.com/hisdgradingdec.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdgradingdec.mp3"
+  },
+  "tinuburally300": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FLORIDA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Nigeria \u00b7 United States",
+   "title": "A Lobbying Firm Says Nigerians Were Offered $300 to Attend a Pro-Tinubu Rally in America",
+   "dek": "Von Batten-Montague-York made the claim on X; no official response from the Tinubu administration was reported, and the organisers were not named.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Nigeria_flag.jpg/960px-Nigeria_flag.jpg",
+   "alt": "The flag of Nigeria",
+   "cap": "The flag of Nigeria (file photograph). Photograph: GeneralOS28, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A United States lobbying firm, Von Batten-Montague-York, L.C., has claimed that people associated with President Bola Tinubu are offering Nigerians in America $300 each to attend a pro-Tinubu demonstration, Daily Post reported on December 12.",
+    "The firm made the assertion on its verified X account. It did not identify the organisers behind the alleged offer, which it said targeted Nigerians in Florida and elsewhere in the United States, and no official response from the Tinubu administration or the individuals named was reported at the time.",
+    "The claim, which YEE Post has not independently verified, has prompted calls for further investigation into how diaspora communities are mobilised for politics back home. For Nigerians in Houston and across America, it raises a familiar question: when a crowd gathers for a visiting cause, who organised it \u2014 and who paid?"
+   ],
+   "src": "Reporting summarized from Daily Post via Herald, Dec. 12, 2026. The claim is the lobbying firm's; it has not been independently verified.",
+   "url": "https://herald-frontend-ruby.vercel.app/article/6b1d2457404eeb9491429a50",
+   "audio": "https://audio.yeepost.com/tinuburally300.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tinuburally300.mp3"
+  },
+  "passportchildsupport": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Passports \u00b7 Family",
+   "title": "Owe $10,000 in Child Support? America Is Now Revoking Passports at That Level",
+   "dek": "The State Department's phased revocation effort reached the $10,000 level on November 30; the underlying federal threshold is $2,500.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Us-passport.jpg/960px-Us-passport.jpg",
+   "alt": "A United States passport",
+   "cap": "A United States passport (file photograph). Photograph: Robert Rexach, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Americans who owe $10,000 or more in past-due child support can now have an active U.S. passport revoked. The State Department's phased enforcement effort reached that level on November 30, after starting in May with debts above $100,000 and stepping down through the year, state child-support agencies and USA Today reported.",
+    "Federal law has long allowed a passport to be denied \u2014 and an existing one revoked \u2014 when a parent owes more than $2,500 in past-due support certified through the federal system. What changed in 2026 is enforcement against passports people already hold. Notices go by email or to the mailing address on the most recent passport application.",
+    "For diaspora families who travel home for weddings, funerals and the holidays, the practical point is blunt: a revoked passport cannot be used even after the debt is paid. The debt must first be settled with the state child-support agency, federal records updated \u2014 a process that can take weeks \u2014 and then a new passport applied for. Anyone concerned should contact the state agency handling the case before booking travel."
+   ],
+   "src": "Reporting summarized from USA Today, Nov. 30, 2026, and California and Oregon child-support agency guidance, December 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/11/30/passports-revoked-unpaid-child-support/93022004007/",
+   "audio": "https://audio.yeepost.com/passportchildsupport.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/passportchildsupport.mp3"
+  },
+  "ghanacybercentre": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, Ghana",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Ghana \u00b7 Cybersecurity",
+   "title": "Ghana Will Host Africa's Financial Cybersecurity Centre for Central Banks",
+   "dek": "The Bank of Ghana will operate AFICEC with the Alliance for Financial Inclusion; the first phase begins in the first half of 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ghana_skyline.jpg/960px-Ghana_skyline.jpg",
+   "alt": "The Accra skyline in Ghana",
+   "cap": "The Accra skyline, Ghana (file photograph). Photograph: Islahaddow, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Ghana has been selected to host a new cybersecurity centre for Africa's financial regulators. The Alliance for Financial Inclusion announced on December 4 that the Bank of Ghana will operate the African Financial Sector Cybersecurity Excellence Centre, known as AFICEC, and partner with AFI on training and peer learning.",
+    "The centre is intended to give central banks and regulators a formal channel to share information on cyber threats and learn from one another. Implementation is due to begin in the first half of 2027; funding, staffing and the centre's location in Ghana have not been disclosed, and the announcement does not say whether commercial banks or fintech companies will use it directly.",
+    "For a diaspora that sends money home through banks and mobile-money channels, the stakes are practical: as African finance digitises, a shared early-warning system among regulators is meant to stop an attack in one country becoming a loss in another."
+   ],
+   "src": "Reporting summarized from the Alliance for Financial Inclusion announcement, Dec. 4, 2026, via Tech Africa and The Africans Time, Dec. 11-12, 2026.",
+   "url": "https://afi-global.org/news/bank-of-ghana-to-host-new-africa-cybersecurity-hub/",
+   "audio": "https://audio.yeepost.com/ghanacybercentre.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacybercentre.mp3"
+  },
+  "greenwheels12m": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, Kenya",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Kenya \u00b7 Ghana \u00b7 Electric Transport",
+   "title": "Greenwheels Gets $12 Million to Double Its Electric Motorcycle Fleet in Kenya and Ghana",
+   "dek": "AfricaGoGreen Fund's facility will expand a fleet ridden by commercial Uber riders, as the AfDB backs a wider green-mobility push.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Electric_motorcycles_and_scooters_at_the_IL_Corso_Filinvest_Malls_%282025-10-05%29.jpg/960px-Electric_motorcycles_and_scooters_at_the_IL_Corso_Filinvest_Malls_%282025-10-05%29.jpg",
+   "alt": "Electric motorcycles and scooters",
+   "cap": "Electric motorcycles and scooters (file photograph). Photograph: Wide Awake!, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "AfricaGoGreen Fund has signed a $12 million senior secured debt facility with Greenwheels Africa to expand its electric motorcycle operations in Kenya and Ghana, fund manager Cygnum Capital announced on December 9, EcoNews reported on December 12.",
+    "Greenwheels plans to double its electric motorcycle fleet in 2027. The company deploys motorcycles to commercial riders working on Uber, managing fleet deployment, rider onboarding and platform integration, chief executive Nabil Anjarwalla said.",
+    "The deal sits inside a larger shift: the African Development Bank approved up to $250 million of its own resources on December 1 for a Green Mobility Financing Facility aiming to mobilise nearly $600 million, with Kenya, Morocco, Nigeria, Rwanda, Senegal and South Africa as its first markets. For riders, electric bikes mean lower fuel and maintenance costs \u2014 if charging keeps up."
+   ],
+   "src": "Reporting summarized from EcoNews, Dec. 12, 2026, citing Cygnum Capital's December 9 announcement.",
+   "url": "https://econews.co.ke/2026/12/12/africa-electric-mobility-financing-greenwheels/",
+   "audio": "https://audio.yeepost.com/greenwheels12m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/greenwheels12m.mp3"
+  },
+  "zimbabwephoneduty": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HARARE, Zimbabwe",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Zimbabwe \u00b7 Phones",
+   "title": "Zimbabwe Plans to Scrap the 25 Percent Duty on Phones From January 1 \u2014 Parliament Must Still Approve",
+   "dek": "Finance Minister Mthuli Ncube proposed cutting customs duty on cellphones to zero; VAT would remain, so prices would not fall by the full 25 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Harare%2C_Zimbabwe._01.JPG/960px-Harare%2C_Zimbabwe._01.JPG",
+   "alt": "Harare, Zimbabwe",
+   "cap": "Harare, Zimbabwe (file photograph). Photograph: Suesen, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Zimbabwe plans to remove import duty on smartphones and basic cell phones from January 1, 2027. Finance Minister Mthuli Ncube proposed cutting customs duty from 25 percent to zero when he presented the 2027 budget in November, saying the aim is to make smartphones affordable and promote mobile ICT use, Connecting Africa reported.",
+    "The proposal still requires parliamentary approval and formal enactment through the Finance Bill before it takes effect. It concerns import duty only: VAT remains a separate charge, so a phone's price would not fall by the full 25 percent even if importers and retailers pass on the saving.",
+    "For Zimbabweans abroad who buy phones for family back home, the change could narrow the gap between formally imported handsets and informal ones \u2014 Treasury's stated goal \u2014 and put a first smartphone within reach of more students and rural users."
+   ],
+   "src": "Reporting summarized from Connecting Africa and The Africans Time, Dec. 11-12, 2026, on the 2027 budget proposal.",
+   "url": "https://www.connectingafrica.com/regulation/zimbabwe-to-remove-import-duty-on-mobile-devices",
+   "audio": "https://audio.yeepost.com/zimbabwephoneduty.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zimbabwephoneduty.mp3"
+  },
+  "vance2028gop": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 2028",
+   "title": "Some in the GOP Are Trying to Push Vance Aside for 2028, CNN Reports \u2014 the Base Has Not Followed",
+   "dek": "A post-midterm poll put Marco Rubio ahead of the vice president, while 79 percent of Republicans still view Vance favourably.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/JD_Vance_-_Budapest%2C_2026.04.07.png/960px-JD_Vance_-_Budapest%2C_2026.04.07.png",
+   "alt": "Vice President JD Vance in Budapest in 2026",
+   "cap": "Vice President JD Vance in Budapest, April 2026 (file photograph). Photograph: Elekes Andor, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The first major proxy battle of the 2028 presidential race has begun, with prominent figures on the right attacking Vice President JD Vance as not a true conservative, CNN reported on December 12. Vance is due to outline his economic philosophy to a G20 gathering in Florida on Sunday, and told Fox News this week he does not know whether he will run and will think about it more seriously in the new year.",
+    "The warning sign is in the polling: a Strength in Numbers/Verasight survey after the 2026 midterms showed Secretary of State Marco Rubio leading Vance by six points in a 2028 Republican primary, unusual for a sitting vice president. Yet a Reuters/Ipsos poll this week found 79 percent of Republicans view Vance favourably and only 8 percent think he would make a poor presidential candidate.",
+    "Rubio, who earlier this year said he would not challenge Vance, has declined to renew that pledge. For diaspora voters watching immigration, trade and Africa policy, who emerges from this fight will shape the Republican offer in 2028 \u2014 but the base, for now, has not turned."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/12/politics/jd-vance-2028-race?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/vance2028gop.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vance2028gop.mp3"
+  },
   "enuguairhouston": {
    "time": "12:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
@@ -26707,6 +26882,13 @@
  },
  "lists": {
   "top": [
+   "hisdgradingdec",
+   "tinuburally300",
+   "passportchildsupport",
+   "ghanacybercentre",
+   "greenwheels12m",
+   "zimbabwephoneduty",
+   "vance2028gop",
    "enuguairhouston",
    "visapausemarch19",
    "texasdasiceforce",
@@ -27674,6 +27856,8 @@
    "scotus"
   ],
   "politics": [
+   "vance2028gop",
+   "passportchildsupport",
    "visapausemarch19",
    "h1bwage2027",
    "jackyliangrallies",
@@ -27931,6 +28115,9 @@
    "envoys"
   ],
   "business": [
+   "zimbabwephoneduty",
+   "greenwheels12m",
+   "ghanacybercentre",
    "cbnremit1bn",
    "agoachickenpork",
    "ramaphosaaltman",
@@ -28063,6 +28250,7 @@
    "ford"
   ],
   "houston": [
+   "hisdgradingdec",
    "texasdasiceforce",
    "enuguairhouston",
    "mdandersonlee",
@@ -28211,6 +28399,7 @@
    "foofighters"
   ],
   "world": [
+   "tinuburally300",
    "monuscorenewaldec",
    "guineacondebollore",
    "spain287refugees",
@@ -29697,6 +29886,13 @@
   "texasdasiceforce": 1,
   "monuscorenewaldec": 1,
   "cbnremit1bn": 1,
-  "davidoperuzzi30m": 1
+  "davidoperuzzi30m": 1,
+  "hisdgradingdec": 1,
+  "tinuburally300": 1,
+  "passportchildsupport": 1,
+  "ghanacybercentre": 1,
+  "greenwheels12m": 1,
+  "zimbabwephoneduty": 1,
+  "vance2028gop": 1
  }
 }
