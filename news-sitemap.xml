@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=kinshasafloodwarn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>“I Did Not Come to Mourn the Dead, but to Spare Them”: A Kinshasa Lawmaker Warns the Floods Are Coming</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=atikumiamitrucks</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>Ad Trucks in Miami, a Fight Over Nigeria&#x27;s Name: Ruling Party Accuses Atiku of Attacking the Country&#x27;s Image</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyaremit502</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>Kenyans Abroad Are Sending Less Home: Remittances Slip to $5.02 Billion as U.S. Inflows Cool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ricemilitarymother</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>In Rice Military, a Son Is Accused of Stabbing His Mother, Running Her Over Twice, Then Striking Three Officers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasgold500</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>Texas Now Owns Nearly Half a Billion Dollars in Gold — 334 Bars in Its Own Vault</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=akwuegbunff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>“I&#x27;ll Restore Nigeria&#x27;s Pride in Football”: Ex-Super Eagle Benedict Akwuegbu Bids to Lead the NFF</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=baloyirhino55</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>55 Years for a Rhino&#x27;s Horn: South African Court Jails Poacher Who Held Guards at Gunpoint</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=baricexplosion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T01:00:00-06:00</news:publication_date>
+      <news:title>A Fireball Over Barič: Massive Explosion Rocks Serbian Town Home to an Explosives Factory</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=bakolecardiff</loc>
     <news:news>
       <news:publication>
@@ -3200,61 +3288,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T01:00:00-06:00</news:publication_date>
       <news:title>Flavour Goes Reflective on &#x27;Mmụọ,&#x27; an Eight-Song Project About Spirit Over the Physical</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bigbendwall</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
-      <news:title>Trump Administration Sues Texas Landowners for Access to Survey Land for the Big Bend Border Wall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dickinsonwarrant</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
-      <news:title>Murder Warrant Issued for 19-Year-Old in Fatal Shooting of Dickinson Teen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=galvestonattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
-      <news:title>Suspect Arrested in Galveston Attack Caught on Camera; Victim Remains in Intensive Care</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=twobabafaze</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
-      <news:title>2Baba and Faze Reunite for &#x27;Thank God,&#x27; a New Afrobeats Song About Gratitude and Love</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zandi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
-      <news:title>Trump&#x27;s EEOC Nominee Won&#x27;t Say It Is Illegal to Fire Workers for Getting Pregnant</news:title>
     </news:news>
   </url>
 </urlset>
