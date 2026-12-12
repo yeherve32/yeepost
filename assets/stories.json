@@ -1,5 +1,205 @@
 {
  "articles": {
+  "iceselfinvestigate": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration Enforcement \u00b7 Houston",
+   "title": "ICE Will Investigate Its Own Shootings First, a Homeland Security Memo Says",
+   "dek": "The December 4 memo makes ICE's investigative arm the lead on shootings by its own agents \u2014 a shift Houston families are watching after a fatal ICE shooting here.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_Chicago%2C_January_2025.jpg/960px-U.S._Immigration_and_Customs_Enforcement_%28ICE%29_Enforcement_and_Removal_Operations%27_%28ERO%29_officers_in_Chicago%2C_January_2025.jpg",
+   "alt": "ICE enforcement officers during an operation",
+   "cap": "ICE Enforcement and Removal Operations officers in Chicago, January 2025 (file photograph). Photograph: U.S. Immigration and Customs Enforcement, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Homeland Security Secretary Markwayne Mullin has directed that shootings and other serious incidents involving immigration agents be investigated inside his own department first, The New York Times reported on December 12 after reviewing a December 4 internal memo.",
+    "The memo names Homeland Security Investigations, the investigative arm of Immigration and Customs Enforcement, as the department's criminal investigative lead, and tells managers to refer cases there before turning to another agency. The FBI has long held authority over such use-of-force investigations; under the memo, it appears the bureau could lead one only with ICE's permission, though an FBI official said its authority remains intact. The Secret Service and Coast Guard are exempt.",
+    "For Houston's immigrant families, the question is not abstract. Harris County's district attorney is already investigating ICE's use of deadly force locally, including the fatal July shooting of Lorenzo Salgado Araujo on a Houston street. Who investigates first \u2014 and who can overrule them \u2014 now sits at the center of that fight."
+   ],
+   "src": "Reporting summarized from The New York Times, Dec. 12, 2026, on a Dec. 4 Homeland Security memo it reviewed.",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "audio": "https://audio.yeepost.com/iceselfinvestigate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iceselfinvestigate.mp3"
+  },
+  "rutohighwaysremit": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Kenya \u00b7 Diaspora Money",
+   "title": "Ruto Promises Four Dual Highways \u2014 and Credits the Diaspora's $5 Billion",
+   "dek": "At Jamhuri Day, Kenya's president put the Nairobi\u2013Mombasa road at the front of a toll-backed expansion, and named remittances among the economy's pillars.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Nairobi-Mombasa_highway%2C_Kenya.jpg/960px-Nairobi-Mombasa_highway%2C_Kenya.jpg",
+   "alt": "The Nairobi\u2013Mombasa highway in Kenya",
+   "cap": "The Nairobi\u2013Mombasa highway, Kenya (file photograph). Photograph: Steve Okello, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President William Ruto used Saturday's Jamhuri Day celebrations in Nairobi to announce that plans are at an advanced stage to dual four major highways: Nairobi\u2013Mombasa, Mau Summit\u2013Kericho\u2013Kisumu, Kisumu\u2013Busia and Mau Summit\u2013Eldoret\u2013Malaba, People Daily reported on December 12.",
+    "The Nairobi\u2013Mombasa project is the flagship: about 459 kilometres upgraded to a four-lane dual carriageway at an estimated Ksh154 billion, potentially under a 30-year concession with tolls of about Ksh6 per kilometre \u2014 roughly Ksh2,754 for the full trip. Final toll rates and exemptions have not been set, and the government is seeking Asian Infrastructure Investment Bank financing for the western corridors.",
+    "In the same address, Ruto cited diaspora remittances exceeding $5 billion in 2025 as an important contributor to the economy. For Kenyans in Houston sending money home, the message cut both ways: their transfers help fund the state, while the roads their families drive may soon carry a toll."
+   ],
+   "src": "Reporting summarized from People Daily, Dec. 12, 2026, on President Ruto's Jamhuri Day address.",
+   "url": "https://peopledaily.digital/news/kenyans-face-new-road-toll-costs-as-ruto-unveils-plan-to-expand-4-major-highways",
+   "audio": "https://audio.yeepost.com/rutohighwaysremit.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rutohighwaysremit.mp3"
+  },
+  "germanvisaabuja": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 Nigeria",
+   "title": "Applying for a German Visa? Abuja's Desk Is Closed Until February \u2014 Go to Lagos",
+   "dek": "Construction has shut the German Embassy's visa and passport section for December and January; Lagos already handles most Nigerian applications.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Abuja_City_Gate_Flag.jpg/960px-Abuja_City_Gate_Flag.jpg",
+   "alt": "The Abuja City Gate in Nigeria",
+   "cap": "The Abuja City Gate, Nigeria (file photograph). Photograph: Mr Trinity001, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The German Embassy in Abuja has closed its Visa and Passport Section throughout December 2026 and January 2027 because of construction work, directing applicants to the Consulate General in Lagos, the Chronicle reported, citing the embassy's notice posted Friday.",
+    "The closure is of one section, not the whole embassy, and no specific reopening date beyond the end of January was given. Germany has not suspended visa issuance to Nigerians nationwide.",
+    "For most applicants, little changes: Lagos already handles most visa applications from Nigeria, while Abuja dealt with a limited set of exceptions. Those who would have used Abuja \u2014 including official and funded travellers \u2014 must now plan for Lagos instead, and should not assume an Abuja appointment transfers automatically."
+   ],
+   "src": "Reporting summarized from the Chronicle, Dec. 2026, citing the German Embassy in Abuja's notice.",
+   "url": "https://chronicle.ng/german-embassy-suspends-services/",
+   "audio": "https://audio.yeepost.com/germanvisaabuja.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/germanvisaabuja.mp3"
+  },
+  "shettimaindustrial": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Nigeria \u00b7 Trade",
+   "title": "Shettima Warns Nigeria Could Become Africa's Dumping Ground Without Industrial Parks",
+   "dek": "The vice president told states to build working parks \u2014 power, water, roads, security \u2014 and to measure success in jobs and exports, not announcements.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Industrial_building_of_OAU_water_factory_with_storage_tanks.jpg/960px-Industrial_building_of_OAU_water_factory_with_storage_tanks.jpg",
+   "alt": "An industrial building with storage tanks in Nigeria",
+   "cap": "An industrial building with storage tanks in Nigeria (file photograph). Photograph: Eminence190, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Vice President Kashim Shettima has urged Nigerian state governments to establish functional industrial parks so local businesses can compete under the African Continental Free Trade Area, Punch reported via NewsBoulevard on December 12.",
+    "Speaking at a Presidential Enabling Business Environment Council gala, Shettima called for reliable electricity, water, roads, digital connectivity, security and logistics inside the parks. Without that preparation, he warned, Nigeria could become a dumping ground for goods and services from other African markets.",
+    "His test was practical: industrial development should be measured by operating businesses, jobs, production and exports \u2014 not by the number of parks announced or inaugurated. For diaspora investors weighing a factory or warehouse back home, that distinction is the whole question."
+   ],
+   "src": "Reporting summarized from Punch via NewsBoulevard, Dec. 12, 2026.",
+   "url": "https://newsboulevard.com/news/shettima-urges-states-to-establish-industrial-parks-warns-against-dumping-I8TaI39ShDGRBsorDV56",
+   "audio": "https://audio.yeepost.com/shettimaindustrial.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/shettimaindustrial.mp3"
+  },
+  "cocobod32bn": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Ghana \u00b7 Cocoa",
+   "title": "COCOBOD Starts Paying GH\u00a23.2 Billion to Cocoa Buyers \u2014 a Third of What They Say They Are Owed",
+   "dek": "Two GH\u00a2600 million instalments were due Thursday and Friday, with GH\u00a22 billion on Monday, funded from cocoa export proceeds.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cocoa_beans_drying_Mpenkro_2014_B002a.jpg/960px-Cocoa_beans_drying_Mpenkro_2014_B002a.jpg",
+   "alt": "Cocoa beans drying in Ghana",
+   "cap": "Cocoa beans drying at Mpenkro, Ghana (file photograph). Photograph: Francesco Veronesi, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Ghana's Cocoa Board has begun clearing GH\u00a23.2 billion owed to Licensed Buying Companies, Deputy Finance Minister Thomas Nyarko Ampem told Parliament on Thursday, December 10, NorvanReports reported.",
+    "The schedule is GH\u00a2600 million paid Thursday, another GH\u00a2600 million due Friday, December 11, and GH\u00a22 billion expected Monday, December 14. The money comes from cocoa export proceeds under a revised financing arrangement adopted after the collapse of COCOBOD's traditional syndicated loan.",
+    "Buyers say the relief is partial. The Chamber of Cocoa Marketers Ghana puts the outstanding claim at about GH\u00a28.56 billion, so the full schedule would cover roughly 37 percent. The immediate test is Monday's GH\u00a22 billion \u2014 the largest instalment \u2014 reaching companies that buy beans from farmers across Ghana."
+   ],
+   "src": "Reporting summarized from NorvanReports, Dec. 2026, on the deputy finance minister's statement to Parliament.",
+   "url": "https://norvanreports.com/cocoa-buyers-put-arrears-at-gh%c2%a28-56-billion-as-cocobod-starts-payments/",
+   "audio": "https://audio.yeepost.com/cocobod32bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cocobod32bn.mp3"
+  },
+  "habitatfairghana": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Ghana \u00b7 Housing",
+   "title": "In Accra, a Housing Fair Puts Homes, Land and Mortgages in One Forecourt",
+   "dek": "More than 85 exhibitors are showing at the Republic Bank\u2013JOYNEWS Habitat Fair's second day \u2014 a shop window diaspora buyers usually see only from abroad.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Accra_houses%2C_Alajo.jpg/960px-Accra_houses%2C_Alajo.jpg",
+   "alt": "Houses in Alajo, Accra",
+   "cap": "Houses in Alajo, Accra, Ghana (file photograph). Photograph: Fquasie, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The second day of the 2026 Republic Bank\u2013JOYNEWS Habitat Fair is taking place Saturday, December 12, at the State House forecourt in Accra, MyJoyOnline reported via NewsBoulevard.",
+    "More than 85 exhibitors from Ghana's housing, real estate, construction and finance sectors are offering homes, land, building materials, solar systems and mortgage financing. Visitors can compare offers, negotiate with suppliers and get professional advice before buying, building or renovating.",
+    "Republic Bank Ghana is presenting financing options and repayment arrangements for salaried workers, self-employed professionals, entrepreneurs and business owners. For Ghanaians in Houston pricing a house back home, the fair is a reminder to compare the mortgage terms, not just the house."
+   ],
+   "src": "Reporting summarized from MyJoyOnline via NewsBoulevard, Dec. 12, 2026.",
+   "url": "https://newsboulevard.com/news/republic-bankjoynews-habitat-fair-day-2-patrons-grab-unbeatable-deals-on-homes-and-building-materials-68WzCSiyMMBnLP8RH2iB",
+   "audio": "https://audio.yeepost.com/habitatfairghana.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/habitatfairghana.mp3"
+  },
+  "kalambaybisengo": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Congolese Music \u00b7 Gospel",
+   "title": "Mike Kalambay Drops 'Bisengo Ya Lola,' a New Congolese Gospel Single",
+   "dek": "The Kinshasa gospel singer's latest release lands in a busy December for Congolese church music, GospelJuice reported Saturday.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/58/Lee_Heights_Community_Church_Gospel_Choir_%287688044514%29.jpg",
+   "alt": "A gospel choir singing in church",
+   "cap": "A gospel choir singing (file photograph). Photograph: Mennonite Church USA Archives, no restrictions, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congolese gospel singer and composer Mike Kalambay has released a new single, 'Bisengo Ya Lola,' GospelJuice reported on December 12.",
+    "Kalambay is among the best-known voices in Congolese gospel, and the release joins a run of December singles from the scene, including new music from Maman L'or Mbongo and David Ize in the same week.",
+    "For Houston's Congolese churches \u2014 where gospel fills Sunday services and Saturday rehearsals alike \u2014 a new Kalambay song travels fast: from Kinshasa streaming pages to choir folders in Texas within days."
+   ],
+   "src": "Reporting summarized from GospelJuice, Dec. 12, 2026.",
+   "url": "https://gospeljuice.net/gospel/mike-kalambay-bisengo-ya-lola/",
+   "audio": "https://audio.yeepost.com/kalambaybisengo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kalambaybisengo.mp3"
+  },
+  "mtn5gcotedivoire": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABIDJAN",
+   "cat": "tech",
+   "kicker": "Technology & Science \u00b7 C\u00f4te d'Ivoire \u00b7 Telecoms",
+   "title": "C\u00f4te d'Ivoire Gets 5G: MTN Switches It On in 19 Cities",
+   "dek": "Abidjan, Bouak\u00e9, Korhogo and Yamoussoukro are among the first covered, with speeds up to ten times 4G, the operator says.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Plateau_Abidjan_de_nuit.jpg/960px-Plateau_Abidjan_de_nuit.jpg",
+   "alt": "Le Plateau district of Abidjan at night",
+   "cap": "Le Plateau, Abidjan, at night (file photograph). Photograph: abdallahh, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "MTN C\u00f4te d'Ivoire announced on Friday, December 11, the official launch of 5G in 19 cities, positioning itself as the first operator to offer the technology in the country, the Ivorian news agency AIP reported on December 12.",
+    "The service is already available in Abidjan, Abengourou, Assinie, Bondoukou, Bouafl\u00e9, Bouak\u00e9, Daloa, Divo, Du\u00e9kou\u00e9, Ferkess\u00e9dougou, Gagnoa, Grand-Bassam, Guiglo, Jacqueville, Korhogo, Man, San-P\u00e9dro, Soubr\u00e9 and Yamoussoukro, with expansion to other locations planned in the coming weeks.",
+    "MTN says 5G offers speeds up to ten times faster than 4G, significantly reduced latency, and the ability to connect more devices at once. For families split between Houston and Abidjan, faster networks at home mean clearer video calls \u2014 and new room for businesses that run on a phone."
+   ],
+   "src": "Reporting summarized from AIP via Today's Africa, Dec. 12, 2026.",
+   "url": "https://tacgii.com/2026/12/12/12-12-2026-ivory-coast-ivory-coast-aip-telecommunications-5g-officially-launched-in-19-cities-across-the-country/",
+   "audio": "https://audio.yeepost.com/mtn5gcotedivoire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mtn5gcotedivoire.mp3"
+  },
   "hisdgradingdec": {
    "time": "1:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 1:00 PM CST",
@@ -26882,6 +27082,14 @@
  },
  "lists": {
   "top": [
+   "iceselfinvestigate",
+   "rutohighwaysremit",
+   "germanvisaabuja",
+   "shettimaindustrial",
+   "cocobod32bn",
+   "habitatfairghana",
+   "kalambaybisengo",
+   "mtn5gcotedivoire",
    "hisdgradingdec",
    "tinuburally300",
    "passportchildsupport",
@@ -27856,6 +28064,7 @@
    "scotus"
   ],
   "politics": [
+   "iceselfinvestigate",
    "vance2028gop",
    "passportchildsupport",
    "visapausemarch19",
@@ -28115,6 +28324,10 @@
    "envoys"
   ],
   "business": [
+   "habitatfairghana",
+   "cocobod32bn",
+   "shettimaindustrial",
+   "rutohighwaysremit",
    "zimbabwephoneduty",
    "greenwheels12m",
    "ghanacybercentre",
@@ -28399,6 +28612,7 @@
    "foofighters"
   ],
   "world": [
+   "germanvisaabuja",
    "tinuburally300",
    "monuscorenewaldec",
    "guineacondebollore",
@@ -28768,6 +28982,7 @@
    "mlblockout"
   ],
   "tech": [
+   "mtn5gcotedivoire",
    "africanyouthsurvey",
    "ciaaiintel",
    "uksocialban",
@@ -28790,6 +29005,7 @@
    "rtxspark"
   ],
   "culture": [
+   "kalambaybisengo",
    "davidoperuzzi30m",
    "koffiharare",
    "congoboylumieres",
@@ -29893,6 +30109,14 @@
   "ghanacybercentre": 1,
   "greenwheels12m": 1,
   "zimbabwephoneduty": 1,
-  "vance2028gop": 1
+  "vance2028gop": 1,
+  "iceselfinvestigate": 1,
+  "rutohighwaysremit": 1,
+  "germanvisaabuja": 1,
+  "shettimaindustrial": 1,
+  "cocobod32bn": 1,
+  "habitatfairghana": 1,
+  "kalambaybisengo": 1,
+  "mtn5gcotedivoire": 1
  }
 }
