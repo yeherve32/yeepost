@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=washingtonreview</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>One Year On, Kinshasa Will Grade the Washington Accords — Report Due Before December 15</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congodiploconf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa Promises Better Consulates: Congo&#x27;s Diplomats Close Their Conference With a Modernisation Pledge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gracechurchdrive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>Food, Toys and Clothing on Bellaire: Grace International Church Opens Its Doors Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kcfachristmas</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>Kenyans in Houston Gather for Christmas at George Bush Park This Afternoon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanacreative1bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>Mahama&#x27;s Billion-Dollar Bet on Ghanaian Music, Film and Fashion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africansavedsavior</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>“Africa Saved the Savior”: A Houston Christmas Musical Puts Africa at the Centre of the Story</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mangionelife</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
+      <news:title>Prosecutors Ask for Life for Mangione, Calling the CEO Killing Terrorism</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tshisekedination</loc>
     <news:news>
       <news:publication>
@@ -3365,28 +3442,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
       <news:title>Drone Strikes in the Black Sea Have Killed at Least 40 Civilians and Put Merchant Ships at Risk, Report Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dangotevision</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:00:00-06:00</news:publication_date>
-      <news:title>Dangote Unveils a $60 Billion African Expansion, Targeting $150 Billion in Revenue by 2030</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nkmissiles</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T04:00:00-06:00</news:publication_date>
-      <news:title>North Korea Fires Ballistic Missiles Into the East Sea, Its First Launch in 39 Days</news:title>
     </news:news>
   </url>
 </urlset>
