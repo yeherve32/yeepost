@@ -1,5 +1,205 @@
 {
  "articles": {
+  "congofrancedefense": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS, FRANCE",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "In Paris, Congo and France Sign a New Defence Pact to Rebuild the FARDC",
+   "dek": "Defence Minister Guy Kabombo Muadiamvita and France's Catherine Vautrin signed Friday, replacing a framework dating to 1974 with training, expertise and operational support \u2014 as fighting persists in the east.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg/960px-Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
+   "alt": "The Eiffel Tower and Pont Alexandre III in Paris at night",
+   "cap": "Paris at night. Photograph: Getfunky Paris, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo and France have signed a new defence cooperation agreement in Paris, updating a framework that dates to 1974. The text was signed on Friday, December 11, by Congo's deputy prime minister for national defence and veterans, Guy Kabombo Muadiamvita, and France's minister for the armed forces and veterans, Catherine Vautrin, after expert work held as part of the two countries' second strategic defence dialogue.",
+    "The agreement rests on three pillars: military training, exchange of expertise, and strengthening operational capacity. For Kinshasa, the aim is to consolidate the skills of its armed forces, the FARDC, improve the training of senior officers, and accelerate professionalisation. Both sides say they now intend to turn the commitments into concrete action, with a next consultation session announced in Kinshasa in 2027.",
+    "The signing comes as tensions persist in eastern Congo. Kabombo reaffirmed Congo's attachment to its national sovereignty and territorial integrity, while reiterating support for initiatives to restore peace. Under President F\u00e9lix-Antoine Tshisekedi, Kinshasa hopes the renewed partnership becomes a lever to modernise its defence apparatus \u2014 but as Congolese families in Houston know well, the test will be what changes on the ground."
+   ],
+   "src": "Reporting summarized from Digital Congo, Dec. 12, 2026.",
+   "url": "https://www.digitalcongo.org/detail18891-defense-kinshasa-et-paris-relancent-leur-partenariat-militaire-pour-renforcer-les-fardc",
+   "audio": "https://audio.yeepost.com/congofrancedefense.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congofrancedefense.mp3"
+  },
+  "meyerdoral31": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRETORIA, SOUTH AFRICA",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Business & Economy \u00b7 Trade",
+   "title": "A $31 Billion Offer Washington Did Not Ask Pretoria About: South Africa's Envoy Pitches Gas and Minerals for Trade Relief",
+   "dek": "Ambassador Roelf Meyer's letter proposes up to $31 billion in U.S. LNG purchases and first offer on critical minerals for a six-month AGOA reprieve \u2014 reportedly without President Ramaphosa's approval.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Pretoria_at_night-001.jpg/960px-Pretoria_at_night-001.jpg",
+   "alt": "Pretoria at night",
+   "cap": "Pretoria at night. Photograph: NJR ZA, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "South Africa's ambassador to Washington, Roelf Meyer, has proposed buying up to $31 billion in American liquefied natural gas over twenty years, alongside preferential access for U.S. companies to South African critical minerals, in exchange for trade concessions from the Trump administration. The Financial Times reported the letter on Friday; Meyer said he had a presidential mandate to negotiate a new trade and economic partnership and that South Africa was ready to move quickly.",
+    "Under the proposed package, dubbed the Doral Accords, South Africa would buy up to three million metric tons of U.S. LNG a year and give American companies a right of first offer on exports of chrome, manganese, vanadium and platinum-group metals. It would also ease sanitary restrictions and increase import quotas for U.S. poultry and pork. In return, South Africa would receive a six-month extension of its benefits under the African Growth and Opportunity Act, AGOA, giving both sides time to negotiate a broader pact.",
+    "The problem is at home. The proposal reportedly lacks the approval of President Cyril Ramaphosa and Foreign Minister Ronald Lamola, and South African officials and mining executives have reportedly dismissed the mineral terms as legally impossible and politically toxic. The stakes are high: Washington has said South Africa, AGOA's largest beneficiary, will lose duty-free access from January 1, 2027, after exporting about $1.7 billion of goods under the programme in 2025 \u2014 and Pretoria has already been excluded from the 2026 G20 summit in Miami."
+   ],
+   "src": "Reporting summarized from Ecofin Agency and the Financial Times reporting it cites, Dec. 11-12, 2026.",
+   "url": "https://www.ecofinagency.com/news/1112-61775-south-african-envoy-proposes-31-billion-us-gas-purchases-for-trade-benefits-extension",
+   "audio": "https://audio.yeepost.com/meyerdoral31.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/meyerdoral31.mp3"
+  },
+  "kenyauustrade": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business & Economy \u00b7 Trade",
+   "title": "Kenya and the United States Commit to Reciprocal Tariff Talks After Nairobi Dialogue",
+   "dek": "A joint statement Friday, after the fourth Kenya-U.S. Bilateral Strategic Dialogue, commits both governments to intensify negotiations toward an Agreement on Reciprocal Trade.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Closeup_view_of_Kenyan_Government_Buildings_from_Uhuru_Park.jpg/960px-Closeup_view_of_Kenyan_Government_Buildings_from_Uhuru_Park.jpg",
+   "alt": "Kenyan government buildings seen from Uhuru Park, Nairobi",
+   "cap": "Kenyan government buildings from Uhuru Park, Nairobi. Photograph: DesiBoy101, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Kenya and the United States have committed to intensifying negotiations toward reciprocal tariff reductions and an Agreement on Reciprocal Trade. The commitment came in a joint statement on Friday, December 11, following the fourth session of the Kenya-United States Bilateral Strategic Dialogue, held in Nairobi on Thursday.",
+    "\u201cIncreased trade, investment, and commercial cooperation is vital to enhancing relations between the United States and Kenya,\u201d the statement read. The declaration establishes a negotiating mandate; its value, analysts note, will be tested in whether either side follows through on the tariff reductions and barrier removals it contemplates.",
+    "The move puts Kenya on a more formal track than some of its neighbours as African governments race to secure their access to the American market. For Kenyan families in Houston and across the diaspora, trade terms are not abstract: they shape the prices of goods from home, the jobs behind remittances, and whether Kenyan products keep a foothold in U.S. stores."
+   ],
+   "src": "Reporting summarized from Africa Heritage Voice, reporting the joint statement and tralac Daily News, Dec. 11-12, 2026.",
+   "url": "https://africaheritagevoice.com/2026/12/12/governance-holds-the-key-to-africa-s-december-trade-deals/",
+   "audio": "https://audio.yeepost.com/kenyauustrade.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyauustrade.mp3"
+  },
+  "visavettingeo": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 Immigration",
+   "title": "Trump Orders Tougher Vetting of U.S. Visa Applicants, Targeting Extremism and Fraud",
+   "dek": "A new executive order, 'Protecting Americans from Foreign Extremism, Violence, and Fraud,' tells visa officers to weigh hostility toward Americans and support for specified criminal conduct.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/United_States_Passport_Visa_Pages.jpg/960px-United_States_Passport_Visa_Pages.jpg",
+   "alt": "United States passport visa pages",
+   "cap": "U.S. passport visa pages. Photograph: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President Donald Trump has signed an executive order tightening the vetting of foreign nationals seeking to enter the United States. The order, titled \u201cProtecting Americans from Foreign Extremism, Violence, and Fraud,\u201d requires visa officers to consider whether applicants harbor hostility toward Americans or have engaged in or expressed support for criminal conduct specified in the directive, according to White House guidance obtained by Fox News Digital.",
+    "The order directs the State Department and U.S. Citizenship and Immigration Services to strengthen immigration screening, and delegates presidential authority under Section 215(a) of the Immigration and Nationality Act to the secretary of state to the extent necessary to implement it. Visa officers must also consider whether applicants have engaged in or expressed support for sex crimes against women or children, Fox reported.",
+    "White House spokeswoman Lauren Bis told Fox News Digital the action puts the safety of the American people first. For diaspora families in Houston with relatives waiting on visitor, student or immigrant visas, the practical question is how consular officers apply the new language case by case \u2014 and whether interviews grow longer, and refusals more common, in the months ahead."
+   ],
+   "src": "Reporting summarized from Fox News Digital, Dec. 11-12, 2026.",
+   "url": "https://foxnews.com/politics/exclusive-trump-orders-tougher-vetting-us-visa-applicants-targeting-extremism-fraud",
+   "audio": "https://audio.yeepost.com/visavettingeo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/visavettingeo.mp3"
+  },
+  "greenspointmail": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Greenspoint \u00b7 Housing",
+   "title": "In Greenspoint, Two Weeks Before Christmas, Families Still Cannot Get Their Mail",
+   "dek": "Residents at Summit at Renaissance Park Apartments say the mailroom has been closed for nearly two months, leaving holiday cards, gifts and packages out of reach.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/CarrolltonMailboxesSpeakingtubes.jpg/960px-CarrolltonMailboxesSpeakingtubes.jpg",
+   "alt": "Apartment mailboxes",
+   "cap": "Apartment mailboxes. Photograph: Infrogmation of New Orleans, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "With Christmas just two weeks away, many families are checking their mailboxes for holiday cards, gifts and packages. But for residents at one Greenspoint apartment complex, simply getting their mail has become a challenge: residents at Summit at Renaissance Park Apartments say they have struggled to receive mail for nearly two months after the mailroom closed.",
+    "The complex, in the Greenspoint area of north Houston, is the kind of affordable housing where a missed letter is rarely just a letter \u2014 it can be a benefits notice, a school form, a money order, or documents a family has waited months to receive. KPRC 2 reported the residents' struggle on Saturday, December 12.",
+    "For Houston's diaspora families, who rely on the mail for everything from immigration notices to packages from home, the Greenspoint closure is a reminder of how fragile a basic service can become \u2014 and how long residents can be left waiting for someone to fix it."
+   ],
+   "src": "Reporting summarized from Click2Houston KPRC 2 Local reporting, Dec. 12, 2026.",
+   "url": "https://www.thehouston.org/news/greenspoint-apartment-residents-struggle-to-get-mail-nearly-two-months-after-mailroom-closure",
+   "audio": "https://audio.yeepost.com/greenspointmail.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/greenspointmail.mp3"
+  },
+  "aishahuangdeport": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Ghana \u00b7 Mining",
+   "title": "Ghana Deports Aisha Huang After Four and a Half Years in Prison for Illegal Mining",
+   "dek": "The Ghana Immigration Service confirmed En Huang departed Friday under a deportation order, closing the case of the country's most notorious illegal small-scale mining suspect.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Accra_Skyline_2.jpg/960px-Accra_Skyline_2.jpg",
+   "alt": "The Accra skyline",
+   "cap": "Accra skyline. Photograph: Elegant Machines, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Chinese national En Huang, popularly known as Aisha Huang, has been deported from Ghana after completing a four-year-and-six-month prison sentence for offences connected to illegal mining and immigration violations. The Ghana Immigration Service confirmed she departed the country on Friday, December 11, following her formal removal under a deportation order issued by the Minister for the Interior.",
+    "In a press release dated December 11, the service said her departure marked the final phase of her legal process in Ghana. Huang was transferred into immigration custody after her release from Nsawam Female Prison, where she served her sentence, including time in detention from October 2022 before her formal sentencing by an Accra High Court in December 2023.",
+    "She was convicted on four criminal counts: entering Ghana while prohibited from re-entry, illegal employment of foreign nationals, undertaking mining operations without a licence, and facilitating the participation of persons engaged in mining operations. Immigration officials completed documentation and escorted her to China, closing a case that became a symbol of Ghana's fight against illegal small-scale mining, known as galamsey."
+   ],
+   "src": "Reporting summarized from The Herald Ghana and the Ghana Immigration Service statement it cites, Dec. 11-12, 2026.",
+   "url": "https://theheraldghana.com/aisha-huang-deported-from-ghana-after-serving-4-years-6-months-in-prison/",
+   "audio": "https://audio.yeepost.com/aishahuangdeport.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/aishahuangdeport.mp3"
+  },
+  "venezuelantpsstay": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 TPS \u00b7 Courts",
+   "title": "Supreme Court Keeps Venezuelan Deportation Protections on Hold, for Now",
+   "dek": "Justice Elena Kagan's administrative stay pauses a ruling that would have restored Temporary Protected Status on December 15 for hundreds of thousands of Venezuelans.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/US_Supreme_Court.JPG/960px-US_Supreme_Court.JPG",
+   "alt": "The United States Supreme Court building",
+   "cap": "The U.S. Supreme Court. Photograph: Kjetil Ree, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The U.S. Supreme Court on Friday temporarily maintained the Trump administration's decision to strip humanitarian deportation protections from about 600,000 Venezuelan migrants in the United States. Justice Elena Kagan issued an interim order, called an administrative stay, pausing a judge's ruling that administration officials lacked the authority to end the Temporary Protected Status granted under President Joe Biden.",
+    "The order gives the justices more time to decide whether to grant the administration's request to put the judge's ruling on hold pending further litigation, and keeps the status quo, as the court previously allowed the administration's action to take effect. The ruling was due to take effect on Tuesday, December 15, after a federal appeals court upheld it on December 8. Kagan ordered the challengers, including TPS holders and an advocacy group, to respond by December 18.",
+    "CNN reported the stay allows Homeland Security Secretary Markwayne Mullin to continue to detain and deport Venezuelans who lost the status, and that the government said the lower-court order could force the release of about 2,000 detainees. The court did not explain its reasoning and will likely issue a more lasting order later this month \u2014 a wait felt in Houston's large Venezuelan community, where work permits hang on the outcome."
+   ],
+   "src": "Reporting summarized from Reuters, the Associated Press and CNN, Dec. 11-12, 2026.",
+   "url": "https://www.reuters.com/legal/government/supreme-court-maintains-trump-decision-end-venezuelan-deportation-protections-2026-12-11/",
+   "audio": "https://audio.yeepost.com/venezuelantpsstay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/venezuelantpsstay.mp3"
+  },
+  "cekingsemifinal": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KATY, TEXAS",
+   "cat": "sports",
+   "kicker": "Houston & Texas \u00b7 Sports \u00b7 Football",
+   "title": "Down 27-14 at Halftime, Houston's C.E. King Rallies Past Westlake to Reach the State Final",
+   "dek": "The Panthers outscored Austin Westlake 16-0 in the second half Friday at Legacy Stadium in Katy to win 30-27 and book a place in Arlington next Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Celina_High_School%2C_Friday_Night_Football.jpg/960px-Celina_High_School%2C_Friday_Night_Football.jpg",
+   "alt": "Friday night high school football in Texas",
+   "cap": "Friday night football in Texas. Photograph: Heidimakb, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Houston C.E. King rallied to down Austin Westlake in the Texas high school football state semifinals on Friday night at Katy's Legacy Stadium. Westlake took a 27-14 lead at halftime, but the second half belonged to the Panthers, who outscored the Chaparrals 16-0 to rally for a 30-27 win.",
+    "King, now 14-1, moves on to next week's UIL Class 6A Division II championship game at AT&T Stadium in Arlington. The Panthers will face North Crowley, which beat Denton Guyer in the other semifinal. Westlake ends its season at 13-2.",
+    "For the families who fill the stands on Friday nights across Houston \u2014 many of them immigrant families for whom Texas football is a first American ritual \u2014 C.E. King's comeback is the kind of story that travels home by phone before midnight: down thirteen, season on the line, and through to Arlington."
+   ],
+   "src": "Reporting summarized from Sports Illustrated high school reporting, Dec. 12, 2026.",
+   "url": "https://www.si.com/high-school/texas/houston-c-e-king-vs-austin-westlake-live-updates-texas-high-school-football-01m9kvv1xc78",
+   "audio": "https://audio.yeepost.com/cekingsemifinal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cekingsemifinal.mp3"
+  },
   "kinshasafloodwarn": {
    "time": "1:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 1:00 AM CST",
@@ -24682,6 +24882,14 @@
  },
  "lists": {
   "top": [
+   "congofrancedefense",
+   "meyerdoral31",
+   "kenyauustrade",
+   "visavettingeo",
+   "greenspointmail",
+   "aishahuangdeport",
+   "venezuelantpsstay",
+   "cekingsemifinal",
    "kinshasafloodwarn",
    "atikumiamitrucks",
    "kenyaremit502",
@@ -25568,6 +25776,8 @@
    "scotus"
   ],
   "politics": [
+   "venezuelantpsstay",
+   "visavettingeo",
    "atikumiamitrucks",
    "measles17cdc",
    "rittenhousevisa",
@@ -25815,6 +26025,8 @@
    "envoys"
   ],
   "business": [
+   "kenyauustrade",
+   "meyerdoral31",
    "texasgold500",
    "kenyaremit502",
    "egyptimf23",
@@ -25929,6 +26141,7 @@
    "ford"
   ],
   "houston": [
+   "greenspointmail",
    "ricemilitarymother",
    "houstonrainweekend",
    "terryhersheybike",
@@ -26066,6 +26279,8 @@
    "foofighters"
   ],
   "world": [
+   "aishahuangdeport",
+   "congofrancedefense",
    "baricexplosion",
    "baloyirhino55",
    "kinshasafloodwarn",
@@ -26377,6 +26592,7 @@
    "world1"
   ],
   "sports": [
+   "cekingsemifinal",
    "akwuegbunff",
    "bakolecardiff",
    "blackchallengetrophy",
@@ -27430,6 +27646,14 @@
   "texasgold500": 1,
   "akwuegbunff": 1,
   "baloyirhino55": 1,
-  "baricexplosion": 1
+  "baricexplosion": 1,
+  "congofrancedefense": 1,
+  "meyerdoral31": 1,
+  "kenyauustrade": 1,
+  "visavettingeo": 1,
+  "greenspointmail": 1,
+  "aishahuangdeport": 1,
+  "venezuelantpsstay": 1,
+  "cekingsemifinal": 1
  }
 }
