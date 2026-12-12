@@ -1,5 +1,180 @@
 {
  "articles": {
+  "mahamaburkina": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OUAGADOUGOU, BURKINA FASO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Diplomacy \u00b7 West Africa",
+   "title": "Ghana and Burkina Faso Sign On to Deeper Ties as Mahama Ends Ouagadougou Visit",
+   "dek": "The joint communiqu\u00e9 tasks foreign ministers with advancing defence, trade, energy, transport and education cooperation between the neighbours.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Rond-Point_Nations_Unies_de_Ouagadougou_au_Burkina_Faso_01.jpg/960px-Rond-Point_Nations_Unies_de_Ouagadougou_au_Burkina_Faso_01.jpg",
+   "alt": "The United Nations roundabout in Ouagadougou",
+   "cap": "Ouagadougou, Burkina Faso. Photograph: Barke11, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "President John Dramani Mahama has completed a three-day state visit to Burkina Faso, with both countries agreeing to expand collaboration in defence, security, trade, energy, agriculture and infrastructure, Ghanaian outlets reported Friday. The visit, from December 10 to 12 at the invitation of Captain Ibrahim Traor\u00e9, ended with a joint communiqu\u00e9 issued in Ouagadougou.",
+    "The two presidents held a private meeting before leading delegation talks on bilateral, subregional, continental and international matters. Their foreign ministers were instructed to advance work in defence and security, justice, trade and investment, transport and transit, energy infrastructure, natural resources, agriculture, water, education, health and regional integration. Traor\u00e9 also decorated Mahama with the Grand Cross of the Order of the Stallion, Burkina Faso's highest honour.",
+    "For Ghanaians and Burkinab\u00e8 in Houston, the practical stakes are border security, trade corridors and movement between a coastal ECOWAS state and its Sahel neighbour. The communiqu\u00e9 was signed by Ghana's foreign minister Samuel Okudzeto Ablakwa and Burkina Faso's Karamoko Jean Marie Traor\u00e9, and Traor\u00e9 accepted an invitation to visit Ghana at a date to be agreed."
+   ],
+   "src": "Reporting summarized from Ghana Guardian, Winneba News and 3News, Dec. 11, 2026.",
+   "url": "https://ghanaguardian.com/mahama-and-traore-agree-to-deepen-ghana-burkina-faso-co-operation/",
+   "audio": "https://audio.yeepost.com/mahamaburkina.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamaburkina.mp3"
+  },
+  "korlebulab": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Health \u00b7 Ghana",
+   "title": "Christmas Deadline: Ghana's Lab Workers Threaten a Nationwide Strike Over Korle Bu",
+   "dek": "MELPWU says the Health Ministry broke a May agreement on who runs Korle Bu's laboratories; red armbands start Monday, a national walkout could follow December 25.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Greater_Accra_Regional_Hospital.jpg/960px-Greater_Accra_Regional_Hospital.jpg",
+   "alt": "A hospital in Accra, Ghana",
+   "cap": "Accra, Ghana. Photograph: Fquasie, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ghana's medical laboratory workers have warned of a nationwide strike unless the Health Ministry resolves a leadership dispute at Korle Bu Teaching Hospital by December 25, Ghanaian outlets reported Friday. The Medical Laboratory Professionals Workers' Union, MELPWU, issued a formal strike notice dated December 10, accusing the ministry of failing to honour a resolution agreement signed on May 5, 2026.",
+    "The union demands the reinstatement of Dr Michael Amo-Omari as substantive head of the Laboratory Services Sub-BMC within 14 days, the release of a Technical Review Committee report, and reversal of moves to separate the maternity and hospital blood banks from laboratory services and to privatise the Korle Bu Polyclinic laboratory. Blood bank staff will wear red armbands from Monday, December 14, escalating December 21 to all laboratory scientists and a sit-and-wait posture at the blood banks.",
+    "Korle Bu is Ghana's largest referral hospital, and laboratory results underpin diagnosis nationwide. For families in Houston sending money for relatives' care in Accra, a Christmas walkout would mean delayed tests far beyond one hospital. The union seeks written assurances by Christmas Day before pursuing further lawful action, including a nationwide strike."
+   ],
+   "src": "Reporting summarized from MyJoyOnline via Ghana Guardian, ADR Daily and 3News, Dec. 11, 2026.",
+   "url": "https://ghanaguardian.com/ghana-medical-laboratory-workers-threaten-nationwide-strike-over-korle-bu-dispute/",
+   "audio": "https://audio.yeepost.com/korlebulab.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/korlebulab.mp3"
+  },
+  "botswanasolar": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JWANENG, BOTSWANA",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Business \u00b7 Energy",
+   "title": "Botswana Switches On Its 100-Megawatt Jwaneng Solar Plant",
+   "dek": "The plant already supplies about 5 percent of daily consumption; officials target energy self-sufficiency by 2027 and 50 percent renewables by 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/72%2C000_panel_solar_field_at_Nellis_AFB.jpg/960px-72%2C000_panel_solar_field_at_Nellis_AFB.jpg",
+   "alt": "A large solar panel field",
+   "cap": "A solar panel field. Photograph: Master Sgt. Robert Valenca, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Botswana on Friday officially launched its 100-megawatt solar plant in Jwaneng, about 200 kilometres from Gaborone, Africanews and local outlets reported. Minerals and Energy Minister Bogolo Kenewendo led the ceremony for a plant built since 2024 by a consortium of Chinese and Botswana companies, Sinotswana Green Energy, under a 25-year power purchase agreement with Botswana Power Corporation.",
+    "BPC chief executive David Kgoboko said the facility is fully operational, feeding 100 megawatts into the national grid \u2014 about 5 percent of daily consumption \u2014 with availability above 99 percent since commercial operations began June 12. Stanbic Bank Botswana provided a 941 million pula project finance facility. Together with the 100-megawatt Mmadinare plant commissioned in August, Botswana has added 200 megawatts of clean energy in a year.",
+    "Kenewendo reaffirmed a goal of 50 percent renewable energy by 2030, with energy self-sufficiency targeted for 2027 in a grid long reliant on coal and imports. For the diaspora watching African energy deals, Jwaneng is a template: local partnership, Chinese construction, bank finance, and a long-term contract that cuts the import bill."
+   ],
+   "src": "Reporting summarized from Africanews, The Projects BW and Brimco, Dec. 11, 2026.",
+   "url": "https://theprojectsbw.com/jwaneng-100mw-solar-plant-to-cut-botswanas-electricity-import-bill/",
+   "audio": "https://audio.yeepost.com/botswanasolar.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/botswanasolar.mp3"
+  },
+  "paulwalltoydrive": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "culture",
+   "kicker": "Houston & Texas \u00b7 Culture \u00b7 Music",
+   "title": "Paul Wall and Johnny Dang Put Young Houston Artists on Stage at Sunday's Toy Giveaway",
+   "dek": "The free Christmas event on Richmond Avenue offers toys, food, haircuts and dental exams \u2014 and a parking-lot stage for the next generation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Cherry_Point_hosts_successful_Christmas_toy_drive_%285%29_350607.jpg/960px-Cherry_Point_hosts_successful_Christmas_toy_drive_%285%29_350607.jpg",
+   "alt": "A Christmas toy drive",
+   "cap": "A Christmas toy drive. Photograph: Lance Cpl. Scott L. Tomaszycki, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Houston rapper Paul Wall and jeweler Johnny Dang will host their annual Christmas toy giveaway on Sunday, December 13, from noon to 4 p.m. outside Dang's store at 6224 Richmond Avenue, KPRC 2 and hip-hop outlets reported Friday. This year a stage in the parking lot will let young Houston performers share a bill with Paul Wall while families wait for toys.",
+    "The free event also offers food, haircuts, free dental exams from Diamond Smiles Dental, a slime station, a bounce house and, organizers say, a kangaroo. Paul Wall told 97.9 The Box he especially wants families in the apartments near the shop to bring their children; Dang said the stage gives families something to do together while they wait their turn.",
+    "Toys will be handed out while supplies last, so the four-hour window is no guarantee gifts remain all afternoon. For southwest Houston families \u2014 including many diaspora households along Richmond Avenue \u2014 it is a free Sunday outing, but arriving early is the practical advice."
+   ],
+   "src": "Reporting summarized from KPRC 2 Click2Houston, AllHipHop and 97.9 The Box, Dec. 11, 2026.",
+   "url": "https://allhiphop.com/news/paul-wall-gives-young-houston-artists-a-stage-at-johnny-dangs-toy-drive/",
+   "audio": "https://audio.yeepost.com/paulwalltoydrive.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/paulwalltoydrive.mp3"
+  },
+  "aliboxinglaw": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Culture \u00b7 Boxing",
+   "title": "Boxing Gets a New Federal Law Named for Muhammad Ali \u2014 With a $200-a-Round Floor",
+   "dek": "The first major federal boxing overhaul in over a quarter century allows league-style organizations while guaranteeing minimum pay and $50,000 in medical cover.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/US_Navy_081012-N-5345W-033_Dave_Cruz%2C_right%2C_an_assistant_coach_with_757_Boxing_Club_in_Virginia_Beach%2C_Va.%2C_gives_his_fighter_pointers_between_rounds_during_a_sparring_session_at_the_All-Navy_Boxing_Team_mini-camp_at_Rockwell.jpg/960px-thumbnail.jpg",
+   "alt": "A boxing coach advising a fighter between rounds",
+   "cap": "A boxing coach advising a fighter. Photograph: Kristopher S. Wilson, U.S. Navy, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "President Donald Trump has signed the Muhammad Ali American Boxing Revival Act of 2026 into law, the White House confirmed, with Fox News and the Associated Press reporting the details Friday. The law, H.R. 4624, signed December 10, is the first major federal boxing overhaul in over a quarter century, updating the 1996 and 2000 acts that bear Ali's name.",
+    "It allows voluntary, league-style Unified Boxing Organizations to compete alongside traditional promoters and sanctioning bodies, with anti-doping and anti-betting policies, maximum contract durations and a 90-day negotiation window. Every professional boxer is guaranteed at least $200 per scheduled round and at least $50,000 in medical insurance for bout injuries, plus $15,000 in accidental death coverage, two ambulances and an extra ringside physician.",
+    "The bipartisan bill, led by Senators Ted Cruz of Texas and Jacky Rosen of Nevada and endorsed by Ali's grandson Nico Ali Walsh, passed the Senate unanimously and the House by voice vote. Requirements apply to matches 240 days after enactment, around August 2027 \u2014 a date Houston's many African and diaspora fighters and promoters will watch as league-style cards take shape."
+   ],
+   "src": "Reporting summarized from Fox News, the Associated Press, USA Today and the White House, Dec. 11, 2026.",
+   "url": "https://foxnews.com/outkick-sports/president-donald-trump-signs-muhammad-ali-american-boxing-revival-act-2026-law",
+   "audio": "https://audio.yeepost.com/aliboxinglaw.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/aliboxinglaw.mp3"
+  },
+  "putinholiday": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "World \u00b7 Ukraine \u00b7 Diplomacy",
+   "title": "Trump Says Putin Agreed to Holiday Ceasefires and a 3,404-Prisoner Swap",
+   "dek": "Pauses are set for New Year and Orthodox Christmas, with a December 24-26 break still under discussion; enforcement details were not released.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Solomianska_Street_in_winter%2C_Kyiv%2C_Ukraine.jpg/960px-Solomianska_Street_in_winter%2C_Kyiv%2C_Ukraine.jpg",
+   "alt": "A winter street in Kyiv, Ukraine",
+   "cap": "Kyiv in winter. Photograph via Panoramio, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "President Donald Trump said Friday that Russian President Vladimir Putin agreed to two temporary holiday ceasefires in Ukraine and finalized a prisoner exchange, CNN and the Associated Press reported. After what Trump called a very productive conversation, fighting would pause December 31 through January 2 and again January 6 through January 8, each beginning one minute past midnight, with December 24-26 also under consideration by both sides.",
+    "The leaders also finalized a prisoner exchange agreed in Abu Dhabi negotiations: 3,404 prisoners, 1,702 from each country, tentatively returning December 15-16, which envoy Steve Witkoff called the largest exchange of the war. Putin aide Yuri Ushakov said Moscow requested the 45-minute call and proposed a halt along the entire line of contact; Ukrainian President Volodymyr Zelenskyy backed a holiday ceasefire effort and the large swap in his own call with Trump.",
+    "No written agreement, monitoring mechanism or frontline instructions were released, and the announcement followed deadly Russian attacks in Ukraine, including a Kyiv car bomb that killed four. Whether the pauses hold will be tested within days by the prisoner exchange itself."
+   ],
+   "src": "Reporting summarized from CNN, the Associated Press and USA Today, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/trump-putin-holiday-ceasefire?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/putinholiday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/putinholiday.mp3"
+  },
+  "trumppolls": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Polls",
+   "title": "Two New Polls Put Trump's Approval at Record Lows: 39 Percent and 33 Percent",
+   "dek": "A CNBC poll and a Washington Post-Ipsos survey both landed Friday, with polling averages showing disapproval near 60 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg/960px-South_facade_of_the_White_House%2C_Washington_DC%2C_as_seen_from_the_Washington_Monument.jpg",
+   "alt": "The south facade of the White House",
+   "cap": "The White House. Photograph: Ad Meskens, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "President Donald Trump's approval rating sank to record lows in two polls released Friday, USA Today reported. A CNBC poll put approval at 39 percent, down a point from before the midterm elections, while a Washington Post-Ipsos poll found 33 percent, unchanged from October but tied for the worst of his second administration.",
+    "The Post-Ipsos survey was conducted December 4 to 8 among 2,473 U.S. adults, with a margin of error of 2 percentage points. National averages tell the same story: RealClearPolitics put Trump at 38.3 percent approval and 58.8 percent disapproval as of December 11, the New York Times average at 36 percent to 60 percent, and Nate Silver's Silver Bulletin at 36.6 percent to 59.9 percent.",
+    "For diaspora voters in Houston, approval numbers shape everything from immigration enforcement politics to the 2027 legislative fights over jobs, health care and housing. A president polling in the thirties governs with less room to move Congress \u2014 and more incentive to act by executive order, the route that has produced many of this year's visa and deportation changes."
+   ],
+   "src": "Reporting summarized from USA Today, CNBC and the Washington Post-Ipsos poll, Dec. 11, 2026.",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/11/polls-show-trump-approval-at-record-lows/93193973007/",
+   "audio": "https://audio.yeepost.com/trumppolls.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumppolls.mp3"
+  },
   "visawagerules": {
    "time": "7:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
@@ -23557,6 +23732,13 @@
  },
  "lists": {
   "top": [
+   "mahamaburkina",
+   "korlebulab",
+   "botswanasolar",
+   "paulwalltoydrive",
+   "aliboxinglaw",
+   "putinholiday",
+   "trumppolls",
    "visawagerules",
    "gaviebola50",
    "kenyahealthdeal",
@@ -24398,6 +24580,7 @@
    "scotus"
   ],
   "politics": [
+   "trumppolls",
    "lincolnpromenadeai",
    "visawagerules",
    "kellypentagoncourt",
@@ -24637,6 +24820,7 @@
    "envoys"
   ],
   "business": [
+   "botswanasolar",
    "ghanafidelityipo",
    "principal401koutage",
    "ethiopiabondvote",
@@ -24877,6 +25061,9 @@
    "foofighters"
   ],
   "world": [
+   "putinholiday",
+   "korlebulab",
+   "mahamaburkina",
    "lagosmigrationaward",
    "lawalsextortion",
    "kenyahealthdeal",
@@ -25169,6 +25356,7 @@
    "world1"
   ],
   "sports": [
+   "aliboxinglaw",
    "netflixworldcup",
    "andersonpayton",
    "goldcup2027",
@@ -25215,6 +25403,7 @@
    "rtxspark"
   ],
   "culture": [
+   "paulwalltoydrive",
    "crayonapologymavin",
    "kennedycenteraccess",
    "kongolema",
@@ -26170,6 +26359,13 @@
   "lawalsextortion": 1,
   "lagosmigrationaward": 1,
   "greenspointshooting": 1,
-  "lincolnpromenadeai": 1
+  "lincolnpromenadeai": 1,
+  "mahamaburkina": 1,
+  "korlebulab": 1,
+  "botswanasolar": 1,
+  "paulwalltoydrive": 1,
+  "aliboxinglaw": 1,
+  "putinholiday": 1,
+  "trumppolls": 1
  }
 }
