@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=salamatouguardian</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>She Had Just Graduated. Then Her Mother Was Deported to a Country She Had Never Known, and She Raised Her Sisters</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=eboladoctorbutembo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>Ebola Takes Another Doctor: Beni&#x27;s Chief Physician Dies at the Matanda Treatment Centre in Butembo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hcadrunofftoday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>Polls Are Open Until 7 Tonight: Harris County Decides Who Sits on the Board That Values Your Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pitchprojetfinal</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>Six Finalists, 20,817 Dreams, One $100,000 Prize: Kinshasa Hosts the Pitch Ton Projet Final Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=popokabakabishop</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>A Son of Popokabaka to Lead Popokabaka: Pope Leo XIV Names Cyrille Ikomba Bishop of the Kwango Diocese</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fallyconakry26</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>Fally Floods Conakry: Tickets Go on Sale for the December 26 Night at the Chapiteau By-Issa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jackyliangrallies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
+      <news:title>More Than 80 Cities, One Name: Rallies Across America Today Demand Justice for Jacky Liang</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=siegeextend15</loc>
     <news:news>
       <news:publication>
@@ -3321,61 +3398,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T10:00:00-06:00</news:publication_date>
       <news:title>Chemical Incident at Vopak Terminal in Deer Park, With Few Details Released</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=unwithdrawal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
-      <news:title>At the U.N., Washington and Paris Demand Rwanda Pull Its Troops Out of Congo — Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plateausoldiers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
-      <news:title>Plateau Survivors Say Soldiers Never Came as Priests Demand Justice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sb4arrests</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
-      <news:title>Texas Police Arrested at Least 48 People Under a Blocked Immigration Law. Many Were Deported.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=vouchers36750</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
-      <news:title>36,750 Texas Families Applied for School Vouchers on the First Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cpi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T09:00:00-06:00</news:publication_date>
-      <news:title>Prices Fell in November for the First Time in Five Months as Gas Got Cheaper</news:title>
     </news:news>
   </url>
 </urlset>
