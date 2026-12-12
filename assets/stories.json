@@ -1,5 +1,180 @@
 {
  "articles": {
+  "washingtonreview": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "One Year On, Kinshasa Will Grade the Washington Accords \u2014 Report Due Before December 15",
+   "dek": "President F\u00e9lix Tshisekedi has ordered Prime Minister Judith Suminwa to evaluate how the U.S.-backed peace accords with Rwanda are being implemented, with concrete recommendations to take back to Washington.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Meeting_between_Judith_Suminwa_%26_Jutta_Urpilainen_-_2024_%281%29.jpg/960px-Meeting_between_Judith_Suminwa_%26_Jutta_Urpilainen_-_2024_%281%29.jpg",
+   "alt": "Prime Minister Judith Suminwa of Congo",
+   "cap": "Prime Minister Judith Suminwa (file photograph). Photograph: Jennifer Jacquemart / European Union, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi has tasked Prime Minister Judith Suminwa with evaluating the implementation of the Washington accords, the peace agreement Congo signed with Rwanda under United States auspices on December 4, 2025. A consolidated report with concrete recommendations is to be submitted before December 15, MediaCongo reported, in an account republished by Congo Opportunit\u00e9s on December 12.",
+    "The instruction followed the 104th meeting of the Council of Ministers in Kinshasa. The review is to bring together the relevant ministries and government services to measure progress, identify obstacles and propose corrective measures, and its conclusions are intended to form the basis for further exchanges between Kinshasa and Washington. The foreign minister has been instructed to prepare for meetings with the U.S. administration, which MediaCongo describes as the guarantor of the accords.",
+    "The accords provide for respect for sovereignty and territorial integrity, a cessation of hostilities, the withdrawal of foreign forces, the neutralisation of armed groups, the return of refugees and displaced people, and a framework for regional economic integration. A year on, with fighting continuing in the east, the report due this week is Kinshasa's own ledger of what the signature has delivered \u2014 and what it will ask Washington to enforce next."
+   ],
+   "src": "Reporting summarized from MediaCongo via Congo Opportunit\u00e9s (COP.cd), Dec. 7-12, 2026.",
+   "url": "https://www.cop.cd/en/article/a3429d1f0bc25dd5198ffa0f",
+   "audio": "https://audio.yeepost.com/washingtonreview.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/washingtonreview.mp3"
+  },
+  "congodiploconf": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Diaspora Practical",
+   "title": "Kinshasa Promises Better Consulates: Congo's Diplomats Close Their Conference With a Modernisation Pledge",
+   "dek": "Prime Minister Judith Suminwa closed the 13th Diplomatic Conference on Friday by promising regular funding, a rationalised consular map and modernised consular services \u2014 the offices Congolese abroad queue at for passports and papers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/H%C3%B4tel_du_gouvernement%28Kinshasa%29.jpg/960px-H%C3%B4tel_du_gouvernement%28Kinshasa%29.jpg",
+   "alt": "The government hotel building in Kinshasa",
+   "cap": "The H\u00f4tel du gouvernement in Kinshasa (file photograph). Photograph: KAPUKU erick, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's government has pledged to modernise its diplomatic apparatus, Prime Minister Judith Suminwa announced on Friday, December 11, closing the 13th Diplomatic Conference, held in Kinshasa from December 7 to 11. Speaking in President F\u00e9lix Tshisekedi's name, she promised sufficient and regularly mobilised funding for the diplomatic service within a multi-year budget programme, with rigour and transparency in public finances.",
+    "The structural reforms she listed include rationalising the diplomatic and consular map, modernising consular services, strengthening the Diplomatic Academy, and improving career management with attention to merit and competence. The aim, she said, is a diplomatic administration that works better and serves Congolese citizens abroad better, while representing the country's interests overseas.",
+    "Suminwa warned that the conference's success would be measured by implementation, not recommendations, and called for Congo's foreign-policy doctrine to become a real instrument for defending national sovereignty. For Congolese in Houston and across the United States, the test is practical: whether the consular modernisation reaches the counters where passports, consular cards and family papers are issued."
+   ],
+   "src": "Reporting summarized from Foxtime.cd, Dec. 12, 2026.",
+   "url": "https://foxtime.cd/13e-conference-diplomatique-a-kinshasa-le-gouvernement-sengage-a-moderniser-lappareil-diplomatique-national/",
+   "audio": "https://audio.yeepost.com/congodiploconf.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congodiploconf.mp3"
+  },
+  "gracechurchdrive": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Community \u00b7 Diaspora Hub",
+   "title": "Food, Toys and Clothing on Bellaire: Grace International Church Opens Its Doors Today",
+   "dek": "The Houston campus of Grace International Church, a congregation spanning Houston, New York and Lagos, holds a Christmas food, toy and clothing drive today from 10 a.m. to 2 p.m. at 15401 Bellaire Boulevard.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Alameda_Food_Bank_Thanksgiving_volunteers_111119-G-FY356-002.jpg/960px-Alameda_Food_Bank_Thanksgiving_volunteers_111119-G-FY356-002.jpg",
+   "alt": "Volunteers sorting food donations",
+   "cap": "Volunteers sort food donations (file photograph). Photograph: Chief Petty Officer Sarah Foster, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Grace International Church holds a food, toy and clothing drive today, Saturday, December 12, from 10 a.m. to 2 p.m. at its Houston campus, 15401 Bellaire Boulevard, in the city's southwest. The church says the event spreads Christmas giving through food, clothing and toy giveaways for families.",
+    "The congregation describes itself as one church family across Houston, New York and Lagos, with membership from more than 35 countries. Its Houston campus gathers on Sundays at 9 and 11 a.m., and the drive sits within a December calendar of holiday services in Houston on December 13, 25 and 31.",
+    "For diaspora families counting every dollar before Christmas \u2014 school costs here, remittances home \u2014 a neighbourhood giveaway two weeks before the holiday is practical help, offered by a church many West African Houstonians already know."
+   ],
+   "src": "Reporting summarized from Grace International Church (gicglobal.org), Dec. 12, 2026.",
+   "url": "https://gicglobal.org/",
+   "audio": "https://audio.yeepost.com/gracechurchdrive.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gracechurchdrive.mp3"
+  },
+  "kcfachristmas": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Community \u00b7 Diaspora Hub",
+   "title": "Kenyans in Houston Gather for Christmas at George Bush Park This Afternoon",
+   "dek": "The KCFA Christmas Celebration, listed by Kenyans in Greater Houston, meets today at 2 p.m. at George Bush Park \u2014 a free faith and family gathering in a December of diaspora celebrations across the city.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/2025-09-14_14_51_42_View_east_down_Buffalo_Bayou_within_George_Bush_Park_in_Houston%2C_Harris_County%2C_Texas.jpg/960px-2025-09-14_14_51_42_View_east_down_Buffalo_Bayou_within_George_Bush_Park_in_Houston%2C_Harris_County%2C_Texas.jpg",
+   "alt": "Buffalo Bayou in George Bush Park, Houston",
+   "cap": "Buffalo Bayou in George Bush Park, Houston (file photograph). Photograph: Famartin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Kenyans in Greater Houston list the KCFA Christmas Celebration among this weekend's community gatherings: a free Christmas party today, Saturday, December 12, at 2 p.m. at George Bush Park in west Houston. The calendar describes its events as cultural celebrations, faith gatherings, fundraisers and family programmes open to the public, with hosts' instructions to be respected.",
+    "The same community calendar carries a Swahili Sunday service at St Nicholas Catholic Church and a volunteer crew for the Houston Marathon on January 17, 2027 \u2014 the rhythm of a diaspora that keeps its language, its faith and its calendar in a new city.",
+    "December in Houston is when the diaspora gathers most: church drives in the morning, Christmas parties in the parks by afternoon, and calls home in between. Today's gathering is one of the season's Kenyan appointments."
+   ],
+   "src": "Reporting summarized from Kenyans in Greater Houston community calendar, Dec. 12, 2026.",
+   "url": "https://www.kenyansingreaterhouston.org/events",
+   "audio": "https://audio.yeepost.com/kcfachristmas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kcfachristmas.mp3"
+  },
+  "ghanacreative1bn": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Business & Economy",
+   "title": "Mahama's Billion-Dollar Bet on Ghanaian Music, Film and Fashion",
+   "dek": "President John Dramani Mahama wants to mobilise up to $1 billion for tourism, culture and the creative industries between 2027 and 2030 \u2014 musicians are asking how the money will actually reach the people who make the work.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Concert_in_Accra%2C_Alliance_Francaise.jpg/960px-Concert_in_Accra%2C_Alliance_Francaise.jpg",
+   "alt": "A concert in Accra, Ghana",
+   "cap": "A concert at the Alliance Fran\u00e7aise in Accra (file photograph). Photograph: Indogermanican, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President John Dramani Mahama has announced a plan to mobilise up to one billion U.S. dollars in investment for Ghana's tourism, culture and creative industries between 2027 and 2030, the Musicians Union of Ghana reported on December 12, following reports published on December 10. The target is an investment-mobilisation ambition, not money already appropriated or open for applications.",
+    "The announcement has drawn interest across Ghana's creative community \u2014 musicians, filmmakers, fashion designers and event organisers who have long called for stronger financial support. For the music industry, the union says, the investment could improve production infrastructure, develop music businesses, strengthen distribution and expand access to international markets, with film and fashion standing to gain financing, training and platforms.",
+    "The open question, the union notes, is access: how the investment will be distributed and turned into practical support. Ghana does not lack talent, creative professionals argue, but financing structures and business support to turn artistic potential into sustainable livelihoods. For the Ghanaian diaspora that fills Houston's halls when the music tours, the answer decides whether the next generation creates at home or leaves."
+   ],
+   "src": "Reporting summarized from the Musicians Union of Ghana (MUSIGA), Dec. 12, 2026.",
+   "url": "https://www.musiga.org/blog/mahama-targets-us1-billion-investment-in-ghanas-creative-industry-by-2030",
+   "audio": "https://audio.yeepost.com/ghanacreative1bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacreative1bn.mp3"
+  },
+  "africansavedsavior": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Houston & Texas \u00b7 Diaspora Hub",
+   "title": "\u201cAfrica Saved the Savior\u201d: A Houston Christmas Musical Puts Africa at the Centre of the Story",
+   "dek": "The Community of Faith Church stages the original musical on December 19 and 20 at 1024 Pinemont Drive, written and produced by Bishop James Dixon II and Ashley T\u00e1mar Davis, with proceeds benefiting the Good Gang USA Scholarship Fund.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Soul_Sanctuary_Gospel_Choir_singing_outside_at_St_James%27s_Church_Piccadilly_2018.jpg",
+   "alt": "A gospel choir singing",
+   "cap": "A gospel choir singing (file photograph). Photograph: Matt68, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "\u201cAfrica Saved the Savior,\u201d an original Christmas musical, comes to the Community of Faith Church, 1024 Pinemont Drive in northwest Houston, on Saturday, December 19, at 7:30 p.m. and Sunday, December 20, at 5:30 p.m. The production is written and produced by Bishop James Dixon II and Ashley T\u00e1mar Davis, and proceeds benefit the Good Gang USA Scholarship Fund.",
+    "The musical retells the Christmas story around an African thread: a death warrant issued for the infant Jesus caused horrific child genocide, the production says, and Africa is where the child found refuge. African attire is suggested for the ticketed evenings, which include an upscale reception.",
+    "Bishop Dixon is an adjunct seminary professor, founder of Good Gang USA and a leader in the Houston NAACP. For Houston's African diaspora, the production is a December appointment where the Christmas story is told with Africa not at its edge, but at its centre."
+   ],
+   "src": "Reporting summarized from Africa Saved the Savior / Community of Faith Church, Dec. 12, 2026.",
+   "url": "https://africasavedthesavior.com/",
+   "audio": "https://audio.yeepost.com/africansavedsavior.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africansavedsavior.mp3"
+  },
+  "mangionelife": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK, NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Courts",
+   "title": "Prosecutors Ask for Life for Mangione, Calling the CEO Killing Terrorism",
+   "dek": "In a filing early Saturday, federal prosecutors urged a life sentence for Luigi Mangione, who pleaded guilty to stalking charges in the 2024 killing of UnitedHealthcare chief executive Brian Thompson; sentencing is a week away.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Moynihan-courthouse.jpg/960px-Moynihan-courthouse.jpg",
+   "alt": "The Moynihan federal courthouse in Manhattan",
+   "cap": "The Daniel Patrick Moynihan federal courthouse in Manhattan (file photograph). Photograph: Americasroof, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Federal prosecutors likened the killing of UnitedHealthcare chief executive Brian Thompson on a New York sidewalk to an act of terrorism as they urged a judge, in a court filing early Saturday, December 12, to impose a life prison sentence on Luigi Mangione, CNN reported. The presentence submission was filed in Manhattan federal court a week before sentencing.",
+    "Mangione, 28, pleaded guilty last summer to federal stalking charges, admitting he shot Thompson from behind on December 4, 2024, as the 50-year-old executive walked to his company's annual investor conference at a midtown Manhattan hotel. He still faces a state-level murder charge after a judge this week rejected his attempt to have it dismissed; more than a year ago, the state judge threw out terrorism charges against him.",
+    "Mangione's lawyers asked last week for a 25-year sentence, filing a letter in which he apologised to Thompson's family and declared he is not a hero. Prosecutors answered that the apology appears aimed at presenting him more favourably before sentencing, and said people who invoked or imitated him have engaged in ideologically motivated violence or threats. The judge decides the sentence next week."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/mangionelife.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mangionelife.mp3"
+  },
   "tshisekedination": {
    "time": "4:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
@@ -25282,6 +25457,13 @@
  },
  "lists": {
   "top": [
+   "washingtonreview",
+   "congodiploconf",
+   "gracechurchdrive",
+   "kcfachristmas",
+   "ghanacreative1bn",
+   "africansavedsavior",
+   "mangionelife",
    "tshisekedination",
    "monarchsurveillance",
    "congostadiuminspect",
@@ -26192,6 +26374,7 @@
    "scotus"
   ],
   "politics": [
+   "mangionelife",
    "laflock138",
    "mixedstatushousing",
    "venezuelantpsstay",
@@ -26564,6 +26747,8 @@
    "ford"
   ],
   "houston": [
+   "kcfachristmas",
+   "gracechurchdrive",
    "monarchsurveillance",
    "greenspointmail",
    "ricemilitarymother",
@@ -26703,6 +26888,8 @@
    "foofighters"
   ],
   "world": [
+   "congodiploconf",
+   "washingtonreview",
    "mbatapetition300k",
    "tshisekedination",
    "hautuelehiv1185",
@@ -27075,6 +27262,8 @@
    "rtxspark"
   ],
   "culture": [
+   "africansavedsavior",
+   "ghanacreative1bn",
    "unikinwomentribune",
    "nubiancathedral",
    "paulwalltoydrive",
@@ -28102,6 +28291,13 @@
   "mbatapetition300k": 1,
   "nigeriastocks1384": 1,
   "nbcabsatanzania": 1,
-  "laflock138": 1
+  "laflock138": 1,
+  "washingtonreview": 1,
+  "congodiploconf": 1,
+  "gracechurchdrive": 1,
+  "kcfachristmas": 1,
+  "ghanacreative1bn": 1,
+  "africansavedsavior": 1,
+  "mangionelife": 1
  }
 }
