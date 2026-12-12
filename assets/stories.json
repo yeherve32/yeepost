@@ -1,5 +1,155 @@
 {
  "articles": {
+  "enuguairhouston": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ENUGU, Nigeria",
+   "cat": "houston",
+   "kicker": "Diaspora Hub \u00b7 Houston \u00b7 Nigeria Flights",
+   "title": "Enugu Air Lands in London \u2014 and Puts Houston Next on Its Map for Early 2027",
+   "dek": "Governor Peter Mbah says the state-owned airline plans Houston and Guangzhou services before the end of March 2027, a route Houston's Nigerian community will be watching closely.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Akanu_Ibiam_International_Airport.jpg/960px-Akanu_Ibiam_International_Airport.jpg",
+   "alt": "Akanu Ibiam International Airport in Enugu, Nigeria",
+   "cap": "Akanu Ibiam International Airport, Enugu, Nigeria (file photograph). Photograph: TheSokks, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Enugu Air has begun its first long-haul service, to London Gatwick, and its next targets include Houston. Enugu State Governor Peter Mbah inaugurated the London service on Thursday, December 10, and announced plans to extend the state-owned airline's network to Houston, Texas, and Guangzhou, China, before the end of the first quarter of 2027, Nigerian outlets reported.",
+    "The London route operates four times a week with an Airbus A330-200 supplied by Portugal's EuroAtlantic Airways under a wet-lease arrangement, in partnership with Omni-Blu Aviation. Passengers can start at Akanu Ibiam International Airport in Enugu and connect through Lagos. Enugu Air launched in July 2025 with three Embraer aircraft and began international flying to Douala, Cameroon, in September 2026.",
+    "For Houston, home to one of the largest Nigerian communities in the United States, a direct Enugu link would be more than a new route: it would connect the South East's families, traders and students to Texas without a European or East Coast stop. The Houston and Guangzhou services remain plans for now \u2014 no start date, schedule or booking details have been announced \u2014 and YEE Post will follow whether the airline secures the approvals a U.S. route requires."
+   ],
+   "src": "Reporting summarized from This Day via AfricaPulse, Dec. 11, 2026, and Nigerian housing and aviation reports, Dec. 11, 2026.",
+   "url": "https://www.africapulse.com/2026/12/11/nigeria-enugu-air-kicks-off-direct-lagos-london-flight-targets-expansion-to-u-s-china/",
+   "audio": "https://audio.yeepost.com/enuguairhouston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/enuguairhouston.mp3"
+  },
+  "visapausemarch19": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 Immigration",
+   "title": "A Judge Gives Washington Until March 19 to Decide 38,000 Frozen Immigrant Visas",
+   "dek": "The 75-country pause covered Congo, Nigeria, Ghana, Cameroon and many more; a federal judge now wants weekly proof the stalled cases are moving.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Passport_stamps_of_the_United_States_Visum_AT.jpg/960px-Passport_stamps_of_the_United_States_Visum_AT.jpg",
+   "alt": "United States visa and passport stamps",
+   "cap": "United States visa stamps in a passport (file photograph). Photograph: Nxr-at, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A federal judge in New York has ordered the State Department to take all reasonable steps by March 19, 2027, to re-decide roughly 38,000 immigrant visa applications refused under the January 2026 pause on immigrant visas for nationals of 75 countries. U.S. District Judge Jeannette A. Vargas issued the order on December 9 in Catholic Legal Immigration Network, Inc. v. Rubio, with weekly progress reports required.",
+    "The list of 75 countries reads like a map of the African diaspora: the Democratic Republic of Congo, Republic of Congo, Nigeria, Ghana, Cameroon, Ethiopia, Eritrea, Somalia, Sudan, South Sudan, Senegal, Sierra Leone, Liberia, Guinea, Togo, Uganda, Tanzania, Rwanda and Egypt are all on it, alongside countries in Asia, Latin America and Europe. The pause covered immigrant visas \u2014 the green-card route through family and employment \u2014 not tourist or student visas.",
+    "Judge Vargas struck the policy down on August 21, holding that refusing visas based only on nationality was contrary to law. But progress since has been slow: of 44,274 applications refused under the policy, only 6,106 had been reconsidered by December 3, with 3,932 approved for issuance and 2,174 refused again. The order requires a timely decision, not an approval \u2014 but for Houston families waiting on relatives abroad, it is the first firm date on the calendar."
+   ],
+   "src": "Reporting summarized from Bloomberg Law and Law360 via MigraPrep, Dec. 10, 2026, and immigration-law summaries of the Dec. 9 order.",
+   "url": "https://migraprep.com/en/news/bloomberglaw-vargas-state-dept-process-75-country-withheld-visas-2026-12-10/",
+   "audio": "https://audio.yeepost.com/visapausemarch19.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/visapausemarch19.mp3"
+  },
+  "texasdasiceforce": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration Enforcement",
+   "title": "Houston's Prosecutor Is Taking ICE to Court \u2014 and Two Other Texas DAs Are Following",
+   "dek": "Harris County District Attorney Sean Teare has an indictment against an ICE officer and a $2.5 million investigation into a fatal Houston shooting, the Texas Tribune reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Harris_County_1910_Courthouse_Restored_Houston_Texas.jpg/960px-Harris_County_1910_Courthouse_Restored_Houston_Texas.jpg",
+   "alt": "The restored 1910 Harris County Courthouse in Houston, Texas",
+   "cap": "The 1910 Harris County Courthouse in Houston, Texas (file photograph). Photograph: i_am_jim, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Locally elected prosecutors in Houston, San Antonio and Austin are investigating federal immigration officers who used deadly force in Texas this year, saying they do not trust the Trump administration to hold its own agents accountable, the Texas Tribune reported on December 10. Houston's case is the furthest along.",
+    "Harris County District Attorney Sean Teare has secured a grand jury indictment accusing an ICE officer of running over a fleeing pedestrian with an unmarked SUV in October \u2014 an indictment is a charge, not a finding of guilt, and ICE has called it a political stunt. Teare is also investigating the fatal July shooting of Lorenzo Salgado Araujo on a Houston street, a probe expected to cost about $2.5 million over three years. In Bexar County, District Attorney Joe Gonzales assigned veteran investigators to work with San Antonio police after an officer shot a fleeing Honduran man last week; in Austin, Travis County District Attorney Jos\u00e9 Garza is working with police on a September shooting that wounded a man after a vehicle chase.",
+    "Homeland Security Secretary Markwayne Mullin said at a Tuesday event in Houston that federal authorities can be counted on to investigate, while a department spokesperson has said federal officers acting on duty can be investigated only by other federal agencies. For Houston's immigrant communities, the fight over who investigates is now as important as the incidents themselves."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 10, 2026.",
+   "url": "https://austinfreepress.org/local-prosecutors/",
+   "audio": "https://audio.yeepost.com/texasdasiceforce.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasdasiceforce.mp3"
+  },
+  "monuscorenewaldec": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UNITED NATIONS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 MONUSCO \u00b7 Peace Process",
+   "title": "With MONUSCO's Mandate Expiring Dec. 20, Washington Tells Congo's Fighters to Stop",
+   "dek": "The U.S. urged an immediate halt to the South Kivu offensive and Rwanda's unconditional withdrawal as the Security Council weighs renewing the UN mission.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_MONUSCO_Force_commander_and_very_senior_FARDC_officers_at_the_UN_Peacekeepers_day_parade_in_Kinshasa.jpg/960px-The_MONUSCO_Force_commander_and_very_senior_FARDC_officers_at_the_UN_Peacekeepers_day_parade_in_Kinshasa.jpg",
+   "alt": "MONUSCO force commander and senior Congolese officers at a UN Peacekeepers Day parade in Kinshasa",
+   "cap": "MONUSCO and senior Congolese army officers at a UN Peacekeepers Day parade in Kinshasa (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The United States has urged an immediate halt to fighting in eastern Congo as the UN Security Council weighs renewing MONUSCO, whose mandate expires on December 20. At a Council review this week, mission chief James Swan described fragile front lines, especially in South Kivu, and diplomats focused on the FRN, a front formed in October from AFC and M23 fighters that could disturb the Washington and Doha peace processes, RFI reported.",
+    "The U.S. representative singled out the FRN's recent offensive in South Kivu, demanded humanitarian corridors, and said Rwanda must withdraw from Congo immediately and unconditionally under the Washington Accords signed a year ago. Washington also pressed Kinshasa to end drone strikes and ceasefire violations and to do more to neutralise the FDLR. France's ambassador likewise demanded Rwanda's withdrawal without delay and asked Kinshasa to neutralise the FDLR.",
+    "Swan also warned that the ADF killed more than 200 civilians last month, and raised an Ebola epidemic that he said could exceed the 2013\u20132016 West Africa outbreak. Despite a global trend of shrinking UN missions, Washington does not appear to want MONUSCO cut \u2014 a signal Congolese families in Houston with relatives in the Kivus will read as the peace process being tested, not abandoned."
+   ],
+   "src": "Reporting summarized from RFI via All Today, Dec. 10\u201312, 2026, and U.S. remarks to the Security Council.",
+   "url": "https://all-today.com/news/a63d0069-9124-4769-923f-3c8d3aaf5d86?lang=en",
+   "audio": "https://audio.yeepost.com/monuscorenewaldec.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monuscorenewaldec.mp3"
+  },
+  "cbnremit1bn": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, Nigeria",
+   "cat": "business",
+   "kicker": "Business \u00b7 Remittances \u00b7 Diaspora Money",
+   "title": "Nigerians Abroad Now Send $1 Billion Home Every Month, the Central Bank Says",
+   "dek": "Governor Olayemi Cardoso told the Senate the target has been met \u2014 up from about $200 million \u2014 and the next goal is $1.5 billion by mid-2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Skyline_from_ojo_Lagos_Nigeria_IMG_20240627_183111.jpg/960px-Skyline_from_ojo_Lagos_Nigeria_IMG_20240627_183111.jpg",
+   "alt": "The Lagos skyline seen from Ojo, Nigeria",
+   "cap": "The Lagos skyline seen from Ojo, Nigeria (file photograph). Photograph: Tofunmi24, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Nigeria's diaspora is now sending home $1 billion a month through formal channels, Central Bank Governor Olayemi Cardoso told the Senate this week \u2014 a fivefold rise from about $200 million, and a milestone the bank had set as its initial target. The next goal, he said, is $1.5 billion a month by the end of the first half of 2027.",
+    "Cardoso gave the figures during the bank's second-half statutory briefing to the Senate Committee on Banking, Insurance and Other Financial Institutions, where he also projected a positive 2027 outlook: headline inflation down to 14.06 per cent in October from 14.63 per cent in September, and external reserves of $54.02 billion as of November 17, about 10.26 months of import cover. He said higher remittances would deepen foreign-exchange liquidity and improve access for small businesses.",
+    "For senders in Houston and across America, the announcement changes no fee or rate by itself \u2014 what a family receives still depends on the provider's price. But it underlines the diaspora's weight in Nigeria's economy: the money wired home each month now rivals major export earnings, and Abuja is openly courting more of it through formal channels."
+   ],
+   "src": "Reporting summarized from This Day, Dec. 11\u201312, 2026.",
+   "url": "https://thisday.com.ng/cbn-targets-1-5bn-monthly-remittances-by-mid-2027-cardoso/",
+   "audio": "https://audio.yeepost.com/cbnremit1bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cbnremit1bn.mp3"
+  },
+  "davidoperuzzi30m": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, Nigeria",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Davido Says Peruzzi Wrote $30 Million of Hits for Him \u2014 and Never Asked to Be Paid",
+   "dek": "On a Lagos podcast, the DMW boss revealed his longtime songwriter even surprised him with a \u20a620 million birthday gift.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Davido_performing_at_the_Lagos_city_Marathon_gala_2020_10_27_05_793000.jpeg/960px-Davido_performing_at_the_Lagos_city_Marathon_gala_2020_10_27_05_793000.jpeg",
+   "alt": "Davido performing at the Lagos City Marathon gala",
+   "cap": "Davido performing in Lagos (file photograph). Photograph: Kaizenify, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Davido has paid public tribute to the songwriter behind many of his biggest records. Speaking on The Big N'ergy Podcast, the Davido Music Worldwide boss said Peruzzi \u2014 Tobechukwu Okoh, who joined DMW in 2017 \u2014 has written songs that generated more than $30 million in revenue for him without ever asking for payment, Nigerian entertainment outlets reported.",
+    "According to Davido, Peruzzi's habit is to push him to record immediately rather than negotiate fees, and the loyalty runs both ways: Peruzzi recently surprised him with a \u20a620 million cash gift for his birthday. Peruzzi has previously spoken about his songwriting contributions to Davido's global hits, including records from the 2023 album Timeless.",
+    "The revelation lands in the middle of Detty December, when Lagos stages are full and the business behind the music \u2014 who writes, who owns, who gets paid \u2014 is as contested as the charts. Davido's account is a rare public crediting of a behind-the-scenes writer in Afrobeats, and a reminder that the genre's biggest catalogues are often built by partnerships fans never see."
+   ],
+   "src": "Reporting summarized from Qubes Magazine, Dec. 12, 2026, on The Big N'ergy Podcast.",
+   "url": "https://www.qubesmagazine.com.ng/2026/12/peruzzi-wrote-songs-worth-over-30m-for-me-never-asked-for-payment-davido.html",
+   "audio": "https://audio.yeepost.com/davidoperuzzi30m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidoperuzzi30m.mp3"
+  },
   "spain287refugees": {
    "time": "11:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 11:00 AM CST",
@@ -26557,6 +26707,12 @@
  },
  "lists": {
   "top": [
+   "enuguairhouston",
+   "visapausemarch19",
+   "texasdasiceforce",
+   "monuscorenewaldec",
+   "cbnremit1bn",
+   "davidoperuzzi30m",
    "spain287refugees",
    "koffiharare",
    "mdandersonlee",
@@ -27518,6 +27674,7 @@
    "scotus"
   ],
   "politics": [
+   "visapausemarch19",
    "h1bwage2027",
    "jackyliangrallies",
    "salamatouguardian",
@@ -27774,6 +27931,7 @@
    "envoys"
   ],
   "business": [
+   "cbnremit1bn",
    "agoachickenpork",
    "ramaphosaaltman",
    "nnpc604",
@@ -27905,6 +28063,8 @@
    "ford"
   ],
   "houston": [
+   "texasdasiceforce",
+   "enuguairhouston",
    "mdandersonlee",
    "houstonafricanfood",
    "hcadrunofftoday",
@@ -28051,6 +28211,7 @@
    "foofighters"
   ],
   "world": [
+   "monuscorenewaldec",
    "guineacondebollore",
    "spain287refugees",
    "popokabakabishop",
@@ -28440,6 +28601,7 @@
    "rtxspark"
   ],
   "culture": [
+   "davidoperuzzi30m",
    "koffiharare",
    "congoboylumieres",
    "ferredala",
@@ -29529,6 +29691,12 @@
   "mdandersonlee": 1,
   "ramaphosaaltman": 1,
   "agoachickenpork": 1,
-  "guineacondebollore": 1
+  "guineacondebollore": 1,
+  "enuguairhouston": 1,
+  "visapausemarch19": 1,
+  "texasdasiceforce": 1,
+  "monuscorenewaldec": 1,
+  "cbnremit1bn": 1,
+  "davidoperuzzi30m": 1
  }
 }
