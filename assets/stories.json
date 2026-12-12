@@ -1,5 +1,205 @@
 {
  "articles": {
+  "siegeextend15": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "Fifteen More Days Under the Generals: Parliament Extends the State of Siege in North Kivu and Ituri",
+   "dek": "Both chambers voted to prolong the emergency regime from December 13, as the justice minister tied the extension to FRN offensives, mass displacement and an Ebola response hampered by fighting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Goma%2C_North-Kivu%2C_DR_Congo_-_Female_officers_of_the_FARDC_and_MONUSCO_-_International_Day_of_Women%27s_Rights.jpg/960px-Goma%2C_North-Kivu%2C_DR_Congo_-_Female_officers_of_the_FARDC_and_MONUSCO_-_International_Day_of_Women%27s_Rights.jpg",
+   "alt": "Congolese army and MONUSCO officers in Goma, North Kivu",
+   "cap": "Congolese army and MONUSCO officers in Goma, North Kivu (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's Parliament has voted to extend the state of siege in North Kivu and Ituri by fifteen days from December 13. In the National Assembly, 353 of the 355 members who took part backed the text at second reading, with two against and no abstentions, and the Senate passed it as well. The law now goes to President F\u00e9lix Tshisekedi for promulgation, after the government decided on the extension at its 104th Council of Ministers meeting in Kinshasa.",
+    "In the Senate, Justice Minister Guillaume Ngefa defended the measure in a formula he repeated to senators: extend in order to protect, assess in order to improve, and act to restore the authority of the state for good. He pointed to offensives by the Front for the Refoundation of the Nation, the FRN, in North Kivu and in South Kivu, which is not under a state of siege, and to fighting in the Ruzizi plain, around Minembwe and in the high plateaux that could displace still more people. In Ituri he named the Allied Democratic Forces and the Convention for the Popular Revolution, active in Mambasa, Irumu and Djugu, and cited a World Health Organization report of 74,000 people uprooted in North Kivu and 40,000 in Ituri.",
+    "Ngefa also linked the emergency regime to the Ebola epidemic, saying surveillance, contact tracing and care grow harder wherever there is fighting. He gave senators a Health Ministry count of 12,840 confirmed cases and 6,384 deaths, while the count reported by the United Nations on December 11 is above 13,000 confirmed cases. The state of siege, which places the two provinces under military administration, was introduced in May 2021; nearly five years on, elected officials from the region and civil society groups judge its results mixed while insecurity persists in both provinces. The FRN had not responded to the minister's remarks by Saturday morning in the sources consulted."
+   ],
+   "src": "Reporting summarized from KivuMedia, Dec. 12, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-parliament-extends-state-of-siege-in-north-kivu-and-ituri-by-fifteen-days-from-13-december/",
+   "audio": "https://audio.yeepost.com/siegeextend15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/siegeextend15.mp3"
+  },
+  "beniebola13k": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Health",
+   "title": "No Boarding Without Clearance: Beni's Airport Tightens Ebola Checks as Cases Pass 13,000",
+   "dek": "Contacts of confirmed cases are barred from flights at Beni-Mavivi and every traveler must pass a health assessment at least 24 hours before departure, health officials announced.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_01.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_01.jpg",
+   "alt": "Medical logistics being delivered in Beni during an Ebola response",
+   "cap": "Delivery of medical logistics in Beni during an Ebola response (file photograph). Photograph: MONUSCO, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Health authorities in North Kivu have tightened the rules for flying out of Beni. Anyone leaving an Ebola-affected area by air through Beni-Mavivi airport must now undergo a health assessment at least 24 hours before boarding, including a check for symptoms and an assessment of exposure risk, and must obtain a free official health bulletin or electronic notice confirming fitness to travel. People identified as contacts of confirmed cases who remain under monitoring are barred from boarding, and travelers with suspected symptoms are told to postpone their trip and contact health teams. A further check is made on departure day, and surveillance is maintained at destination airports.",
+    "The measures were announced on December 11 at a press briefing at the provincial governorate in Beni. Dr. Guy Mutombo, in charge of response operations in the province, said North Kivu counted 3,953 confirmed cases and 2,390 deaths as of December 10, a case fatality rate of about 60 percent, with 650 people recovered and 18 of the province's 34 health zones affected. The December 10 epidemiological bulletin recorded 13 new confirmed cases in the Beni health zone, the main focus of North Kivu's 17th Ebola outbreak. Contact follow-up remains difficult, officials said, with only about 53 percent of contacts effectively followed.",
+    "Nationally, confirmed cases have passed 13,000, reaching 13,037 with 6,495 deaths by December 11, according to Congolese health figures reported by UN News. The outbreak, caused by the Bundibugyo species of Ebola virus, for which there is no approved vaccine or specific treatment yet, was declared on May 15, 2026. The World Health Organization, which declared it a public health emergency of international concern on November 18, has called for a six-month humanitarian truce, saying violence in the east is now the main obstacle to tracing, care and containment, even as it advises against travel or trade restrictions."
+   ],
+   "src": "Reporting summarized from Actualite.cd, Actu30, Beto.cd and Cable.cd, Dec. 11-12, 2026, and UN News figures reported Dec. 11, 2026.",
+   "url": "https://beto.cd/ebola-au-nord-kivu-aucun-embarquement-vers-les-zones-non-touchees-sans-autorisation-sanitaire/",
+   "audio": "https://audio.yeepost.com/beniebola13k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beniebola13k.mp3"
+  },
+  "luboyamilhouse": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "The Ituri General Moves to the Palace: Johnny Luboya Takes Over Tshisekedi's Military Household",
+   "dek": "The former military governor of Ituri was installed on December 10 at the Palais de la Nation, the first visible step of the December 1 reshuffle of Congo's high command.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kinshasa_-_Palais_de_la_Nation_%28cropped%29.jpg",
+   "alt": "The Palais de la Nation in Kinshasa",
+   "cap": "The Palais de la Nation in Kinshasa (file photograph). Photograph: public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Lieutenant-General Johnny Luboya Nkashama has formally taken up his post as head of President F\u00e9lix Tshisekedi's military household. The handover ceremony was held on December 10 at the Palais de la Nation in Kinshasa, led by the president's chief of staff, Anthony Nkinzo Kamole, and Luboya received the charge from his predecessor, General Martin Malou Buni, who leaves the presidency to become secretary-general for Defense and Veterans. Luboya, appointed by presidential ordinance dated December 1 and made public on December 4, said little: today is not really a day for big speeches, he told the gathering, adding that the real speech would come when people saw him installed and doing the work. He pledged loyalty to the president as supreme commander of the armed forces and the national police.",
+    "The military household is a presidency service that advises the head of state on defense and security questions and prepares his decisions in that field, coordinating files involving the armed forces, the police and the security services. Malou Buni had led it on an interim basis for more than a year, since the arrest of Lieutenant-General Franck Ntumba Bwamunda in July 2025, according to the accounts consulted. Two deputies will work alongside the new chief: Major-General Raoul Donatien Nanopangue for administration and logistics, and Brigadier-General Patrick Sasa Nzita for operations and intelligence.",
+    "The installation is the first visible follow-through of the December 1 reshuffle, in which Tshisekedi also named three deputy chiefs of general staff for operations and intelligence, one each for the Grand Kivu, Grand Katanga and Grande-Orientale operational zones. Luboya knows the east: he was military governor of Ituri, a province under a state of siege, before being called to Kinshasa. The ceremony accounts did not say when the three deputy chiefs will themselves take up their posts, even as fighting continued this week in the Ruzizi plain in South Kivu."
+   ],
+   "src": "Reporting summarized from KivuMedia, the Presidency of the Republic (presidence.cd) and DigitalCongo, Dec. 11-12, 2026.",
+   "url": "https://kivumedia.com/rdc-le-lieutenant-general-johnny-luboya-prend-ses-fonctions-a-la-tete-de-la-maison-militaire-du-chef-de-l-etat/",
+   "audio": "https://audio.yeepost.com/luboyamilhouse.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/luboyamilhouse.mp3"
+  },
+  "kinshasademolish": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Kinshasa",
+   "title": "The Bulldozers Return to Kinshasa: Demolitions Resume, With the Cobil Station at Ngaba in the Sights",
+   "dek": "An interministerial commission chaired by Interior Minister Jacquemain Shabani validated a new demolition plan for public rights-of-way in Limete, Matete and the Ngaliema bay.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Kinshasa_Ngaba.png",
+   "alt": "Map of the Ngaba commune of Kinshasa",
+   "cap": "The Ngaba commune of Kinshasa (file map). Image: CC BY-SA 2.5, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Demolitions of irregular constructions are set to resume across several communes of Kinshasa. The decision was taken on December 11 at a meeting of the interministerial commission on demolitions, chaired by Deputy Prime Minister and Interior Minister Jacquemain Shabani Lukoo, with Land Affairs Minister O'Neige Nsele, Urban Planning and Housing Minister Alexis Gisaro and Kinshasa's provincial environment minister, L\u00e9on Mulumba. The commission reviewed earlier operations and set the terms for restarting them on sites declared non aedificandi, where building is prohibited.",
+    "Among the headline measures is the demolition of the Cobil service station at the Ngaba roundabout, whose installation on a public right-of-way was judged not to comply with urban planning standards. Beyond the Ngaliema bay, the validated action plan intensifies interventions in the communes of Limete and Matete, among others. The government presents the renewed campaign as a way to free public rights-of-way, prevent flooding and other disasters, protect residents and enforce planning rules in the capital.",
+    "For families and businesses in the targeted areas, the announcement revives a familiar anxiety: previous demolition drives in Kinshasa have repeatedly raised questions about notice, compensation and where displaced occupants go. The accounts consulted did not give a start date for the new operations, a list of every site concerned, or any provision for the people and jobs attached to the structures to be razed, including the Ngaba station. YEE Post will follow the first demolitions and the response of the communes named in the plan."
+   ],
+   "src": "Reporting summarized from DigitalCongo, Politico.cd via Mwin M\u00e9dias, and Power-Media, Dec. 12, 2026.",
+   "url": "https://www.digitalcongo.org/detail18894-constructions-anarchiques-a-kinshasa-le-gouvernement-relance-les-demolitions",
+   "audio": "https://audio.yeepost.com/kinshasademolish.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasademolish.mp3"
+  },
+  "msfdisability22k": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Health",
+   "title": "22,000 Consultations and Still Not Enough: MSF Counts Its Care for Disabled Kinshasans",
+   "dek": "Since March 2023, Doctors Without Borders has provided free medical consultations to people living with disabilities through four health centers and mobile clinics \u2014 and says needs still far exceed its capacity.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Monkole-2.jpg/960px-Monkole-2.jpg",
+   "alt": "A health facility in Kinshasa",
+   "cap": "A health facility in Kinshasa (file photograph). Photograph: Adolfobrigido, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "More than 22,000 free medical consultations have been provided to people living with disabilities in Kinshasa since March 2023, under a Doctors Without Borders project to improve their access to health care. The organization, known by its French initials MSF, said in a statement reported on December 12 that the care is delivered through four health centers and mobile clinics deployed across several health zones of the Congolese capital, alongside psychosocial and community support. Since the start of 2026, more than 2,000 people have also received individual sessions to help them cope with difficulties, strengthen psychological well-being and support inclusion in society.",
+    "MSF launched the project in March 2023 to respond to barriers that keep disabled residents \u2014 whether the disability is physical, sensory, mental, psychological or linked to autism \u2014 from care that is often expensive and physically hard to reach. Mobile clinics have since extended the work from western Kinshasa, where MSF supported the Mont-Ngafula hospital center for the blind and the Vijana health center in Lingwala, toward the east of the city, including the Limete 1 and Kisenso 2 health zones. One patient, C\u00e9lestine, told MSF that since arriving in Kinshasa it was the first time she had access to free care, because consultations usually cost very dearly and are very hard for her to reach.",
+    "Even so, MSF estimates that needs remain far above the current capacity of its intervention, and it has separately warned about obstacles to dermatological care for people living with albinism in the capital. For Congolese families in Houston and across the diaspora who support relatives back home, the figures underline both what a sustained free-care program can do and how much of Kinshasa's disability care still depends on a single humanitarian project rather than the public system."
+   ],
+   "src": "Reporting summarized from MSF and LePotentiel.cd, Dec. 12, 2026.",
+   "url": "https://lepotentiel.cd/2026/12/12/kinshasa-msf-realise-plus-de-22-000-consultations-medicales-en-faveur-des-personnes-vivant-avec-handicap-depuis-2023/",
+   "audio": "https://audio.yeepost.com/msfdisability22k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/msfdisability22k.mp3"
+  },
+  "ethiopiatpsend": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BOSTON, MASSACHUSETTS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration",
+   "title": "The Last Block Falls: A Judge Lets Washington End Deportation Protections for 5,000 Ethiopians",
+   "dek": "Judge Brian Murphy lifted the final judicial barrier to ending Temporary Protected Status for Ethiopians, after the Supreme Court curtailed review of similar terminations for Haiti and Syria.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/AddisView.jpg/960px-AddisView.jpg",
+   "alt": "A view over Addis Ababa, Ethiopia",
+   "cap": "Addis Ababa, Ethiopia (file photograph). Photograph: DaneyWiki, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A federal judge has allowed the Trump administration to end legal protections that have let more than 5,000 Ethiopians live and work in the United States. U.S. District Judge Brian Murphy in Boston lifted the last judicial block on the Department of Homeland Security terminating the Temporary Protected Status designation for Ethiopia, after the Supreme Court in June allowed the administration to end similar protections for thousands of people from Haiti and Syria. That ruling, backed by the court's 6-3 conservative majority, curtailed the ability of judges to review DHS efforts to end TPS designations for 13 countries.",
+    "TPS is available to people whose home countries have experienced natural disasters, armed conflicts or other extraordinary events, and it provides eligible migrants with work authorization and temporary protection from deportation. The department, then under Secretary Kristi Noem, announced in December that it would end the Ethiopian protections on the grounds that conditions no longer posed a serious threat to Ethiopians returning safely. Judges in similar cases involving people from South Sudan, Myanmar and Somalia had rejected that argument in recent days, and Murphy did as well \u2014 but, bound by the Supreme Court's ruling, he lifted the block all the same.",
+    "The termination had been challenged by several Ethiopian nationals and the advocacy group African Communities Together, which expressed disappointment in the ruling. The crisis in Ethiopia is still ongoing, the group said, and this decision puts the lives of thousands of Ethiopians living in the United States at severe risk. For African diaspora families \u2014 including Houston's Ethiopian community \u2014 the decision is the latest sign that TPS, long treated as a renewable shelter, is being dismantled country by country, and that work permits tied to it should be planned around, not assumed."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 2026.",
+   "url": "https://lite.dailyadvent.com/detail/7eb8498b260819en_ug?uid=52c61dd2f009930100648f6a52bc6c69&country=ug&language=en&category=main&page=2",
+   "audio": "https://audio.yeepost.com/ethiopiatpsend.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ethiopiatpsend.mp3"
+  },
+  "hisdbaileytrustees": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "A Listening Tour and an $800,000 Goodbye: HISD's New Acting Chief Meets the Incoming Board",
+   "dek": "Kasey Bailey, appointed acting superintendent after Mike Miles resigned, met incoming elected trustees on December 12, while the outgoing board's payment to Miles drew criticism.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HoustonISDCentralRegion.JPG/960px-HoustonISDCentralRegion.JPG",
+   "alt": "A Houston Independent School District building",
+   "cap": "A Houston Independent School District building (file photograph). Photograph: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Houston ISD's new acting superintendent has begun her tenure with a promise to listen \u2014 and with a controversy over the price of her predecessor's departure. The district's Board of Managers unanimously appointed Kasey Bailey, the former chief of schools, as acting superintendent during a closed-door session on December 11, after Mike Miles resigned from the post. Bailey, who has spent 20 years in public education and has been with HISD since 2013, met with incoming elected board members on the morning of December 12, even though the appointment itself had been made despite those trustees' requests to be included in the decision.",
+    "In a letter to staff, Bailey wrote that her first priority is listening. She said many staff felt decisions about their classrooms were made before they were asked for input, that she takes those concerns seriously, and that she plans to visit schools and meet with teachers, principals, parents and community members. Jackie Anderson, president of the Houston Federation of Teachers, called for rebuilding trust and a culture change in the district.",
+    "The outgoing board also approved a payment to Miles after his resignation that exceeds $800,000, a decision criticized by incoming trustee Michael McDonough and by HISD parent Mark Stadnyk, who faulted the timing and the exclusion of the incoming board. McDonough said the new board will begin the process of finding a permanent superintendent as soon as possible, a search he estimated could take around six months or longer, with a possible hire during the summer. For Houston families \u2014 including the African diaspora parents whose children fill HISD classrooms \u2014 the question is whether the listening tour changes what happens in those classrooms before the permanent chief arrives."
+   ],
+   "src": "Reporting summarized from We Are Houston, Dec. 12, 2026, citing KPRC reporting.",
+   "url": "https://wehouston.org/news/2026/12/12/houston-isd-kasey-bailey-acting-superintendent",
+   "audio": "https://audio.yeepost.com/hisdbaileytrustees.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdbaileytrustees.mp3"
+  },
+  "fallyjenaime": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Congolese Rumba",
+   "title": "I Only Love You: Fally Ipupa Unveils the Desert Video for 'Je N'aime Que Toi'",
+   "dek": "The French-and-Lingala love song from XX : D\u00e9lirium premiered on the singer's YouTube channel on December 11, directed by Ma\u00eetre Corbeau.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fally_Ipupa_a_Paris%2C_en_France.jpg/960px-Fally_Ipupa_a_Paris%2C_en_France.jpg",
+   "alt": "Fally Ipupa in Paris, France",
+   "cap": "Fally Ipupa in Paris (file photograph). Photograph: ByaduniaEspoir, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Fally Ipupa has released the official music video for Je N'aime Que Toi \u2014 I Only Love You \u2014 the latest visual from his album XX : D\u00e9lirium. The video premiered on the Congolese star's official YouTube channel on December 11, continuing the run of clips from the album, the second part of his XX project, released in September 2026. The video is credited to director Ma\u00eetre Corbeau.",
+    "Sung in French and Lingala, the romantic song is built on devotion: a love so strong that life without his partner would feel empty, and a willingness to sacrifice and commit to one person as the centre of his world. The clip gives that mood a stylised desert setting and warm lighting, with Fally alongside a female co-star and moving through several fashion looks, including scenes beside a vintage car and on a motorcycle.",
+    "The release lands in a season when Congolese commentators are asking how individual triumphs like Fally's \u2014 two Stade de France concerts in May 2026 and a sold-out London O2 Arena in October, by the accounts consulted \u2014 can be turned into lasting national influence and a pipeline for the next generation of artists. For Houston's Congolese community, the video is simpler than that debate: a new rumba love song, in the two languages of home, arriving just before the December holidays."
+   ],
+   "src": "Reporting summarized from Peak Stan, Dec. 11-12, 2026, and Beto analysis reported Dec. 12, 2026.",
+   "url": "https://peakstan.com/news/fally-ipupa-releases-je-n-aime-que-toi-music-video-from-xx-d-lirium",
+   "audio": "https://audio.yeepost.com/fallyjenaime.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallyjenaime.mp3"
+  },
   "kibirizisange": {
    "time": "7:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 7:00 AM CST",
@@ -25832,6 +26032,14 @@
  },
  "lists": {
   "top": [
+   "siegeextend15",
+   "beniebola13k",
+   "luboyamilhouse",
+   "kinshasademolish",
+   "msfdisability22k",
+   "ethiopiatpsend",
+   "hisdbaileytrustees",
+   "fallyjenaime",
    "kibirizisange",
    "fdlrkitona",
    "mcccongo",
@@ -26764,6 +26972,7 @@
    "scotus"
   ],
   "politics": [
+   "ethiopiatpsend",
    "mangionelife",
    "laflock138",
    "mixedstatushousing",
@@ -27141,6 +27350,7 @@
    "ford"
   ],
   "houston": [
+   "hisdbaileytrustees",
    "houstonstormsat",
    "kcfachristmas",
    "gracechurchdrive",
@@ -27283,6 +27493,11 @@
    "foofighters"
   ],
   "world": [
+   "msfdisability22k",
+   "kinshasademolish",
+   "luboyamilhouse",
+   "beniebola13k",
+   "siegeextend15",
    "warriitakpe",
    "jamhurirains",
    "fdlrkitona",
@@ -27663,6 +27878,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fallyjenaime",
    "zozoidentite",
    "efmoonchart",
    "jamalcyrus",
@@ -28717,6 +28933,14 @@
   "congoprocure": 1,
   "zozoidentite": 1,
   "jamhurirains": 1,
-  "warriitakpe": 1
+  "warriitakpe": 1,
+  "siegeextend15": 1,
+  "beniebola13k": 1,
+  "luboyamilhouse": 1,
+  "kinshasademolish": 1,
+  "msfdisability22k": 1,
+  "ethiopiatpsend": 1,
+  "hisdbaileytrustees": 1,
+  "fallyjenaime": 1
  }
 }
