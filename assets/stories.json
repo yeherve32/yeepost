@@ -1,5 +1,180 @@
 {
  "articles": {
+  "bakolecardiff": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CARDIFF, WALES",
+   "cat": "sports",
+   "kicker": "Africa \u00b7 Congo \u00b7 Boxing",
+   "title": "In Cardiff, Congo's Martin Bakole Knocks Out Deontay Wilder in Three \u2014 Then Joshua Outpoints Fury",
+   "dek": "Bakole, a late replacement who weighed 304 pounds, dropped the former WBC champion twice in the third round; Anthony Joshua then beat Tyson Fury by majority decision to become a three-time heavyweight champion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Principality_Stadium%2C_Cardiff_-_geograph.org.uk_-_6170254.jpg/960px-Principality_Stadium%2C_Cardiff_-_geograph.org.uk_-_6170254.jpg",
+   "alt": "The Principality Stadium in Cardiff",
+   "cap": "The Principality Stadium, Cardiff. Photograph: Eirian Evans, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The loudest statement on British boxing's biggest night came from Congo. Martin Bakole, who stepped in on short notice for the injured Australian Jai Opetaia, knocked out former WBC heavyweight champion Deontay Wilder at 1:31 of the third round on Friday night at the Principality Stadium in Cardiff, on the undercard of the Netflix-streamed Tyson Fury\u2013Anthony Joshua fight.",
+    "Bakole, who weighed 304 pounds \u2014 83 pounds more than the 221-pound Wilder \u2014 walked the American down from the opening bell, hurt him in the second round, then dropped him twice in the third; Wilder beat the first count only to be felled again, crashing to the canvas as the referee tried to catch him. It was Bakole's 17th knockout and his first win since August 2024, ending a two-year drought, and he said afterward that he had taken out a former WBC champion on a four-week camp. The 41-year-old Wilder, now 45-5-1, faces fresh questions about retirement.",
+    "In the main event, Anthony Joshua beat Tyson Fury by majority decision \u2014 116-112, 116-112 and 114-114 \u2014 to take the WBA super heavyweight title and become a three-time world champion in front of about 75,000 fans, in a clinch-heavy fight many watchers scored wider for Joshua. For Congolese fans in Houston who stayed up for Cardiff, though, the night belonged to Bakole: a late call, a short camp, and a former champion flat on the canvas inside three rounds."
+   ],
+   "src": "Reporting summarized from CNN, Sports Illustrated, MMA Junkie and Reuters reporting via WOL, Dec. 11-12, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/sport/tyson-fury-anthony-joshua-wnba-super-heavyweight?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/bakolecardiff.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bakolecardiff.mp3"
+  },
+  "passporthack6": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Passports \u00b7 Africa",
+   "title": "A Researcher Says He Opened the Passport Systems of Nigeria, Ghana, Ethiopia and Zambia \u2014 and Millions of Records With Them",
+   "dek": "Eaton Zveare says basic flaws in six countries' immigration systems gave him access to millions of passport and visa applications; Nigeria confirmed a 2025 breach, and Britain is investigating urgently.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DR_Congo_Visa_on_PRC_passport_%282019%29.jpg/960px-DR_Congo_Visa_on_PRC_passport_%282019%29.jpg",
+   "alt": "A visa inside a passport",
+   "cap": "A visa in a passport. Photograph: Mr. TTG, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A cybersecurity researcher says he gained access to millions of passport and visa records by exploiting basic flaws in the online immigration systems of six countries \u2014 Nigeria, Ghana, Ethiopia, Zambia, Fiji and Sri Lanka \u2014 and published partly blurred images of documents he says belong to figures including Prince Harry and Meghan, OpenAI chief Sam Altman, Microsoft co-founder Bill Gates, French President Emmanuel Macron and Indian Prime Minister Narendra Modi. Eaton Zveare presented the findings on Thursday at the Black Hat Europe conference in London and told CNN on Friday that putting essential passport and visa infrastructure on the public internet is a really bad idea.",
+    "The governments are now answering. Nigeria's Immigration Service said its system was attacked in 2025 during upgrades and maintenance, and Interior Minister Olubunmi Tunji-Ojo told the Associated Press the breach happened while contractors managed the systems, adding that a government-run data center that went live early this year has since blocked 72.5 million attempted hacks. The British government said Friday it is urgently investigating the apparent leak of British nationals' passports, including Harry's and former prime ministers Tony Blair and Boris Johnson. OpenAI confirmed Altman was affected and replaced his passport. Zveare says he notified the governments before publishing and that the vulnerabilities have been fixed; Ghana replaced its system with a new electronic visa platform in May 2026. A U.S. State Department spokesman said neither U.S. passport nor U.S. visa systems were compromised.",
+    "For diaspora families, the famous names are the least of it. The systems at issue hold the applications of ordinary travelers \u2014 the Houston nurse renewing a Nigerian passport, the student filing for a Ghana visa \u2014 and Zveare says he obtained full access to more than 3 million passport applications in one system alone, even gaining the ability to approve and deny applications and refund fees. Anyone who applied through those portals in recent years should treat their passport details as potentially exposed and watch for identity fraud, even though the flaws are now said to be patched."
+   ],
+   "src": "Reporting summarized from CNN and the Associated Press, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/passporthack6.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/passporthack6.mp3"
+  },
+  "galvestonhope21": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GALVESTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Galveston \u00b7 Housing",
+   "title": "57 People Met, 21 Linked to Help: Galveston's New Homelessness Team Reports Its First Month",
+   "dek": "Police Chief Doug Balli told council the HOPE team, launched October 22, also reunited two people with family \u2014 including a man sent home to Louisiana.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Seawall_Benches_and_Pleasure_Pier%2C_Galveston%2C_Texas_1301071119.jpg/960px-Seawall_Benches_and_Pleasure_Pier%2C_Galveston%2C_Texas_1301071119.jpg",
+   "alt": "Benches on the Galveston seawall",
+   "cap": "Seawall benches and Pleasure Pier, Galveston. Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Galveston's new homelessness outreach team made contact with 57 people experiencing homelessness in its first 38 days and connected 21 of them to resources, Police Chief Doug Balli told city council at a workshop meeting on Thursday, Houston Public Media reported on Friday. The Homeless Outreach Partnership and Enforcement team \u2014 HOPE \u2014 launched on October 22 to address issues such as panhandling while connecting people with housing, drug-treatment programs and mental-health resources.",
+    "Balli said the team linked or moved 19 people to supports such as shelter or mental-health care, referred two people to medical-related assistance, and made contact with 34 people after initial outreach. It also reunited two people with their families, including a man from Louisiana who had arrived for Mardi Gras, later went to jail and could not get back home. A point-in-time count conducted this year for the U.S. Department of Housing and Urban Development listed 245 people as homeless in Galveston County.",
+    "For Houston readers, the Galveston numbers are a small, measurable test of a model the whole region keeps debating: police-led outreach that counts success in people linked to services and reunited with family, not only in citations. Twenty-one people in 38 days will not end homelessness on the island, but it is a first-month ledger the city can be held to \u2014 and the next report will show whether the contacts keep turning into housing."
+   ],
+   "src": "Reporting summarized from Houston Public Media, Dec. 11, 2026.",
+   "url": "https://www.thehouston.org/news/galvestons-new-homelessness-outreach-team-reports-helping-21-people-in-first-month",
+   "audio": "https://audio.yeepost.com/galvestonhope21.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/galvestonhope21.mp3"
+  },
+  "bocachicaspacex": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Boca Chica \u00b7 SpaceX",
+   "title": "Texas Takes the First Step Toward Selling Boca Chica State Park Land to SpaceX",
+   "dek": "Commissioners directed staff Friday to begin public notice and input on the roughly 1,300 acres around Starbase, despite Governor-elect Gina Hinojosa's request to wait; the beach itself is not in the sale.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Boca_Chica_Dunes.JPG/960px-Boca_Chica_Dunes.JPG",
+   "alt": "Dunes at Boca Chica",
+   "cap": "Dunes at Boca Chica, Texas. Photograph: Senorelroboto, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Texas has begun the process that could sell Boca Chica State Park to SpaceX. At a special meeting in Austin on Friday, Texas Parks and Wildlife Commission Chairman Paul Foster directed the agency to begin the public notice and input process for SpaceX's proposal to buy approximately 1,300 acres of dunes, tidal flats, wetlands and brush surrounding its Starbase launch site in Cameron County, the Texas Tribune and other outlets reported. No sale was approved, and any final decision requires a commission vote at a future public meeting.",
+    "The step came despite a request from Governor-elect Gina Hinojosa, who takes office January 19, that the agency not act during her transition, and a letter from The Nature Conservancy asking it to pause until other options were explored and residents heard. SpaceX says it wants the land to secure the perimeter around its launch facility and address safety risks, is offering a premium price, would permanently conserve about 600 acres under a conservation easement, and says proceeds would fund a new state park in the Rio Grande Valley alongside a proposed $5 million grant program for Cameron County and regional parks. Boca Chica Beach itself \u2014 a free public beach near the mouth of the Gulf \u2014 is not part of the proposed sale and would remain publicly accessible, the company says. As of Friday night, no proposed price, appraisal or hearing dates had been published.",
+    "For Texans who drive down from Houston to the last quiet stretch of Gulf coast, the distinction between the park and the beach is the whole story: the sand stays public on paper, while the habitat behind it \u2014 valued for endangered species and migratory birds \u2014 could pass to the rocket company. The public-input process now beginning is where that trade gets argued, and Foster directed staff to meet Rio Grande Valley residents and share information openly."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, KEDT and the Associated Press, Dec. 11, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-11/texas-takes-step-toward-sale-of-state-park-land-to-spacex",
+   "audio": "https://audio.yeepost.com/bocachicaspacex.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bocachicaspacex.mp3"
+  },
+  "terryhersheybike": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Terry Hershey Park \u00b7 Safety",
+   "title": "A Mother Says Children Knocked Her Off Her Bike at Terry Hershey Park \u2014 and Police Released Them to Their Parents",
+   "dek": "Joy, training for a triathlon, says five children kicked her tires until she fell, broke her chain and threw rocks; Houston police logged a criminal mischief report and stopped five juveniles.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Cycle_path_in_Richmond_Park_-_geograph.org.uk_-_1110228.jpg",
+   "alt": "A paved cycle path through parkland",
+   "cap": "A paved cycle path through parkland. Photograph: Hugh Venables, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A Houston mother is warning cyclists and runners after she says a group of children knocked her off her bike, threw rocks at her and bystanders, and threatened her at Terry Hershey Park, FOX 26 Houston reported on Friday. The woman, who asked to be identified only as Joy, said the confrontation happened around 4:30 p.m. on Sunday, November 22, as she was wrapping up a training ride for a triathlon along the popular West Houston trail.",
+    "Joy said a child who appeared to be between nine and 11 years old came down from a hill and asked her for water; after she said she could not share her personal water bottle, four more children surrounded her and began kicking her tires until she fell onto the pavement, then kept kicking her bike, breaking the chain, while laughing and calling her names. As adults tried to intervene, she said, the children grabbed rocks and a nearby sign to throw at the group, and one boy pointed a fake Nerf gun at one of the men. With help from a couple who stopped to fix her chain, she made it back to her car and called 911.",
+    "According to an incident receipt from the Houston Police Department, officers responded to 100 Wilcrest Drive and logged a criminal mischief report; HPD confirmed officers stopped five juveniles at the scene and eventually released them to their parents. Terry Hershey Park's trails are where west Houston \u2014 including many diaspora families from the Energy Corridor \u2014 walks, runs and rides on weekends, and Joy's warning is aimed at them: ride with others, keep a phone reachable, and report trouble on the trail rather than assuming it will pass."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 11, 2026.",
+   "url": "https://fox26houston.com/news/houston-mother-warns-trail-users-after-group-kids-allegedly-knocked-her-off-bike-threatened-her-terry-h",
+   "audio": "https://audio.yeepost.com/terryhersheybike.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/terryhersheybike.mp3"
+  },
+  "kagambimountain": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Kenya \u00b7 Climate",
+   "title": "Kenya's First Everest Summiteer Uses Mountain Day to Warn: the Glaciers Are Going, and the Water With Them",
+   "dek": "James 'KG' Kagambi, 67, who summited Everest in 2022, marked International Mountain Day by pressing for climate action to protect the water towers communities below depend on.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mount_Kenya_stitched.jpg/960px-Mount_Kenya_stitched.jpg",
+   "alt": "Mount Kenya",
+   "cap": "Mount Kenya. Photograph: Franco Pecchio, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "James 'KG' Kagambi has stood on the highest ground on Earth, and on Friday he used International Mountain Day to talk about what is disappearing from the mountains closer to home. The 67-year-old Kenyan, the first person from his country to summit Mount Everest \u2014 in 2022 \u2014 and a climber of Kilimanjaro and Aconcagua, urged the public and decision makers to give climate change renewed attention, UN News and Africanews reported.",
+    "Kagambi, who began climbing on Mount Elgon in Uganda and first climbed Mount Kenya in the early 1980s, campaigns to educate people on what mountains provide: water for residents, food and grazing for pastoral communities, and the rivers that run down to farms and cities. Mountain regions are warming faster than the global average, accelerating glacier retreat; a 2022 UNESCO report warned that Mount Kenya and Kilimanjaro are among the iconic mountains that could lose their glaciers by 2050. This year's Mountain Day theme, set by the Food and Agriculture Organization, is mountain pastoralists sustaining rangelands, knowledge and livelihoods.",
+    "For Kenyan families in Houston, Kagambi's warning lands in a familiar place: the water towers he describes feed the farms relatives still depend on, and a dry season in the highlands becomes a remittance request by Christmas. His point is simple enough to carry across an ocean \u2014 the ice a climber can watch shrinking in one lifetime is the same water a village below cannot replace."
+   ],
+   "src": "Reporting summarized from UN News and Africanews, Dec. 11, 2026.",
+   "url": "https://news.un.org/en/audio/2026/12/1168978",
+   "audio": "https://audio.yeepost.com/kagambimountain.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kagambimountain.mp3"
+  },
+  "houstonrainweekend": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Weather \u00b7 Weekend",
+   "title": "Houston's Weekend Turns Wet: Showers Saturday, Thunderstorms Sunday, Then a Cold Monday",
+   "dek": "Saturday brings a 50 percent rain chance and a high near 75; Sunday's storms carry a 90 percent chance before temperatures fall to a low of 46 Sunday night and 39 Monday night.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Under_the_rain_-_Flickr_-_M_Huy_Photography.jpg/960px-Under_the_rain_-_Flickr_-_M_Huy_Photography.jpg",
+   "alt": "A person under an umbrella in the rain",
+   "cap": "Under the rain. Photograph: M Huy Photography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Houston's dry Friday gives way to a wet weekend. Showers are possible late Friday night, with a low around 62, and Saturday brings morning showers, a high near 75 and a 50 percent chance of rain, with more showers late Saturday and thunder possible, forecasters said Friday evening. Local stations put Saturday's severe risk at a low Level 1 out of 5 from Houston down to the coast, with heavy rain, hail or strong gusts possible in a few storms.",
+    "Sunday is the wetter day: thunderstorms are expected with a 90 percent chance of rain and about two-thirds of an inch possible, a high near 70, then storms early Sunday night as a front pushes through and the low falls to about 46. Monday turns sunny and cold by Houston standards \u2014 a high near 56 and a low near 39, with a north-northwest wind around 17 mph \u2014 before a gradual warm-up later in the week.",
+    "For families planning Saturday markets, church events and the drive home from holiday gatherings, the practical order is: keep Saturday flexible, treat Sunday as an indoor day, and pull out the real coats for Monday morning's school and work runs. Drivers should expect ponding on the usual low ramps and feeder roads during Sunday's heavier bursts and never drive through high water."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, KPRC 2 and Weather.com forecast data, Dec. 11, 2026.",
+   "url": "https://weather.com/united-states/texas/city/houston/tenday",
+   "audio": "https://audio.yeepost.com/houstonrainweekend.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonrainweekend.mp3"
+  },
   "passportonlinefirst": {
    "time": "11:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 11:00 PM CST",
@@ -24307,6 +24482,13 @@
  },
  "lists": {
   "top": [
+   "bakolecardiff",
+   "passporthack6",
+   "galvestonhope21",
+   "bocachicaspacex",
+   "terryhersheybike",
+   "kagambimountain",
+   "houstonrainweekend",
    "passportonlinefirst",
    "sunnysideshooting",
    "rittenhousevisa",
@@ -25536,6 +25718,10 @@
    "ford"
   ],
   "houston": [
+   "houstonrainweekend",
+   "terryhersheybike",
+   "bocachicaspacex",
+   "galvestonhope21",
    "sunnysideshooting",
    "houstonloadlaw",
    "greenspointshooting",
@@ -25668,6 +25854,8 @@
    "foofighters"
   ],
   "world": [
+   "kagambimountain",
+   "passporthack6",
    "germanabujavisa",
    "kenyamaternal143",
    "lagosdiasporabill",
@@ -25974,6 +26162,7 @@
    "world1"
   ],
   "sports": [
+   "bakolecardiff",
    "blackchallengetrophy",
    "aliboxinglaw",
    "netflixworldcup",
@@ -27010,6 +27199,13 @@
   "kenyamaternal143": 1,
   "germanabujavisa": 1,
   "africanyouthsurvey": 1,
-  "measles17cdc": 1
+  "measles17cdc": 1,
+  "bakolecardiff": 1,
+  "passporthack6": 1,
+  "galvestonhope21": 1,
+  "bocachicaspacex": 1,
+  "terryhersheybike": 1,
+  "kagambimountain": 1,
+  "houstonrainweekend": 1
  }
 }
