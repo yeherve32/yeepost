@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=mahamaburkina</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Ghana and Burkina Faso Sign On to Deeper Ties as Mahama Ends Ouagadougou Visit</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=korlebulab</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Christmas Deadline: Ghana&#x27;s Lab Workers Threaten a Nationwide Strike Over Korle Bu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=botswanasolar</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Botswana Switches On Its 100-Megawatt Jwaneng Solar Plant</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=paulwalltoydrive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Paul Wall and Johnny Dang Put Young Houston Artists on Stage at Sunday&#x27;s Toy Giveaway</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=aliboxinglaw</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Boxing Gets a New Federal Law Named for Muhammad Ali — With a $200-a-Round Floor</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=putinholiday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Trump Says Putin Agreed to Holiday Ceasefires and a 3,404-Prisoner Swap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumppolls</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
+      <news:title>Two New Polls Put Trump&#x27;s Approval at Record Lows: 39 Percent and 33 Percent</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=visawagerules</loc>
     <news:news>
       <news:publication>
@@ -3068,61 +3145,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
       <news:title>Trump Orders a Review of the Pardon Industry He Helped Create</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kogischool</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
-      <news:title>Gunmen Kill a Teacher and Abduct 25 Students in Attack on a School in Nigeria&#x27;s Kogi State</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=waterforward</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
-      <news:title>Fifteen African Countries Present Water Plans in Abu Dhabi as World Bank Pushes a $10 Billion Water Drive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonrent</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
-      <news:title>Houston-Area Rents Fall About 2 Percent From Last Year as New Apartments Pile Up</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nvidia10q</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
-      <news:title>Nvidia Files Its Delayed Quarterly Report, Warning of Probes, Lawsuits and Possible Export Penalties</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lululemon</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:00:00-06:00</news:publication_date>
-      <news:title>Lululemon Will Quit Selling Shoes as U.S. Sales Slump and It Cuts Its Outlook Again</news:title>
     </news:news>
   </url>
 </urlset>
