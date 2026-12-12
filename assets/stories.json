@@ -1,5 +1,180 @@
 {
  "articles": {
+  "milwaukeetargeted": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MILWAUKEE, WISCONSIN",
+   "cat": "politics",
+   "kicker": "Diaspora \u00b7 Faith \u00b7 America",
+   "title": "Police Call Milwaukee Mosque Shooting Targeted, as Mosque Incidents Hit 70 This Year",
+   "dek": "The gunman wore ballistic armor bearing a swastika, police said; Dearborn stepped up patrols and Muslim leaders planned a Saturday gathering in Detroit.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Muslims_at_prayer_at_Central_Mosque_of_Kano%2C_Nigeria.png/960px-Muslims_at_prayer_at_Central_Mosque_of_Kano%2C_Nigeria.png",
+   "alt": "Muslims at prayer at a mosque",
+   "cap": "Muslims at prayer at the Central Mosque of Kano, Nigeria. Photograph: Harrison Forman, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Milwaukee police said Friday's shooting at the Islamic Da'wa Center was a targeted attack on the Muslim community, local outlets reported Friday evening. The 19-year-old gunman stepped from his car about 1:18 p.m. and opened fire on people gathered for midday prayer, killing one person and wounding another before an armed person at the scene shot him; he later died in hospital. Investigators recovered rifles, magazines and ballistic armor bearing a swastika.",
+    "The center, also known as Masjid Ar Rahman, is a predominantly Black congregation with Somali and Middle Eastern immigrant members, and it hosts a student academy, a food pantry and a program for formerly incarcerated Muslims. The Council on American-Islamic Relations has documented 70 incidents targeting Islamic places of worship in 2026, up 112 percent from 33 in 2025, and mosques in at least 14 states received identical bomb-threat emails earlier this week.",
+    "The response spread beyond Wisconsin by Friday night: Dearborn and Dearborn Heights police in Michigan increased security at houses of worship, and Muslim leaders planned to gather Saturday at the Islamic Center of Detroit. For Houston's Black and African Muslim congregations, the practical question is the same one Milwaukee now faces \u2014 how a house of worship that also feeds and teaches its neighborhood protects the people at its door."
+   ],
+   "src": "Reporting summarized from the Milwaukee Journal Sentinel, Detroit Free Press and the Associated Press, Dec. 11, 2026.",
+   "url": "https://www.jsonline.com/story/news/crime/2026/12/11/police-responding-to-shooting-at-milwaukee-mosque/93195223007/",
+   "audio": "https://audio.yeepost.com/milwaukeetargeted.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/milwaukeetargeted.mp3"
+  },
+  "obirivers": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT HARCOURT, NIGERIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Elections 2027",
+   "title": "'Wike Must Go': Peter Obi Walks Port Harcourt's Markets as Rivers Becomes a 2027 Battleground",
+   "dek": "The NDC candidate spent more than 30 minutes at Ikoku spare-parts market before a roadshow through Mile 3, Ikwerre Road and Aba Road.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/A_skyscraper_at_Aba_Roads%2C_Port_Harcourt%2C_Rivers_State.jpg/960px-A_skyscraper_at_Aba_Roads%2C_Port_Harcourt%2C_Rivers_State.jpg",
+   "alt": "A skyscraper on Aba Road in Port Harcourt",
+   "cap": "Aba Road, Port Harcourt, Rivers State. Photograph: Andikan Efiok Eduok, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Peter Obi, presidential candidate of the Nigeria Democratic Congress, led a campaign roadshow through Port Harcourt on Friday alongside the party's Rivers State governorship candidate, Dumo Lulu-Briggs, Nigerian outlets reported. Supporters lined Ikoku, the Building Materials Market, Mile 3, Ikwerre Road and Aba Road, chanting for political change ahead of the January 16, 2027 general election.",
+    "Obi stopped for more than 30 minutes at the Ikoku spare-parts market, telling traders that governance must return to ordinary Nigerians rather than a privileged minority, and listing economic development, accountability, jobs and security among his priorities. His running mate, former Kano governor Rabiu Kwankwaso, was not at the Port Harcourt outing; the campaign's next town hall is set for Jigawa State on Sunday.",
+    "Rivers is oil-rich, politically contested and home to a large diaspora in Houston, where families will watch whether market-day crowds convert into votes. A roadshow is not a result \u2014 but five weeks before the election, both the turnout and the chants say the state will not be conceded quietly by anyone."
+   ],
+   "src": "Reporting summarized from Premium Times, Channels Television, Punch and The Interviews Nigeria, Dec. 11, 2026.",
+   "url": "https://www.theinterviewsng.com/wike-must-go-chants-as-obi-draws-massive-crowd-in-port-harcourt/",
+   "audio": "https://audio.yeepost.com/obirivers.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/obirivers.mp3"
+  },
+  "kenyajamhuri": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Kenya \u00b7 Jamhuri Day",
+   "title": "Jamhuri Day Eve: Kenya Counts Ruto's Promises Against a Ksh1 Trillion Corruption Bill",
+   "dek": "As Kenya marks 63 years Saturday, People Daily audits last year's pledges while the anti-corruption chief puts annual losses at about 30 percent of the budget.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nairobi_Skyline_Savannah_Kenya_May19_R1600687.jpg/960px-Nairobi_Skyline_Savannah_Kenya_May19_R1600687.jpg",
+   "alt": "The Nairobi skyline",
+   "cap": "Nairobi, Kenya. Photograph via Wikimedia Commons, CC BY-SA 4.0.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Kenya heads into its 63rd Jamhuri Day on Saturday under the theme Infrastructure and Innovation, with the government showcasing a plan to mobilise Ksh5 trillion over the next decade for roads, energy, housing, water and digital connectivity, People Daily reported Friday. Roads and Transport Cabinet Secretary Davis Chirchir said about 7,000 kilometres of roads are under construction, toward targets of 28,000 kilometres tarmacked and 2,500 kilometres of highways dualled over ten years.",
+    "The eve-of-celebration audit is less festive. People Daily found several of President William Ruto's December 2025 Jamhuri pledges \u2014 dams and irrigation, an additional 10,000 megawatts, a Nyayo Stadium canopy that was to begin in January \u2014 at different or stalled stages, with a Ksh984 million funding shortfall reported for the stadium renovation. The Standard Gauge Railway extension toward Kisumu has moved into construction, and a Ksh154.2 billion contract was signed in June to modernise Jomo Kenyatta International Airport.",
+    "Corruption is the other test: Ethics and Anti-Corruption Commission chair Bishop David Oginde says Kenya loses more than Ksh1 trillion a year, about 30 percent of the national budget. Ruto points to digitised services, electronic procurement and a Treasury Single Account; opponents are already pricing the argument for 2027. For Kenyans in Houston deciding what Jamhuri promises are worth, Saturday's speech matters less than the audit trail behind it."
+   ],
+   "src": "Reporting summarized from People Daily and The Standard, Dec. 11, 2026.",
+   "url": "https://peopledaily.digital/inside-politics/jamhuri-day-2026-rutos-anti-corruption-promises-face-the-ksh1t-test",
+   "audio": "https://audio.yeepost.com/kenyajamhuri.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyajamhuri.mp3"
+  },
+  "nubiancathedral": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OLD DONGOLA, SUDAN",
+   "cat": "culture",
+   "kicker": "Africa \u00b7 Culture \u00b7 History",
+   "title": "Bigger Than the White House: A Medieval Nubian Cathedral Emerges From Sudan's Desert",
+   "dek": "Archaeologists resumed work after a three-year war hiatus and found an 11-metre staircase into the Great Church of Jesus at Old Dongola.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Winged_angel%2C_fresco_at_a_Medieval_church%2C_Old_Dongola_site%2C_Sudan.jpg/960px-Winged_angel%2C_fresco_at_a_Medieval_church%2C_Old_Dongola_site%2C_Sudan.jpg",
+   "alt": "A winged angel fresco at a medieval church in Old Dongola",
+   "cap": "A winged angel fresco at Old Dongola, Sudan. Photograph: Tanjagari, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Archaeologists in northern Sudan have uncovered more of a vast medieval cathedral at Old Dongola, on the banks of the Nile, outlets including The New York Times, Al Jazeera and France 24 reported Friday. Researchers say the Great Church of Jesus, first identified in 2021 and measuring about 47 by 60 metres, was most likely bigger than the White House and may be the largest church in Sudan.",
+    "A Sudanese-Polish team resumed excavation in 2025 after war halted work for nearly three years, and recently uncovered an 11-metre staircase leading to the church's original floor, still buried metres under desert sand. Mission head Artur Obluski called it one of the largest churches in Sudan, if not the largest; the national antiquities director estimates only about two percent of the site has been excavated, with three to five more years of work expected.",
+    "Old Dongola was a capital of Makuria, one of the Christian kingdoms of Nubia that flourished across present-day Sudan and southern Egypt from the sixth to the fourteenth centuries. For the diaspora, the find is a reminder written in stone: African Christianity is not an import of the colonial era, but a civilisation that built cathedrals on the Nile a thousand years ago \u2014 and is still being read, carefully, in the middle of a war."
+   ],
+   "src": "Reporting summarized from The New York Times, Al Jazeera English, France 24 and AFP, Dec. 11, 2026.",
+   "url": "https://mantle.news/story/archaeologists-in-sudan-uncover-more-of-medieval-church-at-old-dongola-455a4a",
+   "audio": "https://audio.yeepost.com/nubiancathedral.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nubiancathedral.mp3"
+  },
+  "blackchallengetrophy": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA, GHANA",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Ghana \u00b7 Amputee Football",
+   "title": "The Trophy Came to Thank the Money: Ghana's Black Challenge Carry Their World Cup to Gold Fields",
+   "dek": "The champions say a $500,000 donation got them to Mexico at all \u2014 and fear they could have missed the tournament over visas, like Liberia.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Amp_Futbol_final_2016.jpg/960px-Amp_Futbol_final_2016.jpg",
+   "alt": "Amputee football players in a final",
+   "cap": "An amputee football final. Photograph: Bieniecki Piotr, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ghana's Black Challenge, champions of the Amputee Football World Cup, carried their trophy to the Gold Fields office in Accra this week to thank the mining company whose $500,000 donation helped make the title possible, Ghanaian outlets reported Friday. Managing director Elliot Twum and his staff held the trophy for the first time since it arrived in Ghana.",
+    "General secretary Huzair Harmis of the National Amputee Football Association of Ghana said he had feared Ghana would miss the tournament entirely, as Liberia did over visa difficulties. Instead, the Black Challenge beat the United States 3-1, Egypt 2-0 and defending champions T\u00fcrkiye on penalties, then defeated Morocco 1-0 in the final in Mexico on captain Richard Opentil's 32nd-minute goal, with Mohammed Mubarik taking the Golden Boot on seven goals.",
+    "Ghana are only the second African nation, after Angola in 2018, to win the tournament. The Accra visit is also a negotiation: a sport that receives far less funding and coverage than conventional football is consolidating the relationships that got it to Mexico, with an eye on defending the title \u2014 and a lesson for every diaspora fundraiser about what one committed sponsor can unlock."
+   ],
+   "src": "Reporting summarized from MyJoyOnline via GH Today and the Ghanaian Times, Dec. 11, 2026.",
+   "url": "https://ghtoday.com/black-challenge-carry-world-cup-trophy-to-gold-fields-office-in-accra-after-500k-backing/",
+   "audio": "https://audio.yeepost.com/blackchallengetrophy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blackchallengetrophy.mp3"
+  },
+  "trachomafund": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABU DHABI, UAE",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Health \u00b7 Blindness",
+   "title": "$250 Million to Finish a Blindness the World Already Knows How to End",
+   "dek": "Four foundations launched a Global Trachoma Elimination Fund for the last 24 endemic countries; Kenya is among them, Namibia just eliminated it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Buttonhook_Trachoma.jpg/960px-Buttonhook_Trachoma.jpg",
+   "alt": "Trachoma treatment",
+   "cap": "Trachoma treatment. Photograph: Shelley Panzarella, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Four philanthropic foundations have committed $250 million to help end trachoma, the world's leading infectious cause of blindness, in an announcement at the UN Water Conference in Abu Dhabi reported Friday. The Children's Investment Fund Foundation, the ELMA Foundation, the Gates Foundation and the Mohamed bin Zayed Foundation for Humanity are backing a new Global Trachoma Elimination Fund toward a $300 million target, managed by the NGO Sightsavers.",
+    "The money is aimed at the remaining 24 countries where trachoma, a painful eye infection that thrives where clean water and sanitation are scarce, is still endemic. About 1.9 million people globally are blind or visually impaired because of it. The World Health Organization has validated 35 countries as having eliminated trachoma as a public health problem, most recently Namibia in December 2026, building on Pfizer's donation of more than 1.1 billion doses of the antibiotic azithromycin.",
+    "Kenya is among the 24, with more than two million people in 13 counties potentially benefiting, though the foundations have not announced country-by-country amounts. For diaspora families who fund eye care back home one relative at a time, the fund is the institutional version of the same impulse: treatment, surgery, surveillance and clean water, finished country by country."
+   ],
+   "src": "Reporting summarized from Capital FM Kenya, Science Africa and Smart Water Magazine, Dec. 11, 2026.",
+   "url": "https://capitalfm.africa/ending-the-worlds-leading-infectious-cause-of-blindness-is-within-reach-as-donors-pledge-us250-million-at-the-un-water-conference/",
+   "audio": "https://audio.yeepost.com/trachomafund.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trachomafund.mp3"
+  },
+  "senateshutdownpass": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Congress \u00b7 Shutdown",
+   "title": "82 to 14: The Senate Averts a Midnight Shutdown and Funds the Government Through March 19",
+   "dek": "After a holdout over daylight saving time and an intervention from Trump, the House stopgap heads to the president's desk.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/United_States_Capitol_at_Night_%2811487173253%29.jpg/960px-United_States_Capitol_at_Night_%2811487173253%29.jpg",
+   "alt": "The United States Capitol at night",
+   "cap": "The United States Capitol at night. Photograph: Bradley Weber, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Senate voted 82 to 14 on Friday night to pass stopgap legislation averting a government shutdown hours before a midnight deadline, the Associated Press, Reuters and Fox News reported. The measure, which cleared the House 344 to 74 on Wednesday, extends most government funding at current levels through March 19 and provides full-year money for veterans affairs, military construction and the legislative branch. It now goes to President Donald Trump, who has indicated he will sign it.",
+    "Final passage came after hours of delay when Senator Rick Scott of Florida held out for a vote on making daylight saving time permanent. Trump weighed in on Truth Social to say keeping the government open was the priority, and Scott relented after speaking with Trump and Majority Leader John Thune, while saying he expects a vote on his bill before year's end. The narrower House bill replaced Thune's broader package, which Senate Democrats had blocked.",
+    "Passage staves off what would have been the third shutdown of 2026. For Houston's federal workers, contractors and families waiting on immigration, benefits and housing paperwork, the practical effect is continuity through the holidays \u2014 and a new March deadline, when Democrats will control both chambers and must negotiate with a Republican president."
+   ],
+   "src": "Reporting summarized from the Associated Press via NPR, Reuters, Fox News and Military Times, Dec. 11, 2026.",
+   "url": "https://www.militarytimes.com/news/2026/12/11/senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump/",
+   "audio": "https://audio.yeepost.com/senateshutdownpass.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/senateshutdownpass.mp3"
+  },
   "mahamaburkina": {
    "time": "8:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 8:00 PM CST",
@@ -23732,6 +23907,13 @@
  },
  "lists": {
   "top": [
+   "milwaukeetargeted",
+   "obirivers",
+   "kenyajamhuri",
+   "nubiancathedral",
+   "blackchallengetrophy",
+   "trachomafund",
+   "senateshutdownpass",
    "mahamaburkina",
    "korlebulab",
    "botswanasolar",
@@ -24580,6 +24762,8 @@
    "scotus"
   ],
   "politics": [
+   "senateshutdownpass",
+   "milwaukeetargeted",
    "trumppolls",
    "lincolnpromenadeai",
    "visawagerules",
@@ -25061,6 +25245,9 @@
    "foofighters"
   ],
   "world": [
+   "trachomafund",
+   "kenyajamhuri",
+   "obirivers",
    "putinholiday",
    "korlebulab",
    "mahamaburkina",
@@ -25356,6 +25543,7 @@
    "world1"
   ],
   "sports": [
+   "blackchallengetrophy",
    "aliboxinglaw",
    "netflixworldcup",
    "andersonpayton",
@@ -25403,6 +25591,7 @@
    "rtxspark"
   ],
   "culture": [
+   "nubiancathedral",
    "paulwalltoydrive",
    "crayonapologymavin",
    "kennedycenteraccess",
@@ -26366,6 +26555,13 @@
   "paulwalltoydrive": 1,
   "aliboxinglaw": 1,
   "putinholiday": 1,
-  "trumppolls": 1
+  "trumppolls": 1,
+  "milwaukeetargeted": 1,
+  "obirivers": 1,
+  "kenyajamhuri": 1,
+  "nubiancathedral": 1,
+  "blackchallengetrophy": 1,
+  "trachomafund": 1,
+  "senateshutdownpass": 1
  }
 }
