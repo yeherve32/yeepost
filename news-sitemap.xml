@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=enuguairhouston</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>Enugu Air Lands in London — and Puts Houston Next on Its Map for Early 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=visapausemarch19</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>A Judge Gives Washington Until March 19 to Decide 38,000 Frozen Immigrant Visas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasdasiceforce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>Houston&#x27;s Prosecutor Is Taking ICE to Court — and Two Other Texas DAs Are Following</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=monuscorenewaldec</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>With MONUSCO&#x27;s Mandate Expiring Dec. 20, Washington Tells Congo&#x27;s Fighters to Stop</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cbnremit1bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>Nigerians Abroad Now Send $1 Billion Home Every Month, the Central Bank Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=davidoperuzzi30m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00-06:00</news:publication_date>
+      <news:title>Davido Says Peruzzi Wrote $30 Million of Hits for Him — and Never Asked to Be Paid</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=spain287refugees</loc>
     <news:news>
       <news:publication>
@@ -3420,72 +3486,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T12:00:00-06:00</news:publication_date>
       <news:title>Judge Rules Mangione Must Face a State Murder Trial Despite His Federal Guilty Plea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=eritreaukvisa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>Britain Bars All Eritrean Visitors in a First for an Entire Country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=scotusthirdcountry</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>Supreme Court Signals It Will Let Third-Country Deportations Stand — the Fight Is Over 24 Hours&#x27; Notice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=unemploymentoffline</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>Unemployment Portals Still Down in 10 States, Including Texas, as Fed Chief Warns AI Attacks Threaten the Financial System</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congoculture</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>From Brussels to Tokyo, Congolese Culture Takes the Stage in Five Acts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=seoulimpeach</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>South Korea&#x27;s Parliament Impeaches Its Top Judge for the First Time in Modern History</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=cooperiran</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:00:00-06:00</news:publication_date>
-      <news:title>Top U.S. Commander Warned 13 Days Before the Iran War: There Was No Plan for the Day After</news:title>
     </news:news>
   </url>
 </urlset>
