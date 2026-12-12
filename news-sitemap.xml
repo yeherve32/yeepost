@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=plasticnairobi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>Fifteen More Days of Emergency Rule: Parliament Extends the State of Siege in North Kivu and Ituri</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonstormsat</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>Storms After 3 P.M.: Houston&#x27;s Saturday Turns Wet, With Stronger Thunderstorms Possible South of I-10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=wizkidnairobi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>Eight Years Later, Wizkid Is Back in Kenya: Detty Dezemba Gets Its Headliner Tonight</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jamalcyrus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>Houston Breathes the Sahara: Jamal Cyrus Turns African Dust Into Art, Free Through December 20</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=efmoonchart</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>Two Charts, One Summit: EF Moon&#x27;s “Me Gan Gan” Tops Apple Music Nigeria After Spotify</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasgold</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>334 Bars in Five Armored Shipments: Texas Now Owns Nearly Half a Billion Dollars in Gold</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=serbiablast700</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
+      <news:title>About 700 Injured, Children Among Them: Serbia Counts the Cost of the Barič Explosives Blasts</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=washingtonreview</loc>
     <news:news>
       <news:publication>
@@ -3354,94 +3431,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T06:00:00-06:00</news:publication_date>
       <news:title>Texans Place David Montgomery on Injured Reserve as the Offensive Line Thins Around C.J. Stroud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigerianssa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>120 Nigerians Have Been Killed in South Africa in Four Years, Nigeria&#x27;s Mission Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rajoelinarejects</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>Madagascar&#x27;s Ex-President Rajoelina Rejects Terrorism Financing Charges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bordertrailer</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>15 People Found Hidden in a Travel Trailer at a South Texas Checkpoint; Driver Had Just Been Sentenced for Smuggling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ramaphosaagoa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>Ramaphosa Says South Africa Will Diversify Its Trade as U.S. Duty-Free Access Nears Its End</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=afdbdfc</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>African Development Bank and U.S. Development Finance Corporation Sign Deal to Steer Private Capital Into Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=espn975</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>ESPN 97.5 Houston Has Been Sold and Will Go Off the Air on December 23</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huangpay</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>Nvidia Cuts Jensen Huang&#x27;s Pay to $1 as Its Filing Lays Bare Probes, Lawsuits and Chip-Diversion Risks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=blacksea</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:00:00-06:00</news:publication_date>
-      <news:title>Drone Strikes in the Black Sea Have Killed at Least 40 Civilians and Put Merchant Ships at Risk, Report Says</news:title>
     </news:news>
   </url>
 </urlset>
