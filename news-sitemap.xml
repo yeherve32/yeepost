@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=spain287refugees</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>Spain Opens a Legal Door for 287 Refugees From Sudan, South Sudan and Eritrea</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=koffiharare</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>Koffi Olomide Will Miss Sunday&#x27;s Harare Show After an Emergency, Organisers Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mdandersonlee</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>UT Regents Advance Jeffrey Lee to Lead Houston&#x27;s MD Anderson Permanently</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ramaphosaaltman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>Ramaphosa Sits Down With OpenAI&#x27;s Sam Altman as South Africa Courts an AI Future</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=agoachickenpork</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>Chicken and Pork, Again: Washington Presses South Africa for More in the AGOA Endgame</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=guineacondebollore</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
+      <news:title>Guinea&#x27;s Anti-Corruption Court Summons Ex-President Condé and Billionaire Bolloré Over a 2011 Port Deal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=h1bwage2027</loc>
     <news:news>
       <news:publication>
