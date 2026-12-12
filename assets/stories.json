@@ -1,5 +1,180 @@
 {
  "articles": {
+  "ghanaremit78": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OUAGADOUGOU",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Ghana \u00b7 Remittances",
+   "title": "Ghana's Diaspora Sent Home $7.8 Billion \u2014 More Than Cocoa Earned, Mahama Says",
+   "dek": "President Mahama told Ghanaians in Burkina Faso that money from abroad is now the country's second-largest source of foreign exchange, behind only gold.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Accra_Skyline_3.jpg/960px-Accra_Skyline_3.jpg",
+   "alt": "The Accra skyline in Ghana",
+   "cap": "Accra, Ghana (file photograph). Photograph: Elegant Machines, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Money sent home by Ghanaians living abroad reached $7.8 billion last year, President John Dramani Mahama said while speaking to the Ghanaian community in Burkina Faso, the High Street Journal reported on December 12.",
+    "That is more than double the $3.2 billion generated from cocoa, and it makes remittances Ghana's second-largest foreign-exchange earner after gold, which brought in more than $11 billion. Mahama also thanked members of the Ghanaian community in Burkina Faso, including people who had offered property for use by Ghana's embassy at no charge.",
+    "For Ghanaians in Houston, the figure puts a national price on a private habit: school fees, funerals, land and small businesses back home are not side money. Together, they now outweigh one of Ghana's oldest export industries."
+   ],
+   "src": "Reporting summarized from the High Street Journal, Dec. 12, 2026.",
+   "url": "https://thehighstreetjournal.com/ghanaian-diaspora-remittances-reach-7-8b/",
+   "audio": "https://audio.yeepost.com/ghanaremit78.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaremit78.mp3"
+  },
+  "hisdtsusurvey": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 HISD",
+   "title": "Most HISD Parents Like Their Child's School. Fewer Trust the District's Direction, a TSU Survey Finds",
+   "dek": "Texas Southern University's survey of about 5,000 HISD parents found 78 percent satisfied with their child's school, but only 60 percent saying the district is headed in the right direction.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/TexasSouthernUniversity-1.jpg/960px-TexasSouthernUniversity-1.jpg",
+   "alt": "Texas Southern University in Houston",
+   "cap": "Texas Southern University, Houston (file photograph). Photograph: 2C2KPhotography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Parents of Houston ISD students generally feel favourable about the education their child is receiving, ABC13 reported on December 12, citing the 2026 HISD Family Sentiment Survey from Texas Southern University's Barbara Jordan Public Policy Research and Survey Center.",
+    "The survey, fielded November 10\u201323 among parents and guardians of a randomly selected sample of HISD students, produced 5,018 responses. Close to four in five parents said their child is learning as much as they expect, 84 percent said their child feels welcome and included, and 82 percent said their child is physically safe at school. Seventy-eight percent are satisfied with their child's school and 77 percent would recommend it to other families.",
+    "Views of the district as a whole were lower: 61 percent believe HISD is improving and 60 percent say it is headed in the right direction, with sharp differences across student groups. The research was funded by Good Reason Houston. For immigrant families choosing schools in Houston, the split matters \u2014 the classroom may feel right even while the takeover-era district above it remains contested."
+   ],
+   "src": "Reporting summarized from ABC13 Houston and the Barbara Jordan Public Policy Research and Survey Center at Texas Southern University, Dec. 2026.",
+   "url": "https://www.jordanresearchcenter.org/publications/tsusurvey-family-sentiment-hisd",
+   "audio": "https://audio.yeepost.com/hisdtsusurvey.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdtsusurvey.mp3"
+  },
+  "houstonstormsun": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Weather \u00b7 Weekend",
+   "title": "Houston's Weekend Turns Stormy: Severe Thunderstorms Possible Sunday, Then a Sharp Cold Front",
+   "dek": "Saturday stays warm and wet, Sunday brings a 100 percent rain chance with severe storms possible, and Monday morning starts in the 40s.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Supercell_thunderstorm_over_Needmore%2C_Texas._May_4%2C_2019.jpg/960px-Supercell_thunderstorm_over_Needmore%2C_Texas._May_4%2C_2019.jpg",
+   "alt": "A supercell thunderstorm over Texas",
+   "cap": "A supercell thunderstorm over Needmore, Texas (file photograph). Photograph: RaychelSnr, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Houston's weekend weather is turning from sunshine to storms, with a cold front bringing the risk of strong to severe thunderstorms, KPRC reported on Saturday, December 12.",
+    "The forecast for Houston on Saturday called for thunderstorms with a high of 75 degrees and a 70 percent chance of rain. Sunday is the bigger day: thunderstorms with a 100 percent chance of rain, about half an inch expected, and severe thunderstorms possible during the day and again early Sunday night.",
+    "Behind the front, temperatures fall fast \u2014 a low of 46 degrees Sunday night, a sunny high of only 54 on Monday, and 39 degrees Monday night. Families driving to Sunday church, work or the airport should plan for wet roads first and a cold Monday morning after."
+   ],
+   "src": "Reporting summarized from KPRC Click2Houston and the Houston forecast, Dec. 12, 2026.",
+   "url": "https://weather.com/united-states/texas/city/houston/tenday",
+   "audio": "https://audio.yeepost.com/houstonstormsun.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonstormsun.mp3"
+  },
+  "diasporainvesting": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Diaspora Investing",
+   "title": "The Diaspora Wants to Invest Back Home. A New Report Says Access, Not Appetite, Is the Problem",
+   "dek": "MyStocks Africa's December 12 report counts interest from 96 countries, with the United States the top diaspora market \u2014 and most would-be investors starting under $1,000.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Johannesburg_Stock_Exchange.jpg/960px-Johannesburg_Stock_Exchange.jpg",
+   "alt": "The Johannesburg Stock Exchange building",
+   "cap": "The Johannesburg Stock Exchange (file photograph). Photograph: Andresdewet, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Africa's diaspora is one of the continent's largest sources of external capital, but most of it still flows as remittances rather than investment, according to MyStocks Africa's State of African Diaspora Investing 2026 report, updated December 12.",
+    "The report is built on 3,339 registrations of investment interest, 3,179 of them tagged by country across 96 countries. Nigeria leads with 17.5 percent, the United States is the strongest diaspora market at 15.2 percent, followed by Ghana at 13.7 percent and Cameroon at 9.2 percent. Nearly three-quarters of registrants are looking to start with under $1,000.",
+    "The barrier, the report argues, is structural: currency conversion costs and fragmentation across separate exchanges from Lagos and Nairobi to Johannesburg and Accra. It names the anticipated Dangote Refinery listing as the clearest near-term test of diaspora demand. The figures measure interest, not committed capital \u2014 a distinction Houston investors should keep before sending money."
+   ],
+   "src": "Reporting summarized from MyStocks Africa, State of African Diaspora Investing 2026, updated Dec. 12, 2026.",
+   "url": "https://mystocks.africa/reports/state-of-african-diaspora-investing",
+   "audio": "https://audio.yeepost.com/diasporainvesting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/diasporainvesting.mp3"
+  },
+  "operapaidabroad": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Nigeria \u00b7 Digital Money",
+   "title": "Nearly Half of Nigerians Surveyed Were Paid From Abroad Last Year, Opera Finds",
+   "dek": "The browser company's Africa report also found 41 percent of Nigerian respondents saving in stablecoins \u2014 almost twice the share holding dollar cash or accounts.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Givewell-staffer-testing-mpesa.jpg",
+   "alt": "A person testing mobile money on a phone",
+   "cap": "Testing mobile money on a phone (file photograph). Photograph: GiveWell, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Forty-six percent of Nigerians surveyed by Opera were paid by someone in another country in the past year, ahead of Kenya at 43 percent and South Africa at 38 percent, the company's State of the Mobile Web: Africa 2026 report found, TheRadar reported.",
+    "The report, published December 10 and drawing on nearly 68,000 people in Nigeria, Kenya, South Africa, Ghana and Tanzania, does not say what the money was for \u2014 freelance fees, a foreign salary, payment for goods or creator income are all possible. Opera says its samples are not nationally representative, so the figures describe the connected adults who answered, not all Nigerians.",
+    "Savings told a sharper story: 41 percent of Nigerian respondents have saved in stablecoins, digital tokens designed to track the US dollar, almost twice the 23 percent who have saved in a dollar bank account or dollar cash. For families in Houston paying school fees, designers or creators back home, the phone is increasingly both the bank and the workplace."
+   ],
+   "src": "Reporting summarized from TheRadar on Opera's State of the Mobile Web: Africa 2026 report, Dec. 2026.",
+   "url": "https://theradar.ng/tech/46percent-of-nigerians-in-an-opera-survey-were-paid-from-abroad-in-the-past-year",
+   "audio": "https://audio.yeepost.com/operapaidabroad.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/operapaidabroad.mp3"
+  },
+  "remawizkidchart": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Afrobeats \u00b7 Music",
+   "title": "Rema and Wizkid's 'Feel Alright' Slips to No. 3 in Britain as Wizkid Headlines Nairobi Tonight",
+   "dek": "The first official collaboration between the two Nigerian stars opened Rema's E-Mortal Boy EP at No. 1 on the UK Afrobeats chart; Wizkid plays Detty Dezemba in Nairobi on Saturday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg/960px-A_large_crowd_enjoys_a_music_concert_illuminated_by_colorful_lights_and_a_stunning_stage_display.jpg",
+   "alt": "A large crowd at a music concert under colourful lights",
+   "cap": "A concert crowd under stage lights (file photograph). Photograph: Shixart1985, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Rema and Wizkid's 'Feel Alright' \u2014 the first official collaboration between the two Nigerian stars \u2014 has slipped to No. 3 on the UK Official Afrobeats Chart for the week of December 6 to 12, after debuting at No. 1, NaijaUpdates reported, citing DancehallMag's chart report.",
+    "The track opens Rema's seven-song EP E-Mortal Boy, released November 20 through Mavin Records and Jonzing World, with guest appearances from BNYX, Kah-Lo, Thisizlondon and French-Congolese artiste Theodora. Reports describe it as Rema's first official song with any of Nigeria's so-called Big Three: Wizkid, Davido and Burna Boy.",
+    "On Saturday, Wizkid is scheduled to perform at the Detty Dezemba Festival at Laureate Gardens in Nairobi alongside South African DJ Uncle Waffles. For Houston's Nigerian community, the pairing is the December story in miniature: a song made for homecoming season, charting in London, headlining in Nairobi, and playing in cars on Bissonnet."
+   ],
+   "src": "Reporting summarized from NaijaUpdates and DancehallMag, Dec. 2026.",
+   "url": "https://naijaupdates.ng/article/rema-e-mortal-boy-ep",
+   "audio": "https://audio.yeepost.com/remawizkidchart.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/remawizkidchart.mp3"
+  },
+  "tshisekediparispeace": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Diplomacy \u00b7 Paris",
+   "title": "In Paris, Tshisekedi Becomes the First Laureate of a Peace-and-Growth Prize \u2014 in Absentia",
+   "dek": "The Congolese president was represented by deputy Lambert Mende at Saturday's Croissance Peace ceremony, two days before his state-of-the-nation address in Kinshasa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Kinshasa_Congo.jpg/960px-Kinshasa_Congo.jpg",
+   "alt": "A view of Kinshasa in the Democratic Republic of Congo",
+   "cap": "Kinshasa, Democratic Republic of Congo (file photograph). Photograph: Irene2005, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi of the Democratic Republic of Congo is the first laureate of the Prix international Croissance Peace, Wello News reported on December 12. The award ceremony took place in Paris on Saturday; absent from the event, the head of state was represented by national deputy Lambert Mende Omalanga, who accepted the symbolic statuette in his name.",
+    "The prize is intended to highlight initiatives that stimulate economic development in Africa and strengthen international cooperation, according to the report.",
+    "The Paris honour lands at a heavy moment at home. On Monday, December 14, Tshisekedi is due before both chambers of Parliament in Kinshasa for his annual state-of-the-nation address, with the war in the east, the Doha and Washington peace processes, and the economy expected to dominate. Congolese families in Houston will hear the Paris citation and the Kinshasa speech in the same week \u2014 and judge which one describes the country they call home."
+   ],
+   "src": "Reporting summarized from Wello News, Dec. 12, 2026.",
+   "url": "https://wello.cd/news/4131-felix-tshisekedi-premier-laureat-du-prix-international-croissance-peace",
+   "audio": "https://audio.yeepost.com/tshisekediparispeace.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekediparispeace.mp3"
+  },
   "iceselfinvestigate": {
    "time": "2:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 2:00 PM CST",
@@ -27082,6 +27257,13 @@
  },
  "lists": {
   "top": [
+   "ghanaremit78",
+   "hisdtsusurvey",
+   "houstonstormsun",
+   "diasporainvesting",
+   "operapaidabroad",
+   "remawizkidchart",
+   "tshisekediparispeace",
    "iceselfinvestigate",
    "rutohighwaysremit",
    "germanvisaabuja",
@@ -28324,6 +28506,9 @@
    "envoys"
   ],
   "business": [
+   "operapaidabroad",
+   "diasporainvesting",
+   "ghanaremit78",
    "habitatfairghana",
    "cocobod32bn",
    "shettimaindustrial",
@@ -28463,6 +28648,8 @@
    "ford"
   ],
   "houston": [
+   "houstonstormsun",
+   "hisdtsusurvey",
    "hisdgradingdec",
    "texasdasiceforce",
    "enuguairhouston",
@@ -28612,6 +28799,7 @@
    "foofighters"
   ],
   "world": [
+   "tshisekediparispeace",
    "germanvisaabuja",
    "tinuburally300",
    "monuscorenewaldec",
@@ -29005,6 +29193,7 @@
    "rtxspark"
   ],
   "culture": [
+   "remawizkidchart",
    "kalambaybisengo",
    "davidoperuzzi30m",
    "koffiharare",
@@ -30117,6 +30306,13 @@
   "cocobod32bn": 1,
   "habitatfairghana": 1,
   "kalambaybisengo": 1,
-  "mtn5gcotedivoire": 1
+  "mtn5gcotedivoire": 1,
+  "ghanaremit78": 1,
+  "hisdtsusurvey": 1,
+  "houstonstormsun": 1,
+  "diasporainvesting": 1,
+  "operapaidabroad": 1,
+  "remawizkidchart": 1,
+  "tshisekediparispeace": 1
  }
 }
