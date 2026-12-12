@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=bakolecardiff</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>In Cardiff, Congo&#x27;s Martin Bakole Knocks Out Deontay Wilder in Three — Then Joshua Outpoints Fury</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=passporthack6</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>A Researcher Says He Opened the Passport Systems of Nigeria, Ghana, Ethiopia and Zambia — and Millions of Records With Them</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=galvestonhope21</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>57 People Met, 21 Linked to Help: Galveston&#x27;s New Homelessness Team Reports Its First Month</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bocachicaspacex</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>Texas Takes the First Step Toward Selling Boca Chica State Park Land to SpaceX</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=terryhersheybike</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>A Mother Says Children Knocked Her Off Her Bike at Terry Hershey Park — and Police Released Them to Their Parents</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kagambimountain</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>Kenya&#x27;s First Everest Summiteer Uses Mountain Day to Warn: the Glaciers Are Going, and the Water With Them</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonrainweekend</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T00:00:00-06:00</news:publication_date>
+      <news:title>Houston&#x27;s Weekend Turns Wet: Showers Saturday, Thunderstorms Sunday, Then a Cold Monday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=passportonlinefirst</loc>
     <news:news>
       <news:publication>
@@ -3178,50 +3255,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T00:00:00-06:00</news:publication_date>
       <news:title>Trump&#x27;s EEOC Nominee Won&#x27;t Say It Is Illegal to Fire Workers for Getting Pregnant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=deportkids</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00-06:00</news:publication_date>
-      <news:title>Nearly 194,000 Children Have Had a Parent Deported in 18 Months, Researchers Estimate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=secondward</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00-06:00</news:publication_date>
-      <news:title>One Arrested, Two Sought After Shooting Near Buffalo Bayou in Houston&#x27;s Second Ward</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=crossfire</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00-06:00</news:publication_date>
-      <news:title>Declassified FBI Report Flags 13 Employees for Possible Misconduct in Trump-Russia Probe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zinoleeskyep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00-06:00</news:publication_date>
-      <news:title>Zinoleesky&#x27;s &#x27;Euphoria&#x27; Debuts at No. 9 on Spotify&#x27;s Global Top Albums Chart</news:title>
     </news:news>
   </url>
 </urlset>
