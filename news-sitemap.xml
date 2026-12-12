@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=milwaukeetargeted</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>Police Call Milwaukee Mosque Shooting Targeted, as Mosque Incidents Hit 70 This Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=obirivers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Wike Must Go&#x27;: Peter Obi Walks Port Harcourt&#x27;s Markets as Rivers Becomes a 2027 Battleground</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyajamhuri</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>Jamhuri Day Eve: Kenya Counts Ruto&#x27;s Promises Against a Ksh1 Trillion Corruption Bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nubiancathedral</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>Bigger Than the White House: A Medieval Nubian Cathedral Emerges From Sudan&#x27;s Desert</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=blackchallengetrophy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>The Trophy Came to Thank the Money: Ghana&#x27;s Black Challenge Carry Their World Cup to Gold Fields</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trachomafund</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>$250 Million to Finish a Blindness the World Already Knows How to End</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senateshutdownpass</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
+      <news:title>82 to 14: The Senate Averts a Midnight Shutdown and Funds the Government Through March 19</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=mahamaburkina</loc>
     <news:news>
       <news:publication>
@@ -3068,83 +3145,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T21:00:00-06:00</news:publication_date>
       <news:title>House and Senate Split on Defense Bill as Rival Texts Carry Competing Plans for Warrantless Surveillance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sudanhamdok</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Sudan Could Become a Failed State ‘Worse Than Somalia,’ Its Former Prime Minister Warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=metrobuscharges</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Two Charged With Murder in Deadly Shooting Aboard a METRO Bus Near the University of Houston</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanadrug</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Ghana and the Netherlands Will Set Up a Joint Anti-Drug Trafficking Headquarters in Accra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=senatevote</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Senate Test Vote Fails, and Thune Turns to the House Funding Bill to Avert a Shutdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=stocktrading</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>House Votes 296-126 to Bar Lawmakers, Presidents and Justices From Buying Stocks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=meatpackers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Agriculture Department Opens a Wide Review of JBS and National Beef Over Competition in the Beef Market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=pardonreview</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Orders a Review of the Pardon Industry He Helped Create</news:title>
     </news:news>
   </url>
 </urlset>
