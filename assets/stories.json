@@ -1,5 +1,180 @@
 {
  "articles": {
+  "hrwuvirafighting": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UVIRA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 South Kivu \u00b7 Human Rights Watch",
+   "title": "One Year After Uvira Fell, Human Rights Watch Warns the New Fighting Puts Civilians Back in the Line of Fire",
+   "dek": "The rights group says heavy artillery and armed drones are being used in populated areas as the FRN coalition, which includes the M23, clashes with Congolese forces and Wazalendo militias.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Uvira%2C_DR_Congo%2C_2021.jpg/960px-Uvira%2C_DR_Congo%2C_2021.jpg",
+   "alt": "Uvira in South Kivu, eastern Congo",
+   "cap": "Uvira, South Kivu (file photograph, 2021). Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Exactly one year after the Rwanda-backed M23 captured Uvira, a new offensive by the Front for the Refoundation of the Nation \u2014 the coalition led by former President Joseph Kabila that incorporates the M23 \u2014 is again putting civilians in South Kivu at risk, Human Rights Watch said on December 12.",
+    "The organisation recalled that during the earlier fighting and occupation it documented serious abuses by M23 and Rwandan forces, including unlawful killings, rapes and forced recruitment. The M23 took Uvira on December 10, 2025, six days after the presidents of Rwanda and Congo signed United States-brokered peace agreements, then withdrew suddenly on January 17 under American pressure, leaving civilians exposed to widespread looting.",
+    "Human Rights Watch said there has so far been little independent reporting of the renewed fighting, but civilian casualties are escalating, with heavy artillery used in populated areas and a wide use of armed drones. It called on all parties to respect international humanitarian law, and noted that the International Contact Group for the Great Lakes region and, on December 7, the United Nations Commission of Inquiry have both urged that civilians be protected."
+   ],
+   "src": "Reporting summarized from Human Rights Watch, via iFonge, Dec. 12, 2026.",
+   "url": "https://ifonge.com/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians/",
+   "audio": "https://audio.yeepost.com/hrwuvirafighting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hrwuvirafighting.mp3"
+  },
+  "ukeritreavisa": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 Eritrea",
+   "title": "Britain Bars Every Eritrean Visitor \u2014 the First Blanket Visa Penalty of Its Kind",
+   "dek": "London says the shutdown will last until Eritrea accepts enforced returns of its nationals. The same warning was put to Angola, Namibia and Congo last year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Casa_degli_italiani_restaurant_Asmara%2C_Eritrea.jpg/960px-Casa_degli_italiani_restaurant_Asmara%2C_Eritrea.jpg",
+   "alt": "A street scene in Asmara, Eritrea",
+   "cap": "Asmara, Eritrea (file photograph). Photograph: Greca Wright, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Britain has suspended visit visas for Eritrean nationals with immediate effect, making Eritrea the first country hit with a blanket visa penalty, the Home Office announced on December 10. The block covers holidays, family visits and business trips.",
+    "Home Secretary Shabana Mahmood said she had warned Eritrea in October to accept returns or lose access to British visas, and that the government in Asmara had dismissed the warning. The shutdown, she said, will remain until Eritrea shows sustained cooperation by accepting enforced and escorted returns of its criminals and of nationals with no right to remain in Britain. CNN reported the same decision, noting Eritreans are among the most common nationalities arriving by small boat.",
+    "For the wider African diaspora, the precedent is the point: in November 2025 Britain threatened similar measures against Angola, Namibia and the Democratic Republic of Congo, which London says then improved cooperation. A family visit, in other words, can now be switched off for a whole nationality when a government refuses deportation flights."
+   ],
+   "src": "Reporting summarized from the UK Home Office, Dec. 10, 2026, and CNN, Dec. 10, 2026.",
+   "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+   "audio": "https://audio.yeepost.com/ukeritreavisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ukeritreavisa.mp3"
+  },
+  "kinshasandobo700": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Kinshasa \u00b7 Security",
+   "title": "More Than 700 People Rounded Up in One Kinshasa Night as Operation Ndobo Sweeps the Capital",
+   "dek": "Police say 508 of those detained were taken in Tshangu, mostly in N'djili, in an overnight operation against the Kuluna gangs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Boulevard_Lumumba02.jpg/960px-Boulevard_Lumumba02.jpg",
+   "alt": "Boulevard Lumumba in Kinshasa",
+   "cap": "Boulevard Lumumba, Kinshasa (file photograph). Photograph: Vberger, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congolese national police detained more than 700 people in Kinshasa during the night of Friday to Saturday, December 11 to 12, in a sweeping operation against urban crime and the Kuluna gangs, the Interior Ministry said.",
+    "By the ministry's count, 508 people were detained in the Tshangu district, mainly in the commune of N'djili. About a hundred more were arrested in Mont-Ngafula, 90 in Kintambo in the Lukunga district, and 74 at Camp Lufungula in Gombe. The operation, known as Ndobo, was inspected on the ground on Saturday by Interior Minister Jacquemain Shabani.",
+    "For families in Houston with relatives in N'djili, Tshangu or Mont-Ngafula, the number matters less than the names: the ministry's statement gives totals by district, not a list of those held or what happens to them next."
+   ],
+   "src": "Reporting summarized from Politique.cd, Dec. 12, 2026, citing the Interior Ministry.",
+   "url": "https://politique.cd/kinshasa-plus-de-700-personnes-interpellees-lors-dune-operation-de-bouclage-contre-le-phenomene-kuluna/",
+   "audio": "https://audio.yeepost.com/kinshasandobo700.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasandobo700.mp3"
+  },
+  "hcadpolls7pm": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Elections \u00b7 Your Home's Value",
+   "title": "Polls Close at 7 Tonight: Harris County Decides Who Oversees the Board That Values Your Home",
+   "dek": "Nearly 30,000 people voted early in the appraisal district runoffs \u2014 about 1 percent of the county. More than 120 vote centers are open today.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Gfp-texas-houston-skyline-buildings.jpg/960px-Gfp-texas-houston-skyline-buildings.jpg",
+   "alt": "The Houston skyline",
+   "cap": "Houston, Texas (file photograph). Photograph: Yinan Chen, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Harris County voters have until 7 p.m. today, Saturday, December 12, to cast ballots in runoff elections for two at-large seats on the Harris Central Appraisal District board of directors, with more than 120 vote centers open across the county.",
+    "Nearly 30,000 voters cast ballots early, officials said \u2014 roughly 1 percent turnout in a county of millions. The appraisal district is the body whose valuations help set the property tax bills Houston homeowners pay, which is why a low-turnout Saturday race still reaches into monthly budgets.",
+    "For diaspora homeowners in southwest Houston, Alief and beyond, the practical point is simple: any registered Harris County voter can use any vote center, and the line, if there is one at all, will be short."
+   ],
+   "src": "Reporting summarized from ABC13 Houston and FOX 26 Houston, Dec. 12, 2026.",
+   "url": "https://yonkersdailynews.com/stories/vote-2026-election-day-for-hcad-runoff-races-underway-after-nearly-30000-harris-county-voters,2339321",
+   "audio": "https://audio.yeepost.com/hcadpolls7pm.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hcadpolls7pm.mp3"
+  },
+  "burnatiakolahello": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Burna Boy Says 'Hello' to France: a New Single With Tiakola, Weeks After His GTA Moment",
+   "dek": "The 3-minute-17-second track pairs the Nigerian Grammy winner with one of France's most melodic young voices, over production by Skread.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Untold_2024_-Burna_Boy_%2853926941096%29.jpg/960px-Untold_2024_-Burna_Boy_%2853926941096%29.jpg",
+   "alt": "Burna Boy performing in 2024",
+   "cap": "Burna Boy at Untold festival, 2024 (file photograph). Photograph: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Burna Boy has crossed another border: the Nigerian Grammy winner appears on Hello, a new single by the French collective No Limit alongside singer Tiakola and producer Skread, DancehallMag reported on December 12.",
+    "The track runs 3 minutes and 17 seconds and is out through No Limit Prod, distributed by Epic Records France. Burna Boy and Tiakola co-wrote and performed the lyrics together, with Skread \u2014 best known for his long run producing Orelsan \u2014 behind the boards.",
+    "The timing is deliberate. Hello lands only weeks after Burna Boy's song Bigger and his in-game radio station AfroBank FM debuted on the Grand Theft Auto VI soundtrack in November. For Tiakola, the former 4Keus member whose solo debut M\u00e9lo arrived in 2022, the collaboration puts him in front of an Afrobeats audience that might never open a French rap playlist \u2014 the same exchange between France and West Africa that Congolese rumba has travelled for decades."
+   ],
+   "src": "Reporting summarized from DancehallMag, Dec. 12, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/12/news/burna-boy-links-with-french-star-tiakola-on-cross-border-single-hello.html",
+   "audio": "https://audio.yeepost.com/burnatiakolahello.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burnatiakolahello.mp3"
+  },
+  "nigeriacrypto3": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Nigeria \u00b7 Crypto",
+   "title": "Nigeria Fully Licenses Its First Three Crypto Exchanges in One Week",
+   "dek": "Quidax, Luno and Blockchain.com's Nigerian company are now registered digital asset exchanges \u2014 but the regulator warns a licence is not an endorsement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dan_Flore_Lagos-Nigeria-3rd-Mainland-Bridge-2006.jpg/960px-Dan_Flore_Lagos-Nigeria-3rd-Mainland-Bridge-2006.jpg",
+   "alt": "The Third Mainland Bridge in Lagos",
+   "cap": "Third Mainland Bridge, Lagos (file photograph). Photograph: Baresi79, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Nigeria's Securities and Exchange Commission has fully registered three cryptocurrency exchanges in one week \u2014 Quidax, Luno Nigeria and BC Access, the Nigerian company of Blockchain.com \u2014 Fintech Magazine Africa reported on December 12.",
+    "The commission's register dates BC Access to December 7 and both Luno and Quidax to December 8. All three came through its Accelerated Regulatory Incubation Programme: Quidax held approval in principle since 2024, while Luno was admitted in July 2026 and BC Access in August. The approvals follow the Investments and Securities Act 2025, which recognises digital assets as securities.",
+    "For Nigerians abroad who send money home or hold savings in crypto, the change is about recourse: a fully registered exchange sits inside the regulatory perimeter. The commission has cautioned that registration is not an endorsement of any coin and does not remove market risk, and it remains unclear whether the three yet meet the 2 billion naira minimum capital due by June 30, 2027."
+   ],
+   "src": "Reporting summarized from Fintech Magazine Africa, Dec. 12, 2026, and the SEC Nigeria notice of Dec. 10, 2026.",
+   "url": "https://fintechmagazine.africa/2026/12/12/nigerias-sec-fully-registers-its-first-three-crypto-exchanges-in-one-week/",
+   "audio": "https://audio.yeepost.com/nigeriacrypto3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriacrypto3.mp3"
+  },
+  "mambasaadf219": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MAMBASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Ituri \u00b7 ADF",
+   "title": "219 Killed and 137 Missing in One Month: a Local Group Counts the ADF's Toll in Mambasa",
+   "dek": "APDEF-Mambasa says attacks attributed to the ADF in the Babila-Babombi chiefdom have averaged about eight deaths a day since November 1.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Gina%2C_Ituri_PHOTO_DU_JOUR_DU_SAMEDI_5_MARS_2022.jpg/960px-Gina%2C_Ituri_PHOTO_DU_JOUR_DU_SAMEDI_5_MARS_2022.jpg",
+   "alt": "Gina in Ituri province, eastern Congo",
+   "cap": "Gina, Ituri (file photograph, 2022). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Allied Democratic Forces have allegedly killed at least 219 people and left 137 missing since November 1 in the Babila-Babombi chiefdom of Mambasa territory, Ituri, according to a provisional toll by the local organisation APDEF-Mambasa reported on December 12.",
+    "The group also recorded 125 houses and 63 motorcycles set on fire, and estimated an average of about eight people killed each day in attacks attributed to the ADF. It said some affected communities had no military presence, and called for an independent investigation and a stronger military presence in the territory.",
+    "The toll lands in a province already under a state of siege, extended again this week, and fighting an Ebola outbreak. For Congolese families abroad, Mambasa is a reminder that the east's war is not only the M23 front in the Kivus: Ituri's villages are counting their dead in the hundreds while attention stays on Uvira and Goma."
+   ],
+   "src": "Reporting summarized from AFREEQUE, Dec. 12, 2026, citing APDEF-Mambasa via Kivu Morning Post.",
+   "url": "https://afreeque.com/en/news/adf-reportedly-killed-219-civilians-in-ituri-in-one-month",
+   "audio": "https://audio.yeepost.com/mambasaadf219.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mambasaadf219.mp3"
+  },
   "ghanaremit78": {
    "time": "3:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 3:00 PM CST",
@@ -27257,6 +27432,13 @@
  },
  "lists": {
   "top": [
+   "hrwuvirafighting",
+   "ukeritreavisa",
+   "kinshasandobo700",
+   "hcadpolls7pm",
+   "burnatiakolahello",
+   "nigeriacrypto3",
+   "mambasaadf219",
    "ghanaremit78",
    "hisdtsusurvey",
    "houstonstormsun",
@@ -28506,6 +28688,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriacrypto3",
    "operapaidabroad",
    "diasporainvesting",
    "ghanaremit78",
@@ -28648,6 +28831,7 @@
    "ford"
   ],
   "houston": [
+   "hcadpolls7pm",
    "houstonstormsun",
    "hisdtsusurvey",
    "hisdgradingdec",
@@ -28799,6 +28983,10 @@
    "foofighters"
   ],
   "world": [
+   "mambasaadf219",
+   "kinshasandobo700",
+   "ukeritreavisa",
+   "hrwuvirafighting",
    "tshisekediparispeace",
    "germanvisaabuja",
    "tinuburally300",
@@ -29193,6 +29381,7 @@
    "rtxspark"
   ],
   "culture": [
+   "burnatiakolahello",
    "remawizkidchart",
    "kalambaybisengo",
    "davidoperuzzi30m",
@@ -30313,6 +30502,13 @@
   "diasporainvesting": 1,
   "operapaidabroad": 1,
   "remawizkidchart": 1,
-  "tshisekediparispeace": 1
+  "tshisekediparispeace": 1,
+  "hrwuvirafighting": 1,
+  "ukeritreavisa": 1,
+  "kinshasandobo700": 1,
+  "hcadpolls7pm": 1,
+  "burnatiakolahello": 1,
+  "nigeriacrypto3": 1,
+  "mambasaadf219": 1
  }
 }
