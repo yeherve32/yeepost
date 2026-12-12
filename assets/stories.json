@@ -1,5 +1,205 @@
 {
  "articles": {
+  "tshisekedination": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "On Monday, Tshisekedi Faces Congress \u2014 and a Country at War \u2014 for His State of the Nation",
+   "dek": "President F\u00e9lix Tshisekedi delivers his annual address to both chambers on December 14, a day before the parliamentary session closes, with the eastern war, Ebola and the peace processes at the top of the country's ledger.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/F%C3%A9lix_Tshisekedi_%26_Denis_Sassou-Nguesso.jpg/960px-F%C3%A9lix_Tshisekedi_%26_Denis_Sassou-Nguesso.jpg",
+   "alt": "President F\u00e9lix Tshisekedi of Congo",
+   "cap": "President F\u00e9lix Tshisekedi. Photograph: VOA / Ars\u00e8ne S\u00e9verin, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi will address both chambers of parliament, sitting together in Congress at the Palais du Peuple, on Monday, December 14, for his annual State of the Nation speech, Senate President Jean-Michel Sama Lukonde announced on Friday. The address comes a day before the September ordinary session closes on December 15, as the constitution provides.",
+    "It will be Tshisekedi's third such speech of his second term and his eighth since taking office. The contents have not been published, but Congolese reporting expects the president to address the security and humanitarian crisis in the east \u2014 where the state of siege has just been extended again \u2014 the Washington and Doha peace processes, the Ebola outbreak that has passed 13,000 cases, and the recent reorganisation of the army command into three operational zones.",
+    "For Congolese in Houston, the speech is the year's clearest signal of where Kinshasa says the country is going: whether peace talks are moving, whether the economy can carry families at home, and what the government asks of its diaspora. YEE Post will report what the president actually says on Monday."
+   ],
+   "src": "Reporting summarized from Actualite.cd via Congo24 and BETO, Dec. 12, 2026.",
+   "url": "https://beto.cd/rdc-tshisekedi-prononcera-lundi-son-discours-sur-letat-de-la-nation-devant-le-congres/",
+   "audio": "https://audio.yeepost.com/tshisekedination.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedination.mp3"
+  },
+  "monarchsurveillance": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 Diaspora Practical",
+   "title": "A Camera in the Therapy Room: Houston Families Face a Mid-Year Move Over Texas Surveillance Rules",
+   "dek": "The Monarch School in West Houston says it cannot accept new state rules requiring video and audio recording across campus \u2014 so district-placed special-education students must find another school by January 1, or pay roughly $53,000 a year themselves.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Houston_TFA_students.jpg/960px-Houston_TFA_students.jpg",
+   "alt": "Students in Houston",
+   "cap": "Students in Houston. Photograph: Meghan, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Several Houston-area families whose children attend The Monarch School and Institute, a private day school in West Houston, are facing a mid-year school change after the school told parents it will stop participating as a Texas Education Agency-approved nonpublic placement on January 1, 2027. Under federal disability law, districts that cannot meet a student's complex needs may place the student at such a school and cover tuition.",
+    "Monarch says updated state rules, adopted October 4, require video and audio surveillance in all areas accessible to district-placed students \u2014 classrooms, therapy rooms, coaches' offices and outdoor spaces, and audio recording inside restrooms when a student needs staff assistance, according to an October 23 teleconference with state officials. The school says recording counselling and therapy sessions raises confidentiality, privacy and professional-ethics problems it cannot accept.",
+    "Families may keep their children at Monarch as private-pay students with a 20 to 25 percent spring tuition discount, but annual tuition averages about $53,000, and students who stay that way would leave the federally mandated individualised education programme process. For immigrant families already navigating special education in a second language, the choice between privacy and a funded placement is now a January deadline."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 11-12, 2026.",
+   "url": "https://fox26houston.com/news/houston-area-families-face-mid-year-school-transition-amid-monarch-school-tea-surveillance-standoff",
+   "audio": "https://audio.yeepost.com/monarchsurveillance.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monarchsurveillance.mp3"
+  },
+  "congostadiuminspect": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "sports",
+   "kicker": "Africa \u00b7 Congo \u00b7 Sports",
+   "title": "Two Players Dead in Five Days: Congo Will Inspect All Eight League Stadiums",
+   "dek": "After collapses in Kisangani and Lubumbashi killed Shekina Wankina Nsimba and Malumalu Ngiamba, the football federation and the Health Ministry will check medical cover at every national-league ground \u2014 ambulances, defibrillators and first-aid posts included.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/Stade_de_l%27Unit%C3%A9_d%27Uvira.jpg",
+   "alt": "A football stadium in Congo",
+   "cap": "The Stade de l'Unit\u00e9 in Uvira, Congo. Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's football federation, FECOFA, and the Ministry of Health will jointly inspect the eight stadiums approved for national competitions, the sports ministry announced in Kinshasa on December 10. The decision follows the deaths of two players during matches in less than ten days.",
+    "Shekina Wankina Nsimba collapsed on December 3 during a second-division match in Kisangani. Five days later, on December 8, 22-year-old FC Lubumbashi Sport defender Malumalu Ngiamba collapsed about fifteen minutes into a top-flight match against CS Don Bosco at the TP Mazembe Stadium in Lubumbashi and was pronounced dead on arrival at Sendwe Hospital. Investigations into both deaths are ongoing and no official cause has been announced for either.",
+    "The inspection mission \u2014 health officials, FECOFA, the sports secretariat and the sports-medicine centre \u2014 is to assess emergency response at each ground, with more medical ambulances, mandatory defibrillators, first-aid posts closer to the pitch and stricter medical monitoring of players among the planned measures. For families who send sons to academies dreaming of Europe, the question is now basic: when a player falls, is help already there?"
+   ],
+   "src": "Reporting summarized from Benin Web TV and News Boulevard, Dec. 10-11, 2026.",
+   "url": "https://beninwebtv.bj/en/dr-congo-to-inspect-eight-stadiums-following-deaths-of-two-footballers/",
+   "audio": "https://audio.yeepost.com/congostadiuminspect.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congostadiuminspect.mp3"
+  },
+  "congoegyptports": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Africa \u00b7 Congo",
+   "title": "Kinshasa Signs Port Deals With Egypt \u2014 and Studies the 350 Kilometres to Matadi",
+   "dek": "Transport ministers Jean-Pierre Bemba and Kamel El-Wazir signed two memorandums on maritime transport and port infrastructure, covering training, digital links between ports and ship inspections, with feasibility studies for the Kinshasa\u2013Matadi corridor.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Matadi_harbour_%26_Congo_river_by_night_%2820626303603%29.jpg/960px-Matadi_harbour_%26_Congo_river_by_night_%2820626303603%29.jpg",
+   "alt": "Matadi harbour and the Congo River at night",
+   "cap": "Matadi harbour and the Congo River by night. Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo and Egypt signed two memorandums of understanding on maritime transport and port infrastructure in Kinshasa on December 10, Congolese and Egyptian reporting said. The documents were signed by Deputy Prime Minister for Transport Jean-Pierre Bemba and his Egyptian counterpart Kamel El-Wazir.",
+    "The agreements cover training of port personnel, exchange of technical and administrative expertise, electronic links between the two countries' port information systems, sharing of information on maritime transport and port operations, and cooperation on port state control \u2014 the inspection of foreign ships in port. A joint technical group is to study improving navigation and transport between Kinshasa and Matadi, about 350 kilometres apart, including river rehabilitation against a multimodal alternative of roads, rail and logistics hubs.",
+    "No implementation timetable or funding has been published, so the deals are a framework, not yet construction. But for a landlocked capital whose imports crawl up from Matadi, and for diaspora families whose remittances pay the price of every delay, the corridor between the river port and Kinshasa is where Congolese trade is won or lost."
+   ],
+   "src": "Reporting summarized from DeskEco via COP.cd and Africa Business Insight, Dec. 10-12, 2026.",
+   "url": "https://www.africabusinessinsight.com/dr-congo-and-egypt-agree-to-strengthen-port-operations-and-staff-training/",
+   "audio": "https://audio.yeepost.com/congoegyptports.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoegyptports.mp3"
+  },
+  "mbatapetition300k": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Diaspora",
+   "title": "300,000 Signatures by Christmas: The Ruling Coalition Petitions for a New Constitution \u2014 and Asks the Diaspora to Sign",
+   "dek": "Union Sacr\u00e9e permanent secretary Andr\u00e9 Mbata launched the signature drive under the November referendum law, calling on provinces and Congolese abroad, including in the United States, to join a petition that would go to the president at the Palais de la Nation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Boulevard_Lumumba.jpg/960px-Boulevard_Lumumba.jpg",
+   "alt": "Boulevard Lumumba in Kinshasa",
+   "cap": "Boulevard Lumumba in Kinshasa. Photograph: Lingabo, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The campaign to change Congo's constitution has entered its mobilisation phase. Andr\u00e9 Mbata Mangu, permanent secretary of the ruling Union Sacr\u00e9e de la Nation, launched a signature-collection drive in Kinshasa on December 6 for a petition in favour of constitutional change, with a target of at least 300,000 signatures in the capital alone before Christmas.",
+    "The coalition rests its case on article 7 of the referendum law promulgated on November 9, which allows a petition of at least 250,000 people to ask the president to open reflection on a new constitution or on modifying certain provisions. Mbata called on member parties, the provinces and the Congolese diaspora \u2014 with Union Sacr\u00e9e structures named in South Africa, the United States, Canada, France, the Benelux countries, Zambia and Uganda \u2014 to collect lists recording each signatory's name, date of birth, profession, nationality, address and voter-card or passport number, for deposit at the Palais de la Nation.",
+    "Collecting signatures is not itself a constitutional change; any change must still pass through the institutional procedures the law provides. But the drive, launched while the east is at war, tells Congolese abroad that Kinshasa wants their names on the question \u2014 and asks them to decide what a new fundamental law should protect."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Digital Congo and Le Potentiel, Dec. 6-7, 2026.",
+   "url": "https://www.reporter.cd/rdc-lunion-sacree-lance-une-petition-en-faveur-du-changement-de-la-constitution/",
+   "audio": "https://audio.yeepost.com/mbatapetition300k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mbatapetition300k.mp3"
+  },
+  "nigeriastocks1384": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Africa \u00b7 Nigeria",
+   "title": "Five Red Days in Lagos: Nigerian Stocks Lose \u20a613.84 Trillion in a Week",
+   "dek": "The All-Share Index closed Friday at 226,518 points, down 5.93 percent from the previous Friday, as Dangote Refinery, Dangote Cement, BUA Cement and MTN Nigeria led the sell-off \u2014 though the market is still up about 45 percent this year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Stock-exchange-trading-floor.jpg/960px-Stock-exchange-trading-floor.jpg",
+   "alt": "A stock exchange trading floor",
+   "cap": "A stock-exchange trading floor. Photograph: S.aderogba, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Nigeria's stock market suffered its fourth consecutive weekly decline, with the All-Share Index falling 5.93 percent over the week to close Friday, December 11, at 226,518.38 points \u2014 its fifth straight down day. Market capitalisation fell 5.92 percent to \u20a6220.078 trillion, a loss of about \u20a613.84 trillion from the previous Friday's \u20a6233.921 trillion.",
+    "The selling concentrated in the market's giants: Dangote Refinery fell 11.8 percent on the week, Dangote Cement 10.0 percent, BUA Cement 9.4 percent and MTN Nigeria 5.5 percent, while the naira weakened against major currencies despite $1.18 billion of central-bank foreign-exchange intervention. Friday's session alone took another \u20a6785 billion off listed values.",
+    "The rout trims, but does not erase, a strong year: the index's year-to-date return stands near 45.6 percent. For Nigerians in Houston holding shares back home or planning December investments, the week is a reminder that Lagos can give back a month of gains in five sessions."
+   ],
+   "src": "Reporting summarized from Nairametrics data via Financial Watch Nigeria and theGBJournal, Dec. 11-12, 2026.",
+   "url": "https://financialwatchngr.com/2026/12/12/nigerian-stock-market-loses-n13-84-trillion-five-sessions-december-11-2026/",
+   "audio": "https://audio.yeepost.com/nigeriastocks1384.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriastocks1384.mp3"
+  },
+  "nbcabsatanzania": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAR ES SALAAM, TANZANIA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Africa \u00b7 Tanzania",
+   "title": "Absa Folds Its Two Tanzanian Banks Into One \u2014 the Country's Third-Largest Lender",
+   "dek": "National Bank of Commerce will acquire Absa Bank Tanzania's staff, loans, deposits, branches and ATMs under a deal signed December 11, creating a bank with about $3.5 billion in assets, to close in the second half of 2027 if regulators approve.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/National_Bank_of_Commerce_building_in_Dar_es_Salaam_2012.jpg/960px-National_Bank_of_Commerce_building_in_Dar_es_Salaam_2012.jpg",
+   "alt": "The National Bank of Commerce building in Dar es Salaam",
+   "cap": "The National Bank of Commerce building in Dar es Salaam in 2012. Photograph: Development Planning Unit, University College London, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "National Bank of Commerce and Absa Bank Tanzania, both members of South Africa's Absa Group, signed a sale and purchase agreement on December 11 under which NBC will acquire Absa Bank Tanzania's business \u2014 its staff, customer loans and deposits, branches and ATMs. The combined lender would hold about 8.65 trillion Tanzanian shillings, roughly $3.5 billion, in assets, making it Tanzania's third-largest bank behind CRDB and NMB.",
+    "Absa Group owns 55 percent of NBC, alongside the Tanzanian government at 30 percent and the International Finance Corporation at 15 percent, and wholly owns Absa Bank Tanzania; the purchase price was not disclosed. NBC is to offer jobs to all Absa Bank Tanzania employees on terms no less favourable overall, and the two banks will operate separately until completion, so customers need take no action.",
+    "Completion is expected in the second half of 2027, subject to regulatory approvals. For East Africans in the diaspora sending money home, consolidation of this size usually means one bigger network of branches and agents \u2014 and a test of whether service improves with scale."
+   ],
+   "src": "Reporting summarized from Absa Group and Reuters, Dec. 11, 2026.",
+   "url": "https://www.absa.africa/media-statements/2026/national-bank-of-commerce-to-acquire-the-business-of-absa-bank-tanzania-creating-a-stronger-larger-bank-2/",
+   "audio": "https://audio.yeepost.com/nbcabsatanzania.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nbcabsatanzania.mp3"
+  },
+  "laflock138": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES, CALIFORNIA",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Diaspora Practical \u00b7 Immigration",
+   "title": "Los Angeles Votes 14\u20130 to Take Down Its 138 Flock Plate Cameras",
+   "dek": "The city council asked the police commission to sign no new Flock contracts and to produce a removal plan, and asked the city attorney whether the company's data sharing broke Los Angeles's sanctuary ordinance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/ALPR_License_Plate_Reader_Cameras_Pensacola_Florida_%2827910151545%29.jpg/960px-ALPR_License_Plate_Reader_Cameras_Pensacola_Florida_%2827910151545%29.jpg",
+   "alt": "License plate reader cameras",
+   "cap": "License-plate reader cameras in Pensacola, Florida (file photograph). Photograph: Tony Webster, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Los Angeles City Council voted 14\u20130 on December 9 to request that the Board of Police Commissioners enter no new contracts or pilot programmes with Flock Safety and take down all of the company's automated license-plate readers in the city. Councilmember Ysabel Jurado led the effort, citing concerns that the cameras collect vehicle data on residents regardless of criminal activity and could undermine immigrant protections and privacy.",
+    "The council instructed the Los Angeles Police Department to report on its Flock contracts, the scope of data collection and sharing, camera locations, and any data access by outside agencies including federal entities, and to produce a plan and timeline for removing the 138 pole-mounted cameras. It also asked the city attorney to determine whether Flock's data sharing violated the city's sanctuary ordinance. The police commission suspended Flock deployments in July amid oversight concerns, and the department said it stopped working with the company that month.",
+    "The vote is a request to the commission, which controls the contracts, not itself a removal order \u2014 the cameras remain up while reports are prepared. For immigrant drivers far beyond Los Angeles, the fight is over a simple question: who else can see where your car has been?"
+   ],
+   "src": "Reporting summarized from MyNewsLA / City News Service, Dec. 9-11, 2026.",
+   "url": "https://mynewsla.com/government/2026/12/09/la-city-council-calls-for-flock-safety-cameras-to-be-taken-down/",
+   "audio": "https://audio.yeepost.com/laflock138.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/laflock138.mp3"
+  },
   "congostateofsiege15": {
    "time": "3:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
@@ -25082,6 +25282,14 @@
  },
  "lists": {
   "top": [
+   "tshisekedination",
+   "monarchsurveillance",
+   "congostadiuminspect",
+   "congoegyptports",
+   "mbatapetition300k",
+   "nigeriastocks1384",
+   "nbcabsatanzania",
+   "laflock138",
    "congostateofsiege15",
    "mixedstatushousing",
    "anzuluniburundi",
@@ -25984,6 +26192,7 @@
    "scotus"
   ],
   "politics": [
+   "laflock138",
    "mixedstatushousing",
    "venezuelantpsstay",
    "visavettingeo",
@@ -26234,6 +26443,9 @@
    "envoys"
   ],
   "business": [
+   "nbcabsatanzania",
+   "nigeriastocks1384",
+   "congoegyptports",
    "kinshasapowerdays",
    "kamoa213",
    "kenyauustrade",
@@ -26352,6 +26564,7 @@
    "ford"
   ],
   "houston": [
+   "monarchsurveillance",
    "greenspointmail",
    "ricemilitarymother",
    "houstonrainweekend",
@@ -26490,6 +26703,8 @@
    "foofighters"
   ],
   "world": [
+   "mbatapetition300k",
+   "tshisekedination",
    "hautuelehiv1185",
    "anzuluniburundi",
    "congostateofsiege15",
@@ -26806,6 +27021,7 @@
    "world1"
   ],
   "sports": [
+   "congostadiuminspect",
    "fecofawomenleague",
    "cekingsemifinal",
    "akwuegbunff",
@@ -27878,6 +28094,14 @@
   "kinshasapowerdays": 1,
   "hautuelehiv1185": 1,
   "fecofawomenleague": 1,
-  "unikinwomentribune": 1
+  "unikinwomentribune": 1,
+  "tshisekedination": 1,
+  "monarchsurveillance": 1,
+  "congostadiuminspect": 1,
+  "congoegyptports": 1,
+  "mbatapetition300k": 1,
+  "nigeriastocks1384": 1,
+  "nbcabsatanzania": 1,
+  "laflock138": 1
  }
 }
