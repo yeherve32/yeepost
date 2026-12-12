@@ -1,5 +1,205 @@
 {
  "articles": {
+  "kigaliwashington": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KIGALI, RWANDA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Rwanda \u00b7 Washington",
+   "title": "Kigali Tells Washington to Enforce the Congo Deal Evenly, as the FDLR Row Deepens",
+   "dek": "Rwanda's foreign minister said Kinshasa has not neutralized the FDLR in twelve months and accused the United States of pressuring Kigali harder than Congo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kigali_city.jpg/960px-Kigali_city.jpg",
+   "alt": "Kigali, capital of Rwanda",
+   "cap": "Kigali, Rwanda. Photograph: GATETE Pacifique, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Rwanda's foreign minister, Olivier Nduhungirehe, called on the United States on Friday to ensure balanced implementation of the agreement Kigali and Kinshasa reached on December 4, 2025, accusing Congo of failing to act against the FDLR armed group. In an Al Jazeera interview broadcast December 11, he said Congo had not fulfilled its commitment over the past twelve months to neutralize the FDLR, which Kigali accuses of cooperating with Congolese forces.",
+    "Nduhungirehe criticized U.S. sanctions imposed in 2026 on the Rwanda Defence Force and four senior officers, whom Washington accused of supporting the AFC/M23 movement, now the Front for the Refoundation of the Nation. The absence of comparable pressure on Kinshasa, he argued, weakens Washington's role as mediator. Rwanda says it will lift its defensive measures once the FDLR threat is neutralized.",
+    "He proposed three parallel tracks: implementing the Kigali-Kinshasa agreement, concluding the Doha negotiations between Congo's government and the FRN, and holding a Congolese national dialogue on governance. Kinshasa, for its part, says it has repatriated 218 FDLR fighters since December 2025, out of 806 people taken into its care. For Congolese families in Houston watching the peace process, the dispute is over who moves first \u2014 and who Washington holds to account."
+   ],
+   "src": "Reporting summarized from Afreeque and The New Times, Dec. 11, 2026.",
+   "url": "https://afreeque.com/en/news/kigali-urges-washington-to-enforce-peace-agreement-with-kinshasa",
+   "audio": "https://audio.yeepost.com/kigaliwashington.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kigaliwashington.mp3"
+  },
+  "houstonloadlaw": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 City Hall \u00b7 Roads",
+   "title": "Tie It Down or Pay Up: Houston's New Load Law Gives Drivers 120 Days Before Tickets",
+   "dek": "The unanimous ordinance makes unsecured cargo in a truck bed or trailer a city offense, with fines up to $500 \u2014 and a warning-first grace period.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Eastex_Freeway_US59_Facing_South_-_Houston_Skyline_Aerial_%2829753056708%29.jpg/960px-Eastex_Freeway_US59_Facing_South_-_Houston_Skyline_Aerial_%2829753056708%29.jpg",
+   "alt": "The Eastex Freeway facing the Houston skyline",
+   "cap": "The Eastex Freeway facing south toward the Houston skyline. Photograph: formulanone, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Houston City Council has unanimously approved an ordinance making it unlawful to carry unsecured items in the unenclosed area of a vehicle or trailer, ABC13 Houston reported this week. The measure, introduced in July by Council Member Willie Davis, targets furniture and other large items that can fly from pickup beds onto Houston roads, though its language applies to any load regardless of weight.",
+    "Drivers who leave loose items unsecured risk a fine of up to $500. Council members debated how far the rule reaches \u2014 one summed it up by saying anything in the back of a truck that could fly out, from a soccer ball to a banana in a grocery bag, should be secured \u2014 while others questioned whether a city rule was needed on top of existing state law on loose cargo.",
+    "The council added a 120-day grace period before enforcement, during which Houston police will issue warnings rather than citations to educate drivers. For Houston families who haul furniture, building materials or market goods in open trucks, the practical message is simple: buy straps, a net or a tarp now, because the warning period will end."
+   ],
+   "src": "Reporting summarized from ABC13 Houston and the City of Houston, Dec. 9-11, 2026.",
+   "url": "https://feed.lakeconroe.com/2026/12/10/new-houston-ordinance-requires-drivers-to-secure-loose-items-in-vehicles/",
+   "audio": "https://audio.yeepost.com/houstonloadlaw.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonloadlaw.mp3"
+  },
+  "abujalokojachristmas": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA, NIGERIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Diaspora Travel",
+   "title": "Christmas on the Abuja-Lokoja Road: Nigeria Orders Barriers Down and Bad Sections Patched First",
+   "dek": "Works Minister David Umahi told highway contractors to stop permanent construction and make every lane motorable before the festive rush.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Heavy_traffic_in_Lagos.jpg/960px-Heavy_traffic_in_Lagos.jpg",
+   "alt": "Heavy traffic on a Nigerian road",
+   "cap": "Heavy traffic in Lagos, Nigeria. Photograph: Koutchika Lihouenou Gaspard, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Nigeria's Minister of Works, David Umahi, on Friday directed contractors on federal highways to remove construction barriers and carry out temporary repairs on failed sections ahead of the Christmas travel rush, ThisDay reported. Inspecting the Abuja-Lokoja-Benin corridor, Umahi ordered firms to suspend permanent construction and concentrate on making all lanes motorable, warning that contractors who block highways unnecessarily could face arrest for economic sabotage.",
+    "Concrete sections cured for at least fourteen days \u2014 about 85 percent of full strength \u2014 must be opened to traffic, and failed spots patched with stone base and asphalt binder at government expense. Federal controllers in the capital territory and Kogi State were told to work with the Federal Road Safety Corps to stop motorists driving against traffic on the Abuja-Lokoja road, a corridor notorious for gridlock.",
+    "The order follows President Bola Tinubu's release of 130 billion naira earlier this month for emergency repairs on failed federal highways, alongside a 50 percent Yuletide rail fare discount. For Nigerians flying home from Houston and elsewhere for Christmas, the test will be whether the Abuja-Lokoja journey \u2014 often the hardest leg of the trip home \u2014 actually moves this year."
+   ],
+   "src": "Reporting summarized from ThisDay and Essential News Nigeria, Dec. 11, 2026.",
+   "url": "https://thisday.com.ng/christmas-umahi-directs-contractors-to-remove-road-barriers-fix-bad-sections/",
+   "audio": "https://audio.yeepost.com/abujalokojachristmas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/abujalokojachristmas.mp3"
+  },
+  "ethiopialand": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ADDIS ABABA, ETHIOPIA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Ethiopia \u00b7 Land",
+   "title": "After Fifty Years, Ethiopia Opens Its Land to Private Ownership",
+   "dek": "The constitutional amendment ends exclusive state ownership of rural and urban land \u2014 but the rules that decide who can own what are still to be written.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Addis_Ababa_City_in_Ethiopia.jpg/960px-Addis_Ababa_City_in_Ethiopia.jpg",
+   "alt": "Addis Ababa, capital of Ethiopia",
+   "cap": "Addis Ababa, Ethiopia. Photograph: Ninaras, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Ethiopia's parliament has approved a constitutional amendment allowing rural and urban land to be held under private, communal or state ownership, ending a policy that has governed land tenure for more than five decades, the Ethiopian Business Review and Addis Standard reported. The change, approved December 3, replaces the provision that vested land ownership exclusively in the state and the peoples of Ethiopia \u2014 a framework dating to the 1975 land nationalization and retained in the 1995 constitution.",
+    "The amendment is part of a wider overhaul: it moves Ethiopia to an executive presidency, removes the constitutional right of secession, and creates a Federal Constitutional Court. On land, it requires advance payment of adequate compensation when private property is expropriated for public purposes, and leaves the detailed tenure system to a future organic law.",
+    "What remains undecided matters most for ordinary families and for Ethiopians abroad hoping to buy property at home: how private titles will be issued, whether existing leasehold and rural holding rights convert automatically, whether foreign investors may own land, and how communal land will be protected. Until that law is written, private ownership is a constitutional promise, not yet a title deed."
+   ],
+   "src": "Reporting summarized from Ethiopian Business Review and Addis Standard, Dec. 3-11, 2026.",
+   "url": "https://ethiopianbusinessreview.net/parliament-ends-state-only-land-ownership-as-it-approves-constitutional-amendment/",
+   "audio": "https://audio.yeepost.com/ethiopialand.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ethiopialand.mp3"
+  },
+  "egyptimf23": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAIRO, EGYPT",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Business \u00b7 Egypt",
+   "title": "Egypt Clears the IMF's Final Reviews and Unlocks $2.3 Billion",
+   "dek": "The fund's board completed the last checks on two loan programs, bringing total IMF funding for Egypt to about $9.5 billion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Cairo%2C_Nile_River%2C_Gezira_Island%2C_Egypt.jpg/960px-Cairo%2C_Nile_River%2C_Gezira_Island%2C_Egypt.jpg",
+   "alt": "Cairo and the Nile River in Egypt",
+   "cap": "Cairo, the Nile River and Gezira Island, Egypt. Photograph: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The International Monetary Fund said on Friday it had cleared Egypt to access about $2.3 billion after its board completed the final reviews of two loan programs, Reuters reported. Egypt can draw about $1.5 billion under its Extended Fund Facility and about $800 million under the Resilience and Sustainability Facility, bringing total funding under the two arrangements to about $9.5 billion.",
+    "The decision comes four days before the main program expires on December 15, closing a reform program that has required Egypt to float its currency, cut subsidies and sell state assets. Reports say the government has no plan for now to seek a successor program, though there is no official statement on what follows.",
+    "For Egyptian families at home and abroad, the question is what the money buys: a stronger cushion for imports and debt payments, or continued pressure on prices and the pound. The final tranche ends the IMF's scheduled support \u2014 what replaces it will shape Egypt's economy in 2027."
+   ],
+   "src": "Reporting summarized from Reuters and EnterpriseAM, Dec. 11, 2026.",
+   "url": "https://www.reuters.com/world/africa/egypt-gains-access-23-billion-after-imf-completes-final-reviews-2026-12-12/",
+   "audio": "https://audio.yeepost.com/egyptimf23.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/egyptimf23.mp3"
+  },
+  "sudansanctions2841": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "UNITED NATIONS",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Sudan \u00b7 United Nations",
+   "title": "The Security Council Extends Sudan Sanctions for Two More Months \u2014 and No Wider",
+   "dek": "A U.S. push to expand the Darfur arms embargo nationwide was withdrawn after Russia threatened a veto; the existing measures now run to February 12.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Darfur_Crossing_River.jpg/960px-Darfur_Crossing_River.jpg",
+   "alt": "People crossing a river in Darfur, Sudan",
+   "cap": "Crossing a river in Darfur, Sudan. Photograph: Chansey, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The U.N. Security Council voted unanimously on Friday to extend Sudan's sanctions regime for two months, keeping the Darfur arms embargo and targeted asset freezes and travel bans in place until February 12, 2027, the Sudan Times and U.N. meeting records reported. The panel of experts assisting the sanctions committee keeps its mandate until March 12, 2027.",
+    "The narrow rollover came after the United States withdrew a proposal to expand the arms embargo to all of Sudan and add drone restrictions, in the face of a threatened Russian veto. It is the third consecutive short technical extension since September, a sign of how divided the council remains as Sudan's war spreads far beyond Darfur, where the 2005 sanctions regime was created.",
+    "Sudan's ambassador welcomed the outcome, saying Khartoum had advocated a rollover without expansion from the start, while urging stronger enforcement against foreign suppliers of weapons and drones to the Rapid Support Forces. For Sudanese families in the diaspora, the vote keeps the existing tools in place \u2014 and postpones, again, the argument over whether they are enough."
+   ],
+   "src": "Reporting summarized from The Sudan Times, Sudan Now and U.N. Security Council records, Dec. 11, 2026.",
+   "url": "https://thesudantimes.com/sudan/russian-veto-threat-derails-us-push-for-sudan-drone-sanctions/",
+   "audio": "https://audio.yeepost.com/sudansanctions2841.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudansanctions2841.mp3"
+  },
+  "cubasafepassage": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HAVANA, CUBA",
+   "cat": "world",
+   "kicker": "World \u00b7 Cuba \u00b7 Washington",
+   "title": "Cuban Leaders Are Asking Washington for Safe Passage, a U.S. Official Says",
+   "dek": "Fox News and the New York Times report exile offers to senior figures as the threat of U.S. military intervention grows; Havana dismisses the reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Havana_-_Malecon_and_El_Morro.jpg/960px-Havana_-_Malecon_and_El_Morro.jpg",
+   "alt": "The Malecon and El Morro in Havana, Cuba",
+   "cap": "The Malecon and El Morro, Havana, Cuba. Photograph: Detroit Publishing Company, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Members of Cuba's leadership have approached Washington about helping them leave the country safely, a U.S. official told Fox News Digital on Friday, as the threat of U.S. military intervention grows amid Cuba's deepening economic and humanitarian crisis. The official's account followed New York Times reporting that the Trump administration has pressed as many as six senior Cuban figures to relinquish power and go into exile in Turkey.",
+    "Among those reportedly offered an exit are President Miguel D\u00edaz-Canel, former leader Ra\u00fal Castro, 95, and his grandson Ra\u00fal Guillermo Rodr\u00edguez Castro, who has held talks with senior Trump administration officials. The Atlantic reported Friday that plans for potential U.S. military action aimed at regime change in Cuba are awaiting approval.",
+    "Cuba's deputy foreign minister, Carlos Fern\u00e1ndez de Coss\u00edo, dismissed the relocation reports on Friday. For Cuban families in Houston and across the diaspora, the reports raise the oldest question in exile politics \u2014 whether change in Havana will come by negotiation, departure or force \u2014 with no confirmed answer yet."
+   ],
+   "src": "Reporting summarized from Fox News Digital and The New York Times, Dec. 11, 2026.",
+   "url": "https://foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+   "audio": "https://audio.yeepost.com/cubasafepassage.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cubasafepassage.mp3"
+  },
+  "scotusprosecutors": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Supreme Court \u00b7 Prosecutors",
+   "title": "The Supreme Court Will Decide Whether Trump Can Keep Unconfirmed Prosecutors in Charge",
+   "dek": "The justices took up the acting U.S. attorney workaround in Nevada and New York, a test of Senate confirmation itself.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/United_States_Supreme_Court_Columns_2022_%2851968048153%29.jpg/960px-United_States_Supreme_Court_Columns_2022_%2851968048153%29.jpg",
+   "alt": "Columns of the United States Supreme Court building",
+   "cap": "Columns of the U.S. Supreme Court building, Washington. Photograph: Anthony Quintano, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Supreme Court agreed on Friday to decide whether the Trump administration improperly bypassed Senate confirmation to keep loyalists in charge of U.S. attorneys' offices, CNN and USA Today reported. The cases concern Sigal Chattah in Nevada and John Sarcone in northern New York, whose appointments lower courts ruled unlawful.",
+    "Federal law allows interim appointments of 120 days. After those periods expired, the Justice Department kept both prosecutors in place by moving them into first-assistant roles with full authority under the Federal Vacancies Reform Act. The Second and Ninth Circuits held that only someone already serving as first assistant before a vacancy arises can step up that way.",
+    "The court is expected to hear arguments next year, with a decision by summer 2027. The ruling will define how much leeway any president has to staff the nation's 93 U.S. attorney offices \u2014 the offices that bring federal cases in Houston and every other district \u2014 without the Senate's consent."
+   ],
+   "src": "Reporting summarized from CNN and USA Today, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/supreme-court-prosecutors-trump-senate-confirmation-us-attorneys?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/scotusprosecutors.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/scotusprosecutors.mp3"
+  },
   "milwaukeetargeted": {
    "time": "9:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 9:00 PM CST",
@@ -23907,6 +24107,14 @@
  },
  "lists": {
   "top": [
+   "kigaliwashington",
+   "houstonloadlaw",
+   "abujalokojachristmas",
+   "ethiopialand",
+   "egyptimf23",
+   "sudansanctions2841",
+   "cubasafepassage",
+   "scotusprosecutors",
    "milwaukeetargeted",
    "obirivers",
    "kenyajamhuri",
@@ -24762,6 +24970,7 @@
    "scotus"
   ],
   "politics": [
+   "scotusprosecutors",
    "senateshutdownpass",
    "milwaukeetargeted",
    "trumppolls",
@@ -25004,6 +25213,7 @@
    "envoys"
   ],
   "business": [
+   "egyptimf23",
    "botswanasolar",
    "ghanafidelityipo",
    "principal401koutage",
@@ -25115,6 +25325,7 @@
    "ford"
   ],
   "houston": [
+   "houstonloadlaw",
    "greenspointshooting",
    "organdonationtexas",
    "baytownflocklicense",
@@ -25245,6 +25456,11 @@
    "foofighters"
   ],
   "world": [
+   "cubasafepassage",
+   "sudansanctions2841",
+   "ethiopialand",
+   "abujalokojachristmas",
+   "kigaliwashington",
    "trachomafund",
    "kenyajamhuri",
    "obirivers",
@@ -26562,6 +26778,14 @@
   "nubiancathedral": 1,
   "blackchallengetrophy": 1,
   "trachomafund": 1,
-  "senateshutdownpass": 1
+  "senateshutdownpass": 1,
+  "kigaliwashington": 1,
+  "houstonloadlaw": 1,
+  "abujalokojachristmas": 1,
+  "ethiopialand": 1,
+  "egyptimf23": 1,
+  "sudansanctions2841": 1,
+  "cubasafepassage": 1,
+  "scotusprosecutors": 1
  }
 }
