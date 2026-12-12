@@ -1,5 +1,180 @@
 {
  "articles": {
+  "visawagerules": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Jobs",
+   "title": "Hiring a Foreign Professional Just Got Pricier: New U.S. Visa Wage Rules Raise Every Salary Floor",
+   "dek": "The Labor Department published higher prevailing-wage levels Friday for H-1B and employment-based green cards, effective February 9, 2027 \u2014 higher pay for those hired, a higher bar to get hired.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Brazil%2C_Iceland%2C_UK%2C_US_passport_stamps.jpg/960px-Brazil%2C_Iceland%2C_UK%2C_US_passport_stamps.jpg",
+   "alt": "Passport stamps including a U.S. stamp",
+   "cap": "Passport stamps. Photograph: Jon Evans, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The U.S. Department of Labor published a final regulation Friday raising the prevailing-wage levels employers must meet when recruiting foreign professionals, People Daily and Kenyan diaspora outlets reported. The change covers the H-1B temporary work visa and the EB-2 and EB-3 employment-based immigration categories, as well as the H-1B1 and E-3 programmes for Chilean, Singaporean and Australian nationals.",
+    "All four wage levels rise sharply: the entry level moves from the 17th to the 34th percentile of local pay for the occupation, the second from the 34th to the 52nd, the third from the 50th to the 70th, and the highest from the 67th to the 88th. The department said the revised methodology better aligns the levels with statutory requirements and reduces incentives to employ foreign workers at below-market wages.",
+    "For Houston's diaspora \u2014 nurses, engineers, teachers and tech workers sponsored by employers \u2014 the rule cuts both ways. Those who secure sponsorship must be offered higher salaries, but employers face higher costs and may sponsor fewer people. The rule takes effect February 9, 2027, and applies prospectively to wage determinations and labor condition applications filed on or after that date; it does not automatically raise the pay of people already working in the United States."
+   ],
+   "src": "Reporting summarized from People Daily, Diaspora Messenger and the U.S. Department of Labor final rule, Dec. 11, 2026.",
+   "url": "https://peopledaily.digital/news/kenyans-seeking-us-jobs-face-new-salary-requirements-as-trump-changes-visa-rules",
+   "audio": "https://audio.yeepost.com/visawagerules.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/visawagerules.mp3"
+  },
+  "gaviebola50": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Africa \u00b7 Health",
+   "title": "Another $50 Million for Congo's Ebola Fight: Gavi Doubles Its Pledge as Cases Pass 13,000",
+   "dek": "The vaccine alliance said Friday it will commit an additional $50 million, matching its May pledge, while reversing last year's vaccine funding cuts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ebola_Vaccine_Study_%2833741869252%29.jpg/960px-Ebola_Vaccine_Study_%2833741869252%29.jpg",
+   "alt": "An Ebola vaccine study",
+   "cap": "An Ebola vaccine study. Photograph: NIAID, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Gavi, the global vaccine alliance, will commit an additional $50 million to support the response to the Ebola outbreak in the Democratic Republic of Congo, Reuters reported Friday. Together with the $50 million it pledged in May, the money will support vaccine access in Congo as the alliance looks to reverse last year's cutback in critical vaccine programmes.",
+    "The pledge lands as Congo's confirmed Ebola cases pass 13,000, with 6,495 deaths recorded, health authorities said overnight into Friday \u2014 the country's largest outbreak on record and its seventeenth overall. Fighting in the east continues to hinder tracking patients and reaching treatment centers.",
+    "For Congolese families in Houston watching relatives in Ituri and North Kivu, vaccine funding is only half the equation: doses still have to reach clinics in conflict zones. The United States this week renewed its Ebola entry order for another 30 days, keeping restrictions on travelers who have been in Congo."
+   ],
+   "src": "Reporting summarized from Reuters via CNBC Africa and Medical Xpress, Dec. 11, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/gavi-pledges-50-million-more-ebola-congo-it-reverses-vaccine-funding-cuts-2026-12-11/",
+   "audio": "https://audio.yeepost.com/gaviebola50.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gaviebola50.mp3"
+  },
+  "kenyahealthdeal": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI, KENYA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Health \u00b7 U.S. Policy",
+   "title": "Kenya's Court Kills the $2.45 Billion U.S. Health Deal Over Patient Data and Public Consent",
+   "dek": "Justice Patricia Nyaundi declared the five-year pact null and void with immediate effect, refusing a 30-day stay; the government says it will appeal.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Skyline_of_Nairobi_07.jpg/960px-Skyline_of_Nairobi_07.jpg",
+   "alt": "The Nairobi skyline",
+   "cap": "Nairobi, Kenya. Photograph: Cynthia Omondi, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Kenya's High Court has declared the country's bilateral health agreement with the United States unconstitutional, null and void with immediate effect, Health Policy Watch and CIDRAP reported this week. Justice Patricia Nyaundi ruled Tuesday that the five-year memorandum and its health data-sharing addendum violated Article 10 of Kenya's constitution on public participation, transparency and accountability, and failed data-protection requirements.",
+    "The deal, signed in December 2025 under the America First Global Health Strategy, committed the United States to up to $1.6 billion between 2026 and 2030 \u2014 mainly for HIV/AIDS, tuberculosis and malaria, maternal and child health, and outbreak surveillance \u2014 with Kenya adding roughly $850 million of its own spending. Civil society groups and Senator Okiya Omtatah challenged it, and implementation had been suspended since late 2025.",
+    "The court refused a 30-day stay, leaving funding for major disease programmes and thousands of health workers uncertain. Health Cabinet Secretary Aden Duale said the government will comply and consult the Attorney General on an appeal, while a U.S. State Department spokesman told the New York Times the administration remains committed to the health partnership. For Kenyan families in Houston, the ruling is about who controls medical data back home \u2014 and whether HIV funding keeps flowing."
+   ],
+   "src": "Reporting summarized from Health Policy Watch, CIDRAP and AVAC, Dec. 11, 2026.",
+   "url": "https://healthpolicy-watch.news/kenyas-high-court-rules-us-health-mou-is-unconstitutional/",
+   "audio": "https://audio.yeepost.com/kenyahealthdeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyahealthdeal.mp3"
+  },
+  "lawalsextortion": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "COLUMBIA, SOUTH CAROLINA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Diaspora \u00b7 Courts",
+   "title": "15 to 30 Years: Nigerian Man Pleads Guilty in Sextortion Scheme That Drove a U.S. Teen to His Death",
+   "dek": "Hassanbunhussein Abolore Lawal, extradited from Nigeria in 2025, admitted posing as a woman to extort 17-year-old Gavin Guffey, a state lawmaker's son.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Columbia%2C_SC_Skyline.jpg/960px-Columbia%2C_SC_Skyline.jpg",
+   "alt": "The Columbia, South Carolina skyline",
+   "cap": "Columbia, South Carolina. Photograph: Thomas Kirchel, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A Nigerian man has pleaded guilty in federal court in Columbia, South Carolina, to producing child sexual abuse material and cyberstalking resulting in death, Vanguard and the Associated Press reported Friday. Hassanbunhussein Abolore Lawal, 26, of Osun State, faces between 15 and 30 years in federal prison when he is sentenced in the coming months, U.S. Attorney Bryan Stirling said.",
+    "Prosecutors said Lawal posed as a woman online and threatened to publish explicit photographs sent by Gavin Guffey, the 17-year-old son of South Carolina state legislator Brandon Guffey, who died by suicide in 2022. Nigerian authorities arrested Lawal in August 2023, a federal grand jury charged him that October, and he was extradited to the United States in January 2025 after an FBI sting identified him.",
+    "Judge Mary Geiger Lewis accepted the plea Thursday. Lawal also faces a fine of up to $250,000, restitution and lifetime supervision, must register as a sex offender, and will be deported after any prison term. The case led South Carolina to pass Gavin's Law, making sextortion a felony with tougher penalties when minors are targeted \u2014 a warning Houston parents in the diaspora have heard from schools as sextortion cases rise."
+   ],
+   "src": "Reporting summarized from Vanguard, the Associated Press and the U.S. Department of Justice, Dec. 11, 2026.",
+   "url": "https://www.naijachoice.com.ng/article/nigerian-man-faces-30-years-in-us-prison-over-sextortion-linked-to-teens-death",
+   "audio": "https://audio.yeepost.com/lawalsextortion.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lawalsextortion.mp3"
+  },
+  "lagosmigrationaward": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS, NIGERIA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Africa \u00b7 Migration",
+   "title": "Lagos Wins National Migration Award as Its Diaspora Bill Heads to the Assembly",
+   "dek": "The state was honoured at the 11th National Migration Dialogue in Abuja; officials say a Diaspora and Migration Strategy Bill now awaits lawmakers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Eko_Atlantic_%28Lagos%29_Skyline.jpg/960px-Eko_Atlantic_%28Lagos%29_Skyline.jpg",
+   "alt": "The Eko Atlantic skyline in Lagos",
+   "cap": "Eko Atlantic, Lagos. Photograph: SmartAfricanBoy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "The Lagos State Government has won a national award for excellence in migration governance, Punch reported Friday. The honour was presented at the 11th National Migration Dialogue in Abuja on December 7, recognising Lagos for its contributions and leadership in migration governance.",
+    "Jermaine Sanwo-Olu, Executive Secretary of the Lagos State Office of Diaspora Affairs, received the award on behalf of the state and disclosed that a proposed Diaspora and Migration Strategy Bill \u2014 developed with the International Organization for Migration \u2014 had been approved by the State Executive Council and forwarded to the House of Assembly for consideration.",
+    "The dialogue, themed 'From Policy to Action: Advancing Coordinated Migration Governance through Partnerships and Sustainable Reintegration for National Development,' brought together government officials, international organisations, policymakers, migration experts and civil society groups. For Lagosians in Houston, a state law on diaspora affairs could formalise how Lagos engages its citizens abroad \u2014 from investment to return and reintegration."
+   ],
+   "src": "Reporting summarized from Punch, Dec. 11, 2026.",
+   "url": "https://dailysource.ng/2026/12/11/lagos-wins-national-award-for-migration-governance-seeks-legal-framework/",
+   "audio": "https://audio.yeepost.com/lagosmigrationaward.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lagosmigrationaward.mp3"
+  },
+  "greenspointshooting": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Public Safety",
+   "title": "Man Shot Dead After Altercation in Greenspoint, Police Say",
+   "dek": "Officers were called to the 13300 block of Ella View Lane about 10:15 a.m. Friday and found a man dead at the scene; homicide detectives are investigating.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Police_car_at_Chevron.jpg/960px-Police_car_at_Chevron.jpg",
+   "alt": "A police car at a gas station",
+   "cap": "A police car. Photograph: Kyle Moore, CC BY-SA 1.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "A man was shot to death following an altercation in north Houston on Friday, the Houston Police Department said, according to KPRC 2 and ABC13. Officers were called to a reported shooting at about 10:15 a.m. in the 13300 block of Ella View Lane, in the Greenspoint area, and found one person who had been shot.",
+    "Police confirmed the man died from his wounds at the scene. Investigators said an altercation led to gunfire and interviewed witnesses to determine what led to the shooting; other details remained limited as homicide detectives investigated.",
+    "Greenspoint, near Beltway 8 and I-45, is home to many immigrant and diaspora families. Police have not released the victim's name or said whether a suspect is in custody. Anyone with information can contact HPD Homicide or Crime Stoppers."
+   ],
+   "src": "Reporting summarized from KPRC 2 Click2Houston and ABC13 Houston, Dec. 11, 2026.",
+   "url": "https://fetchlens.com/story/107175-man-killed-in-north-houston-shooting",
+   "audio": "https://audio.yeepost.com/greenspointshooting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/greenspointshooting.mp3"
+  },
+  "lincolnpromenadeai": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 11, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Washington",
+   "title": "Trump's AI Lincoln Promenade Images Sent Architectural Firms Fleeing, CNN Reports",
+   "dek": "Two firms backed away after the president shared AI-generated plans and the message was to turn an image into a deliverable design within hours, sources said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lincoln_Memorial_east_side.JPG/960px-Lincoln_Memorial_east_side.JPG",
+   "alt": "The east side of the Lincoln Memorial",
+   "cap": "The Lincoln Memorial. Photograph: Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 11, 2026",
+   "body": [
+    "Two architectural firms have backed away from helping design and build President Donald Trump's proposed promenade at the Lincoln Memorial after he shared AI-generated plans on social media, CNN reported Friday, citing two sources familiar with the decisions. The promenade would give visitors a clear view of his desired triumphal arch.",
+    "After Trump posted a rendering on Truth Social on Sunday \u2014 among a slew of AI-generated landmark images \u2014 the firms were told to take the image and turn it into a design that could reach the president's desk within hours, the sources said. The pictures show a large plaza, fountain and pedestrian and vehicle areas, with hallmarks of AI generation such as traffic going the wrong direction; CNN verified multiple images were generated by OpenAI using a watermark detection tool.",
+    "One DC-area firm with numerous capital projects decided not to proceed. The White House and Interior Department did not immediately answer whether an architect has been chosen. On Friday the National Capital Planning Commission released a tentative agenda including the promenade, with newer AI images marked as conceptual renderings, ahead of a special December 31 session."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 11, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/lincolnpromenadeai.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lincolnpromenadeai.mp3"
+  },
   "hcadrunoffturnout": {
    "time": "6:00 PM CST",
    "stamp": "Dec 11, 2026 \u00b7 6:00 PM CST",
@@ -23382,6 +23557,13 @@
  },
  "lists": {
   "top": [
+   "visawagerules",
+   "gaviebola50",
+   "kenyahealthdeal",
+   "lawalsextortion",
+   "lagosmigrationaward",
+   "greenspointshooting",
+   "lincolnpromenadeai",
    "hcadrunoffturnout",
    "baytownflocklicense",
    "cheddararrestaccra",
@@ -24216,6 +24398,8 @@
    "scotus"
   ],
   "politics": [
+   "lincolnpromenadeai",
+   "visawagerules",
    "kellypentagoncourt",
    "natalieharpfed",
    "senateshutdownstep",
@@ -24563,6 +24747,7 @@
    "ford"
   ],
   "houston": [
+   "greenspointshooting",
    "organdonationtexas",
    "baytownflocklicense",
    "hcadrunoffturnout",
@@ -24692,6 +24877,10 @@
    "foofighters"
   ],
   "world": [
+   "lagosmigrationaward",
+   "lawalsextortion",
+   "kenyahealthdeal",
+   "gaviebola50",
    "jospastortrafficking",
    "cheddararrestaccra",
    "nigeriastatepolice",
@@ -25974,6 +26163,13 @@
   "crayonapologymavin": 1,
   "jospastortrafficking": 1,
   "organdonationtexas": 1,
-  "kellypentagoncourt": 1
+  "kellypentagoncourt": 1,
+  "visawagerules": 1,
+  "gaviebola50": 1,
+  "kenyahealthdeal": 1,
+  "lawalsextortion": 1,
+  "lagosmigrationaward": 1,
+  "greenspointshooting": 1,
+  "lincolnpromenadeai": 1
  }
 }
