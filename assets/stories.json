@@ -1,5 +1,205 @@
 {
  "articles": {
+  "congostateofsiege15": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "Congo Extends Emergency Rule in North Kivu and Ituri for 15 More Days",
+   "dek": "Both chambers of parliament adopted the extension, effective December 13, as Justice Minister Guillaume Ngefa warned that lasting peace in the east cannot rest on military action alone.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Goma%2C_Nord_Kivu%2C_RD_Congo-_Orage_pr%C3%A8s_des_locaux_de_la_MONUSCO_%C3%A0_Goma._%2825602665963%29.jpg/960px-Goma%2C_Nord_Kivu%2C_RD_Congo-_Orage_pr%C3%A8s_des_locaux_de_la_MONUSCO_%C3%A0_Goma._%2825602665963%29.jpg",
+   "alt": "A storm over Goma in North Kivu, eastern Congo",
+   "cap": "A storm near the MONUSCO offices in Goma, North Kivu. Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's Senate and National Assembly have adopted a bill extending the state of siege in North Kivu and Ituri for a further fifteen days, with the measure taking effect on Sunday, December 13. The two eastern provinces have lived under the emergency regime, first imposed in May 2021, as armed groups remain active across the region.",
+    "Defending the bill before senators, Justice Minister Guillaume Ngefa described the reorganisation of the army as a way to strengthen coordination, command coherence and the effectiveness of operations. But he also told parliament that lasting peace in the east could not rely on a military response alone \u2014 a notable admission after nearly five years of emergency rule.",
+    "For Congolese families in Houston with relatives in Goma, Bunia and the towns between them, each fifteen-day extension is both a security measure and a measure of how far peace still is. The vote keeps military administration in place while fighting, displacement and the Ebola response continue to strain the same provinces."
+   ],
+   "src": "Reporting summarized from Actualite.cd and Eco News RDC via The African Street Journal, Dec. 11-12, 2026.",
+   "url": "https://africanstreetjournal.com/cd/congo-extends-emergency-rule-in-north-kivu-and-ituri-for-15-1c1d03/",
+   "audio": "https://audio.yeepost.com/congostateofsiege15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congostateofsiege15.mp3"
+  },
+  "mixedstatushousing": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BOSTON, MASSACHUSETTS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Housing \u00b7 Immigration",
+   "title": "A Judge Blocks the Rule That Would Have Ended Housing Aid for Mixed-Status Families",
+   "dek": "U.S. District Judge Brian Murphy stopped HUD's rule days before it was to take effect Monday, saying plaintiffs will likely show it conflicts with the 1980 housing law.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Entry_-_Suffolk_County_Courthouse_-_Boston%2C_MA_-_DSC04711.JPG/960px-Entry_-_Suffolk_County_Courthouse_-_Boston%2C_MA_-_DSC04711.JPG",
+   "alt": "The entrance of the Suffolk County Courthouse in Boston",
+   "cap": "The Suffolk County Courthouse entrance in Boston. Photograph: Daderot, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A federal judge in Boston on Friday blocked the Trump administration from implementing a new rule that would end government housing subsidies for thousands of families with mixed immigration status nationwide. U.S. District Judge Brian Murphy prevented the Department of Housing and Urban Development rule from taking effect on Monday as scheduled, at the request of tenant and immigrant rights groups who argued it would put thousands of people, including children, at risk of eviction.",
+    "Mixed-status families include at least one member who is a U.S. citizen or has eligible immigration status and at least one who does not. For more than three decades, administrations of both parties allowed such families to receive reduced, prorated assistance. Murphy said the plaintiffs were likely to prevail in showing HUD acted unlawfully by adopting a rule that conflicts with a provision of the Housing and Community Development Act of 1980 authorizing assistance for mixed-status families, and he warned the rule threatened homelessness, displacement and family separation for tens of thousands of families. HUD estimated nearly 80,000 people in mixed-status households would be affected.",
+    "HUD Secretary Scott Turner said the agency will pursue every remedy available, including appeal. For diaspora families in Houston and across Texas who share a home across different statuses \u2014 a citizen child, a parent still waiting on papers \u2014 the ruling keeps the existing prorated system in place while the lawsuit continues, and no new verification clock starts on Monday."
+   ],
+   "src": "Reporting summarized from Reuters reporting by Nate Raymond, Dec. 11, 2026.",
+   "url": "https://srnnews.com/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families/",
+   "audio": "https://audio.yeepost.com/mixedstatushousing.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mixedstatushousing.mp3"
+  },
+  "anzuluniburundi": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BUJUMBURA, BURUNDI",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Congo Briefing",
+   "title": "In Bujumbura, Tshisekedi's Envoy Wins a Public Pledge of Burundian Support",
+   "dek": "President \u00c9variste Ndayishimiye received Floribert Anzuluni on Friday and reaffirmed total support for Congo \u2014 days after rebels claimed Burundi had promised them neutrality.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bujumbura_city.jpg/960px-Bujumbura_city.jpg",
+   "alt": "The city of Bujumbura, Burundi",
+   "cap": "Bujumbura, Burundi. Photograph: Arthur Nkunzimana, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Burundi's President \u00c9variste Ndayishimiye received Congo's regional-integration minister, Floribert Anzuluni, in Bujumbura on Friday, December 11, as President F\u00e9lix Tshisekedi's special envoy. Kinshasa's ministry said Ndayishimiye firmly reaffirmed his total support for Congo and his country's commitment alongside Congolese institutions and the Congolese people, repeating his attachment to Congo's sovereignty, unity and territorial integrity. The Burundian presidency confirmed the envoy carried a message from Tshisekedi, though neither side disclosed its contents; the talks covered security in eastern Congo and the peace initiatives under way.",
+    "Anzuluni arrived from Addis Ababa, where he had delivered a letter from Tshisekedi to the African Union Commission chair setting out Kinshasa's peace efforts, in particular the disarmament and demobilisation of the FDLR, the Rwandan armed group present in Congo, carried out with MONUSCO's help. He said earlier in the week that 806 people linked to the FDLR had been demobilised in a year and that a cantonment site is being built at Kitona. Ndayishimiye is also the current chair of the African Union.",
+    "The visit lands in a contested week. Burundian soldiers are deployed in eastern Congo alongside the FARDC, notably in South Kivu, yet the FRN rebel movement led by former president Joseph Kabila said Wednesday that its delegation had been received in Gitega and assured of Burundi's neutrality \u2014 a meeting Bujumbura has not confirmed. Friday's public pledge to Kinshasa is the answer both capitals chose to put on the record."
+   ],
+   "src": "Reporting summarized from KivuMedia, reporting the Congolese ministry and Burundian presidency, Dec. 12, 2026.",
+   "url": "https://www.kivumedia.com/en/burundi-president-ndayishimiye-receives-tshisekedi-s-special-envoy-and-restates-support-for-the-drc/",
+   "audio": "https://audio.yeepost.com/anzuluniburundi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anzuluniburundi.mp3"
+  },
+  "kamoa213": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LUALABA, CONGO",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Congo \u00b7 Business & Economy",
+   "title": "Congo's Subcontracting Regulator Orders Kamoa Copper to Cut Ties With 213 Firms",
+   "dek": "The ARSP says the Lualaba miner must end contracts with ineligible subcontractors, remove them from its registers and file a corrective plan within thirty days.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Kopermijn_Kolwezi_%281973%29.jpg/960px-Kopermijn_Kolwezi_%281973%29.jpg",
+   "alt": "A copper mine at Kolwezi in Congo's Lualaba province",
+   "cap": "A copper mine at Kolwezi, Lualaba, in 1973. Photograph: Rob Mieremet / Anefo, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's private-sector subcontracting regulator, the ARSP, has ordered Kamoa Copper, the mining company operating in Lualaba province, to end its contracts with subcontracting firms judged ineligible \u2014 213 of them, according to Actualite.cd. The decision, signed by director general Juan Ted Beleshayi Kasanda, bars Kamoa from awarding, renewing or extending deals with the named firms and requires it to remove them from its subcontractor registers until they put their status in order. The names of the firms and the value of the contracts were not known on Friday evening.",
+    "The order follows an ARSP inspection of Kamoa's subcontracting in the 2025 financial year, in which the company handed over a list of service providers, some of which could not show they meet the eligibility conditions set by law. The regulator relies on the 2017 subcontracting law, as amended in June 2026, which reserves subcontracting in principle for companies with Congolese capital and a registered office in Congo. Kamoa has thirty days from notification to submit a mandatory corrective plan setting out how it will end the contracts and open them to eligible subcontractors; a follow-up inspection is planned, and penalties apply if the decision is not carried out.",
+    "It is the third such order against a mining company in two weeks, after ExcellEN Minerals in Haut-Katanga and Tenke Fungurume Mining in Lualaba. The ARSP also said Friday it is suspending compliance inspections nationwide from December 7 to January 23 under a year-end moratorium \u2014 but firms already under an order must still file their corrective plans. No public response from Kamoa Copper had been reported by Friday evening. For Congolese workers and small firms around Kolwezi, and families in Houston who hear about it by phone, the question is who picks up the work the 213 firms lose."
+   ],
+   "src": "Reporting summarized from KivuMedia, reporting Actualite.cd and Le Potentiel, Dec. 12, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-subcontracting-regulator-orders-kamoa-copper-to-end-contracts-with-ineligible-firms-and-pauses-inspections-until-23-january/",
+   "audio": "https://audio.yeepost.com/kamoa213.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kamoa213.mp3"
+  },
+  "kinshasapowerdays": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Congo \u00b7 Business & Economy",
+   "title": "In Kinshasa, Neighbourhoods Go Days Without Power and Freezers Spoil",
+   "dek": "Radio Okapi's civil-society guests examined recurring blackouts that slow work, spoil food and make hot nights harder across the capital.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Electricity_pylons%2C_sunset_01.jpg/960px-Electricity_pylons%2C_sunset_01.jpg",
+   "alt": "Electricity pylons silhouetted at sunset",
+   "cap": "Electricity pylons at sunset. Photograph: Novoklimov, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Residents in several Kinshasa neighbourhoods sometimes spend several days without electricity as repeated outages worsen in Congo's capital, Radio Okapi reported Friday. The interruptions affect households and professional activities alike: food spoils in freezers, families cannot iron clothes, hot nights become harder to endure, and work slows.",
+    "On Radio Okapi's Okapi Service programme, host Jody Daniel Nkashama examined the causes of the cuts, the difficulties facing the electricity sector and possible solutions with Henry-Christian Longendja, executive secretary of the civil-society advocacy platform Collectif 24, and Justin Mobomi, a member of a civil-society coalition monitoring public reforms and action. The report set out the questions without a specific explanation or remedy from the guests.",
+    "For the diaspora, the blackouts arrive as small emergencies by phone: money sent for a generator, for ice, for a freezer of food lost. Until the capital's power holds through the night, Kinshasa families will keep planning their days \u2014 and their budgets \u2014 around the hours the current decides to come back."
+   ],
+   "src": "Reporting summarized from Radio Okapi via The African Street Journal, Dec. 11-12, 2026.",
+   "url": "https://africanstreetjournal.com/cd/kinshasa-residents-face-days-without-power-as-civil-society-8b230a/",
+   "audio": "https://audio.yeepost.com/kinshasapowerdays.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasapowerdays.mp3"
+  },
+  "hautuelehiv1185": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HAUT-U\u00c9L\u00c9, CONGO",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Congo \u00b7 Health",
+   "title": "Haut-U\u00e9l\u00e9 Counts More Than 1,185 New HIV Infections in Nine Months",
+   "dek": "The figures cover only 213 of the province's 566 health zones, and officials cite a condom shortage that lasted nearly three years and scarce testing supplies.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/HIV_Antibody_Testing_Kit_%2848140260338%29.jpg/960px-HIV_Antibody_Testing_Kit_%2848140260338%29.jpg",
+   "alt": "An HIV antibody testing kit",
+   "cap": "An HIV antibody testing kit. Photograph: NIAID, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Haut-U\u00e9l\u00e9 province recorded more than 1,185 new HIV infections between January and September 2026, the National Multisectoral AIDS Control Programme announced on December 11. The figures cover only 213 of the province's 566 health zones, which means the true count is almost certainly higher.",
+    "Arthur Lisango, the programme's provincial executive secretary, said the new infections add to 48,112 people already living with HIV in the province, of whom 37,825 receive antiretroviral treatment. He blamed several factors, including poverty, cross-border exchanges and inadequate prevention resources: a condom shortage lasted nearly three years, from 2022 to 2026, before supplies resumed with support from the United Nations Population Fund, and HIV testing supplies mainly reach services preventing mother-to-child transmission and treating tuberculosis, leaving other facilities inadequately supplied.",
+    "Lisango also cited more than 732 mining settlements where some residents have not received HIV prevention information. In a province already carrying an Ebola response, the numbers describe a quieter emergency \u2014 one measured in the zones the data cannot yet reach."
+   ],
+   "src": "Reporting summarized from Radio Okapi via The African Street Journal, Dec. 11-12, 2026.",
+   "url": "https://africanstreetjournal.com/cd/haut-uele-records-more-than-1-185-new-hiv-infections-in-c571a0/",
+   "audio": "https://audio.yeepost.com/hautuelehiv1185.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hautuelehiv1185.mp3"
+  },
+  "fecofawomenleague": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "sports",
+   "kicker": "Africa \u00b7 Congo \u00b7 Sports",
+   "title": "FECOFA Pledges to Restart Congo's Women's Championship With Its Own Money",
+   "dek": "President V\u00e9ron Mosengo says the women's competition has no dedicated sponsor like the men's league \u2014 and that the gap will not justify stopping it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Femmes_au_football.jpg/960px-Femmes_au_football.jpg",
+   "alt": "Women playing football",
+   "cap": "Women at football. Photograph: Christelle AZANDEME, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Congolese Association Football Federation, FECOFA, has pledged to restart the national women's football championship. President V\u00e9ron Mosengo made the announcement at a news conference on Thursday, December 10, acknowledging that the competition faces financial difficulties.",
+    "Mosengo said women's football follows the same rules as men's football and deserves equal attention. While the men's championship has a dedicated sponsorship partnership, the women's competition has no equivalent support; he said that gap would not justify stopping the competition and that FECOFA would mobilise its own resources to run it.",
+    "Players and clubs are awaiting the restart after years of organisational and financial difficulties \u2014 even as the FCF TP Mazembe women's team has qualified for the first women's club World Cup. For Congolese girls watching from Kinshasa, Lubumbashi or Houston, the pledge is a promise that the pathway Mazembe opened will have a league beneath it."
+   ],
+   "src": "Reporting summarized from Radio Okapi via The African Street Journal, Dec. 11-12, 2026.",
+   "url": "https://africanstreetjournal.com/cd/dr-congo-football-federation-pledges-to-restart-women-s-1b6d2c/",
+   "audio": "https://audio.yeepost.com/fecofawomenleague.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fecofawomenleague.mp3"
+  },
+  "unikinwomentribune": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 12, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA, CONGO",
+   "cat": "culture",
+   "kicker": "Africa \u00b7 Congo \u00b7 Culture \u00b7 Education",
+   "title": "At the University of Kinshasa, a Second Women's Scientific Tribune Opens Its Call",
+   "dek": "The School of Advanced Political and Legal Studies invites women to submit their work and reflections \u2014 with no deadline yet published.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/A_student_at_University_of_Kinshasa%2C_DR_Congo.jpg/960px-A_student_at_University_of_Kinshasa%2C_DR_Congo.jpg",
+   "alt": "A student at the University of Kinshasa",
+   "cap": "A student at the University of Kinshasa. Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The School of Advanced Political and Legal Studies at the University of Kinshasa, known as EHEPJ-UNIKIN, has launched the second edition of its Women's Scientific Tribune and invited women to submit their contributions, Actualite.cd reported Friday.",
+    "The initiative aims to give greater visibility to women's experiences and reflections, the school said in its announcement, identifying women as the people invited to take part. The announcement gives no submission deadline and no further details about how contributions will be selected.",
+    "A tribune is a platform, and platforms matter in a country where women's scholarship too often travels by word of mouth. For Congolese women researchers at home and in the diaspora, the open call \u2014 deadline still to come \u2014 is an invitation to put their work on the record in Kinshasa's own university."
+   ],
+   "src": "Reporting summarized from Actualite.cd via The African Street Journal, Dec. 11-12, 2026.",
+   "url": "https://africanstreetjournal.com/cd/university-of-kinshasa-opens-call-for-women-s-contributions-2fb208/",
+   "audio": "https://audio.yeepost.com/unikinwomentribune.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unikinwomentribune.mp3"
+  },
   "congofrancedefense": {
    "time": "2:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 2:00 AM CST",
@@ -24882,6 +25082,14 @@
  },
  "lists": {
   "top": [
+   "congostateofsiege15",
+   "mixedstatushousing",
+   "anzuluniburundi",
+   "kamoa213",
+   "kinshasapowerdays",
+   "hautuelehiv1185",
+   "fecofawomenleague",
+   "unikinwomentribune",
    "congofrancedefense",
    "meyerdoral31",
    "kenyauustrade",
@@ -25776,6 +25984,7 @@
    "scotus"
   ],
   "politics": [
+   "mixedstatushousing",
    "venezuelantpsstay",
    "visavettingeo",
    "atikumiamitrucks",
@@ -26025,6 +26234,8 @@
    "envoys"
   ],
   "business": [
+   "kinshasapowerdays",
+   "kamoa213",
    "kenyauustrade",
    "meyerdoral31",
    "texasgold500",
@@ -26279,6 +26490,9 @@
    "foofighters"
   ],
   "world": [
+   "hautuelehiv1185",
+   "anzuluniburundi",
+   "congostateofsiege15",
    "aishahuangdeport",
    "congofrancedefense",
    "baricexplosion",
@@ -26592,6 +26806,7 @@
    "world1"
   ],
   "sports": [
+   "fecofawomenleague",
    "cekingsemifinal",
    "akwuegbunff",
    "bakolecardiff",
@@ -26644,6 +26859,7 @@
    "rtxspark"
   ],
   "culture": [
+   "unikinwomentribune",
    "nubiancathedral",
    "paulwalltoydrive",
    "crayonapologymavin",
@@ -27654,6 +27870,14 @@
   "greenspointmail": 1,
   "aishahuangdeport": 1,
   "venezuelantpsstay": 1,
-  "cekingsemifinal": 1
+  "cekingsemifinal": 1,
+  "congostateofsiege15": 1,
+  "mixedstatushousing": 1,
+  "anzuluniburundi": 1,
+  "kamoa213": 1,
+  "kinshasapowerdays": 1,
+  "hautuelehiv1185": 1,
+  "fecofawomenleague": 1,
+  "unikinwomentribune": 1
  }
 }
