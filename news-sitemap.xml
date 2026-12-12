@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=congostateofsiege15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>Congo Extends Emergency Rule in North Kivu and Ituri for 15 More Days</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mixedstatushousing</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>A Judge Blocks the Rule That Would Have Ended Housing Aid for Mixed-Status Families</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=anzuluniburundi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>In Bujumbura, Tshisekedi&#x27;s Envoy Wins a Public Pledge of Burundian Support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kamoa213</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s Subcontracting Regulator Orders Kamoa Copper to Cut Ties With 213 Firms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kinshasapowerdays</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>In Kinshasa, Neighbourhoods Go Days Without Power and Freezers Spoil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hautuelehiv1185</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>Haut-Uélé Counts More Than 1,185 New HIV Infections in Nine Months</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fecofawomenleague</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>FECOFA Pledges to Restart Congo&#x27;s Women&#x27;s Championship With Its Own Money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unikinwomentribune</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:00:00-06:00</news:publication_date>
+      <news:title>At the University of Kinshasa, a Second Women&#x27;s Scientific Tribune Opens Its Call</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congofrancedefense</loc>
     <news:news>
       <news:publication>
@@ -3266,61 +3354,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T03:00:00-06:00</news:publication_date>
       <news:title>U.S. economic war is driving a medical care crisis in Iran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=bokoadamawa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:00:00-06:00</news:publication_date>
-      <news:title>Boko Haram kills 14 in Adamawa village raid; girl, 9, abducted</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sokotofire</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:00:00-06:00</news:publication_date>
-      <news:title>Fire guts Sokoto&#x27;s Illela market, destroying about 1,550 shops</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hernandezdaca</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:00:00-06:00</news:publication_date>
-      <news:title>A DACA recipient&#x27;s DUI cost him his protection — now both parties in his Arkansas county want him freed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nycsubway</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:00:00-06:00</news:publication_date>
-      <news:title>Trump administration urges Mamdani to accept federal agents for NYC subways after chef&#x27;s killing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=dojdropsubpoenas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T02:00:00-06:00</news:publication_date>
-      <news:title>Justice Department drops subpoenas for FBI agents in Mar-a-Lago search probe</news:title>
     </news:news>
   </url>
 </urlset>
