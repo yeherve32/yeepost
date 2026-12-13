@@ -1,5 +1,161 @@
 {
  "articles": {
+  "congoebola13000": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Health \u00b7 Ebola",
+   "title": "Congo's Ebola Outbreak Passes 13,000 Confirmed Cases as Fighting Blocks the Response",
+   "dek": "Government figures released Friday put confirmed infections above 13,000, days after the WHO reported more than 12,700 cases and over 6,300 deaths and asked the Security Council for a six-month truce in the east.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Staff_of_Kagadi_General_Hospital_during_the_Ebola_outbreak_in_summer_2012.png/960px-Staff_of_Kagadi_General_Hospital_during_the_Ebola_outbreak_in_summer_2012.png",
+   "alt": "Hospital staff in protective equipment during an Ebola outbreak (file photograph)",
+   "cap": "Hospital staff during an Ebola outbreak (file photograph). Photograph: U.S. Centers for Disease Control and Prevention, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Democratic Republic of Congo has recorded more than 13,000 confirmed Ebola cases, government figures showed on Friday, December 11, as fighting in the east continues to hinder efforts to contain the outbreak.",
+    "The new total follows a United Nations briefing earlier in the week in which the World Health Organization reported more than 12,700 confirmed infections and over 6,300 deaths. WHO Director-General Tedros Adhanom Ghebreyesus asked the Security Council to demand a truce of at least six months in eastern Congo, saying continued violence is the biggest obstacle to bringing the epidemic under control.",
+    "Tedros told the council that two people were killed while transporting supplies to an Ebola treatment centre in Biakato, in Ituri province, and that in a separate incident 13 health workers had to shelter in a hospital for three days before they could leave.",
+    "A truce, the WHO argues, would give health teams room to reach affected communities and keep treatment centres supplied. For Congolese families in Houston with relatives in Ituri and the Kivus, the number to watch is not only the case count but whether aid convoys can move at all \u2014 on that, Friday's figures offered no relief."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa morning wrap, Dec. 13, 2026, citing Congolese government figures released Dec. 11 and the WHO's UN Security Council briefing.",
+   "url": "https://crispng.com/africa-morning-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/congoebola13000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoebola13000.mp3"
+  },
+  "haitiparole60days": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Parole",
+   "title": "Sixty Days From the Letter: America Ends Family Reunification Parole for Haiti and Six Other Countries",
+   "dek": "A Federal Register notice effective December 11 terminates the programs; parolees without a green-card application on file by that date will get individual notices ending their parole 60 days later, and parole-based work permits face revocation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Haiti_flag_-_Carifiesta_July_2011.jpg/960px-Haiti_flag_-_Carifiesta_July_2011.jpg",
+   "alt": "A Haitian flag carried at a diaspora festival (file photograph)",
+   "cap": "A Haitian flag at a diaspora festival (file photograph). Photograph: abdallahh, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Department of Homeland Security has terminated the Family Reunification Parole programs for nationals of Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras, effective December 11, 2026, in a Federal Register notice (91 FR 81505) that replaces the December 15, 2025 notice a federal judge partly blocked in January.",
+    "The termination reaches people paroled under the programs \u2014 including the legacy Haitian program from 2014 and the modernized 2023 processes \u2014 whose initial parole period has not already expired. USCIS will send each affected person an individual notice, and parole ends 60 days from the date of that notice, not on a single nationwide date. DHS will also begin procedures to revoke employment authorization based on this parole.",
+    "There is one clear exception: anyone whose Form I-485, the application to adjust status to permanent residence, was properly filed and received by USCIS on or before December 11 keeps their parole under the programs. The notice counts 25,694 people paroled since 2007, including 8,313 under the legacy Haitian program and 4,896 under the 2023 Haitian process, with USCIS estimating about 12,300 people still held a valid initial grant as of June 23, 2026.",
+    "For Haitian and other affected families in Houston, the practical steps are to watch for the individual notice in a USCIS online account or by mail, note its date \u2014 the 60-day clock runs from it \u2014 and get immigration legal advice promptly about other relief. This article is general information, not legal advice."
+   ],
+   "src": "Reporting summarized from the Federal Register notice 91 FR 81505 (Dec. 11, 2026) and the DHS/USCIS announcement of the termination.",
+   "url": "https://www.govinfo.gov/app/details/FR-2026-12-11/2026-25224",
+   "audio": "https://audio.yeepost.com/haitiparole60days.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/haitiparole60days.mp3"
+  },
+  "ecowasabuja70": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 West Africa \u00b7 ECOWAS",
+   "title": "West Africa's Leaders Meet in Abuja on Sunday \u2014 With the Sahel States Outside the Room",
+   "dek": "The 70th ECOWAS summit, expected to be chaired by Senegal's President Bassirou Diomaye Faye, takes the talks with Burkina Faso, Mali and Niger from ministerial level to heads of state.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Drapeaux_des_pays_membres_de_la_CEDEAO_01.jpg/960px-Drapeaux_des_pays_membres_de_la_CEDEAO_01.jpg",
+   "alt": "Flags of ECOWAS member states (file photograph)",
+   "cap": "Flags of ECOWAS member states (file photograph). Photograph: Barke11, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "West African leaders are due to meet in Abuja on Sunday, December 13, for the 70th summit of the Economic Community of West African States, with Senegalese President Bassirou Diomaye Faye expected to chair the meeting.",
+    "Faye left Dakar on Saturday for the summit, which comes about two months after ministerial talks between ECOWAS and the Confederation of Sahel States. Burkina Faso, Mali and Niger formally withdrew from ECOWAS nearly two years ago and now work together through the Sahel confederation.",
+    "Cross-border insecurity is one reason the two blocs need to keep talking, and Sunday's meeting moves the discussions from ministerial level to heads of state, giving ECOWAS leaders a chance to decide how to deal with their former members.",
+    "For West African families in Houston, the stakes are practical as well as diplomatic: how the two blocs treat each other's citizens shapes travel, trade and the documents people carry between home and the diaspora."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa morning wrap, Dec. 13, 2026, and Benin Web TV reporting on President Faye's departure for Abuja.",
+   "url": "https://crispng.com/africa-morning-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/ecowasabuja70.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowasabuja70.mp3"
+  },
+  "karmelopardon10000": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FRISCO",
+   "cat": "houston",
+   "kicker": "Texas \u00b7 Courts \u00b7 Clemency",
+   "title": "Nearly 10,000 Signatures Ask Texas' Next Governor to Pardon Karmelo Anthony \u2014 but She Cannot Do It Alone",
+   "dek": "The Change.org petition reached 9,785 signatures by Saturday evening; under Texas law any pardon needs a written recommendation from a majority of the seven-member Board of Pardons and Paroles first.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2025_Texas_State_Capitol_03.jpg/960px-2025_Texas_State_Capitol_03.jpg",
+   "alt": "The Texas State Capitol in Austin (file photograph)",
+   "cap": "The Texas State Capitol in Austin (file photograph). Photograph: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Nearly 10,000 people have signed a petition calling on Texas Governor-elect Gina Hinojosa to seek clemency or a pardon for Karmelo Anthony, who is serving a 35-year sentence after his June 2026 murder conviction for the stabbing death of Austin Metcalf at a Frisco track meet.",
+    "The Change.org petition was started on November 6 by Tiffney Billions, an advocate for Anthony and his family, and had 9,785 signatures by around 6 p.m. on Saturday, December 12. Billions' letter urges Hinojosa, who takes office in January, to examine the case records, request consideration by the Texas Board of Pardons and Paroles, and consider a full pardon if the board recommends one. Hinojosa has not publicly commented on the case or committed to reviewing the jury's decision. A separate petition asking that a pardon be denied had 36 signatures on Saturday afternoon.",
+    "Anthony was 17 when he stabbed and killed Metcalf, also 17, on April 2, 2025, during a regional high school track meet at Kuykendall Stadium in Frisco. His attorneys have continued to challenge the conviction, with an appeal proceeding separately from the clemency request.",
+    "Texas law does not let a governor pardon on her own: clemency requires a formal written recommendation approved by a majority of the seven-member Board of Pardons and Paroles. So the petition's real target, whatever its headline, is a board review \u2014 and that distinction will decide whether Saturday's signatures change anything."
+   ],
+   "src": "Reporting summarized from FOX 4 News and FOX 26 Houston, Dec. 12, 2026, and the Change.org petition count reported there.",
+   "url": "https://fox4news.com/news/karmelo-anthony-case-petition-asking-texas-gov-elect-hinojosa-pardon-nears-10000-signatures",
+   "audio": "https://audio.yeepost.com/karmelopardon10000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/karmelopardon10000.mp3"
+  },
+  "fallybrussels20years": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Congolese Rumba",
+   "title": "Twenty Years of Fally Ipupa: Brussels Gives the King of Congolese Rumba a Second Night",
+   "dek": "Fally Ipupa played the ING Arena on Friday and again on Saturday, December 12 \u2014 the date billed as the celebration of twenty years of career, in a city with a long-established Congolese community.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bruxelles_-_Brussels_Expo_Heysel_Palais.jpg/960px-Bruxelles_-_Brussels_Expo_Heysel_Palais.jpg",
+   "alt": "Brussels Expo at the Heysel, home of the ING Arena (file photograph)",
+   "cap": "Brussels Expo at the Heysel, home of the ING Arena (file photograph). Photograph: Fred Romero, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Fally Ipupa closed his twentieth year in music with two nights at Brussels' ING Arena, playing Friday, December 11 and again on Saturday, December 12, each show starting at 8 p.m. at the Brussels Expo venue formerly known as Palais 12.",
+    "The Saturday date was billed as the celebration of twenty years of career for the Kinshasa-born star, who came up through Koffi Olomid\u00e9's Quartier Latin and has built eight albums, including XX, on Congolese rumba and ndombolo modernised with urban, R&B, hip-hop and afropop influences. Brussels, home to a long-established Congolese community, is one of the European capitals where that music fills arenas.",
+    "Neither the promoters nor the venue published a setlist in advance. The Brussels weekend opens a December run that continues to Douala on December 17, Yaound\u00e9 on December 20, two nights at Abidjan's Stade F\u00e9lix-Houphou\u00ebt-Boigny on December 24 and 25, and Libreville on December 30.",
+    "For Congolese fans in Houston, the Brussels nights are the diaspora half of the story: the same rumba that plays at home, carried by the community abroad into one of Europe's big rooms \u2014 twenty years on, still selling out."
+   ],
+   "src": "Reporting summarized from The Beats of Africa and BraveMeet event listings for the Dec. 11\u201312, 2026 ING Arena shows, and Rythmik Hits' published December tour agenda.",
+   "url": "https://thebeatsofafrica.com/beats-news/explore/fally-ipupa-brussels-ing-arena-two-nights/",
+   "audio": "https://audio.yeepost.com/fallybrussels20years.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallybrussels20years.mp3"
+  },
+  "afcon2027threeceremonies": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAR ES SALAAM",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 AFCON 2027 \u00b7 Pamoja",
+   "title": "Three Countries, Three Opening Ceremonies: AFCON 2027 Will Start in Kenya, Tanzania and Uganda at Once",
+   "dek": "CAF announced on Friday that each co-host will stage its own official opening ceremony \u2014 a first for the tournament, which runs June 19 to July 17, 2027 under the Pamoja banner.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/A_la_coupe_d%27Afrique_des_Nations.jpg/960px-A_la_coupe_d%27Afrique_des_Nations.jpg",
+   "alt": "Fans at an Africa Cup of Nations match (file photograph)",
+   "cap": "Fans at an Africa Cup of Nations match (file photograph). Photograph: Happiraphael, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Kenya, Tanzania and Uganda will each stage an official opening ceremony for the 2027 Africa Cup of Nations, the Confederation of African Football announced on Friday, December 11.",
+    "CAF confirmed the tournament will run from June 19 to July 17, 2027, and described the three-ceremony arrangement as a first for the competition: each co-host will hold an official ceremony to showcase its own culture. The three countries are organising the tournament under the Pamoja banner and opened a joint coordination headquarters in Dar es Salaam in November.",
+    "Fans planning to travel will still need match schedules and ticket details for the venues they intend to visit \u2014 those have not been published with Friday's announcement.",
+    "For East African fans in Houston, the practical meaning is choice: three homecomings in one tournament, and a reason to start watching flight and ticket announcements early rather than after the draw."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa morning wrap, Dec. 13, 2026, citing CAF's Dec. 11 announcement.",
+   "url": "https://crispng.com/africa-morning-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/afcon2027threeceremonies.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afcon2027threeceremonies.mp3"
+  },
   "congofrancepact": {
    "time": "10:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
@@ -28335,6 +28491,12 @@
  },
  "lists": {
   "top": [
+   "congoebola13000",
+   "haitiparole60days",
+   "ecowasabuja70",
+   "karmelopardon10000",
+   "fallybrussels20years",
+   "afcon2027threeceremonies",
    "congofrancepact",
    "congosiege15",
    "libertyboilwater",
@@ -29366,6 +29528,7 @@
    "scotus"
   ],
   "politics": [
+   "haitiparole60days",
    "vanceceosimmigration",
    "sanantoniouvisa",
    "trumpfundingmarch",
@@ -29778,6 +29941,7 @@
    "ford"
   ],
   "houston": [
+   "karmelopardon10000",
    "jackyliang100cities",
    "libertyboilwater",
    "texasunemploymentdeadlines",
@@ -29936,6 +30100,8 @@
    "foofighters"
   ],
   "world": [
+   "ecowasabuja70",
+   "congoebola13000",
    "angolahomemcandidate",
    "congosiege15",
    "congofrancepact",
@@ -30292,6 +30458,7 @@
    "world1"
   ],
   "sports": [
+   "afcon2027threeceremonies",
    "jeremiahsmithheisman",
    "prairieviewbowl",
    "bakolecardiff",
@@ -30349,6 +30516,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fallybrussels20years",
    "robertsingleton90",
    "fallyjenaique",
    "lumumbafanattack",
@@ -31517,6 +31685,12 @@
   "libertyboilwater": 1,
   "jackyliang100cities": 1,
   "angolahomemcandidate": 1,
-  "jeremiahsmithheisman": 1
+  "jeremiahsmithheisman": 1,
+  "congoebola13000": 1,
+  "haitiparole60days": 1,
+  "ecowasabuja70": 1,
+  "karmelopardon10000": 1,
+  "fallybrussels20years": 1,
+  "afcon2027threeceremonies": 1
  }
 }
