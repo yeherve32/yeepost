@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=congofrancepact</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>After 52 Years, Congo and France Rewrite Their Military Pact — With Training at the Centre</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congosiege15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>Fifteen More Days: Parliament Extends the State of Siege in North Kivu and Ituri From Sunday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=libertyboilwater</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>Boil the Water: Liberty Goes Citywide After a Line Break, and Smith Point Is Under Notice Too</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jackyliang100cities</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>From the Galleria to Brooklyn: More Than 100 Cities Rally for Jacky Liang, the Chef Beaten on His Way Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=angolahomemcandidate</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>Angola&#x27;s Ruling Party Names Manuel Homem to Succeed Lourenço — While Lourenço Keeps the Party</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jeremiahsmithheisman</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T22:00:00-06:00</news:publication_date>
+      <news:title>Jeremiah Smith Wins the Heisman: 20 Touchdowns, 618 First-Place Votes, and Ohio State&#x27;s First in 20 Years</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=fardcdenyuvira</loc>
     <news:news>
       <news:publication>
@@ -3552,61 +3618,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
       <news:title>Shutdown Threat Dims as Senate Prepares Friday Vote on House Stopgap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ebolacases13000</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
-      <news:title>Congo&#x27;s Ebola Cases Pass 13,000 as Death Toll Nears 6,500 and Fighting Blocks the Response</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=carflight</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
-      <news:title>U.S. Deportation Flight Carrying Iranians and Afghans Leaves for Central African Republic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=thcstate</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
-      <news:title>Texas Regulators Say They Will Not Enforce Friday&#x27;s Federal THC Ban</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=goldcup2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
-      <news:title>Gold Cup Returns to Houston in 2027, With Matches at Reliant and Shell Energy Stadiums</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=maeroep</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:00:00-06:00</news:publication_date>
-      <news:title>South Africa&#x27;s Maero Steps Out Solo With Six-Track Amapiano EP &#x27;Paradise&#x27;</news:title>
     </news:news>
   </url>
 </urlset>
