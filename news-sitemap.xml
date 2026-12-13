@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=congocobalthalt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Congo Has Stopped the Cobalt: Exports Halted Since Nov. 30 as Kinshasa Fights a Price Collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ssatexasunemployment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Texas Unemployment System Still Down as Social Security Cuts Its Connections to the States</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=agimmigrationjudges</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Attorney General Narrows What Immigration Judges Can Do — and Refugees Face a New Removal Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanamtncompensation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Ghana Orders MTN to Compensate 2.8 Million Customers After a Cooling Failure Cooked a Switch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kinshasaliegetheatre</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa and Liège Sign a Two-Year Stage Partnership — Brecht&#x27;s Threepenny Opera First</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ximiamig20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T03:00:00-06:00</news:publication_date>
+      <news:title>Xi Jinping Lands in Miami Today for Trump&#x27;s G20 — a Fourth Meeting This Year, With the Trade Truce on the Table</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=gisarominembwe</loc>
     <news:news>
       <news:publication>
