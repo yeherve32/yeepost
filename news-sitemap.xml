@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=minembwepause</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>Kinshasa Accepts a One-Month Humanitarian Pause in Minembwe — but Not Without Rwanda at the Table</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lostsenioryear</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>The Lost Senior Year: Fifty Graduating Students Describe Parents Detained and Classmates Sent Away</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kanyakafrivao</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s Citizens&#x27; Prize Names the FRIVAO Affair the Most Damaging Corruption Case of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=neiti991gap</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>Nigeria&#x27;s Oil Audit Finds a 9.91 Trillion Naira Gap — and Only 5.6 Percent of NNPC&#x27;s Dividend Reached the Federation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sakaniacanteens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>School Canteens Open for 1,083 Pupils in Sakania as Congo Pilots 78 Canteens Across 26 Provinces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dxtinyblessed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T04:00:00-06:00</news:publication_date>
+      <news:title>Two Minutes, Ten Seconds: Dxtiny and Priesst Link Up on the Afrobeats Single &#x27;Blessed&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congocobalthalt</loc>
     <news:news>
       <news:publication>
@@ -3629,83 +3695,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T04:00:00-06:00</news:publication_date>
       <news:title>Chef Jacky Liang Dreamed of Bringing His Son to America. A Subway Beating Ended That Dream.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=malawihealth</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Malawi&#x27;s Hospitals Are Running Out of Medicine as the Dollar Shortage Bites</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texasdaspice</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Texas Prosecutors Take On ICE Over Deadly Force, Saying Washington Cannot Be Trusted to Police Itself</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=flutterwavechina</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Flutterwave Says It Moves More Than $3 Billion a Month Between Nigeria and China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanamusicfriday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Ghana Music Friday: Sarkodie&#x27;s Prayer, Kwesi Arthur&#x27;s EP and Yaw Tog&#x27;s Album Land at Once</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=obamacentergold</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Designers of the Obama Presidential Center Win America&#x27;s Top Architecture Prize</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fidelityipo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Fidelity Bank Ghana&#x27;s GH¢1.6 Billion Share Offer Closes Today After a Two-Day Extension</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kenyaloancap</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00-06:00</news:publication_date>
-      <news:title>Kenya Moves to Cap Interest on Defaulted Digital Loans at the Amount Still Owed</news:title>
     </news:news>
   </url>
 </urlset>
