@@ -1,5 +1,161 @@
 {
  "articles": {
+  "atikuconvoy": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "PORT HARCOURT",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Rivers State",
+   "title": "Gunmen Fired on Atiku's Convoy in Rivers, His Campaign Says \u2014 Two Supporters Reported Killed",
+   "dek": "Nigeria's opposition candidate Atiku Abubakar escaped what his campaign called an assassination attempt on Saturday in Port Harcourt; police had not independently confirmed the account by Saturday evening in Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Atiku_Abubakar_2023.jpg/960px-Atiku_Abubakar_2023.jpg",
+   "alt": "Former Nigerian Vice-President Atiku Abubakar",
+   "cap": "Atiku Abubakar, former vice-president of Nigeria (file photograph). Photograph: Etauso, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The African Democratic Congress says armed men opened fire on the convoy of its presidential candidate, former Vice-President Atiku Abubakar, on Saturday, December 12, as he travelled to a campaign rally in Port Harcourt, Rivers State, and that two of its supporters were killed in a separate attack on their way to the venue.",
+    "In a statement signed by Phrank Shaibu, Atiku's public communications adviser, the campaign council alleged that heavy-duty trucks were positioned along Obiri-Ikwere Airport Road to block the convoy before gunmen carrying AK-47 rifles fired several shots at the vehicle carrying Atiku and his entourage. It also alleged that another group fired tear-gas canisters at supporters following on foot and in vehicles, and that the incident happened in the presence of security personnel.",
+    "The council called it a calculated assassination attempt, accused the ruling All Progressives Congress of resorting to violence, and demanded an immediate independent investigation, with video and ballistic evidence preserved. Atiku nevertheless proceeded with the rally, according to Nigerian reporting.",
+    "As of Saturday evening in Houston, neither the Nigeria Police Force nor the Rivers State command had independently confirmed the shooting or the reported deaths in the sources consulted, and the APC had not responded in those reports. The claims therefore rest, for now, on the campaign's own account \u2014 a distinction YEE Post will keep until officials or independent witnesses confirm what happened on that road."
+   ],
+   "src": "Reporting summarized from ThisDay, The Gazette and Kano Times, Dec. 12, 2026. The allegations had not been independently confirmed by police in those reports.",
+   "url": "https://thisday.com.ng/2027-atiku-survived-assassination-attempt-in-rivers-adc-alleges/",
+   "audio": "https://audio.yeepost.com/atikuconvoy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/atikuconvoy.mp3"
+  },
+  "pitchmatondo": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Congo \u00b7 Business \u00b7 Youth Entrepreneurship",
+   "title": "She Asked for $12,000 to Make Natural Juice. Kinshasa Gave Her $100,000 and a Car",
+   "dek": "No\u00e9lie Matondo Kwa Nzambi of Kongo Central won the first prize at Saturday's Pitch Ton Projet final in Kinshasa, as President Tshisekedi ordered the government to make the youth contest permanent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Fruit_juices_in_bottles.jpg/960px-Fruit_juices_in_bottles.jpg",
+   "alt": "Bottles of natural fruit juice",
+   "cap": "Natural fruit juices in bottles (file photograph). Photograph: Challiyan, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "No\u00e9lie Matondo Kwa Nzambi, a young entrepreneur from Kongo Central who transforms fruit into natural juices, won the first prize of $100,000 and a vehicle at the final of the Pitch Ton Projet contest on Saturday, December 12, at the Cultural and Artistic Centre for Central African Countries in Kinshasa, the Presidency and Congolese reporting said.",
+    "Matondo had asked the jury for $12,000 to strengthen her production capacity and extend her business, telling them she was, in her words, the future millionaire of this country. All six finalists were rewarded. The contest drew 20,817 young participants from the country's 26 provinces.",
+    "President F\u00e9lix-Antoine Tshisekedi, who attended the closing ceremony, instructed the government, under the Prime Minister's coordination, to make the programme permanent, and said its worth would be judged by concrete results: viable businesses created, their ability to last, jobs generated and their contribution to the national economy. He also received a Champion of African Youth trophy from the Pan-African Youth Union at the ceremony.",
+    "For the diaspora watching from Houston, the number that matters is the one the President himself named: not the prize, but whether a juice business in Kongo Central is still standing, employing people, a year from now."
+   ],
+   "src": "Reporting summarized from the Presidency of the DRC, Beto.cd and Enquete.cd, Dec. 12, 2026.",
+   "url": "https://beto.cd/rdc-felix-tshisekedi-instruit-le-gouvernement-de-perenniser-le-concours-entrepreneurial-pitch-ton-projet/",
+   "audio": "https://audio.yeepost.com/pitchmatondo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pitchmatondo.mp3"
+  },
+  "somaliheli": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BAIDOA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Somalia \u00b7 Uganda",
+   "title": "Thirteen Dead in a Somali Helicopter Crash \u2014 and Uganda Pulls Its Air Crew Out",
+   "dek": "A Somali army Bell 412 went down near Baidoa on Friday after its pilots reported engine trouble, killing all 13 aboard, including two Ugandan pilots; Uganda said Saturday it would withdraw its remaining air crew at once.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Somali_National_Army_Bell_412_helicopter.jpg/960px-Somali_National_Army_Bell_412_helicopter.jpg",
+   "alt": "A Somali National Army Bell 412 helicopter",
+   "cap": "A Somali National Army Bell 412 helicopter (file photograph). Photograph: Communications Department, Ministry of Defense of Somalia, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Thirteen people were killed when a Somali National Army helicopter crashed in southern Somalia on Friday, December 11, the defence ministry said, and Uganda announced on Saturday that it would immediately withdraw its remaining military air crew from the country, Reuters reported.",
+    "The Bell 412, registration SAF-348, had flown military supplies from Mogadishu to Baidoa and was returning to the capital when it came down in the War Ciisho area, between Moodamoode and Buurhakaba, about 30 kilometres east of Baidoa. The civil aviation authority said it took off at 4:10 p.m. local time, its pilot reported an engine malfunction, and contact was lost about ten minutes later. Everyone aboard died; the ministry did not release names or say whether the dead were soldiers or civilians.",
+    "Uganda's military said two Ugandan pilots were among the dead and that the withdrawal would end its deployment under a bilateral agreement with Somalia to fight the Islamist militant group al-Shabaab. Qatar sent condolences on Saturday. Officials attributed the crash to engine failure; an investigation is under way, and no report consulted suggested hostile fire.",
+    "Baidoa, the largest city in South West State, has itself been fought over this month, with heavy casualties reported since fighting began last Sunday \u2014 the ground war into which that supply flight was flying."
+   ],
+   "src": "Reporting summarized from Reuters, Somalia's Ministry of Defence and Dawan Africa, Dec. 12, 2026.",
+   "url": "https://www.reuters.com/world/africa/uganda-withdraw-remaining-air-crew-somalia-after-helicopter-crash-military-says-2026-12-12/",
+   "audio": "https://audio.yeepost.com/somaliheli.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/somaliheli.mp3"
+  },
+  "trumpfundingmarch": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Washington \u00b7 Government Funding",
+   "title": "'There'll Be No Shutdown': Trump Signs the Bill Funding the Government Through March 19",
+   "dek": "President Trump signed the stopgap on Saturday, funding most federal agencies through March 19 and veterans' programs, military construction and Congress itself for the full year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/White_House_in_winter_snow.jpg/960px-White_House_in_winter_snow.jpg",
+   "alt": "The White House in winter snow",
+   "cap": "The White House in winter (file photograph). Photograph: Pete Souza, the White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "President Donald Trump on Saturday, December 12, signed legislation averting a government shutdown and funding most federal agencies through March 19, telling reporters outside the White House that there would be no shutdown before he travelled to the Army-Navy football game, CNN and the Associated Press reported.",
+    "The Senate passed the House bill 82 to 14 on Friday night, hours before the midnight deadline; the House had approved it 344 to 74 earlier in the week. The law gives a full year of money to the Department of Veterans Affairs, military construction projects and the legislative branch, while the rest of the government is funded at broadly current levels until March, with the budget year running through September.",
+    "The March 19 date sets up the next spending fight early in the new Congress, when Democrats will control both the House and the Senate after their gains in November's midterm elections. The final bill excluded restrictions Democrats had sought on funding the military campaign against Iran.",
+    "For Houston families whose paperwork runs through federal agencies \u2014 immigration cases, veterans' benefits, federal jobs \u2014 the practical meaning is simple: offices stay open through the holidays, and the next cliff is March 19."
+   ],
+   "src": "Reporting summarized from CNN and the Associated Press, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/11/politics/government-shutdown-senate-vote?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/trumpfundingmarch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumpfundingmarch.mp3"
+  },
+  "togocredit": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOM\u00c9",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Business \u00b7 Togo",
+   "title": "Togo Will Be the First Country Judged by Africa's Own Credit Rating Agency",
+   "dek": "The African Union-backed Africa Credit Rating Agency, launched in Mauritius in October, says Togo is the first government to seek its sovereign rating \u2014 a test of whether Africa can grade its own economies.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Container_ships_at_Lome_port_%28cropped%29.jpg/960px-Container_ships_at_Lome_port_%28cropped%29.jpg",
+   "alt": "Container ships at the port of Lom\u00e9, Togo",
+   "cap": "Container ships at the port of Lom\u00e9, Togo (file photograph). Photograph: Brendertogo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Togo is moving toward becoming the first country to receive a sovereign credit rating from the Africa Credit Rating Agency, the African Union-backed institution preparing to assess governments across the continent, AllAfrica and BusinessDay reported this weekend.",
+    "AfCRA's interim chief executive, Sifiso Falala, said Togo was the first country to indicate it would formally mandate the agency to conduct a rating, after talks with Togo's Ministry of Finance in November. Togolese authorities are expected to appoint a technical team to work on methodology and requirements. The agency, formally launched on October 7 in Mauritius by the African Peer Review Mechanism, intends to publish its first sovereign ratings by the end of March 2027 and says it is in discussions with 15 African governments.",
+    "Togo is a revealing first test because it already carries international grades: S&P rates it B+ and Moody's B3, both with positive outlooks after upgrades this year, and its public debt stood at about 60.2 percent of GDP at the end of June, down from 62.8 percent at the end of 2025. An African assessment of the same numbers will show, side by side, how differently the continent's own institution reads African risk.",
+    "African leaders have long argued that the global agencies undervalue domestic data and repayment records, raising borrowing costs for governments from Accra to Kinshasa. Togo's rating will be the first chance to see whether an African grade changes the price."
+   ],
+   "src": "Reporting summarized from AllAfrica via Daba Finance and BusinessDay Nigeria, Dec. 10\u201312, 2026.",
+   "url": "https://businessday.ng/africa/article/togo-set-to-become-first-country-rated-by-africas-new-credit-agency/",
+   "audio": "https://audio.yeepost.com/togocredit.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/togocredit.mp3"
+  },
+  "kwesiwiggle": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Ghana",
+   "title": "One Day, One Song, the Whole Country: Kwesi Arthur's 'Wiggle' Takes Ghana's No. 1",
+   "dek": "Kwesi Arthur's Asakaa posse cut 'Wiggle' went straight to No. 1 on Apple Music Ghana and held it Saturday, with the other two songs from his 'DND' release right behind it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Kwesi_Arthur.jpg/960px-Kwesi_Arthur.jpg",
+   "alt": "Ghanaian rapper Kwesi Arthur",
+   "cap": "Kwesi Arthur (file photograph). Photograph: Owula kpakpo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Kwesi Arthur has taken the No. 1 spot on Apple Music's Ghana songs chart with 'Wiggle', ending Kweku Smoke's week at the summit with 'Bra', 3News reported on Saturday, December 12, in its weekly chart comparison.",
+    "The track brings Arthur together with Kumasi's Asakaa drill voices \u2014 O'Kenneth, Reggie, Jay Bahd, City Boy and Dusha Billions \u2014 and leads a three-song release, 'DND', that landed on Friday, December 11. The title track entered at No. 4 and 'Home' jumped from No. 81 to No. 5 in Friday's chart; by Saturday's snapshot, 'Wiggle', 'DND' and 'Home' held the top three places in order.",
+    "Kweku Smoke has not vanished: 'Bra' slipped only to No. 2, his song 'Faith' with Lasmid sits at No. 3 in the weekly comparison, he keeps ten songs in the Apple Music top 20, and his album still leads the Ghana albums chart and Boomplay, according to 3News.",
+    "It is a Detty December chart story with a hometown accent: a Tema rapper handing the microphone to Kumasi drill, and Ghana streaming the result to the top in a single day."
+   ],
+   "src": "Reporting summarized from 3News via Ghana Guardian and GhanaNews.net, Dec. 12, 2026.",
+   "url": "https://ghanaguardian.com/kwesi-arthurs-wiggle-ends-kweku-smokes-reign-at-the-top-of-apple-music-ghana/",
+   "audio": "https://audio.yeepost.com/kwesiwiggle.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kwesiwiggle.mp3"
+  },
   "masisikibabi": {
    "time": "5:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 5:00 PM CST",
@@ -27582,6 +27738,12 @@
  },
  "lists": {
   "top": [
+   "atikuconvoy",
+   "pitchmatondo",
+   "somaliheli",
+   "trumpfundingmarch",
+   "togocredit",
+   "kwesiwiggle",
    "masisikibabi",
    "milwaukeemosque",
    "houstonmalone",
@@ -28584,6 +28746,7 @@
    "scotus"
   ],
   "politics": [
+   "trumpfundingmarch",
    "milwaukeemosque",
    "iceselfinvestigate",
    "vance2028gop",
@@ -28845,6 +29008,8 @@
    "envoys"
   ],
   "business": [
+   "togocredit",
+   "pitchmatondo",
    "marchespublics",
    "kongocentraloil",
    "nigeriacrypto3",
@@ -29143,6 +29308,8 @@
    "foofighters"
   ],
   "world": [
+   "somaliheli",
+   "atikuconvoy",
    "masisikibabi",
    "mambasaadf219",
    "kinshasandobo700",
@@ -29542,6 +29709,7 @@
    "rtxspark"
   ],
   "culture": [
+   "kwesiwiggle",
    "zozodose",
    "burnatiakolahello",
    "remawizkidchart",
@@ -30677,6 +30845,12 @@
   "houstonmalone": 1,
   "kongocentraloil": 1,
   "marchespublics": 1,
-  "zozodose": 1
+  "zozodose": 1,
+  "atikuconvoy": 1,
+  "pitchmatondo": 1,
+  "somaliheli": 1,
+  "trumpfundingmarch": 1,
+  "togocredit": 1,
+  "kwesiwiggle": 1
  }
 }
