@@ -1,5 +1,163 @@
 {
  "articles": {
+  "pitchlasting": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Congo \u00b7 Business \u00b7 Youth Entrepreneurship",
+   "title": "After 20,817 Pitches, Tshisekedi Orders 'Pitch Ton Projet' Turned Into a Lasting Fund for Young Congolese",
+   "dek": "At Saturday's final in Kinshasa, the president told the government to build a nationwide funding and support mechanism \u2014 but no timetable, application route or funding terms have been published yet.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Felix_Tshisekedi%2C_President_of_the_Democratic_Republic_of_the_Congo_%2855078564106%29_%28cropped.jpg",
+   "alt": "President F\u00e9lix Tshisekedi of the Democratic Republic of Congo (file photograph)",
+   "cap": "President F\u00e9lix Tshisekedi (file photograph). Photograph: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi has asked the government to turn the young entrepreneurs' competition Pitch Ton Projet into a lasting mechanism covering the whole Democratic Republic of Congo, the Presidency said after Saturday's final in Kinshasa.",
+    "Under the prime minister's coordination, the government is to design a system to identify talent and provide funding and support. The Presidency set four requirements: fairness and transparency, effective access to funding, sustained support, and accountability and evaluation of results.",
+    "The special fund for youth entrepreneurship and employment, the FSPEEJ, will be closely involved alongside financial institutions, private investors and development partners approached by the president. Their commitments and the terms of their participation have not been detailed, and no implementation timetable or application and funding arrangements were specified.",
+    "The competition drew 20,817 applications across the country's 26 provinces. Six finalists presented their projects and received prizes; No\u00e9lie Matondo Kwa Nzambi, from Kongo Central, won the first prize of 100,000 dollars and a vehicle.",
+    "Tshisekedi said success should be measured in part by the businesses actually created, how long they last and the jobs they generate. For young Congolese in Houston watching relatives try to start businesses back home, the test now is whether the promise becomes a door they can actually apply through."
+   ],
+   "src": "Reporting summarized from Congo Opportunit\u00e9s (COP.cd), Dec. 13, 2026, citing the Presidency, and Elite News, Dec. 13, 2026.",
+   "url": "https://www.cop.cd/en/article/654dc6f2393afb5a51065ae2",
+   "audio": "https://audio.yeepost.com/pitchlasting.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pitchlasting.mp3"
+  },
+  "eb4conradmarch": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Visas",
+   "title": "A Quiet Line in the Funding Law Keeps Religious-Worker Visas and a Doctor Waiver Alive Until March 19",
+   "dek": "The law signed Saturday extends the EB-4 non-minister religious worker program and the Conrad 30 waiver for J-1 physicians \u2014 a lifeline for African churches and the hospitals that recruit foreign doctors.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A_pastor_preaches_at_a_Christian_church_in_Young_Harris%2C_Georgia.jpg/960px-A_pastor_preaches_at_a_Christian_church_in_Young_Harris%2C_Georgia.jpg",
+   "alt": "A pastor preaching at a Christian church in Young Harris, Georgia (file photograph)",
+   "cap": "A pastor preaching at a Christian church in Young Harris, Georgia (file photograph). Photograph: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Buried in the government funding law President Donald Trump signed on Saturday is a short extension with long consequences for immigrant churches and rural hospitals: the EB-4 non-minister religious worker program and the Conrad 30 waiver program for eligible J-1 physicians now run through March 19, 2027.",
+    "The EB-4 category, known as SR, is the immigrant visa route many congregations use to bring pastors, missionaries and other religious workers to the United States permanently. The Conrad 30 program lets each state sponsor foreign doctors who trained in America on J-1 visas to stay and practise in underserved areas instead of leaving for two years.",
+    "The law extends the programs' authorizations only. It does not change the separate R-1 temporary religious worker visa, and it does not advance EB-4 priority dates, so families already waiting in the queue keep their place \u2014 but the door they are queuing for stays open.",
+    "For Houston's African churches, which regularly sponsor pastors and evangelists from Congo, Nigeria and Cameroon, and for Texas hospitals that rely on Conrad waivers to staff clinics far from the big cities, March 19 is now the date that matters. Congress will have to act again before then, in the same fight that will decide funding for most federal agencies."
+   ],
+   "src": "Reporting summarized from Shao Law immigration news, Dec. 12, 2026, and the White House signing notice for H.R. 1520, Dec. 12, 2026.",
+   "url": "https://shao.law/news/",
+   "audio": "https://audio.yeepost.com/eb4conradmarch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eb4conradmarch.mp3"
+  },
+  "rutomiami": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Kenya \u00b7 U.S. Diplomacy",
+   "title": "Ruto Flies to Miami as One of Only Two African Presidents at Trump's G20 \u2014 South Africa Left Outside",
+   "dek": "Kenya's president joins Nigeria's Bola Tinubu at the December 14\u201315 summit at Trump National Doral, chasing trade, technology and critical-minerals deals while the continent's only G20 member stays home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/President_Ruto_Potrait_2022.jpg/960px-President_Ruto_Potrait_2022.jpg",
+   "alt": "President William Ruto of Kenya (official portrait, file photograph)",
+   "cap": "President William Ruto of Kenya (official portrait, file photograph). Photograph: Government of Kenya, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "President William Ruto travels to the United States this weekend for the Group of 20 leaders' summit in Miami, where he is expected to press Kenya's case on trade, investment, technology and critical minerals, Capital FM reported Sunday.",
+    "Ruto is one of only two African presidents invited by President Donald Trump, alongside Nigeria's Bola Tinubu, making Kenya and Nigeria the only African countries whose heads of state attend as guests. The summit runs December 14 and 15 at the Trump National Doral resort under the theme 'Unleashing Prosperity, Delivering Real Results.'",
+    "The invitation is pointed because Washington excluded South Africa, the continent's only individual G20 member, which hosted the leaders' summit in 2025. Relations between Pretoria and the Trump administration have deteriorated over foreign-policy disagreements and allegations about the treatment of white Afrikaners, which South Africa rejects.",
+    "For Nairobi, the trip follows a September meeting between Ruto and Secretary of State Marco Rubio in New York on commercial diplomacy and Kenya's critical minerals, and comes as the two countries prepare a 2026\u20132030 cooperation framework covering trade, artificial intelligence, healthcare, food security and regional security.",
+    "For Kenyans and Nigerians in Houston, the summit is a measure of where Washington now looks in Africa: two invited presidents, one excluded member, and deals on minerals and markets at the centre of the conversation."
+   ],
+   "src": "Reporting summarized from Capital FM (Kenya), Dec. 13, 2026.",
+   "url": "https://capitalfm.africa/ruto-heads-to-us-for-trump-hosted-g20-summit-as-kenya-seeks-trade-investment-deals/",
+   "audio": "https://audio.yeepost.com/rutomiami.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rutomiami.mp3"
+  },
+  "harriscountyagenda": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Harris County \u00b7 Public Money",
+   "title": "Thursday at 1001 Preston: Harris County Weighs $60 Million in Vehicles and a $50 Million Constable Complex",
+   "dek": "The December 17 Commissioners Court agenda also carries $30 million in software, $20 million in IT consulting and a $31.75 million addition for a future court support facility \u2014 decisions Houston taxpayers can watch and address in person.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011459_%2833048408553%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011459_%2833048408553%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston (file photograph)",
+   "cap": "The 1910 Harris County Courthouse in Houston (file photograph). Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Harris County Commissioners Court meets Thursday, December 17, at 9 a.m. on the first floor of 1001 Preston Street in Houston, with an agenda heavy on big-ticket spending, according to the posted agenda.",
+    "The largest item would award 60 million dollars to multiple vendors for automobiles, trucks, SUVs, vans and related items, running from December 17, 2026 through December 16, 2027, with two one-year renewal options. The Precinct 7 constable is asking the court to approve a 50-million-dollar County Facility and Safety Complex, with initial commercial paper funding of 7,455,000 dollars.",
+    "Commissioners will also consider a final investment memo adding 31.75 million dollars to the Future Court Support Facility Building Project, bringing its total authorization to just under 33 million dollars, and an award of about 11.9 million dollars to O'Donnell/Snider Construction for the Sheriff's Office precision driving course.",
+    "Technology spending runs through the agenda too: a 30-million-dollar software agreement with Trace3, 20 million dollars in IT consulting from Ernst & Young, Protiviti and Sabot Consulting, a 10-million-dollar amendment for fleet fuel cards, and about 1.25 million dollars of drone mitigation equipment for the Sheriff's Office.",
+    "The court will also discuss the fiscal 2028 budget calendars and a Flood Control District item acquiring three tracts for the Boudreaux Stormwater Detention Basin in Precinct 3, using eminent domain if necessary. Members of the public may attend and address the court in person after signing up on an appearance request form, or watch online."
+   ],
+   "src": "Reporting summarized from NationWideUSA, Dec. 12, 2026, based on the Harris County Commissioners Court agenda for Dec. 17, 2026.",
+   "url": "https://www.nationwideusa.news/tx/harris/2026/12/harris-county-commissioners-60-million-vehicles-constable-complex/",
+   "audio": "https://audio.yeepost.com/harriscountyagenda.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harriscountyagenda.mp3"
+  },
+  "denamwana15": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABIDJAN",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Gospel",
+   "title": "Fifteen Years of Dena Mwana: The Congolese Gospel Voice Brings 'MBEKA' to Abidjan Today",
+   "dek": "Doors open at 2 p.m. at the Parc des Sports de Treichville, with prayer, guest singers and a 6 p.m. headline set built around her new album \u2014 'offering' in Lingala.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DENA_MWANA%2C_Gospel_Artist.jpg/960px-DENA_MWANA%2C_Gospel_Artist.jpg",
+   "alt": "Congolese gospel artist Dena Mwana (file photograph)",
+   "cap": "Congolese gospel artist Dena Mwana (file photograph). Photograph: Missionnaire2013, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Congolese gospel singer Dena Mwana celebrates 15 years in music today, Sunday, December 13, with a concert at the Parc des Sports de Treichville in Abidjan, C\u00f4te d'Ivoire's AIP news agency reported.",
+    "The evening, announced at a press conference at the Azala\u00ef Hotel in Marcory, will include prayer and feature her new album MBEKA, a Lingala word meaning offering or sacrifice. Guest performers include Colombe Merveille, Olivia, Cynthia Zely and Ivorian gospel rapper L'Enfant.",
+    "Tickets cost 5,000, 10,000 or 20,000 CFA francs. Doors open at 2 p.m., opening acts begin at 4 p.m., and Dena Mwana is scheduled to perform at 6 p.m.",
+    "Fifteen years is a long road in gospel music, where careers are built church by church and city by city. For Congolese families in Houston who know her voice from Sunday services and family gatherings, today's Abidjan stage is another marker of how far Congolese gospel now travels."
+   ],
+   "src": "Reporting summarized from C\u00f4te d'Ivoire-AIP via NewsBoulevard, Dec. 10, 2026.",
+   "url": "https://newsboulevard.com/news/cote-divoire-aip-music-gospel-artist-dena-mwana-celebrates-15-year-career-with-concert-in-abidjan-Dfa4dBgE9TmKHttA6lXU",
+   "audio": "https://audio.yeepost.com/denamwana15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/denamwana15.mp3"
+  },
+  "dilleychildren20": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DILLEY",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Texas",
+   "title": "In Dilley, Texas, More Than a Third of Detained Children Were Held Past 20 Days, Monitors Tell a Court",
+   "dek": "A quarterly report filed Friday in the Flores case found seven children held more than 60 days in September \u2014 and one approaching 180 days with family at the ICE facility.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dilley_Texas_%281_of_1%29.jpg/960px-Dilley_Texas_%281_of_1%29.jpg",
+   "alt": "Dilley, Texas (file photograph)",
+   "cap": "Dilley, Texas (file photograph). Photograph: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Court monitors reported Friday that 37 percent of children held with their families at the Immigration and Customs Enforcement facility in Dilley, Texas, in September had spent more than 20 days in custody.",
+    "The quarterly report, filed December 11 in the long-running Flores case, found seven children had spent more than 60 days detained. One child had been held for nearly 180 days by the end of September and was still there when the report was written on December 10.",
+    "The Flores settlement has for decades set standards for how long the government may hold migrant children, with 20 days the benchmark courts have used for family detention. The monitors' figures concern Dilley specifically, not other facilities.",
+    "For immigrant families in Houston \u2014 including African parents whose asylum cases move through Texas courts \u2014 the report is a reminder that detention timelines are being measured and filed in court, and that a family's custody dates matter in any legal challenge."
+   ],
+   "src": "Reporting summarized from Shao Law immigration news, Dec. 11, 2026, citing the court-filed Flores monitoring report.",
+   "url": "https://shao.law/news/",
+   "audio": "https://audio.yeepost.com/dilleychildren20.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dilleychildren20.mp3"
+  },
   "minembweheavy": {
    "time": "12:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
@@ -28647,6 +28805,12 @@
  },
  "lists": {
   "top": [
+   "pitchlasting",
+   "eb4conradmarch",
+   "rutomiami",
+   "harriscountyagenda",
+   "denamwana15",
+   "dilleychildren20",
    "minembweheavy",
    "katumbilourenco",
    "hcadresults",
@@ -29690,6 +29854,8 @@
    "scotus"
   ],
   "politics": [
+   "dilleychildren20",
+   "eb4conradmarch",
    "rwandareturnhub",
    "haitiparole60days",
    "vanceceosimmigration",
@@ -29956,6 +30122,7 @@
    "envoys"
   ],
   "business": [
+   "pitchlasting",
    "congoushealth900",
    "togocredit",
    "pitchmatondo",
@@ -30104,6 +30271,7 @@
    "ford"
   ],
   "houston": [
+   "harriscountyagenda",
    "katytwins509",
    "houstontoydrive30",
    "hcadresults",
@@ -30266,6 +30434,7 @@
    "foofighters"
   ],
   "world": [
+   "rutomiami",
    "katumbilourenco",
    "minembweheavy",
    "ecowasabuja70",
@@ -30684,6 +30853,7 @@
    "rtxspark"
   ],
   "culture": [
+   "denamwana15",
    "fallybrussels20years",
    "robertsingleton90",
    "fallyjenaique",
@@ -31865,6 +32035,12 @@
   "hcadresults": 1,
   "rwandareturnhub": 1,
   "houstontoydrive30": 1,
-  "katytwins509": 1
+  "katytwins509": 1,
+  "pitchlasting": 1,
+  "eb4conradmarch": 1,
+  "rutomiami": 1,
+  "harriscountyagenda": 1,
+  "denamwana15": 1,
+  "dilleychildren20": 1
  }
 }
