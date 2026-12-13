@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hudrulepostponed</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>A Judge Pauses HUD&#x27;s Proof-of-Status Housing Rule Days Before It Was to Hit Texas Families</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ecowas70abuja</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>West Africa&#x27;s Leaders Sit in Abuja Today With the Sahel Split and the Eco Currency on the Table</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=atikuriversdispute</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>Police Say No Report, No Evidence: Rivers Disputes the Atiku Convoy Attack Claim His Party Maintains</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=burna10billion</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>Ten Billion as the Lead Name: Burna Boy&#x27;s Spotify Record, and the Fine Print Behind the Jump</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanabankcyber</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>Six Arrested, Most Banks Back — but Ghana Still Has Not Said Every Bank Is Whole After the Cyberattacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=inecportalagents</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T06:00:00-06:00</news:publication_date>
+      <news:title>The Portal Ate the Agent Lists: Three Opposition Parties Blame INEC&#x27;s System Five Weeks Before Polling</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=machumbihill</loc>
     <news:news>
       <news:publication>
@@ -3618,72 +3684,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T06:00:00-06:00</news:publication_date>
       <news:title>Trump Administration Moves to Shut Down 14 Organ Procurement Organizations, Including in Parts of Texas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kenyachinaexports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>Kenya&#x27;s Exports to China Jump 30 Percent as Zero Tariffs Open a Market of 1.4 Billion People</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanabishops</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>Ghana&#x27;s Catholic Bishops Reject &#x27;Prophetic&#x27; Calls for a Mahama Third Term: &#x27;The Pulpit Is Not a Campaign Platform&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=eucotedivoire</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>EU Pledges More Security Support to Côte d&#x27;Ivoire, With €35 Million in Military Aid and a €143.5 Million Cocoa Package</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=folaswagged</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>FOLA Teams Up With Olamide on &#x27;swagged out&#x27;, a Breezy Afrobeats Single Built for the December Dance Floor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=blaqbonezdeluxe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>Blaqbonez Drops &#x27;MS TWISTY&#x27; From the Deluxe Edition of NOMADHINO: 4TH PRIME</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=randpaulstock</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T05:00:00-06:00</news:publication_date>
-      <news:title>Rand Paul Demanded a Stock-Trading Ban — After Quietly Buying Nvidia Shares Amid the Spy Scandal</news:title>
     </news:news>
   </url>
 </urlset>
