@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=lumumbafanattack</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
+      <news:title>The Man Who Stood Still for Lumumba Is in Hospital After an Attack in Kinshasa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanatankerjema</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
+      <news:title>A Tanker Explosion at Jema Kills Two and Injures About 100 in Ghana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fallyjenaique</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
+      <news:title>Fally Ipupa Sings &#x27;Je n&#x27;aime que toi&#x27; — a New Video in French and Lingala From &#x27;XX : Délirium&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=unikinsinoafrican</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
+      <news:title>At UNIKIN, Congo Opens a China-Africa Research Centre — the Fifth of Its Kind</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=uhurumatiangi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
+      <news:title>&#x27;We Did Not Choose a Kisii, We Chose a Kenyan&#x27;: Uhuru Campaigns for Matiang&#x27;i in Gusii Country</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kuluna700</loc>
     <news:news>
       <news:publication>
@@ -3552,72 +3607,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T20:00:00-06:00</news:publication_date>
       <news:title>Stocks Plunge as Fed&#x27;s Rate Path and AI Funding Fears Rattle Wall Street</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icedas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>Texas Prosecutors Take On ICE Over Deadly Force, Saying Federal Probes Cannot Be Trusted</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mozambique54000</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>Attacks in Northern Mozambique Displace More Than 54,000 People, U.N. Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=huangchips</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>Nvidia&#x27;s Huang Admits Chips Were Diverted to China in Closed-Door House Hearing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=chavezlawsuits</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>New Lawsuits Accuse César Chávez of Sexually Abusing Children at Farmworker Compound</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=crainexecution</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>Florida Executes Willie Seth Crain Jr. for the 1998 Killing of 7-Year-Old Amanda Brown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=williamson</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:00:00-06:00</news:publication_date>
-      <news:title>Former Newsom Chief of Staff Dana Williamson Sentenced to Two Years in Federal Prison</news:title>
     </news:news>
   </url>
 </urlset>
