@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=congoebola13000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>Congo&#x27;s Ebola Outbreak Passes 13,000 Confirmed Cases as Fighting Blocks the Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=haitiparole60days</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>Sixty Days From the Letter: America Ends Family Reunification Parole for Haiti and Six Other Countries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ecowasabuja70</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>West Africa&#x27;s Leaders Meet in Abuja on Sunday — With the Sahel States Outside the Room</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=karmelopardon10000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>Nearly 10,000 Signatures Ask Texas&#x27; Next Governor to Pardon Karmelo Anthony — but She Cannot Do It Alone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fallybrussels20years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>Twenty Years of Fally Ipupa: Brussels Gives the King of Congolese Rumba a Second Night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=afcon2027threeceremonies</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T23:00:00-06:00</news:publication_date>
+      <news:title>Three Countries, Three Opening Ceremonies: AFCON 2027 Will Start in Kenya, Tanzania and Uganda at Once</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congofrancepact</loc>
     <news:news>
       <news:publication>
@@ -3574,50 +3640,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T23:00:00-06:00</news:publication_date>
       <news:title>Authorities Search for Missing 12-Year-Old Last Seen on a School Bus in Northeast Harris County</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdmilesout</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
-      <news:title>HISD Board Accepts Mike Miles’ Resignation and Names Kasey Bailey Interim Superintendent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lebanontps</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
-      <news:title>U.S. Ends Deportation Protections for Lebanese Nationals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hemedti</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
-      <news:title>Sudan’s Paramilitary Chief Denies Responsibility for El-Fasher Atrocities in Rare Interview</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=shutdowncr</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:00:00-06:00</news:publication_date>
-      <news:title>Shutdown Threat Dims as Senate Prepares Friday Vote on House Stopgap</news:title>
     </news:news>
   </url>
 </urlset>
