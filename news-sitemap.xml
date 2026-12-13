@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=atikuconvoy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>Gunmen Fired on Atiku&#x27;s Convoy in Rivers, His Campaign Says — Two Supporters Reported Killed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=pitchmatondo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>She Asked for $12,000 to Make Natural Juice. Kinshasa Gave Her $100,000 and a Car</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=somaliheli</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>Thirteen Dead in a Somali Helicopter Crash — and Uganda Pulls Its Air Crew Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=trumpfundingmarch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>&#x27;There&#x27;ll Be No Shutdown&#x27;: Trump Signs the Bill Funding the Government Through March 19</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=togocredit</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>Togo Will Be the First Country Judged by Africa&#x27;s Own Credit Rating Agency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kwesiwiggle</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T18:00:00-06:00</news:publication_date>
+      <news:title>One Day, One Song, the Whole Country: Kwesi Arthur&#x27;s &#x27;Wiggle&#x27; Takes Ghana&#x27;s No. 1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=masisikibabi</loc>
     <news:news>
       <news:publication>
