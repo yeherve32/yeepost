@@ -1,5 +1,161 @@
 {
  "articles": {
+  "minembweheavy": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MINEMBWE",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 South Kivu \u00b7 Minembwe",
+   "title": "Heavy Weapons and Drones Over Minembwe: Residents Flee as the Highlands Fight Moves Village to Village",
+   "dek": "Fighting that began overnight Wednesday spread from Gakangara, Nyaruhinga and Mukoko toward Rugezi and Madegu, with rival claims unverified, no published toll, and food prices climbing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Lulenge%2C_Fizi%2C_RDC.jpg/960px-Lulenge%2C_Fizi%2C_RDC.jpg",
+   "alt": "Hills and settlement in Lulenge sector, Fizi territory, South Kivu (file photograph)",
+   "cap": "Lulenge sector, Fizi territory, South Kivu (file photograph). Photograph: Mikebrown7, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Fighting around Minembwe, in the highlands of Fizi territory in South Kivu, intensified from Wednesday night, with heavy weapons and drone strikes reported as residents fled, local sources told Actualite.cd.",
+    "The first bombardments were heard overnight from Wednesday to Thursday in Gakangara, Nyaruhinga and Mukoko, then spread toward Rugezi and Madegu, described as outlying neighbourhoods of Minembwe. By Friday morning the front line had moved toward Rugezi, the sources said, in what they called very intense fighting.",
+    "Accounts of who holds what differ and none has been independently verified. The FRN spokesman Lawrence Kanyuka accused government forces of air attacks on December 9 and 10; Twirwaneho spokesman Fid\u00e8le Rugabo said his fighters repelled attacks on several axes, and by Friday had reportedly retaken Gakangara, Gipimo, Timbyangoma and Rugezi, according to the Critical Threats review of December 11. The Congolese army had not commented in the sources consulted on Saturday, and no civilian or military toll has been published.",
+    "A local civil society member blamed every side, accusing the parties to the conflict of using heavy weapons against the population. Residents reported mass displacement with no figure given, and food prices keep climbing in Minembwe and nearby villages.",
+    "Minembwe has been named in diplomacy all week: on December 5 the International Contact Group for the Great Lakes asked belligerents to give up drones and private military companies, and on December 9 the UN's James Swan named it among places aid workers struggle to reach. For Congolese families in Houston with roots in the highlands, the unanswered question remains who holds the villages \u2014 and whether aid can get in."
+   ],
+   "src": "Reporting summarized from KivuMedia, Dec. 13, 2026, citing Actualite.cd local sources and the Critical Threats review of Dec. 11.",
+   "url": "https://www.kivumedia.com/en/south-kivu-heavy-weapons-and-drone-strikes-in-fighting-around-minembwe-residents-flee/",
+   "audio": "https://audio.yeepost.com/minembweheavy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minembweheavy.mp3"
+  },
+  "katumbilourenco": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Politics \u00b7 Dialogue",
+   "title": "Katumbi Names Angola's Louren\u00e7o the 'Ideal Facilitator' for a Congolese Dialogue \u2014 and Praises Term Limits",
+   "dek": "The opposition leader used Angola's succession announcement to propose President Jo\u00e3o Louren\u00e7o, who will not seek a third term, as facilitator of an inclusive dialogue in Congo.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mo%C3%AFse_Katumbi_Chapwe_-_Radio_Okapi_-_2010-07-21%2C_crop.jpg",
+   "alt": "Mo\u00efse Katumbi in 2010 (file photograph)",
+   "cap": "Mo\u00efse Katumbi in 2010 (file photograph). Photograph: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Congolese opposition leader Mo\u00efse Katumbi proposed on Friday that Angolan President Jo\u00e3o Louren\u00e7o facilitate an inclusive dialogue among Congo's political and social groups, calling him the ideal facilitator in a message posted on X.",
+    "Katumbi congratulated Angola's ruling MPLA on naming Interior Minister Manuel Homem its candidate for the 2027 presidential election, and paid tribute to Louren\u00e7o, who will not seek a third term. Respect for constitutional limits on presidential terms, he wrote, is a fine example that should inspire people across Africa, and particularly in the DRC.",
+    "No response from Luanda or Kinshasa was mentioned in the published accounts. In Congo, the Constitution allows two presidential terms and President F\u00e9lix Tshisekedi's second ends in December 2028; the presidential majority launched a petition on December 6 to change the Constitution, seeking 300,000 signatures in Kinshasa before Christmas.",
+    "Tshisekedi said on May 6 he would accept a third term if the people want it. The Coalition Article 64, bringing together the main opposition parties, sees the majority's initiatives as opening the door to that third term, while civil society groups meeting in Kinshasa on December 5 asked the president to drop any constitutional change and make an inclusive national dialogue real."
+   ],
+   "src": "Reporting summarized from KivuMedia, Dec. 13, 2026, on Mo\u00efse Katumbi's Dec. 11 message on X.",
+   "url": "https://www.kivumedia.com/en/drc-moise-katumbi-proposes-angolan-president-joao-lourenco-as-facilitator-of-an-inclusive-dialogue/",
+   "audio": "https://audio.yeepost.com/katumbilourenco.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/katumbilourenco.mp3"
+  },
+  "hcadresults": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Elections \u00b7 Property Taxes",
+   "title": "Gutierrez and McCrutcheon Lead Harris County's Appraisal Board Runoffs as Election Day Votes Come In",
+   "dek": "Unofficial returns Saturday night put Claudio Gutierrez ahead of Jourdyn Wilson for Place 2 and incumbent Ericka McCrutcheon well ahead of Jesus Nieto for Place 3 on the board that oversees home valuations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011451_%2833861764085%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011451_%2833861764085%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston (file photograph)",
+   "cap": "The 1910 Harris County Courthouse in Houston (file photograph). Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Claudio Gutierrez and incumbent Ericka McCrutcheon led Saturday's Harris Central Appraisal District board runoffs in unofficial returns, the Houston Standard and KPRC 2 reported.",
+    "The county's first count, 30,650 ballots cast by mail or during early voting, gave Gutierrez 16,215 votes to Jourdyn Wilson's 13,601 for Place 2 \u2014 54.38 percent. In Place 3, McCrutcheon had 20,140 votes, 66.32 percent, to Jesus Nieto's 10,228. By 9:42 p.m., with 16 of 121 vote centers reporting, Gutierrez's lead had edged to 55.1 percent and McCrutcheon held 66.09 percent, KPRC 2 reported. All results are unofficial until canvassed.",
+    "The two seats are elected positions on the nine-member board of the district that appraises about 1.9 million property parcels valued at roughly $905 billion \u2014 the valuations behind Harris County property tax bills, including for Houston's African diaspora homeowners and renters whose landlords pass the cost through.",
+    "Polls were open 7 a.m. to 7 p.m. Saturday at more than 120 vote centers. The runoffs were required after no candidate won a majority on November 3; Beverly Barrett won Place 1 outright in November."
+   ],
+   "src": "Reporting summarized from the Houston Standard, Dec. 12, 2026 (updated 8:00 PM CST), and KPRC 2 Click2Houston unofficial returns.",
+   "url": "https://houstonstandard.com/story/2026-12-12-harris-appraisal-runoff-early-turnout-election-day",
+   "audio": "https://audio.yeepost.com/hcadresults.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hcadresults.mp3"
+  },
+  "rwandareturnhub": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Rwanda",
+   "title": "Five European Countries Plan to Send Rejected Asylum Seekers to Rwanda From 2027 \u2014 Rights Groups Say Abandon It",
+   "dek": "Germany, Austria, Greece, the Netherlands and Denmark announced a return hub in Rwanda for people who have exhausted appeals; the hub would hold about 100 people at a time and no agreement is signed yet.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Green_Kigali.jpg/960px-Green_Kigali.jpg",
+   "alt": "Kigali, Rwanda (file photograph)",
+   "cap": "Kigali, Rwanda (file photograph). Photograph: Dushime_rw, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Rwanda and five European Union member states \u2014 Germany, Austria, Greece, the Netherlands and Denmark \u2014 have announced plans for a migration return hub in Rwanda, where people whose asylum claims have been finally rejected in Europe could be transferred from 2027.",
+    "The partnership was announced on November 16 in Vienna. It would apply to people who have exhausted legal avenues to remain, with unaccompanied minors excluded. Those transferred could settle in Rwanda with residence rights and access to education, work and healthcare, return voluntarily to their country of origin, or move to a third country where they have a right to live. The five European governments would cover the costs, and the hub is envisaged to hold about 100 people at a time.",
+    "No formal agreement has been signed; one is anticipated in early 2027, with a one-to-two-year development phase to test the arrangement. UNHCR is expected to advise and the International Organization for Migration to help implement it.",
+    "Human Rights Watch condemned the plan on November 16, calling offshore deportation centers in Rwanda a cruel departure and noting the governments provided no human rights assessment. Forty-seven organisations have urged the five governments to abandon the proposal. For African families in Houston with relatives in Europe's asylum system, the practical point is the direction of travel: Europe is building removal routes that end in Africa, not only at its own borders."
+   ],
+   "src": "Reporting summarized from The USA New Times, Dec. 13, 2026, Human Rights Watch, Nov. 16, 2026, and the governments' Vienna announcement.",
+   "url": "https://theusanewtimes.com/rwa-1",
+   "audio": "https://audio.yeepost.com/rwandareturnhub.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rwandareturnhub.mp3"
+  },
+  "houstontoydrive30": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Community \u00b7 Christmas",
+   "title": "Thirty Houston Children, a Toy and a Letter From a Parent in Prison: A Toy Drive That Outgrew Its Goal",
+   "dek": "Two Houston law firms and the Freedom Child Foundation set out to reach 30 children of incarcerated parents; the community response was so strong they plan to do it every year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Toys_for_Tots_sorting_in_North_Charleston_%2815467147664%29.jpg/960px-Toys_for_Tots_sorting_in_North_Charleston_%2815467147664%29.jpg",
+   "alt": "Volunteers sorting donated Christmas toys (file photograph)",
+   "cap": "Volunteers sorting donated Christmas toys (file photograph). Photograph: North Charleston, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Two Houston law firms have teamed up with the Freedom Child Foundation to make sure children whose parents are in prison still have a Merry Christmas, FOX 26 Houston reported Saturday.",
+    "The drive is the passion of foundation founder Wandjell Harvey-Robinson, who at eight years old had both parents behind bars at the same time. Seeing she was not alone in that experience led her to launch the Freedom Child Foundation in 2020.",
+    "The goal was to reach 30 Houston children who met the criteria \u2014 not only with a toy for Christmas, but with a letter from the parent who cannot be with them for the holidays. The community response was overwhelming, and the drive is closed for this year.",
+    "Attorneys Brenda DeRouen and Amy Dunn, who have both been affected by losing parents to the prison system at a young age, helped lead the effort; Dunn spoke publicly about her own experience with an incarcerated parent for the first time in her FOX 26 interview. The organizers say the surging response means they will run it back every year."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 12, 2026.",
+   "url": "https://fox26houston.com/news/houston-toy-drive-parents-prison",
+   "audio": "https://audio.yeepost.com/houstontoydrive30.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstontoydrive30.mp3"
+  },
+  "katytwins509": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KATY",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Health \u00b7 Katy",
+   "title": "After 509 Days in the NICU, Katy Twins Case and Cooper Spend Their First Christmas Together at Home",
+   "dek": "Born four months early at 1 pound 9 ounces each, the Brown twins are finally under one roof \u2014 Case walking, Cooper sitting up \u2014 ahead of their second birthday on December 27.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Twins_babies_in_an_incubator_Laquintinie_Douala.jpg/960px-Twins_babies_in_an_incubator_Laquintinie_Douala.jpg",
+   "alt": "Twin babies in an incubator (file photograph)",
+   "cap": "Twin babies in an incubator (file photograph). Photograph: Happi Raphael, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Nearly two years after arriving four months early, Katy twin boys Case and Cooper Brown are spending their first Christmas together under one roof, FOX 26 Houston reported Saturday \u2014 a milestone their parents once feared they would never see.",
+    "Jason and Heather Brown were admitted to Memorial Hermann on Christmas Day 2024 after a complication in Heather's high-risk pregnancy. Two days later, on December 27, 2024, the twins were born by emergency cesarean at 23 weeks and four days, weighing 1 pound 9 ounces each.",
+    "Case spent about seven months in the neonatal intensive care unit before coming home in July 2025. Cooper faced life-threatening setbacks that kept him hospitalized for 509 days, enduring multiple codes and 26 surgeries; in June 2025 a severe abdominal infection put immense pressure on his heart and lungs, and his parents had him baptized in the NICU as doctors fought to stabilize him.",
+    "In May 2026, after 16 months in hospital, nurses and doctors lined the hallways for a discharge parade to send Cooper home. Case is already walking and exploring; Cooper is rolling, sitting up on his own and preparing to crawl. Ahead of the twins' second birthday on December 27, the Browns hope their story brings hope to other families sitting beside an incubator."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 12, 2026.",
+   "url": "https://fox26houston.com/news/katy-texas-babies-nicu-christmas",
+   "audio": "https://audio.yeepost.com/katytwins509.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/katytwins509.mp3"
+  },
   "congoebola13000": {
    "time": "11:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 11:00 PM CST",
@@ -28491,6 +28647,12 @@
  },
  "lists": {
   "top": [
+   "minembweheavy",
+   "katumbilourenco",
+   "hcadresults",
+   "rwandareturnhub",
+   "houstontoydrive30",
+   "katytwins509",
    "congoebola13000",
    "haitiparole60days",
    "ecowasabuja70",
@@ -29528,6 +29690,7 @@
    "scotus"
   ],
   "politics": [
+   "rwandareturnhub",
    "haitiparole60days",
    "vanceceosimmigration",
    "sanantoniouvisa",
@@ -29941,6 +30104,9 @@
    "ford"
   ],
   "houston": [
+   "katytwins509",
+   "houstontoydrive30",
+   "hcadresults",
    "karmelopardon10000",
    "jackyliang100cities",
    "libertyboilwater",
@@ -30100,6 +30266,8 @@
    "foofighters"
   ],
   "world": [
+   "katumbilourenco",
+   "minembweheavy",
    "ecowasabuja70",
    "congoebola13000",
    "angolahomemcandidate",
@@ -31691,6 +31859,12 @@
   "ecowasabuja70": 1,
   "karmelopardon10000": 1,
   "fallybrussels20years": 1,
-  "afcon2027threeceremonies": 1
+  "afcon2027threeceremonies": 1,
+  "minembweheavy": 1,
+  "katumbilourenco": 1,
+  "hcadresults": 1,
+  "rwandareturnhub": 1,
+  "houstontoydrive30": 1,
+  "katytwins509": 1
  }
 }
