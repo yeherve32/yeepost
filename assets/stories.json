@@ -1,5 +1,134 @@
 {
  "articles": {
+  "lumumbafanattack": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Congo \u00b7 Culture \u00b7 Football",
+   "title": "The Man Who Stood Still for Lumumba Is in Hospital After an Attack in Kinshasa",
+   "dek": "Mboladinga, the DR Congo supporter who went viral standing motionless in tribute to Patrice Lumumba, was reportedly assaulted by AS Vita fans outside a bar and is said to be stable.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kinshasa%2C_tour_de_l%27%C3%A9changeur_de_Limete_-_20090705.jpg/960px-Kinshasa%2C_tour_de_l%27%C3%A9changeur_de_Limete_-_20090705.jpg",
+   "alt": "The Limete interchange tower in Kinshasa",
+   "cap": "The Limete interchange tower in Kinshasa (file photograph). Photograph: Moyogo, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Mboladinga, the Congolese supporter who gained international fame for standing motionless in the stands in tribute to Patrice Lumumba, has been hospitalised after a violent assault in Kinshasa, local media reported on Saturday, December 12.",
+    "According to those reports, a group of AS Vita supporters attacked him outside a bar, reportedly accusing him of neglecting his club since gaining international recognition. He sustained several injuries, including blows to the head, after performing his trademark pose in the stands for over a decade.",
+    "No official medical bulletin had been released by Saturday evening in Houston, but he was reported to be in a stable condition and out of danger. The identity of the attackers and any police response had not been independently confirmed in the sources consulted.",
+    "For Congolese fans in Houston and across the diaspora, the image of Mboladinga \u2014 still, arm raised, while a stadium moved around him \u2014 became one of the defining pictures of Congo's football year. YEE Post will update this story when a medical bulletin or an official account is published."
+   ],
+   "src": "Reporting summarized from BeSoccer citing EFE and local media, Dec. 12, 2026. No official medical bulletin had been released in that report.",
+   "url": "https://www.besoccer.com/new/afcons-iconic-lumumba-fan-hospitalised-after-assault-1447177",
+   "audio": "https://audio.yeepost.com/lumumbafanattack.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lumumbafanattack.mp3"
+  },
+  "ghanatankerjema": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "JEMA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Ghana \u00b7 Kintampo South",
+   "title": "A Tanker Explosion at Jema Kills Two and Injures About 100 in Ghana",
+   "dek": "The blast on Saturday in Kintampo South destroyed several properties, and the area's member of parliament, Felicia Adjei, expressed condolences as the injured were counted.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tank_truck_on_Phuentsholing-Thimphu_highway%2C_Bhutan.jpg/960px-Tank_truck_on_Phuentsholing-Thimphu_highway%2C_Bhutan.jpg",
+   "alt": "A fuel tank truck on a highway",
+   "cap": "A fuel tank truck on a highway (file photograph, not the Jema tanker). Photograph: Bernard Gagnon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A tanker explosion at Jema in Ghana killed two people and injured about 100 others on Saturday, December 12, according to MyJoyOnline reporting summarised on Sunday. Several properties were destroyed in the incident.",
+    "Felicia Adjei, the member of parliament for Kintampo South, expressed condolences after the explosion, the original MyJoyOnline headline said. The cause of the blast and the condition of the injured had not been detailed in the summary consulted by Saturday evening in Houston.",
+    "Tanker explosions are a recurring danger on West African roads, where a crashed or leaking fuel truck can draw crowds before it ignites. YEE Post will update this story when Ghanaian authorities publish a confirmed toll and an account of what happened at Jema."
+   ],
+   "src": "Reporting summarized from MyJoyOnline via ISO in Practice, Dec. 12-13, 2026.",
+   "url": "https://isoinpractice.com/2026-12-13-tanker-explosion-in-ghana-kills-two-and-injures-many-7dfdc",
+   "audio": "https://audio.yeepost.com/ghanatankerjema.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanatankerjema.mp3"
+  },
+  "fallyjenaique": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "culture",
+   "kicker": "Congo \u00b7 Culture \u00b7 Music",
+   "title": "Fally Ipupa Sings 'Je n'aime que toi' \u2014 a New Video in French and Lingala From 'XX : D\u00e9lirium'",
+   "dek": "The official video premiered December 11 on his YouTube channel, directed by Ma\u00eetre Corbeau, in the same weekend as his ING Arena concerts in Brussels.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/FFALLY_IPUPA_ING.jpg/960px-FFALLY_IPUPA_ING.jpg",
+   "alt": "Fally Ipupa at the ING Arena",
+   "cap": "Fally Ipupa at the ING Arena (file photograph). Photograph: Qayl, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congolese music star Fally Ipupa has released the official music video for 'Je n'aime que toi', presented in English as 'I Only Love You'. The video premiered on his official YouTube channel on Friday, December 11, continuing the visual releases from his album 'XX : D\u00e9lirium'.",
+    "Sung in French and Lingala, the romantic song is built on devotion: a love so strong, in the reporting's summary, that life without his partner would feel empty, with sacrifice and commitment at its centre. The video sets that mood in a stylised desert landscape with warm lighting, Fally alongside a female co-star, a vintage car and a motorcycle, and credits Ma\u00eetre Corbeau as director.",
+    "'Je n'aime que toi' sits on 'XX : D\u00e9lirium', the second part of Fally's 'XX' project, released in September 2026. The video arrived in a Brussels weekend for the singer, with ING Arena concerts listed for Friday, December 11 and Saturday, December 12.",
+    "For Houston's Congolese community, a Fally release in French and Lingala is never just a chart item \u2014 it is the sound of home, argued over at family parties and played on the drive across the city."
+   ],
+   "src": "Reporting summarized from Peak Stan, Dec. 11-12, 2026, and Apple Music concert listings.",
+   "url": "https://peakstan.com/news/fally-ipupa-releases-je-n-aime-que-toi-music-video-from-xx-d-lirium",
+   "audio": "https://audio.yeepost.com/fallyjenaique.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallyjenaique.mp3"
+  },
+  "unikinsinoafrican": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Education \u00b7 China-Africa",
+   "title": "At UNIKIN, Congo Opens a China-Africa Research Centre \u2014 the Fifth of Its Kind",
+   "dek": "The University of Kinshasa launched the centre's activities on Saturday with three Chinese professors arriving to work there, and a first evaluation set for the 2027 FOCAC summit in Brazzaville.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/SRSG_Kobler_at_UNIKIN_%2812631589975%29.jpg/960px-SRSG_Kobler_at_UNIKIN_%2812631589975%29.jpg",
+   "alt": "A gathering at the University of Kinshasa",
+   "cap": "A gathering at the University of Kinshasa, UNIKIN (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The University of Kinshasa, UNIKIN, officially launched the activities of its Sino-African research centre on Saturday, December 12, the foreign trade ministry announced. The centre is to study relations between China and African countries, with a strand devoted to economic and commercial cooperation between Beijing and Kinshasa.",
+    "The centre comes from a partnership between UNIKIN and the China-Africa Institute. The university had announced its inauguration on November 6 and confirmed on December 11 the arrival of three Chinese professors called to work there. Professor Benjamin Mwadi Makengo, the centre's co-director, said it is open to all interested researchers.",
+    "Promised at the Forum on China-Africa Cooperation, FOCAC, in Beijing in September 2024, the centre makes Congo host to the fifth such centre in the initiative, according to Congolese reporting, with a first evaluation announced for the next FOCAC summit, planned in Brazzaville in 2027.",
+    "For Congolese students and researchers \u2014 including those in the diaspora weighing where to study and publish \u2014 the question the centre will be judged by is whether it produces Congolese research on the China relationship, or only hosts it."
+   ],
+   "src": "Reporting summarized from Digital Congo, Congo Inter and Congo Guardian, Dec. 12, 2026.",
+   "url": "https://congointer.info/2026/12/12/unikin-lancement-activites-centre-recherches-sino-africain/",
+   "audio": "https://audio.yeepost.com/unikinsinoafrican.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unikinsinoafrican.mp3"
+  },
+  "uhurumatiangi": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KISII",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Kenya \u00b7 2027 Election",
+   "title": "'We Did Not Choose a Kisii, We Chose a Kenyan': Uhuru Campaigns for Matiang'i in Gusii Country",
+   "dek": "Retired President Uhuru Kenyatta spent Friday and Saturday handing Jubilee's leadership to Fred Matiang'i and urging Gusii voters to back his 2027 presidential bid.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Uhuru_Kenyatta_2015.jpg/960px-Uhuru_Kenyatta_2015.jpg",
+   "alt": "Former Kenyan President Uhuru Kenyatta",
+   "cap": "Former Kenyan President Uhuru Kenyatta (file photograph). Photograph: Make it Kenya, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Former President Uhuru Kenyatta has thrown his weight behind Jubilee Party leader Fred Matiang'i's 2027 presidential bid, urging voters across the Gusii region to rally behind his former Interior Cabinet Secretary during a two-day tour of Nyamira and Kisii counties that began on Friday, December 11.",
+    "Jubilee delegates formally endorsed Matiang'i as the party's presidential candidate at a Special National Delegates Convention on December 3, ahead of the August 2027 general election. Uhuru began the tour at Matiang'i's Simbauti home in Borabu, Nyamira County, formally handing over Jubilee's leadership \u2014 a transition under way since September, when he relinquished the party chairmanship after a High Court ruling and kept only the patron's seat on the National Advisory Council.",
+    "Speaking in Kisii on Saturday, Uhuru said Matiang'i was not chosen because he comes from the Kisii community but because the party believes he can lead all Kenyans regardless of ethnic, religious or racial background. 'We did not select a Kisii, but a Kenyan whom we trust will continue with our agenda and policies of uniting Kenyans,' he told the gathering, and he described himself as Matiang'i's number one supporter.",
+    "Matiang'i, accompanied by senior Gusii leaders including Nyamira Senator Okong'o Omogeni, answered with a pledge: 'God willing, if I get the chance to lead this country, I will not let him down, and I will not let you down.' The endorsement lands amid documented divisions among Gusii elected leaders over the bid \u2014 and Kenya's 2027 contest is now visibly taking shape, eight months out."
+   ],
+   "src": "Reporting summarized from People Daily, Capital FM, The Standard Arena and Mt Kenya Times, Dec. 12, 2026.",
+   "url": "https://peopledaily.digital/inside-politics/uhuru-explains-why-jubilee-is-backing-matiangi-for-presidency",
+   "audio": "https://audio.yeepost.com/uhurumatiangi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/uhurumatiangi.mp3"
+  },
   "kuluna700": {
    "time": "7:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
@@ -27894,6 +28023,11 @@
  },
  "lists": {
   "top": [
+   "lumumbafanattack",
+   "ghanatankerjema",
+   "fallyjenaique",
+   "unikinsinoafrican",
+   "uhurumatiangi",
    "kuluna700",
    "congoushealth900",
    "gambiamigrants154",
@@ -29473,6 +29607,9 @@
    "foofighters"
   ],
   "world": [
+   "uhurumatiangi",
+   "unikinsinoafrican",
+   "ghanatankerjema",
    "israelhostagesrally",
    "gambiamigrants154",
    "kuluna700",
@@ -29877,6 +30014,8 @@
    "rtxspark"
   ],
   "culture": [
+   "fallyjenaique",
+   "lumumbafanattack",
    "kwesiwiggle",
    "zozodose",
    "burnatiakolahello",
@@ -31025,6 +31164,11 @@
   "gambiamigrants154": 1,
   "sanantoniouvisa": 1,
   "harristrainobject": 1,
-  "israelhostagesrally": 1
+  "israelhostagesrally": 1,
+  "lumumbafanattack": 1,
+  "ghanatankerjema": 1,
+  "fallyjenaique": 1,
+  "unikinsinoafrican": 1,
+  "uhurumatiangi": 1
  }
 }
