@@ -1,5 +1,187 @@
 {
  "articles": {
+  "jeromebranchfree": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Seniors \u00b7 Veterans",
+   "title": "Free Wills, Free Notary, No Charge: Jerome Branch and His Wife Tiffany Guard Houston Seniors' Homes on Paper",
+   "dek": "The Defender Network profiles mobile notary and disabled veteran Jerome Branch, who with his wife Tiffany provides free legal aid to Houston seniors and veterans \u2014 wills, powers of attorney and paperwork meant to protect homes and legacies from predatory practices.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Houston_night_life.jpg/960px-Houston_night_life.jpg",
+   "alt": "Houston at night (file photograph)",
+   "cap": "Houston at night (file photograph). Photograph: billjacobus1, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Jerome Branch usually has a joke ready, the Defender Network reports, but the work behind the humour is serious: helping Houston seniors and veterans get the paperwork that protects a home, a legacy and a family's claim to both.",
+    "Branch is a mobile notary and a disabled veteran. With his wife Tiffany, he provides free legal aid to seniors and veterans in Houston, including free wills and powers of attorney. 'We never charge Houston seniors and veterans for notary services, wills, and other paperwork,' he told the Defender.",
+    "The motivation, he said, comes from personal experience with predatory practices \u2014 the kind that target older homeowners and veterans who may not have a lawyer, a will, or anyone to witness a signature. Seniors, the report says, respond positively to services that come to them and cost nothing.",
+    "For Houston's African and diaspora families, the lesson travels: a house bought over a lifetime can be lost in probate or to a bad signature if the papers were never done. Branch's answer is to do the papers first, for free, before a crisis forces the question."
+   ],
+   "src": "Reporting summarized from the Defender Network, Dec. 13, 2026 (Aswad Walker), via The Houston and BlackPressUSA.",
+   "url": "https://www.thehouston.org/news/jerome-branch-provides-free-legal-aid-for-seniors-vets",
+   "audio": "https://audio.yeepost.com/jeromebranchfree.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jeromebranchfree.mp3"
+  },
+  "drcfrancedefence1974": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 France \u00b7 Defence",
+   "title": "52 Years After Mobutu's Accord, Kinshasa and Paris Sign a New Defence Pact \u2014 Training First",
+   "dek": "Congolese Defence Minister Guy Kabombo Muadiamvita and France's Catherine Vautrin signed a military cooperation and status-of-forces agreement in Paris on Dec. 11, replacing the 1974 technical accord with Zaire, with training, expertise exchange and operational capacity as its three pillars.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/French_Flag_on_a_Building_in_Paris.jpg/960px-French_Flag_on_a_Building_in_Paris.jpg",
+   "alt": "A French flag on a building in Paris (file photograph)",
+   "cap": "A French flag on a building in Paris (file photograph). Photograph: DiscoA340, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Democratic Republic of Congo and France have replaced a defence framework older than most of the soldiers it governs. On Friday, Dec. 11, in Paris, Congolese Deputy Prime Minister and Defence Minister Guy Kabombo Muadiamvita and French Armed Forces Minister Catherine Vautrin signed a new military cooperation and status-of-forces agreement at the H\u00f4tel de Brienne.",
+    "The text takes the place of the technical accord signed on May 22, 1974, between France and the Republic of Zaire under Marshal Mobutu Sese Seko. Vautrin said the new agreement updates that accord and gives defence cooperation a modernised framework, with priority given to training.",
+    "Kinshasa describes three pillars: military training, the exchange of expertise, and strengthening the operational capacity of the FARDC. Neither ministry has published the detailed content \u2014 no number of soldiers to be trained, no budget and no timetable were announced \u2014 and a follow-up working session is planned in Kinshasa in 2027.",
+    "The signing comes while fighting continues in the east, around Minembwe in South Kivu, and while Kinshasa pursues diplomacy under the Washington process. The agreement does not by itself promise French intervention in the east; what it promises, on paper, is a better-trained Congolese army. Whether that paper becomes capacity is the test Congolese at home and in the diaspora will watch."
+   ],
+   "src": "Reporting summarized from KivuMedia, CGDC \u2013 La Voix de la Diaspora and Asante Times, Dec. 12\u201313, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-france-kinshasa-and-paris-sign-new-defence-agreement-replacing-1974-accord/",
+   "audio": "https://audio.yeepost.com/drcfrancedefence1974.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcfrancedefence1974.mp3"
+  },
+  "blacktaxhouston": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "business",
+   "kicker": "Houston \u00b7 Money \u00b7 Family",
+   "title": "The Call Comes Before Payday: Houston's First-Generation Earners and the 'Black Tax' on Building Wealth",
+   "dek": "The Defender Network examines the family obligations that land on Black Houstonians who are first to earn a degree or own a business \u2014 rent for a cousin, a car note for a parent \u2014 and how to manage that 'Black Tax' without abandoning either family or wealth-building.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Houston_skyline_at_night_2006.jpg/960px-Houston_skyline_at_night_2006.jpg",
+   "alt": "The Houston skyline at night (file photograph)",
+   "cap": "The Houston skyline at night (file photograph). Photograph: Rick Kimpel, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The call usually comes right before payday, the Defender Network writes: a cousin short on rent, a parent who needs help with a car note, a brother between jobs again. For Black Houstonians who are the first in their families to earn a degree or own a business, saying yes can feel less like a choice and more like repaying a debt.",
+    "That is the 'Black Tax' \u2014 the financial cost carried by the family member who made it, supporting relatives in an economy that historically denied Black families the chance to build generational wealth. The money that might have become savings, a down payment or a business reserve leaves as fast as it arrives.",
+    "The Defender's subject is management, not refusal: how to keep helping family while still building wealth of your own, so the first generation's income becomes the next generation's foundation instead of a monthly emergency fund for everyone.",
+    "Houston's African diaspora knows the same arithmetic under another name \u2014 remittances, school fees, a funeral back home, a sibling's rent in Kinshasa or Lagos. The question the article poses to Black Houston is the question in many diaspora households too: how do you honour the family that raised you without spending the future you are trying to build for the family coming after you?"
+   ],
+   "src": "Reporting summarized from the Defender Network, Dec. 13, 2026 (Laura Onyeneho), via The Houston.",
+   "url": "https://www.thehouston.org/news/manage-black-tax-while-building-your-wealth",
+   "audio": "https://audio.yeepost.com/blacktaxhouston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blacktaxhouston.mp3"
+  },
+  "kenyaustrade2026": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "Kenya \u00b7 United States \u00b7 Trade",
+   "title": "From Aid to Trade: Kenya and Washington Agree to Chase a Reciprocal Trade Deal, Tariffs on the Table",
+   "dek": "After their fourth Bilateral Strategic Dialogue in Nairobi on Dec. 10, Kenya and the United States said they will keep working toward reduced tariffs and an Agreement on Reciprocal Trade, with Kenya considering import-tariff reviews on animal feed and food.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nairobi_skyline_P1000021.jpg/960px-Nairobi_skyline_P1000021.jpg",
+   "alt": "The Nairobi skyline (file photograph)",
+   "cap": "The Nairobi skyline (file photograph). Photograph: Lmwangi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Kenya and the United States have agreed to intensify negotiations toward a reciprocal trade agreement, People Daily reported, after the fourth Kenya\u2013U.S. Bilateral Strategic Dialogue in Nairobi on Thursday, Dec. 10. A joint statement released Dec. 11 said both countries will continue working toward reduced tariffs, with an Agreement on Reciprocal Trade as the goal.",
+    "The talks also took up non-tariff barriers \u2014 regulatory requirements and import restrictions that keep businesses out of each other's markets. Kenya indicated it will consider reviewing import tariffs to increase the supply of animal feed and food for human consumption, alongside competition legislation, strategic-goods controls and modernisation of the Kenya Revenue Authority.",
+    "Kenya's delegation was led by Foreign Affairs Principal Secretary Korir Sing'oei; the American side by Assistant Secretary of State for African Affairs Frank W. Garcia Jr. The two governments also agreed to explore more American investment in energy, infrastructure, manufacturing and agriculture, and deeper mining cooperation building on the Mrima Hill critical minerals project in Kwale County.",
+    "For Kenyan exporters and the diaspora businesses that move goods between Houston and Nairobi, the stakes are practical: AGOA already gives eligible Kenyan products preferential access to the U.S. market through Dec. 31, 2028, and a reciprocal deal would decide what replaces or extends that access. No schedule of new duties has been announced yet \u2014 the commitment, for now, is to negotiate."
+   ],
+   "src": "Reporting summarized from People Daily, Dec. 11, 2026, and the Kenya\u2013U.S. joint statement of Dec. 11, 2026.",
+   "url": "https://peopledaily.digital/business/kenya-considers-tariff-changes-as-it-seeks-us-trade-deal",
+   "audio": "https://audio.yeepost.com/kenyaustrade2026.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaustrade2026.mp3"
+  },
+  "afcon2027threeopenings": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "culture",
+   "kicker": "AFCON 2027 \u00b7 Culture \u00b7 East Africa",
+   "title": "Three Openings, One Tournament: Kenya, Tanzania and Uganda Will Each Launch AFCON 2027",
+   "dek": "CAF announced on Dec. 11 that each of the three PAMOJA 2027 hosts will stage its own official opening ceremony \u2014 a first in Africa Cup of Nations history \u2014 for the tournament running June 19 to July 17, 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Uganda_National_Football_team_fans_heading_to_Namboole_Stadium_during_the_AFCON_Qualifier_game_versus_South_Sudan.jpg/960px-Uganda_National_Football_team_fans_heading_to_Namboole_Stadium_during_the_AFCON_Qualifier_game_versus_South_Sudan.jpg",
+   "alt": "Uganda fans heading to Namboole Stadium for an AFCON qualifier (file photograph)",
+   "cap": "Uganda fans heading to Namboole Stadium for an AFCON qualifier (file photograph). Photograph: Owobusingye, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The 2027 Africa Cup of Nations will not open once. It will open three times. The Conf\u00e9d\u00e9ration Africaine de Football announced on Friday, Dec. 11, that Kenya, Tanzania and Uganda will each host an official opening ceremony for the TotalEnergies CAF AFCON PAMOJA 2027, the first time the finals open with three separate ceremonies instead of one.",
+    "The tournament runs from June 19 to July 17, 2027, with 24 teams across six host cities: Nairobi in Kenya; Dar es Salaam, Arusha and Zanzibar in Tanzania; Kampala and Hoima in Uganda. CAF said each ceremony will celebrate the football, cultural heritage, diversity and identity of its host country.",
+    "CAF President Patrice Motsepe said he will visit the three countries in January 2027 for a final briefing on preparations. What CAF has not yet announced: the date or stadium of any ceremony, the match allocations, or the venues for the final draw and the final itself.",
+    "For East Africa, hosting AFCON for the first time since Ethiopia in 1976, the decision settles a politically delicate question \u2014 no host will watch another country's party from the stands. For the diaspora planning travel home in June 2027, it means three opening nights to choose from, and a tournament that begins as a cultural festival in three capitals at once."
+   ],
+   "src": "Reporting summarized from CAF (cafonline.com), Dec. 11, 2026, and UgBall, Dec. 13, 2026.",
+   "url": "https://www.cafonline.com/afcon/news/kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-at-the-historic-totalenergies-caf-afcon-pamoja-2027/",
+   "audio": "https://audio.yeepost.com/afcon2027threeopenings.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afcon2027threeopenings.mp3"
+  },
+  "mamdanimilwaukeesilence": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Mosques \u00b7 Milwaukee",
+   "title": "'A Moment Simply of Silence': Mamdani Accuses Republican Leaders of Looking Away After the Milwaukee Mosque Shooting",
+   "dek": "On Meet the Press Sunday, New York Mayor Zohran Mamdani blamed a 'normalization of bigotry' for rising mosque attacks after Friday's deadly Milwaukee shooting; the RNC answered that Republicans condemn violence in all its forms.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Seattle_-_Idriss_Mosque_minaret_01.jpg/960px-Seattle_-_Idriss_Mosque_minaret_01.jpg",
+   "alt": "The minaret of the Idriss Mosque in Seattle (file photograph)",
+   "cap": "The minaret of the Idriss Mosque in Seattle (file photograph). Photograph: Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "New York City Mayor Zohran Mamdani used a Sunday appearance on NBC's Meet the Press to accuse prominent Republican figures of silence after Friday's deadly attack at the Islamic Dawah Center in Milwaukee, Fox News reported.",
+    "'Even in this moment of mourning, you have seen prominent figures, especially within the Republican Party, for whom this is not a moment of mourning, but rather it is one simply of silence, because it is the natural conclusion of so much of what has been said,' Mamdani said. When Muslims are described 'again and again as invaders, as outsiders, as people worthy of suspicion,' he argued, it should not surprise officials when people act on that suspicion.",
+    "Two people were killed in Friday's attack, including the attacker. Milwaukee police identified the 19-year-old suspect as Kaiden Fitterer of Edgerton, Wisconsin; community leaders named the other person killed as David Alston, a 21-year-old volunteer security guard. Police said Fitterer, wearing body armor and white supremacist symbols, opened fire, killing Alston and wounding another person before an armed bystander shot him; he later died at a hospital. On Saturday, mosque leaders reopened the center's food bank and held daily prayers.",
+    "The Council on American-Islamic Relations says attacks on American mosques have increased 112 percent from 2025, with 70 threatening incidents recorded in 2026. Natalie Baldassarre, national press secretary for the Republican National Committee, told Fox News Digital that the GOP opposes violence and turned the criticism back on the mayor's administration. In Houston, where the sheriff's office increased its presence around mosques and other houses of worship after the attack, the argument in Washington is being heard in prayer halls that have already changed their security."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 13, 2026, and the Washington Examiner, Dec. 13, 2026.",
+   "url": "https://foxnews.com/media/nyc-mayor-zohran-mamdani-calls-out-republican-party-silence-after-milwaukee-mosque-shooting",
+   "audio": "https://audio.yeepost.com/mamdanimilwaukeesilence.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mamdanimilwaukeesilence.mp3"
+  },
+  "biscuitrecall1865": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DALLAS",
+   "cat": "business",
+   "kicker": "Food Safety \u00b7 Recall \u00b7 Texas",
+   "title": "1,865,127 Cases of Biscuits: The Dallas-Made Recall Behind Waffle House, Wendy's and Dairy Queen Menus",
+   "dek": "The FDA's Class I recall of Pioneer Frozen Foods biscuits \u2014 made in Dallas over a full year and shipped to Georgia, Florida and Tennessee \u2014 is still ongoing, with no illnesses reported as of Dec. 11.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Biscuits_and_gravy_at_the_Waffle_House%2C_New_Hope_GA.jpg/960px-Biscuits_and_gravy_at_the_Waffle_House%2C_New_Hope_GA.jpg",
+   "alt": "Biscuits and gravy at a Waffle House in Georgia (file photograph)",
+   "cap": "Biscuits and gravy at a Waffle House in Georgia (file photograph). Photograph: John Phelan, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "More than 1.8 million cases of frozen biscuits distributed to restaurants including Waffle House, Wendy's and Dairy Queen are being recalled over possible listeria contamination, USA Today and Fox Business reported, in a recall the FDA has classified Class I \u2014 its highest level, reserved for products that could cause serious illness or death.",
+    "The exact figure is 1,865,127 cases, produced at C.H. Guenther & Son's Dallas facility between Nov. 1, 2025, and Oct. 31, 2026 \u2014 a full year of production. Dallas-based Pioneer Frozen Foods initiated the recall on Nov. 3; the FDA classified it Class I on Dec. 3. The affected products include Waffle House's Simple Split Baked Biscuit, Wendy's Prebaked Biscuit Bundle, Dairy Queen's Baked Biscuit and Tim Hortons' Prebaked Biscuit, distributed to restaurants and food-service businesses in Georgia, Florida and Tennessee.",
+    "Waffle House said it voluntarily removed biscuits from its menu on Nov. 11 out of an abundance of caution and introduced a new biscuit in early December. No illnesses tied to the recall had been reported as of Dec. 11, and the FDA says the recall remains ongoing.",
+    "Listeria is most dangerous to pregnant women, newborns, people 65 and older and anyone with weakened immunity. The distribution in the FDA record does not include Texas, but the biscuits were made in Dallas \u2014 and Houston families travelling east for the holidays should know the names on the list before they order breakfast."
+   ],
+   "src": "Reporting summarized from USA Today, Dec. 11, 2026, and Fox Business, Dec. 12\u201313, 2026, on the FDA recall record.",
+   "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/11/millions-waffle-house-wendys-biscuits-recalled/93195497007/",
+   "audio": "https://audio.yeepost.com/biscuitrecall1865.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/biscuitrecall1865.mp3"
+  },
   "houstoneadoworldcuptax": {
    "time": "4:00 PM CST",
    "stamp": "Dec 13, 2026 \u00b7 4:00 PM CST",
@@ -31151,6 +31333,13 @@
  },
  "lists": {
   "top": [
+   "jeromebranchfree",
+   "drcfrancedefence1974",
+   "blacktaxhouston",
+   "kenyaustrade2026",
+   "afcon2027threeopenings",
+   "mamdanimilwaukeesilence",
+   "biscuitrecall1865",
    "houstoneadoworldcuptax",
    "dhsvisavettingnaive",
    "bccinterbank005",
@@ -32290,6 +32479,7 @@
    "scotus"
   ],
   "politics": [
+   "mamdanimilwaukeesilence",
    "dhsvisavettingnaive",
    "immigrationjudgespause",
    "cameroonlimbo",
@@ -32566,6 +32756,9 @@
    "envoys"
   ],
   "business": [
+   "biscuitrecall1865",
+   "kenyaustrade2026",
+   "blacktaxhouston",
    "nigeriaaircraft755",
    "kenyafuelholddec",
    "bccinterbank005",
@@ -32736,6 +32929,7 @@
    "ford"
   ],
   "houston": [
+   "jeromebranchfree",
    "houstoneadoworldcuptax",
    "monarchschoolexit2027",
    "houstonjobs42300",
@@ -32910,6 +33104,7 @@
    "foofighters"
   ],
   "world": [
+   "drcfrancedefence1974",
    "putinsarmatg20",
    "ghanabuses300191",
    "sakidnaprescue10m",
@@ -33362,6 +33557,7 @@
    "rtxspark"
   ],
   "culture": [
+   "afcon2027threeopenings",
    "zozobaproblemes16",
    "boisaccidecember",
    "asakewavideo",
@@ -34657,6 +34853,13 @@
   "kenyafuelholddec": 1,
   "nigeriaaircraft755": 1,
   "zozobaproblemes16": 1,
-  "putinsarmatg20": 1
+  "putinsarmatg20": 1,
+  "jeromebranchfree": 1,
+  "drcfrancedefence1974": 1,
+  "blacktaxhouston": 1,
+  "kenyaustrade2026": 1,
+  "afcon2027threeopenings": 1,
+  "mamdanimilwaukeesilence": 1,
+  "biscuitrecall1865": 1
  }
 }
