@@ -1,5 +1,161 @@
 {
  "articles": {
+  "minembwepause": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Minembwe \u00b7 Humanitarian Pause",
+   "title": "Kinshasa Accepts a One-Month Humanitarian Pause in Minembwe \u2014 but Not Without Rwanda at the Table",
+   "dek": "The Congolese government says it agrees with the idea of a month-long pause in the South Kivu highlands, while insisting Kigali must commit publicly under the Washington accords.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kamanyola_Hills.jpg/960px-Kamanyola_Hills.jpg",
+   "alt": "Hills in South Kivu, eastern Congo (file photograph)",
+   "cap": "Hills at Kamanyola in South Kivu, eastern Congo (file photograph). Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Congolese government says it accepts the idea of a one-month humanitarian pause around Minembwe, in the South Kivu highlands, where the army and its Wazalendo allies have fought the Twirwaneho and the FRN since December 9. But spokesman Patrick Muyaya added a condition at Saturday's briefing in Kinshasa: there can be no pause without Rwanda.",
+    "Muyaya argued that a commitment made only by armed groups allied with Kigali would guarantee nothing, because those groups do not decide for themselves on the ground. He wants Rwanda to take public responsibility, notably under the Washington accords.",
+    "The proposal is attributed to MONUSCO, the UN mission in the Congo, and Radio Okapi links it to the International Contact Group for the Great Lakes, which on December 5 asked Kinshasa and the FRN to accept a humanitarian pause and open aid corridors. At the Security Council this week, MONUSCO chief James Swan named Minembwe among the places aid workers struggle to reach.",
+    "Neither Kigali, the FRN nor the Twirwaneho had responded by Sunday morning, and Rwanda disputes Kinshasa's accusations over the highlands. Fighting has driven many residents from their homes, with no confirmed toll. For Congolese families in Houston with roots in South Kivu, the question is whether a pause on paper becomes a corridor in fact."
+   ],
+   "src": "Reporting summarized from KivuMedia and Radio Okapi, Dec. 13, 2026.",
+   "url": "https://www.kivumedia.com/en/south-kivu-kinshasa-accepts-idea-of-one-month-humanitarian-pause-in-minembwe-but-not-without-rwanda/",
+   "audio": "https://audio.yeepost.com/minembwepause.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minembwepause.mp3"
+  },
+  "lostsenioryear": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Schools \u00b7 Deportations",
+   "title": "The Lost Senior Year: Fifty Graduating Students Describe Parents Detained and Classmates Sent Away",
+   "dek": "ProPublica and The Texas Tribune gathered accounts from 50 seniors in 16 states; their analysis found more than 50 U.S.-citizen children a day had an immigrant parent detained.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/A_high_school_graduate_at_a_graduation_ceremony.jpg/960px-A_high_school_graduate_at_a_graduation_ceremony.jpg",
+   "alt": "A high school graduate at a graduation ceremony (file photograph)",
+   "cap": "A high school graduate at a graduation ceremony (file photograph). Photograph: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "ProPublica and The Texas Tribune published a long report on December 11 about the class of 2026's last year of high school. Fifty graduating seniors from 16 states and Washington, D.C., shared texts, social media posts, letters and interviews describing classmates and families locked up or sent away as deportations ramped up.",
+    "ProPublica's analysis found that unaccompanied minors, who were previously allowed to pursue legal status, are being detained and deported at three times the rate of the first Trump term. It also found that an average of more than 50 U.S.-citizen children each day had an immigrant parent detained, something authorities generally avoided in the past to prevent family separations.",
+    "One Texas case: Monserrath Barrios of Round Rock High School came from Venezuela three years ago, was detained with her family at an immigration meeting on New Year's Eve, and was held 37 days at Dilley, the country's only family immigration detention center. She returned home, was voted prom queen, and is deferring college until her case is resolved.",
+    "The Department of Homeland Security told the reporters it does not target children and that everyone receives due process. For Houston's African diaspora \u2014 where many seniors are the first in their families to graduate in America \u2014 the report is a warning to keep documents, counsel and a family plan ready before graduation season, not after a knock at the door."
+   ],
+   "src": "Reporting summarized from ProPublica and The Texas Tribune via MigraPrep, Dec. 13, 2026.",
+   "url": "https://migraprep.com/en/news/propublica-lost-senior-year-students-detained-parents-2026-12-13/",
+   "audio": "https://audio.yeepost.com/lostsenioryear.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lostsenioryear.mp3"
+  },
+  "kanyakafrivao": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Corruption \u00b7 Kanyaka Prize",
+   "title": "Congo's Citizens' Prize Names the FRIVAO Affair the Most Damaging Corruption Case of 2026",
+   "dek": "The Kanyaka prize singled out the fund meant to compensate victims of Uganda's illicit activities \u2014 a case that already sent a former justice minister to prison for ten years.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Palais_du_peuple_Banderole_du_colloque_%286325399567%29.jpg/960px-Palais_du_peuple_Banderole_du_colloque_%286325399567%29.jpg",
+   "alt": "The Palais du Peuple in Kinshasa (file photograph)",
+   "cap": "The Palais du Peuple in Kinshasa (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "In Kinshasa, the civil society coalition Le Congo n'est pas \u00e0 vendre awarded its Kanyaka prize on Friday, December 11. One part rewards integrity; the other singles out the embezzlement or corruption case that, in the view of the jury and voting members of the public, did the country the most harm during the year.",
+    "For 2026 that second part went to FRIVAO, the Fund for Reparation and Compensation of Victims of Uganda's Illicit Activities in the Congo. The case concerns fraudulent financial operations carried out with money meant for those victims.",
+    "The courts have already ruled. On September 18, 2026, the Court of Cassation convicted former Justice Minister Constant Mutamba of embezzling public funds and sentenced him to ten years in prison; the fund's former coordinator was convicted in the same case. Coalition coordinator Dirk Shaka said the public weighed the impact on beneficiaries who never received their compensation transparently.",
+    "The positive prize went to \u00c9lodie Ntamuzinda of the non-profit Dignit\u00e9 Humaine, whose Tofungola Miso tool lets citizens report corruption \u2014 the first time a woman has won it. For the diaspora, the message is pointed: money sent home for victims must reach victims, and Congolese citizens are now keeping score in public."
+   ],
+   "src": "Reporting summarized from KivuMedia, Dec. 13, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-kanyaka-prize-names-frivao-affair-the-most-damaging-corruption-case-of-2026/",
+   "audio": "https://audio.yeepost.com/kanyakafrivao.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kanyakafrivao.mp3"
+  },
+  "neiti991gap": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Nigeria \u00b7 Oil Revenue",
+   "title": "Nigeria's Oil Audit Finds a 9.91 Trillion Naira Gap \u2014 and Only 5.6 Percent of NNPC's Dividend Reached the Federation",
+   "dek": "NEITI's audit of 2024 remittances identifies unremitted dividends, outstanding royalties and tax variances, while NNPC had not responded before the audit closed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Worlds_largest_crude_destillation_column_Dangote.jpg/960px-Worlds_largest_crude_destillation_column_Dangote.jpg",
+   "alt": "A crude distillation column at the Dangote refinery in Lagos (file photograph)",
+   "cap": "A crude distillation column at the Dangote refinery in Lagos (file photograph). Photograph: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Nigeria's extractive-industries transparency body, NEITI, has reported a 9.91 trillion naira gap in 2024 remittances, in an audit released December 10 and summarized Sunday by The Meridian.",
+    "The audit identifies 4.09 trillion naira in unremitted NNPC dividend, another 4.09 trillion in outstanding royalty obligations recorded against the national oil company, 1.70 trillion in tax variances and 29.5 billion in Customs timing differences. NEITI says NNPC undertook to respond but had not done so before the audit closed.",
+    "The sharpest figure: only 5.6 percent of NNPC's declared 4.33 trillion naira dividend for 2024 \u2014 243.5 billion \u2014 reached the Federation Account. A further 3.73 trillion was settled through net-offs and 332 billion deducted as withholding tax, and NEITI says the documents provided did not establish the propriety of the deductions.",
+    "For Houston's Nigerian diaspora, many of whose families depend on a naira steadied by oil revenue, the audit is not bookkeeping: every trillion that does not reach the federation is a road, a hospital or a school budget that does not arrive. Investors and lenders, The Meridian notes, will ask the same questions."
+   ],
+   "src": "Reporting summarized from The Meridian and ThisDay, Dec. 13, 2026.",
+   "url": "https://www.themeridian50.com/2026/12/13/ecowas-abuja-summit-neiti-revenue-gap-fidelity-profit/",
+   "audio": "https://audio.yeepost.com/neiti991gap.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/neiti991gap.mp3"
+  },
+  "sakaniacanteens": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAKANIA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Education \u00b7 School Meals",
+   "title": "School Canteens Open for 1,083 Pupils in Sakania as Congo Pilots 78 Canteens Across 26 Provinces",
+   "dek": "Education Minister Ra\u00efssa Malu launched the service at two primary schools in Haut-Katanga, part of a national pilot planned for the 2026\u20132027 school year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Classroom_in_Goma%2C_Eastern_DRC_%2825765237378%29.jpg/960px-Classroom_in_Goma%2C_Eastern_DRC_%2825765237378%29.jpg",
+   "alt": "A classroom in Goma, eastern Congo (file photograph)",
+   "cap": "A classroom in Goma, eastern Congo (file photograph). Photograph: USAID in Africa, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Democratic Republic of Congo has opened school canteens for 1,083 pupils in Sakania territory, in Haut-Katanga. Education Minister Ra\u00efssa Malu launched the service on December 11 at the Tshinsenda and Mfundamina primary schools.",
+    "The program will serve 540 girls and 543 boys, and forms part of a rollout of 78 pilot canteens across the country's 26 provinces during the 2026\u20132027 school year.",
+    "A school meal is a small thing with large arithmetic: a child who eats at school attends more, concentrates longer, and costs a family less at midday. In a mining territory near the Zambian border, where household incomes rise and fall with copper, that reliability matters.",
+    "For Congolese parents in Houston who send school fees home, Sakania is the kind of line item worth watching \u2014 proof of whether national promises reach a named classroom, with named numbers of girls and boys fed."
+   ],
+   "src": "Reporting summarized from NewsBoulevard and Actualit\u00e9.cd, Dec. 2026.",
+   "url": "https://newsboulevard.com/news/human-rights-cndh-honors-three-organizations-fighting-illegal-gold-mining-44ES2BZxmtfP98WaeF9X",
+   "audio": "https://audio.yeepost.com/sakaniacanteens.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sakaniacanteens.mp3"
+  },
+  "dxtinyblessed": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Afrobeats \u00b7 New Music",
+   "title": "Two Minutes, Ten Seconds: Dxtiny and Priesst Link Up on the Afrobeats Single 'Blessed'",
+   "dek": "Released December 4 through Hot Torch Records and ONErpm, the short track pairs Dxtiny's melodic chorus with Priesst's rap verse over Switch's relaxed production.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Aje_Butter_at_Native_Land_concert_Lagos_December_2016.jpg/960px-Aje_Butter_at_Native_Land_concert_Lagos_December_2016.jpg",
+   "alt": "An Afrobeats artist performing at a concert in Lagos (file photograph)",
+   "cap": "An Afrobeats concert in Lagos (file photograph). Photograph: Omeresansutherland, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Dxtiny has teamed up with rapper and singer Priesst for a new Afrobeats single titled Blessed. The track dropped on December 4 through Hot Torch Records and ONErpm, MAD reported Sunday.",
+    "The recording clocks in at just two minutes and ten seconds on Spotify \u2014 no wasted space. Dxtiny handles the lead with smooth melodic vocals and carries the chorus from the opening section; in the second half, Priesst steps in with a sharp rhythmic rap, over production by Switch that chooses a relaxed pocket instead of an aggressive club tempo.",
+    "Caleb Odugbose and Destiny Chinwekele Chinwendu wrote the song, on themes of gratitude, optimism and recognising life's blessings. It is streaming on Spotify, Audiomack and Apple Music.",
+    "The collaboration is another December entry for Dxtiny, who previously released the Sweet Sins EP and tracks including Mama, NSA and Babcock. In Detty December season, when Houston's Nigerian diaspora builds its playlists for the drive home and the party after, a two-minute gratitude record is built to be replayed."
+   ],
+   "src": "Reporting summarized from MAD, Dec. 13, 2026.",
+   "url": "https://mad.tv/nigeria/news/dxtiny-and-priesst-link-up-on-new-afrobeats-single-blessed/",
+   "audio": "https://audio.yeepost.com/dxtinyblessed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dxtinyblessed.mp3"
+  },
   "congocobalthalt": {
    "time": "3:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 3:00 AM CST",
@@ -29123,6 +29279,12 @@
  },
  "lists": {
   "top": [
+   "minembwepause",
+   "lostsenioryear",
+   "kanyakafrivao",
+   "neiti991gap",
+   "sakaniacanteens",
+   "dxtinyblessed",
    "congocobalthalt",
    "ssatexasunemployment",
    "agimmigrationjudges",
@@ -30184,6 +30346,7 @@
    "scotus"
   ],
   "politics": [
+   "lostsenioryear",
    "agimmigrationjudges",
    "thirdcountry410m",
    "venezuelatpsdec15",
@@ -30455,6 +30618,7 @@
    "envoys"
   ],
   "business": [
+   "neiti991gap",
    "ghanamtncompensation",
    "congocobalthalt",
    "pitchlasting",
@@ -30770,6 +30934,9 @@
    "foofighters"
   ],
   "world": [
+   "sakaniacanteens",
+   "kanyakafrivao",
+   "minembwepause",
    "ximiamig20",
    "somaliaultimatum",
    "jemaghana100",
@@ -31193,6 +31360,7 @@
    "rtxspark"
   ],
   "culture": [
+   "dxtinyblessed",
    "kinshasaliegetheatre",
    "wizkidnairobi2am",
    "denamwana15",
@@ -32395,6 +32563,12 @@
   "agimmigrationjudges": 1,
   "ghanamtncompensation": 1,
   "kinshasaliegetheatre": 1,
-  "ximiamig20": 1
+  "ximiamig20": 1,
+  "minembwepause": 1,
+  "lostsenioryear": 1,
+  "kanyakafrivao": 1,
+  "neiti991gap": 1,
+  "sakaniacanteens": 1,
+  "dxtinyblessed": 1
  }
 }
