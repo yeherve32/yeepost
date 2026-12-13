@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=pitchlasting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>After 20,817 Pitches, Tshisekedi Orders &#x27;Pitch Ton Projet&#x27; Turned Into a Lasting Fund for Young Congolese</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=eb4conradmarch</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>A Quiet Line in the Funding Law Keeps Religious-Worker Visas and a Doctor Waiver Alive Until March 19</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rutomiami</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>Ruto Flies to Miami as One of Only Two African Presidents at Trump&#x27;s G20 — South Africa Left Outside</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=harriscountyagenda</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>Thursday at 1001 Preston: Harris County Weighs $60 Million in Vehicles and a $50 Million Constable Complex</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=denamwana15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>Fifteen Years of Dena Mwana: The Congolese Gospel Voice Brings &#x27;MBEKA&#x27; to Abidjan Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dilleychildren20</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T01:00:00-06:00</news:publication_date>
+      <news:title>In Dilley, Texas, More Than a Third of Detained Children Were Held Past 20 Days, Monitors Tell a Court</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=minembweheavy</loc>
     <news:news>
       <news:publication>
@@ -3640,50 +3706,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T01:00:00-06:00</news:publication_date>
       <news:title>Grammy Final Voting Opens With Six Nigerian Acts on the Ballot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=faucitexts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
-      <news:title>Rand Paul Releases 1,000 Pages of Fauci Texts and Emails, Including a &#x27;Nice Feet&#x27; Note to an Aide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=housewarpowers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
-      <news:title>House Passes Fourth Iran War Powers Resolution in a 213-208 Vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=grossiiran</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
-      <news:title>Nuclear Watchdog Chief Calls the War With Iran a &#x27;Waste of Time&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lotterywins</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
-      <news:title>Two Jackpots in Two Days: Illinois Wins $783 Million, Then Oregon Takes $128 Million</news:title>
     </news:news>
   </url>
 </urlset>
