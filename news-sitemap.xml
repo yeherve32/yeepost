@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ebola13000congo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00-06:00</news:publication_date>
+      <news:title>Past 13,000 Cases, Nearly 6,500 Dead: Congo&#x27;s Ebola Outbreak Outruns the Fight to Contain It</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=minembwetruce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00-06:00</news:publication_date>
+      <news:title>&#x27;No Truce Without Rwanda&#x27;: Kinshasa Sets Its Condition for a Month of Quiet in Minembwe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=venezuelatpsscotus</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00-06:00</news:publication_date>
+      <news:title>Tuesday Is the Deadline: Supreme Court Asked to Keep Venezuelan TPS Revocation in Place</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=amazonleosa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00-06:00</news:publication_date>
+      <news:title>Amazon&#x27;s Satellite Internet Finds a Side Door Into South Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dbanjcanexcream</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T10:00:00-06:00</news:publication_date>
+      <news:title>A Trade Bank Buys Into D&#x27;banj&#x27;s Platform: Afreximbank Closes Its CREAM Stake</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=kcbmatatu62m</loc>
     <news:news>
       <news:publication>
@@ -3574,83 +3629,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T10:00:00-06:00</news:publication_date>
       <news:title>Will Anderson Jr. Named the Texans&#x27; Walter Payton Man of the Year Club Winner</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fdlr806au</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>806 People Repatriated to Rwanda as Congo Takes Its FDLR Surrender Report to the African Union</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ituri65k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>More Than 65,000 People Newly Displaced in Ituri&#x27;s Djugu and Mambasa in November Alone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonweekendstorms</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>Houston&#x27;s Weekend Turns Wet: Thunderstorms Saturday and Sunday, Then a Cold Monday Morning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congofundplenary</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>A Sovereign Wealth Fund, Special Economic Zones and Military Programming: Congo&#x27;s Deputies Sit Friday With Eight Items</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=motherlandlagos</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Better at Home&#x27;: Lagos Motherland Festival Returns December 19 to Welcome the Diaspora Back</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=africaratecuts</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>Africa&#x27;s Central Banks Kept Cutting Rates in 2026 — Congo Included — Even as Inflation Risks Return</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=punchmonkey</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T09:00:00-06:00</news:publication_date>
-      <news:title>Punch, the Baby Monkey Who Clung to a Stuffed Orangutan and Won the Internet, Dies at 1</news:title>
     </news:news>
   </url>
 </urlset>
