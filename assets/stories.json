@@ -1,5 +1,161 @@
 {
  "articles": {
+  "kuluna700": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Kinshasa \u00b7 Security",
+   "title": "More Than 700 Detained in One Night in Kinshasa as Police Sweep Targets Kuluna Gangs",
+   "dek": "Congolese police say an overnight Operation Ndobo sweep across the capital detained more than 700 people suspected of urban crime, most of them in N'djili in the Tshangu district.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Rue_de_Lemba%2C_Kinshasa%2C_2003.jpg/960px-Rue_de_Lemba%2C_Kinshasa%2C_2003.jpg",
+   "alt": "A street in Lemba, Kinshasa",
+   "cap": "A street in Lemba, Kinshasa (file photograph, 2003). Photograph: Vberger, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congolese police detained more than 700 people in Kinshasa during an overnight sweep from Friday, December 11 into Saturday, December 12, in an operation aimed at the urban gangs known as Kuluna, the Interior Ministry said in figures reported by Congolese outlets on Saturday.",
+    "The largest number, 508 people, were detained in the Tshangu district, mainly in the commune of N'djili. About 100 were detained at Mont-Ngafula, 90 in Kintambo in the Lukunga district, and 74 at Camp Lufungula in Gombe, according to the ministry's communication cell.",
+    "The sweep was carried out under Operation Ndobo, the government's campaign against urban crime in the capital. Interior Minister Jacquemain Shabani Lukoo Bihango went into the field on Saturday as the results were announced, Congolese reporting said.",
+    "Authorities have not yet said in those reports how many of the more than 700 will be released, held, or brought before a court. For families in Houston and across the diaspora with relatives in N'djili, Mont-Ngafula, Kintambo and Gombe, that next step \u2014 charge or release \u2014 is the figure that matters, and YEE Post will follow it."
+   ],
+   "src": "Reporting summarized from Politique.cd, Actu-Service.net and Wello News, Dec. 12, 2026, citing the Interior Ministry.",
+   "url": "https://politique.cd/kinshasa-plus-de-700-personnes-interpellees-lors-dune-operation-de-bouclage-contre-le-phenomene-kuluna/",
+   "audio": "https://audio.yeepost.com/kuluna700.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kuluna700.mp3"
+  },
+  "congoushealth900": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Congo \u00b7 Health \u00b7 United States",
+   "title": "'Prove It in the Provinces': Congo Told $900 Million in U.S. Health Money Hinges on Results",
+   "dek": "Closing a national workshop in Kinshasa, Health Minister Samuel Roger Kamba warned provincial authorities that American health funding through 2030 will be judged on measurable results, not promises.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Nurses_in_Ebola_isolation_ward%2C_Kikwit_1995.png/960px-Nurses_in_Ebola_isolation_ward%2C_Kikwit_1995.png",
+   "alt": "Nurses in an isolation ward in Kikwit, Congo, in 1995",
+   "cap": "Nurses changing bedding in an Ebola isolation ward at Kikwit General Hospital in 1995 (file photograph). Photograph: Ethleen Lloyd, CDC, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's provinces must show rigorous, measurable results if they want the full benefit of a $900 million American health partnership, Health Minister Dr Samuel Roger Kamba told officials at the close of a national workshop in Kinshasa on Friday, December 11.",
+    "The partnership, signed on February 26, 2026, pairs $900 million in United States assistance with a $300 million Congolese government commitment. Congolese reporting on Saturday described the period as 2026 to 2030 and stressed that implementation will be tied closely to performance on the ground.",
+    "Kamba said the government-to-government approach is a significant shift in health cooperation, aligning support with national priorities \u2014 but he insisted the money must produce concrete gains, including better provincial health indicators, lower maternal and infant mortality, wider access to care and reliable medicine supplies.",
+    "For the diaspora, the test is practical: whether clinics back home have medicines, staff and functioning referral care when family members fall ill. The minister's message was that provinces, where most Congolese live, will be judged first."
+   ],
+   "src": "Reporting summarized from Digital Congo and Congo Croissance, Dec. 12, 2026.",
+   "url": "https://www.digitalcongo.org/detail18898-sante-en-rdc-900-millions-usd-sous-condition-de-resultats-les-provinces-appelees-a-une-gestion-rigoureuse-des-fonds-americains",
+   "audio": "https://audio.yeepost.com/congoushealth900.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoushealth900.mp3"
+  },
+  "gambiamigrants154": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BANJUL",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Migration \u00b7 The Gambia",
+   "title": "154 People Stopped in The Gambia on the Migration Route, Most of Them Malian",
+   "dek": "Gambian immigration officers intercepted 154 people in Kartong and Banjul on Saturday, including 132 Malians and 19 Senegalese, officials said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Banjul-uitzicht.jpg/439px-Banjul-uitzicht.jpg",
+   "alt": "View over Banjul, The Gambia",
+   "cap": "A view over Banjul from Arch 22 (file photograph, 2003). Photograph: Arnout Steenhoek, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Gambia's immigration department intercepted 154 people attempting irregular migration in Kartong and Banjul on Saturday, December 12, according to reporting of the operation.",
+    "The group comprised 132 Malians, 19 Senegalese, two Gambians and one Burkinabe national \u2014 145 men and nine women, the report said.",
+    "Those intercepted were taken to the immigration department's migration centre in Tanji for identification and profiling, with the Gambian Red Cross providing humanitarian assistance.",
+    "The interception is a reminder of the West African routes that feed onward journeys toward North Africa and Europe, journeys many diaspora families know through relatives who left, relatives who were stopped, and relatives still waiting for news."
+   ],
+   "src": "Reporting summarized from News Boulevard, Dec. 12, 2026.",
+   "url": "https://newsboulevard.com/news/irregular-migration-154-people-including-19-senegalese-intercepted-in-the-gambia-MvpcXxp484YAv173HqJQ",
+   "audio": "https://audio.yeepost.com/gambiamigrants154.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gambiamigrants154.mp3"
+  },
+  "sanantoniouvisa": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "SAN ANTONIO",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Texas \u00b7 Immigration",
+   "title": "After an ICE Shooting in San Antonio, the Witnesses Ask for U Visas \u2014 and Protection From Deportation",
+   "dek": "The brother and cousin who witnessed the December 4 shooting of Jose Marcos Izaguirre Cardoza were released from detention, and their lawyers filed U visa applications on Saturday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Fort_Sam_Houston_Quadrangle%2C_San_Antonio%2C_Texas%2C_US.jpg/960px-Fort_Sam_Houston_Quadrangle%2C_San_Antonio%2C_Texas%2C_US.jpg",
+   "alt": "Fort Sam Houston Quadrangle in San Antonio, Texas",
+   "cap": "The Fort Sam Houston Quadrangle in San Antonio, Texas (file photograph). Photograph: Clyde Charles Brown, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Lawyers for the brother and cousin of a man shot by a U.S. Immigration and Customs Enforcement officer in San Antonio filed U visa applications for the two witnesses on Saturday, December 12, after they were released from immigration detention, immigration attorney Raed Gonzalez said.",
+    "Jose Henry Izaguirre Vasquez, 27, and Amalia Vasquez, 20, witnessed the December 4 shooting of Jose Marcos Izaguirre Cardoza outside Redondo Place on San Antonio's North Side. They spent a week at the South Texas ICE Processing Center in Pearsall before being reunited with family, while Izaguirre Cardoza remains hospitalized in federal immigration custody.",
+    "U visas can provide temporary immigration status to victims of certain crimes who help law enforcement investigate or prosecute those crimes. Gonzalez's team hopes to secure deferred action, which could temporarily protect the relatives from deportation and make them eligible for work authorization. Federal law caps principal U visas at 10,000 a year, a limit reached every year since 2010, with about 288,243 applications awaiting action as of June 30, 2026.",
+    "The firm also filed a habeas corpus petition seeking Izaguirre Cardoza's release from federal immigration custody. For immigrant families in Texas, the case shows how a single enforcement encounter can pull witnesses, not only the person shot, into detention \u2014 and how narrow the legal doors out can be."
+   ],
+   "src": "Reporting summarized from We San Antonio, Dec. 12, 2026, including San Antonio Express-News reporting.",
+   "url": "https://wesanantonio.com/news/2026/12/12/ice-shooting-relatives-u-visa-applications",
+   "audio": "https://audio.yeepost.com/sanantoniouvisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanantoniouvisa.mp3"
+  },
+  "harristrainobject": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Harris County",
+   "title": "A Train Struck Something Unknown in North Harris County. Deputies Closed the Crossing to Search.",
+   "dek": "Precinct 4 constables searched near Humble Westfield Road and West Hardy Road on Saturday after Union Pacific reported the strike; injuries and damage were unknown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Through-truss_swing_railroad_bridge_over_Buffalo_Bayou_near_Wayside%2C_Houston%2C_Texas%2C_with_UP_train.jpg/960px-Through-truss_swing_railroad_bridge_over_Buffalo_Bayou_near_Wayside%2C_Houston%2C_Texas%2C_with_UP_train.jpg",
+   "alt": "A Union Pacific freight train crossing a bridge in Houston",
+   "cap": "A Union Pacific freight train crosses Buffalo Bayou in Houston (file photograph). Photograph: Steve Morgan, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "A train struck an unidentified object in north Harris County on Saturday morning, December 12, prompting a road closure while deputies searched the area, Harris County Precinct 4 constables said.",
+    "Deputies searched near Humble Westfield Road and West Hardy Road for the object, according to Constable Mark Herman. The railroad crossing near the intersection was temporarily closed, and drivers were told to seek alternate routes.",
+    "The incident was reported by Union Pacific. It was not known whether anyone was injured or whether the train was damaged.",
+    "YEE Post will update this story when officials identify what was struck. Until then, drivers in north Harris County should expect delays around the crossing and follow constable directions."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 12, 2026.",
+   "url": "https://fox26houston.com/news/train-strikes-unknown-object-north-harris-county-constable-says",
+   "audio": "https://audio.yeepost.com/harristrainobject.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harristrainobject.mp3"
+  },
+  "israelhostagesrally": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TEL AVIV",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel",
+   "title": "'Yes for Change, No for Hatred': Hostages Square, a Place of Grief, Celebrates a New Government",
+   "dek": "Two days after Gadi Eisenkot was sworn in as Israel's prime minister, families of former hostages led a rally in Tel Aviv \u2014 while a counter-protest ended with 16 arrests, CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flags_of_Israel_in_Hostages_Square_-_Tel_Aviv%2C_March_2024_25.jpg/960px-Flags_of_Israel_in_Hostages_Square_-_Tel_Aviv%2C_March_2024_25.jpg",
+   "alt": "Israeli flags in Hostages Square, Tel Aviv",
+   "cap": "Israeli flags in Hostages Square, Tel Aviv, in March 2024 (file photograph). Photograph: Chenspec, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, cry and protest. On Saturday, December 12, two days after Gadi Eisenkot was sworn in as Israel's new prime minister, ending Benjamin Netanyahu's grip on power, the square was transformed, CNN reported.",
+    "The rally, titled 'Yes for Change, No for Hatred,' was led by families of former hostages, survivors and bereaved families of October 7. Supporters dressed in pink held signs for Eisenkot as they celebrated the new government.",
+    "Organizer Roee Neuman, a leader in the pro-democracy movement, told CNN that Israel was returning to values of solidarity, equality and repair.",
+    "The celebration was not unanimous. Police used a water cannon during a protest against Eisenkot's government following a call by Netanyahu, and 16 protesters were arrested for throwing rocks, assaulting police officers and violent public disturbances, Israel police said."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 12, 2026.",
+   "url": "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/israelhostagesrally.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/israelhostagesrally.mp3"
+  },
   "atikuconvoy": {
    "time": "6:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 6:00 PM CST",
@@ -27738,6 +27894,12 @@
  },
  "lists": {
   "top": [
+   "kuluna700",
+   "congoushealth900",
+   "gambiamigrants154",
+   "sanantoniouvisa",
+   "harristrainobject",
+   "israelhostagesrally",
    "atikuconvoy",
    "pitchmatondo",
    "somaliheli",
@@ -28746,6 +28908,7 @@
    "scotus"
   ],
   "politics": [
+   "sanantoniouvisa",
    "trumpfundingmarch",
    "milwaukeemosque",
    "iceselfinvestigate",
@@ -29008,6 +29171,7 @@
    "envoys"
   ],
   "business": [
+   "congoushealth900",
    "togocredit",
    "pitchmatondo",
    "marchespublics",
@@ -29155,6 +29319,7 @@
    "ford"
   ],
   "houston": [
+   "harristrainobject",
    "houstonmalone",
    "hcadpolls7pm",
    "houstonstormsun",
@@ -29308,6 +29473,9 @@
    "foofighters"
   ],
   "world": [
+   "israelhostagesrally",
+   "gambiamigrants154",
+   "kuluna700",
    "somaliheli",
    "atikuconvoy",
    "masisikibabi",
@@ -30851,6 +31019,12 @@
   "somaliheli": 1,
   "trumpfundingmarch": 1,
   "togocredit": 1,
-  "kwesiwiggle": 1
+  "kwesiwiggle": 1,
+  "kuluna700": 1,
+  "congoushealth900": 1,
+  "gambiamigrants154": 1,
+  "sanantoniouvisa": 1,
+  "harristrainobject": 1,
+  "israelhostagesrally": 1
  }
 }
