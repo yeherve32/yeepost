@@ -1,5 +1,161 @@
 {
  "articles": {
+  "beniebolascreen": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "Congo \u00b7 North Kivu \u00b7 Ebola",
+   "title": "No Test, No Flight: Beni Makes Ebola Screening a Condition of Leaving",
+   "dek": "Passengers flying out of Ebola-affected areas through Beni-Mavivi airport must now pass a health assessment at least 24 hours before boarding, and contacts of confirmed cases cannot board at all.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_08.jpg/960px-MONUSCO_facilitates_delivery_of_medical_logistics_in_Ebola_hit_Beni_08.jpg",
+   "alt": "Medical logistics being delivered in Ebola-hit Beni, eastern Congo (file photograph)",
+   "cap": "Medical logistics delivered in Ebola-hit Beni (file photograph). Photograph: MONUSCO, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Authorities in eastern Congo have tightened Ebola screening for air travellers leaving affected areas through Beni. Passengers flying out through Beni-Mavivi airport must undergo a health assessment at least 24 hours before boarding.",
+    "Officials announced the screening rules at the North Kivu governor's office in Beni, according to PanAfrican News Media. The assessment includes a symptom check and a review of whether the traveller may have been exposed to the virus.",
+    "The airport assessment and the document showing whether a passenger is cleared to travel are free, the report said. People whom health officials identify as contacts of confirmed cases cannot board under the directive.",
+    "Officials introduced the measure to reduce the risk of the outbreak spreading to other areas. For Congolese families in Houston with relatives travelling through the east, the rule adds a day of planning to every departure \u2014 and a hard stop for anyone named as a contact."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening news wrap, Dec. 13, 2026, citing PanAfrican News Media.",
+   "url": "https://crispng.com/africa-evening-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/beniebolascreen.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beniebolascreen.mp3"
+  },
+  "houstondream217": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Diaspora Practical \u00b7 Immigration",
+   "title": "One Signature Short: Houston Lawmakers Push a Permanent Path for Dreamers and TPS Holders",
+   "dek": "Rep. Sylvia Garcia's discharge petition for the American Dream and Promise Act has 217 signatures, one short of the 218 needed to force a House vote, as advocates press for action in the first 100 hours of the new Congress.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Downtown_Houston_2018.jpg/960px-Downtown_Houston_2018.jpg",
+   "alt": "Downtown Houston, Texas (file photograph)",
+   "cap": "Downtown Houston (file photograph). Photograph: Antony-22, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "In Houston, where approximately 29.3 percent of residents were born outside the United States, according to U.S. Census Bureau estimates, immigration policy shapes families, employers and neighborhoods across the city.",
+    "Houston-area U.S. Rep. Sylvia Garcia spearheaded a congressional effort in July to advance the American Dream and Promise Act of 2025, launching a discharge petition seeking to bring the legislation to the House floor. Fellow Houston-area Reps. Al Green, Christian Menefee and Lizzie Fletcher were among the 217 lawmakers who signed the petition, one signature short of the required 218.",
+    "The proposed legislation would establish a pathway to lawful permanent residence for certain immigrants brought to the United States as children, commonly known as Dreamers, and qualifying individuals covered by Temporary Protected Status or Deferred Enforced Departure. For DACA recipients, permanent residency would be a significant departure from temporary protections that can expire or face legal challenge.",
+    "Advocates are pressing incoming congressional leaders to make immigration legislation an immediate priority as Democrats prepare to assume control of both chambers in January. Anabel Mendoza of United We Dream Action said advocates are pushing to get Dream and Promise passed in the House within the first 100 hours."
+   ],
+   "src": "Reporting summarized from Bayou Beat News, updated Dec. 13, 2026.",
+   "url": "https://bayoubeatnews.com/2026/12/immigration-reform-dreamers-path-to-citizenship/",
+   "audio": "https://audio.yeepost.com/houstondream217.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstondream217.mp3"
+  },
+  "letsiespokesperson": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRETORIA",
+   "cat": "world",
+   "kicker": "South Africa \u00b7 Presidency",
+   "title": "From Addis Ababa to Pretoria: Matheko Letsie Will Speak for Ramaphosa From February",
+   "dek": "South Africa's deputy envoy to the African Union takes over as presidential spokesperson on February 1, 2027, succeeding Vincent Magwenya, who moves to a special adviser role after more than four years.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/1_Aspect_of_Union_Buildings_-_Pretoria_-_South_Africa.jpg/960px-1_Aspect_of_Union_Buildings_-_Pretoria_-_South_Africa.jpg",
+   "alt": "The Union Buildings in Pretoria, South Africa (file photograph)",
+   "cap": "The Union Buildings, Pretoria (file photograph). Photograph: Hein waschefort, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "South African President Cyril Ramaphosa has appointed diplomat Matheko Letsie as his next spokesperson. She is due to take up the role on February 1, 2027.",
+    "Letsie currently serves as Minister Plenipotentiary at South Africa's embassy in Addis Ababa, Ethiopia, and as Deputy Permanent Representative to the African Union and the United Nations Economic Commission for Africa. The Presidency said she has extensive experience in government, public diplomacy and communications.",
+    "She succeeds Vincent Magwenya, who has served as spokesperson to the President since June 2022. Magwenya will remain in the post until January 31, 2027, then move permanently into an advisory position as a Special Advisor to the President, with the two officials working together to ensure a seamless transition.",
+    "Ramaphosa thanked Magwenya for performing the role with great professionalism and dedication and welcomed Letsie to the Presidency. The announcement does not say who will fill Letsie's African Union post once she leaves it."
+   ],
+   "src": "Reporting summarized from the South African Presidency statement, Dec. 11, 2026, via SA News.",
+   "url": "https://www.sanews.gov.za/node/86303",
+   "audio": "https://audio.yeepost.com/letsiespokesperson.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/letsiespokesperson.mp3"
+  },
+  "sundownspsgfinal": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DOHA",
+   "cat": "sports",
+   "kicker": "Africa \u00b7 Football \u00b7 Intercontinental Cup",
+   "title": "Seven Saves and Two Penalties Stopped: Sundowns Beat Palmeiras to Reach a PSG Final",
+   "dek": "South Africa's Mamelodi Sundowns drew 0-0 with Brazil's Palmeiras after extra time in Doha, then won the shootout 5-4, with goalkeeper Ronwen Williams the hero.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Karabo_Dhlamini_of_Mamelodi_Sundowns_receives_player_of_the_match_from_Tsholofelo_Setlhoko.jpg/960px-Karabo_Dhlamini_of_Mamelodi_Sundowns_receives_player_of_the_match_from_Tsholofelo_Setlhoko.jpg",
+   "alt": "A Mamelodi Sundowns player receiving a player-of-the-match award (file photograph)",
+   "cap": "Mamelodi Sundowns colours (file photograph). Photograph: Alche Greeff/BackpagePix, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "South Africa's Mamelodi Sundowns beat Brazil's Palmeiras 5-4 on penalties to set up a FIFA Intercontinental Cup final against Paris Saint-Germain.",
+    "The FIFA match report recorded a goalless draw after extra time in Doha on Saturday. Sundowns goalkeeper Ronwen Williams made seven saves during the match, according to FIFA.",
+    "Williams also stopped two penalties in the shootout to help the South African side advance. As a result, Sundowns will play PSG on Wednesday at Ahmad bin Ali Stadium in Al Rayyan, Qatar.",
+    "For African football fans in Houston, it is a rare December date: a South African club one win from a world title, against the European champions."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening news wrap, Dec. 13, 2026, citing FIFA.",
+   "url": "https://crispng.com/africa-evening-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/sundownspsgfinal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sundownspsgfinal.mp3"
+  },
+  "ghanacocaine2275": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "world",
+   "kicker": "Ghana \u00b7 Narcotics",
+   "title": "22.75 Kilograms of Suspected Cocaine: Ghana Says a Nigerian National Is in Custody",
+   "dek": "Ghana's Narcotics Control Commission says it seized the consignment in a Saturday-night operation mounted on intelligence, and that its investigation is continuing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Accra_Ghana_2.jpg/960px-Accra_Ghana_2.jpg",
+   "alt": "Accra, Ghana (file photograph)",
+   "cap": "Accra, Ghana (file photograph). Photograph: Quofi Dubai, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Ghana's Narcotics Control Commission says it seized 22.75 kilograms of suspected cocaine in an operation on Saturday night.",
+    "According to the agency's account, officers arrested a Nigerian national during the operation. The commission said it acted on intelligence and is investigating the intercepted consignment.",
+    "The suspect was in the commission's custody as of the announcement. The agency described the material as suspected cocaine, and its announcement concerned an ongoing investigation.",
+    "No court appearance or charge had been announced in the agency's account. YEE Post will update this story if Ghanaian authorities publish the suspect's name or the route the consignment was said to be travelling."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening news wrap, Dec. 13, 2026, citing Ghana's Narcotics Control Commission.",
+   "url": "https://crispng.com/africa-evening-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/ghanacocaine2275.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacocaine2275.mp3"
+  },
+  "sakidnaprescue10m": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "world",
+   "kicker": "South Africa \u00b7 Crime",
+   "title": "Two Men Freed, Six Arrested: South African Officers End a 10-Million-Rand Kidnapping",
+   "dek": "TimesLIVE reported that officers, helped by the Johannesburg Metropolitan Police Department, rescued two kidnapping victims in a case involving an alleged ransom demand of 10 million rand.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Downtown_Johannesburg%2C_South_Africa.jpg/960px-Downtown_Johannesburg%2C_South_Africa.jpg",
+   "alt": "Downtown Johannesburg, South Africa (file photograph)",
+   "cap": "Downtown Johannesburg (file photograph). Photograph: CivArmy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Two kidnapping victims have been rescued in South Africa in a case involving an alleged demand for 10 million rand.",
+    "TimesLIVE reported that officers arrested six people in connection with the rescue operation. The Johannesburg Metropolitan Police Department helped carry out the operation, and the case centred on two men whom kidnappers had taken.",
+    "Police put the alleged ransom demand at 10 million rand. For now, the arrests leave investigators to establish what role each suspect may have played.",
+    "The victims' condition and the place where they were held had not been published in the account. YEE Post will update this story when South African police release those details."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening news wrap, Dec. 13, 2026, citing TimesLIVE.",
+   "url": "https://crispng.com/africa-evening-news-wrap-december-13-2026/",
+   "audio": "https://audio.yeepost.com/sakidnaprescue10m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sakidnaprescue10m.mp3"
+  },
   "plainesavomsf": {
    "time": "1:00 PM CST",
    "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
@@ -30631,6 +30787,12 @@
  },
  "lists": {
   "top": [
+   "beniebolascreen",
+   "houstondream217",
+   "letsiespokesperson",
+   "sundownspsgfinal",
+   "ghanacocaine2275",
+   "sakidnaprescue10m",
    "plainesavomsf",
    "immigrationjudgespause",
    "kenyaremittances502",
@@ -32191,6 +32353,7 @@
    "ford"
   ],
   "houston": [
+   "houstondream217",
    "houstonfreezewatch",
    "texasallotment7500",
    "houstonstormsunday",
@@ -32361,6 +32524,10 @@
    "foofighters"
   ],
   "world": [
+   "sakidnaprescue10m",
+   "ghanacocaine2275",
+   "letsiespokesperson",
+   "beniebolascreen",
    "plainesavomsf",
    "togohealthinformal",
    "biramediopoath",
@@ -32748,6 +32915,7 @@
    "world1"
   ],
   "sports": [
+   "sundownspsgfinal",
    "afcon2027threeceremonies",
    "jeremiahsmithheisman",
    "prairieviewbowl",
@@ -34077,6 +34245,12 @@
   "kenyaremittances502": 1,
   "kanocookinggas27000": 1,
   "salelango": 1,
-  "bellevillerumba": 1
+  "bellevillerumba": 1,
+  "beniebolascreen": 1,
+  "houstondream217": 1,
+  "letsiespokesperson": 1,
+  "sundownspsgfinal": 1,
+  "ghanacocaine2275": 1,
+  "sakidnaprescue10m": 1
  }
 }
