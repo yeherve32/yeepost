@@ -1,5 +1,161 @@
 {
  "articles": {
+  "hudrulepostponed": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Diaspora Practical \u00b7 Housing \u00b7 Houston",
+   "title": "A Judge Pauses HUD's Proof-of-Status Housing Rule Days Before It Was to Hit Texas Families",
+   "dek": "Judge Brian E. Murphy postponed the rule that would have required every person in assisted housing to prove citizenship or eligible status starting December 14, after Texas plaintiffs said members had already moved out in fear.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Harbor_View_Towers_-_Affordable_Public_Housing_-_Manistique_Housing_Commission_-_Michigan_%2852882226635%29.jpg/960px-Harbor_View_Towers_-_Affordable_Public_Housing_-_Manistique_Housing_Commission_-_Michigan_%2852882226635%29.jpg",
+   "alt": "An affordable public housing tower in the United States (file photograph)",
+   "cap": "Affordable public housing in the United States (file photograph). Photograph: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "A federal judge has postponed a Department of Housing and Urban Development rule that was set to take effect Monday, December 14, and would have required every member of a household in HUD-assisted housing to prove U.S. citizenship or eligible immigration status, the Lone Star Standard reported Saturday.",
+    "In a memorandum and order dated December 11, Judge Brian E. Murphy of the U.S. District Court for the District of Massachusetts granted the plaintiffs' motion and postponed the rule's effective date pending a summary judgment decision. The suit was brought in part by Border Workers United, a nonprofit organized under Texas law.",
+    "The court cited harm already done: at least eleven members of Border Workers United had moved out of HUD-assisted housing and relocated to trailer parks in remote communities rather than face what the order called the specter of family separation. In one Texas town, more than half of residents in HUD housing had left on their own before the deadline to prove their status.",
+    "The rule, published November 12, would have ended the option for a family member to elect not to contend eligible status, required evidence of eligibility by March 14, 2027, and directed housing authorities to inform the Department of Homeland Security when staff determined a household member was in the country in violation of immigration law. Texas holds about 22 percent of the nation's mixed-status families in assisted housing, second only to California, and Houston's housing waitlist drew about 56,000 applicants this summer. For diaspora families in Houston weighing a lease against a knock on the door, the pause means Monday changes nothing \u2014 for now."
+   ],
+   "src": "Reporting summarized from the Lone Star Standard and The Texas Landmark, Dec. 12, 2026.",
+   "url": "https://lonestarstandard.com/judge-postpones-hud-rule-in-suit-by-texas-group-border-workers-united-citing-members-who-moved-out-of-hud-assisted-housing",
+   "audio": "https://audio.yeepost.com/hudrulepostponed.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hudrulepostponed.mp3"
+  },
+  "ecowas70abuja": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 ECOWAS \u00b7 Abuja",
+   "title": "West Africa's Leaders Sit in Abuja Today With the Sahel Split and the Eco Currency on the Table",
+   "dek": "The 70th ECOWAS summit opens Sunday under Senegal's President Bassirou Diomaye Faye, with talks with Mali, Burkina Faso and Niger, unpaid levies and the 2027 single-currency target in view.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Abuja_City_Landscape5.jpg/960px-Abuja_City_Landscape5.jpg",
+   "alt": "The Abuja city landscape in Nigeria (file photograph)",
+   "cap": "Abuja, Nigeria (file photograph). Photograph: Mr Trinity001, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Heads of state and government of the Economic Community of West African States meet in Abuja today, Sunday, December 13, for the bloc's 70th ordinary summit, Nigerian and regional outlets reported this morning.",
+    "Senegal's President Bassirou Diomaye Faye, who holds the rotating ECOWAS presidency, is expected to chair the meeting after leaving Dakar on Saturday. The summit follows the 97th ordinary session of the ECOWAS Council of Ministers in Abuja from December 9 to 11, where ministers reviewed the state of the community and prepared decisions for the leaders.",
+    "On the agenda: relations with the Alliance of Sahel States \u2014 Mali, Burkina Faso and Niger, which formally withdrew from ECOWAS in January 2025 \u2014 unpaid community levies, and the goal of launching the Eco single currency in 2027, which ECOWAS Commission President General Birame Diop has restated as a target, not yet a decision of heads of state. Guinea-Bissau's military authorities have meanwhile moved elections from December 6, 2026 to November 2028, a postponement hanging over the talks.",
+    "No summit outcomes had been announced in this morning's reports; decisions are expected at the end of today's proceedings. For West African families in Houston, the questions are practical ones \u2014 whether borders, levies and one day a single currency make it cheaper to trade, travel and send money home, or whether the region keeps splitting into two maps."
+   ],
+   "src": "Reporting summarized from CrispNG, The Meridian and Saydors Blog, Dec. 13, 2026.",
+   "url": "https://saydorsblog.com/nigeria-this-morning-ecowas-leaders-meet-in-abuja-opposition-blames-inec-portal-as-rivers-police-dispute-atiku-attack-claim/",
+   "audio": "https://audio.yeepost.com/ecowas70abuja.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowas70abuja.mp3"
+  },
+  "atikuriversdispute": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT HARCOURT",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Rivers",
+   "title": "Police Say No Report, No Evidence: Rivers Disputes the Atiku Convoy Attack Claim His Party Maintains",
+   "dek": "A day after the ADC alleged an assassination attempt on Atiku Abubakar in Port Harcourt, Rivers State Police say they received no report and found no evidence \u2014 while the party stands by its account.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Traffic_in_Port_Harcourt_-_Nigeria.jpg/960px-Traffic_in_Port_Harcourt_-_Nigeria.jpg",
+   "alt": "Traffic in Port Harcourt, Rivers State, Nigeria (file photograph)",
+   "cap": "Traffic in Port Harcourt, Nigeria (file photograph). Photograph: Joshua Doubek, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Rivers State Police say they received no report and found no evidence to support the African Democratic Congress claim of an assassination attempt on former Vice President Atiku Abubakar in Port Harcourt on Saturday \u2014 a claim the party maintains, Nigerian outlets reported Sunday morning.",
+    "The ADC campaign council had condemned what it called an alleged assassination attempt on Atiku in Rivers and called for the arrest of the perpetrators, TheCable reported late Saturday. YEE Post reported the campaign's account Saturday evening: gunmen fired on the convoy, with two supporters reported hurt.",
+    "By Sunday the two accounts stood face to face with nothing between them: a party saying its candidate was attacked, and a police command saying no one reported it and its officers found no evidence of it. Neither side, in the reports available this morning, has produced the material that would settle the question \u2014 no police incident record on one side, no independently verified footage or medical record on the other.",
+    "For Nigerian families in Houston following the road to the January 16, 2027 elections from a phone screen, the dispute is the story: five weeks before polling day, even whether shots were fired at a convoy is contested. YEE Post will update when either side puts evidence on the record."
+   ],
+   "src": "Reporting summarized from Saydors Blog and TheCable via AfricaFrontPage, Dec. 12\u201313, 2026.",
+   "url": "https://saydorsblog.com/nigeria-this-morning-ecowas-leaders-meet-in-abuja-opposition-blames-inec-portal-as-rivers-police-dispute-atiku-attack-claim/",
+   "audio": "https://audio.yeepost.com/atikuriversdispute.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/atikuriversdispute.mp3"
+  },
+  "burna10billion": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Ten Billion as the Lead Name: Burna Boy's Spotify Record, and the Fine Print Behind the Jump",
+   "dek": "ChartMasters logged Burna Boy past 10 billion Spotify streams as a lead artist on December 2 \u2014 a first for an African act \u2014 after re-credited songs lifted his lead total from about 8 billion.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/Burna_Boy.jpg",
+   "alt": "Nigerian singer Burna Boy (file photograph)",
+   "cap": "Burna Boy (file photograph). Photograph: Ameyaw Debrah, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Burna Boy has become the first African artist to pass 10 billion streams on Spotify as a lead artist, according to music statistics platform ChartMasters, which recorded the crossing on December 2; Nigerian outlet NotJustOk reported the milestone on December 4, and it was still being counted and argued over in this weekend's entertainment roundups.",
+    "The figure counts only songs on which the Grammy-winning Nigerian singer, born Damini Ogulu, is the credited primary artist \u2014 258 tracks, 19 of them past 100 million plays each \u2014 and leaves out guest appearances and features. His total across all credits stands above 11.3 billion.",
+    "The fine print matters: his lead-artist total stood at about 8 billion in October and reached 10 billion in December after Spotify re-credited him as lead artist on several songs where he had previously been listed as a featured act. The jump is not two billion brand-new streams in a few weeks. Wizkid, meanwhile, was reported in January as the first African past 10 billion across all credits, and past 12 billion on that measure by October \u2014 a different race, not the same record. No statement from Burna Boy or Spotify confirming the figure was in the reports reviewed.",
+    "For Houston's Afrobeats dance floors, the argument over counting is itself the headline: two Nigerian giants, two different firsts, and a catalogue \u2014 African Giant, Twice as Tall, Love, Damini \u2014 that now carries a number no African lead artist had reached before."
+   ],
+   "src": "Reporting summarized from NotJustOk via DancehallMag, NewsFlux and TheRadar, Dec. 4\u201313, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/05/news/burna-boy-becomes-first-african-artist-to-pass-10-billion-spotify-streams-as-lead-artist.html",
+   "audio": "https://audio.yeepost.com/burna10billion.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burna10billion.mp3"
+  },
+  "ghanabankcyber": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Ghana \u00b7 Banking",
+   "title": "Six Arrested, Most Banks Back \u2014 but Ghana Still Has Not Said Every Bank Is Whole After the Cyberattacks",
+   "dek": "Ghana's December 13 morning brief again lists six arrests and most banks restored after late-November cyberattacks; the last official snapshot, on December 3, still had eight banks offline.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ghana_Commercial_Bank_Building_2.jpg/960px-Ghana_Commercial_Bank_Building_2.jpg",
+   "alt": "The Ghana Commercial Bank building in Accra (file photograph)",
+   "cap": "Ghana Commercial Bank building, Accra (file photograph). Photograph: Fquasie, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Six suspects have been arrested and the majority of Ghana's commercial banks have restored online services after the coordinated cyberattacks that disrupted digital payment systems in late November, Ghana's December 13 morning brief reported \u2014 the same formulation the government has used since December 3.",
+    "The disruption began around November 25, when customers of several banks could not move money to mobile money wallets. On November 29 the Bank of Ghana confirmed cyberattacks on entities in the financial ecosystem, said nothing suggested deposits were compromised, and lowered daily limits on digital withdrawals. The next day GhIPSS, the national payment switch, suspended online banking nationwide as a precaution.",
+    "On December 3, Communications Minister Samuel Nartey George told Parliament six persons of interest had been apprehended in the previous 48 hours and that all traditional commercial banks except eight had resumed online banking; the eight still had to meet security thresholds. A court remanded the six on December 5; they have not been named or charged in the reports reviewed, and the Cyber Security Authority has said others remain at large. No later nationwide confirmation that all eight remaining banks fully restored service was available in the latest reports.",
+    "For Ghanaian families in Houston sending December money home, the practical line is unchanged: most banks work, limits were tightened, and the official word still stops short of saying every bank is whole. Keep transfer receipts, and expect branch verification for amounts above the lowered limits."
+   ],
+   "src": "Reporting summarized from Ghana Headlines morning brief, AfriKons and Graphic Online reporting, Dec. 3\u201313, 2026.",
+   "url": "https://afrikons.com/article/ghana-s-banking-disruptions-put-its-digital-payment-system-to-the-test-here-s-how-regulators-responded",
+   "audio": "https://audio.yeepost.com/ghanabankcyber.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanabankcyber.mp3"
+  },
+  "inecportalagents": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 Elections",
+   "title": "The Portal Ate the Agent Lists: Three Opposition Parties Blame INEC's System Five Weeks Before Polling",
+   "dek": "The ADC, SDP and AAC told Sunday PUNCH that INEC portal problems stopped them uploading full polling-agent lists before the December 10 deadline for the January 16, 2027 elections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/INEC_office%2C_Kafanchan.jpg/960px-INEC_office%2C_Kafanchan.jpg",
+   "alt": "An INEC office in Kafanchan, Nigeria (file photograph)",
+   "cap": "An INEC office in Kafanchan, Nigeria (file photograph). Photograph: Kambai Akau, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Three Nigerian opposition parties \u2014 the African Democratic Congress, the Social Democratic Party and the African Action Congress \u2014 say problems with the Independent National Electoral Commission's portal prevented them from uploading all their polling agents' details before the December 10 deadline, Sunday PUNCH reported, in accounts carried in Sunday morning's Nigeria briefs.",
+    "INEC set December 10 as the deadline for parties to submit polling-agent names for the January 16, 2027 elections. The parties say the portal's failures, not their own paperwork, left their lists incomplete \u2014 which matters because polling agents are the parties' eyes at the count, the people who watch the tally and sign or dispute the result sheet.",
+    "The complaint lands in a weekend already crowded with contested facts: the same morning's reports carried Rivers State Police disputing the ADC's claim of an attack on Atiku Abubakar's convoy, a claim the party maintains. Whether INEC will reopen the window or answer the portal allegation was not in the reports available this morning.",
+    "For Nigerians in Houston who will watch January's count from abroad \u2014 many of them funding, phoning and praying over it \u2014 the agent lists are not bureaucracy. They are who stands in the room when the numbers are written down."
+   ],
+   "src": "Reporting summarized from Sunday PUNCH via Saydors Blog Nigeria morning brief, Dec. 13, 2026.",
+   "url": "https://saydorsblog.com/nigeria-this-morning-ecowas-leaders-meet-in-abuja-opposition-blames-inec-portal-as-rivers-police-dispute-atiku-attack-claim/",
+   "audio": "https://audio.yeepost.com/inecportalagents.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/inecportalagents.mp3"
+  },
   "machumbihill": {
    "time": "5:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
@@ -29435,6 +29591,12 @@
  },
  "lists": {
   "top": [
+   "hudrulepostponed",
+   "ecowas70abuja",
+   "atikuriversdispute",
+   "burna10billion",
+   "ghanabankcyber",
+   "inecportalagents",
    "machumbihill",
    "houstonfogstorms",
    "chambombokalehe",
@@ -30780,6 +30942,7 @@
    "envoys"
   ],
   "business": [
+   "ghanabankcyber",
    "ghanagasanokyi",
    "neiti991gap",
    "ghanamtncompensation",
@@ -30933,6 +31096,7 @@
    "ford"
   ],
   "houston": [
+   "hudrulepostponed",
    "houstonfogstorms",
    "ssatexasunemployment",
    "harriscountyagenda",
@@ -31098,6 +31262,9 @@
    "foofighters"
   ],
   "world": [
+   "inecportalagents",
+   "atikuriversdispute",
+   "ecowas70abuja",
    "ghanaoncologynurses",
    "chambombokalehe",
    "machumbihill",
@@ -31527,6 +31694,7 @@
    "rtxspark"
   ],
   "culture": [
+   "burna10billion",
    "fallyprosternez",
    "dxtinyblessed",
    "kinshasaliegetheatre",
@@ -32743,6 +32911,12 @@
   "chambombokalehe": 1,
   "ghanagasanokyi": 1,
   "fallyprosternez": 1,
-  "ghanaoncologynurses": 1
+  "ghanaoncologynurses": 1,
+  "hudrulepostponed": 1,
+  "ecowas70abuja": 1,
+  "atikuriversdispute": 1,
+  "burna10billion": 1,
+  "ghanabankcyber": 1,
+  "inecportalagents": 1
  }
 }
