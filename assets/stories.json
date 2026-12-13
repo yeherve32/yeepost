@@ -1,5 +1,161 @@
 {
  "articles": {
+  "congofrancepact": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Diplomacy \u00b7 Defence",
+   "title": "After 52 Years, Congo and France Rewrite Their Military Pact \u2014 With Training at the Centre",
+   "dek": "Defence ministers Guy Kabombo Muadiamvita and Catherine Vautrin signed a cooperation and status-of-forces agreement in Paris on Friday, replacing the 1974 framework as war continues in the east.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Hotel_de_Brienne_ext%C3%A9rieur_%281%29.jpg/960px-Hotel_de_Brienne_ext%C3%A9rieur_%281%29.jpg",
+   "alt": "The H\u00f4tel de Brienne in Paris",
+   "cap": "The H\u00f4tel de Brienne in Paris, seat of France's armed forces ministry (file photograph). Photograph: Ibex73, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "The Democratic Republic of Congo and France signed a new military cooperation and status-of-forces agreement in Paris on Friday, December 11, updating a framework that had stood since 1974, both governments announced.",
+    "Congolese Deputy Prime Minister and Defence Minister Guy Kabombo Muadiamvita and French Minister of the Armed Forces Catherine Vautrin signed the text at the H\u00f4tel de Brienne after the two countries' second strategic defence dialogue. Vautrin said military training is a priority of the modernised partnership, which also covers exchanges of expertise and strengthening the operational capabilities of the Congolese armed forces, the FARDC.",
+    "The statements published so far give no entry-into-force date and announce no new French deployment, and nothing in them establishes that France will intervene militarily in eastern Congo. A further working session is planned in Kinshasa in 2027.",
+    "The signing lands in a crowded diplomatic week for Kinshasa \u2014 Washington pressing on the peace accords, MONUSCO's mandate expiring December 20, and fighting continuing in South Kivu. For Congolese families in Houston, the practical question is whether training and expertise change anything on the ground where their relatives live; that will be decided by implementation, not by the ceremony in Paris."
+   ],
+   "src": "Reporting summarized from Afreeque and Actualit\u00e9.cd, Dec. 11\u201312, 2026, and statements by the Congolese and French defence ministries reported there.",
+   "url": "https://afreeque.com/en/news/dr-congo-and-france-modernise-their-military-cooperation-agreement",
+   "audio": "https://audio.yeepost.com/congofrancepact.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congofrancepact.mp3"
+  },
+  "congosiege15": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 North Kivu \u00b7 Ituri",
+   "title": "Fifteen More Days: Parliament Extends the State of Siege in North Kivu and Ituri From Sunday",
+   "dek": "Both chambers adopted the extension, the National Assembly by 353 votes to two, as Justice Minister Guillaume Ngefa cited ADF and CRP activity and an Ebola count above 13,000 confirmed cases.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Lake_nearby_Goma_-_North_Kivu_%2821062515095%29.jpg/960px-Lake_nearby_Goma_-_North_Kivu_%2821062515095%29.jpg",
+   "alt": "A lake near Goma in North Kivu",
+   "cap": "A lake near Goma, North Kivu (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's Parliament has adopted a further 15-day extension of the state of siege in North Kivu and Ituri, due to take effect on Sunday, December 13, after the bill was sent to President F\u00e9lix Tshisekedi for promulgation.",
+    "The National Assembly backed the text at second reading by 353 votes to two, with no abstentions, among 355 members taking part, and the Senate passed it as well, following a government decision at the 104th Council of Ministers in Kinshasa. Defending the bill before senators, Justice Minister Guillaume Ngefa said the approach was to extend in order to protect, assess in order to improve, and act to restore the authority of the state for good.",
+    "Ngefa justified the measure by continued armed-group activity: in Ituri he named the Allied Democratic Forces and elements of the Convention for the Popular Revolution in Mambasa, Irumu and Djugu territories. He also pointed to the humanitarian situation and an Ebola count reported by the United Nations on Friday above 13,000 confirmed cases, concentrated in the same two provinces.",
+    "The state of siege has been in force since May 2021, replacing civilian provincial authorities with military administration, and its results after nearly five years remain contested by local officials and civil society. The extension carries the exceptional regime through the end of the year, days before the president's state of the nation address on Monday."
+   ],
+   "src": "Reporting summarized from KivuMedia and Actualit\u00e9.cd, Dec. 11\u201312, 2026.",
+   "url": "https://www.kivumedia.com/en/drc-parliament-extends-state-of-siege-in-north-kivu-and-ituri-by-fifteen-days-from-13-december/",
+   "audio": "https://audio.yeepost.com/congosiege15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congosiege15.mp3"
+  },
+  "libertyboilwater": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "LIBERTY, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Water \u00b7 Public Health",
+   "title": "Boil the Water: Liberty Goes Citywide After a Line Break, and Smith Point Is Under Notice Too",
+   "dek": "Both systems lost pressure on Saturday. Officials say bring tap water to a rolling boil for two minutes for drinking, cooking, ice and brushing teeth, until a separate notice lifts the order.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Liberty_County_Courthouse%2C_Liberty%2C_Texas_0321091220_%283379808402%29.jpg/960px-Liberty_County_Courthouse%2C_Liberty%2C_Texas_0321091220_%283379808402%29.jpg",
+   "alt": "Liberty County Courthouse in Liberty, Texas",
+   "cap": "The Liberty County Courthouse in Liberty, Texas (file photograph). Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Two water systems east of Houston issued boil-water notices on Saturday, December 12, after pressure drops: the City of Liberty, for every customer on its municipal system, and the Trinity Bay Conservation District, for customers in Smith Point south of White Heron.",
+    "In Liberty, a line break reduced pressure in the distribution system, and the Texas Commission on Environmental Quality required the notice for public water system No. 1460003. In Smith Point, the district identified a pressure drop in its West system, No. 0360030, and said it would collect samples from the affected area, with bacterial test results expected within 24 hours.",
+    "The instructions are the same in both places: bring tap water to a vigorous rolling boil for two minutes, let it cool, and use it that way for drinking, cooking, making ice, brushing teeth and washing hands and faces \u2014 or use bottled water. Liberty urged residents to share the instructions with neighbours who may not receive them directly, and said the step matters especially for children, seniors and people with weakened immune systems.",
+    "Both notices stay in force until officials announce they are lifted. Liberty questions go to public works director Russell Crawley at 936-334-7330; the Trinity Bay district's Stowell office takes calls at 409-296-3602. For families driving east of Houston this weekend, bottled water in the car is the simplest precaution."
+   ],
+   "src": "Reporting summarized from the Houston Standard, FOX 26 Houston and Click2Houston, updated Dec. 12, 2026, 8:03\u20138:05 PM CST.",
+   "url": "https://houstonstandard.com/story/2026-12-12-liberty-city-water-system-boil-notice",
+   "audio": "https://audio.yeepost.com/libertyboilwater.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/libertyboilwater.mp3"
+  },
+  "jackyliang100cities": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Diaspora \u00b7 Houston \u00b7 Immigrant Safety",
+   "title": "From the Galleria to Brooklyn: More Than 100 Cities Rally for Jacky Liang, the Chef Beaten on His Way Home",
+   "dek": "Houston's gathering at Post Oak and Westheimer joined a national day of remembrance for Jie Cai 'Jacky' Liang, 42, demanding safety and dignity for immigrant working families.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/WestAndPostOak.jpg/960px-WestAndPostOak.jpg",
+   "alt": "Westheimer Road and Post Oak Boulevard in Houston",
+   "cap": "Westheimer Road at Post Oak Boulevard in Houston's Galleria area (file photograph). Photograph: Rpclod, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Rallies, marches and vigils were held in more than 100 cities on Saturday, December 12, in memory of Jie Cai 'Jacky' Liang, the Chinese immigrant chef beaten to death by youths in the New York City subway the day before Thanksgiving, the Associated Press and CNN reported.",
+    "Houston was one of the gathering points: a rally ran from 1 to 4 p.m. in the Galleria area at Post Oak Boulevard and Westheimer Road, with Representative Al Green urging residents to join a call for justice, safety and dignity for all. Los Angeles, Chicago, Austin, Dallas\u2013Fort Worth and scores of other cities held events, with solidarity gatherings in Canada, Britain, Italy, France, Germany and Taipei.",
+    "United Chinese Americans, which coordinated the day, designated December 12 as National Jacky Liang Day, combining remembrance \u2014 including a 42-second silence for Liang's 42 years \u2014 with demands for accountability, stronger public safety and protection for working and immigrant families. In Boston, hundreds gathered on the Common; in lower Manhattan, demonstrators marched to City Hall chanting for justice.",
+    "Liang, a husband and father of an 11-year-old son, was attacked while returning home from work; a funeral service is set for next week in Brooklyn. For Houston's immigrant communities \u2014 African, Asian and Latino alike \u2014 the Galleria corner chosen for the rally made the point plainly: the safety of people who cook, clean, drive and care for this city after dark is a Houston question too."
+   ],
+   "src": "Reporting summarized from the Associated Press and CNN, Dec. 12, 2026, with Houston rally details from Representative Al Green's office.",
+   "url": "https://www.cnn.com/2026/12/12/us/jacky-liang-brooklyn-rallies?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/jackyliang100cities.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jackyliang100cities.mp3"
+  },
+  "angolahomemcandidate": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LUANDA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Angola \u00b7 Elections",
+   "title": "Angola's Ruling Party Names Manuel Homem to Succeed Louren\u00e7o \u2014 While Louren\u00e7o Keeps the Party",
+   "dek": "The MPLA chose its 47-year-old interior minister as 2027 presidential candidate at its Luanda congress and re-elected President Jo\u00e3o Louren\u00e7o, barred from a third term, as party leader.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Bay_of_Luanda.jpg/960px-Bay_of_Luanda.jpg",
+   "alt": "The Bay of Luanda, Angola",
+   "cap": "The Bay of Luanda, Angola (file photograph). Photograph: Paulo C\u00e9sar Santos, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Angola's ruling MPLA has named Interior Minister Manuel Homem as its candidate for next year's presidential election, Reuters reported from Luanda, setting up the succession to President Jo\u00e3o Louren\u00e7o, who cannot run again after two terms.",
+    "The decision was announced at the closing session of the party's ninth ordinary congress on Thursday, December 10, attended by 2,890 delegates, and the Central Committee approved Homem unanimously on a Political Bureau proposal. The day before, delegates re-elected Louren\u00e7o as MPLA president with 98.5 percent of the vote, so he keeps control of the party while Homem campaigns for the presidency. Homem was to be presented to supporters at a rally in Camama, Luanda, on Saturday.",
+    "Homem, 47, from the oil-producing enclave of Cabinda, is a computer engineer who governed Luanda province from 2022 to 2024 and held the telecommunications portfolio before becoming interior minister in 2024. Political analyst Paulo Ingles called him a prot\u00e9g\u00e9 and handpicked successor of Louren\u00e7o, unlikely to go against his interests.",
+    "The MPLA has governed since independence from Portugal in 1975. Angolans do not vote for president on a separate ballot: the head of the winning party's national list becomes president. The general election is due by August 2027, with voter registration updates running until March 31, 2027 \u2014 a calendar Angolan families in Houston with votes and remittances tied to home will be watching."
+   ],
+   "src": "Reporting summarized from Reuters via CNBC Africa, Dec. 10, 2026, and Xinhua, Dec. 11, 2026.",
+   "url": "https://www.cnbc.africa/2026/angola-ruling-party-names-interior-minister-as-candidate-for-presidential-election",
+   "audio": "https://audio.yeepost.com/angolahomemcandidate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/angolahomemcandidate.mp3"
+  },
+  "jeremiahsmithheisman": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 College Football \u00b7 Heisman",
+   "title": "Jeremiah Smith Wins the Heisman: 20 Touchdowns, 618 First-Place Votes, and Ohio State's First in 20 Years",
+   "dek": "The junior wide receiver from Miami Gardens beat three quarterbacks with 94 catches for a nation-best 1,572 yards, appearing on a record 96.35 percent of ballots.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Ohio_Stadium_01.jpg/960px-Ohio_Stadium_01.jpg",
+   "alt": "Ohio Stadium in Columbus",
+   "cap": "Ohio Stadium in Columbus (file photograph). Photograph: tlarrow, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Ohio State wide receiver Jeremiah Smith won the 2026 Heisman Trophy on Saturday, December 12, in New York, becoming the award's 92nd winner and the Buckeyes' first since quarterback Troy Smith in 2006.",
+    "Smith received 2,341 points and 618 first-place votes, finishing 497 points clear of Utah quarterback Devon Dampier, with Wake Forest's Gio Lopez third and Miami's Darian Mensah fourth. He appeared on 96.35 percent of ballots \u2014 a Heisman record \u2014 and won all six voting regions, the Heisman Trust said.",
+    "The junior from Miami Gardens, Florida, caught 94 passes for a nation-best 1,572 yards and a Big Ten-record 20 touchdown receptions, scoring in nine straight games, a school record. His yardage and touchdown totals are the most ever by a Heisman winner, and he is the sixth player to win as a full-time wide receiver, the first since Alabama's DeVonta Smith in 2020 \u2014 all in an 8\u20134 Ohio State season that missed the College Football Playoff.",
+    "Smith also swept the AP and Walter Camp player of the year awards, the Maxwell Award and the Biletnikoff Award. He has until January 13 to decide on the NFL draft, where he is projected as a possible top-three pick. In Houston, where Friday-night receivers measure themselves against exactly this standard, his season is the new benchmark."
+   ],
+   "src": "Reporting summarized from the Heisman Trust and USA Today, Dec. 12, 2026, with CNN reporting noted.",
+   "url": "https://www.heisman.com/articles/ohio-state-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy/",
+   "audio": "https://audio.yeepost.com/jeremiahsmithheisman.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jeremiahsmithheisman.mp3"
+  },
   "fardcdenyuvira": {
    "time": "9:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
@@ -28179,6 +28335,12 @@
  },
  "lists": {
   "top": [
+   "congofrancepact",
+   "congosiege15",
+   "libertyboilwater",
+   "jackyliang100cities",
+   "angolahomemcandidate",
+   "jeremiahsmithheisman",
    "fardcdenyuvira",
    "prairieviewbowl",
    "vanceceosimmigration",
@@ -29616,6 +29778,8 @@
    "ford"
   ],
   "houston": [
+   "jackyliang100cities",
+   "libertyboilwater",
    "texasunemploymentdeadlines",
    "hcadfirstreturns",
    "harristrainobject",
@@ -29772,6 +29936,9 @@
    "foofighters"
   ],
   "world": [
+   "angolahomemcandidate",
+   "congosiege15",
+   "congofrancepact",
    "fardcdenyuvira",
    "uhurumatiangi",
    "unikinsinoafrican",
@@ -30125,6 +30292,7 @@
    "world1"
   ],
   "sports": [
+   "jeremiahsmithheisman",
    "prairieviewbowl",
    "bakolecardiff",
    "congostadiuminspect",
@@ -31343,6 +31511,12 @@
   "vanceceosimmigration": 1,
   "hcadfirstreturns": 1,
   "texasunemploymentdeadlines": 1,
-  "robertsingleton90": 1
+  "robertsingleton90": 1,
+  "congofrancepact": 1,
+  "congosiege15": 1,
+  "libertyboilwater": 1,
+  "jackyliang100cities": 1,
+  "angolahomemcandidate": 1,
+  "jeremiahsmithheisman": 1
  }
 }
