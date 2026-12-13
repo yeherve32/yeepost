@@ -1,5 +1,161 @@
 {
  "articles": {
+  "machumbihill": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WALIKALE",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Walikale \u00b7 North Kivu",
+   "title": "The FRN Takes Machumbi Hill in Walikale After Hours of Heavy Fire With the Wazalendo",
+   "dek": "Actualite.cd reports the rebels seized the strategic hill between Luberike and Waloa Yungu on Saturday, bringing them close to the village of Ngenge; casualties are unknown.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kanyabayonga%2C_Chefferie_de_Bwito%2C_2011%2C_Nord-Kivu.jpg/960px-Kanyabayonga%2C_Chefferie_de_Bwito%2C_2011%2C_Nord-Kivu.jpg",
+   "alt": "Hills at Kanyabayonga in North Kivu, eastern Congo (file photograph)",
+   "cap": "Kanyabayonga in North Kivu, eastern Congo (file photograph). Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Violent clashes broke out on Saturday, December 12, between rebels of the Front for the Refoundation of the Nation, the FRN, and Wazalendo fighters on Machumbi Hill, on the boundary between the Luberike and Waloa Yungu groupings in Walikale territory, North Kivu, Actualite.cd reported Sunday morning.",
+    "Heavy and light gunfire sounded for several hours while both sides were patrolling the area, according to customary authorities in the Wanianga sector. The human and material toll remains unknown.",
+    "The hill, previously held by the Wazalendo, passed under FRN control, bringing its fighters close to the village of Ngenge in Waloa Yungu. Machumbi and the valley between Buhendje and Ngenge have seen repeated exchanges of fire since October and November.",
+    "The advance comes a day after Kinshasa said it would accept a one-month humanitarian pause around Minembwe in South Kivu \u2014 but only with Rwanda at the table. For Congolese families in Houston following the map hill by hill, Walikale is a reminder that the pause being discussed in one province has not slowed the fighting in the next."
+   ],
+   "src": "Reporting summarized from Actualite.cd via NewsBoulevard and Wello News, Dec. 13, 2026.",
+   "url": "https://newsboulevard.com/news/walikale-frn-takes-control-of-machumbi-hill-after-clashes-with-wazalendo-2BLaErHRiZGOaB2JLw5j",
+   "audio": "https://audio.yeepost.com/machumbihill.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/machumbihill.mp3"
+  },
+  "houstonfogstorms": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Weather \u00b7 Sunday",
+   "title": "Dense Fog Until 8 A.M., Then Thunderstorms: Houston's Sunday Turns Wet Before a Sharp Cold Front",
+   "dek": "A dense fog advisory runs to 8 a.m. CST, showers build late morning, and thunderstorms peak in the afternoon before northwest winds drop the city into the 40s overnight.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Houston_Downtown_Skyline_2010.JPG/960px-Houston_Downtown_Skyline_2010.JPG",
+   "alt": "Downtown Houston skyline (file photograph)",
+   "cap": "Downtown Houston (file photograph). Photograph: Ed Uthman, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Houston starts Sunday under a dense fog advisory in effect until 8 a.m. CST, with mist, humidity near 97 percent and temperatures in the mid-60s, according to the Weather Channel's hourly forecast. Drivers heading to early church services should leave extra time and use low beams.",
+    "The fog lifts into cloud by mid-morning, then showers arrive around 11 a.m. and scattered thunderstorms build through the afternoon. Rain chances peak near 79 percent around 5 p.m., with about 0.44 inches expected on the day and a high near 70 degrees.",
+    "The turn comes in the evening: winds swing northwest, gusting above 20 miles per hour, and temperatures fall through the 50s overnight toward a low near 45. Monday is forecast partly cloudy and much colder, with a high near 54 and a low near 38.",
+    "For Houston's African diaspora \u2014 Sunday church, family visits, night-shift commutes \u2014 the practical order of the day is fog first, storms second, cold last. Plan the drive home before the afternoon cells, and have the jacket ready for Monday morning."
+   ],
+   "src": "Reporting summarized from The Weather Channel hourly forecast for Houston, Dec. 13, 2026.",
+   "url": "https://weather.com/united-states/texas/city/houston/hourbyhour",
+   "audio": "https://audio.yeepost.com/houstonfogstorms.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonfogstorms.mp3"
+  },
+  "chambombokalehe": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KALEHE",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Kalehe \u00b7 South Kivu",
+   "title": "Gunfire at Chambombo Market: Kalehe Families Flee Toward Ziralo as FRN and Wazalendo Clash",
+   "dek": "Fighting erupted Saturday in the Kalehe agglomeration and at Lumbishi; by Sunday some residents had reached Ziralo while others remained unreachable.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/On_the_road_from_Kavumu_to_Kalehe_%2815471705218%29.jpg/960px-On_the_road_from_Kavumu_to_Kalehe_%2815471705218%29.jpg",
+   "alt": "The road from Kavumu to Kalehe in South Kivu (file photograph)",
+   "cap": "On the road from Kavumu to Kalehe, South Kivu (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Calm was brutally broken on Saturday, December 12, in Chambombo, in Kalehe territory, South Kivu, where violent clashes erupted between FRN rebels and Wazalendo fighters, Wello News reported Sunday.",
+    "Fighting was reported at the same time at Lumbishi, further east. On Sunday morning the situation remained confused: some residents had joined the agglomeration of Ziralo, while others stayed unreachable, their relatives without news of them.",
+    "The insecurity is driving a new movement of population. Residents are fleeing Ziralo toward Busurungi, in the Waloa Loanda grouping of Walikale territory in North Kivu \u2014 across the provincial line.",
+    "Kalehe's displacement comes as the same two forces fought over Machumbi Hill in Walikale and as Kinshasa weighs a humanitarian pause for Minembwe. For the diaspora, each named market and village is a phone that may or may not ring tonight."
+   ],
+   "src": "Reporting summarized from Wello News, Dec. 13, 2026.",
+   "url": "http://wello.cd/news/4204-violences-armees-a-kalehe-le-marche-de-chambombo-sous-le-feu",
+   "audio": "https://audio.yeepost.com/chambombokalehe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/chambombokalehe.mp3"
+  },
+  "ghanagasanokyi": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Ghana \u00b7 Energy",
+   "title": "Ghana Gas Halts Supply After a System Failure at Anokyi \u2014 With No Restoration Time Given",
+   "dek": "The state company suspended gas operations Saturday after its Total Plant Energy Management System failed at the Anokyi compressor station near Atuabo.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Atuabo_Gas_Plant_of_the_Ghana_Gas_Company.png",
+   "alt": "The Atuabo Gas Plant of the Ghana Gas Company (file photograph)",
+   "cap": "The Atuabo Gas Plant of the Ghana Gas Company (file photograph). Photograph: Government of Ghana, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Ghana National Gas Company has temporarily suspended gas supply operations after a failure of the Total Plant Energy Management System at its Anokyi Mainline Compressor Station in the Western Region, the company said in a statement on Saturday, December 12.",
+    "The statement, signed by Head of Corporate Affairs Richard Ernest Kirk-Mensah, said technical and engineering teams are working urgently to rectify the fault and restore normal supply safely. The company apologised for the inconvenience and promised updates.",
+    "What the company did not give matters as much: no restoration time, no list of affected customers or facilities, and no confirmed effect on electricity supply. The Anokyi station sits about two kilometres east of the Atuabo Gas Processing Plant in the Ellembelle District, on the pipeline route that carries gas toward power plants and industry around Takoradi.",
+    "For Ghanaian families in Houston watching December travel and remittance plans, a gas halt with no clock on it is the kind of news that reaches home as a question \u2014 will the lights hold? YEE Post will update when Ghana Gas names a restoration time."
+   ],
+   "src": "Reporting summarized from the Ghana Gas statement via 3News, Ghana Guardian and Vozia, Dec. 12\u201313, 2026.",
+   "url": "https://vozia.africa/story/ghana-gas-suspends-supply-anokyi-compressor-station-system-failure/",
+   "audio": "https://audio.yeepost.com/ghanagasanokyi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanagasanokyi.mp3"
+  },
+  "fallyprosternez": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Congolese Music \u00b7 Rumba",
+   "title": "'Bow Down': Fally Ipupa's 'Prosternez-vous' Turns Devotion Into Theatre on XX : D\u00e9lirium",
+   "dek": "The new rumba record, written up Sunday, mixes French and Lingala in an exaggerated declaration of admiration \u2014 love performed larger than life.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/FALLY_IPOUPA%2C_musicien.jpg/960px-FALLY_IPOUPA%2C_musicien.jpg",
+   "alt": "Congolese musician Fally Ipupa (file photograph)",
+   "cap": "Fally Ipupa (file photograph). Photograph: Happiraphael, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Fally Ipupa has delivered another expressive rumba record, Prosternez-vous, featured on his expansive XX : D\u00e9lirium project, Val9ja reported Sunday, December 13.",
+    "The title translates roughly as 'Bow down,' giving the song a bold and playful identity. Fally uses the phrase as part of an exaggerated declaration of admiration and devotion toward the person being celebrated in the song.",
+    "The record combines French and Lingala, with his melodic vocals carrying a romantic story filled with affection, attraction and admiration. The lyrics present love in an expressive, larger-than-life manner, matching the song's theatrical title.",
+    "For Congolese Houston, a new Fally rumba in December is not background music; it is the soundtrack of weddings, birthdays and the drive across town. Prosternez-vous asks for surrender \u2014 and the dance floor usually answers."
+   ],
+   "src": "Reporting summarized from Val9ja, Dec. 13, 2026.",
+   "url": "https://web.val9ja.com/music/fally-ipupa-prosternez-vous/",
+   "audio": "https://audio.yeepost.com/fallyprosternez.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallyprosternez.mp3"
+  },
+  "ghanaoncologynurses": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Health \u00b7 Ghana",
+   "title": "Africa's First Cancer Genetic Counselling Nurses Graduate in Ghana \u2014 Trained to Spot Inherited Risk",
+   "dek": "The CANCAF and University of Ghana programme graduated its first cohort from three countries after nearly four months, aiming to train 40 oncology nurses in two years.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Great_hall_university_of_Ghana.jpg/960px-Great_hall_university_of_Ghana.jpg",
+   "alt": "The Great Hall of the University of Ghana (file photograph)",
+   "cap": "The Great Hall of the University of Ghana (file photograph). Photograph: Shannon Kwabi, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Africa's first cohort of oncology nurses trained in cancer genetic counselling has graduated, in a virtual ceremony held December 11 under the theme of strengthening cancer care in Africa, the Ghana News Agency reported.",
+    "The programme, run by the Cancer Care Africa Foundation, CANCAF, with the West African Genetic Medicine Centre of the University of Ghana, drew graduates from three African countries who completed nearly four months of training in genetic pedigrees, inheritance patterns, hereditary cancer risks and ethics.",
+    "CANCAF chief executive Naomi Oyoe Ohene Oti, who founded the foundation in March 2026 after winning the 2025 Aster Guardians Global Nursing Award, said the aim is to train 40 oncology nurses across Africa within two years and build a network of nurse champions in hereditary cancer risk. The centre's director, Dr Amma Benneh-Akwasi Kuma, was clear about scope: the course makes genomically informed oncology nurses, not certified genetic counsellors.",
+    "Officials say Africa records more than 700,000 cancer deaths a year with almost no specialised genetic testing. For diaspora families who send money home for treatment, nurses who can read a family history and refer early are the difference between a diagnosis that arrives in time and one that does not."
+   ],
+   "src": "Reporting summarized from the Ghana News Agency via Info Ghana News and Chale News, Dec. 12, 2026.",
+   "url": "https://infoghananews.com/cancaf-graduates-africas-first-cancer-genetic-counselling-nurses/",
+   "audio": "https://audio.yeepost.com/ghanaoncologynurses.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaoncologynurses.mp3"
+  },
   "minembwepause": {
    "time": "4:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 4:00 AM CST",
@@ -29279,6 +29435,12 @@
  },
  "lists": {
   "top": [
+   "machumbihill",
+   "houstonfogstorms",
+   "chambombokalehe",
+   "ghanagasanokyi",
+   "fallyprosternez",
+   "ghanaoncologynurses",
    "minembwepause",
    "lostsenioryear",
    "kanyakafrivao",
@@ -30618,6 +30780,7 @@
    "envoys"
   ],
   "business": [
+   "ghanagasanokyi",
    "neiti991gap",
    "ghanamtncompensation",
    "congocobalthalt",
@@ -30770,6 +30933,7 @@
    "ford"
   ],
   "houston": [
+   "houstonfogstorms",
    "ssatexasunemployment",
    "harriscountyagenda",
    "katytwins509",
@@ -30934,6 +31098,9 @@
    "foofighters"
   ],
   "world": [
+   "ghanaoncologynurses",
+   "chambombokalehe",
+   "machumbihill",
    "sakaniacanteens",
    "kanyakafrivao",
    "minembwepause",
@@ -31360,6 +31527,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fallyprosternez",
    "dxtinyblessed",
    "kinshasaliegetheatre",
    "wizkidnairobi2am",
@@ -32569,6 +32737,12 @@
   "kanyakafrivao": 1,
   "neiti991gap": 1,
   "sakaniacanteens": 1,
-  "dxtinyblessed": 1
+  "dxtinyblessed": 1,
+  "machumbihill": 1,
+  "houstonfogstorms": 1,
+  "chambombokalehe": 1,
+  "ghanagasanokyi": 1,
+  "fallyprosternez": 1,
+  "ghanaoncologynurses": 1
  }
 }
