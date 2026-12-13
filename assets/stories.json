@@ -1,5 +1,161 @@
 {
  "articles": {
+  "kcbmatatu62m": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Kenya \u00b7 Business",
+   "title": "The Matatu Gets a Banker: KCB Puts $62 Million Behind Kenya's Minibuses",
+   "dek": "Kenya's largest bank by assets will finance up to 90 percent of an electric matatu's price, partnering with an owners' association representing more than 450 savings cooperatives.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Decorated_Matatu_minibus_in_Nairobi_CBD.jpg/960px-Decorated_Matatu_minibus_in_Nairobi_CBD.jpg",
+   "alt": "A decorated matatu minibus in central Nairobi, Kenya (file photograph)",
+   "cap": "A decorated matatu in Nairobi, Kenya (file photograph). Photograph: Spartan Photography Kenya, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Kenya's KCB Group has announced a KES 8 billion, about $62 million, financing programme for matatus, the privately owned minibuses and buses that carry millions of Kenyans every day, African technology reporting said this weekend. KCB is the country's largest bank by assets.",
+    "The bank is partnering with the Matatu Owners Association, which represents more than 450 savings and credit cooperative organisations, known as SACCOs. It will finance up to 90 percent of an electric vehicle's invoice value and 85 percent of a conventional vehicle's, with repayment periods of up to five years. The programme also includes plans for cashless fare collection and possible pension schemes for drivers, conductors and stage workers.",
+    "Cashless fares are already a competitive arena: Safaricom recently partnered with Kenyan startup GoPay to bring M-PESA payments and automated fare distribution to matatus, with more than 900 vehicles already using the system. For KCB, a digital fare record could give a clearer picture of daily revenue and improve credit assessments for operators who have long struggled to borrow for vehicle replacement.",
+    "For Kenyans in Houston, the matatu is memory and money at once \u2014 the ride to school, and the family business back home that remittances help keep on the road. Whether owners embrace electric vehicles, with higher upfront costs and charging gaps, or stay with conventional buses is the open question the $62 million now tests."
+   ],
+   "src": "Reporting summarized from TechCabal Daily via Vantix, Dec. 13, 2026.",
+   "url": "https://www.vantix.name.ng/news/techcabal-daily-fifty-shades-of-ambition-78483ed0",
+   "audio": "https://audio.yeepost.com/kcbmatatu62m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kcbmatatu62m.mp3"
+  },
+  "texasallotment7500": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Texas \u00b7 Schools",
+   "title": "A Houston Lawmaker Wants $1,340 More for Every Texas Student",
+   "dek": "House Bill 1195 would raise the basic school allotment from $6,160 to $7,500 per student and index it to inflation from 2028 \u2014 but it has had no hearing and names no way to pay for it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Glassell_Children%27s_School_and_Museum_of_Fine_Arts%2C_Houston_administration.jpg/960px-Glassell_Children%27s_School_and_Museum_of_Fine_Arts%2C_Houston_administration.jpg",
+   "alt": "The Glassell Children's School in Houston, Texas (file photograph)",
+   "cap": "A school building in Houston, Texas (file photograph). Photograph: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "A Houston state representative has filed a bill to raise Texas's core per-student school funding by $1,340, from $6,160 to $7,500 for each student in average daily attendance, Texas reporting said on Sunday. State Rep. Cassandra Garcia Hernandez, a Houston Democrat, filed House Bill 1195 on November 17 in the 90th Legislature.",
+    "The basic allotment is the core amount under the Foundation School Program. The same change would apply to the formulas that calculate a district's allotment, including the guaranteed yield increment adjustment and the district's tier one tax rate; students in career and technology programs and in special education settings outside general classrooms are excluded from the calculation.",
+    "Beginning with the 2028\u20132029 school year, the bill would require the allotment to rise each year by the inflation rate, set by the comptroller using the Consumer Price Index for All Urban Consumers. The bill would take effect September 1, 2027.",
+    "The limits are plain: the bill has been filed only, with no committee hearing or floor vote, and its text states no total cost to the state and no way to pay for the increase. For Houston families weighing HISD classrooms against every other option, HB 1195 is a number to watch \u2014 $7,500, indexed \u2014 and a promise that still needs a hearing, a price tag and votes."
+   ],
+   "src": "Reporting summarized from The Alamo Republican, Dec. 13, 2026.",
+   "url": "https://thealamorepublican.com/news/hb1195-hb-1195-would-raise-the-texas-basic-school-allotment-from-6-160-to-7-500",
+   "audio": "https://audio.yeepost.com/texasallotment7500.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasallotment7500.mp3"
+  },
+  "rexcinemaaccra": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Film \u00b7 Ghana",
+   "title": "The Old Rex Cinema Gets a Second Act: Accra Promises Filmmakers a Theatre of Their Own",
+   "dek": "President Mahama says the historic Makola venue will be refurbished so Ghanaian filmmakers can screen at low cost and keep most of their box-office revenue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Columbia_City_Cinema_main_hall.jpg/960px-Columbia_City_Cinema_main_hall.jpg",
+   "alt": "The main hall of a cinema (file photograph)",
+   "cap": "A cinema hall (file photograph). Photograph: Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Ghana's President John Dramani Mahama has announced plans to refurbish Accra's old Rex Cinema into a modern, first-class exhibition theatre for local filmmakers, Ghanaian outlets reported this weekend. He spoke on Saturday, December 12, at the Regal Film Festival and Awards 2026 in Accra.",
+    "The model is the point: filmmakers would pay only a small portion of their earnings to use the venue and keep the rest of the revenue to plough back into their next film. Mahama said the arrangement answers distribution deals with some private cinema operators that do not adequately reward producers for the money they sink into production.",
+    "The Rex is a historic venue in the Makola district, and the collective Save the Rex has advocated for over a decade for its restoration as a space dedicated to African cinema and the diasporas. The pledge sits inside the government's plan to invest $1 billion over four years in hospitality, tourism and the creative arts, alongside investment in the National Film and Television Institute for professional training.",
+    "No budget, timeline or contractor has yet been named for the refurbishment. For Ghanaian filmmakers in Houston who premiere work in rented halls and church basements, the Rex promise is the same argument in Accra form: a screen of your own, and the ticket money staying with the people who made the film."
+   ],
+   "src": "Reporting summarized from ChannelOne News, Ghana Guardian and Benin Web TV, Dec. 13, 2026.",
+   "url": "https://channelonenewsonline.com/2026/12/13/mahama-announces-plans-to-refurbish-old-rex-cinema/",
+   "audio": "https://audio.yeepost.com/rexcinemaaccra.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rexcinemaaccra.mp3"
+  },
+  "ghanaimf8th": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business \u00b7 Ghana \u00b7 IMF",
+   "title": "Eighth in Africa, Second in West Africa: Ghana's Economy by the IMF's New Ranking",
+   "dek": "The IMF projects Ghana's nominal GDP at $128.64 billion in 2026, ahead of Ethiopia and DR Congo \u2014 a ranking that moves with the cedi as much as with production.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Okaishie_Market%2C_Accra%2C_Ghana.jpg/960px-Okaishie_Market%2C_Accra%2C_Ghana.jpg",
+   "alt": "Okaishie Market in Accra, Ghana (file photograph)",
+   "cap": "Okaishie Market, Accra, Ghana (file photograph). Photograph: Warmglow, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Ghana is Africa's eighth-largest economy and the second-largest in West Africa in the International Monetary Fund's October 2026 World Economic Outlook, Ghanaian reporting said on Sunday. The IMF projects Ghana's nominal GDP at $128.64 billion in 2026, ahead of Ethiopia at $127.15 billion and the Democratic Republic of Congo at $122.28 billion.",
+    "Nigeria remains West Africa's largest economy and third on the continent at a projected $386.67 billion, behind South Africa at $489.08 billion and Egypt at $442.89 billion. Algeria, Morocco, Angola and Kenya fill the places between Nigeria and Ghana.",
+    "The IMF estimates Ghana's economy will expand 5.7 percent in real terms in 2026, above the projected global growth rate of 3.1 percent and the sub-Saharan African average of 4.5 percent, with mining \u2014 particularly gold \u2014 oil, telecommunications, financial services and agriculture contributing to output. GDP per capita is put at about $3,604.",
+    "The caution is built into the measure: nominal GDP is converted at market exchange rates, so movements in the cedi can shift Ghana's rank even when domestic production has not changed by the same proportion. For Ghanaians in Houston pricing land, school fees and a December trip home, the ranking is a headline; the exchange rate is the household number."
+   ],
+   "src": "Reporting summarized from Pulse Ghana via Opera News, citing the IMF World Economic Outlook, Dec. 13, 2026.",
+   "url": "https://www.operanewsapp.com/lr/en/business/ghana-is-the-8th-largest-economy-in-africa-2nd-in-west-africa-latest-imf-rankings?news_id=4abfd4667f87f8a442bc8da3dd111133&news_entry_id=72ce24b0261213en_lr&open_type=transcoded&request_id=BUSINESS_bf8d84ac-71f4-4030-abcc-72e834c9356b&from=mini",
+   "audio": "https://audio.yeepost.com/ghanaimf8th.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaimf8th.mp3"
+  },
+  "chefjackie200": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ENUGU",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Food \u00b7 Nigeria",
+   "title": "160 Hours at the Pot, 40 to Go: Chef Jackie Cooks Igbo Heritage Toward a World Record",
+   "dek": "Chinoyelum Nwanekezie's eight-day cookathon in Enugu, streamed live, is scheduled to end today at 200 hours \u2014 with Guinness recognition still to be earned on evidence.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mkpafere%28oha%29_soup_with_foofoo.jpg/960px-Mkpafere%28oha%29_soup_with_foofoo.jpg",
+   "alt": "Oha soup served with foofoo, a traditional Igbo dish (file photograph)",
+   "cap": "Oha soup with foofoo (file photograph). Photograph: TessiDon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Nigerian chef Chinoyelum Adaora Nwanekezie, known as Chef Jackie, passed the 160-hour mark on Saturday in her attempt to set a Guinness World Record with a 200-hour cooking marathon in Enugu, Nigerian outlets reported this weekend. The eight-day cookathon began on December 5 at the International Conference Centre in Enugu and is scheduled to conclude today, Sunday, December 13.",
+    "The menu is the message: traditional Igbo dishes such as ofe oha and ofe achara, cooked in a marathon streamed live on the chef's Instagram page. Her team marked the milestone as 160 hours of passion, resilience, sleepless nights and teamwork, and an unwavering commitment to putting Igbo cuisine on the global map.",
+    "The Anambra-born founder of FoodiesHub in Enugu follows the wave of West African cookathons sparked by Hilda Baci's 2023 record. The duration her team claims already exceeds the 140 hours, 11 minutes and 11 seconds recognised for Evette Quoibia, a Liberian chef based in Australia, in Melbourne in February 2024.",
+    "Completion is not certification: Guinness World Records recognition requires strict adherence to its guidelines and submission of evidence for assessment. For Igbo families in Houston, where ofe oha is a Sunday argument about leaves and thickener, Enugu's pot is heritage performed at record length \u2014 and the verdict that matters arrives after the cooking stops."
+   ],
+   "src": "Reporting summarized from Voice of Nigeria, Punch and Benin Web TV, Dec. 12\u201313, 2026.",
+   "url": "https://von.gov.ng/nigerian-chef-seeks-guinness-record-with-200-hour-cookathon/",
+   "audio": "https://audio.yeepost.com/chefjackie200.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/chefjackie200.mp3"
+  },
+  "houstonfreezewatch": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Weather \u00b7 Freeze",
+   "title": "Storms Today, Then the Season's Coldest Air: A Freeze Watch North of Houston for Tuesday Morning",
+   "dek": "The National Weather Service warns sub-freezing temperatures as low as 29 are possible late Monday night into Tuesday in counties north of the city \u2014 downtown Houston itself stays outside the watch.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Frost_on_Dead_Leaves_on_Grass_%2835886304491%29.jpg/960px-Frost_on_Dead_Leaves_on_Grass_%2835886304491%29.jpg",
+   "alt": "Frost on dead leaves and grass (file photograph)",
+   "cap": "Frost on leaves and grass (file photograph). Photograph: Andreas Manessinger, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "After Sunday's severe-storm threat, southeast Texas turns to cold: the National Weather Service office in Houston/Galveston has a freeze watch in effect from late Monday night through Tuesday morning for counties north of Houston, including Montgomery, Brazos and Walker, forecasters said this weekend. Sub-freezing temperatures as low as 29 degrees are possible in parts of the watch area.",
+    "The wording matters. The Houston in the bulletin is Houston County, home to Crockett, not the city of Houston; downtown Houston falls in a different forecast zone and is outside the watch, with an early-Tuesday forecast near 39 degrees, while Conroe is near 33 and Huntsville near 32 in the same snapshot.",
+    "Monday itself brings clearing skies and little warmth, with afternoon highs struggling to reach the mid-50s \u2014 roughly a 20-degree plunge from Sunday's pre-frontal warmth \u2014 and brisk northwest winds. Behind the front, the season's coldest air brings freeze risk from West Texas to the Houston suburbs Monday through Wednesday mornings, while ERCOT, the Texas grid operator, reported normal conditions.",
+    "The practical list is short: cover sensitive plants, protect unprotected outdoor plumbing in the northern suburbs, and check on relatives in Crockett, Huntsville and Conroe before Tuesday morning. A freeze watch means temperatures of 32 or lower are possible; a warning would mean they are expected."
+   ],
+   "src": "Reporting summarized from the National Weather Service Houston/Galveston, Weather Tally and The 0400 Report, Dec. 13, 2026.",
+   "url": "https://www.weathertally.com/stories/houston-freeze-watch-december-15-2026/",
+   "audio": "https://audio.yeepost.com/houstonfreezewatch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonfreezewatch.mp3"
+  },
   "congofund399": {
    "time": "8:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 8:00 AM CST",
@@ -375,9 +531,9 @@
    "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
    "title": "Ten Billion as the Lead Name: Burna Boy's Spotify Record, and the Fine Print Behind the Jump",
    "dek": "ChartMasters logged Burna Boy past 10 billion Spotify streams as a lead artist on December 2 \u2014 a first for an African act \u2014 after re-credited songs lifted his lead total from about 8 billion.",
-   "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/Burna_Boy.jpg",
-   "alt": "Nigerian singer Burna Boy (file photograph)",
-   "cap": "Burna Boy (file photograph). Photograph: Ameyaw Debrah, CC BY-SA 3.0, via Wikimedia Commons.",
+   "img": "assets/burna-10billion.jpg",
+   "alt": "Burna Boy performing on stage with a red microphone",
+   "cap": "Burna Boy on stage (file photograph). Photo supplied to YEE Post.",
    "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
    "body": [
     "Burna Boy has become the first African artist to pass 10 billion streams on Spotify as a lead artist, according to music statistics platform ChartMasters, which recorded the crossing on December 2; Nigerian outlet NotJustOk reported the milestone on December 4, and it was still being counted and argued over in this weekend's entertainment roundups.",
@@ -1501,9 +1657,9 @@
    "kicker": "Culture \u00b7 Music \u00b7 Congolese Rumba",
    "title": "Twenty Years of Fally Ipupa: Brussels Gives the King of Congolese Rumba a Second Night",
    "dek": "Fally Ipupa played the ING Arena on Friday and again on Saturday, December 12 \u2014 the date billed as the celebration of twenty years of career, in a city with a long-established Congolese community.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Bruxelles_-_Brussels_Expo_Heysel_Palais.jpg/960px-Bruxelles_-_Brussels_Expo_Heysel_Palais.jpg",
-   "alt": "Brussels Expo at the Heysel, home of the ING Arena (file photograph)",
-   "cap": "Brussels Expo at the Heysel, home of the ING Arena (file photograph). Photograph: Fred Romero, CC BY 2.0, via Wikimedia Commons.",
+   "img": "assets/fally-brussels-20years.jpg",
+   "alt": "Fally Ipupa singing into a microphone on stage",
+   "cap": "Fally Ipupa on stage (file photograph). Photo supplied to YEE Post.",
    "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
    "body": [
     "Fally Ipupa closed his twentieth year in music with two nights at Brussels' ING Arena, playing Friday, December 11 and again on Saturday, December 12, each show starting at 8 p.m. at the Brussels Expo venue formerly known as Palais 12.",
@@ -5398,7 +5554,7 @@
   "bakolecardiff": {
    "time": "12:00 AM CST",
    "stamp": "Dec 12, 2026 \u00b7 12:00 AM CST",
-   "breaking": true,
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
    "loc": "CARDIFF, WALES",
@@ -29877,6 +30033,12 @@
  },
  "lists": {
   "top": [
+   "kcbmatatu62m",
+   "texasallotment7500",
+   "rexcinemaaccra",
+   "ghanaimf8th",
+   "chefjackie200",
+   "houstonfreezewatch",
    "congofund399",
    "houstonstormsunday",
    "guineabissau2028",
@@ -31239,6 +31401,8 @@
    "envoys"
   ],
   "business": [
+   "ghanaimf8th",
+   "kcbmatatu62m",
    "nigeriapetroltogo",
    "congofund399",
    "muzitoprocurement",
@@ -31396,6 +31560,8 @@
    "ford"
   ],
   "houston": [
+   "houstonfreezewatch",
+   "texasallotment7500",
    "houstonstormsunday",
    "houstonteenpark",
    "hudrulepostponed",
@@ -32001,6 +32167,8 @@
    "rtxspark"
   ],
   "culture": [
+   "chefjackie200",
+   "rexcinemaaccra",
    "ghanafilm20m",
    "burna10billion",
    "fallyprosternez",
@@ -33236,6 +33404,12 @@
   "guineabissau2028": 1,
   "kenyasalama12": 1,
   "nigeriapetroltogo": 1,
-  "ghanafilm20m": 1
+  "ghanafilm20m": 1,
+  "kcbmatatu62m": 1,
+  "texasallotment7500": 1,
+  "rexcinemaaccra": 1,
+  "ghanaimf8th": 1,
+  "chefjackie200": 1,
+  "houstonfreezewatch": 1
  }
 }
