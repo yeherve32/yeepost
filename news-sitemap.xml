@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=plainesavomsf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>Fighting Reaches the Clinic: Two Patients Die at Plaine Savo After Clashes Cut Off Evacuation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=immigrationjudgespause</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>No More Pausing the Case: Immigration Judges Lose the Power to Shelve Deportation Files</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyaremittances502</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>The Money Home Slows: Kenya&#x27;s Remittances Slip 1.1 Percent as U.S. and Saudi Corridors Cool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kanocookinggas27000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>27,000 Cylinders for Kano: Nigeria&#x27;s Cooking-Gas Push Reaches the North</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=salelango</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>Clean the Commune, Then Dance: Kinshasa&#x27;s Free Salongo Concert Closes the Weekend</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bellevillerumba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T13:00:00-06:00</news:publication_date>
+      <news:title>Zouk at Five, Congo at Six: Belleville Gives Sunday Night to the Rumba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=rumbaeconomy225k</loc>
     <news:news>
       <news:publication>
@@ -3530,83 +3596,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T13:00:00-06:00</news:publication_date>
       <news:title>African Startups Raised $3.28 Billion in Eleven Months, With Nigeria Again in Front</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fallybrussels20</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>Fally Ipupa Closes His 20th Year With Two Brussels Nights — the Eagle Comes Home to the Diaspora</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=icelocator21700</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>Families Can&#x27;t Find Them: Judge Gives ICE Until Tuesday to Explain Why 21,700 Detainees Vanished From the Locator</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=guineanreturndays</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Weeks Is Not Acceptable&#x27;: Judge Presses ICE to Fly the Guinean Mother Back From Ghana in Days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texaspowertriple</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>Data Centers Could Triple Texas Power Demand by 2032, ERCOT Audit Finds — and Drink 4.4 Billion Gallons a Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=rumbamarathonkin</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>Kinshasa Throws a Three-Day Rumba Marathon for Five Years of UNESCO Heritage — Reddy Amisi Headlines Saturday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=africastartupshutdowns</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>After the $10 Billion Boom, the Shutdowns: BBC Investigation Asks What Africa&#x27;s Startup Winter Leaves Behind</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdbasketballclassic</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:00-06:00</news:publication_date>
-      <news:title>A New Tradition Honors Two HISD Basketball Legends as the Season Tips Off</news:title>
     </news:news>
   </url>
 </urlset>
