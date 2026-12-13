@@ -1,5 +1,161 @@
 {
  "articles": {
+  "fardcdenyuvira": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "UVIRA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 South Kivu \u00b7 Uvira",
+   "title": "'We Still Hold the Road to Uvira': Congo's Army Denies the FRN Has Reached Sange",
+   "dek": "Brigadier General Dunia Kashindi Farin says his troops are at Nyakabere, the rebels at Kibirizi, and Sange lies eight kilometres behind army lines \u2014 contradicting social-media claims of an FRN advance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Mulongwe%2C_Uvira%2C_DR_Congo.jpg/960px-Mulongwe%2C_Uvira%2C_DR_Congo.jpg",
+   "alt": "Mulongwe, in Uvira, DR Congo",
+   "cap": "Mulongwe, in Uvira, DR Congo (file photograph). Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Congo's army on Saturday, December 12, denied reports that the Front for the Refoundation of the Nation, the FRN, had reached Sange or was advancing on Uvira in South Kivu, saying it still controls the axis toward the border town.",
+    "Brigadier General Dunia Kashindi Farin, commander of the 33rd Military Region, placed his forces near Nyakabere 1 and Nyakabere 2 in a video filmed on the front line, and put the opposing fighters further away at Kibirizi, according to Mediacongo reporting summarised by Afreeque. Sange, he said, sits eight kilometres behind army positions in the direction of Luvungi, making claims circulating on social media that the FRN had already arrived at Sange or the approaches to Uvira false.",
+    "The commander said operations would continue until the positions held by the army's opponents are retaken, and he urged residents of Uvira and nearby localities to stay calm and distrust unverified information online. The denial follows a week in which the FRN was reported to have taken Bitale in Kalehe territory on December 5, while Congolese authorities said on December 7 they had halted the advance on Uvira and retaken some positions.",
+    "For Congolese families in Houston with relatives along the Ruzizi plain, the competing claims are the story: two armed camps, one road, and no independent verification yet of who holds Sange. YEE Post will update this story when a verifiable account of the front line is published."
+   ],
+   "src": "Reporting summarized from Mediacongo via Afreeque, Dec. 12, 2026, with earlier France 24 and Actualit\u00e9.cd reporting noted in that account.",
+   "url": "https://afreeque.com/fr/news/les-fardc-dementent-une-avancee-du-frn-vers-uvira",
+   "audio": "https://audio.yeepost.com/fardcdenyuvira.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fardcdenyuvira.mp3"
+  },
+  "prairieviewbowl": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ATLANTA",
+   "cat": "sports",
+   "kicker": "Houston \u00b7 HBCU Football \u00b7 Celebration Bowl",
+   "title": "Prairie View A&M Finishes the Job: 51\u201334 Over South Carolina State for a First Celebration Bowl Title",
+   "dek": "A year after losing the same game in four overtimes, the Panthers from northwest of Houston forced four turnovers behind Tevin Carter's four touchdowns to win the HBCU national championship.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mercedes-Benz_Stadium%2C_December_2024.jpg/960px-Mercedes-Benz_Stadium%2C_December_2024.jpg",
+   "alt": "Mercedes-Benz Stadium in Atlanta",
+   "cap": "Mercedes-Benz Stadium in Atlanta, venue of the Celebration Bowl (file photograph). Photograph: BullDawg2021, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Prairie View A&M beat South Carolina State 51\u201334 on Saturday, December 12, at Mercedes-Benz Stadium in Atlanta to win the Cricket Celebration Bowl, the HBCU national championship game \u2014 the Panthers' first Celebration Bowl title, a year after losing the same fixture in four overtimes.",
+    "Quarterback Tevin Carter accounted for four touchdowns, completing 15 of 25 passes for 309 yards and two scores without an interception and running for two more, earning offensive MVP honours. Both of his touchdown passes went to Damien McDaniel in the second quarter, and his six-yard run with 1:54 remaining ended a late South Carolina State comeback that had cut the lead to 45\u201334.",
+    "Prairie View's defence made the difference, forcing four turnovers \u2014 three interceptions and a fumble \u2014 and holding the Bulldogs to 99 rushing yards. Eric Zachery was named defensive MVP. South Carolina State, which scored on a 55-yard pass on the game's first offensive play, finished with 426 yards to Prairie View's 478 and fell short of consecutive titles at 10\u20133.",
+    "The Panthers closed 9\u20135 with seven straight wins under second-year head coach Tremaine Jackson, completing a turnaround from 2\u20135 midway through the season. For Houston's Black college football community, the trophy is coming home to Waller County, about 50 miles northwest of the city."
+   ],
+   "src": "Reporting summarized from HBCU Sports, the Associated Press and Andscape, Dec. 12, 2026.",
+   "url": "https://hbcusports.com/2026/12/12/prairie-view-am-dethrones-south-carolina-state-to-win-celebration-bowl/",
+   "audio": "https://audio.yeepost.com/prairieviewbowl.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/prairieviewbowl.mp3"
+  },
+  "vanceceosimmigration": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DORAL, FLORIDA",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Visas",
+   "title": "'Fill Your Jobs With Americans First': Vance Tells Fortune 100 CEOs Trump Won the Immigration Argument",
+   "dek": "The vice president urged corporate leaders near Miami to stop sponsoring foreign workers, praised IBM for ending most visa sponsorship in its consulting arm, and warned of socialism if workers do not share in profits.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/AmericaFest_2025_-_JD_Vance_03.jpg/960px-AmericaFest_2025_-_JD_Vance_03.jpg",
+   "alt": "Vice President JD Vance speaking",
+   "cap": "Vice President JD Vance (file photograph). Photograph: Xuthoria, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Vice President JD Vance told Fortune 100 leaders on Saturday, December 12, that President Donald Trump has won the argument on immigration, offering a full defence of the administration's hard-line policies weeks after Republicans were trounced in the midterm elections, the Associated Press reported.",
+    "Speaking at a Business Roundtable gathering at Trump National Doral near Miami, ahead of Monday and Tuesday's Group of 20 leaders' summit, Vance urged chief executives to embrace economic populism, give employees stock so they share in profits, and, in his words, fill your jobs with Americans before you even think to look overseas. He said Democrats were joining Republicans in scepticism about open borders and about a visa system he described as replacing American workers, and he declared that the era of globalism is over.",
+    "Vance has led the administration's charge against large companies it accuses of abusing legal immigration: in October, Microsoft, Adobe and six IT consulting and outsourcing firms were suspended from a programme that lets companies sponsor foreign workers for green cards, and this week the Labor Department suspended Kroger from the same programme. He praised IBM chief executive Arvind Krishna, who was in the room, for IBM's decision to stop sponsoring work visas and green cards for most consulting jobs, and said he wanted every company present to follow.",
+    "The White House said the companies represented account collectively for 37 million U.S. jobs and 24 percent of GDP. For immigrant professionals in Houston \u2014 including African engineers, nurses and IT workers whose status runs through an employer \u2014 the speech is a signal of where sponsorship policy is heading: fewer doors, held by fewer companies."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 12, 2026.",
+   "url": "https://www.kxl.com/vance-to-tell-fortune-100-ceos-that-trump-won-the-argument-on-immigration/",
+   "audio": "https://audio.yeepost.com/vanceceosimmigration.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vanceceosimmigration.mp3"
+  },
+  "hcadfirstreturns": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston \u00b7 Harris County \u00b7 Elections",
+   "title": "First Returns Put Gutierrez and McCrutcheon Ahead for the Board That Values Harris County Homes",
+   "dek": "The county's 7 p.m. report counted 30,650 early and mail ballots: Claudio Gutierrez led Jourdyn Wilson 54.38 percent for Place 2, and incumbent Ericka McCrutcheon led Jesus Nieto with 66.32 percent for Place 3, with Election Day votes still to come.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1311161505BW_%2810932156824%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1311161505BW_%2810932156824%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston",
+   "cap": "The 1910 Harris County Courthouse in Houston (file photograph). Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Claudio Gutierrez and incumbent Ericka McCrutcheon led in the first unofficial returns on Saturday, December 12, in the runoffs for two at-large seats on the Harris Central Appraisal District board, the body that oversees the valuations behind Harris County property tax bills.",
+    "The county's 7 p.m. report counted 30,650 ballots, all cast early in person or by mail, with Election Day votes still outstanding. Gutierrez led Jourdyn Wilson 16,215 votes to 13,601 for Place 2, or 54.38 percent. In Place 3, McCrutcheon had 20,140 votes, 66.32 percent, to Jesus Nieto's 10,228. Mail voters favoured Wilson in Place 2, but Gutierrez took 62 percent of the early in-person vote; McCrutcheon led in both groups.",
+    "About 29,484 early and mail ballots had been received by Friday, just over 1 percent of the roughly 2.76 million people registered in Harris County for the November election. Polls were open Saturday from 7 a.m. to 7 p.m. at more than 120 vote centres, and any registered county voter could take part in the nonpartisan runoffs even if they skipped November.",
+    "The board hires the chief appraiser and sets district policy, while local taxing authorities set the rates applied to property values. For Houston homeowners \u2014 including diaspora families who bought in Alief, Katy and southwest Houston \u2014 those valuations decide the tax bill. YEE Post will update this story when Election Day votes are counted."
+   ],
+   "src": "Reporting summarized from the Houston Standard, updated Dec. 12, 2026, 8:00 PM CST, and Houston Public Media figures cited there.",
+   "url": "https://houstonstandard.com/story/2026-12-12-harris-appraisal-runoff-early-turnout-election-day",
+   "audio": "https://audio.yeepost.com/hcadfirstreturns.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hcadfirstreturns.mp3"
+  },
+  "texasunemploymentdeadlines": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "AUSTIN",
+   "cat": "houston",
+   "kicker": "Texas \u00b7 Jobs \u00b7 Diaspora Practical",
+   "title": "Missed a Texas Unemployment Deadline While the Portal Was Down? The State Says You Get More Time",
+   "dek": "The Texas Workforce Commission extended every claimant and employer deadline affected since December 4 as seven online systems stayed offline Saturday after a cyber incident, while benefit payments continued.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Texas_capitol_day.jpg/960px-Texas_capitol_day.jpg",
+   "alt": "The Texas State Capitol in Austin",
+   "cap": "The Texas State Capitol in Austin (file photograph). Photograph: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Texans who could not meet a Texas Workforce Commission deadline while its unemployment websites were down will get more time, the agency said on Saturday, December 12, as its online systems remained offline after a cyber incident.",
+    "A notice on the agency's website, updated Saturday afternoon, says all claimant and employer deadlines affected since December 4 are temporarily extended, with the length of the extension to be announced once the systems return. Seven systems were listed under emergency maintenance, including Unemployment Benefits Services, Employer Benefit Services, the repayment portal, WorkInTexas, the state's job-matching site, and the TEAMS adult-education system.",
+    "People who need to check a claim or payment status or request a payment are told to call Tele-Serv at 800-558-8321. Since December 10 the agency has been mailing paper notices to customers who had signed up for electronic correspondence, so deadlines are not missed while online access is down. A spokesperson told CBS Austin the portal remains offline after a cyber incident, did not directly answer whether personal information was compromised or when access would return, and said core functions, including benefit payments for eligible claimants who submitted timely requests, continue.",
+    "Texas is one of at least 17 states whose unemployment systems were hit over the past week by what officials describe as an attack assisted by artificial intelligence, the Associated Press reported, and the U.S. Department of Labor's inspector general is investigating. For Houston jobseekers in the diaspora between gigs and contracts, the practical point is simple: keep filing by phone, keep the paper notices, and do not let a missed online deadline end a claim."
+   ],
+   "src": "Reporting summarized from the Texas Workforce Commission notice via Frisco.city and CBS Austin, and Associated Press reporting, Dec. 12, 2026.",
+   "url": "http://frisco.city/article/texas-workforce-commission-extends-deadlines-missed-since-dec-4-while-its-unemployment-websites-stay-offline",
+   "audio": "https://audio.yeepost.com/texasunemploymentdeadlines.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasunemploymentdeadlines.mp3"
+  },
+  "robertsingleton90": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 12, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LOS ANGELES",
+   "cat": "culture",
+   "kicker": "Diaspora \u00b7 Civil Rights \u00b7 Education",
+   "title": "Robert Singleton, Who Rode the Freedom Buses and Built Black Studies at UCLA, Dies at 90",
+   "dek": "Arrested in Jackson and held for weeks at Parchman in 1961, he returned to Los Angeles to become the founding director of UCLA's Center for Afro-American Studies in 1968 and taught economics for nearly four decades.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2019_UCLA_Royce_Hall_1.jpg/960px-2019_UCLA_Royce_Hall_1.jpg",
+   "alt": "Royce Hall at UCLA",
+   "cap": "Royce Hall at UCLA (file photograph). Photograph: Beyond My Ken, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 12, 2026",
+   "body": [
+    "Robert Singleton, the educator and civil rights activist who spearheaded Freedom Rides as a UCLA student and later helped create the university's Center for Afro-American Studies, has died at 90, the Associated Press reported on December 11. He died on Sunday in Inglewood, California, after dealing with cancer and Alzheimer's disease, his family said.",
+    "A Philadelphia native who grew up in foster care, Singleton served in the Army in Germany as a translator, where he noticed the contradiction between America's promotion of freedom abroad and segregation at home. Back in Los Angeles he enrolled at UCLA, headed the campus NAACP chapter in 1959, and coordinated protests against businesses and landlords who turned away Black residents.",
+    "After a Greyhound bus carrying Freedom Riders was firebombed in Alabama in 1961, Singleton united activists in Los Angeles and travelled with students and supporters to Mississippi to protest segregation on buses, trains and public transit. The group was arrested in Jackson for breach of peace and held for weeks at the Mississippi State Penitentiary in Parchman before release.",
+    "In 1968, the year Martin Luther King Jr. was assassinated and the Fair Housing Act passed, Singleton pressed for an academic centre for Black studies; UCLA approved it and he became its founding director. He taught economics for nearly four decades, including at UCLA's management school and Loyola Marymount University, and was honoured with his wife Helen at a White House event by President Barack Obama for their Freedom Riders activism. He is survived by Helen, three sons and three grandchildren."
+   ],
+   "src": "Reporting summarized from the Associated Press, Dec. 11, 2026.",
+   "url": "https://www.wfrv.com/news/national/ap-robert-singleton-a-freedom-rider-who-shaped-african-american-studies-at-ucla-dies-at-90/",
+   "audio": "https://audio.yeepost.com/robertsingleton90.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/robertsingleton90.mp3"
+  },
   "lumumbafanattack": {
    "time": "8:00 PM CST",
    "stamp": "Dec 12, 2026 \u00b7 8:00 PM CST",
@@ -28023,6 +28179,12 @@
  },
  "lists": {
   "top": [
+   "fardcdenyuvira",
+   "prairieviewbowl",
+   "vanceceosimmigration",
+   "hcadfirstreturns",
+   "texasunemploymentdeadlines",
+   "robertsingleton90",
    "lumumbafanattack",
    "ghanatankerjema",
    "fallyjenaique",
@@ -29042,6 +29204,7 @@
    "scotus"
   ],
   "politics": [
+   "vanceceosimmigration",
    "sanantoniouvisa",
    "trumpfundingmarch",
    "milwaukeemosque",
@@ -29453,6 +29616,8 @@
    "ford"
   ],
   "houston": [
+   "texasunemploymentdeadlines",
+   "hcadfirstreturns",
    "harristrainobject",
    "houstonmalone",
    "hcadpolls7pm",
@@ -29607,6 +29772,7 @@
    "foofighters"
   ],
   "world": [
+   "fardcdenyuvira",
    "uhurumatiangi",
    "unikinsinoafrican",
    "ghanatankerjema",
@@ -29959,6 +30125,7 @@
    "world1"
   ],
   "sports": [
+   "prairieviewbowl",
    "bakolecardiff",
    "congostadiuminspect",
    "fecofawomenleague",
@@ -30014,6 +30181,7 @@
    "rtxspark"
   ],
   "culture": [
+   "robertsingleton90",
    "fallyjenaique",
    "lumumbafanattack",
    "kwesiwiggle",
@@ -31169,6 +31337,12 @@
   "ghanatankerjema": 1,
   "fallyjenaique": 1,
   "unikinsinoafrican": 1,
-  "uhurumatiangi": 1
+  "uhurumatiangi": 1,
+  "fardcdenyuvira": 1,
+  "prairieviewbowl": 1,
+  "vanceceosimmigration": 1,
+  "hcadfirstreturns": 1,
+  "texasunemploymentdeadlines": 1,
+  "robertsingleton90": 1
  }
 }
