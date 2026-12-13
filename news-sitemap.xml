@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=minembweheavy</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>Heavy Weapons and Drones Over Minembwe: Residents Flee as the Highlands Fight Moves Village to Village</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=katumbilourenco</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>Katumbi Names Angola&#x27;s Lourenço the &#x27;Ideal Facilitator&#x27; for a Congolese Dialogue — and Praises Term Limits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hcadresults</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>Gutierrez and McCrutcheon Lead Harris County&#x27;s Appraisal Board Runoffs as Election Day Votes Come In</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rwandareturnhub</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>Five European Countries Plan to Send Rejected Asylum Seekers to Rwanda From 2027 — Rights Groups Say Abandon It</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstontoydrive30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>Thirty Houston Children, a Toy and a Letter From a Parent in Prison: A Toy Drive That Outgrew Its Goal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=katytwins509</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T00:00:00-06:00</news:publication_date>
+      <news:title>After 509 Days in the NICU, Katy Twins Case and Cooper Spend Their First Christmas Together at Home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=congoebola13000</loc>
     <news:news>
       <news:publication>
@@ -3618,28 +3684,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T00:00:00-06:00</news:publication_date>
       <news:title>Two Jackpots in Two Days: Illinois Wins $783 Million, Then Oregon Takes $128 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ssudanfamine</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:00:00-06:00</news:publication_date>
-      <news:title>Record 8.7 Million in South Sudan Face Severe Hunger as Famine Risk Looms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=jaydengomez</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:00:00-06:00</news:publication_date>
-      <news:title>Authorities Search for Missing 12-Year-Old Last Seen on a School Bus in Northeast Harris County</news:title>
     </news:news>
   </url>
 </urlset>
