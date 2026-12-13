@@ -1,5 +1,161 @@
 {
  "articles": {
+  "plainesavomsf": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BUNIA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Ituri \u00b7 Displacement",
+   "title": "Fighting Reaches the Clinic: Two Patients Die at Plaine Savo After Clashes Cut Off Evacuation",
+   "dek": "M\u00e9decins Sans Fronti\u00e8res says armed fighting reached its clearly marked health post in the Ituri displacement camp on December 11, damaging the pharmacy and vaccination room and forcing patients and staff to flee.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Nyanzale_camp_Congo.jpeg/960px-Nyanzale_camp_Congo.jpeg",
+   "alt": "A displacement camp in eastern Congo (file photograph)",
+   "cap": "A displacement camp in eastern Congo (file photograph). Photograph: Julien Harneis, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Fighting between armed groups reached the M\u00e9decins Sans Fronti\u00e8res health post inside the Plaine Savo displacement camp in northeastern Congo on December 11, the charity said on Sunday. The clashes damaged the pharmacy and the vaccination room and forced patients and staff to run.",
+    "Fr\u00e9d\u00e9ric Lai Manantsoa, MSF's head of mission in Ituri, condemned the fighting and stressed that the health post was clearly marked and known to every armed group operating in the area. The incident followed four days of clashes in and around the camp that killed at least 18 people and injured 30, on a provisional toll.",
+    "During that period no medical referrals were possible. Two patients died because they could not be transferred to a facility able to treat them. MSF added that the violent clashes are also obstructing Ebola response teams while the disease continues to spread in the east.",
+    "About 76,000 people displaced by armed violence are living at Plaine Savo, with limited access to food and water. For Congolese families in Houston following Ituri from afar, the camp is another name in a long geography of displacement \u2014 and another reminder that a marked clinic is only protected when the men with guns choose to respect it."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 13, 2026.",
+   "url": "https://www.reuters.com/world/africa/armed-clashes-disrupt-msf-operations-congo-displacement-camp-2026-12-13/",
+   "audio": "https://audio.yeepost.com/plainesavomsf.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plainesavomsf.mp3"
+  },
+  "immigrationjudgespause": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration Courts",
+   "title": "No More Pausing the Case: Immigration Judges Lose the Power to Shelve Deportation Files",
+   "dek": "Attorney General Todd Blanche ruled Friday that immigration judges have no general power to administratively close or terminate removal cases \u2014 a change that reaches every family waiting on another application, including in Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Galveston_Immigration_Stations.jpg/960px-Galveston_Immigration_Stations.jpg",
+   "alt": "Galveston Immigration Stations, Texas (file photograph)",
+   "cap": "Galveston Immigration Stations, Texas (file photograph). Photograph: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "U.S. immigration judges can no longer pause or close deportation cases on their own authority. Attorney General Todd Blanche ruled on Friday, December 11, that judges have no general power to grant so-called administrative closure or to terminate a case without a removal order. The decision, Matter of F-B-, binds every immigration judge in the country and the Board of Immigration Appeals.",
+    "Administrative closure was the tool judges used for years to take a case off the active calendar without deciding it \u2014 for example when the person had a visa or residency petition pending with USCIS. Reuters reporting cited in coverage of the ruling put its use in the hundreds of thousands of cases, with EFE counting about 360,000 since 1990.",
+    "Under the new rule, judges may terminate cases only in situations set out in specific regulations, such as for people already eligible to naturalize. The precedents that had sustained the broader power, Cruz-Valdez in 2021 and Coronado Acevedo in 2022, no longer apply on those points. The case behind the ruling involved a man who had applied for residency under the Violence Against Women Act in 2022 and asked in July 2026 to end his removal case while he waited; his file now returns to the judge under the new standard.",
+    "For Houston's African diaspora, the practical meaning is plain: a pending application elsewhere no longer parks a removal case by itself. Families in proceedings should not miss any hearing, should keep proof of every pending application, and should speak with an accredited immigration attorney as soon as possible \u2014 and be wary of fixers promising solutions in exchange for money."
+   ],
+   "src": "Reporting summarized from WhatUSNews, citing the U.S. Department of Justice decision in Matter of F-B- and Reuters/EFE reporting, Dec. 13, 2026.",
+   "url": "https://whatusnews.com/en/immigration-judges-administrative-closure-ruling/",
+   "audio": "https://audio.yeepost.com/immigrationjudgespause.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/immigrationjudgespause.mp3"
+  },
+  "kenyaremittances502": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Remittances \u00b7 Kenya",
+   "title": "The Money Home Slows: Kenya's Remittances Slip 1.1 Percent as U.S. and Saudi Corridors Cool",
+   "dek": "Central Bank of Kenya figures put diaspora inflows at about $5.02 billion in the twelve months to October, down from $5.08 billion a year earlier \u2014 still a lifeline, no longer a record climb.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Nairobi_skyline_and_event_tents_in_Uhuru_Park.jpg/960px-Nairobi_skyline_and_event_tents_in_Uhuru_Park.jpg",
+   "alt": "The Nairobi skyline seen from Uhuru Park (file photograph)",
+   "cap": "The Nairobi skyline seen from Uhuru Park (file photograph). Photograph: Spartan Photography, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Money sent home by Kenyans abroad has come under pressure. The Central Bank of Kenya's monetary policy report, released Thursday, December 10, shows remittance inflows declining over the twelve months to October 2026, largely on reduced contributions from the United States and Saudi Arabia.",
+    "Kenya received about $5.02 billion in diaspora remittances in the twelve months to October, compared with about $5.08 billion in the similar period of 2025 \u2014 a fall of roughly $59 million, or 1.1 percent. January-to-October inflows eased from $4.213 billion in 2025 to $4.199 billion in 2026, with other corridors cushioning the drop from the two largest senders.",
+    "The bank still expects remittances to remain an important source of foreign exchange, projecting about $5.063 billion for 2026 against $5.037 billion in 2025, and about $5.215 billion in 2027. It also widened its current-account deficit projection to 3.5 percent of gross domestic product for 2026, from 2.1 percent in 2025, as goods imports rose.",
+    "For Kenyan families in Houston, the figures describe a familiar squeeze: the transfers that pay school fees and rent back home are being sent from an America where the cost of sending, and of living, has risen. The lifeline holds \u2014 but it is no longer growing the way it did."
+   ],
+   "src": "Reporting summarized from People Daily, citing the Central Bank of Kenya monetary policy report of Dec. 10, 2026.",
+   "url": "https://peopledaily.digital/business/why-kenyans-abroad-are-sending-less-money-home-despite-rising-remittance-inflows",
+   "audio": "https://audio.yeepost.com/kenyaremittances502.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaremittances502.mp3"
+  },
+  "kanocookinggas27000": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KANO",
+   "cat": "business",
+   "kicker": "Nigeria \u00b7 Energy \u00b7 Households",
+   "title": "27,000 Cylinders for Kano: Nigeria's Cooking-Gas Push Reaches the North",
+   "dek": "The federal grassroots cooking-gas programme made its first northern stop on Friday, with Lagos next and a target of five million households on gas by 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Cooking_gas_cylinder.jpg/960px-Cooking_gas_cylinder.jpg",
+   "alt": "A cooking-gas cylinder (file photograph)",
+   "cap": "A cooking-gas cylinder (file photograph). Photograph: Omoeko Media, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Nigeria's federal grassroots cooking-gas programme reached Kano on Friday, December 11, its first stop in the North, with 27,000 cylinders set aside for the state. The gas minister repeated the government's target of five million households cooking on gas by 2030, and Lagos is next on the route.",
+    "The Kano stop sits inside a wider energy week for Nigeria. The International Energy Agency's December report puts the country's October crude output at 1.44 million barrels a day, 60,000 under its OPEC+ target, while Nigeria's own regulator reported about 1.51 million \u2014 a gap that matters for every budget built on oil.",
+    "Trade figures tell their own story: Nigeria exported 1.06 trillion naira of petrol in the third quarter, about 88 percent of it to Togo, while petrol imports, at 1.35 trillion naira, still ran higher. The naira closed Friday at 1,397.50 to the dollar on the official market, with Brent crude settling at $84.77 a barrel, its lowest close since August.",
+    "For Nigerian households \u2014 and for the diaspora that sends money for the gas refill \u2014 the cylinder is the policy that reaches the kitchen. Whether 27,000 cylinders in Kano become a habit or a headline depends on refill prices long after the launch photographs fade."
+   ],
+   "src": "Reporting summarized from Naira Energies, Energy in Brief, Dec. 13, 2026.",
+   "url": "https://nairaenergies.com/news/energy-in-brief-2026-12-13/",
+   "audio": "https://audio.yeepost.com/kanocookinggas27000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kanocookinggas27000.mp3"
+  },
+  "salelango": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Congo \u00b7 Kinshasa \u00b7 Music",
+   "title": "Clean the Commune, Then Dance: Kinshasa's Free Salongo Concert Closes the Weekend",
+   "dek": "TapTap Send and FLASH turn the December 5 and 12 Salongo clean-up operations into a free live concert on Sunday at the Centre Wallonie-Bruxelles \u2014 sold out before the doors.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/2010_Boulevard_du_30_juin_Kinshasa_4428895979.jpg/960px-2010_Boulevard_du_30_juin_Kinshasa_4428895979.jpg",
+   "alt": "Boulevard du 30 Juin, Kinshasa (file photograph)",
+   "cap": "Boulevard du 30 Juin, Kinshasa (file photograph). Photograph: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Kinshasa closes its weekend the Congolese way: first the broom, then the music. On the occasion of the Salongo operations of December 5 and 12, TapTap Send and FLASH invited the city to celebrate civic engagement with a live concert, Salela Ngo, on Sunday, December 13, at the Centre Wallonie-Bruxelles de Kinshasa.",
+    "The pitch is simple and very Kinshasa: after helping clean your commune, come and enjoy an unforgettable musical moment with your favourite artists, in a festive and friendly atmosphere. Entry is free \u2014 and the listing already shows the free tickets sold out, with the concert running from 7 p.m. to 10 p.m. UTC.",
+    "The organisers frame the night as a celebration of youth, solidarity and Congolese music. It is the remittance economy meeting the street it serves: a money-transfer brand sponsoring the clean-up of the communes its customers' families live in, then paying for the party afterwards.",
+    "For Houston's Congolese community, Salongo is a word that needs no translation \u2014 the Saturday work of cleaning your own neighbourhood. That it now ends with a sold-out free concert says something hopeful about the capital: civic pride, in Kinshasa, still dances."
+   ],
+   "src": "Reporting summarized from the SombaTicket event listing for Salela Ngo, Dec. 13, 2026.",
+   "url": "https://sombaticket.com/events/salela-ngo-1796051552238",
+   "audio": "https://audio.yeepost.com/salelango.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/salelango.mp3"
+  },
+  "bellevillerumba": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "culture",
+   "kicker": "Diaspora \u00b7 Paris \u00b7 Rumba",
+   "title": "Zouk at Five, Congo at Six: Belleville Gives Sunday Night to the Rumba",
+   "dek": "At Le Saumur on the rue de Belleville, Klass 97 opens with live zouk, Congolese music takes the next hour, and a retro zouk-konpa ball runs until 2 a.m.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Toits_de_Belleville.jpg/960px-Toits_de_Belleville.jpg",
+   "alt": "The rooftops of Belleville, Paris (file photograph)",
+   "cap": "The rooftops of Belleville, Paris (file photograph). Photograph: FreCha, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Paris gives its Sunday to the diaspora's two great dance floors. At Le Saumur, 10 rue de Belleville, the evening runs in three acts: Klass 97 plays live zouk from 5 p.m. to 6 p.m., a Congolese music set follows from 6 p.m. to 7 p.m., and a retro zouk and konpa ball carries the night from 8 p.m. until 2 a.m.",
+    "The combined concert-and-ball ticket is listed at 20 euros, the 15-euro launch offer already sold out. The Congolese formation for the six o'clock hour is not named in the listing \u2014 in Belleville, that hardly matters; the neighbourhood knows the repertoire by heart.",
+    "Belleville has been a crossroads of African Paris for generations, and a Sunday that moves from zouk to Congolese rumba to konpa is a map of the diaspora itself: the Antilles, Congo and Haiti sharing one dance floor, each generation teaching the next the steps.",
+    "Houston readers will recognise the formula from their own community halls \u2014 the early concert for the elders, the ball for everybody after. The rumba, as ever, is the bridge: born in Kinshasa and Brazzaville, at home wherever Congolese gather, from Belleville to Bering Drive."
+   ],
+   "src": "Reporting summarized from the Le Bananier bleu concert listing, Dec. 13, 2026.",
+   "url": "https://bananierbleu.fr/concerts-test/klass-97-concert-live-zouk-et-musique-congolaise/",
+   "audio": "https://audio.yeepost.com/bellevillerumba.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bellevillerumba.mp3"
+  },
   "rumbaeconomy225k": {
    "time": "12:00 PM CST",
    "stamp": "Dec 13, 2026 \u00b7 12:00 PM CST",
@@ -30475,6 +30631,12 @@
  },
  "lists": {
   "top": [
+   "plainesavomsf",
+   "immigrationjudgespause",
+   "kenyaremittances502",
+   "kanocookinggas27000",
+   "salelango",
+   "bellevillerumba",
    "rumbaeconomy225k",
    "biramediopoath",
    "togohealthinformal",
@@ -31588,6 +31750,7 @@
    "scotus"
   ],
   "politics": [
+   "immigrationjudgespause",
    "cameroonlimbo",
    "venezuelatpsscotus",
    "lostsenioryear",
@@ -31862,6 +32025,8 @@
    "envoys"
   ],
   "business": [
+   "kanocookinggas27000",
+   "kenyaremittances502",
    "ghanapppgate",
    "africastartups82m",
    "kenyaturkanacrude",
@@ -32196,6 +32361,7 @@
    "foofighters"
   ],
   "world": [
+   "plainesavomsf",
    "togohealthinformal",
    "biramediopoath",
    "kolwezilumumba",
@@ -32640,6 +32806,8 @@
    "rtxspark"
   ],
   "culture": [
+   "bellevillerumba",
+   "salelango",
    "ikebe3000ukno1",
    "rumbaeconomy225k",
    "dbanjcanexcream",
@@ -33903,6 +34071,12 @@
   "togohealthinformal": 1,
   "africastartups82m": 1,
   "ghanapppgate": 1,
-  "ikebe3000ukno1": 1
+  "ikebe3000ukno1": 1,
+  "plainesavomsf": 1,
+  "immigrationjudgespause": 1,
+  "kenyaremittances502": 1,
+  "kanocookinggas27000": 1,
+  "salelango": 1,
+  "bellevillerumba": 1
  }
 }
