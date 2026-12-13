@@ -1,5 +1,134 @@
 {
  "articles": {
+  "ebola13000congo": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Health \u00b7 Ebola",
+   "title": "Past 13,000 Cases, Nearly 6,500 Dead: Congo's Ebola Outbreak Outruns the Fight to Contain It",
+   "dek": "New CDC figures put the Bundibugyo outbreak at 13,068 confirmed cases, and the WHO says armed conflict in the east is now the biggest obstacle to stopping it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ebola_treatment_unit_for_medical_workers_to_open_141104-A-CH600-004.jpg/960px-Ebola_treatment_unit_for_medical_workers_to_open_141104-A-CH600-004.jpg",
+   "alt": "An Ebola treatment unit for medical workers (file photograph)",
+   "cap": "An Ebola treatment unit for medical workers (file photograph). Photograph: Sgt. 1st Class Nathan Hoskins, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Ebola outbreak centred in the Democratic Republic of Congo has passed 13,000 confirmed cases, with 13,068 cases and 6,499 confirmed deaths recorded across the region as of Dec. 9, the US Centers for Disease Control and Prevention reported. Congo itself accounts for 13,037 of the cases and 6,495 of the deaths \u2014 roughly one death for every two confirmed infections.",
+    "The pace is quickening. The latest five-day reporting window averaged about 74 new confirmed cases a day, up from about 59 a day in the week ending Dec. 4. Ituri and North Kivu provinces account for the overwhelming share of new infections, and the CDC still describes this as the second-largest Ebola outbreak on record, spreading substantially faster than previous ones. It is Congo's 17th Ebola outbreak.",
+    "The World Health Organization says violence is now the central problem. WHO Director-General Tedros Adhanom Ghebreyesus told the UN Security Council this week that fighting between government troops and armed groups is cutting responders off from the worst-hit communities, and he called for a six-month humanitarian truce. Recent clashes displaced tens of thousands of people in North Kivu and Ituri, and at least 156,000 people displaced in Uvira territory since Nov. 20 had yet to receive aid, according to UN reporting.",
+    "There is still no approved vaccine or specific treatment for the Bundibugyo virus behind this outbreak; licensed Ebola vaccines target a different species, Zaire ebolavirus. A candidate-vaccine trial named Tumaini began in Bunia in October and had enrolled more than 350 people by early December. No cases tied to the outbreak have been reported in the United States, and the CDC rates the risk to the American public as low \u2014 but US entry remains temporarily restricted for travellers who have recently been in Congo, a rule Congolese families in Houston planning holiday travel home need to check before booking."
+   ],
+   "src": "Reporting summarized from Contagion Live and UN News reporting, Dec. 13, 2026.",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-13000-cases-as-drc-deaths-near-6500",
+   "audio": "https://audio.yeepost.com/ebola13000congo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ebola13000congo.mp3"
+  },
+  "minembwetruce": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 South Kivu \u00b7 Peace Process",
+   "title": "'No Truce Without Rwanda': Kinshasa Sets Its Condition for a Month of Quiet in Minembwe",
+   "dek": "Congo says it accepts a one-month humanitarian pause in the South Kivu highlands \u2014 but only if Kigali publicly commits to it, because, its spokesman argues, the armed groups do not decide alone.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hills_beyond_Fizi.jpg/960px-Hills_beyond_Fizi.jpg",
+   "alt": "Hills in South Kivu province, eastern Congo (file photograph)",
+   "cap": "Hills beyond Fizi in South Kivu province, eastern Congo (file photograph). Photograph: Julien Harneis, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Congolese government says it is ready to accept a one-month humanitarian pause around Minembwe in the South Kivu highlands, as proposed by the UN mission MONUSCO and the International Contact Group for the Great Lakes \u2014 on one condition. Rwanda must be directly and publicly committed to the truce, government spokesman Patrick Muyaya told a press briefing in Kinshasa on Saturday.",
+    "Kinshasa's argument is that an agreement signed only with the armed groups allied to Kigali offers no guarantee. Muyaya said those movements do not act autonomously and that Rwanda controls their operations, illustrating it with a family image: the son can commit in the morning and the father do the opposite an hour later. He called on Kigali to assume its responsibilities publicly, including under the Washington agreements.",
+    "The pause is being discussed within the Doha process, where talks have centred on the FDLR, while fighting has intensified in the Ruzizi plain, around Minembwe and across the high plateaus. On Dec. 5 the International Contact Group \u2014 which brings together France, the United States, the United Kingdom, Germany and others \u2014 condemned the escalation and told the FRN rebel front to halt its advance toward Uvira.",
+    "Rwanda, for its part, told the UN Security Council that a blockade imposed by the Congolese army is the problem, demanding it be lifted, humanitarian access to Minembwe be unimpeded, and attacks on civilians end. For Congolese in Houston with family in the east, the question is whether a truce paper signed in Doha or Kinshasa can actually hold on the hills \u2014 and Kinshasa's answer this weekend is that it holds only if Kigali signs too."
+   ],
+   "src": "Reporting summarized from MediaCongo and Wello News, Dec. 13, 2026.",
+   "url": "https://www.mediacongo.net/article-actualite-170586_crise_dans_les_hauts_plateaux_de_minembwe_kinshasa_exige_un_engagement_formel_de_kigali_pour_la_pause_humanitaire.html",
+   "audio": "https://audio.yeepost.com/minembwetruce.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minembwetruce.mp3"
+  },
+  "venezuelatpsscotus": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 TPS",
+   "title": "Tuesday Is the Deadline: Supreme Court Asked to Keep Venezuelan TPS Revocation in Place",
+   "dek": "The administration warns that if the justices do nothing, deportation protections revive Dec. 15 for hundreds of thousands of Venezuelans \u2014 and about 2,000 detainees could go free.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/CIDH_at_Colombia-Venezuela_border_3.jpg/960px-CIDH_at_Colombia-Venezuela_border_3.jpg",
+   "alt": "People at the Colombia-Venezuela border (file photograph)",
+   "cap": "At the Colombia-Venezuela border (file photograph). Photograph: CIDH, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Trump administration has asked the Supreme Court to stop deportation protections for hundreds of thousands of Venezuelans from returning on Tuesday, Dec. 15. The emergency filing came two days after the Ninth Circuit again ruled that the Department of Homeland Security unlawfully terminated Temporary Protected Status for Venezuela.",
+    "Solicitor General D. John Sauer warned the justices that if the lower court's order takes effect, the government will have to revive TPS after a nineteen-month hiatus \u2014 reissuing work permits, halting removals and, by the administration's count, freeing roughly 2,000 detained Venezuelans and blocking more than 300 final deportation orders. During the gap, DHS cancelled work permits, opened deportation cases and detained thousands.",
+    "The dispute began in February 2025, when then-Secretary Kristi Noem revoked a Biden-era extension of TPS for Venezuela, a move that ended protections for almost 350,000 people. The appeals court upheld the challenge on Dec. 8, holding that the Supreme Court's reading of the law does not give a DHS secretary the power to terminate a TPS designation outright. The application goes first to Justice Elena Kagan, who handles emergency appeals from the Ninth Circuit and is expected to refer it to the full court; a ruling is expected before Tuesday.",
+    "Houston has one of the largest Venezuelan communities in the United States, and TPS cases are watched closely by every diaspora family whose own status rests on the same statute \u2014 Haitians, Cameroonians and others included. What the court decides about whether a secretary can end a designation at all will shape those fights too."
+   ],
+   "src": "Reporting summarized from Global Law Wire and SCOTUSblog reporting, Dec. 13, 2026.",
+   "url": "https://globallawwire.com/articles/supreme-court-asked-to-keep-venezuela-tps-revocation-in-place",
+   "audio": "https://audio.yeepost.com/venezuelatpsscotus.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/venezuelatpsscotus.mp3"
+  },
+  "amazonleosa": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Business \u00b7 Satellite Internet",
+   "title": "Amazon's Satellite Internet Finds a Side Door Into South Africa",
+   "dek": "Amazon Leo has asked regulators to transfer Globalstar's local licences to it \u2014 a route around the 30 percent local-ownership rule that has kept satellite broadband waiting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/A_trio_of_CubeSats_is_ejected_into_Earth_orbit_from_a_small_satellite_orbital_deployer_%28iss072e352045%29.jpg/960px-A_trio_of_CubeSats_is_ejected_into_Earth_orbit_from_a_small_satellite_orbital_deployer_%28iss072e352045%29.jpg",
+   "alt": "Small satellites being deployed into Earth orbit (file photograph)",
+   "cap": "Small satellites deployed into Earth orbit (file photograph). Photograph: NASA Johnson Space Center, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Amazon's satellite internet service, Amazon Leo, has moved closer to operating in South Africa. Globalstar Satellite Services has asked the Independent Communications Authority of South Africa, Icasa, to approve a transfer of control of its local licences to Amazon, following Amazon's April 2026 announcement that it would acquire Globalstar in a deal valued at $11.6 billion.",
+    "The transfer matters because of South Africa's ownership rules: holders of individual telecoms licences must have at least 30 percent ownership by historically disadvantaged persons, a requirement that has complicated entry for foreign satellite operators. Taking over an existing licence holder's authorisations is Amazon's path through that door, though the global acquisition is not expected to close until 2027.",
+    "Satellite broadband is aimed squarely at the places fibre has not reached \u2014 rural towns, farms and townships where a dish can do what a cable crew has not. For South Africans in Houston sending money home for a parent's connection, or running a business with family back home, a second satellite competitor alongside Starlink would mean prices and coverage worth watching."
+   ],
+   "src": "Reporting summarized from TechCabal Daily via Vantix, Dec. 13, 2026.",
+   "url": "https://www.vantix.name.ng/news/techcabal-daily-fifty-shades-of-ambition-78483ed0",
+   "audio": "https://audio.yeepost.com/amazonleosa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/amazonleosa.mp3"
+  },
+  "dbanjcanexcream": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Business",
+   "title": "A Trade Bank Buys Into D'banj's Platform: Afreximbank Closes Its CREAM Stake",
+   "dek": "CANEX Creations, the African Export-Import Bank's creative-industries investor, has completed its equity investment in the Nigerian star's creator platform, 17 months after the term sheet.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/New_Afrika_Shrine%2C_Lagos_Ikeja%2C_Nigeria_1.jpg/960px-New_Afrika_Shrine%2C_Lagos_Ikeja%2C_Nigeria_1.jpg",
+   "alt": "The New Afrika Shrine music venue in Ikeja, Lagos (file photograph)",
+   "cap": "The New Afrika Shrine in Ikeja, Lagos (file photograph). Photograph: Zemen12, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "CANEX Creations, the intellectual-property investment company set up by the African Export-Import Bank, has completed a strategic equity investment in C.R.E.A.M. Platform Limited, the Nigerian creator platform founded by musician D'banj. The completion was announced at a ceremony during CANEX WKND 2026 in Lagos on Nov. 6 and confirmed in an Afreximbank press release on Nov. 20; the size of the stake and the price were not disclosed.",
+    "The deal has been a long time coming: CANEX Creations and CREAM signed a term sheet in Abuja in June 2025, at Afreximbank's annual meetings. CANEX is a wholly owned subsidiary of the Fund for Export Development in Africa, the bank's equity arm, set up to invest in and commercialise African intellectual property across film, television, music, fashion, sport and technology.",
+    "CREAM \u2014 Creative, Reality, Entertainment, Arts and Music \u2014 is a talent-discovery and content-monetisation platform that earns through telco billing, caller ringback tunes, distribution and direct sales. The investment is meant to fund the rollout of CREAM 3.0, expand its services and pay for targeted marketing to grow users and revenues. Nairametrics has reported that Afreximbank has committed about $2 billion to Africa's creative and cultural industries, with equity a growing part of that support.",
+    "For Houston's Nigerian community, the story is the business behind the music: a continental trade bank treating Afrobeats-era intellectual property as an asset class worth owning, not just sponsoring."
+   ],
+   "src": "Reporting summarized from TechCocoon and Afreximbank announcements, Dec. 13, 2026.",
+   "url": "https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet",
+   "audio": "https://audio.yeepost.com/dbanjcanexcream.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dbanjcanexcream.mp3"
+  },
   "kcbmatatu62m": {
    "time": "9:00 AM CST",
    "stamp": "Dec 13, 2026 \u00b7 9:00 AM CST",
@@ -30033,6 +30162,11 @@
  },
  "lists": {
   "top": [
+   "ebola13000congo",
+   "minembwetruce",
+   "venezuelatpsscotus",
+   "amazonleosa",
+   "dbanjcanexcream",
    "kcbmatatu62m",
    "texasallotment7500",
    "rexcinemaaccra",
@@ -31129,6 +31263,7 @@
    "scotus"
   ],
   "politics": [
+   "venezuelatpsscotus",
    "lostsenioryear",
    "agimmigrationjudges",
    "thirdcountry410m",
@@ -31401,6 +31536,7 @@
    "envoys"
   ],
   "business": [
+   "amazonleosa",
    "ghanaimf8th",
    "kcbmatatu62m",
    "nigeriapetroltogo",
@@ -31730,6 +31866,8 @@
    "foofighters"
   ],
   "world": [
+   "minembwetruce",
+   "ebola13000congo",
    "kenyasalama12",
    "guineabissau2028",
    "serbiabaric13",
@@ -32167,6 +32305,7 @@
    "rtxspark"
   ],
   "culture": [
+   "dbanjcanexcream",
    "chefjackie200",
    "rexcinemaaccra",
    "ghanafilm20m",
@@ -33410,6 +33549,11 @@
   "rexcinemaaccra": 1,
   "ghanaimf8th": 1,
   "chefjackie200": 1,
-  "houstonfreezewatch": 1
+  "houstonfreezewatch": 1,
+  "ebola13000congo": 1,
+  "minembwetruce": 1,
+  "venezuelatpsscotus": 1,
+  "amazonleosa": 1,
+  "dbanjcanexcream": 1
  }
 }
