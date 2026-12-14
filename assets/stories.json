@@ -1,5 +1,186 @@
 {
  "articles": {
+  "bukavu22toll": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BUKAVU",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Bukavu \u00b7 Building Collapse",
+   "title": "Twenty-Two Dead in Bukavu: The Building Toll Triples as the Governor Bans Children and Sunday Concrete on Sites",
+   "dek": "South Kivu's governor put the provisional toll at 22 dead and 12 still in hospital on Monday, a day after a five-storey building under construction collapsed in Nguba \u2014 and announced a crackdown on building sites across the province.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bukavu_2021_PHOTO_DU_JOUR_DU_4_NOVEMBRE_2021.jpg/960px-Bukavu_2021_PHOTO_DU_JOUR_DU_4_NOVEMBRE_2021.jpg",
+   "alt": "Bukavu, South Kivu (file photograph)",
+   "cap": "Bukavu (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The death toll from Sunday's building collapse in Bukavu has risen to 22, South Kivu governor Patrick Busu Bwa Ngwi Nshombo said at a press briefing in the city on Monday, with 12 injured people still in hospital and three people pulled alive from the rubble since sent home. The provisional figure is roughly triple the seven deaths first reported on Sunday.",
+    "The five-storey building, under construction on Avenue Tanganyika in the Nguba quarter, came down on Sunday, December 13, while workers were pouring a concrete slab. About 50 people were on the site at the time, the governor said; more than 16 of the dead were men, and children were also among the victims. A separate count carried by Xinhua on Monday, quoting FRN spokesperson Lawrence Kanyuka, put the dead at at least 19 with several people still trapped and the cause undetermined \u2014 a reminder that the toll remains provisional.",
+    "The governor announced a package of measures to be formalised by provincial decree: children banned from construction sites, no concrete pouring on Sundays, a census of all architects and civil engineers in the province, suspension of construction work that does not meet standards, and a requirement that building proceed only with qualified professionals and an official document in hand.",
+    "Bukavu has been under M23/FRN control since February 2025, which complicates any independent investigation of how the building was approved and supervised. For families in the diaspora with relatives in South Kivu, Monday's announcement is the first official accounting of the disaster \u2014 and, by the governor's own framing, an admission that building oversight in the province has not kept pace with construction."
+   ],
+   "src": "Reporting summarized from BKinfos and Xinhua, Dec. 14, 2026.",
+   "url": "https://bkinfos.cd/2026/12/14/bukavu-22-morts-dans-leffondrement-dun-immeuble-le-gouverneur-annonce-de-nouvelles-mesures/",
+   "audio": "https://audio.yeepost.com/bukavu22toll.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bukavu22toll.mp3"
+  },
+  "plainesavo76000": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "DJUGU, ITURI",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Ituri \u00b7 Displacement",
+   "title": "76,000 People, One Damaged Clinic: MONUSCO Reinforces Plaine Savo as Fighting Cuts Care in Ebola-Hit Ituri",
+   "dek": "The UN mission has stepped up patrols around the Plaine Savo displacement site after December 10 clashes, while aid agencies warn care for more than 76,000 displaced people is being disrupted in the province at the centre of Congo's Ebola outbreak.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/UN_Peacekeepers_Day_celebration_in_the_DR_Congo_%288879780265%29.jpg/960px-UN_Peacekeepers_Day_celebration_in_the_DR_Congo_%288879780265%29.jpg",
+   "alt": "UN peacekeepers in the Democratic Republic of Congo (file photograph)",
+   "cap": "UN peacekeepers in DR Congo (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "MONUSCO has reinforced protection around the Plaine Savo displacement site in Djugu territory, Ituri, after clashes on December 10 between the CODECO and CRP armed groups, the United Nations reported on Monday. Peacekeepers have added patrols, raised their alert level and coordinated with the Congolese army and community representatives; they met army representatives in Bule on December 11.",
+    "The fighting is disrupting health care for more than 76,000 displaced people, according to the UN aid office OCHA: a health facility at the site was damaged, medical referrals have been suspended, patients and staff fled, and several humanitarian organisations have paused their movements in the area.",
+    "The disruption lands in the province that remains the epicentre of Congo's Ebola outbreak. As of December 12, national health authorities reported more than 13,200 confirmed Ebola cases and nearly 6,600 deaths nationwide \u2014 figures that make every suspended referral and closed clinic in Ituri a matter of life and death beyond the fighting itself.",
+    "In a separate operation, MONUSCO said it facilitated the voluntary repatriation to Rwanda on December 11 of 25 combatants from the FDLR and associated groups, together with 28 dependants, working with Congolese and Rwandan authorities \u2014 a small, concrete step in the demobilisation track of the regional peace process even as the Ituri front worsens."
+   ],
+   "src": "Reporting summarized from UN News, Dec. 14, 2026.",
+   "url": "https://news.un.org/en/story/2026/12/1169001",
+   "audio": "https://audio.yeepost.com/plainesavo76000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/plainesavo76000.mp3"
+  },
+  "fortbendbusdriver": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MISSOURI CITY",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Fort Bend \u00b7 School Safety",
+   "title": "Three Times the Limit With 33 Students Aboard: Fort Bend Contract Bus Driver Charged After Blood Test",
+   "dek": "Prosecutors say a contract driver dropped off 33 Hightower High School students on November 4, then drove through a Walmart lot, jumped curbs and hit a Taco Bell \u2014 and blood results back last week showed allegedly three times the legal alcohol limit.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madison_County_Schools_bus_-_October_2023_-_Sarah_Stierch.jpg/960px-Madison_County_Schools_bus_-_October_2023_-_Sarah_Stierch.jpg",
+   "alt": "A yellow school bus (file photograph)",
+   "cap": "A school bus (file photograph). Photograph: Sarah Stierch, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "A contract school bus driver who carried Fort Bend ISD students has been charged with driving while intoxicated with a child passenger and aggravated assault of a public servant, the Fort Bend County district attorney's office said at a joint news conference with Missouri City police on Monday. The driver, Chase Anthony Thomas, 36, was a contract worker, not a district employee, Missouri City Police Chief Troy Finner said.",
+    "On November 4, Thomas dropped off 33 students at Hightower High School. Around 7:30 that morning, citizens reported reckless driving on Highway 6; police say he then drove through a Walmart parking lot, jumped curbs, struck poles and hit a Taco Bell. Blood-test results that came back this past Thursday allegedly showed three times the legal alcohol limit, and he was arrested on Saturday.",
+    "The charges announced Monday put the case in the hands of Fort Bend County prosecutors; the allegations have not been tested in court. For Houston-area parents \u2014 including the many diaspora families whose children ride contract buses across Fort Bend and Harris counties \u2014 the case raises the practical question districts will now face: who checks a contract driver's fitness before the morning route, and how often."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 14, 2026.",
+   "url": "https://fox26houston.com/news/fort-bend-county-contract-school-bus-driver-allegedly-had-bac-3-times-legal-limit",
+   "audio": "https://audio.yeepost.com/fortbendbusdriver.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fortbendbusdriver.mp3"
+  },
+  "senegalbudgetdecree": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "DAKAR",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Senegal \u00b7 IMF",
+   "title": "By Decree, Again: Senegal's President Enacts the 2027 Budget Over Parliament's Rejection to Keep an IMF Deal Alive",
+   "dek": "President Bassirou Diomaye Faye signed the 2027 budget into law by decree on Monday after the National Assembly rejected it \u2014 the second such move in two months, and a key step toward a $2.2 billion IMF programme.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Dakar_Senegal_-_Looking_North_%285274051599%29.jpg/960px-Dakar_Senegal_-_Looking_North_%285274051599%29.jpg",
+   "alt": "Dakar, Senegal (file photograph)",
+   "cap": "Dakar (file photograph). Photograph: Jeff Attaway, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Senegal's president, Bassirou Diomaye Faye, enacted the 2027 budget by decree on Monday, the presidency said, in what Reuters described as an important step toward securing a new lending programme from the International Monetary Fund.",
+    "The National Assembly had rejected the 2027 finance bill last month, amid a rift between Faye and former prime minister Ousmane Sonko, who now presides over the legislature, where his Pastef party holds a large majority. It is the second time in two months the president has gone around parliament: in November he enacted the amended 2026 budget by decree after lawmakers voted against it, a move the Assembly condemned by 128 votes to 9.",
+    "Behind the institutional fight is a fiscal crisis: Senegal's finances have been in turmoil since the 2024 discovery of misreported debts that analysts put at about $13 billion. A three-year, $2.2 billion IMF programme was agreed at staff level in September but still awaits approval by the Fund's board \u2014 approval Dakar hopes Monday's decree brings closer.",
+    "For Senegalese families in Houston and across the diaspora, the stakes are practical as well as political: an IMF programme shapes the taxes, subsidies and public wages that determine how far remittances sent home have to stretch."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 14, 2026.",
+   "url": "https://www.reuters.com/world/africa/senegals-president-enacts-2027-budget-by-decree-2026-12-14/",
+   "audio": "https://audio.yeepost.com/senegalbudgetdecree.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/senegalbudgetdecree.mp3"
+  },
+  "safariparis18": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Justice \u00b7 Paris",
+   "title": "Eighteen Years in Paris: Madjaliwa Safari Convicted for His Role at a 1994 Barrier Where at Least 20 Were Killed",
+   "dek": "After ten hours of deliberation, a Paris court sentenced the Rwandan former shopkeeper to 18 years for complicity in genocide and crimes against humanity \u2014 a universal-jurisdiction verdict three decades after the Tutsi genocide.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Facade_sur_la_Seine_du_palais_de_Justice_de_Paris.jpg/960px-Facade_sur_la_Seine_du_palais_de_Justice_de_Paris.jpg",
+   "alt": "The Palais de Justice in Paris (file photograph)",
+   "cap": "Palais de Justice, Paris (file photograph). Photograph: Guilhem Vellut, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "A Paris cour d'assises on Monday sentenced Madjaliwa Safari, 61, to 18 years in prison for complicity in genocide and crimes against humanity, after ten hours of deliberation, Le Monde reported. Safari, a Rwandan former shopkeeper arrested near Tours in 2023, was tried in France under universal jurisdiction for acts committed in Rwanda in 1994.",
+    "The trial, which opened on November 17, centred on the 'Chez Premier' barrier near Nyanza, named for former Hutu soldier Mo\u00efse Nyandwi. The court found Safari was regularly present at the barrier and held a decision-making role there; prosecutor Nicolas P\u00e9ron, who had sought 30 years, said at least 20 people were killed at or near it. Safari was also convicted of the murder of Ladislas Mwemerengwe, and acquitted over the Abakono clan massacre, in which about 20 people were killed on the evening of April 26, 1994.",
+    "Safari fled Rwanda for Za\u00efre \u2014 today's Democratic Republic of Congo \u2014 then Congo-Brazzaville and Cameroon, reaching France in 2009. Rwanda issued an international arrest warrant in 2017; extradition was rejected and a French judicial investigation opened in November 2019. He had obtained refugee status in 2017 after applying for asylum in 2015.",
+    "The verdict is the latest in a line of French trials of Rwandan genocide suspects found living in France \u2014 cases watched closely across the African diaspora, where questions of justice, asylum and accountability for 1994 remain alive more than thirty years on."
+   ],
+   "src": "Reporting summarized from Le Monde, Dec. 14, 2026.",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/14/il-avait-le-pouvoir-de-vie-ou-de-mort-d-ouvrir-ou-de-fermer-la-barriere-madjaliwa-safari-condamne-a-dix-huit-annees-de-prison-par-la-justice-francaise-pour-son-role-dans-le-genocide-des-tutsi-au-rwanda_6821629_3212.html",
+   "audio": "https://audio.yeepost.com/safariparis18.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/safariparis18.mp3"
+  },
+  "zimbabweremit3": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HARARE",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Remittances \u00b7 Zimbabwe",
+   "title": "From 12 Percent Toward 3: Zimbabwe and the UN Move to Cut What the Diaspora Pays to Send Money Home",
+   "dek": "The Reserve Bank of Zimbabwe and the IOM have launched an 18-month push, backed by Swiss and African Development Bank funding, to make remittances cheaper and safer \u2014 $2.45 billion arrived through formal channels in 2025 alone.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Harare%2C_Zimbabwe._02.JPG/960px-Harare%2C_Zimbabwe._02.JPG",
+   "alt": "Harare, Zimbabwe (file photograph)",
+   "cap": "Harare (file photograph). Photograph: Suesen, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Zimbabwe's central bank and the International Organization for Migration have launched an 18-month initiative to make diaspora remittances cheaper and safer, co-funded by Switzerland and the African Development Bank through a $200,000 technical-assistance grant, Business Times Zimbabwe reported on Monday.",
+    "The Reserve Bank of Zimbabwe recorded $2.45 billion in remittances in 2025 through money-transfer agencies and banks. The programme starts with the country's first nationally owned remittance assessment \u2014 a National Remittance Diagnostic and Data Roadmap \u2014 followed by a Remittance Governance Improvement Plan, and supports the target in Zimbabwe's Second National Development Strategy 2026\u20132030 of cutting the cost of sending money home from 12 percent in 2025 to 3 percent by 2030, alongside a diaspora investment fund.",
+    "IOM chief of mission Diana Cartier, Reserve Bank governor John Mushayavanhu, Swiss ambassador Christine Schraner Burgener and AfDB country manager Eyerusalem Fasika all backed the launch, framing cheaper transfers as a way to unlock diaspora investment, not just family support.",
+    "For Zimbabweans in Houston and across America, the arithmetic is direct: on a $200 monthly transfer, the difference between a 12 percent and a 3 percent cost is $18 every month \u2014 money that either reaches family in Harare or stays with the intermediaries."
+   ],
+   "src": "Reporting summarized from Business Times Zimbabwe, Dec. 14, 2026.",
+   "url": "https://businesstimes.co.zw/rbz-iom-seal-deal-to-cut-diaspora-remittance-costs/?ref=blackexecutivejournal.com",
+   "audio": "https://audio.yeepost.com/zimbabweremit3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zimbabweremit3.mp3"
+  },
+  "comeydismissedleak": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 Justice Department",
+   "title": "'A Legal Nullity': A Trump-Appointed Judge Throws Out the Leak Case Against James Comey",
+   "dek": "Judge Trevor McFadden ruled Monday that prosecutors filed the 2016 leak charges five years too late, dismissing the Justice Department's third prosecution of the former FBI director \u2014 though a separate seashells case remains.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/James_Comey_official_portrait.jpg/960px-James_Comey_official_portrait.jpg",
+   "alt": "Former FBI director James Comey (official portrait)",
+   "cap": "James Comey (official portrait). Photograph: Federal Bureau of Investigation, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "A federal judge on Monday dismissed charges accusing former FBI director James Comey of leaking classified information in 2016, rejecting the Justice Department's third attempt to prosecute a prominent critic of President Donald Trump, CNN and Reuters reported.",
+    "U.S. District Judge Trevor McFadden, a Trump appointee in Washington, ruled that prosecutors missed the deadline: the charges, brought in early October by criminal information rather than grand-jury indictment, were meant to stop a 10-year clock from expiring, but the court held that the 10-year window applies only to indictments and that the filing before it was subject to a five-year limit. 'The court simply holds that the current information is a legal nullity and cannot serve as a basis for prosecuting Comey,' McFadden wrote, calling the department's reading of the law a 'Frankenstein's-monster approach' to interpretation.",
+    "The Justice Department said the ruling turned on timing, not the merits, and signalled it would press on; but refiling would now require a grand-jury indictment after the limitations period has already lapsed. Comey's lawyer Patrick Fitzgerald said prosecutors had authorised charges 'five years too late.' Comey still faces a separate case over a May 2025 seashell photograph prosecutors allege threatened the president.",
+    "The dismissal is the latest setback in the administration's prosecutions of Comey: a first case, accusing him of lying to Congress, was thrown out in November 2025 after a judge found the prosecutor improperly appointed."
+   ],
+   "src": "Reporting summarized from CNN and Reuters, Dec. 14, 2026.",
+   "url": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/comeydismissedleak.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/comeydismissedleak.mp3"
+  },
   "kinshasamarch3000": {
    "time": "4:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 4:00 PM CST",
@@ -34994,6 +35175,13 @@
  },
  "lists": {
   "top": [
+   "bukavu22toll",
+   "plainesavo76000",
+   "fortbendbusdriver",
+   "senegalbudgetdecree",
+   "safariparis18",
+   "zimbabweremit3",
+   "comeydismissedleak",
    "kinshasamarch3000",
    "kongocentraloil301",
    "funkeakindelethefour",
@@ -36284,6 +36472,7 @@
    "scotus"
   ],
   "politics": [
+   "comeydismissedleak",
    "guineanreturnorder",
    "doralg20rooms",
    "borderzeroreleases",
@@ -36571,6 +36760,7 @@
    "envoys"
   ],
   "business": [
+   "zimbabweremit3",
    "kongocentraloil301",
    "ghanaremitrules16",
    "tinubug20investment",
@@ -36775,6 +36965,7 @@
    "ford"
   ],
   "houston": [
+   "fortbendbusdriver",
    "memorialcityrinkcloses",
    "independenceheightsdriveby",
    "texascityisdaide",
@@ -36974,6 +37165,10 @@
    "foofighters"
   ],
   "world": [
+   "safariparis18",
+   "senegalbudgetdecree",
+   "plainesavo76000",
+   "bukavu22toll",
    "kinshasamarch3000",
    "eurwandaminingchief",
    "jackyliangadultcharge",
@@ -38955,6 +39150,13 @@
   "funkeakindelethefour": 1,
   "independenceheightsdriveby": 1,
   "burnatiakolahello2": 1,
-  "memorialcityrinkcloses": 1
+  "memorialcityrinkcloses": 1,
+  "bukavu22toll": 1,
+  "plainesavo76000": 1,
+  "fortbendbusdriver": 1,
+  "senegalbudgetdecree": 1,
+  "safariparis18": 1,
+  "zimbabweremit3": 1,
+  "comeydismissedleak": 1
  }
 }
