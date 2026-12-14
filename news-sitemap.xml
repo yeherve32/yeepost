@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=eurwandaminingchief</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:00:00-06:00</news:publication_date>
+      <news:title>Brussels Names Rwanda&#x27;s Mining Chief: EU Sanctions Alice Uwase Over Minerals Trafficked From Rebel-Held Congo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tinubug20investment</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Capital Should Be Priced by Performance, Not by Postcode&#x27;: Tinubu Tells the G20 Nigeria Wants Investment, Not Charity</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanaremitrules16</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:00:00-06:00</news:publication_date>
+      <news:title>Sending Money to Ghana Gets New Rules on Wednesday: Payout Agents Must Settle Through Banks, in Cedis, Within 24 Hours</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texascityisdaide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T15:00:00-06:00</news:publication_date>
+      <news:title>Caught on Classroom Video: A Texas City ISD Aide Is Charged After a 9-Year-Old in Special Education Was Slammed Onto a Desk, Deputies Say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=theodorasexytour</loc>
     <news:news>
       <news:publication>
@@ -3200,83 +3244,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:00:00-06:00</news:publication_date>
       <news:title>219 Killed and 137 Missing in One Month: a Local Group Counts the ADF&#x27;s Toll in Mambasa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanaremit78</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>Ghana&#x27;s Diaspora Sent Home $7.8 Billion — More Than Cocoa Earned, Mahama Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdtsusurvey</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>Most HISD Parents Like Their Child&#x27;s School. Fewer Trust the District&#x27;s Direction, a TSU Survey Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonstormsun</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>Houston&#x27;s Weekend Turns Stormy: Severe Thunderstorms Possible Sunday, Then a Sharp Cold Front</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=diasporainvesting</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>The Diaspora Wants to Invest Back Home. A New Report Says Access, Not Appetite, Is the Problem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=operapaidabroad</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>Nearly Half of Nigerians Surveyed Were Paid From Abroad Last Year, Opera Finds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=remawizkidchart</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>Rema and Wizkid&#x27;s &#x27;Feel Alright&#x27; Slips to No. 3 in Britain as Wizkid Headlines Nairobi Tonight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tshisekediparispeace</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:00:00-06:00</news:publication_date>
-      <news:title>In Paris, Tshisekedi Becomes the First Laureate of a Peace-and-Growth Prize — in Absentia</news:title>
     </news:news>
   </url>
 </urlset>
