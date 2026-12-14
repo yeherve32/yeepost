@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=popeleocardinalsangola</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>From Saurimo to Addis Ababa: Pope Leo Names His First Cardinals, Two From Africa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jeuxkinshasa3000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>3,000 Kinois Walk for Peace: The Jeux de Kinshasa Take Over the Capital&#x27;s Streets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nzeteekaukaban</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>No More Prayers at Nzete Ekauka: Kinshasa&#x27;s Archdiocese Closes the Kingasani Pilgrimage Site</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstongasstationmonday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>Want a Say on Gas Stations Next to Homes? Houston&#x27;s Written Comments Close Monday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=stanbicrenminbi24h</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>Pay Beijing in Renminbi, Settled in 24 Hours: Stanbic IBTC Opens Nigeria&#x27;s Direct China Rail</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sunkinglagosfire13000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>Fire Takes 13,000 Square Metres of Solar Stock in Lagos — and Every Worker Walked Out</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=paulmartindies88</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T21:00:00-06:00</news:publication_date>
+      <news:title>Paul Martin, the Finance Minister Who Erased Canada&#x27;s Deficit and Helped Build the G20, Dies at 88</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=minembwekinshasakigali</loc>
     <news:news>
       <news:publication>
@@ -3508,83 +3585,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
       <news:title>82 to 14: The Senate Averts a Midnight Shutdown and Funds the Government Through March 19</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mahamaburkina</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Ghana and Burkina Faso Sign On to Deeper Ties as Mahama Ends Ouagadougou Visit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=korlebulab</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Christmas Deadline: Ghana&#x27;s Lab Workers Threaten a Nationwide Strike Over Korle Bu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=botswanasolar</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Botswana Switches On Its 100-Megawatt Jwaneng Solar Plant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=paulwalltoydrive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Paul Wall and Johnny Dang Put Young Houston Artists on Stage at Sunday&#x27;s Toy Giveaway</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=aliboxinglaw</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Boxing Gets a New Federal Law Named for Muhammad Ali — With a $200-a-Round Floor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=putinholiday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Trump Says Putin Agreed to Holiday Ceasefires and a 3,404-Prisoner Swap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trumppolls</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00-06:00</news:publication_date>
-      <news:title>Two New Polls Put Trump&#x27;s Approval at Record Lows: 39 Percent and 33 Percent</news:title>
     </news:news>
   </url>
 </urlset>
