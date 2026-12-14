@@ -1,5 +1,36 @@
 {
  "articles": {
+  "theodorasexytour": {
+   "time": "2:30 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 2:30 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PARIS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Congolese Music \u00b7 Tour",
+   "title": "Boss Lady Takes Bercy: Theodora Announces Her 'Sexy Tour 4 Life' Across France, Closing With Two Paris Nights",
+   "dek": "After four nights at the Z\u00e9nith de La Villette last spring, the French-Congolese star will end her new French tour at Paris Bercy on December 13 and 14, 2027, with presale opening Tuesday.",
+   "img": "assets/theodora-boss-lady.jpg",
+   "alt": "Theodora, the French-Congolese singer known as Boss Lady, smiling with green and yellow hair",
+   "cap": "Theodora, the French-Congolese singer known as Boss Lady. Photo supplied to YEE Post.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Theodora is going bigger. The French-Congolese singer and rapper, known to fans as Boss Lady and Miss Kitoko, has announced a new French tour, the 'Sexy Tour 4 Life,' closing with two nights at Paris Bercy, the Accor Arena, on Monday, December 13 and Tuesday, December 14, 2027, Sortiraparis reported on Monday. It will be her first time headlining the 12th-arrondissement arena, after she took over the Z\u00e9nith de La Villette four times last spring.",
+    "The tour crosses France in the autumn of 2027. Ticket listings show Toulouse on October 14, Nantes on October 20, Bordeaux on October 25, Montpellier on November 6, Strasbourg on November 10 and Lyon on November 16, before the two Paris finale dates in December.",
+    {
+     "img": "assets/theodora-sexy-tour-poster.jpg",
+     "alt": "The official 'Sexy Tour 4 Life' poster, with Theodora and the Congolese flag painted on a wall",
+     "cap": "The official 'Sexy Tour 4 Life' poster, dated 14.12.26, with the Congolese flag behind Theodora. Photo supplied to YEE Post."
+    },
+    "Tickets move fast. The AEG Presents France presale, with registration, and the Paris Bercy presale both open on Tuesday, December 15 at 3 p.m. Paris time, and general sales begin on Wednesday, December 16 at 3 p.m., according to Sortiraparis.",
+    "The rise has been rapid. Theodora broke through in 2024 with the single 'Kongolese sous BBL,' was named Female Revelation of the Year at Les Flammes in May 2025, and won four Victoires de la Musique awards in 2026, blending Afrobeats, hyperpop and French chanson. For Congolese families in Houston and across the diaspora, a 'Kongolese' anthem filling Bercy two nights running is another marker of how far Congolese-rooted music now travels."
+   ],
+   "src": "Reporting summarized from Sortiraparis and Ticketmaster tour listings, Dec. 14, 2026.",
+   "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/361256-theodora-in-concert-at-paris-bercy-in-december-2027",
+   "audio": "https://audio.yeepost.com/theodorasexytour.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/theodorasexytour.mp3"
+  },
   "congodialoguepact": {
    "time": "2:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 2:00 PM CST",
@@ -34703,6 +34734,7 @@
  },
  "lists": {
   "top": [
+   "theodorasexytour",
    "congodialoguepact",
    "nigeriaacled15400",
    "ecowasbiometric2027",
@@ -37174,6 +37206,7 @@
    "rtxspark"
   ],
   "culture": [
+   "theodorasexytour",
    "sarkodieecobank150",
    "headies2026canada",
    "burnaindiafirst",
@@ -38631,6 +38664,7 @@
   "ecowasbiometric2027": 1,
   "somaliairlines35": 1,
   "jackyliangadultcharge": 1,
-  "ghanaoilpalm500m": 1
+  "ghanaoilpalm500m": 1,
+  "theodorasexytour": 1
  }
 }
