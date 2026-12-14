@@ -1,5 +1,154 @@
 {
  "articles": {
+  "hisdstewardship": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "'Protest Got Us Here. Stewardship Has to Take Us Forward': A Houston Trustee Warns the Hard Part Starts Now",
+   "dek": "District 2 trustee Savant Moore, who represents Fifth Ward and Kashmere Gardens, says elected trustees returning to govern Houston ISD as early as January inherit a $24.5 million shortfall, no three-month reserve and enrollment down more than 21,000 students.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Houston_downtown_skyline.jpg/960px-Houston_downtown_skyline.jpg",
+   "alt": "Downtown Houston skyline",
+   "cap": "Downtown Houston (file photograph). Photograph: Mikerussell, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The fight over who runs Houston ISD is changing shape. After the state-appointed board of managers accepted Superintendent Mike Miles's resignation on December 10 and named Kasey Bailey acting superintendent, District 2 trustee Savant Moore wrote Monday that the protest years are over and the governing years have begun. Elected trustees, he said, are preparing to return to governance as early as January, taking back decisions in a district that spends nearly $2.6 billion a year.",
+    "Moore, whose district covers Fifth Ward, Kashmere Gardens and northeast Houston, laid out three paths for the board: work with Bailey through the transition under clear public expectations, search for an interim and then a permanent superintendent, or look inside the district for a leader who knows HISD. Whichever path is chosen, he argued, the discussion belongs in the open. He noted Bailey's more than 20 years in public education and service in HISD since 2013, while acknowledging that some educators see her as too close to the last administration.",
+    "The warning underneath is financial. Moore listed a Legislature convening in January with unknown funding, a budget due by June 2027, no three-month operating reserve, a current $24.5 million shortfall, and enrollment down more than 21,000 students in the first three years of the state takeover, with thousands more projected to leave. Teachers he visited asked for trust, consultation, relief from burnout, fair pay and a full-time librarian, counselor and nurse in every building, while special education staff asked for manageable caseloads and services delivered on time. For Houston families, including the diaspora families whose children fill HISD classrooms, the message is plain: local control is returning, and so is local responsibility."
+   ],
+   "src": "Reporting summarized from Trustee Savant Moore, Houston ISD District 2, Dec. 14, 2026.",
+   "url": "https://savantmoore.substack.com/p/protest-got-us-here-stewardship-has",
+   "audio": "https://audio.yeepost.com/hisdstewardship.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdstewardship.mp3"
+  },
+  "borderzeroreleases": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Border",
+   "title": "Nineteen Months, Zero Releases: Border Encounters Fall to a Record Low Start",
+   "dek": "Customs and Border Protection recorded 54,950 encounters nationwide in October and November, the lowest start to a fiscal year in the combined data, with November encounters down 93 percent from their December 2023 peak, Fox News reported Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Border_Patrol_Agents_Rescue_13_from_Rio_Grande_River_%2848687555088%29.jpg/960px-Border_Patrol_Agents_Rescue_13_from_Rio_Grande_River_%2848687555088%29.jpg",
+   "alt": "Border Patrol agents on the Rio Grande",
+   "cap": "Border Patrol agents rescue people from the Rio Grande (file photograph). Photograph: CBP Photography, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The Trump administration has gone 19 straight months without a Border Patrol release, Fox News reported Monday, citing Customs and Border Protection figures obtained ahead of their public release. CBP recorded 54,950 encounters nationwide in October and November, described as the lowest start to a fiscal year since federal agencies began tracking the combined data. Nationwide encounters in November totaled 27,596, down 88 percent from the Biden administration's monthly average and 93 percent from the December 2023 peak, according to CBP.",
+    "Along the southwest border, apprehensions fell to 8,867 in November, down 94 percent from the Biden-era monthly average, and agents apprehended an average of 296 people a day, compared with 336 an hour at the height of the surge in December 2023. In November 2023, Border Patrol released 131,222 migrants along the southwest border; last month it released none, CBP said, figures specific to Border Patrol custody. Homeland Security Secretary Markwayne Mullin credited the president's policies, and CBP Commissioner Rodney S. Scott said frontline personnel had delivered historic results.",
+    "Federal officers also seized more than 36,700 pounds of drugs nationwide in November, with fentanyl seizures up 87 percent from October. For diaspora families watching immigration policy from Houston and across the country, the numbers describe a border where crossings have collapsed and release into the United States while cases proceed, the practice the president promised to end, has for now stopped at the Border Patrol level."
+   ],
+   "src": "Reporting summarized from Fox News Digital, Dec. 14, 2026.",
+   "url": "https://foxnews.com/politics/exclusive-trump-delivers-19-straight-months-zero-border-releases-encounters-hit-historic-low",
+   "audio": "https://audio.yeepost.com/borderzeroreleases.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/borderzeroreleases.mp3"
+  },
+  "anzoralemfilm": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Film \u00b7 Music \u00b7 Congo",
+   "title": "A Congolese Superhero, a Nigerian Stage: Anzor Alem Wants to Merge Two Creative Giants",
+   "dek": "Congolese actor and musician Anzor Alem is exploring Nigeria's film industry with a plan for an African action and superhero film drawing on both countries, and a dream collaboration with Victony mixing Afrobeats with Congolese rumba.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/28/Lagos-Island-skyline-Heliconia-Park-aug-2026-IMG_2125.jpg",
+   "alt": "Lagos Island skyline",
+   "cap": "The Lagos Island skyline (file photograph, 2026). Photograph: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Congolese actor, musician and creative producer Anzor Alem wants to build a bridge between Nigeria and the Democratic Republic of Congo, and he wants to build it on a cinema screen. Alem is exploring opportunities in Nigeria's entertainment industry, particularly film production, with the aim of producing an African action and superhero film drawn from the history, imagination and cultural richness of both nations, two of the continent's major creative powers.",
+    "The ambition does not stop at film. Alem says he wants to collaborate with Nigerian singer Victony on a project that mixes Afrobeats with Congolese rumba, admitting he can listen to Victony's song Kolomental on repeat. He praised Nigerians for their ambition, their solidarity and the way they support talent from their own soil, and said he was encouraged by the respect Nigerian artists show toward Congolese musical legends, jokingly asking his Congolese brothers and sisters to forgive how much he loves the country.",
+    "Born Rashidi Alema Anzor in Kisangani, Alem has worked across acting, music and production, with 2022 film credits including Baby Boy of the House, Ima and Tozoom, and tracks including Tourbillon, Leloyo, LOL, Bella and Luvyou. He says the goal is bigger than his own fame: to produce projects that open doors for other talents across African entertainment, rather than limiting himself to one industry or one country."
+   ],
+   "src": "Reporting summarized from MAD TV, Dec. 14, 2026.",
+   "url": "https://mad.tv/nigeria/news/anzor-alem-wants-to-merge-nigeria-and-dr-congo-through-a-superhero-movie/",
+   "audio": "https://audio.yeepost.com/anzoralemfilm.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anzoralemfilm.mp3"
+  },
+  "tayediggsfaith": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Film \u00b7 Faith",
+   "title": "'The Rules Pushed Me Away': Taye Diggs on Leaving Church, Coming Back, and Playing a Wise Man",
+   "dek": "Actor Taye Diggs, who plays Balthasar in Fox's Christmas special The Chosen: The Three Kings premiering Monday, says church rules drove him from religion in his youth before he reconnected with faith as an adult.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/D%C3%BClmen%2C_St.-Viktor-Kirche%2C_Innenansicht%2C_Krippe_--_2018_--_0614.jpg/960px-D%C3%BClmen%2C_St.-Viktor-Kirche%2C_Innenansicht%2C_Krippe_--_2018_--_0614.jpg",
+   "alt": "A nativity scene inside a church",
+   "cap": "A nativity scene inside a church (file photograph, 2018). Photograph: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Taye Diggs was raised in the church, walked away from it, and found his way back. The 55-year-old actor told Fox News Digital that he started with a strong religious background, then moved away when the rules and regulations began to disrupt who he thought he was as a person. As an adult, he said, he reconnected, feeling a pull to do more positive work that brought lightness or joy to audiences in what he called a dark world.",
+    "That pull led him to Fox's Christmas special The Chosen: The Three Kings, in which he plays Balthasar, one of the three wise men. Diggs said the script arrived shortly after he told his agent he wanted more faith-based roles, which he considered a sign, and he agreed immediately, even before reading it. He praised creator Dallas Jenkins and the writers for making the Bible stories feel current, real and human, and said the experience left him spiritually fed and artistically fulfilled.",
+    "Filming scenes with a real baby playing the infant Jesus, entertaining a crying and laughing child between takes, struck him as surreal, he said, imagining what it was like to be back in biblical times. The special, which also stars Piter Marek as Melchior and Rahul Rai as Gaspar, premieres Monday, December 14 on Fox and streams on Hulu the following day."
+   ],
+   "src": "Reporting summarized from Fox News Digital, Dec. 14, 2026.",
+   "url": "https://foxnews.com/entertainment/taye-diggs-church-rules-regulations-pushed-away-reconnected-faith",
+   "audio": "https://audio.yeepost.com/tayediggsfaith.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tayediggsfaith.mp3"
+  },
+  "gansuearthquake": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BEIJING",
+   "cat": "world",
+   "kicker": "World \u00b7 Disaster \u00b7 China",
+   "title": "At Least 62 Dead as an Earthquake Strikes a Freezing Northwest China",
+   "dek": "A magnitude 5.4 earthquake struck Gansu province just after 5 a.m. Monday, killing at least 62 people, injuring more than 120 and damaging nearly 6,400 homes as rescuers worked through snow and subfreezing cold, CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/2020_Aegean_Sea_earthquake_search_and_rescue_efforts.jpg/960px-2020_Aegean_Sea_earthquake_search_and_rescue_efforts.jpg",
+   "alt": "Search and rescue workers at a collapsed building after an earthquake",
+   "cap": "Search and rescue work after an earthquake (file photograph, 2020). Photograph: O\u011fulcan Bakiler, Voice of America, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "At least 62 people are dead after a magnitude 5.4 earthquake struck China's northwest Gansu province early Monday, with rescuers racing to free dozens trapped under collapsed structures in freezing conditions. Sixty of those killed were in Gansu and two in the neighbouring Ningxia autonomous region, state news agency Xinhua reported, citing local authorities. The quake struck just after 5 a.m. local time, damaged nearly 6,400 homes and injured more than 120 people in Gansu.",
+    "Earlier Monday, Xinhua reported 41 people trapped under collapsed houses. In Laojun village, close to the epicenter, a number of timber and earth structures collapsed, Beijing News reported. One villager told the Shanghai-based outlet The Paper that the wall of his house fell shortly after he ran outside with his children, without time even to put on his shoes, and that his sheep were buried and roads around the village blocked.",
+    "Snow, ice and dense fog have made it hard for rescue teams to reach the core area, with cars banned from roads leading to the epicenter except official rescue vehicles. Temperatures in Gansu were around 26 degrees Fahrenheit, and President Xi Jinping, who is in Miami for the G20 conference, ordered an all-out rescue effort and measures to keep people warm to prevent a secondary disaster. The US Geological Survey put the magnitude at 5.4 at a depth of 10 kilometers, below an earlier local report of 5.8."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 14, 2026.",
+   "url": "https://www.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk",
+   "audio": "https://audio.yeepost.com/gansuearthquake.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gansuearthquake.mp3"
+  },
+  "israelinquiry": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JERUSALEM",
+   "cat": "world",
+   "kicker": "World \u00b7 Israel \u00b7 Inquiry",
+   "title": "After Three Years of Refusal, Israel Opens a State Inquiry Into October 7",
+   "dek": "Prime Minister Gadi Eisenkot's new government voted unanimously Monday to establish a state commission of inquiry into the failures around Hamas's October 7, 2023 attack, covering Gaza policy from 2014 to January 2026, CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg/960px-Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg",
+   "alt": "The Knesset building in Jerusalem",
+   "cap": "The Knesset, Israel's parliament, in Jerusalem (file photograph). Photograph: Gary Todd, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Israel's new government on Monday established a state commission of inquiry into the failures around Hamas's October 7, 2023 attack, ending three years in which former Prime Minister Benjamin Netanyahu refused to create one. Prime Minister Gadi Eisenkot made the commission the cabinet's top priority at its Monday morning meeting, and the vote to establish the country's highest investigative body passed unanimously. It was a key campaign promise of the Change bloc and of Eisenkot himself, whose son was killed two months into the war.",
+    "For too long, Eisenkot said, bereaved families, survivors of captivity and the entire people of Israel have been left with an open wound. The commission will look back at Israel's policies and decisions on Gaza from the end of the 2014 war until January 2026, the day the last body of an Israeli hostage was returned, examining the security concept toward Gaza, policy toward Hamas and the Palestinian Authority, and intelligence and readiness before the attack, in which over 1,200 people were killed and 251 taken hostage.",
+    "Netanyahu's Likud party attacked the move as political and biased, with results known in advance. The commission's five members will be appointed by Chief Justice Yitzhak Amit after consultation with his deputy, the president and the Knesset speaker. Bereaved families who spent three years demanding an investigation described immense relief, while other bereaved families protested outside the cabinet meeting in Jerusalem."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 14, 2026.",
+   "url": "https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl",
+   "audio": "https://audio.yeepost.com/israelinquiry.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/israelinquiry.mp3"
+  },
   "tshisekediballot": {
    "time": "7:00 AM CST",
    "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
@@ -33617,6 +33766,12 @@
  },
  "lists": {
   "top": [
+   "hisdstewardship",
+   "borderzeroreleases",
+   "anzoralemfilm",
+   "tayediggsfaith",
+   "gansuearthquake",
+   "israelinquiry",
    "tshisekediballot",
    "g20miamiopens",
    "ecowas82mforce",
@@ -34853,6 +35008,7 @@
    "scotus"
   ],
   "politics": [
+   "borderzeroreleases",
    "sarsouricevow",
    "ivankadeclinesun",
    "iceadeowophiladelphia",
@@ -35329,6 +35485,7 @@
    "ford"
   ],
   "houston": [
+   "hisdstewardship",
    "rusktbclosure",
    "houstonicegrandjury",
    "bayportdredge224",
@@ -35515,6 +35672,8 @@
    "foofighters"
   ],
   "world": [
+   "israelinquiry",
+   "gansuearthquake",
    "eritreaukretaliation",
    "ecowas82mforce",
    "tshisekediballot",
@@ -36007,6 +36166,8 @@
    "rtxspark"
   ],
   "culture": [
+   "tayediggsfaith",
+   "anzoralemfilm",
    "tiwamissnigera",
    "fallykitamata",
    "gospelrumbakinshasa",
@@ -37416,6 +37577,12 @@
   "g20miamiopens": 1,
   "ecowas82mforce": 1,
   "eritreaukretaliation": 1,
-  "rusktbclosure": 1
+  "rusktbclosure": 1,
+  "hisdstewardship": 1,
+  "borderzeroreleases": 1,
+  "anzoralemfilm": 1,
+  "tayediggsfaith": 1,
+  "gansuearthquake": 1,
+  "israelinquiry": 1
  }
 }
