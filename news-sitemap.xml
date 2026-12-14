@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=eqguineabread</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>Arrested for Buying Bread: Hotel Workers Detained After Helping US Deportees in Malabo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=drceurobond125</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>$1.25 Billion, Five Projects: Tshisekedi Directs Congo&#x27;s First Eurobond to Katende, the RN4 and Two Airports</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tencommandmentstx</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>The Ten Commandments Stay on Texas Classroom Walls: Supreme Court Declines to Hear the Challenge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonhomeprices312</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>$312,500 and Falling: Houston&#x27;s Median Home Price Hits Its Lowest Since January 2022</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=headies2026canada</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>Five Congolese Names, One Canadian Stage: Fally, Ferré, Héritier, Hiro and Innoss&#x27;B Lead the Headies Central African Race</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanagrowth69</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T11:00:00-06:00</news:publication_date>
+      <news:title>6.9 Percent: Ghana&#x27;s Economy Grows at Its Fastest Pace in Two Years, Led by Services</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tshisekedifrnkabila</loc>
     <news:news>
       <news:publication>
@@ -3299,94 +3365,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T11:00:00-06:00</news:publication_date>
       <news:title>Guinea&#x27;s Anti-Corruption Court Summons Ex-President Condé and Billionaire Bolloré Over a 2011 Port Deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=h1bwage2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>America Raises the Salary Bar: New Wage Rule Makes Sponsored Work Harder to Win From February</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congosoftpower</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>After Bakole&#x27;s Knockout and Fally&#x27;s Stadiums, Congo Is Asked to Turn Star Power Into a System</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ferredala</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>Ferré Gola Carries Congolese Rumba to Nairobi Tonight, on Kenya&#x27;s National Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congoboylumieres</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>A Congolese Refugee Boy&#x27;s Story Reaches Paris: Congo Boy Nominated for a Lumières Prize</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kinshasabudget27</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>Kinshasa Plans a Smaller 2027 Budget: 3,140 Billion Francs, Down 2.21 Percent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonafricanfood</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>Last Weekend to Taste It: Houston&#x27;s First African Restaurant Week Ends Sunday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=egyptimffinal</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>Egypt Clears Its Final IMF Reviews and Unlocks About 2.3 Billion Dollars</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nnpc604</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:00-06:00</news:publication_date>
-      <news:title>NNPC Reports 604 Billion Naira October Profit on 3.07 Million Barrels a Day</news:title>
     </news:news>
   </url>
 </urlset>
