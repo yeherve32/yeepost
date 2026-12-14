@@ -1,27 +1,204 @@
 {
  "articles": {
-  "metaoutagedec13": {
-   "time": "11:36 PM CST",
-   "stamp": "Dec 13, 2026 \u00b7 11:36 PM CST",
-   "breaking": true,
+  "g20miamiafrica": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
    "status": "complete",
    "kind": "news-summary",
-   "loc": "UNITED STATES",
-   "cat": "tech",
-   "kicker": "Breaking News \u00b7 Technology",
-   "title": "Thousands in U.S. Report Outages on Facebook, Instagram and WhatsApp",
-   "dek": "Reports of trouble across three of Meta\u2019s most widely used apps surged Sunday night, according to outage tracker Downdetector.",
-   "img": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20675%22%3E%3Crect%20width%3D%221200%22%20height%3D%22675%22%20fill%3D%22%23091935%22%2F%3E%3Cg%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22bold%22%3E%3Ctext%20x%3D%22600%22%20y%3D%22245%22%20fill%3D%22%23efbf56%22%20font-size%3D%2236%22%20letter-spacing%3D%228%22%3EYEE%20POST%3C%2Ftext%3E%3Ctext%20x%3D%22600%22%20y%3D%22390%22%20fill%3D%22white%22%20font-size%3D%22112%22%3EMeta%20outages%3C%2Ftext%3E%3Cpath%20d%3D%22M440%20465H760%22%20stroke%3D%22%23efbf56%22%20stroke-width%3D%226%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E",
-   "alt": "Meta outages",
-   "cap": "Graphic by YeePost",
-   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "loc": "MIAMI",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Africa \u00b7 G20",
+   "title": "Two Chairs for a Continent: Tinubu and Ruto Reach Miami as South Africa Is Shut Out of the G20",
+   "dek": "Nigeria's Bola Tinubu and Kenya's William Ruto are the only African heads of state invited as guests to Monday's summit at Trump National Doral, while South Africa \u2014 the G20's only African member country \u2014 has no seat, TechNews Kenya and Al Jazeera report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/DoralGolfResortNovember2010.jpg/960px-DoralGolfResortNovember2010.jpg",
+   "alt": "The Doral golf resort in Miami (file photograph)",
+   "cap": "Trump National Doral in Miami (file photograph). Photograph: Cfmyers, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
    "body": [
-    "Thousands of people in the United States reported problems using Facebook, Instagram and WhatsApp on Sunday evening, Reuters reported, citing data from Downdetector.",
-    "The reports offer an early indication of how widely the disruption was felt. They do not establish how many people lost access or whether the three apps experienced the same technical problem.",
-    "The initial reports did not identify a cause or say when service would be fully restored."
+    "Africa arrives at Monday's G20 Leaders' Summit in Miami with two invited presidents and one conspicuous absence. Nigeria's Bola Tinubu and Kenya's William Ruto are the only African heads of state invited as guests by President Donald Trump, while South Africa \u2014 the continent's only individual G20 member, and host of last year's summit in Johannesburg \u2014 was left off the list altogether. The African Union keeps its permanent seat.",
+    "Trump, chairing the Dec. 14\u201315 summit at his Trump National Doral resort, told reporters on arrival that the two days would centre on, in his words, trade, war and peace, alongside the American presidency's stated themes of deregulation, energy abundance and innovation, including artificial intelligence. Tinubu is expected to hold bilateral meetings on the sidelines; Ruto's trip is aimed at trade, investment, energy security and technology talks with Washington.",
+    "South Africa's foreign minister, Ronald Lamola, has urged delegations in Miami to challenge the exclusion of a founding member, and Pretoria faces a Jan. 1 cutoff from duty-free access to the American market under AGOA. For the Nigerian and Kenyan families of Houston watching from home, the question is practical: whether two guest chairs can turn into trade, visas and investment \u2014 or whether Africa's voice at the table is now set by invitation only."
    ],
-   "src": "Reuters, citing Downdetector, Dec. 13, 2026",
-   "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+   "src": "Reporting summarized from TechNews Kenya, Al Jazeera, the Associated Press and UPToday, Dec. 13, 2026.",
+   "url": "https://technews.co.ke/article/ruto-heads-to-us-for-trump-hosted-g20-summit-as-kenya-seeks-trade-investment-deals",
+   "audio": "https://audio.yeepost.com/g20miamiafrica.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/g20miamiafrica.mp3"
+  },
+  "msfplainesavo": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Ituri \u00b7 Humanitarian",
+   "title": "The Fighting Reached the Clinic: MSF Says Two Patients Died Untransferred at Plaine Savo",
+   "dek": "Armed clashes reached the Doctors Without Borders health post inside the 76,000-person displacement camp on Friday, damaging its pharmacy and vaccination room, Reuters and the Associated Press report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/An_Indonesian_MONUSCO_Peacekeeper_on_an_Armed_Vehicle_During_a_Patrol_in_Bunia%2C_Ituri_Province.jpg/960px-An_Indonesian_MONUSCO_Peacekeeper_on_an_Armed_Vehicle_During_a_Patrol_in_Bunia%2C_Ituri_Province.jpg",
+   "alt": "A MONUSCO peacekeeper on patrol in Bunia, Ituri province (file photograph)",
+   "cap": "A MONUSCO peacekeeper on patrol in Bunia, Ituri (file photograph). Photograph: MONUSCO Photos, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The war in Ituri has walked into the clinic. M\u00e9decins Sans Fronti\u00e8res said on Sunday that fighting between armed groups reached its health post inside the Plaine Savo displacement camp on Friday, damaging the pharmacy and the vaccination room and forcing patients and staff to flee a site that shelters about 76,000 displaced people with limited food and water.",
+    "MSF said clashes in and around the camp killed at least 18 people and injured 30 over the previous four days, on a provisional toll. No medical referrals were possible during that period, and two patients died because they could not be transferred to a facility able to treat them. The charity's head of mission in Ituri, Fr\u00e9d\u00e9ric Lai Manantsoa, condemned the clashes and noted the health post was clearly marked.",
+    "Plaine Savo sits in the epicentre of the Bundibugyo Ebola outbreak, and the UN humanitarian office says about 860,000 civilians in eastern Congo have been affected by displacement since last month. With MONUSCO's mandate expiring Dec. 20, Kinshasa and the African members of the Security Council are pressing for a renewed mission with the flexibility to protect civilians \u2014 a demand Plaine Savo's families do not need explained."
+   ],
+   "src": "Reporting summarized from Reuters, the Associated Press and OCHA via Xinhua, Dec. 13, 2026.",
+   "url": "https://hillsboro.bisoncurrent.com/article/armed-clashes-disrupt-msf-operations-at-congo-displacement-camp-7iu3z3",
+   "audio": "https://audio.yeepost.com/msfplainesavo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/msfplainesavo.mp3"
+  },
+  "abujachristmasfares": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Nigeria \u00b7 Christmas Travel",
+   "title": "N35,000 to Enugu, N48,000 to Owerri: The Christmas Fare Is Deciding Who Goes Home",
+   "dek": "Abuja families told interviewers on Sunday that rising transport costs may keep them from their hometowns this Christmas \u2014 even as half-price train fares begin Thursday, the News Agency of Nigeria reports via AllNira and BusinessDay.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Inside_train_Abuja_to_Kaduna.jpg/960px-Inside_train_Abuja_to_Kaduna.jpg",
+   "alt": "Inside a train from Abuja to Kaduna (file photograph)",
+   "cap": "Inside the Abuja\u2013Kaduna train (file photograph). Photograph: Koutchika Lihouenou Gaspard, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "For many Abuja families, Christmas this year is a fare calculation. Low-income residents told interviewers on Sunday that rising transport costs, on top of school fees and food, may keep them in the capital instead of travelling home. Grace Okafor, a petty trader and mother of six in Kagini, said the fare to her hometown in Enugu State has risen from N22,000 in 2025 to N35,000 \u2014 N140,000 for four family members before a single gift is bought.",
+    "In Kubwa, hairdresser Blessing Eze said the fare home to Owerri has gone from N30,000 to N48,000, meaning N144,000 for three travellers. A tricycle operator in Dei-Dei put his family of eight's trip to Kaduna State at about N90,000, and a trader in Suleja priced a seat to her Anambra village at N40,000 to N42,000. Residents appealed to operators and authorities to ease the burden so families can celebrate together without sacrificing basic welfare.",
+    "One relief is real but narrow: the federal government has approved a 50 percent cut in passenger train fares from Thursday, Dec. 17, to Jan. 18, covering the Abuja\u2013Kaduna, Lagos\u2013Ibadan, Warri\u2013Itakpe and Port Harcourt\u2013Aba corridors and the Jos\u2013Bukuru service, the Nigerian Railway Corporation said. For diaspora families in Houston sending December money home, the message from Abuja is blunt \u2014 this year, the remittance may be the ticket."
+   ],
+   "src": "Reporting summarized from the News Agency of Nigeria via AllNira and BusinessDay, Dec. 13, 2026.",
+   "url": "https://allnira.online/en-ng/news/high-transport-fares-threaten-families-festive-reunions-19b8824029d7525b5914027be5dca7971e4ef164d78abed0c3e9dcc4a0ad3f55",
+   "audio": "https://audio.yeepost.com/abujachristmasfares.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/abujachristmasfares.mp3"
+  },
+  "nigeriafactorydeficit998": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Nigeria \u00b7 Manufacturing",
+   "title": "N10.5 Trillion In, N511 Billion Out: Nigeria's Factory Trade Gap Widens by Nearly Half",
+   "dek": "Manufactured-goods imports jumped 35 percent in the third quarter while factory exports fell by almost half, National Bureau of Statistics data reported by BusinessDay show.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Lafarge_cement_factory_in_Ewekoro_Ogun_state_-Nigeria.jpg/960px-Lafarge_cement_factory_in_Ewekoro_Ogun_state_-Nigeria.jpg",
+   "alt": "A cement factory in Ewekoro, Ogun State (file photograph)",
+   "cap": "The Lafarge cement factory in Ewekoro, Ogun State (file photograph). Photograph: Fachab, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigeria's factories are growing, but the country's factory trade is moving the other way. The manufactured-goods trade deficit widened 46.93 percent to N9.98 trillion in the third quarter of 2026, as imports of manufactured products surged 35 percent year on year to N10.5 trillion while manufactured exports fell 47.78 percent to N511 billion, National Bureau of Statistics data show.",
+    "The wider trade picture looks healthier \u2014 total merchandise trade reached N44.93 trillion, with exports of N27.25 trillion against imports of N17.68 trillion, a surplus of N9.57 trillion \u2014 but that surplus still rests on oil. Non-oil products were only about 9.76 percent of exports, and manufacturing's share of GDP slipped to 7.49 percent even as factory output grew 3.27 percent, its fastest in the data BusinessDay cited.",
+    "For Houston's Nigerian business community \u2014 importers, shippers and the families pricing goods for December \u2014 the numbers describe a familiar squeeze: a country that buys finished goods from the world and sells the world crude. Until factory exports recover, every naira of that N9.98 trillion gap is demand Nigerian workers did not get to meet."
+   ],
+   "src": "Reporting summarized from BusinessDay and the National Bureau of Statistics, Dec. 11, 2026.",
+   "url": "https://businessday.ng/real-sector/article/nigerias-manufacturing-trade-deficit-widens-to-n9-98trn-in-q3-2026/",
+   "audio": "https://audio.yeepost.com/nigeriafactorydeficit998.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriafactorydeficit998.mp3"
+  },
+  "aristoslifeoftheparty": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Detty December",
+   "title": "Christmas Day, Ikeja: 9ice, Faze and Sir Shina Peters Headline Aristos Band's 'Life of the Party'",
+   "dek": "The second edition of the premium Christmas concert lands at the Balmoral Convention Centre, Sheraton Ikeja, on Dec. 25, with comedy from Gbenga Adeyinka and Dr Smile, MindNewsNG reports.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Shina_Peters.jpg",
+   "alt": "Sir Shina Peters (file photograph)",
+   "cap": "Sir Shina Peters (file photograph). Photograph: Orisun TV, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Detty December has a Christmas Day address. Aristos Band has unveiled the second edition of its premium Christmas concert, The Life of the Party, for Dec. 25 at the Balmoral Convention Centre, Sheraton Hotels, Ikeja, Lagos \u2014 a night built on the live-band tradition the group is known for, spanning Afrobeats, highlife and contemporary fusion.",
+    "The bill mixes generations on purpose: 9ice, Faze, Sir Shina Peters, Tosin Martins and Infinity of Olori Oko fame carry the music, while comedy heavyweights Gbenga Adeyinka and Dr Smile handle the laughter. Organisers expect more than 1,000 guests, drawn from business, celebrity and entrepreneur circles \u2014 the Lagos Christmas economy in one ballroom.",
+    "For the diaspora flying home this month, the date is the point: Christmas Day itself, in Ikeja, with a juju legend and an Afrobeats pioneer on the same stage. Houston families timing a Lagos trip around family obligations now have one more fixed point on the calendar."
+   ],
+   "src": "Reporting summarized from MindNewsNG, Dec. 13, 2026.",
+   "url": "https://mindnewsng.com/articles/aristos-band-unveils-the-life-of-the-party-2026-ahead-of-christmas.html",
+   "audio": "https://audio.yeepost.com/aristoslifeoftheparty.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/aristoslifeoftheparty.mp3"
+  },
+  "ivankadeclinesun": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 United Nations",
+   "title": "'I Was Thinking About Ivanka': Trump Floats His Daughter for the UN \u2014 and She Declines Within the Hour",
+   "dek": "The president named Ivanka Trump, and then Melania Trump, as possible successors to UN Ambassador Mike Waltz on Sunday; Ivanka said publicly she is not considering the role, the New York Post and Newsmax report.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ivanka_Trump_2025.jpg",
+   "alt": "Ivanka Trump in 2025 (file photograph)",
+   "cap": "Ivanka Trump in 2025 (file photograph). Photograph: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The next American ambassador to the United Nations was floated, and refused, in a single Miami afternoon. President Donald Trump told reporters on Sunday, ahead of the G20 summit at Doral, that he had been thinking about his daughter Ivanka Trump for the post Mike Waltz will vacate when he becomes White House press secretary on Jan. 1 \u2014 and then threw out another name: Melania Trump.",
+    "About an hour later, Ivanka Trump closed the door herself. She wrote on X that she was deeply touched and honoured by the suggestion but is not considering the role of US ambassador to the United Nations, saying her focus remains on raising her three children in Miami and on business and philanthropy. Waltz's successor, whoever it is, would face Senate confirmation after Democrats take control of the chamber in January.",
+    "The UN post matters to this readership more than most: it is Washington's voice on Congo, on peacekeeping mandates like MONUSCO's, and on the African Union's standing in the Security Council. Sunday's episode settled only who will not hold it."
+   ],
+   "src": "Reporting summarized from the New York Post and Newsmax, Dec. 13, 2026.",
+   "url": "https://nypost.com/2026/12/13/us-news/trump-mulls-tapping-daughter-ivanka-for-un-ambassador-post/",
+   "audio": "https://audio.yeepost.com/ivankadeclinesun.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ivankadeclinesun.mp3"
+  },
+  "matetapalaceunited21": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Premier League",
+   "title": "Mateta Twice, Mbeumo Too Late: Palace Beat United 2\u20131 and Drag Them Level at the Bottom",
+   "dek": "Jean-Philippe Mateta scored in each half at Selhurst Park and Bryan Mbeumo's 81st-minute reply was not enough, leaving both clubs on 11 points, the Guardian and match reports say.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Selhurst_Park_Holmesdale_Stand.jpg/960px-Selhurst_Park_Holmesdale_Stand.jpg",
+   "alt": "The Holmesdale Stand at Selhurst Park (file photograph)",
+   "cap": "Selhurst Park, home of Crystal Palace (file photograph). Photograph: Rockybiggs, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Manchester United's season found a new floor on Sunday \u2014 level with the bottom club. Jean-Philippe Mateta scored in the 35th and 59th minutes at Selhurst Park, both set up by Dario Osorio, as Crystal Palace ended an eight-match winless league run with a 2\u20131 victory that lifted them level on points with the visitors.",
+    "Cameroon's Bryan Mbeumo gave United late hope, turning in substitute Marcus Rashford's cross in the 81st minute to end his own 11-game goal drought, but there was no equaliser. The result leaves both clubs on 11 points from 15 matches \u2014 United 19th, Palace 20th, separated only by goal difference \u2014 and Mauricio Pochettino has now lost four of his first five league games in charge of United.",
+    "United travel to leaders Arsenal on Sunday, Dec. 20. For Houston's Premier League watchers, the table's foot is now the story: two famous clubs, 11 points each, and a relegation fight neither budgeted for."
+   ],
+   "src": "Reporting summarized from the Guardian and match reports via Trybal News and UKPulse, Dec. 13, 2026.",
+   "url": "https://trybalnews.com/crystal-palace-2-1-manchester-united-mateta-scores-twice-as-palace-end-winless-run/",
+   "audio": "https://audio.yeepost.com/matetapalaceunited21.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/matetapalaceunited21.mp3"
+  },
+  "serbiatoll14": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BARI\u010c",
+   "cat": "world",
+   "kicker": "World \u00b7 Serbia",
+   "title": "Fourteen Dead at Bari\u010d: Serbia Tightens Security as the Blasts Investigation Turns to Organised-Crime Prosecutors",
+   "dek": "Three more bodies were found on Sunday, more than 1,700 people are injured and some 240 remain in hospital after Saturday's explosives-factory blasts, Reuters reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Belgrade_at_night_%2855664798383%29.jpg/960px-Belgrade_at_night_%2855664798383%29.jpg",
+   "alt": "Belgrade at night (file photograph)",
+   "cap": "Belgrade at night (file photograph). Photograph: Jorge Franganillo, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Serbia's death toll rose again on Sunday. Authorities said three more bodies were found in the search of houses and nearby factories around the Prva Iskra-Namenska Proizvodnja explosives plant in Bari\u010d, a Belgrade suburb, taking the confirmed dead to 14, with more than 1,700 injured and some 240 people still in hospital after Saturday's series of blasts.",
+    "The government has tightened security at key defence facilities and handed the investigation to the Public Prosecutor's Office for Organised Crime, saying the cause remains unclear and sabotage has not been ruled out. The blast centre was described on Sunday as a smouldering debris field, hundreds of homes were severely damaged, and thousands of residents remain out of their homes during three days of national mourning.",
+    "The factory director has said the first explosion came in an explosives drying unit before a chain reaction spread through the complex; officials say accident, technical failure and human error are all still being examined. Until investigators report, every explanation beyond that is speculation."
+   ],
+   "src": "Reporting summarized from Reuters and ABC News, Dec. 13, 2026.",
+   "url": "https://wdsm710.com/2026/12/13/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble/",
+   "audio": "https://audio.yeepost.com/serbiatoll14.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/serbiatoll14.mp3"
   },
   "nidcommamibillboards": {
    "time": "11:00 PM CST",
@@ -32415,7 +32592,14 @@
  },
  "lists": {
   "top": [
-   "metaoutagedec13",
+   "g20miamiafrica",
+   "msfplainesavo",
+   "abujachristmasfares",
+   "nigeriafactorydeficit998",
+   "aristoslifeoftheparty",
+   "ivankadeclinesun",
+   "matetapalaceunited21",
+   "serbiatoll14",
    "nidcommamibillboards",
    "mahamayellowcard",
    "belgiumgovernmentfalls",
@@ -33603,6 +33787,7 @@
    "scotus"
   ],
   "politics": [
+   "ivankadeclinesun",
    "iceadeowophiladelphia",
    "nidcommamibillboards",
    "rhodacameroonlimbo",
@@ -33885,6 +34070,8 @@
    "envoys"
   ],
   "business": [
+   "nigeriafactorydeficit998",
+   "abujachristmasfares",
    "ghanacredit372",
    "sunkinglagosfire13000",
    "stanbicrenminbi24h",
@@ -34248,6 +34435,9 @@
    "foofighters"
   ],
   "world": [
+   "serbiatoll14",
+   "msfplainesavo",
+   "g20miamiafrica",
    "belgiumgovernmentfalls",
    "mahamayellowcard",
    "kenyaincitementyouth",
@@ -34655,6 +34845,7 @@
    "world1"
   ],
   "sports": [
+   "matetapalaceunited21",
    "houstonlsu7663",
    "texanscommanders2219",
    "sundownspsgfinal",
@@ -34693,7 +34884,6 @@
    "mlblockout"
   ],
   "tech": [
-   "metaoutagedec13",
    "mtn5gcotedivoire",
    "africanyouthsurvey",
    "ciaaiintel",
@@ -34717,6 +34907,7 @@
    "rtxspark"
   ],
   "culture": [
+   "aristoslifeoftheparty",
    "minzloep",
    "nollywoodhollywoodties",
    "jeuxkinshasa3000",
@@ -36068,6 +36259,13 @@
   "nollywoodhollywoodties": 1,
   "iceadeowophiladelphia": 1,
   "minzloep": 1,
-  "metaoutagedec13": 1
+  "g20miamiafrica": 1,
+  "msfplainesavo": 1,
+  "abujachristmasfares": 1,
+  "nigeriafactorydeficit998": 1,
+  "aristoslifeoftheparty": 1,
+  "ivankadeclinesun": 1,
+  "matetapalaceunited21": 1,
+  "serbiatoll14": 1
  }
 }
