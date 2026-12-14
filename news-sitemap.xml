@@ -2,6 +2,94 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=drcsouthamericans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Sent to Congo, Pressed to Go Home: South Americans Deported From the US Say They Have No Real Choice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congogeneralsdetained</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Generals Held for Years Without a Verdict: The Other Account Tshisekedi Owes Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=katangablocottawa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>&#x27;No Third Term&#x27;: Katanga Diaspora Bloc Warns a Referendum Could Open the Road to Secession</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dilleygiftboxes</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Empty Gift Boxes on Capitol Hill: A Boy Held 73 Days at Dilley Asks Congress to Look Inside</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=puntlandmigrants</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Landed Without Warning: Puntland Rejects Migrants Deported From Saudi Arabia and Yemen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriamsme100bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Only Five in a Hundred Get a Loan: Nigeria&#x27;s Small Businesses Face a $100 Billion Gap</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fallykitamata</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Kitamata&#x27; Together: Fally and Héritier Share a Stage for the First Time — and Paris Is Next</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tiwamissnigera</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T06:00:00-06:00</news:publication_date>
+      <news:title>Tiwa Savage Headlines Miss Nigeria&#x27;s Coronation Night in Lagos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=iomcameroondeportees</loc>
     <news:news>
       <news:publication>
@@ -3288,83 +3376,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
       <news:title>Three Days After the Trains Came Back, Nigeria Suspends the Warri–Itakpe Line Again</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=plasticnairobi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>A Seat at the Plastic Table: Young Africans Can Apply for Funded Places at the UN Talks in Nairobi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=houstonstormsat</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>Storms After 3 P.M.: Houston&#x27;s Saturday Turns Wet, With Stronger Thunderstorms Possible South of I-10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=wizkidnairobi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>Eight Years Later, Wizkid Is Back in Kenya: Detty Dezemba Gets Its Headliner Tonight</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=jamalcyrus</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>Houston Breathes the Sahara: Jamal Cyrus Turns African Dust Into Art, Free Through December 20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=efmoonchart</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>Two Charts, One Summit: EF Moon&#x27;s “Me Gan Gan” Tops Apple Music Nigeria After Spotify</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=texasgold</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>334 Bars in Five Armored Shipments: Texas Now Owns Nearly Half a Billion Dollars in Gold</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=serbiablast700</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
-      <news:title>About 700 Injured, Children Among Them: Serbia Counts the Cost of the Barič Explosives Blasts</news:title>
     </news:news>
   </url>
 </urlset>
