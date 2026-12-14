@@ -1,5 +1,109 @@
 {
  "articles": {
+  "eurwandaminingchief": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Minerals \u00b7 Sanctions",
+   "title": "Brussels Names Rwanda's Mining Chief: EU Sanctions Alice Uwase Over Minerals Trafficked From Rebel-Held Congo",
+   "dek": "The European Union says minerals from rebel-occupied eastern Congo are still being smuggled into Rwanda, mixed with domestic output and sold on as Rwandan \u2014 and has frozen the assets of the official who oversees traceability.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg/960px-SRSG_visits_coltan_mine_in_Rubaya_%2813406579753%29.jpg",
+   "alt": "A coltan mine in Rubaya, eastern Congo (file photograph)",
+   "cap": "A coltan mine in Rubaya, eastern Congo (file photograph). Photograph: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The European Union has imposed sanctions on Alice Uwase, chief executive of the Rwanda Mines, Petroleum and Gas Board, over trade in minerals trafficked from rebel-occupied areas of the Democratic Republic of Congo, Reuters reported on Monday, citing a notice in the bloc's official journal dated December 11.",
+    "Brussels says that, owing to her responsibility for oversight of Rwanda's mining sector and mineral traceability, Uwase is exploiting the armed conflict and insecurity in Congo, including through the illicit exploitation or trade of natural resources. The measures, adopted December 10 and in force from December 11, bring an EU asset freeze and travel ban; EU citizens and companies are barred from making funds available to her.",
+    "The notice says minerals continue to be exploited in mining areas controlled by the rebels \u2014 the FRN, formerly AFC/M23 \u2014 and trafficked into Rwanda for the benefit of both the rebels and the Rwandan economy, where they are mixed with domestic production and enter supply chains as minerals of Rwandan origin. Eastern Congo's gold, tin, tungsten and coltan have long funded armed groups.",
+    "It is the second time in 21 months Brussels has sanctioned Rwanda's top mining regulator: her predecessor Francis Kamanzi was listed in March 2025 and is now among five people removed from the list, while the sanctions framework is extended to December 12, 2027, covering 23 individuals and one entity. Uwase and Rwanda's government spokesperson did not immediately respond to requests for comment, Reuters said. A designation is not a criminal conviction."
+   ],
+   "src": "Reporting summarized from Reuters and Kivu Post, Dec. 14, 2026.",
+   "url": "https://www.reuters.com/world/africa/eu-sanctions-senior-rwandan-mining-official-over-minerals-trafficked-congo-2026-12-14/",
+   "audio": "https://audio.yeepost.com/eurwandaminingchief.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eurwandaminingchief.mp3"
+  },
+  "tinubug20investment": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "business",
+   "kicker": "Africa \u00b7 Nigeria \u00b7 G20",
+   "title": "'Capital Should Be Priced by Performance, Not by Postcode': Tinubu Tells the G20 Nigeria Wants Investment, Not Charity",
+   "dek": "Addressing world leaders in Miami on Monday, Nigeria's president thanked Donald Trump for anti-terrorism partnership, defended subsidy removal and the floated naira, and pitched solid minerals, gas and the digital economy.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bola_Ahmed_Adekunle_Tinubu%2C_President_of_Nigeria%2C_in_Abuja_%282024%29_%28cropped%29.jpg",
+   "alt": "Nigerian President Bola Tinubu in Abuja in 2024 (file photograph)",
+   "cap": "Nigerian President Bola Tinubu in Abuja in 2024 (file photograph). Photograph: Foreign, Commonwealth & Development Office, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "President Bola Tinubu told world leaders at the G20 summit in Miami on Monday that Nigeria is seeking strategic investment, not charity, to unlock its solid minerals, gas and digital economy, Punch and Channels Television reported. Nigeria is attending the December 14-15 summit at Trump National Doral as a guest country, alongside Kenya, while South Africa, the continent's only individual G20 member, was not invited.",
+    "Tinubu thanked President Donald Trump for the invitation and for partnership against terrorism in parts of the continent, saying the support had given hope to the whole continent. He defended his reforms at home \u2014 the petrol subsidy removed completely and the naira floated to find its value \u2014 while conceding they had caused hardship.",
+    "His central argument was about the price of money. Reform at home is only half the equation, he said, because an entrepreneur in Lagos pays more than counterparts elsewhere because of the postcode; he called for reform of the international financial architecture to bring down the cost of capital and lift the weight of debt service from developing countries. Capital should be priced by performance, not by postcode, he said.",
+    "For Nigerians in Houston sending money home and weighing where to put it, the pitch matters in practical terms: minerals, rare earths, gas and digital services are the sectors Abuja is asking foreign and diaspora capital to enter, and Monday's speech was the sales case made in front of the world's largest economies."
+   ],
+   "src": "Reporting summarized from Punch and Channels Television, Dec. 14, 2026.",
+   "url": "https://globalnigerianews.com/index.php/2026/12/14/g20-summit-nigeria-wants-investment-not-charity-tinubu-tells-world-leaders/",
+   "audio": "https://audio.yeepost.com/tinubug20investment.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tinubug20investment.mp3"
+  },
+  "ghanaremitrules16": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Diaspora Practical \u00b7 Ghana \u00b7 Remittances",
+   "title": "Sending Money to Ghana Gets New Rules on Wednesday: Payout Agents Must Settle Through Banks, in Cedis, Within 24 Hours",
+   "dek": "The Bank of Ghana's new framework takes effect December 16 \u2014 transfer operators register with the central bank, approved agents pay out from designated accounts, and recipients cannot be charged fees beyond what the sender already paid.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Airport_City%2C_Accra_Ghana.jpg/960px-Airport_City%2C_Accra_Ghana.jpg",
+   "alt": "Airport City in Accra, Ghana (file photograph)",
+   "cap": "Airport City in Accra, Ghana (file photograph). Photograph: Fanti Salms, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The Bank of Ghana's new Guidelines for Inward Remittance Disbursement Agents, issued December 9, take effect on Wednesday, December 16, replacing the August 2025 rules, Ghana Guardian reported. International money transfer operators must now register directly with the central bank and settle through banks, while banks, enhanced payment firms and specialised deposit-taking institutions act as approved disbursement agents paying into bank accounts, mobile-money wallets and other approved electronic wallets.",
+    "The money trail is being fenced in. A non-bank agent may hold no more than three designated disbursement accounts, each with a different universal bank and kept separate from its other accounts; payouts may be funded only from the operator's settlement account, never from third-party cash or cheques, and the settlement bank must credit the cedi equivalent within 24 hours, converted at the day's prescribed rate. Any overdraft used for payouts must be repaid within 72 hours.",
+    "For families receiving money, two protections stand out: agents may not charge recipients fees beyond those the sender already paid, and all payouts must be made in Ghana cedis, with the agent as the first point of contact for complaints. Agents must file electronic returns to the Bank every Monday, keep transaction records for at least five years, run anti-money-laundering identification checks, and may not operate as both transfer operator and disbursement agent at the same time.",
+    "Existing partnerships must obtain a Bank of Ghana no-objection, and new applicants face a decision within 90 days of a complete application. For Ghanaians in Houston, the practical effect from Wednesday is a stricter, bank-settled chain between the app on their phone and the wallet or account at home \u2014 worth watching for any change in payout speed or the rate applied."
+   ],
+   "src": "Reporting summarized from Ghana Guardian, Dec. 14, 2026.",
+   "url": "https://ghanaguardian.com/bank-of-ghana-introduces-stricter-rules-for-remittance-payout-agents/",
+   "audio": "https://audio.yeepost.com/ghanaremitrules16.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaremitrules16.mp3"
+  },
+  "texascityisdaide": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "TEXAS CITY",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools \u00b7 Galveston County",
+   "title": "Caught on Classroom Video: A Texas City ISD Aide Is Charged After a 9-Year-Old in Special Education Was Slammed Onto a Desk, Deputies Say",
+   "dek": "Gloria Simmons, 57, was arrested December 11 on an injury-to-a-child charge with bond set at $20,000; the district says she was an instructional aide, is no longer employed, and is cooperating with law enforcement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Galveston%2C_Texas_%282024%29_-_42.jpg/960px-Galveston%2C_Texas_%282024%29_-_42.jpg",
+   "alt": "Galveston, Texas, in 2024 (file photograph)",
+   "cap": "Galveston, Texas, in 2024 (file photograph). Photograph: Another Believer, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "A former Texas City ISD instructional aide has been arrested on a felony injury-to-a-child charge after authorities say surveillance video showed her assaulting a 9-year-old student receiving special education services inside an elementary school classroom, FOX 26 Houston and KGTX 7 reported on Monday. Gloria Simmons, 57, was arrested December 11 by the Galveston County Sheriff's Office Fugitive Apprehension Division, and her bond was set at $20,000.",
+    "District administrators alerted the sheriff's Safe Schools unit, a school resource officer reviewed the footage, and the case went to the Major Crimes Unit. Investigators say the video shows Simmons taking an item from the child, the child hitting her on the head, and Simmons backhanding him and holding his head down beneath a desk; when he stood and struck her again, she allegedly struck him again, while another teacher intervened twice and escorted the child away.",
+    "The footage then shows the child returning to the desk for his item, and Simmons grabbing him by the arms and throat, slamming him onto the desk and pushing him to the floor, according to the sheriff's office. The student completed a forensic interview at the Child Advocacy Center of Galveston County, detectives presented their findings to the district attorney, and the charge was filed. Authorities have not named the school or said whether the child was injured.",
+    "Texas City ISD said Simmons was an instructional aide, not a teacher, is no longer employed by the district, and that it strongly condemns any abuse or mistreatment of a child and is fully cooperating. Charges are allegations, and a defendant is presumed innocent unless proven guilty in court."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KGTX 7, Dec. 14, 2026.",
+   "url": "https://fox26houston.com/news/texas-city-isd-special-education-teacher-allegedly-assaulted-9-year-old-student",
+   "audio": "https://audio.yeepost.com/texascityisdaide.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texascityisdaide.mp3"
+  },
   "theodorasexytour": {
    "time": "2:30 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 2:30 PM CST",
@@ -34734,6 +34838,10 @@
  },
  "lists": {
   "top": [
+   "eurwandaminingchief",
+   "tinubug20investment",
+   "ghanaremitrules16",
+   "texascityisdaide",
    "theodorasexytour",
    "congodialoguepact",
    "nigeriaacled15400",
@@ -36301,6 +36409,8 @@
    "envoys"
   ],
   "business": [
+   "ghanaremitrules16",
+   "tinubug20investment",
    "ghanaoilpalm500m",
    "somaliairlines35",
    "congorevenue14",
@@ -36502,6 +36612,7 @@
    "ford"
   ],
   "houston": [
+   "texascityisdaide",
    "houstonsouthloop15",
    "houstonariasreturn",
    "houstonhiringaudit",
@@ -36698,6 +36809,7 @@
    "foofighters"
   ],
   "world": [
+   "eurwandaminingchief",
    "jackyliangadultcharge",
    "ecowasbiometric2027",
    "nigeriaacled15400",
@@ -38665,6 +38777,10 @@
   "somaliairlines35": 1,
   "jackyliangadultcharge": 1,
   "ghanaoilpalm500m": 1,
-  "theodorasexytour": 1
+  "theodorasexytour": 1,
+  "eurwandaminingchief": 1,
+  "tinubug20investment": 1,
+  "ghanaremitrules16": 1,
+  "texascityisdaide": 1
  }
 }
