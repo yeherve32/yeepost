@@ -1,5 +1,155 @@
 {
  "articles": {
+  "mahamidyobe": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "YOBE STATE, NIGERIA",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Refugees \u00b7 Nigeria",
+   "title": "Ordered Out of Niger, 3,345 Mahamid Arabs Seek Protection Across the Border in Nigeria",
+   "dek": "Nigeria's Immigration Service said Monday it has documented 3,345 Mahamid Arab migrants across five areas of Yobe State after their reported expulsion from Niger, with state officials counting 4,784 arrivals from 736 households.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/Oasis_the_Sahel_in_Yobe_State_Nigeria_02.jpg",
+   "alt": "Sahel landscape in Yobe State, Nigeria",
+   "cap": "An oasis in the Sahel of Yobe State, Nigeria (file photograph). Photograph: Mr. Snatch, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigeria's Immigration Service confirmed Monday that thousands of Mahamid Arab migrants have crossed into Yobe State after being ordered out of neighbouring Niger. The service said it has so far profiled and documented 3,345 people who entered Nigeria seeking protection, most of them in Geidam, with 1,939 documented there, and in Yunusari, with 1,188. Smaller numbers were recorded in Nguru, Yusufari and Machina.",
+    "Spokesman Akinsola Akinlabi said preliminary investigations showed the migrants came seeking asylum after their expulsion by Nigerien authorities, who reportedly ordered members of the community to leave before December 31 and return to Chad, their country of origin. Yobe's emergency management agency had earlier counted 4,784 arrivals from 736 households, identifying them as Chadian nationals of Shuwa Arab extraction, some short of shelter, food and drinking water, with more than 200 households arriving as early as the first week of November.",
+    "The immigration service said Nigeria is obliged to provide humanitarian assistance under the 1951 Refugee Convention and its own 2022 refugees act, and that its Yobe command is working with the state government, the national refugees commission, the UN refugee agency and security agencies. It acknowledged residents' concerns over security and the movement of large numbers of foreign nationals, while reports have linked the expulsion to allegations against some community members, including arms trafficking."
+   ],
+   "src": "Reporting summarized from ThisDay, Dec. 14, 2026.",
+   "url": "https://thisday.com.ng/immigration-confirms-influx-of-expelled-mahamid-arabs-into-yobe/",
+   "audio": "https://audio.yeepost.com/mahamidyobe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamidyobe.mp3"
+  },
+  "texasfschools": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "Four Houston ISD Campuses on the State F List: Families at 272 Texas Schools Can Seek Transfers",
+   "dek": "The Texas Education Agency's final list names 272 F-rated campuses whose students may request transfers for 2027-28, including four in Houston ISD and 20 in Austin, with districts required to notify families by February 1.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bus_stop_outside_Lamar_High_School_%28Houston%29.jpg/960px-Bus_stop_outside_Lamar_High_School_%28Houston%29.jpg",
+   "alt": "Bus stop outside Lamar High School in Houston",
+   "cap": "A bus stop outside Lamar High School in Houston (file photograph). Photograph: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Families at 272 Texas public schools rated F in 2026 can ask to move their children to another school next year, under a final list the Texas Education Agency posted on December 11. A student at a listed campus may request a transfer to another campus in the same district or to another district under the state's Public Education Grant program, though receiving districts may accept or decline. Districts must notify families at listed schools by February 1, 2027.",
+    "Houston ISD, the state's largest district and under state control since 2023, has four campuses on the list. Austin ISD has 20, more than any other district, followed by Beaumont with 11 and San Antonio and Waco with eight each. The final count is two lower than the preliminary list, after Judson Middle School and Perez Elementary in Kingsville had their ratings changed on appeal.",
+    "In Austin, the list includes Burnet and Webb middle schools, where a majority of responding parents petitioned the state to close the campuses. Education Commissioner Mike Morath denied the district's appeals of those ratings on December 9, and under state guidance a board seeking a different outcome had to ask the commissioner by December 15, two days before Austin's next posted voting meeting. For Houston families weighing their options, the practical dates are the transfer request itself and the February 1 notice deadline."
+   ],
+   "src": "Reporting summarized from The Texas Dispatch, Dec. 14, 2026.",
+   "url": "https://thetexasdispatch.com/tea-public-education-grant-list-2027-28-272-campuses-austin-isd/",
+   "audio": "https://audio.yeepost.com/texasfschools.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasfschools.mp3"
+  },
+  "texasmuskreview": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Business",
+   "title": "Texas Gave Musk's Companies Nearly $1.9 Billion. The New Government Wants a Review",
+   "dek": "A Reuters review of state records found close to $1.9 billion in tax breaks and grants for Tesla and SpaceX over a decade, with about $145 million still pending, including $115 million for a Tesla solar plant planned west of Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/SpaceX_Starbase_launch_facility_%2851438071556%29.jpg/960px-SpaceX_Starbase_launch_facility_%2851438071556%29.jpg",
+   "alt": "SpaceX Starbase launch facility in South Texas",
+   "cap": "The SpaceX Starbase launch facility in South Texas (file photograph). Photograph: Lars Plougmann, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Elon Musk's companies have secured close to $1.9 billion in tax breaks and grants from Texas over the past decade, according to a Reuters review of state records published Monday. Now the incoming Democratic state government says it plans to review the financial incentives and regulatory privileges granted to Tesla and SpaceX, including pending tax breaks and the rules allowing SpaceX to close public beaches for rocket launches.",
+    "Most of the money is likely beyond reach: roughly $1.8 billion in incentives have already been finalized and could be difficult to unwind, while about $145 million remains pending. That pending share includes $115 million in tax breaks for a Tesla solar manufacturing facility planned west of Houston, which still requires approval from the state comptroller's office, and a $30 million grant from outgoing Governor Greg Abbott to lure the Terafab chipmaking factory, which has not yet been issued.",
+    "Musk contributed nearly $500 million to Republicans in the midterms, Reuters reported, and Governor-elect Gina Hinojosa accused him during the campaign of trying to buy the election, though she has since said Texas can have a strong working relationship with his companies on the state's terms. Mark Jones of Rice University in Houston warned Democrats must avoid pushing Musk so far that he invests elsewhere, a balance that matters for the Houston-area jobs tied to the pending solar plant."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 14, 2026.",
+   "url": "https://wdsm710.com/2026/12/14/texas-gave-musks-companies-1-9-billion-democrats-have-questions/",
+   "audio": "https://audio.yeepost.com/texasmuskreview.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasmuskreview.mp3"
+  },
+  "nigeriaoil1716": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Energy \u00b7 Nigeria",
+   "title": "Nigeria Pumps 1.716 Million Barrels a Day in November, Above Its OPEC Quota a Seventh Month",
+   "dek": "The petroleum regulator said Sunday that crude and condensate output rose 1.72 percent in November, with crude alone at 1.522 million barrels a day, even as the year remains about 60 million barrels short of the budget.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brunei_Pumpjack-1.jpg/960px-Brunei_Pumpjack-1.jpg",
+   "alt": "An oil pumpjack at work",
+   "cap": "An oil pumpjack (file photograph). Photograph: DeltaSquad833, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigeria produced an average of 1.716 million barrels a day of crude oil and condensate in November, up 1.72 percent on October, the upstream petroleum regulator NUPRC said on Sunday. Crude alone came to 1.522 million barrels a day, above the country's OPEC quota for a seventh straight month, a run of steadier output after years in which theft, outages and underinvestment kept production below target.",
+    "The improvement still leaves a gap: the year remains about 60 million barrels short of the budget, on Naira Energies' sums, a shortfall that matters for a federal budget built on oil revenue and for the foreign exchange that supports the naira. The official exchange rate stood at about 1,395 naira to the dollar on December 10, with gross reserves at $52.608 billion on December 9, down slightly from $52.783 billion a week earlier.",
+    "For the diaspora sending money home, the combination cuts both ways: stronger production supports the currency and government revenue, while cheaper petrol at home, with some stations selling at 1,130 naira a litre at the weekend, eases the cost of living for families receiving remittances. Brent crude rose 0.8 percent to about $85.5 a barrel in Asian trading Monday, adding a further tailwind if it holds."
+   ],
+   "src": "Reporting summarized from Naira Energies, Dec. 14, 2026.",
+   "url": "https://nairaenergies.com/news/energy-in-brief-2026-12-14/",
+   "audio": "https://audio.yeepost.com/nigeriaoil1716.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriaoil1716.mp3"
+  },
+  "ghanacontainers383": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Ghana",
+   "title": "383 Containers Still Missing: Ghana Recovers Most of the Power Equipment Left at Tema Port",
+   "dek": "Ghana's deputy energy minister told Parliament that of 2,626 containers of electricity company equipment left at Tema port, 2,105 have been recovered and 138 are held by National Security, but 383 remain untraced.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kwame_Nkrumah_Circle%2C_Accra%2C_Ghana_3.jpg/960px-Kwame_Nkrumah_Circle%2C_Accra%2C_Ghana_3.jpg",
+   "alt": "Kwame Nkrumah Circle in Accra, Ghana",
+   "cap": "Kwame Nkrumah Circle in Accra, Ghana (file photograph). Photograph: Oluniyi Ajao, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Ghana has recovered most of the electricity equipment that went missing at Tema port, but hundreds of containers are still unaccounted for. Deputy Energy Minister Richard Gyan-Mensah told Parliament that of 2,626 containers of Electricity Company of Ghana equipment left at the port, 2,105 have been recovered, 138 are held by National Security and 383 are still untraced, Adom Online reported Monday.",
+    "Gyan-Mensah said 24 people had been arrested over the alleged theft of ECG cables, in a case that has become a test of how seriously the government polices losses at state utilities. The missing equipment was meant for the power network, and every unrecovered container represents gear that households and businesses waiting for reliable electricity will not see.",
+    "The update came in a busy energy week for Ghana: the national gas company halted supply on Saturday after a fault at its Anokyi compressor station and restored it by 3 a.m. on Sunday. For Ghanaians abroad watching the cost of power at home, the container count is a concrete measure of whether the state can protect the equipment their families' bills are meant to pay for."
+   ],
+   "src": "Reporting summarized from Naira Energies and Adom Online, Dec. 14, 2026.",
+   "url": "https://nairaenergies.com/news/energy-in-brief-2026-12-14/",
+   "audio": "https://audio.yeepost.com/ghanacontainers383.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacontainers383.mp3"
+  },
+  "doralg20rooms": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "politics",
+   "kicker": "U.S. Politics \u00b7 G20",
+   "title": "Rooms at $400 to $900: World Leaders Pay to Stay at Trump's Own Resort for the G20",
+   "dek": "Many leaders attending this week's G20 summit are housed at the president's Doral resort outside Miami, CNN reported Monday, with the White House saying rooms are charged at cost and ethics watchdogs suing for the selection documents.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Miami%2C_Florida%2C_Skyline_2.jpg/960px-Miami%2C_Florida%2C_Skyline_2.jpg",
+   "alt": "Miami skyline",
+   "cap": "The Miami skyline (file photograph). Photograph: Wilfredo Rodr\u00edguez, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "World leaders gathering for this week's Group of 20 summit are meeting, and many are sleeping, at President Donald Trump's own luxury golf resort outside Miami. One foreign delegation official told CNN that room prices at Trump National Doral ranged between $400 and $900 depending on size, and the leaders of Argentina, Italy and Germany are among those housed at the property, while France's Emmanuel Macron elected not to stay there.",
+    "The White House said the resort would charge attendees at cost and not profit from the event, noting Doral was closed in the lead-up to the summit. That has not satisfied ethics watchdogs: Citizens for Responsibility and Ethics in Washington has sued for documents on how Miami was selected, calling it another instance of the president prioritizing his financial interests. Trump dismissed the concern on Sunday, saying there had been no backlash whatsoever.",
+    "The numbers behind the venue are large: financial disclosures show Doral brought in about $110 million in 2024 and about $122 million in 2025, while Mar-a-Lago, where Trump has also invited leaders to dinner, rose to $77.5 million in 2025. A Washington Post and ABC News poll before the midterms found two-thirds of Americans, including a third of Republicans, said Trump is using his office to enrich himself, a backdrop African delegations in Miami will hear as they negotiate trade and debt."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 14, 2026.",
+   "url": "https://www.cnn.com/2026/12/14/politics/trump-g20-florida-resort",
+   "audio": "https://audio.yeepost.com/doralg20rooms.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/doralg20rooms.mp3"
+  },
   "hisdstewardship": {
    "time": "8:00 AM CST",
    "stamp": "Dec 14, 2026 \u00b7 8:00 AM CST",
@@ -33766,6 +33916,12 @@
  },
  "lists": {
   "top": [
+   "mahamidyobe",
+   "texasfschools",
+   "texasmuskreview",
+   "nigeriaoil1716",
+   "ghanacontainers383",
+   "doralg20rooms",
    "hisdstewardship",
    "borderzeroreleases",
    "anzoralemfilm",
@@ -35008,6 +35164,7 @@
    "scotus"
   ],
   "politics": [
+   "doralg20rooms",
    "borderzeroreleases",
    "sarsouricevow",
    "ivankadeclinesun",
@@ -35293,6 +35450,8 @@
    "envoys"
   ],
   "business": [
+   "ghanacontainers383",
+   "nigeriaoil1716",
    "g20miamiopens",
    "nigeriamsme100bn",
    "nigeriacgt30",
@@ -35485,6 +35644,8 @@
    "ford"
   ],
   "houston": [
+   "texasmuskreview",
+   "texasfschools",
    "hisdstewardship",
    "rusktbclosure",
    "houstonicegrandjury",
@@ -35672,6 +35833,7 @@
    "foofighters"
   ],
   "world": [
+   "mahamidyobe",
    "israelinquiry",
    "gansuearthquake",
    "eritreaukretaliation",
@@ -37583,6 +37745,12 @@
   "anzoralemfilm": 1,
   "tayediggsfaith": 1,
   "gansuearthquake": 1,
-  "israelinquiry": 1
+  "israelinquiry": 1,
+  "mahamidyobe": 1,
+  "texasfschools": 1,
+  "texasmuskreview": 1,
+  "nigeriaoil1716": 1,
+  "ghanacontainers383": 1,
+  "doralg20rooms": 1
  }
 }
