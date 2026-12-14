@@ -1,5 +1,180 @@
 {
  "articles": {
+  "iomcameroondeportees": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "YAOUND\u00c9",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Deportations \u00b7 Cameroon",
+   "title": "The Safety Net Walks Away: UN Agency Ends Help for US Deportees Sent to Cameroon",
+   "dek": "The IOM says Cameroon failed to admit, document and care for third-country deportees from the United States as promised \u2014 leaving 34 people, 14 of them asylum seekers, in limbo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Centre_ville_Yaound%C3%A9_Cameroun.jpg/960px-Centre_ville_Yaound%C3%A9_Cameroun.jpg",
+   "alt": "Downtown Yaound\u00e9, Cameroon (file photograph)",
+   "cap": "Downtown Yaound\u00e9, Cameroon (file photograph). Photograph: Frederic PAPY, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The United Nations' migration agency is ending its assistance to people deported from the United States to Cameroon, saying the Cameroonian government failed to meet the basic conditions it had agreed to: formally admitting the deportees, giving them documents, allowing them to move freely and providing care. 'We do not take this decision lightly, but IOM cannot continue to provide support when the basic rights and conditions of the migrants we support are being denied,' the agency said. Cameroon had not immediately commented.",
+    "Cameroon agreed last year to accept people deported from the US who are citizens of other countries, one of at least a dozen such agreements with African nations under the Trump administration's immigration crackdown. Cameroon has received 60 third-country deportees on five flights, the most recent last month, according to the Third Country Deportation Watch tracker; 34 remain in the country, including 14 who have applied for asylum, their lawyer Alma David says. It was not clear who, if anyone, would replace the support the IOM had been offering.",
+    "For Houston's large Cameroonian community, the story lands close to home: the threat of removal to a third country \u2014 not even one's own \u2014 is now part of the pressure Washington applies, and rights groups count more than 25,000 people subjected to forcible third-country deportations so far. The IOM's withdrawal removes the one institution that was watching what happened after the flights landed."
+   ],
+   "src": "Reporting summarized from Al Jazeera, Dec. 14, 2026.",
+   "url": "https://tesson.pages.dev/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon",
+   "audio": "https://audio.yeepost.com/iomcameroondeportees.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iomcameroondeportees.mp3"
+  },
+  "tshisekedination1130": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 State of the Nation",
+   "title": "War, Ebola and the Cost of Living: Tshisekedi Faces Congress for the State of the Nation",
+   "dek": "President F\u00e9lix Tshisekedi addresses both chambers at the Palais du Peuple on Monday at 11:30 a.m. Kinshasa time, with the eastern war, the national dialogue and household prices at the top of the agenda.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/F%C3%A9lix_Tshisekedi_in_2026.10.28_%28cropped%29.jpg",
+   "alt": "President F\u00e9lix Tshisekedi (file photograph)",
+   "cap": "President F\u00e9lix Tshisekedi (file photograph). Photograph: Russian Presidential Executive Office, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi delivers his annual State of the Nation address on Monday, December 14, before the National Assembly and the Senate meeting in Congress at the Palais du Peuple in Kinshasa, starting at 11:30 a.m. local time and broadcast on RTNC. The address, required by Article 77 of the Constitution, is his eighth since taking office and comes just before the September parliamentary session closes on December 15.",
+    "The files awaiting him are heavy: the war in North and South Kivu, where FARDC troops still face the M23; the proposed inclusive national dialogue, whose preparatory committee is now led by Florentin Mokonda Bonza; and a Bundibugyo Ebola outbreak across eight provinces with more than 12,900 confirmed cases. Kinshasa's press also puts household economics at the centre \u2014 the price of bread, rice, maize, oil, transport and rent \u2014 alongside the 2027 budget, adopted in first reading at 58,722.69 billion francs, up 15.4 percent on 2026.",
+    "For Congolese in Houston, Monday's speech is the year's official account of the country they left and still support: what the government says about the east, about dialogue and about the cost of living will shape the conversations \u2014 and the remittances \u2014 of the months ahead. YEE Post will follow what the president actually announces."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Congo Inter and the Kinshasa press review, Dec. 14, 2026.",
+   "url": "https://www.reporter.cd/guerre-dans-lest-ebola-dialogue-national-et-vie-chere-les-principaux-dossiers-qui-attendent-felix-tshisekedi-au-congres-ce-lundi/",
+   "audio": "https://audio.yeepost.com/tshisekedination1130.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedination1130.mp3"
+  },
+  "houstonicegrandjury": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Immigration \u00b7 Courts",
+   "title": "No Charge, No Closure: Houston's Two ICE Cases Drift Into 2027",
+   "dek": "Prosecutors have presented the fatal shooting of Lorenzo Salgado Araujo to a grand jury whose term now runs into 2027, while the aggravated-assault case against an ICE agent awaits a January hearing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Downtown_Houston_and_Buffalo_Bayou.jpg/960px-Downtown_Houston_and_Buffalo_Bayou.jpg",
+   "alt": "Downtown Houston and Buffalo Bayou (file photograph)",
+   "cap": "Downtown Houston and Buffalo Bayou (file photograph). Photograph: Astronautilus, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Two high-profile confrontations involving Immigration and Customs Enforcement in the Houston area remain unresolved. The Houston Chronicle reported on December 13 that prosecutors had presented evidence to a grand jury following the fatal shooting of Lorenzo Salgado Araujo during an encounter with immigration officers in Houston's East End, but no charge had been announced as of December 11 \u2014 and the grand jury's term has been extended into 2027, leaving further action possible.",
+    "In the separate case, ICE agent Mario Alberto Morales has pleaded not guilty to an aggravated-assault charge connected to a vehicle incident involving Miguel Parra Hernandez. That case remains pending in Harris County district court, with a further hearing scheduled for January, while Parra Hernandez remains in ICE custody as immigration proceedings continue.",
+    "For Houston's immigrant neighbourhoods \u2014 African diaspora included \u2014 the two cases are a test of whether enforcement encounters that end in death or serious injury get a public accounting, and how long families must wait for one. For now, both answers are still pending."
+   ],
+   "src": "Reporting summarized from HeadlinesXtra and the Houston Chronicle, Dec. 13\u201314, 2026.",
+   "url": "https://headlinesxtra.com/2026/12/14/houston-two-ice-cases-grand-jury-morales-parra-hernandez-december-2026/",
+   "audio": "https://audio.yeepost.com/houstonicegrandjury.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonicegrandjury.mp3"
+  },
+  "beninotablesadf": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 North Kivu \u00b7 Security",
+   "title": "Farmers Leave Their Fields: Beni Notables Demand Tougher Operations as ADF Fighters Move Near Eringeti",
+   "dek": "Reports of suspected Allied Democratic Forces movements near Eringeti have pushed some farmers off their land, and local notables are pressing security forces for a wider response.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Route_principale_de_Beni.jpg/960px-Route_principale_de_Beni.jpg",
+   "alt": "The main road in Beni, North Kivu (file photograph)",
+   "cap": "The main road in Beni, North Kivu (file photograph). Photograph: Razdagger, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Notables in Beni territory are urging tougher military operations against armed groups after reports of suspected Allied Democratic Forces movements near Eringeti led some farmers to leave their fields temporarily, local sources say. The notables are pressing security forces for a wider response before the movements turn into attacks.",
+    "An abandoned field in North Kivu is not a pause; it is income, food and school fees lost in the same week. Farmers who depend on their plots cannot work them under threat, and every week away from the land deepens the hunger that armed groups then exploit.",
+    "The Eringeti reports sit inside the eastern crisis YEE Post follows in the Congo Briefing, where the ADF, the M23 front and an Ebola outbreak now overlap. For families in Houston with roots in Beni and Butembo, the question from home is the same as ever: who protects the road to the field?"
+   ],
+   "src": "Reporting summarized from The African Street Journal, Dec. 14, 2026.",
+   "url": "https://africanstreetjournal.com/cd/",
+   "audio": "https://audio.yeepost.com/beninotablesadf.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beninotablesadf.mp3"
+  },
+  "gospelrumbakinshasa": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Faith",
+   "title": "The Church Took the Guitar: Kinshasa Traces How Rumba Entered the Gospel",
+   "dek": "At a December 12 rumba conference in Kinshasa, Christian musicians' leader L\u00e9on Tshunza traced the genre's path into church repertoires \u2014 heritage carried by faith communities.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Choir_Singing_in_Worship.jpg/960px-Choir_Singing_in_Worship.jpg",
+   "alt": "A choir singing in worship (file photograph)",
+   "cap": "A choir singing in worship (file photograph, not the Kinshasa conference). Photograph: Johnnybam, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "On December 12, during a rumba conference in Kinshasa, L\u00e9on Tshunza, president of the Association of Christian Musicians of Congo, traced rumba's origins and its gradual adoption into some Christian repertoires. The account, distinct from the conference's programme announcement, highlights how faith communities have become carriers of local musical heritage.",
+    "It is a history Houston's Congolese churches live every Sunday: the guitar lines and call-and-response that once filled dance floors now fill sanctuaries, carrying the same memory in a different key. Rumba, recognised by UNESCO in 2021, survives because institutions \u2014 dance bands first, churches now \u2014 keep teaching it.",
+    "The same weekend in Kinshasa, gospel singer Christian Mukuna Nzembele sang for peace in the east at the Pitch ton projet final, a reminder that in Congo the line between concert, church and civic hope is thin \u2014 and that the music crosses it freely."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora and ACP, Dec. 14, 2026.",
+   "url": "https://cgdc-rdc.com/articles/74d13876-e404-4a9e-8af4-fc22557b387a?lang=en",
+   "audio": "https://audio.yeepost.com/gospelrumbakinshasa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gospelrumbakinshasa.mp3"
+  },
+  "nigeriacgt30": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Nigeria \u00b7 Markets",
+   "title": "A 30 Percent Tax on Gains: Renaissance Capital Warns Nigeria Could Lose $2 Billion in Foreign Inflows",
+   "dek": "Nigeria's capital gains tax, raised from 10 to 30 percent under the 2025 Tax Act, is the highest among African peers and could complicate the return to MSCI's Frontier Markets Index.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/2014_Tinubu_Square_Lagos_Nigeria_14640600637.jpg/960px-2014_Tinubu_Square_Lagos_Nigeria_14640600637.jpg",
+   "alt": "Tinubu Square, Lagos (file photograph)",
+   "cap": "Tinubu Square, Lagos (file photograph). Photograph: Jeremy Weate, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigeria risks losing about $2 billion in potential foreign equity investment over the medium term if it does not review its 30 percent capital gains tax, Renaissance Capital Africa has warned, saying the levy could complicate the country's planned return to the MSCI Frontier Markets Index. The tax raised the rate on corporate capital gains from 10 percent to 30 percent under the Nigeria Tax Act 2025, effective January 1, 2026.",
+    "At 30 percent, Nigeria's rate is the highest among five African economies compared \u2014 above South Africa's 21.6 percent, Ghana's 15 percent, Egypt's 10 percent and Kenya's zero. The government is targeting a return to the Frontier Markets Index and aims to open consultations with MSCI by June 2027; Renaissance expects a review could come in a new Finance Bill later in December, while still forecasting Nigerian equities to return about 20 percent in naira terms in 2027.",
+    "For Nigerians in Houston weighing investment back home \u2014 shares, land, a family business \u2014 the rate matters twice: once on what an asset earns, and again on whether foreign money stays deep enough to buy when they want to sell."
+   ],
+   "src": "Reporting summarized from BusinessDay, Dec. 14, 2026.",
+   "url": "https://businessday.ng/business-economy/article/nigerias-30-capital-gains-tax-threatens-2bn-foreign-inflows-as-dangote-seeks-rethink/",
+   "audio": "https://audio.yeepost.com/nigeriacgt30.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriacgt30.mp3"
+  },
+  "kinshasahealthcosts": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo \u00b7 Health \u00b7 Household Budgets",
+   "title": "Consultation, Tests, Medicines \u2014 Then the Bill: Kinshasa Patients Delay Care They Cannot Afford",
+   "dek": "High health costs in the capital strain household budgets, leaving some patients to postpone treatment because consultations, tests and medicines must be paid for first.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Pharmacy%2C_Medicine_Store%2C_DrugsBank.jpg/960px-Pharmacy%2C_Medicine_Store%2C_DrugsBank.jpg",
+   "alt": "A pharmacy medicine store (file photograph)",
+   "cap": "A pharmacy medicine store (file photograph, not Kinshasa). Photograph: ManzoorRph, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "High health costs are forcing some Kinshasa patients to delay care: consultations, medical tests and medicines strain household budgets, leaving people with limited incomes unable to pay for treatment when they need it, and postponing care instead.",
+    "In a city where care is largely paid out of pocket, the sequence is familiar to every family with relatives back home \u2014 a consultation fee, then laboratory tests, then a pharmacy bill, each step a decision about what else the household will not buy that week. Delay is rarely a choice; it is arithmetic.",
+    "It is also where diaspora money quietly enters the health system: the transfer from Houston that pays for a parent's tests or a child's medicine rarely appears in any budget, yet it is part of how Kinshasa actually gets treated. Monday's State of the Nation address will be heard, in part, against that bill."
+   ],
+   "src": "Reporting summarized from The African Street Journal, Dec. 14, 2026.",
+   "url": "https://africanstreetjournal.com/cd/",
+   "audio": "https://audio.yeepost.com/kinshasahealthcosts.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasahealthcosts.mp3"
+  },
   "fally49birthday": {
    "time": "4:00 AM CST",
    "stamp": "Dec 14, 2026 \u00b7 4:00 AM CST",
@@ -33117,6 +33292,13 @@
  },
  "lists": {
   "top": [
+   "iomcameroondeportees",
+   "tshisekedination1130",
+   "houstonicegrandjury",
+   "beninotablesadf",
+   "gospelrumbakinshasa",
+   "nigeriacgt30",
+   "kinshasahealthcosts",
    "fally49birthday",
    "abcbankreceivership",
    "bozarrumbabrussels",
@@ -34617,6 +34799,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriacgt30",
    "kribifuelterminal277",
    "abcbankreceivership",
    "nigeriareserves265",
@@ -34806,6 +34989,7 @@
    "ford"
   ],
   "houston": [
+   "houstonicegrandjury",
    "bayportdredge224",
    "tomballpower4600",
    "houstonmondaycoldwind",
@@ -34990,6 +35174,10 @@
    "foofighters"
   ],
   "world": [
+   "kinshasahealthcosts",
+   "beninotablesadf",
+   "tshisekedination1130",
+   "iomcameroondeportees",
    "ituriroadsreopen",
    "tshopocensus2027",
    "mahamaecowasaesdialogue",
@@ -35471,6 +35659,7 @@
    "rtxspark"
   ],
   "culture": [
+   "gospelrumbakinshasa",
    "bozarrumbabrussels",
    "fally49birthday",
    "beautifulnubiaalo",
@@ -36854,6 +37043,13 @@
   "bayportdredge224": 1,
   "kribifuelterminal277": 1,
   "drcwomenhandball4th": 1,
-  "ituriroadsreopen": 1
+  "ituriroadsreopen": 1,
+  "iomcameroondeportees": 1,
+  "tshisekedination1130": 1,
+  "houstonicegrandjury": 1,
+  "beninotablesadf": 1,
+  "gospelrumbakinshasa": 1,
+  "nigeriacgt30": 1,
+  "kinshasahealthcosts": 1
  }
 }
