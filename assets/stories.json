@@ -1,5 +1,180 @@
 {
  "articles": {
+  "ecowas82counterterror": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 West Africa \u00b7 ECOWAS",
+   "title": "$8.2 Million to Start, $481 Million a Year to Run: ECOWAS Puts Money Behind Its Counterterrorism Force",
+   "dek": "West African leaders in Abuja on Sunday committed $8.2 million to activate a regional counterterrorism force, with Nigeria urging member states to pay what they promised, Spyro News and Freela News report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/US_Navy_051015-F-5789F-040_Ghanaian_soldiers_run_to_their_positions_while_engaged_in_amphibious_operations_in_southwest_Ghana_during_the_West_African_Training_Cruise_%2706_%28WATC%29.jpg/960px-thumbnail.jpg",
+   "alt": "Ghanaian soldiers training in southwest Ghana (file photograph)",
+   "cap": "Ghanaian soldiers during training in southwest Ghana (file photograph). Photograph: U.S. Navy, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Economic Community of West African States used its 70th Ordinary Session in Abuja on Sunday to put a first figure on a long-discussed idea: the ECOWAS Commission committed $8.2 million to activate a regional counterterrorism force. Nigeria's President Bola Tinubu, represented by Vice-President Kashim Shettima, welcomed the pledge and urged member states to honour their own financial commitments so the force can actually function.",
+    "The gap between the pledge and the bill is the story. An ECOWAS management document published this year put the brigade's annual funding need at about $481.46 million, with full operational capability targeted for July 2027, and noted that only five member states had paid the relevant Community Levy contributions as of May. Military chiefs meeting in Dakar in November agreed an action plan to operationalise the force by December 2027.",
+    "Senegal's President Bassirou Diomaye Faye chaired the summit, and Commission President General Birame Diop named the brigade a core 2027 priority alongside border management. For West African families in Houston, the stakes are practical: terrorism, arms trafficking and maritime insecurity are the forces that push relatives to migrate and raise the cost of sending money and goods home."
+   ],
+   "src": "Reporting summarized from Spyro News and Freela News, Dec. 13, 2026.",
+   "url": "https://spyronews.com.ng/tinubu-urges-ecowas-leaders-to-activate-regional-anti-terrorism-force-as-bloc-commits-8-2m/",
+   "audio": "https://audio.yeepost.com/ecowas82counterterror.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowas82counterterror.mp3"
+  },
+  "rhodacameroonlimbo": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CAMEROON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration \u00b7 Third-Country Removals",
+   "title": "A Nurse's Scrubs, a Flight to Cameroon, and No Way Home: Rhoda's Case Reaches the Supreme Court's Shadow",
+   "dek": "Rhoda, born in Zimbabwe and living in North Dakota for decades, was deported by ICE to Cameroon, a country she has no ties to, NPR reports \u2014 as the Supreme Court weighs third-country removals.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cameroon_stamp_exit.jpg",
+   "alt": "A Cameroon exit stamp in a passport (file photograph)",
+   "cap": "A Cameroon exit stamp (file photograph). Photograph: Alexander Kaplunovsky, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Rhoda was still wearing her nursing scrubs when she was finally told to get off the plane in the middle of the night, shackled at the wrist, waist and feet for more than 24 hours. She had been taken from her job in North Dakota by ICE less than a week earlier and flown to Cameroon \u2014 thousands of miles from Zimbabwe, where she was born and where a US judge had found she would likely face harm if returned.",
+    "Her history is the kind Diaspora Practical readers know well. She fled sexual assault and domestic abuse as a teenager, won asylum in the United States, lost it on a technicality, and kept a protective order that let her work legally \u2014 her work permit runs to 2029 \u2014 but never get a green card. Her attorney, Mo Goldman, says people with such orders can work but cannot regularise their status.",
+    "NPR reports that most people sent to third countries arrive without ID or travel documents, and that the UN migration agency's food, hotel and medical help in Cameroon is temporary. ICE called third-country deportations an essential public safety tool and said immigrants receive due process; it confirmed Rhoda's deportation but would not answer questions about her case. The Supreme Court, which heard arguments last week, is expected to rule next summer."
+   ],
+   "src": "Reporting summarized from NPR via KWIT, Dec. 13, 2026.",
+   "url": "https://www.kwit.org/2026-12-13/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo",
+   "audio": "https://audio.yeepost.com/rhodacameroonlimbo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rhodacameroonlimbo.mp3"
+  },
+  "atikuprobe3officers": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PORT HARCOURT",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Nigeria \u00b7 2027 Elections",
+   "title": "'Remove Three Officers and Investigate': Rivers ADC Rejects the Police Denial Over Atiku's Rally",
+   "dek": "Nigeria's ADC on Sunday demanded an independent probe and the redeployment of three senior officers after alleged gunfire at Atiku Abubakar's Port Harcourt rally \u2014 allegations Rivers police say they have no report of, Spyro News reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Atiku_Abubakar-2010.jpg/960px-Atiku_Abubakar-2010.jpg",
+   "alt": "Atiku Abubakar in 2010 (file photograph)",
+   "cap": "Atiku Abubakar in 2010 (file photograph). Photograph: Atiku Abubakar, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Rivers State chapter of the African Democratic Congress on Sunday rejected the police command's denial of shooting and intimidation at Saturday's presidential campaign rally in Port Harcourt, and asked Inspector-General of Police Olatunji Disu to order an independent investigation. The party also wants three officers redeployed pending the outcome: ACP London Irikefe of MOPOL 56, ACP Promise Wosu of MOPOL 19, and CSP Masalachi of the C4I Tactical Team.",
+    "State chairman Dr Chukwudi Dimkpa alleged that gunshots were fired and tear gas deployed against leaders, members and supporters trying to reach the Adokiye Amiesimaka Stadium, and the national campaign council says armed men fired on Atiku Abubakar's convoy on Obiri-Ikwere Airport Road after trucks blocked the route. The council says it holds photographs and eyewitness accounts and wants deployment orders, duty rosters, radio logs, weapons records and ballistic evidence examined.",
+    "The Rivers State Police Command, through spokesperson ASP Agabe Blessing Kaborlo, maintains it received no report of an attack on Atiku or his entourage and found nothing to support the allegation. YEE Post reports both accounts as claims: no independent verification of the shooting has been published, and the test now is whether Force Headquarters opens the probe the ADC is demanding, weeks before the January 16, 2027 presidential vote."
+   ],
+   "src": "Reporting summarized from Spyro News and National.com.ng, Dec. 13, 2026.",
+   "url": "https://spyronews.com.ng/rivers-adc-challenges-police-over-rally-disruption-demands-probe-and-removal-of-three-officers/",
+   "audio": "https://audio.yeepost.com/atikuprobe3officers.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/atikuprobe3officers.mp3"
+  },
+  "ghanaoxygenwiawso": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SEFWI WIAWSO",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Ghana \u00b7 Health",
+   "title": "No More Oxygen Trucked From Kumasi: Western North Gets Its First Medical Oxygen Plant",
+   "dek": "Construction has begun on an 80 Nm3/h medical oxygen plant at Sefwi Wiawso Municipal Hospital, the first in Ghana's Western North Region, ready by the end of March 2027, The Statesman and Ghana Guardian report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Korle_Bu_5.jpg/960px-Korle_Bu_5.jpg",
+   "alt": "A hospital building in Ghana (file photograph)",
+   "cap": "A hospital in Ghana (file photograph). Photograph: ItzAbdullahi, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The Ghana Medical Trust Fund has begun construction of the first medical oxygen plant in the Western North Region, at Sefwi Wiawso Municipal Hospital. The 80 cubic-metres-per-hour Pressure Swing Adsorption plant makes oxygen from ordinary air on site, ending the hospital's long dependence on supplies transported from Kumasi \u2014 a journey that left staff racing against time in emergencies.",
+    "Contractor Rik Air's chief executive, Philip Creech-Jones, assured stakeholders the plant will be completed and ready for use by the end of March 2027. It is expected to serve the municipal hospital and nearby health centres, strengthening emergency and surgical care across the region. Fund administrator Adjoa Obuobia Darko-Opoku presented it as bringing life-saving care closer to home.",
+    "For Ghanaian families in Houston who fund relatives' hospital bills from abroad, oxygen is not an abstraction: it is the line item that decides whether a mother in labour or a father after a crash survives the night. A plant that produces it where patients are, rather than where trucks can reach, is the kind of infrastructure remittances cannot buy one family at a time."
+   ],
+   "src": "Reporting summarized from The Statesman Online and Ghana Guardian, Dec. 13, 2026.",
+   "url": "https://thestatesmanonline.com/gmtf-begins-construction-of-medical-oxygen-plant-in-sefwi-wiawso/",
+   "audio": "https://audio.yeepost.com/ghanaoxygenwiawso.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaoxygenwiawso.mp3"
+  },
+  "houstonlsu7663": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "Houston & Texas \u00b7 Basketball \u00b7 Toyota Center",
+   "title": "No. 1 Falls at Home: LSU Stuns Houston 76\u201363 at the Toyota Center",
+   "dek": "Brice Dessert scored 18 points as No. 14 LSU handed No. 1 Houston its first loss, 76\u201363, in Sunday's Texas Children's Hoopfest finale at Toyota Center, the Associated Press reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Houston_Cougars_vs_Valpo_Crusaders_CBI_2008.jpg/960px-Houston_Cougars_vs_Valpo_Crusaders_CBI_2008.jpg",
+   "alt": "Houston Cougars basketball in an earlier season (file photograph)",
+   "cap": "Houston Cougars basketball (file photograph). Photograph: BrianReading, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Houston's perfect season ended on its own floor on Sunday. No. 14 LSU beat the No. 1-ranked Cougars 76\u201363 in the finale of the Texas Children's Hoopfest at Toyota Center, in a matchup of two unbeaten teams. Brice Dessert scored 18 points and Michael Ruzic added 16 off the bench for LSU, now 11\u20130; Houston fell to 11\u20131.",
+    "The game turned after halftime. Houston led 35\u201334 at the break and had raced to an early 8\u20130 lead, but LSU outscored the Cougars 42\u201328 in the second half, shooting about 70 percent after the interval and building a 42\u201330 edge in points in the paint. A 16\u20132 run stretched a 54\u201351 lead to 70\u201353 with 6:18 left. Mercy Miller led Houston with 15 points.",
+    "It was LSU's fourth win over a No. 1 team in program history and its first in 20 years. For Houston fans \u2014 including the diaspora families who fill Toyota Center on December Sundays \u2014 the loss is a December lesson, not a March verdict: the Cougars' defence, rated the nation's best, met a team that simply would not miss."
+   ],
+   "src": "Reporting summarized from the Associated Press via TSN and LSU Sports, Dec. 13, 2026.",
+   "url": "https://www.tsn.ca/ncaa/article/no-14-lsu-knocks-off-top-ranked-houston-76-63-in-a-matchup-of-unbeaten-teams/",
+   "audio": "https://audio.yeepost.com/houstonlsu7663.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonlsu7663.mp3"
+  },
+  "ghanacredit372": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "Business & Economy \u00b7 Ghana \u00b7 Banking",
+   "title": "Credit Is Back in Ghana: Private Lending Jumps 37.2 Percent to GH\u00a2135.7 Billion",
+   "dek": "Bank credit to Ghana's private sector rose 37.2 percent in the year to October, to GH\u00a2135.70 billion, as lending rates fell and bad loans dropped to 13.1 percent, Bank of Ghana data reported Sunday show.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/New_Ecobank_Ghana_Head_Office_in_Accra.jpg/960px-New_Ecobank_Ghana_Head_Office_in_Accra.jpg",
+   "alt": "A bank head office in Accra, Ghana (file photograph)",
+   "cap": "A bank head office in Accra (file photograph). Photograph: Fkoku, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Ghanaian businesses are borrowing again. Nominal bank credit to the private sector reached GH\u00a2135.70 billion at the end of October 2026, up GH\u00a236.78 billion \u2014 37.2 percent \u2014 from GH\u00a298.92 billion a year earlier, according to Bank of Ghana data reported on Sunday. After inflation, real growth was 30.0 percent, against 5.4 percent the year before.",
+    "The terms improved as the volume grew. The average lending rate fell from 22.22 percent to 15.79 percent, and the non-performing loan ratio dropped from 19.5 percent to 13.1 percent. The central bank's governor has told banks the pace is not inflationary because lending is expanding from a very low base after years of real contraction; private credit is still only about 8.5 percent of GDP.",
+    "For the diaspora, cheaper credit at home changes the arithmetic of every family project \u2014 the shop, the plot, the school fees \u2014 that Houston wages have carried alone. It also carries a warning the data make plain: credit growing this fast, from this low a base, is where tomorrow's bad loans are born if underwriting slips."
+   ],
+   "src": "Reporting summarized from Ghana Guardian and NewsBoulevard, citing Bank of Ghana data, Dec. 13, 2026.",
+   "url": "https://ghanaguardian.com/ghana-private-sector-credit-rises-37-2-to-gh%c2%a2135-70bn-in-october-2026/",
+   "audio": "https://audio.yeepost.com/ghanacredit372.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacredit372.mp3"
+  },
+  "kenyaincitementyouth": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KERICHO",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Kenya \u00b7 2027 Elections",
+   "title": "'We Will Hold the Leaders, Not the Youth': Kenya Warns Politicians Over Incitement",
+   "dek": "Kenya's government spokesperson Charles Owino warned Sunday that political leaders, not the young people they recruit, will be held responsible for incitement as the August 2027 election approaches, DiraTV reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/KER_-_Street_scene_in_central_Kericho%2C_Kenya%2C_2012.jpg/960px-KER_-_Street_scene_in_central_Kericho%2C_Kenya%2C_2012.jpg",
+   "alt": "A street scene in central Kericho, Kenya (file photograph)",
+   "cap": "Central Kericho, Kenya (file photograph). Photograph: Josep M. Gracia, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Kenya's government used a church thanksgiving service in Kericho County on Sunday to draw a line ahead of the 2027 election: political leaders who incite young people to violence will be held personally responsible, rather than the youth they recruit. Government Spokesperson Charles Owino spoke at AIC Chebigen during a thanksgiving ceremony for General Service Unit Commandant Johana Tonui.",
+    "Deputy Inspector General of Police Eliud Lagat added the other half of the message, cautioning young people against letting politicians use them to cause chaos and warning that anyone involved in criminal activity will be held personally accountable. The electoral commission has set the general election for 10 August 2027.",
+    "For Kenyan families in Houston, election-season violence is not foreign news; it is the phone call that decides whether a parent travels home, whether a business survives, whether remittances become rescue money. A state that promises to pursue the inciter instead of the recruited is making a testable claim \u2014 and the campaign months ahead will test it."
+   ],
+   "src": "Reporting summarized from DiraTV, Dec. 13, 2026.",
+   "url": "https://diratv.com/story/govt-warns-political-leaders-against-inciting-youth-as-kenya-enters-election-period",
+   "audio": "https://audio.yeepost.com/kenyaincitementyouth.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaincitementyouth.mp3"
+  },
   "popeleocardinalsangola": {
    "time": "9:00 PM CST",
    "stamp": "Dec 13, 2026 \u00b7 9:00 PM CST",
@@ -32067,6 +32242,13 @@
  },
  "lists": {
   "top": [
+   "ecowas82counterterror",
+   "rhodacameroonlimbo",
+   "atikuprobe3officers",
+   "ghanaoxygenwiawso",
+   "houstonlsu7663",
+   "ghanacredit372",
+   "kenyaincitementyouth",
    "popeleocardinalsangola",
    "jeuxkinshasa3000",
    "nzeteekaukaban",
@@ -33241,6 +33423,7 @@
    "scotus"
   ],
   "politics": [
+   "rhodacameroonlimbo",
    "sanohminnesotareturn",
    "iceselfdeport3000",
    "mamdanimilwaukeesilence",
@@ -33520,6 +33703,7 @@
    "envoys"
   ],
   "business": [
+   "ghanacredit372",
    "sunkinglagosfire13000",
    "stanbicrenminbi24h",
    "kenyapowertoken1bn",
@@ -33882,6 +34066,10 @@
    "foofighters"
   ],
   "world": [
+   "kenyaincitementyouth",
+   "ghanaoxygenwiawso",
+   "atikuprobe3officers",
+   "ecowas82counterterror",
    "paulmartindies88",
    "nzeteekaukaban",
    "popeleocardinalsangola",
@@ -34283,6 +34471,7 @@
    "world1"
   ],
   "sports": [
+   "houstonlsu7663",
    "texanscommanders2219",
    "sundownspsgfinal",
    "afcon2027threeceremonies",
@@ -35678,6 +35867,13 @@
   "houstongasstationmonday": 1,
   "stanbicrenminbi24h": 1,
   "sunkinglagosfire13000": 1,
-  "paulmartindies88": 1
+  "paulmartindies88": 1,
+  "ecowas82counterterror": 1,
+  "rhodacameroonlimbo": 1,
+  "atikuprobe3officers": 1,
+  "ghanaoxygenwiawso": 1,
+  "houstonlsu7663": 1,
+  "ghanacredit372": 1,
+  "kenyaincitementyouth": 1
  }
 }
