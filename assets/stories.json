@@ -1,5 +1,161 @@
 {
  "articles": {
+  "usvisareview44274": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "Diaspora Practical · Immigration · Visas",
+   "title": "44,274 Refused Visas Must Be Looked at Again: A U.S. Court Gives the State Department Until March 19",
+   "dek": "A federal judge has ordered Washington to re-adjudicate immigrant visa applications refused under a suspension that covered Congo, Nigeria, Ghana and 72 other countries — with weekly progress reports starting December 21.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Myanmar_passport_stamp_Tachileik_e-visa_in_1.jpg/960px-Myanmar_passport_stamp_Tachileik_e-visa_in_1.jpg",
+   "alt": "A visa stamp in a passport (file photograph)",
+   "cap": "A visa stamp in a passport (file photograph). Photograph: Slleong, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "Families in Houston waiting on relatives in Kinshasa, Lagos or Accra have a date to watch. A United States federal court has ordered the Department of State to take all reasonable steps to reconsider 44,274 immigrant visa applications that were refused under a suspension policy affecting nationals of 75 countries, Vanguard News reported on Monday. The order, issued December 9 by Judge Jeannette A. Vargas of the U.S. District Court for the Southern District of New York, sets March 19, 2027 as the deadline to complete the reconsideration.",
+    "The African countries covered include the Democratic Republic of Congo, the Republic of Congo, Nigeria, Ghana, Cameroon, Côte d'Ivoire, Senegal, Ethiopia, Eritrea, Liberia, Sierra Leone, Rwanda, Uganda, Tanzania, Togo, Egypt, Libya, Morocco, Algeria, Tunisia, Guinea, The Gambia, Cape Verde, Somalia, South Sudan and Sudan. The suspension, announced January 14, 2026 and effective January 21, halted immigrant visa issuance over concerns applicants might depend on public benefits. On August 21, Judge Vargas ruled the policy unlawful and beyond the State Department's statutory authority, vacating refusals based solely on it.",
+    "Progress so far has been slow. Figures submitted by the U.S. government show only 6,106 of the 44,274 applications had been reconsidered as of December 3, leaving 38,168 outstanding; of those reviewed, 3,932 were approved for visa issuance and 2,174 were refused again after fresh assessment. The court now requires weekly progress reports beginning December 21, stating how many applications were reconsidered, approved or refused.",
+    "The order is not a guarantee of a visa. Consular officers are not compelled to approve any application, and the directive covers only immigrant visas refused solely under the vacated policy — not tourist or other non-immigrant visas. The case was brought by the Catholic Legal Immigration Network and other plaintiffs. For diaspora families separated by the suspension, the practical meaning is narrower but real: a refused file must be opened again, judged under the ordinary immigration law, and counted in public every week until March."
+   ],
+   "src": "Reporting summarized from Vanguard News, Dec. 14, 2026.",
+   "url": "https://globalnigerianews.com/index.php/2026/12/14/nigeria-74-other-countries-get-fresh-hope-as-us-court-orders-visa-review-full-list/",
+   "audio": "https://audio.yeepost.com/usvisareview44274.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/usvisareview44274.mp3"
+  },
+  "houstonariasreturn": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston · Diaspora Practical · Immigration",
+   "title": "Ordered Back by a Judge: A Houston Mother Returned From Nicaragua, Was Detained Again on Arrival, Then Released",
+   "dek": "Marcela Linda Arias lived in Houston nearly 15 years before she was deported in June. A federal judge ordered the government to bring her back — and ICE detained her again when she landed in Texas.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Houston_texas_usa_skyline.jpg/960px-Houston_texas_usa_skyline.jpg",
+   "alt": "The Houston skyline (file photograph)",
+   "cap": "The Houston skyline (file photograph). Photograph: Leeannoneal, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "A Houston mother deported to Nicaragua in June is back in Texas after a federal judge ordered the government to return her, the Houston Chronicle reported on Monday. Marcela Linda Arias, who had lived in Houston for nearly 15 years, flew back in late November on parole granted after the court's order — and was detained by U.S. Immigration and Customs Enforcement on arrival before being released. She is now waiting for an immigration judge to determine the next steps in her case.",
+    "Arias is a survivor of domestic abuse, according to the Chronicle. Her attorney, Javier Rivera, said she was deported while her motion to reopen her immigration case as a survivor was still pending, and argued that ICE ignored the pending motion and a stay on her removal. In September, U.S. District Judge David Hittner ruled she would suffer irreparable harm if she was not returned and ordered the government to bring her back to the United States.",
+    "The return was not simple. Rivera said Arias's passport was retained by ICE, leaving her stranded in Central America; after she reapplied for a passport, she flew back to Texas in late November and was immediately detained by ICE agents before her release. An ICE spokesperson told the Chronicle that Arias was granted a reprieve on her deportation only after she had been sent back to Nicaragua, that the agency complied with the law, and cited a prior conviction connected to an adult entertainment business.",
+    "Rivera said her case should end with authorities canceling her order of removal, the Chronicle reported. For Houston's immigrant families, the case is a measure of how much can turn on a pending motion: a deportation carried out while a survivor's request was still before the court, a judge's order to undo it, and a second detention at the airport on the way home."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle via GSM Global News, Dec. 14, 2026.",
+   "url": "https://gsmglobalnews.com/article/d20261214-ariasreturn1.html",
+   "audio": "https://audio.yeepost.com/houstonariasreturn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonariasreturn.mp3"
+  },
+  "congorevenue14": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "Congo Briefing · Business · Public Finances",
+   "title": "Revenue Up 14 Percent, Growth at 5.2: Tshisekedi Promises to Double the State's Take by 2028",
+   "dek": "In his State of the Nation address, Congo's president put public revenue near 27,195 billion Congolese francs through October and gave Prime Minister Suminwa three months to present an execution calendar.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Banknote_Processing_in_the_Central_Bank_of_Democratic_Republic_of_the_Congo.jpg/960px-Banknote_Processing_in_the_Central_Bank_of_Democratic_Republic_of_the_Congo.jpg",
+   "alt": "Banknote processing at the Central Bank of the Democratic Republic of Congo (file photograph)",
+   "cap": "Banknote processing at the Central Bank of the Democratic Republic of Congo (file photograph). Photograph: SchmiAlf, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "Congo's public revenue rose 14 percent year on year to nearly 27,195 billion Congolese francs through the end of October 2026, President Félix Tshisekedi told both chambers of Parliament meeting in Congress on Monday, in his annual State of the Nation address in Kinshasa. He reaffirmed his ambition to double the state's current revenue by 2028 and to lift domestic revenue to 13 percent of gross domestic product, Le Potentiel, RDC Eco and EcoMine reported.",
+    "The president cited Central Bank of Congo projections of 5.2 percent GDP growth in 2026, above the sub-Saharan African average and carried largely by the extractive sector, with international reserves evaluated at $7.5 billion and annual inflation at 9.6 percent. On December 4, the U.S. dollar traded at 2,258 Congolese francs on the interbank market against 2,331 on the parallel market. Tshisekedi acknowledged that the macroeconomic performance has not yet translated enough into better living conditions for Congolese households.",
+    "He credited the revenue rise to reforms in force since January 1: direct tax reform, the generalization of the standardized invoice, the dematerialization of payments, and a one-stop shop for collaboration conventions. In mining, he confirmed copper production above 3.8 million tonnes for the year and the suspension of cobalt exports since November 30, and restated the goal of moving away from exporting raw materials toward local processing that creates added value, including a battery industry in Greater Katanga. Agriculture, with a project portfolio estimated at $1.3 billion, is to cut dependence on food imports.",
+    "The address set five priorities for 2027 and 2028 — restoring peace and state authority across the territory, transforming the economy and protecting purchasing power, and accelerating major infrastructure among them — and placed Prime Minister Judith Suminwa's government under an obligation of results, with a calendar for executing priority reforms and projects expected before the end of the first quarter of 2027. The 2027 finance bill adopted by the National Assembly, at nearly 58,723 billion Congolese francs, gives priority to national defense, social policy and structuring investment."
+   ],
+   "src": "Reporting summarized from Le Potentiel, RDC Eco and EcoMine, Dec. 14, 2026.",
+   "url": "https://lepotentiel.cd/2026/12/14/2603506/",
+   "audio": "https://audio.yeepost.com/congorevenue14.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congorevenue14.mp3"
+  },
+  "ghanalgbtqbillagain": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "world",
+   "kicker": "Africa · Ghana · Parliament",
+   "title": "Passed Again: Ghana's Parliament Sends the Anti-LGBTQ+ Bill Back to President Mahama",
+   "dek": "MPs approved the revised Human Sexual Rights and Family Values Bill at third reading on Monday, weeks after rescinding their May vote over drafting errors. It becomes law only if the president assents.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/Parliament_House_%28State_House%29_%E2%80%93_Parliament_of_Ghana.jpg",
+   "alt": "Parliament House, Accra (file photograph)",
+   "cap": "Parliament House, Accra (file photograph). Photograph: Wgsohne, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "Ghana's Parliament on Monday passed the revised Human Sexual Rights and Family Values Bill, 2025 — widely known as the anti-LGBTQ+ bill — at its third reading, clearing the way for it to be sent to President John Dramani Mahama for assent, Ghanaian media reported. Speaker Alban Bagbin announced the result of a voice vote, declaring the bill duly read the third time and passed.",
+    "It is the second passage this year. Parliament first approved the bill on May 29, 2026, then rescinded that decision on November 10 after inconsistencies were found between amendments agreed by MPs and the version produced by parliamentary drafters. A second consideration stage was completed on December 1, revising sentencing provisions and penalty-unit calculations to align them with existing legislation. An earlier version passed by the previous Parliament in February 2024 expired without presidential assent.",
+    "Under the revised text, people who identify as LGBTQ+ face a fine of 250 to 750 penalty units, a prison sentence of two to three years, or both. Forming, organising, operating or registering an LGBTQ+ group carries three to five years, rising to six to ten years where children are involved, and using threats, intimidation or inducement to procure prohibited sexual activity carries a fine of 50 to 750 penalty units, three months to three years in prison, or both. The revised bill adds exemptions for lawyers, journalists, media organisations and medical professionals acting in their professional duties.",
+    "The bill is not yet law. Under Article 106 of Ghana's Constitution, President Mahama must inform the Speaker within seven days of receiving it whether he assents or declines, unless he consults the Council of State. For Ghanaians at home and in the diaspora, the decision now sits with one man in Accra."
+   ],
+   "src": "Reporting summarized from Ghana Guardian, The Herald Ghana and 3News reporting, Dec. 14, 2026.",
+   "url": "https://ghanaguardian.com/ghana-parliament-passes-revised-lgbtq-bill-and-sends-it-to-president-mahama/",
+   "audio": "https://audio.yeepost.com/ghanalgbtqbillagain.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanalgbtqbillagain.mp3"
+  },
+  "houstonsouthloop15": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston · Police · South Loop East",
+   "title": "A Chase on the South Loop Ends With Police Shooting a 15-Year-Old in the Legs",
+   "dek": "Houston officers pursued a Kia they say was stolen for about two minutes early Monday. A 19-year-old was taken into custody, and body-camera video is due within 30 days.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Houston_Police_Mounted_Patrol_at_2026_St_Patrick%27s_Day_Parade_D3X_3997.jpg/960px-Houston_Police_Mounted_Patrol_at_2026_St_Patrick%27s_Day_Parade_D3X_3997.jpg",
+   "alt": "Houston police officers on patrol (file photograph)",
+   "cap": "Houston police officers on patrol (file photograph). Photograph: Euthman, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "Houston police shot a 15-year-old boy in the legs during a foot pursuit on the South Loop East service road early Monday, after a chase of about two minutes involving a Kia police say was stolen, FOX 26 Houston reported. A second suspect, a 19-year-old man, was taken into custody.",
+    "Southeast patrol officers spotted the black Kia being driven erratically along the South Loop East service road near the Gulf Freeway at around 12:09 a.m., with two males inside, according to the reporting. The pursuit ended in the 3800 block of the service road, where the teenager was shot in the lower extremities during the foot chase and taken to a hospital.",
+    "Houston Police Assistant Chief James Skelton briefed reporters at the scene. The two officers involved were a rookie officer and a two-year veteran, according to Assistant Chief Skelton. Body-camera video of the shooting is due to be released within 30 days under department policy.",
+    "Neither the teenager nor the 19-year-old taken into custody was identified in the initial reporting. The shooting is the latest in a run of overnight incidents involving teenagers on Houston roads this month, and the department's account will be tested against the body-camera footage when it is released."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 14, 2026.",
+   "url": "https://dailyletter.us/video/houston-police-shoot-15-year-old-after-chase-ends-on-south-loop-east",
+   "audio": "https://audio.yeepost.com/houstonsouthloop15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonsouthloop15.mp3"
+  },
+  "sarkodieecobank150": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 14, 2026 · 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "culture",
+   "kicker": "Culture · Music · Ghana",
+   "title": "'A Win for the Culture': Sarkodie Beats Ecobank Over a Lookalike in Its Advert, GH¢150,000 Awarded",
+   "dek": "Accra's High Court ruled the bank breached the law by using a man resembling the rapper in its anti-fraud campaign without his consent — GH¢100,000 in damages and GH¢50,000 in costs.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Sarkodie.jpg",
+   "alt": "Sarkodie (file photograph)",
+   "cap": "Sarkodie (file photograph). Photograph: Ameyaw Debrah, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF · Dec 14, 2026",
+   "body": [
+    "Ghanaian rapper Sarkodie, born Michael Owusu Addo, has won a High Court judgment against Ecobank Ghana over an advertising campaign that used a man who looks like him, Ghanaian media reported on Monday. The Commercial Division of the High Court in Accra awarded him GH¢100,000 in damages and GH¢50,000 in legal costs — GH¢150,000 in total — after ruling that the bank's use of his likeness breached the Protection Against Unfair Competition Act, 2000 (Act 589).",
+    "The dispute goes back to Ecobank's 2025 anti-fraud campaign, dubbed #ItsGivingScam, which featured a bearded man in dark sunglasses, a denim jacket and a red shirt beside the message 'Looks can be deceiving.' Sarkodie filed suit on March 25, 2025, arguing the advert falsely implied he had endorsed the bank's products and campaign without his permission. He was represented by lawyer Bobby Banson of the Robert Smith Law Group.",
+    "Sarkodie announced the ruling himself in a post on X on Monday, December 14, calling the outcome a win for the culture. Ecobank Ghana had not commented publicly by Monday afternoon, the full written judgment has not been published, and the bank has not said whether it will appeal, according to the reporting.",
+    "For African artists whose faces sell products from Accra to Houston, the judgment draws a line with money attached: a lookalike close enough to borrow a star's fame is close enough to break the law, at least in Ghana's courts."
+   ],
+   "src": "Reporting summarized from Ghana Weekend, The Herald Ghana and GhanaWeb reporting, Dec. 14, 2026.",
+   "url": "https://ghanaweekend.com/2026/12/14/sarkodie-wins-gh%c2%a2150000-court-judgment-against-ecobank-over-lookalike-advert/",
+   "audio": "https://audio.yeepost.com/sarkodieecobank150.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sarkodieecobank150.mp3"
+  },
   "drcpausefrnreply": {
    "time": "12:00 PM CST",
    "stamp": "Dec 14, 2026 · 12:00 PM CST",
@@ -34391,6 +34547,12 @@
  },
  "lists": {
   "top": [
+   "usvisareview44274",
+   "houstonariasreturn",
+   "congorevenue14",
+   "ghanalgbtqbillagain",
+   "houstonsouthloop15",
+   "sarkodieecobank150",
    "drcpausefrnreply",
    "tshisekedifreeschool78",
    "aldinebackpackban",
@@ -35945,6 +36107,7 @@
    "envoys"
   ],
   "business": [
+   "congorevenue14",
    "nigeriaremit38bn",
    "ghanagrowth69",
    "drceurobond125",
@@ -36143,6 +36306,8 @@
    "ford"
   ],
   "houston": [
+   "houstonsouthloop15",
+   "houstonariasreturn",
    "houstonhiringaudit",
    "aldinebackpackban",
    "houstonhomeprices312",
@@ -36337,6 +36502,8 @@
    "foofighters"
   ],
   "world": [
+   "ghanalgbtqbillagain",
+   "usvisareview44274",
    "mahamaauchair2027",
    "tshisekedifreeschool78",
    "drcpausefrnreply",
@@ -36839,6 +37006,7 @@
    "rtxspark"
   ],
   "culture": [
+   "sarkodieecobank150",
    "headies2026canada",
    "burnaindiafirst",
    "tayediggsfaith",
@@ -38283,6 +38451,12 @@
   "aldinebackpackban": 1,
   "nigeriaremit38bn": 1,
   "houstonhiringaudit": 1,
-  "mahamaauchair2027": 1
+  "mahamaauchair2027": 1,
+  "usvisareview44274": 1,
+  "houstonariasreturn": 1,
+  "congorevenue14": 1,
+  "ghanalgbtqbillagain": 1,
+  "houstonsouthloop15": 1,
+  "sarkodieecobank150": 1
  }
 }
