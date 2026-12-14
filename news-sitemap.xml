@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=tshisekediballot</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Power Is Won at the Ballot Box, Not by Arms&#x27;: Tshisekedi Warns Those Marching With a Foreign Army</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=g20miamiopens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-06:00</news:publication_date>
+      <news:title>Africa at the Table, South Africa Outside the Room: The G20 Opens in Miami With Nigeria and Kenya as Guests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ecowas82mforce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-06:00</news:publication_date>
+      <news:title>$8.2 Million Toward a Regional Force: ECOWAS Puts Money Behind Its Counter-Terrorism Plan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=eritreaukretaliation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-06:00</news:publication_date>
+      <news:title>Visas for Visas: Eritrea Warns Britain It Will Answer Restrictions in Kind Over Deportations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rusktbclosure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T07:00:00-06:00</news:publication_date>
+      <news:title>No School Monday in Rusk: A Possible Tuberculosis Case Closes Every Campus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=drcsouthamericans</loc>
     <news:news>
       <news:publication>
@@ -3288,94 +3343,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
       <news:title>I Only Love You: Fally Ipupa Unveils the Desert Video for &#x27;Je N&#x27;aime Que Toi&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kibirizisange</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Night Shelling at Kibirizi: The Fight for the Hills Above Sange Tests Congo&#x27;s Last Line Before Uvira</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fdlrkitona</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>No Camp at Kitona: Kigali Rejects Kinshasa&#x27;s FDLR Plan and Calls It Disinformation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mcccongo</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Washington Opens a Reform Door for Congo: MCC Picks Kinshasa for a Threshold Program, With $30 Million to $40 Million Envisaged</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kongooil34</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Four Million Out of Thirty-Four: Congo&#x27;s Oil Province Says the Money It Was Owed Never Arrived</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congoprocure</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Ten Days, Then Silence Means Yes: Congo&#x27;s Parliament Takes Up a Procurement Law Built to End the Waiting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=zozoidentite</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>One Album, the Whole Top Four: Zozo Machine&#x27;s IDENTITE Takes Over Kinshasa&#x27;s Chart on Day One</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=jamhurirains</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Rain Over Nyayo: Kenya Grounds Its 44-Aircraft Jamhuri Display and Cancels the Music</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=warriitakpe</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T07:00:00-06:00</news:publication_date>
-      <news:title>Three Days After the Trains Came Back, Nigeria Suspends the Warri–Itakpe Line Again</news:title>
     </news:news>
   </url>
 </urlset>
