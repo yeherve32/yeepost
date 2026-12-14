@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=minembwekinshasakigali</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>One Pause, Two Stories: Kinshasa and Kigali Split in Public Over Minembwe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonhailgolfball</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>Golf Balls Over Katy: Sunday&#x27;s Storms Drop 1.75-Inch Hail on Northwest Houston</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=osunbusambush</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>A Bus Stopped on a Bad Road: One Dead, Others Taken in Osun Ambush</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanausaid45</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>The 45 Percent Hole: USAID&#x27;s Exit Leaves Ghana&#x27;s Family Planning Short</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyapowertoken1bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>Borrow the Light, Fight the Tender: Kenya Power&#x27;s Token Loans Hit a Legal Wall</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=capeflats32</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>Christmas Under Crossfire: At Least 32 Dead as Cape Flats Gangs Fight for Turf</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=yemialadeawilobata</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T20:00:00-06:00</news:publication_date>
+      <news:title>&#x27;My Beautiful Daughter&#x27;: Yemi Alade and Awilo Longomba Reunite in Bata</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=nigeriahoustonconsulate</loc>
     <news:news>
       <news:publication>
