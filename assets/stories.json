@@ -1,5 +1,205 @@
 {
  "articles": {
+  "drcsouthamericans": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Deportations \u00b7 Congo",
+   "title": "Sent to Congo, Pressed to Go Home: South Americans Deported From the US Say They Have No Real Choice",
+   "dek": "Fifteen South American migrants and asylum seekers deported from the United States to the Democratic Republic of Congo say they are being pressed to return to countries they fled.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/View_of_Kinshasa%2C_with_Pool_de_Malebo_on_the_Congo_River_in_the_background.jpg/960px-View_of_Kinshasa%2C_with_Pool_de_Malebo_on_the_Congo_River_in_the_background.jpg",
+   "alt": "View of Kinshasa with the Congo River behind it (file photograph)",
+   "cap": "View of Kinshasa, with Pool de Malebo on the Congo River in the background (file photograph). Photograph: Zaire National Tourism Office, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Fifteen South American migrants and asylum seekers recently deported from the United States to the Democratic Republic of Congo say they are facing pressure to return to their countries of origin, despite concerns for their safety. Women from Colombia, Peru and Ecuador told Reuters that since arriving last week they have been given no credible options other than going back home. 'We feel pressured to agree to go back to our country, regardless of the risks,' a 29-year-old Colombian woman said, speaking anonymously for fear of reprisals.",
+    "Some of the group had sought asylum in the United States after fleeing persecution. In one case reviewed by Reuters, a US immigration judge ruled in May 2025 that a woman was more likely than not to be tortured if sent home. Another woman, a 30-year-old Colombian named Gabriela, told AFP she learned only a day before the flight that she was being sent to the DRC.",
+    "Advocates say third-country deportations are meant to intimidate people into giving up. 'The goal is clear: put people in a place so unfamiliar that they give up and agree to return home, despite the immense risk they face there,' said Alma David, a US lawyer representing one of the asylum seekers. For Congolese in Houston, the flight also raises a question for Kinshasa: what did Congo agree to, and what happens to people landed there with nowhere safe to go?"
+   ],
+   "src": "Reporting summarized from Al Jazeera, Reuters and AFP, Dec. 14, 2026.",
+   "url": "https://tesson.pages.dev/news/2026/4/22/south-american-migrants-deported-to-drc-say-facing-pressure-to-return-home",
+   "audio": "https://audio.yeepost.com/drcsouthamericans.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcsouthamericans.mp3"
+  },
+  "congogeneralsdetained": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 State of the Nation \u00b7 Justice",
+   "title": "Generals Held for Years Without a Verdict: The Other Account Tshisekedi Owes Congress",
+   "dek": "As the president addresses Parliament on Monday, senior officers including a former chief of general staff remain detained in Kinshasa, some for years without judgment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/MONUSCO_at_the_Memorial_to_the_Congolese_Soldiers.jpg/960px-MONUSCO_at_the_Memorial_to_the_Congolese_Soldiers.jpg",
+   "alt": "The memorial to Congolese soldiers (file photograph)",
+   "cap": "MONUSCO at the Memorial to the Congolese Soldiers (file photograph). Photograph: MONUSCO, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "As President F\u00e9lix Tshisekedi addresses Parliament in Congress on Monday, December 14, for his annual State of the Nation speech, a long list of senior army officers remains behind bars in Kinshasa, many held for years without a verdict. Army General Christian Tshiwewe Songesha, former chief of general staff of the FARDC, has spent about a year and five months in detention.",
+    "Lieutenant-General Franck Ntumba Buamunda, the president's own former head of the presidential military household, was arrested on July 17, 2025 and transferred to Ndolo military prison in January 2026. Colonel L\u00e9opold Yusse Buluya, who commanded former President Joseph Kabila's personal security, was arrested in June 2023 and is still held at Camp Tshatshi without trial. General Jhon Tshibangu marked one year in Ndolo on Sunday, while General Zelwa Katanga, known as 'Djadjidja', has been detained for five and a half years.",
+    "On the eve of the speech, lawyer Mo\u00efse Nyarugabo published ten questions on public money \u2014 family assets abroad, payments to foundations, budget overruns, suspected embezzlement, Ebola funds and health workers' bonuses. Parliament also sits Monday afternoon on a bill abolishing the CNSA electoral-monitoring council. A State of the Nation speech is an accounting; Congolese in Houston will be listening for answers on the war, on public money, and on why officers wait years for a judge."
+   ],
+   "src": "Reporting summarized from Goma 24 News, Dec. 14, 2026.",
+   "url": "https://goma24news.com/news/state-of-the-nation-tshisekedi-detained-generals-without-verdict-nyarugabo-ten-files/",
+   "audio": "https://audio.yeepost.com/congogeneralsdetained.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congogeneralsdetained.mp3"
+  },
+  "katangablocottawa": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OTTAWA",
+   "cat": "world",
+   "kicker": "Diaspora \u00b7 Congo \u00b7 Constitution",
+   "title": "'No Third Term': Katanga Diaspora Bloc Warns a Referendum Could Open the Road to Secession",
+   "dek": "A Katanga diaspora organisation in Ottawa says amending the Constitution to allow President Tshisekedi a third term could make independence a political option.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg/960px-Downtown_Lubumbashi%2C_Democratic_Republic_of_the_Congo_-_20061130.jpg",
+   "alt": "Downtown Lubumbashi, Katanga (file photograph)",
+   "cap": "Downtown Lubumbashi, Democratic Republic of the Congo (file photograph). Photograph: Oasisk., CC BY 2.5, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The Katanga Bloc, a diaspora organisation originating from Katanga in the Democratic Republic of Congo, is threatening to make the region's independence a political option if the Constitution is amended to allow President F\u00e9lix Tshisekedi a third term. In a statement issued on Sunday, December 13 in Ottawa, the organisation said a referendum intended to open that possibility would trigger a break with Kinshasa, Kivu Morning Post reported.",
+    "The bloc says opposition to a third term has become non-negotiable for many Katangans. On December 6, the Sacred Union of the Nation, the coalition supporting Tshisekedi, launched in Kinshasa a petition seeking 300,000 signatures in favour of amending the Constitution, with the campaign due to extend to the provinces and to Congolese living abroad. The stated objective is 300,000 signatures before December 25, according to Le Potentiel.",
+    "The warning matters beyond Katanga because it is being issued from the diaspora \u2014 the same diaspora the petition intends to canvass, Houston included. Tshisekedi's mandate ends in 2028, with a handover planned for January 2029; whether that calendar holds is now the argument following Congolese communities on three continents."
+   ],
+   "src": "Reporting summarized from Afreeque and Kivu Morning Post, Dec. 13\u201314, 2026.",
+   "url": "https://afreeque.com/en/news/katanga-bloc-threatens-secession-if-tshisekedi-seeks-third-term",
+   "audio": "https://audio.yeepost.com/katangablocottawa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/katangablocottawa.mp3"
+  },
+  "dilleygiftboxes": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "us",
+   "kicker": "Diaspora Practical \u00b7 Detention \u00b7 Texas",
+   "title": "Empty Gift Boxes on Capitol Hill: A Boy Held 73 Days at Dilley Asks Congress to Look Inside",
+   "dek": "Yeshua, 7, spent 73 days at the Dilley family detention center in Texas \u2014 more than three times the 20-day limit \u2014 and carried that arithmetic to senators' offices.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Welcome_sign_in_Dilley%2C_TX_IMG_2492.JPG/960px-Welcome_sign_in_Dilley%2C_TX_IMG_2492.JPG",
+   "alt": "The welcome sign in Dilley, Texas (file photograph)",
+   "cap": "Welcome sign in Dilley, Texas (file photograph). Photograph: Billy Hathorn, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Yeshua, 7, and his brother Javier, 15, spent 73 days at the Dilley family detention center in Texas, more than three times the 20-day limit tied to the Flores settlement. On Thursday they met Democratic senators on Capitol Hill, carrying empty holiday gift boxes into senators' offices with advocates, including meetings with Senators Alex Padilla of California and Andy Kim of New Jersey.",
+    "A federal court order stemming from the 1997 Flores settlement generally requires immigrant children to be released from detention within 20 days. At 73 days, the brothers were held far beyond it; lawyers in the Flores case said in July court filings that the Department of Homeland Security was holding hundreds of children at Dilley past the limit, some for as many as 323 days. The department and the facility's operator dispute allegations about food and conditions, and ICE says Dilley meets required standards and undergoes regular audits.",
+    "Representative Joaquin Castro of Texas, who has visited Dilley multiple times this year, is among lawmakers calling for the center to close, and Democrats say they will use the House majority taking over in January to investigate for-profit detention. For immigrant families in Houston \u2014 African diaspora included \u2014 Dilley is not an abstraction; it is the Texas address where a family's case can disappear for a season."
+   ],
+   "src": "Reporting summarized from Unbiased Headlines, Dec. 13\u201314, 2026.",
+   "url": "https://unbiasedheadlines.com/article/boy-7-held-73-days-at-dilley-detention-center-takes-empty-gift-boxes-to-capitol",
+   "audio": "https://audio.yeepost.com/dilleygiftboxes.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dilleygiftboxes.mp3"
+  },
+  "puntlandmigrants": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "GAROWE",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Migration \u00b7 Somalia",
+   "title": "Landed Without Warning: Puntland Rejects Migrants Deported From Saudi Arabia and Yemen",
+   "dek": "Somalia's Puntland administration says mostly Ethiopian migrants were brought to its coast without consultation, on one of the world's busiest migration routes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Garowe.jpg/960px-Garowe.jpg",
+   "alt": "Garowe, capital of Puntland (file photograph)",
+   "cap": "Garowe, Puntland (file photograph). Photograph: Omar Dr Abdulkadir, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Somalia's Puntland administration on Sunday rejected the unauthorised arrival of migrants deported from Saudi Arabia and Yemen, calling for international cooperation to strengthen coastal security, prevent human smuggling and protect migrants' rights. In a statement issued December 13, the Puntland presidency said migrants of various nationalities, predominantly Ethiopian citizens, had been brought to coastal areas under its jurisdiction on Saturday without prior consultation with regional immigration and security authorities.",
+    "Puntland's northern coastline forms part of the Eastern Route, one of the world's busiest and most dangerous migration corridors, linking the Horn of Africa with the Arabian Peninsula. Thousands of migrants, predominantly Ethiopians, travel through Somalia and Djibouti, crossing the Gulf of Aden into Yemen before attempting to reach Saudi Arabia and other Gulf countries in search of work. The International Organization for Migration recorded about 152,700 migrant movements along the route between January and March 2026, an 8 percent increase on the same period in 2025.",
+    "Puntland did not disclose how many migrants arrived on Saturday, where exactly they landed, or their humanitarian condition. The episode is the Horn's version of a story Houston's diaspora knows well: deportation as a decision made elsewhere, landing on a community that was never asked."
+   ],
+   "src": "Reporting summarized from Hiiraan Online, Dec. 14, 2026.",
+   "url": "https://hiiraan.net/news4/2026/Dec/206994/puntland_rejects_unauthorised_arrival_of_migrants_deported_from_saudi_arabia_and_yemen.aspx",
+   "audio": "https://audio.yeepost.com/puntlandmigrants.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/puntlandmigrants.mp3"
+  },
+  "nigeriamsme100bn": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "Business \u00b7 Nigeria \u00b7 Credit",
+   "title": "Only Five in a Hundred Get a Loan: Nigeria's Small Businesses Face a $100 Billion Gap",
+   "dek": "The IFC says about 5 percent of Nigerian small and medium enterprises can obtain commercial credit \u2014 in an economy where they provide most jobs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sugar-cane_Fruits_Sold_on_the_Streets_of_Lagos%2C_Nigeria.jpg/960px-Sugar-cane_Fruits_Sold_on_the_Streets_of_Lagos%2C_Nigeria.jpg",
+   "alt": "Sugar-cane fruit sold on a Lagos street (file photograph)",
+   "cap": "Sugar-cane fruit sold on the streets of Lagos, Nigeria (file photograph). Photograph: Eze kelechi, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Only about 5 percent of Nigeria's micro, small and medium-sized enterprises can obtain commercial credit, leaving an estimated $100 billion financing gap, the International Finance Corporation has said. The World Bank Group's private-sector arm wants far more private money to flow into infrastructure, energy, agriculture and manufacturing to support growth and jobs, its division director for Nigeria and Central Africa, Olivier Buyoya, told a media briefing in Lagos on Thursday.",
+    "MSMEs make up about 97 percent of Nigerian businesses and about 88 percent of employment, according to the IFC's Claude Owona, who identified electricity shortages as one of the biggest obstacles: more than 86 million Nigerians lack access to electricity, most of them in rural areas. The federal government estimates the country needs $2.3 trillion for infrastructure between 2020 and 2043, about $100 billion a year. Only 16.7 percent of women-led businesses have access to loans, although their default rates are 2.5 times lower than men's.",
+    "For Nigerians in Houston sending money home to a family shop, a farm or a start-up, the figure explains why the transfer matters so much: where banks lend to five businesses in a hundred, the diaspora becomes the credit line. Unlocking private capital, the IFC argues, could add up to $20 billion in investment and nearly a million potential jobs."
+   ],
+   "src": "Reporting summarized from Radarr Africa and Capmad, Dec. 14, 2026.",
+   "url": "https://radarr.africa/only-5-of-nigerian-msmes-get-commercial-credit-ifc-says/",
+   "audio": "https://audio.yeepost.com/nigeriamsme100bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriamsme100bn.mp3"
+  },
+  "fallykitamata": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Rumba",
+   "title": "'Kitamata' Together: Fally and H\u00e9ritier Share a Stage for the First Time \u2014 and Paris Is Next",
+   "dek": "On the second ING Arena night in Brussels, Fally Ipupa brought H\u00e9ritier Watanabe on stage for a Josky Kiambukuta classic, then announced a major Paris date for his guest in 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Ril%C3%A8s_concert_in_the_ING_Arena_Brussels_on_24_January_2026_%281%29.jpg/960px-Ril%C3%A8s_concert_in_the_ING_Arena_Brussels_on_24_January_2026_%281%29.jpg",
+   "alt": "A concert at the ING Arena in Brussels (file photograph)",
+   "cap": "A concert at the ING Arena, Brussels (file photograph, not the Fally Ipupa show). Photograph: Bdx, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Fally Ipupa and H\u00e9ritier Watanabe shared a stage for the first time at the ING Arena in Brussels, during the second day of Fally's double concert. The two leading figures of Congolese music shared the microphone on 'Kitamata', a work by the late Grand Josky Kiambukuta that Fally reprised on his recent album \u2014 a moment already counted among the standout sequences of the event.",
+    "H\u00e9ritier used the occasion to praise his host in front of the crowd: 'Mr the Knight of the Republic, Congo, Africa is proud of you! Even those who do not say it, who do not show it, are proud of you!' Fally then revealed that H\u00e9ritier Watanabe will perform in 2027 in a major Paris hall, whose name stays confidential for now by the two artists' decision.",
+    "Brussels was more than a duet: a tribute to the elders, a celebration of Congolese music, and an announcement already preparing the next rendezvous. For Houston's Congolese community, watching the clips travel home, it is the sound of a generation handing the classics forward \u2014 and booking bigger rooms to do it in."
+   ],
+   "src": "Reporting summarized from DRC News, Dec. 14, 2026.",
+   "url": "https://drcnews.fr/fally-ipupa-et-heritier-watanabe-une-premiere-scene-a-ling-arena-de-bruxelles-autour-de-kitamata-un-classique-du-grand-josky-kiambukuta/",
+   "audio": "https://audio.yeepost.com/fallykitamata.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallykitamata.mp3"
+  },
+  "tiwamissnigera": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Music \u00b7 Afrobeats",
+   "title": "Tiwa Savage Headlines Miss Nigeria's Coronation Night in Lagos",
+   "dek": "The Afrobeats star leads the musical programme at the Balmoral Centre on Monday as 25 finalists compete for the 46th Miss Nigeria crown.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Tiwa_Savage_2014.jpg",
+   "alt": "Tiwa Savage (file photograph)",
+   "cap": "Tiwa Savage (file photograph). Photograph: Emily Nkanga, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigerian Afrobeats star Tiwa Savage is set to headline the grand finale of the 46th Miss Nigeria pageant, bringing one of the country's biggest music names to the annual celebration of beauty, culture and entertainment. The event takes place on Monday, December 14 at the Balmoral Centre in Victoria Island, Lagos, where the Miss Nigeria Organisation announced Savage as its headline musical performer.",
+    "Her catalogue includes popular songs such as 'Somebody's Son', 'All Over', 'Koroba' and 'Ma Lo'. Twenty-five finalists compete to succeed reigning Miss Nigeria Doris Ogah, in a 2026 edition themed 'She Is Made of More' \u2014 a long-running Nigerian tradition combining national representation, cultural identity and opportunities for young women.",
+    "Detty December in Lagos runs on exactly this fuel: pageants, concerts and homecomings stacked into the same weeks the diaspora flies in. For Nigerians in Houston watching from abroad, Monday night in Victoria Island is both a coronation and a reminder of where the season's centre of gravity sits."
+   ],
+   "src": "Reporting summarized from NaijaGrove Media, Dec. 14, 2026.",
+   "url": "https://naijagrove.com.ng/tiwa-savage-to-headline-46th-miss-nigeria-coronation-finale-in-lagos/",
+   "audio": "https://audio.yeepost.com/tiwamissnigera.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tiwamissnigera.mp3"
+  },
   "iomcameroondeportees": {
    "time": "5:00 AM CST",
    "stamp": "Dec 14, 2026 \u00b7 5:00 AM CST",
@@ -33292,6 +33492,14 @@
  },
  "lists": {
   "top": [
+   "drcsouthamericans",
+   "congogeneralsdetained",
+   "katangablocottawa",
+   "dilleygiftboxes",
+   "puntlandmigrants",
+   "nigeriamsme100bn",
+   "fallykitamata",
+   "tiwamissnigera",
    "iomcameroondeportees",
    "tshisekedination1130",
    "houstonicegrandjury",
@@ -34799,6 +35007,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriamsme100bn",
    "nigeriacgt30",
    "kribifuelterminal277",
    "abcbankreceivership",
@@ -35174,6 +35383,10 @@
    "foofighters"
   ],
   "world": [
+   "puntlandmigrants",
+   "katangablocottawa",
+   "congogeneralsdetained",
+   "drcsouthamericans",
    "kinshasahealthcosts",
    "beninotablesadf",
    "tshisekedination1130",
@@ -35659,6 +35872,8 @@
    "rtxspark"
   ],
   "culture": [
+   "tiwamissnigera",
+   "fallykitamata",
    "gospelrumbakinshasa",
    "bozarrumbabrussels",
    "fally49birthday",
@@ -35807,6 +36022,9 @@
    "story3",
    "jb",
    "boris"
+  ],
+  "us": [
+   "dilleygiftboxes"
   ]
  },
  "newStories": {
@@ -37050,6 +37268,14 @@
   "beninotablesadf": 1,
   "gospelrumbakinshasa": 1,
   "nigeriacgt30": 1,
-  "kinshasahealthcosts": 1
+  "kinshasahealthcosts": 1,
+  "drcsouthamericans": 1,
+  "congogeneralsdetained": 1,
+  "katangablocottawa": 1,
+  "dilleygiftboxes": 1,
+  "puntlandmigrants": 1,
+  "nigeriamsme100bn": 1,
+  "fallykitamata": 1,
+  "tiwamissnigera": 1
  }
 }
