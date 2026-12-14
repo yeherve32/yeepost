@@ -1,5 +1,130 @@
 {
  "articles": {
+  "tshisekediballot": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 State of the Nation",
+   "title": "'Power Is Won at the Ballot Box, Not by Arms': Tshisekedi Warns Those Marching With a Foreign Army",
+   "dek": "In his State of the Nation address to Congress on Monday, President F\u00e9lix Tshisekedi said no one may claim to refound the nation at gunpoint beside a foreign army, and those who took up arms will answer before the courts.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/F%C3%A9lix_Tshisekedi_in_2021.jpg",
+   "alt": "President F\u00e9lix Tshisekedi (file photograph, 2021)",
+   "cap": "President F\u00e9lix Tshisekedi in 2021 (file photograph). Photograph: Presidenza della Repubblica, Attribution licence, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "President F\u00e9lix-Antoine Tshisekedi opened his State of the Nation address to the two chambers of Parliament meeting in Congress in Kinshasa on Monday with a direct warning. In this country, he said, power is acquired through the ballot box and won by the paths set out in the Constitution and the laws of the Republic. No one, whatever rank they once held, may claim to refound the nation by marching on it, weapon in hand, alongside a foreign army.",
+    "The president said those who chose to take up arms beside foreign forces will have to answer for their actions before the justice system. He denounced manoeuvres he said were meant to compromise national sovereignty, weaken institutions and plunder the country's resources, and he presented what he called progress in carrying out Congo's commitments under the Washington and Doha peace processes.",
+    "On the FDLR, the Rwandan armed group whose presence in Congo Kigali regularly cites to justify its interventions, Tshisekedi said operations by MONUSCO with the Congolese government had repatriated at least 806 people to Rwanda: 218 FDLR fighters, 153 fighters from other armed groups and 435 dependants. He also cited signed protocols for voluntary missions and a disarmament, demobilisation and cantonment plan validated on November 10. For Congolese in Houston and across the diaspora, the speech sets the line Kinshasa wants heard at home and abroad: no legitimacy built on foreign military intervention."
+   ],
+   "src": "Reporting summarized from Lumi\u00e8re News, Dec. 14, 2026.",
+   "url": "https://lumierenews.cd/rdc-le-pouvoir-sacquiert-par-les-urnes-pas-les-armes-felix-tshisekedi-met-en-garde-ceux-qui-marchent-aux-cotes-dune-armee-etrangere/",
+   "audio": "https://audio.yeepost.com/tshisekediballot.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekediballot.mp3"
+  },
+  "g20miamiopens": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "business",
+   "kicker": "Diaspora Hub \u00b7 Business \u00b7 G20",
+   "title": "Africa at the Table, South Africa Outside the Room: The G20 Opens in Miami With Nigeria and Kenya as Guests",
+   "dek": "Leaders begin a two-day G20 summit in Miami on Monday with Nigeria and Kenya as Africa's invited national guests and South Africa, the continent's only individual member, shut out.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Brickell_Miami_Florida_Skyline_31_August_2023.jpg/960px-Brickell_Miami_Florida_Skyline_31_August_2023.jpg",
+   "alt": "Brickell skyline, Miami, Florida (file photograph, 2023)",
+   "cap": "The Brickell skyline in Miami, Florida (file photograph, 2023). Photograph: Phillip Pessar, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Leaders of the world's largest economies begin a two-day G20 summit in Miami on Monday with Nigeria and Kenya as Africa's invited national guests and South Africa, the continent's only individual G20 member, shut out. The gathering shapes global rules on trade, energy, cross-border payments and finance, giving Nigeria and Kenya a chance to press for investment even as debt relief and climate finance have slipped down the host's agenda.",
+    "President Bola Tinubu attends for Nigeria and President William Ruto for Kenya, and the African Union, a full member since 2023, is also part of the grouping. It is the first G20 leaders' summit held in the United States since 2009. Washington, which holds the rotating presidency, did not invite South African President Cyril Ramaphosa or other officials. President Donald Trump has alleged white farmers face persecution in South Africa, a claim Pretoria rejects, and Washington has also criticised South Africa's case against Israel at the International Court of Justice. Foreign Minister Ronald Lamola has urged members to question whether the gathering is properly constituted, while Pretoria says it remains a member and will not compromise the court case.",
+    "The United States agenda has three priorities: removing regulatory burdens, securing affordable energy supply chains and advancing new technologies, with working groups cut from 16 to four. Preparatory talks agreed roadmaps on cross-border payments, stablecoin rules and anti-money-laundering standards, but trade negotiators reached no consensus on excess industrial capacity and forced labour. For African families in Houston sending money home, the payments and finance rules discussed in Miami are not abstract: they help set the cost and speed of remittances. The meetings at Trump National Doral run until Tuesday."
+   ],
+   "src": "Reporting summarized from Radarr Africa, Dec. 14, 2026.",
+   "url": "https://radarr.africa/g20-opens-in-miami-with-nigeria-and-kenya-but-without-south-africa/",
+   "audio": "https://audio.yeepost.com/g20miamiopens.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/g20miamiopens.mp3"
+  },
+  "ecowas82mforce": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Africa \u00b7 ECOWAS \u00b7 Security",
+   "title": "$8.2 Million Toward a Regional Force: ECOWAS Puts Money Behind Its Counter-Terrorism Plan",
+   "dek": "The ECOWAS Commission has committed $8.2 million toward activating a regional counter-terrorism force, Nigeria told West African leaders in Abuja on Sunday, urging members to honour their own pledges.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Place_in_Abuja%2C_Nigeria_210.jpg/960px-Place_in_Abuja%2C_Nigeria_210.jpg",
+   "alt": "A street scene in Abuja, Nigeria (file photograph)",
+   "cap": "Abuja, Nigeria (file photograph). Photograph: Sadauki11, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The ECOWAS Commission has committed $8.2 million toward activating a regional counter-terrorism force, Nigeria told West African leaders on Sunday. Vice President Kashim Shettima disclosed the funding commitment while representing President Bola Tinubu at the Abuja summit, and urged member countries to honour their own financial commitments so the force can move toward operation.",
+    "The summit also discussed organised crime, arms trafficking and maritime insecurity. The $8.2 million figure is the commission's commitment toward activation; member states still have their own commitments to fulfil before a regional force can operate.",
+    "For West African families in Houston, the question behind the announcement is whether money promised in Abuja becomes protection on the ground in communities facing armed attacks, kidnappings and trafficking routes. The commitment is a step from communiqu\u00e9s toward a funded force, but the report gives no deployment date, and the force's start depends on member states paying what they pledged."
+   ],
+   "src": "Reporting summarized from CrispNG, Dec. 14, 2026.",
+   "url": "https://crispng.com/africa-morning-news-wrap-december-14-2026/",
+   "audio": "https://audio.yeepost.com/ecowas82mforce.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowas82mforce.mp3"
+  },
+  "eritreaukretaliation": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LONDON",
+   "cat": "world",
+   "kicker": "Diaspora Practical \u00b7 Visas \u00b7 Deportations",
+   "title": "Visas for Visas: Eritrea Warns Britain It Will Answer Restrictions in Kind Over Deportations",
+   "dek": "Eritrea has threatened reciprocal measures after Britain restricted visa access for Eritrean nationals, saying London is politicising asylum to pressure Asmara into accepting forcibly returned citizens.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Eritrea_-_Location_Map_%282013%29_-_ERI_-_UNOCHA.svg/960px-Eritrea_-_Location_Map_%282013%29_-_ERI_-_UNOCHA.svg.png",
+   "alt": "Location map of Eritrea in the Horn of Africa",
+   "cap": "Location map of Eritrea. Map: United Nations Office for the Coordination of Humanitarian Affairs, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Eritrea has threatened reciprocal measures against the United Kingdom after Britain restricted visa access for Eritrean nationals over disagreements about immigration cooperation and the deportation of rejected asylum seekers. Through its embassy in the UK and Ireland, the Eritrean government called the British decision misplaced and accused London of politicising its asylum system to pressure Asmara into accepting citizens facing deportation.",
+    "In a statement issued on Friday, December 11, the embassy said visa restrictions would not change Eritrea's position against accepting citizens forcibly returned, and insisted any return arrangement must respect dignity and come through constructive engagement. Britain's Home Secretary Shabana Mahmood had warned she would introduce restrictions if Eritrea failed to agree to accept its citizens facing deportation, saying months of attempts to reach agreement had met a refusal to engage constructively. In October, Britain had already barred Eritrean officials and VIPs from fast-track visa services and restricted Eritrean diplomats from travelling more than 60 kilometres beyond London without permission.",
+    "Asmara also accused Britain of granting refugee status without adequately verifying identities, particularly for young Eritreans leaving to avoid compulsory national service, and alleged that 40 to 60 percent of asylum seekers presenting as Eritreans in the UK and other European countries were not genuine citizens. Those figures are Eritrean government allegations and were not independently established in the report. The embassy said it remained open to talks but warned it would have no option but reciprocal measures if Britain continued its restrictions. For Eritrean families abroad, the dispute decides whether ordinary travel, study and family visits become bargaining chips in a deportation standoff."
+   ],
+   "src": "Reporting summarized from The African Spectator, Dec. 14, 2026.",
+   "url": "https://spectator.africa/?p=12454",
+   "audio": "https://audio.yeepost.com/eritreaukretaliation.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eritreaukretaliation.mp3"
+  },
+  "rusktbclosure": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "RUSK, TEXAS",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Schools",
+   "title": "No School Monday in Rusk: A Possible Tuberculosis Case Closes Every Campus",
+   "dek": "Rusk ISD closed all campuses on Monday, December 14, after being notified over the weekend of a possible tuberculosis case involving a student, cancelling classes, activities and events.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Cherokee_County_Courthouse%2C_Rusk%2C_Texas_1708201516_%2836933438070%29.jpg/960px-Cherokee_County_Courthouse%2C_Rusk%2C_Texas_1708201516_%2836933438070%29.jpg",
+   "alt": "Cherokee County Courthouse in Rusk, Texas (file photograph)",
+   "cap": "The Cherokee County Courthouse in Rusk, Texas (file photograph). Photograph: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "All Rusk ISD campuses are closed on Monday, December 14, after the district was notified over the weekend of a possible case of tuberculosis involving one of its students. The district said the decision was made out of an abundance of caution and in commitment to transparency with its school community, and that all classes, extracurricular activities and school-related events scheduled for Monday are cancelled.",
+    "Because the information arrived outside regular business hours, administrators said they would contact local and state public health authorities first thing Monday morning to discuss updates, any necessary contact tracing and the recommended health and safety protocols for the remainder of the school week. The district has not confirmed whether the student has tuberculosis, and it promised further guidance for Tuesday and the rest of the week as soon as health officials direct it.",
+    "For Texas families, a one-day closure on a possible case is both disruption and reassurance: childcare and work plans change overnight, but the district chose to pause rather than gather students before health officials could advise. Parents in Rusk should watch for the district's next update before Tuesday, since reopening, testing or contact tracing will depend on what public health authorities find."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and Rusk ISD, Dec. 14, 2026.",
+   "url": "https://fox26houston.com/news/rusk-isd-closes-all-campuses-monday-due-possible-tuberculosis-case",
+   "audio": "https://audio.yeepost.com/rusktbclosure.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rusktbclosure.mp3"
+  },
   "drcsouthamericans": {
    "time": "6:00 AM CST",
    "stamp": "Dec 14, 2026 \u00b7 6:00 AM CST",
@@ -33492,6 +33617,11 @@
  },
  "lists": {
   "top": [
+   "tshisekediballot",
+   "g20miamiopens",
+   "ecowas82mforce",
+   "eritreaukretaliation",
+   "rusktbclosure",
    "drcsouthamericans",
    "congogeneralsdetained",
    "katangablocottawa",
@@ -35007,6 +35137,7 @@
    "envoys"
   ],
   "business": [
+   "g20miamiopens",
    "nigeriamsme100bn",
    "nigeriacgt30",
    "kribifuelterminal277",
@@ -35198,6 +35329,7 @@
    "ford"
   ],
   "houston": [
+   "rusktbclosure",
    "houstonicegrandjury",
    "bayportdredge224",
    "tomballpower4600",
@@ -35383,6 +35515,9 @@
    "foofighters"
   ],
   "world": [
+   "eritreaukretaliation",
+   "ecowas82mforce",
+   "tshisekediballot",
    "puntlandmigrants",
    "katangablocottawa",
    "congogeneralsdetained",
@@ -37276,6 +37411,11 @@
   "puntlandmigrants": 1,
   "nigeriamsme100bn": 1,
   "fallykitamata": 1,
-  "tiwamissnigera": 1
+  "tiwamissnigera": 1,
+  "tshisekediballot": 1,
+  "g20miamiopens": 1,
+  "ecowas82mforce": 1,
+  "eritreaukretaliation": 1,
+  "rusktbclosure": 1
  }
 }
