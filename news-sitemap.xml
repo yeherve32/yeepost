@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=ecowas82counterterror</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>$8.2 Million to Start, $481 Million a Year to Run: ECOWAS Puts Money Behind Its Counterterrorism Force</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rhodacameroonlimbo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>A Nurse&#x27;s Scrubs, a Flight to Cameroon, and No Way Home: Rhoda&#x27;s Case Reaches the Supreme Court&#x27;s Shadow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=atikuprobe3officers</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Remove Three Officers and Investigate&#x27;: Rivers ADC Rejects the Police Denial Over Atiku&#x27;s Rally</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanaoxygenwiawso</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>No More Oxygen Trucked From Kumasi: Western North Gets Its First Medical Oxygen Plant</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonlsu7663</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>No. 1 Falls at Home: LSU Stuns Houston 76–63 at the Toyota Center</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanacredit372</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>Credit Is Back in Ghana: Private Lending Jumps 37.2 Percent to GH¢135.7 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyaincitementyouth</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T22:00:00-06:00</news:publication_date>
+      <news:title>&#x27;We Will Hold the Leaders, Not the Youth&#x27;: Kenya Warns Politicians Over Incitement</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=popeleocardinalsangola</loc>
     <news:news>
       <news:publication>
@@ -3508,83 +3585,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T22:00:00-06:00</news:publication_date>
       <news:title>The Supreme Court Will Decide Whether Trump Can Keep Unconfirmed Prosecutors in Charge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=milwaukeetargeted</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>Police Call Milwaukee Mosque Shooting Targeted, as Mosque Incidents Hit 70 This Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=obirivers</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Wike Must Go&#x27;: Peter Obi Walks Port Harcourt&#x27;s Markets as Rivers Becomes a 2027 Battleground</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kenyajamhuri</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>Jamhuri Day Eve: Kenya Counts Ruto&#x27;s Promises Against a Ksh1 Trillion Corruption Bill</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nubiancathedral</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>Bigger Than the White House: A Medieval Nubian Cathedral Emerges From Sudan&#x27;s Desert</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=blackchallengetrophy</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>The Trophy Came to Thank the Money: Ghana&#x27;s Black Challenge Carry Their World Cup to Gold Fields</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=trachomafund</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>$250 Million to Finish a Blindness the World Already Knows How to End</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=senateshutdownpass</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:00:00-06:00</news:publication_date>
-      <news:title>82 to 14: The Senate Averts a Midnight Shutdown and Funds the Government Through March 19</news:title>
     </news:news>
   </url>
 </urlset>
