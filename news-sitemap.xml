@@ -2,6 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=iomcameroondeportees</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>The Safety Net Walks Away: UN Agency Ends Help for US Deportees Sent to Cameroon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tshisekedination1130</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>War, Ebola and the Cost of Living: Tshisekedi Faces Congress for the State of the Nation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonicegrandjury</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>No Charge, No Closure: Houston&#x27;s Two ICE Cases Drift Into 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=beninotablesadf</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>Farmers Leave Their Fields: Beni Notables Demand Tougher Operations as ADF Fighters Move Near Eringeti</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gospelrumbakinshasa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>The Church Took the Guitar: Kinshasa Traces How Rumba Entered the Gospel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriacgt30</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>A 30 Percent Tax on Gains: Renaissance Capital Warns Nigeria Could Lose $2 Billion in Foreign Inflows</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kinshasahealthcosts</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T05:00:00-06:00</news:publication_date>
+      <news:title>Consultation, Tests, Medicines — Then the Bill: Kinshasa Patients Delay Care They Cannot Afford</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=fally49birthday</loc>
     <news:news>
       <news:publication>
@@ -3288,171 +3365,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T06:00:00-06:00</news:publication_date>
       <news:title>About 700 Injured, Children Among Them: Serbia Counts the Cost of the Barič Explosives Blasts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=washingtonreview</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>One Year On, Kinshasa Will Grade the Washington Accords — Report Due Before December 15</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congodiploconf</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>Kinshasa Promises Better Consulates: Congo&#x27;s Diplomats Close Their Conference With a Modernisation Pledge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gracechurchdrive</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>Food, Toys and Clothing on Bellaire: Grace International Church Opens Its Doors Today</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kcfachristmas</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>Kenyans in Houston Gather for Christmas at George Bush Park This Afternoon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanacreative1bn</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>Mahama&#x27;s Billion-Dollar Bet on Ghanaian Music, Film and Fashion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=africansavedsavior</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>“Africa Saved the Savior”: A Houston Christmas Musical Puts Africa at the Centre of the Story</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mangionelife</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T05:00:00-06:00</news:publication_date>
-      <news:title>Prosecutors Ask for Life for Mangione, Calling the CEO Killing Terrorism</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=tshisekedination</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>On Monday, Tshisekedi Faces Congress — and a Country at War — for His State of the Nation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=monarchsurveillance</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>A Camera in the Therapy Room: Houston Families Face a Mid-Year Move Over Texas Surveillance Rules</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congostadiuminspect</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>Two Players Dead in Five Days: Congo Will Inspect All Eight League Stadiums</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congoegyptports</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>Kinshasa Signs Port Deals With Egypt — and Studies the 350 Kilometres to Matadi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=mbatapetition300k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>300,000 Signatures by Christmas: The Ruling Coalition Petitions for a New Constitution — and Asks the Diaspora to Sign</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nigeriastocks1384</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>Five Red Days in Lagos: Nigerian Stocks Lose ₦13.84 Trillion in a Week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=nbcabsatanzania</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>Absa Folds Its Two Tanzanian Banks Into One — the Country&#x27;s Third-Largest Lender</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=laflock138</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T04:00:00-06:00</news:publication_date>
-      <news:title>Los Angeles Votes 14–0 to Take Down Its 138 Flock Plate Cameras</news:title>
     </news:news>
   </url>
 </urlset>
