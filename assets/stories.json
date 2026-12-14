@@ -1,5 +1,155 @@
 {
  "articles": {
+  "nidcommamibillboards": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "politics",
+   "kicker": "Diaspora Hub \u00b7 Nigerians in America \u00b7 G20",
+   "title": "'Do Not Stigmatise Us': Nigeria's Diaspora Commission Condemns the Miami Anti-Tinubu Billboards",
+   "dek": "Mobile billboards attacking President Bola Tinubu near the Miami G20 venue could expose ordinary Nigerians abroad to suspicion and ridicule, the Nigerians in Diaspora Commission warned on Sunday, VidiaNews and Vanguard report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Miami_night_skyline_by_Don_Ramey_Logan.jpg/960px-Miami_night_skyline_by_Don_Ramey_Logan.jpg",
+   "alt": "The Miami skyline at night (file photograph)",
+   "cap": "Miami at night (file photograph). Photograph: Don Ramey Logan, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The fight over the advertising trucks rolling through Miami this weekend has become a fight about the diaspora itself. The Nigerians in Diaspora Commission (NiDCOM) warned on Sunday that mobile electronic billboards carrying derogatory messages against President Bola Tinubu, deployed around the Trump National Doral venue of the Dec. 14\u201315 G20 Leaders' Summit, could damage Nigeria's international image and expose Nigerians living abroad to suspicion, stigma and ridicule.",
+    "NiDCOM chair Abike Dabiri-Erewa said Tinubu is in Miami at President Donald Trump's invitation to advance Nigeria's economic and strategic interests, and the commission separately praised the large turnout of Nigerians who welcomed him, saying the attempt to embarrass the president had failed. A diaspora monitoring group also condemned the trucks, which appeared near Doral, downtown Miami and South Beach, calling the campaign a collective insult to Nigerians at home and abroad.",
+    "The presidency has accused former Vice-President Atiku Abubakar of funding the campaign through a Washington lobbying firm; his party, the ADC, denies he sponsored it and says criticising the president is not attacking Nigeria. For Nigerian families in Houston \u2014 one of the largest Nigerian communities in America \u2014 the argument lands close to home: NiDCOM's warning is that a political quarrel imported from Abuja can follow students, nurses and professionals who had nothing to do with it."
+   ],
+   "src": "Reporting summarized from VidiaNews, Vanguard and SnapFeed, Dec. 13, 2026.",
+   "url": "https://www.vidianews.com/news/74756-anti-tinubu-campaign-in-us-may-expose-nigerians-abroad-to-ridicule-nidcom",
+   "audio": "https://audio.yeepost.com/nidcommamibillboards.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nidcommamibillboards.mp3"
+  },
+  "mahamayellowcard": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 West Africa \u00b7 Travel",
+   "title": "The Mosquitoes Need No Visa: Mahama Gets ECOWAS to Study Scrapping the Yellow Fever Card",
+   "dek": "Ghana tabled its motion at Sunday's ECOWAS summit in Abuja and the final communiqu\u00e9 captured it; the Commission will now consult health ministers before any decision, MyJoyOnline and 3News report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Yellow_fever_vaccination_03.jpg/960px-Yellow_fever_vaccination_03.jpg",
+   "alt": "A yellow fever vaccination being administered (file photograph)",
+   "cap": "A yellow fever vaccination (file photograph). Photograph: Ugochukwu2007, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "West Africans can cross ECOWAS borders without a visa \u2014 but the yellow fever card still stops them at the gate. On Sunday, Ghana's President John Dramani Mahama told journalists after the 70th Ordinary Session of the ECOWAS Authority in Abuja that his proposal to remove the card requirement for travel inside the sub-region had been discussed in closed session and captured in the summit's final communiqu\u00e9.",
+    "Mahama first raised the idea days earlier in Ouagadougou, asking why travellers need documents when the mosquitoes that spread yellow fever cross borders unchecked. The ECOWAS Commission will now consult health ministers across the region before deciding. Nothing has changed yet at the border: Ghana's own published entry guidance still requires a valid yellow fever certificate, and travellers should keep carrying the card until a formal change is announced.",
+    "Mahama also used Abuja to outline Ghana's coming year chairing the African Union, which begins next month, naming debt restructuring, illicit financial flows, resource sovereignty and trade among his priorities, and he repeated Ghana's support for continued engagement with Burkina Faso, Mali and Niger despite their withdrawal from ECOWAS. For diaspora families flying home through Accra, Lagos or Abidjan, the card question is a small paper with real power to delay a trip \u2014 which is why Abuja's answer will be watched."
+   ],
+   "src": "Reporting summarized from MyJoyOnline, 3News and Ghanamma, Dec. 13, 2026.",
+   "url": "https://www.ghanamma.com/2026/12/14/mahama-proposes-removal-of-yellow-fever-card-requirement-for-ecowas-travel/",
+   "audio": "https://audio.yeepost.com/mahamayellowcard.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamayellowcard.mp3"
+  },
+  "belgiumgovernmentfalls": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BRUSSELS",
+   "cat": "world",
+   "kicker": "Diaspora Hub \u00b7 Belgium \u00b7 Congolese Diaspora",
+   "title": "Belgium's Government Falls Over the Budget \u2014 and Congolese Brussels Waits for What Comes Next",
+   "dek": "Prime Minister Bart De Wever resigned on Saturday after his five-party coalition failed to agree cuts of about \u20ac10 billion by 2029; King Philippe accepted and asked the government to stay on as caretaker, AP and Reuters report.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Brussels_Parliament_building_%282%29.jpg/960px-Brussels_Parliament_building_%282%29.jpg",
+   "alt": "The Brussels Parliament building (file photograph)",
+   "cap": "The Brussels Parliament building (file photograph). Photograph: Romaine, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Belgium entered Sunday without a full government. Prime Minister Bart De Wever tendered his government's resignation on Saturday after budget negotiations broke down, the Royal Palace said; King Philippe accepted it and asked the government to stay on in a caretaker capacity, handling day-to-day affairs.",
+    "The sticking point was how to cut about \u20ac10 billion \u2014 roughly $10.8 billion \u2014 from the deficit by 2029, with next year's budget meant to carry the first steps. De Wever had recently told parliament the effort needed had risen to \u20ac13 billion as borrowing costs and inflation climbed. Belgium's debt is forecast by the European Commission to reach about 111 percent of GDP this year. De Wever, a Flemish conservative who took office in February 2025, had offered to resign in November; the king refused and gave him until year's end. No election has been called, and spending is expected to run on provisional monthly allocations until a budget passes.",
+    "For the Congolese diaspora, Brussels is not a foreign capital \u2014 it is Matonge, the rumba halls, the family addresses and the remittance routes, and Belgium remains Kinshasa's oldest European interlocutor. A caretaker government can keep the lights on, but it cannot easily launch major policy, sign new international agreements or settle the aid, migration and Congo files that diaspora families watch. What coalition comes next will decide how long that pause lasts."
+   ],
+   "src": "Reporting summarized from the Associated Press, Reuters and Euronews, Dec. 12\u201313, 2026.",
+   "url": "https://businessmirror.com.ph/2026/12/13/belgium-pm-quits-after-failing-to-break-budget-deadlock/",
+   "audio": "https://audio.yeepost.com/belgiumgovernmentfalls.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/belgiumgovernmentfalls.mp3"
+  },
+  "nollywoodhollywoodties": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Nollywood \u00b7 Business",
+   "title": "Hollywood Comes to Nollywood With Distribution Deals, Not Just Compliments",
+   "dek": "The United States and Nigeria are expanding commercial partnerships in film and television, with American distributors buying Nigerian productions and Lagos hosting a Hollywood world premiere, BusinessDay reports.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Tope_Oshin.jpg",
+   "alt": "Nigerian filmmaker Tope Oshin (file photograph)",
+   "cap": "Nigerian filmmaker Tope Oshin (file photograph). Photograph: Sun Bay, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "The United States and Nigeria are seeking to expand commercial partnerships in the creative economy, with film and television identified as key areas of collaboration as Nollywood targets greater access to international markets, BusinessDay reported on Sunday.",
+    "Rebecca Gonzales, the U.S. charg\u00e9 d'affaires, told a film showcase marking the 250th anniversary of American independence that both countries were strengthening commercial ties through the creative industry, citing the growing involvement of American distributors in Nigerian productions \u2014 including an American distributor's acquisition of worldwide rights to a Nigerian film shot in Lagos and Delta State. She also highlighted the world premiere of 'Children of Blood and Bone' in Lagos, which she described as the first African city to host the world premiere of a major Hollywood studio film.",
+    "Nollywood producer Brenda Ogbukaa-Garba called for more co-productions, technical knowledge exchange and international distribution, saying the industry that grew from the home-video revolution of the early 1990s now needs stronger partnerships to raise production capacity and market reach. For Houston's Nigerian community \u2014 actors, promoters, caterers and audiences alike \u2014 every distribution deal signed in Lagos is a premiere, a tour date or a job that can plausibly land in Texas."
+   ],
+   "src": "Reporting summarized from BusinessDay NG, Dec. 13, 2026.",
+   "url": "https://businessday.ng/arts-and-life/article/us-nigeria-deepen-creative-economy-ties-as-nollywood-targets-global-markets/",
+   "audio": "https://audio.yeepost.com/nollywoodhollywoodties.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nollywoodhollywoodties.mp3"
+  },
+  "iceadeowophiladelphia": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PHILADELPHIA",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration Enforcement",
+   "title": "ICE Arrests a Nigerian Man Previously Ordered Removed After a Bank-Fraud Conviction",
+   "dek": "Tunde Adeowo, sentenced to 35 months and ordered to pay $307,713 in restitution for conspiracy to commit bank fraud, is now in ICE custody in Philadelphia, the agency said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Philadelphia_Skyline_at_Dawn.jpg/960px-Philadelphia_Skyline_at_Dawn.jpg",
+   "alt": "The Philadelphia skyline at dawn (file photograph)",
+   "cap": "Philadelphia at dawn (file photograph). Photograph: DiscoA340, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement said its Enforcement and Removal Operations Philadelphia field office arrested Tunde Adeowo, a Nigerian national previously convicted of conspiracy to commit bank fraud, Newsy People reported on Sunday, citing the agency's statement.",
+    "Adeowo was sentenced to 35 months in prison and ordered to pay $307,713 in restitution. According to ICE, he had previously been ordered removed from the United States; he is now in ICE custody. The agency's brief statement gave no date for the arrest beyond the Dec. 9 update and no detail on when removal might follow.",
+    "Cases like this are the enforcement end of a system diaspora families navigate every day: a criminal conviction plus a prior removal order leaves almost no room to fight deportation, and relatives are often left to close bank accounts, leases and businesses on short notice. YEE Post reports the arrest as ICE announced it; anyone facing removal should take advice from an immigration lawyer, not from social media."
+   ],
+   "src": "Reporting summarized from Newsy People, citing ICE Enforcement and Removal Operations Philadelphia, Dec. 13, 2026.",
+   "url": "https://newsypeople.com/news/ice-arrests-nigerian-national-convicted-of-bank-fraud-in-u-s/",
+   "audio": "https://audio.yeepost.com/iceadeowophiladelphia.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iceadeowophiladelphia.mp3"
+  },
+  "minzloep": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 13, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Afrobeats \u00b7 New Music",
+   "title": "Seven Tracks, Sixteen Minutes: Minz Closes 2026 With the Detty December EP 'LO$'",
+   "dek": "The Nigerian Afrobeats and street-pop singer released the seven-track EP on Friday through NSE, with Zerrydl and Famous Pluto among the guests, StupidDope reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/BobbyMitchellWWOZmike.jpg/960px-BobbyMitchellWWOZmike.jpg",
+   "alt": "A singer at a studio microphone (file photograph)",
+   "cap": "A singer at a microphone (file photograph). Photograph: Infrogmation, CC BY 2.5, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 13, 2026",
+   "body": [
+    "Minz has released 'LO$', a seven-track Afrobeats EP, through NSE. The project runs 16 minutes, gathers singles he dropped through 2026 alongside new records, and lands in the middle of Detty December, the festive season that drives the Nigerian music calendar, StupidDope reported.",
+    "The EP, released Friday, Dec. 11, features Zerrydl and Famous Pluto among its guests, per the Apple Music Nigeria listing cited in the report. Minz works the street-pop side of Afrobeats \u2014 short, hook-heavy records built for December parties, car speakers and the Lagos-to-Houston playlist pipeline that diaspora DJs run all month.",
+    "Detty December is now an economy as much as a season: flights home, concert tickets, table bookings and the new-music rush that fills them. A 16-minute EP is designed for exactly that economy \u2014 long enough to headline a set, short enough to replay. Houston's Afrobeats rooms will decide by New Year whether 'LO$' travels."
+   ],
+   "src": "Reporting summarized from StupidDope, Dec. 13, 2026.",
+   "url": "https://stupiddope.com/2026/12/minz-closes-2026-with-lo-a-7-track-detty-december-ep-featuring-zerrydl-and-famous-pluto/",
+   "audio": "https://audio.yeepost.com/minzloep.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minzloep.mp3"
+  },
   "ecowas82counterterror": {
    "time": "10:00 PM CST",
    "stamp": "Dec 13, 2026 \u00b7 10:00 PM CST",
@@ -32242,6 +32392,12 @@
  },
  "lists": {
   "top": [
+   "nidcommamibillboards",
+   "mahamayellowcard",
+   "belgiumgovernmentfalls",
+   "nollywoodhollywoodties",
+   "iceadeowophiladelphia",
+   "minzloep",
    "ecowas82counterterror",
    "rhodacameroonlimbo",
    "atikuprobe3officers",
@@ -33423,6 +33579,8 @@
    "scotus"
   ],
   "politics": [
+   "iceadeowophiladelphia",
+   "nidcommamibillboards",
    "rhodacameroonlimbo",
    "sanohminnesotareturn",
    "iceselfdeport3000",
@@ -34066,6 +34224,8 @@
    "foofighters"
   ],
   "world": [
+   "belgiumgovernmentfalls",
+   "mahamayellowcard",
    "kenyaincitementyouth",
    "ghanaoxygenwiawso",
    "atikuprobe3officers",
@@ -34532,6 +34692,8 @@
    "rtxspark"
   ],
   "culture": [
+   "minzloep",
+   "nollywoodhollywoodties",
    "jeuxkinshasa3000",
    "yemialadeawilobata",
    "afromojalyon10years",
@@ -35874,6 +36036,12 @@
   "ghanaoxygenwiawso": 1,
   "houstonlsu7663": 1,
   "ghanacredit372": 1,
-  "kenyaincitementyouth": 1
+  "kenyaincitementyouth": 1,
+  "nidcommamibillboards": 1,
+  "mahamayellowcard": 1,
+  "belgiumgovernmentfalls": 1,
+  "nollywoodhollywoodties": 1,
+  "iceadeowophiladelphia": 1,
+  "minzloep": 1
  }
 }
