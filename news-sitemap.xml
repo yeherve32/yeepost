@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=hisdstewardship</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Protest Got Us Here. Stewardship Has to Take Us Forward&#x27;: A Houston Trustee Warns the Hard Part Starts Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=borderzeroreleases</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>Nineteen Months, Zero Releases: Border Encounters Fall to a Record Low Start</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=anzoralemfilm</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>A Congolese Superhero, a Nigerian Stage: Anzor Alem Wants to Merge Two Creative Giants</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tayediggsfaith</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>&#x27;The Rules Pushed Me Away&#x27;: Taye Diggs on Leaving Church, Coming Back, and Playing a Wise Man</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gansuearthquake</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>At Least 62 Dead as an Earthquake Strikes a Freezing Northwest China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=israelinquiry</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T08:00:00-06:00</news:publication_date>
+      <news:title>After Three Years of Refusal, Israel Opens a State Inquiry Into October 7</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=tshisekediballot</loc>
     <news:news>
       <news:publication>
@@ -3255,94 +3321,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T09:00:00-06:00</news:publication_date>
       <news:title>More Than 80 Cities, One Name: Rallies Across America Today Demand Justice for Jacky Liang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=siegeextend15</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>Fifteen More Days Under the Generals: Parliament Extends the State of Siege in North Kivu and Ituri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=beniebola13k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>No Boarding Without Clearance: Beni&#x27;s Airport Tightens Ebola Checks as Cases Pass 13,000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=luboyamilhouse</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>The Ituri General Moves to the Palace: Johnny Luboya Takes Over Tshisekedi&#x27;s Military Household</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kinshasademolish</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>The Bulldozers Return to Kinshasa: Demolitions Resume, With the Cobil Station at Ngaba in the Sights</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=msfdisability22k</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>22,000 Consultations and Still Not Enough: MSF Counts Its Care for Disabled Kinshasans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ethiopiatpsend</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>The Last Block Falls: A Judge Lets Washington End Deportation Protections for 5,000 Ethiopians</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=hisdbaileytrustees</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>A Listening Tour and an $800,000 Goodbye: HISD&#x27;s New Acting Chief Meets the Incoming Board</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fallyjenaime</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00-06:00</news:publication_date>
-      <news:title>I Only Love You: Fally Ipupa Unveils the Desert Video for &#x27;Je N&#x27;aime Que Toi&#x27;</news:title>
     </news:news>
   </url>
 </urlset>
