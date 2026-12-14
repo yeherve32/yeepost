@@ -22,13 +22,13 @@
 <meta property="og:url" content="https://yeepost.com/"/>
 <meta property="og:title" content="YEE Post — Houston's Paper for the African Diaspora"/>
 <meta property="og:description" content="Houston's paper for the African diaspora: local Houston news, Congo and Africa news that affects life in America, and the music and culture that connects them."/>
-<meta property="og:image" content="https://yeepost.com/assets/logo.png"/>
-<meta property="og:image:alt" content="The YEE POST logo"/>
+<meta property="og:image" content="https://yeepost.com/assets/share-card-v2.png"/>
+<meta property="og:image:alt" content="YEE Post — Independent · National · Houston"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="YEE Post — Houston's Paper for the African Diaspora"/>
 <meta name="twitter:description" content="Houston's paper for the African diaspora: local Houston news, Congo and Africa news that affects life in America, and the music and culture that connects them."/>
-<meta name="twitter:image" content="https://yeepost.com/assets/logo.png"/>
-<meta name="twitter:image:alt" content="The YEE Post logo"/>
+<meta name="twitter:image" content="https://yeepost.com/assets/share-card-v2.png"/>
+<meta name="twitter:image:alt" content="YEE Post — Independent · National · Houston"/>
 <title>YEE Post | Houston's Paper for the African Diaspora</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -880,7 +880,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 8:00 AM CST</span>
+    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 9:00 AM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1228,7 +1228,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Monday, December 14, 2026 · 8:00 AM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Monday, December 14, 2026 · 9:00 AM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -2066,22 +2066,20 @@ function drawStoryCard(a, img){
   ctx.fillStyle = '#171717';
   ctx.fillRect(M, 72, CW, 184);
   ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-  // wordmark: "YEE" upright 900, "Post" title-case italic 900 (mockup:
-  // only "Post" is slanted). Gold Y stays the logo mark.
+  // wordmark: "YEE Post" all upright 900 (owner decision Dec 13, 2026:
+  // "Post" upright everywhere). Gold Y stays the logo mark.
   ctx.font = '900 120px "Playfair Display", Georgia, serif';
   var yW = ctx.measureText('Y').width;
   var yeeW = ctx.measureText('YEE').width;
-  ctx.font = 'italic 900 120px "Playfair Display", Georgia, serif';
   var postW = ctx.measureText(' Post').width;
   var wmW = yeeW + postW, wmX = (W - wmW) / 2;
-  ctx.font = '900 120px "Playfair Display", Georgia, serif';
   ctx.fillStyle = '#D4AF37'; ctx.fillText('Y', wmX, 198);
   ctx.fillStyle = '#ffffff'; ctx.fillText('EE', wmX + yW, 198);
-  ctx.font = 'italic 900 120px "Playfair Display", Georgia, serif';
   ctx.fillStyle = '#ffffff'; ctx.fillText(' Post', wmX + yeeW, 198);
-  // thin double rule, like the masthead, below the black box
-  ctx.fillStyle = '#171717';
+  // gold + ink double rule, like the masthead, below the black box
+  ctx.fillStyle = '#D4AF37';
   ctx.fillRect(M, 288, CW, 5);
+  ctx.fillStyle = '#171717';
   ctx.fillRect(M, 302, CW, 2);
   var y = 364;
   if(img && img.naturalWidth && img.naturalHeight){
@@ -2117,6 +2115,32 @@ function drawStoryCard(a, img){
   wrapCardText(ctx, a.dek, CW, 3).forEach(function(ln){
     ctx.fillText(ln, M, y + 42); y += 58;
   });
+  // footer inside the border: gold rule segment, tagline, domain.
+  // Fixed near the bottom; worst case (photo + 4 headline lines + 3 dek
+  // lines) ends the dek at baseline ~1760, clear of the rule at 1788.
+  ctx.textAlign = 'center';
+  ctx.fillStyle = '#D4AF37';
+  ctx.fillRect((W - 180) / 2, 1788, 180, 4);
+  try{ ctx.letterSpacing = '4px'; }catch(e){}
+  ctx.fillStyle = '#A8842A';
+  ctx.font = '700 28px "Playfair Display", Georgia, serif';
+  ctx.fillText('INDEPENDENT \u00B7 NATIONAL \u00B7 HOUSTON', W / 2, 1830);
+  try{ ctx.letterSpacing = '6px'; }catch(e){}
+  ctx.fillStyle = '#171717';
+  ctx.font = '700 26px "Playfair Display", Georgia, serif';
+  ctx.fillText('YEEPOST.COM', W / 2, 1862);
+  try{ ctx.letterSpacing = '0px'; }catch(e){}
+  // golden border framing the whole card (drawn last), matching the
+  // share card identity: outer gold line, inner hairline, corner dots.
+  ctx.strokeStyle = '#D4AF37';
+  ctx.lineWidth = 8;
+  ctx.strokeRect(28, 28, W - 56, H - 56);
+  ctx.lineWidth = 2;
+  ctx.strokeRect(44, 44, W - 88, H - 88);
+  ctx.fillStyle = '#D4AF37';
+  [[28, 28], [W - 28, 28], [28, H - 28], [W - 28, H - 28]].forEach(function(p){
+    ctx.beginPath(); ctx.arc(p[0], p[1], 9, 0, Math.PI * 2); ctx.fill();
+  });
   return cv;
 }
 function buildStoryCardBlob(a, done){
@@ -2128,7 +2152,6 @@ function buildStoryCardBlob(a, done){
       if(document.fonts && document.fonts.load){
         var loads = [
           document.fonts.load('900 120px "Playfair Display"'),
-          document.fonts.load('italic 900 120px "Playfair Display"'),
           document.fonts.load('700 74px "Playfair Display"'),
           document.fonts.load('400 42px "Playfair Display"'),
           document.fonts.load('700 34px "Playfair Display"')

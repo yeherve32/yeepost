@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=mahamidyobe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>Ordered Out of Niger, 3,345 Mahamid Arabs Seek Protection Across the Border in Nigeria</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasfschools</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>Four Houston ISD Campuses on the State F List: Families at 272 Texas Schools Can Seek Transfers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasmuskreview</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>Texas Gave Musk&#x27;s Companies Nearly $1.9 Billion. The New Government Wants a Review</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriaoil1716</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>Nigeria Pumps 1.716 Million Barrels a Day in November, Above Its OPEC Quota a Seventh Month</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanacontainers383</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>383 Containers Still Missing: Ghana Recovers Most of the Power Equipment Left at Tema Port</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=doralg20rooms</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
+      <news:title>Rooms at $400 to $900: World Leaders Pay to Stay at Trump&#x27;s Own Resort for the G20</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=hisdstewardship</loc>
     <news:news>
       <news:publication>
