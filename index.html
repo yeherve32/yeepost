@@ -889,7 +889,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 10:00 PM CST</span>
+    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 11:00 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1237,7 +1237,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Monday, December 14, 2026 · 10:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Monday, December 14, 2026 · 11:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -2308,6 +2308,18 @@ function stripeLinkForPlan(plan){
 function openStripeCheckout(plan){ window.open(stripeLinkForPlan(plan), '_blank', 'noopener'); if(window.ypSuppressPopups) window.ypSuppressPopups(); }
 // Per-story URLs: the open article's id rides in the ?story= query parameter
 // (https://yeepost.com/?story=<id>), so each article has its own link.
+/* [09 SEO & Site Health] Dec 14, 2026: per-story static pages. Slug must
+   match gen-story-pages.py slugify() exactly: title slug (max 70 chars,
+   cut at a word boundary) + '-' + story id. */
+function ypStorySlug(title, id){
+  var t = (title || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^\x00-\x7F]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  if(t.length > 70){ t = t.slice(0, 70); var _i = t.lastIndexOf('-'); if(_i > 0) t = t.slice(0, _i); t = t.replace(/-+$/, ''); }
+  return t ? t + '-' + id : id;
+}
+function ypStoryUrl(a, id){
+  return 'https://yeepost.com/story/' + ypStorySlug(a && a.title, id) + '/';
+}
 function ypStoryIdFromUrl(){
   try{ return new URLSearchParams(location.search).get('story') || ''; }catch(e){ return ''; }
 }
@@ -2401,11 +2413,11 @@ function ypApplyStorySeo(a, id){
      canonical back. */
   if(id){
     var can = document.querySelector('link[rel="canonical"]');
-    if(can){ can.href = 'https://yeepost.com/?story=' + encodeURIComponent(id); }
+    if(can){ can.href = ypStoryUrl(a, id); }
     ypSetCrumbLd([
       {name: 'Home', url: 'https://yeepost.com/'},
       {name: (typeof YP_CAT_LABEL !== 'undefined' && YP_CAT_LABEL[a.cat]) ? YP_CAT_LABEL[a.cat] : (a.cat || 'News')},
-      {name: a.title, url: 'https://yeepost.com/?story=' + encodeURIComponent(id)}
+      {name: a.title, url: ypStoryUrl(a, id)}
     ]);
   }
 }
@@ -2669,7 +2681,7 @@ function openArticle(id){
   ypApplyStorySeo(a, id);
   ypRenderCrumbs(a, id);
   ypRenderArtNav(id);
-  var shareUrl = 'https://yeepost.com/?story=' + encodeURIComponent(id);
+  var shareUrl = ypStoryUrl(a, id);
   currentShareUrl = shareUrl;
   var shareText = a.title + ' — via YEE Post';
   currentShareText = shareText;
