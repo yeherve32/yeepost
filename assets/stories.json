@@ -1,5 +1,155 @@
 {
  "articles": {
+  "congoeducation78": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EDUCATION",
+   "title": "Eight Years of Free School: Congo Extends Free Basic Education to the 7th and 8th Grades",
+   "dek": "President F\u00e9lix Tshisekedi used his State of the Nation address to promise that public-school pupils will get two more free years from September 2027 \u2014 a direct relief for family budgets.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Young_Congolese_boys_during_a_lesson_at_the_Mugosi_Primary_School.jpg/960px-Young_Congolese_boys_during_a_lesson_at_the_Mugosi_Primary_School.jpg",
+   "alt": "Young Congolese boys during a lesson at a primary school (file photograph)",
+   "cap": "Young Congolese boys during a lesson at the Mugosi Primary School in Kitschoro (file photograph). Photograph: M. Hofer, UNESCO, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Free basic education in the Democratic Republic of Congo is set to grow by two years. In his State of the Nation address to both chambers of Parliament on Monday, December 14, President F\u00e9lix Tshisekedi announced that free schooling in public establishments will be extended to the 7th and 8th grades starting with the September 2027 school year, Actualit\u00e9.cd reported in coverage reviewed by Sphynx RDC on Tuesday.",
+    "The measure is meant to give every Congolese child eight years of free basic education and to lighten the financial load on families, for whom school fees remain one of the heaviest household costs. It was one of the social announcements Congolese newspapers pulled out of a speech otherwise dominated by the war in the east, electricity cuts in Kinshasa and the government's economic record.",
+    "For the diaspora, the announcement lands close to home: many Houston families still pay school fees for nieces, nephews and grandchildren in Congo. If the extension is funded and applied in public schools as promised, two of those fee years would disappear from September 2027 \u2014 though Congolese editorials on Tuesday warned that families now expect delivery, not only announcements."
+   ],
+   "src": "Reporting summarized from Sphynx RDC's review of the Congolese press (Actualit\u00e9.cd, Forum des As, EcoNews, ACP, La Prosp\u00e9rit\u00e9), Dec. 15, 2026.",
+   "url": "https://sphynxrdc.com/2026/12/15/revue-du-mardi-15-decembre/",
+   "audio": "https://audio.yeepost.com/congoeducation78.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoeducation78.mp3"
+  },
+  "sadcmigrationmbabane": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MBABANE",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 MIGRATION",
+   "title": "Southern Africa Sits Down on Migration: SADC Opens Three Days of Talks in Eswatini",
+   "dek": "Officials and experts from across the region meet in Mbabane from December 15 to 17 to align migration policy, with recommendations headed to ministers in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Swaziland_%2832819440514%29.jpg/960px-Swaziland_%2832819440514%29.jpg",
+   "alt": "A landscape in Eswatini, formerly Swaziland (file photograph)",
+   "cap": "Eswatini, formerly Swaziland (file photograph). Photograph: Visions of Domino, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Southern African governments opened a three-day regional dialogue on migration governance in Mbabane, Eswatini, on Tuesday, December 15, bringing together officials and technical experts to build a coordinated regional approach, Africa Monitoring reported. The meeting runs through December 17 and is expected to produce recommendations for a ministerial dialogue in January 2027.",
+    "South African Foreign Minister Ronald Lamola confirmed the gathering in a December 11 statement. It follows a decision by Southern African Development Community leaders at their August summit, whose communiqu\u00e9 called for a multidimensional dialogue on the drivers of migration and sustainable regional responses.",
+    "The talks come as the region wrestles with labour mobility, border management, undocumented migration and refugee protection \u2014 movement between countries of origin, transit and destination that shapes daily life from Johannesburg to Lusaka. For African families abroad, how SADC aligns its rules will matter for relatives who move for work, study or safety inside the region."
+   ],
+   "src": "Reporting summarized from Africa Monitoring, Dec. 15, 2026.",
+   "url": "https://africamonitoring.com/news/politics/1344",
+   "audio": "https://audio.yeepost.com/sadcmigrationmbabane.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sadcmigrationmbabane.mp3"
+  },
+  "mogobeautyschool": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "MONTGOMERY, TEXAS",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "$10,000 in Tuition and an Eviction Notice on the Door: A Montgomery Beauty School Closes Without Warning",
+   "dek": "Students at MOGO Salon Academy say their training hours are missing from the state portal and their tuition may be gone. Texas law only requires the state to try to place them elsewhere.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Salon_Elite_%26_Spa_in_Palatine%2C_Illinois.jpg/960px-Salon_Elite_%26_Spa_in_Palatine%2C_Illinois.jpg",
+   "alt": "A hair salon storefront (file photograph)",
+   "cap": "A hair salon (file photograph, not the Montgomery school). Photograph: Mysterymanblue, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Beauty school students in Montgomery, north of Houston, say their education ended without warning when MOGO Salon Academy of Montgomery closed, leaving an eviction notice on its door citing abandonment and missed rent payments, KPRC 2 News reported. Students Claire Mayfield, Jessalyn Taylor and Kenley Frazier told the station they paid between $5,000 and more than $10,000 in tuition \u2014 money they fear may be gone.",
+    "All three said they had logged at least 100 hours before the closure, yet some of their hours are not recorded in the state's licensing portal. In Texas, becoming a state-certified cosmetologist takes 1,000 hours of training plus state exams, so missing records can mean starting over. A former instructor, cosmetologist Zoelyna Lafrance, said she wants answers for the students.",
+    "The academy's owner told KPRC 2 she is processing the closure through the Texas Department of Licensing and Regulation so eligible students receive refunds, and said she has received death threats amid the fallout. Under Texas law, however, the state is only required to attempt to place students in a new school; any tuition reimbursement depends on each individual situation. For Houston-area families paying for trade training, it is a hard lesson to verify a school's standing and keep personal records of every hour and payment."
+   ],
+   "src": "Reporting summarized from KPRC 2 News via Lake Conroe, Dec. 14\u201315, 2026.",
+   "url": "https://lakeconroe.com/lake-conroe-area-news/beauty-school-students-demand-answers-after-a-school-closes-abruptly-in-montgomery/",
+   "audio": "https://audio.yeepost.com/mogobeautyschool.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mogobeautyschool.mp3"
+  },
+  "tshimankindafuneral": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "Kinshasa Bids Farewell to Jacques Tshimankinda, the Father of Folblues",
+   "dek": "The singer who married Luba folklore to blues, jazz and gospel in Tshiluba is laid to rest on December 15, eleven days after his death in Kinshasa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ikembe.JPG/960px-Ikembe.JPG",
+   "alt": "An ikembe thumb piano from the Democratic Republic of Congo (file photograph)",
+   "cap": "An ikembe, a Congolese thumb piano of the kind Tshimankinda wove into his folblues (file photograph). Photograph: 19Tarrestnom65, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Kinshasa pays its final tribute on Tuesday, December 15, to Jacques Tshimankinda, the Congolese singer who created folblues, according to his family, the CGDC diaspora review reported. He died on Friday, December 4, at HJ Hospitals in Kinshasa after about four months of hospitalization, Les D\u00e9p\u00eaches de Brazzaville's Adiac reported.",
+    "Tshimankinda built a sound unlike any other: Luba folklore meeting American blues, jazz and gospel, sung in Tshiluba, with ditumba, sanza and xylophone in dialogue with the electric guitar. Writer Myoto Liyolo, in a tribute carried by Arts.cd, called him an artist able to reconcile modernity and tradition without betraying either, and noted that his work was not finished.",
+    "His funeral also reopens a question Congolese artists keep asking: how a country honours its creators while they are alive. Liyolo's tribute, titled around applause on stage and abandonment in hardship, argues for better support for artists. For the diaspora that grew up on Tshiluba gospel, December 15 is a day to play the music loud and remember the man who gave it a name."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora, Arts.cd and Adiac-Congo, Dec. 5\u201315, 2026.",
+   "url": "https://cgdc-rdc.com/articles/c4658752-1d92-4abd-9429-e6704fbb0da5?lang=en",
+   "audio": "https://audio.yeepost.com/tshimankindafuneral.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshimankindafuneral.mp3"
+  },
+  "barkincyberfragility": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 TECHNOLOGY",
+   "title": "'A New Kind of Fragility': A Fed Official Warns One Outage Could Freeze the U.S. Economy",
+   "dek": "Richmond Fed president Tom Barkin tells CNN that banking, flights and paychecks now depend on systems that can fail from a router in Arkansas \u2014 or a bad actor abroad.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wikimedia_Foundation_Servers_2015-88.jpg/960px-Wikimedia_Foundation_Servers_2015-88.jpg",
+   "alt": "Network cables and lights on servers inside a data center (file photograph)",
+   "cap": "Servers inside a data center (file photograph). Photograph: Victor Grigas, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "A senior Federal Reserve official says the American economy has acquired a new vulnerability: dependence on technology that can break all at once. 'We should all be concerned about how technologically dependent everything we do is,' Tom Barkin, president of the Federal Reserve Bank of Richmond, told CNN. 'Technology has made our life so much better in so many ways, but it does create this fragility that's a new kind of fragility.'",
+    "Barkin pointed to a recent run of incidents \u2014 online banking failures at big banks, a Microsoft Outlook blackout, an FAA nationwide airspace shutdown, a cyber incident at a major 401(k) provider \u2014 and to an AI-enabled cyberattack that compromised more than 80 U.S. government websites. 'It can be fragile because of a router in Arkansas,' he said. 'It can be fragile because of a bad actor somewhere else.' He said he is pushing for strong vigilance on cyber defense and recovery at the Fed and the banks it oversees.",
+    "The warning comes with a price tag: technology and cybersecurity are now the No. 1 cost pressure facing companies, according to a Business Roundtable survey released Monday, and computer and peripheral prices spiked 10.5 percent year over year in November, the most on record. For diaspora families whose rent, remittances and jobs run through apps and bank portals, Barkin's message is practical: keep some cash, keep records, and do not assume the systems will always be up."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/economy/cyber-threat-economy-fed-warning?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/barkincyberfragility.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/barkincyberfragility.mp3"
+  },
+  "liangvideocourt": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "DIASPORA \u00b7 JUSTICE",
+   "title": "'Everything Should Have Been Over': Court Video Shows the Minutes Before Jacky Liang Was Killed",
+   "dek": "Prosecutors played subway footage on Monday as the 17-year-old suspect pleaded not guilty to 13 charges. Liang's family, newly arrived in New York, sobbed in court.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Memorial_for_Jacky_Liang_at_Fort_Hamilton_Parkway_Station_-_04.jpg/500px-Memorial_for_Jacky_Liang_at_Fort_Hamilton_Parkway_Station_-_04.jpg",
+   "alt": "Memorial for Jacky Liang at Fort Hamilton Parkway station in Brooklyn",
+   "cap": "Memorial for Jacky Liang at Fort Hamilton Parkway station, Brooklyn, Dec. 9, 2026. Photograph: Oleg Yunakov, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Videos shown in a New York courtroom on Monday gave the public a fuller picture of the minutes before Brooklyn chef Liang Jie Cai \u2014 known as Jacky \u2014 was fatally beaten on a subway platform, CNN reported. The footage was played at a hearing for 17-year-old Naizaya Gaddist, who pleaded not guilty to 13 charges including manslaughter and attempted murder. A 13-year-old faces two murder charges and a 15-year-old faces attempted assault, theft of services and menacing charges.",
+    "Prosecutors said the clips show the group harassing Liang inside the train on November 25 before he ran off at Fort Hamilton Parkway station, where, they allege, Gaddist and the younger boy punched him in the head as he lay on the platform. 'Everything should have been over,' prosecutor Robert Schwartz said of the moment Liang escaped the train. Liang, 42, never regained consciousness and died on December 4; prosecutors said the force of his head hitting the platform killed him.",
+    "Liang was a Chinese immigrant who came to New York in 2022 and worked long shifts in Cantonese restaurants, dreaming of bringing his 11-year-old son to America. His son, his 75-year-old mother and other relatives have now arrived in New York for his funeral on Friday, after visas were granted at the request of Mayor Zohran Mamdani. His death has sparked protests across the country \u2014 including rallies that reached Houston \u2014 and a national conversation about the safety of immigrant workers on their way home."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/us/new-video-jacky-liang-subway-attack?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/liangvideocourt.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/liangvideocourt.mp3"
+  },
   "beniebola7months": {
    "time": "5:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
@@ -36857,6 +37007,12 @@
  },
  "lists": {
   "top": [
+   "congoeducation78",
+   "sadcmigrationmbabane",
+   "mogobeautyschool",
+   "tshimankindafuneral",
+   "barkincyberfragility",
+   "liangvideocourt",
    "beniebola7months",
    "mahamid13000yobe",
    "tshisekedirevenue14",
@@ -38517,6 +38673,7 @@
    "envoys"
   ],
   "business": [
+   "barkincyberfragility",
    "tshisekedirevenue14",
    "dangotebotswana10",
    "malawikangankunde",
@@ -38734,6 +38891,7 @@
    "ford"
   ],
   "houston": [
+   "mogobeautyschool",
    "houstonfreeze8am",
    "houstonshelvinmail",
    "travishsbusdeath",
@@ -38953,6 +39111,9 @@
    "foofighters"
   ],
   "world": [
+   "liangvideocourt",
+   "sadcmigrationmbabane",
+   "congoeducation78",
    "mahamid13000yobe",
    "beniebola7months",
    "jfktailscollide",
@@ -39485,6 +39646,7 @@
    "rtxspark"
   ],
   "culture": [
+   "tshimankindafuneral",
    "mukunavictorieux",
    "tshisekediculturekuba",
    "ferregolacode16jan8",
@@ -41037,6 +41199,12 @@
   "mahamid13000yobe": 1,
   "tshisekedirevenue14": 1,
   "houstonfreeze8am": 1,
-  "goplameduckchaos": 1
+  "goplameduckchaos": 1,
+  "congoeducation78": 1,
+  "sadcmigrationmbabane": 1,
+  "mogobeautyschool": 1,
+  "tshimankindafuneral": 1,
+  "barkincyberfragility": 1,
+  "liangvideocourt": 1
  }
 }
