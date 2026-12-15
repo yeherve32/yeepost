@@ -1,5 +1,135 @@
 {
  "articles": {
+  "rutog20trade": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 G20 MIAMI",
+   "title": "'More Trade, Less Aid': Ruto and Tinubu Make Africa's Case at Trump's G20, Without South Africa",
+   "dek": "Kenya's William Ruto asked for guarantees to cut African borrowing costs from about 10 percent to about 4 percent, as Nigeria's Bola Tinubu pressed trade and minerals \u2014 while South Africa, the G20's only African member state, was left out.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Downtown_Doral%2C_Florida.jpg/960px-Downtown_Doral%2C_Florida.jpg",
+   "alt": "Downtown Doral, Florida, near the G20 summit venue (file photograph)",
+   "cap": "Downtown Doral, Florida, near the G20 summit venue (file photograph). Photograph: Ven-Lib, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Africa's message at the G20 summit in Miami on Monday, December 14, was trade, not aid. Kenyan President William Ruto, attending as an invited guest at Trump National Doral, told leaders the continent of 1.4 billion people wants more trade, less aid, greater partnership and less dependence, according to Kenyan reporting of his opening-session remarks.",
+    "Ruto asked for credit guarantees and fairer risk assessments that he said could cut what African governments pay to borrow from about 10 percent to about 4 percent, alongside stronger African financial institutions so savings on the continent can be invested at home. No new Kenya\u2013United States trade deal was announced, and there was no public readout of a Ruto\u2013Trump meeting by Monday night.",
+    "Nigeria's President Bola Tinubu, invited as a guest for the fourth year running, pressed economic and security cooperation, energy, trade and critical minerals. The African Union, a permanent G20 member since 2023, was represented by Commission Chairperson Mahmoud Ali Youssouf, who met Ruto before the session to align Africa's position on debt, trade and development finance.",
+    "The empty chair was South Africa's. The continent's most industrialised economy and the G20's only African member state was not invited by the American hosts; President Donald Trump said Sunday he had no second thoughts, pointing to the African Union's presence. The summit closes Tuesday, December 15, before the G20 presidency passes to the United Kingdom for 2027."
+   ],
+   "src": "Reporting summarized from Kenyan and African reporting of the Dec. 14, 2026 G20 opening session in Miami, including People Daily and Capital FM accounts.",
+   "url": "https://kassmtvusa.com/ruto-tells-g20-africa-wants-more-trade-less-aid/",
+   "audio": "https://audio.yeepost.com/rutog20trade.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rutog20trade.mp3"
+  },
+  "tshisekedidialoguepact": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIALOGUE",
+   "title": "A Dialogue in All 26 Provinces, but No Power-Sharing: Tshisekedi Sets the Terms",
+   "dek": "In his State of the Nation address, President F\u00e9lix Tshisekedi renewed his invitation to the opposition, promised a national pact with reforms and a timetable, and ruled out turning the talks into a division of power.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Sun_Set_by_the_Congo_River-2_-_Kinshasa%2C_DRC.jpg/960px-Sun_Set_by_the_Congo_River-2_-_Kinshasa%2C_DRC.jpg",
+   "alt": "Sunset over the Congo River at Kinshasa (file photograph)",
+   "cap": "Sunset over the Congo River at Kinshasa (file photograph). Photograph: Rahul Tilak, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi used his State of the Nation address on Monday, December 14, to set the terms of the national dialogue he first announced on August 27: open to all the nation's vital forces, anchored in the realities of the 26 provinces, and oriented toward consolidating the state rather than sharing power.",
+    "To political parties still standing back, he renewed his invitation, saying their criticism and proposals have their place, and instructed the government to accelerate measures to ease the political climate so all tendencies can take part. Florentin Mokonda, named in early December to coordinate the organising committee, is charged with preparing the assises.",
+    "The red lines were explicit. The dialogue must respect the constitutional order, the continuity of institutions and the mandates from the 2023 elections, and no political compromise may block justice for grave crimes. The outcome he wants is a national pact for peace, cohesion and the refoundation of the state, with concrete reforms, an execution timetable and a follow-up mechanism citizens can see.",
+    "The address, delivered before both chambers of Parliament meeting in Congress at the Palais du peuple, also defended the referendum law promulgated on November 9 and acknowledged that part of the national territory remains under occupation in the east, a day before the ordinary parliamentary session closes on December 15."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Le Potentiel and Actualite.cd accounts of the Dec. 14, 2026 State of the Nation address in Kinshasa.",
+   "url": "https://www.reporter.cd/dialogue-national-felix-tshisekedi-tend-la-main-a-lopposition-et-annonce-lacceleration-de-la-decrispation-politique/",
+   "audio": "https://audio.yeepost.com/tshisekedidialoguepact.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedidialoguepact.mp3"
+  },
+  "texasunemploymentmonday": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 JOBS",
+   "title": "Texas Unemployment Portals Still Down Monday: Payments Continue, Phones Are the Way In",
+   "dek": "The Texas Workforce Commission's online systems remained offline Monday after last week's cyber incident, with benefit payments continuing and claimants told to call while deadlines are extended.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg/960px-Texas_Workforce_Commission_Office_-_Austin_%2847967374396%29.jpg",
+   "alt": "Texas Workforce Commission office in Austin (file photograph)",
+   "cap": "Texas Workforce Commission office in Austin (file photograph). Photograph: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Texans trying to reach unemployment services online on Monday, December 14, still found the Texas Workforce Commission's systems down. The agency's landing page carried an emergency-maintenance notice, days after it took several public-facing systems, including the Unemployment Benefit Services portal, offline in response to a cyber incident.",
+    "The commission says it identified the incident quickly, is working with Texas Cyber Command, the governor's office and the Texas Department of Information Resources, and has maintained its ability to pay claims. No funds have been lost or improperly disbursed, it says, and core functions, including benefit payments for eligible claimants who submitted timely payment requests, continue.",
+    "For Houston families between jobs, the practical route is the telephone. Call centres remain operational for questions, filing help and account status, though hold times have increased, and the commission is extending deadlines for claimants who have had a deadline since December 4. No timeline has been given for the portals' return.",
+    "Texas is not alone. Federal investigators are examining apparent cyberattacks that took unemployment systems offline in at least 17 states since December 4, and the Social Security Administration has temporarily cut its data connections to state unemployment systems to keep any intrusion from reaching federal data."
+   ],
+   "src": "Reporting summarized from FOX 7 Austin, the Wichita Falls Times Record News and CNN reporting on the Texas Workforce Commission cyber incident, Dec. 14, 2026.",
+   "url": "https://fox7austin.com/news/texas-workforce-commission-takes-online-portals-offline-after-cyber-incident-says-benefit-funds-remain-safe",
+   "audio": "https://audio.yeepost.com/texasunemploymentmonday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasunemploymentmonday.mp3"
+  },
+  "metaoutagewhatsapp": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "tech",
+   "kicker": "DIASPORA PRACTICAL \u00b7 WHATSAPP",
+   "title": "WhatsApp, Instagram and Facebook Went Down Overnight. Meta Says It Was Not a Cyberattack",
+   "dek": "More than 34,000 U.S. Instagram problem reports peaked before midnight Sunday, with WhatsApp business tools also hit \u2014 a reminder of how much diaspora family and business life runs on Meta's apps.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Whatsapp_chatting_outdoor_20180808.jpg/960px-Whatsapp_chatting_outdoor_20180808.jpg",
+   "alt": "A person chatting on WhatsApp outdoors (file photograph)",
+   "cap": "A person chatting on WhatsApp outdoors (file photograph). Photograph: Santeri Viinam\u00e4ki, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "For families who keep Houston and home connected by WhatsApp, Sunday night brought a familiar silence. Instagram, Facebook, WhatsApp and Meta's other services went down for users around the world late on December 13, with more than 34,000 problem reports for Instagram in the United States alone near 11:45 p.m. Eastern, alongside about 8,000 for Facebook and 3,000 for WhatsApp.",
+    "Business tools were hit too. Meta's status page reported high disruptions to the WhatsApp Business Platform, including marketing messages, and to Facebook Ads Manager and the Marketing API \u2014 the channels many small diaspora businesses use to reach customers and take orders.",
+    "By about 2:31 a.m. Eastern on Monday, December 14, U.S. Instagram reports had fallen to just over 400 and Meta listed the affected business services as resolved. Andy Stone, Meta's vice president of communications, said a technical issue in an internal system disrupted some services, that it was not a cyberattack, and apologised for the inconvenience.",
+    "Meta has not said which internal system failed. For readers who found messages stuck with a clock icon overnight, the company says the issue is resolved and the apps are working again; no action is needed beyond reopening them."
+   ],
+   "src": "Reporting summarized from Reuters and USA Today reporting on the Dec. 13\u201314, 2026 Meta outage and Meta's statement.",
+   "url": "https://www.usatoday.com/story/tech/news/2026/12/14/instagram-facebook-down-meta-outage-no-cyberattack/93227874007/",
+   "audio": "https://audio.yeepost.com/metaoutagewhatsapp.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/metaoutagewhatsapp.mp3"
+  },
+  "bouncecollabs2026": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "Fally Meets Wizkid on 'Jam': Bounce Names 2026's Best Afrobeats Collaborations",
+   "dek": "The year-end list puts Congolese rumba and Nigerian Afrobeats on the same track, alongside Wizkid and Asake's 'Jogodo' and BNXN and Sarz's 'Back Outside.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Concert_in_Accra.jpg/960px-Concert_in_Accra.jpg",
+   "alt": "A concert crowd in Accra (file photograph)",
+   "cap": "A concert crowd in Accra (file photograph). Photograph: Akilnathan Logeswaran, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The collaboration of the year, in Bounce's year-end reckoning, crosses the continent's two great pop traditions. Fally Ipupa's 'Jam,' featuring Wizkid and taken from the Congolese star's album XX, is named among the best Afrobeats collaborations of 2026, marrying rumba rhythms with Wizkid's laid-back melodies in a long-awaited pan-African record.",
+    "The list, published in December, also singles out Wizkid and Asake's 'Jogodo' and BNXN and Sarz's 'Back Outside,' a roll-call of a year in which the biggest African records were increasingly built across borders rather than inside one scene.",
+    "For Houston's diaspora dance floors, the Fally\u2013Wizkid pairing is the headline: Kinshasa and Lagos, rumba and Afrobeats, on one track, in the same month Fally closed his 20th-anniversary year with two nights at Brussels' ING Arena on December 11 and 12 and turned 49 on December 14.",
+    "Year-end lists are arguments, not verdicts, and Bounce presents its choices as its own. But the direction of travel is hard to miss: the collaborations topping 2026 are the ones that treat African pop as one connected market, from Kinshasa to Lagos to the diaspora."
+   ],
+   "src": "Reporting summarized from Bounce's Best Afrobeats Collaborations of 2026 list, published December 2026.",
+   "url": "https://thebounce.net/b-side/best-afrobeats-collaborations-of-2026/",
+   "audio": "https://audio.yeepost.com/bouncecollabs2026.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bouncecollabs2026.mp3"
+  },
   "headstarttexas7000": {
    "time": "9:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 9:00 PM CST",
@@ -35747,6 +35877,11 @@
  },
  "lists": {
   "top": [
+   "rutog20trade",
+   "tshisekedidialoguepact",
+   "texasunemploymentmonday",
+   "metaoutagewhatsapp",
+   "bouncecollabs2026",
    "headstarttexas7000",
    "tshisekedi5priorities",
    "houstonweekvotes350",
@@ -37567,6 +37702,7 @@
    "ford"
   ],
   "houston": [
+   "texasunemploymentmonday",
    "houstonweekvotes350",
    "sugarlandgrandparkway",
    "houstoni45grants130",
@@ -37773,6 +37909,8 @@
    "foofighters"
   ],
   "world": [
+   "tshisekedidialoguepact",
+   "rutog20trade",
    "tshisekedi5priorities",
    "anser118congo",
    "burkinazongotrial2027",
@@ -38270,6 +38408,7 @@
    "mlblockout"
   ],
   "tech": [
+   "metaoutagewhatsapp",
    "mtn5gcotedivoire",
    "africanyouthsurvey",
    "ciaaiintel",
@@ -38293,6 +38432,7 @@
    "rtxspark"
   ],
   "culture": [
+   "bouncecollabs2026",
    "kalambaymonregard",
    "houstonquilt52",
    "burnatiakolahello2",
@@ -39795,6 +39935,11 @@
   "tshisekedi5priorities": 1,
   "houstonweekvotes350": 1,
   "spglobalagustoafrica": 1,
-  "kalambaymonregard": 1
+  "kalambaymonregard": 1,
+  "rutog20trade": 1,
+  "tshisekedidialoguepact": 1,
+  "texasunemploymentmonday": 1,
+  "metaoutagewhatsapp": 1,
+  "bouncecollabs2026": 1
  }
 }
