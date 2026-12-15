@@ -30,6 +30,15 @@
 <meta name="twitter:image" content="https://yeepost.com/assets/share-card-v2.png"/>
 <meta name="twitter:image:alt" content="YEE Post — Independent · National · Houston"/>
 <title>YEE Post | Houston's Paper for the African Diaspora</title>
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<script>/* [09 SEO & Site Health] Dec 14, 2026 speed: start the stories.json
+   fetch in <head> so it downloads in parallel with HTML parsing instead
+   of waiting for the inline scripts below. cache:'no-cache' revalidates
+   with the ETag (304, zero bytes, when unchanged) yet always picks up a
+   fresh edition. loadLiveStories reuses this promise. */
+window.__ypStoriesPromise = window.fetch ? fetch('assets/stories.json', {cache:'no-cache'}) : null;
+if (window.__ypStoriesPromise) window.__ypStoriesPromise.catch(function(){});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
@@ -880,7 +889,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 9:00 PM CST</span>
+    <span class="date-line"><b>Monday, December 14, 2026</b> &nbsp;·&nbsp; 10:00 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1228,7 +1237,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Monday, December 14, 2026 · 9:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Monday, December 14, 2026 · 10:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -1427,14 +1436,14 @@ function ypLoadArchives(done){
   if(ypArchiveState === 'loading') return;
   ypArchiveState = 'loading';
   if(!window.fetch){ ypArchiveState = 'failed'; ypDrainArchiveQueue(false); return; }
-  fetch('assets/archive/index.json', {cache:'no-store'})
+  fetch('assets/archive/index.json', {cache:'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('archive index'); return r.json(); })
     .then(function(idx){
       var months = (idx && idx.months) || [];
       if(!months.length){ ypArchiveState = 'loaded'; ypDrainArchiveQueue(true); return; }
       var pending = months.length;
       months.forEach(function(m){
-        fetch('assets/archive/' + m + '.json', {cache:'no-store'})
+        fetch('assets/archive/' + m + '.json', {cache:'no-cache'})
           .then(function(r){ if(!r.ok) throw new Error('archive ' + m); return r.json(); })
           .then(function(d){
             var arts = (d && d.articles) || {};
@@ -1836,8 +1845,10 @@ function renderStoryLists(){
 
 // ---- Live stories data (Dec 8, 2026 rebuild) ----
 // The stories live in assets/stories.json — the live 30-day window — and
-// the page fetches it on every load (no-store, so a fresh deploy is picked
-// up on the next visit; _headers also marks it max-age=0, must-revalidate).
+// the page fetches it on every load (no-cache revalidation, Dec 14, 2026:
+// the ETag returns 304 with zero bytes when unchanged, and a fresh edition
+// is still picked up on the next visit; _headers marks it max-age=0,
+// must-revalidate). The fetch starts early in <head> (__ypStoriesPromise).
 // There is no embedded copy any more: index.html carries no story data, so
 // it stays small no matter how many stories are published. If the fetch
 // fails, the page shows a plain error with a retry link instead of an
@@ -1863,7 +1874,7 @@ function ypShowDataError(){
 }
 (function loadLiveStories(){
   if(!window.fetch){ ypShowDataError(); return; }
-  fetch('assets/stories.json', {cache:'no-store'})
+  (window.__ypStoriesPromise || fetch('assets/stories.json', {cache:'no-cache'}))
     .then(function(r){ if(!r.ok) throw new Error('stories fetch'); return r.json(); })
     .then(function(data){
       if(!data || typeof data !== 'object') throw new Error('stories data');
@@ -3815,7 +3826,7 @@ function ypWireListenView(){
 var YP_PODCASTS = {"show":{"title":"YEE Post Podcast","description":"Commentary and opinion on diverse subjects, from YEE Post in Houston. Hosted by Helio.","link":"https://yeepost.com/","language":"en-us","image":"https://yeepost.com/assets/podcast-cover.png"},"episodes":[{"id":"ep0-intro","title":"Welcome to the YEE Post Podcast","description":"A short introduction to the show: commentary and opinion on diverse subjects, from YEE Post in Houston. Hosted by Helio.","audio":"assets/audio/podcast/ep0-intro.mp3","pubDate":"Dec 5, 2026","duration":34,"durationLabel":"0:34","host":"Helio","transcript":["Welcome to the YEE Post Podcast. I'm Helio. This is YEE Post — independent, national, Houston — and this is the show where we say what we think. Not the headlines. The view behind them.","Politics, culture, sport, business, Houston and the world — whatever the subject, you'll hear our take on it, plainly and honestly. This is commentary and opinion, from the people who make YEE Post. If something in the news makes you think, chances are it made us think too — and you'll hear about it here.","Our first full episode is coming. So settle in. The conversation starts here. Thanks for listening."]}]};
 (function loadFreshPodcast(){
   if(!window.fetch) return;
-  fetch('assets/podcast.json?v=' + Date.now(), {cache:'no-store'})
+  fetch('assets/podcast.json', {cache:'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('podcast fetch'); return r.json(); })
     .then(function(data){
       if(!data || typeof data !== 'object') return;
@@ -5139,7 +5150,7 @@ var NAV_TOPICS = {
     var st = (typeof ypStampTail === 'function') ? ypStampTail(a) : '';
     var html = '';
     if(a.img){
-      html += '<figure class="hero-art" data-open="' + id + '"><img src="' + a.img + '" alt="' + (a.alt || '') + '"' + ypImgAttrs(a, YP_IMG_SIZES.heroArt) + ' decoding="async"><figcaption class="caption">' + (a.cap || '') + ' <span class="hero-art-link">Read the story →</span></figcaption></figure>';
+      html += '<figure class="hero-art" data-open="' + id + '"><img src="' + a.img + '" alt="' + (a.alt || '') + '"' + ypImgAttrs(a, YP_IMG_SIZES.heroArt) + ' fetchpriority="high" decoding="async"><figcaption class="caption">' + (a.cap || '') + ' <span class="hero-art-link">Read the story →</span></figcaption></figure>';
     }
     html += '<div class="hero-text"><div class="kicker">' + a.kicker + '</div><h2>' + a.title + '</h2><p class="dek">' + a.dek + '</p><div class="byline">' + a.byline + (st ? ' &nbsp;·&nbsp; ' + st : '') + '<span class="readtime"> · ' + mins + ' min read</span></div><span class="hero-readmore">Read the story →</span></div>';
     slot.innerHTML = html;
