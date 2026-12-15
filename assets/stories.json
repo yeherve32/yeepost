@@ -1,5 +1,155 @@
 {
  "articles": {
+  "somaliatps18": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION",
+   "title": "18 Months, Backdated to March: A Bill Would Restore TPS for Nearly 4,000 Somalis in America",
+   "dek": "Representatives Ilhan Omar and Adam Smith introduced the Somalia TPS Act on Monday, seeking to revive a protection that expired in March and was terminated in August.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Former_parliament_building_of_Mogadishu%2C_Somalia_on_5_August_2013.jpg/960px-Former_parliament_building_of_Mogadishu%2C_Somalia_on_5_August_2013.jpg",
+   "alt": "The former parliament building in Mogadishu, Somalia (file photograph)",
+   "cap": "The former parliament building in Mogadishu, Somalia (file photograph). Image: AMISOM Public Information, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Two Democratic lawmakers introduced legislation on Monday, December 14, to restore Temporary Protected Status for Somali nationals in the United States. The Somalia TPS Act, from Representative Ilhan Omar of Minnesota and Representative Adam Smith of Washington, would extend the designation for 18 months, retroactive to March 17, 2026, when the previous protection expired; it was formally terminated on August 14.",
+    "Nearly 4,000 Somali nationals held TPS or had applications pending, many of them long-settled in the United States, the lawmakers said. They argued that violence and humanitarian conditions in Somalia, which carries a U.S. Level 4 do-not-travel advisory, make return unsafe. Groups including African Communities Together, the National Immigration Law Center and the Somali Health Board endorsed the bill.",
+    "The measure is only an introduction: it must pass both chambers of Congress and be signed by the president to become law, and the current Congress ends on January 3, 2027, leaving a narrow window. Until then, the termination stands and affected families have no restored protection."
+   ],
+   "src": "Reporting summarized from the office of Rep. Adam Smith and Dawan Africa, Dec. 14\u201315, 2026.",
+   "url": "https://adamsmith.house.gov/news/press-releases/rep-smith-rep-omar-introduce-bill-extend-temporary-protected-status-somalia",
+   "audio": "https://audio.yeepost.com/somaliatps18.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/somaliatps18.mp3"
+  },
+  "applemacminihouston": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "business",
+   "kicker": "HOUSTON & TEXAS \u00b7 JOBS",
+   "title": "First Mac Minis Made in America Ship From Houston, Bound for Customers Next Week",
+   "dek": "Apple says the first U.S.-assembled Mac minis have left its Foxconn-operated Houston site, which doubled in size to add the line beside its AI servers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Apple_Mac_Mini_2.jpg/960px-Apple_Mac_Mini_2.jpg",
+   "alt": "An Apple Mac mini computer (file photograph)",
+   "cap": "An Apple Mac mini computer (file photograph). Image: Ganesh Mohan T, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Apple has begun shipping the first Mac mini computers assembled in the United States from its manufacturing site in Houston, the company announced on Tuesday, December 15. The Houston-built machines, powered by Apple's M6 and M5 Pro chips with components sourced globally, are due to reach U.S. customers in the week of December 21.",
+    "The plant, operated by Foxconn, already builds AI servers for Apple's U.S. data centres and roughly doubled in footprint to add Mac mini assembly, about ten months after Apple said it would bring the line to Houston. The expansion sits inside Apple's $600 billion U.S. investment commitment.",
+    "For Houston, the shipment turns a pledge into product: a consumer computer line now runs in the city alongside server production, in a manufacturing corridor where diaspora workers are part of the workforce that keeps such plants staffed around the clock."
+   ],
+   "src": "Reporting summarized from CNBC and Apple Newsroom via AI Weekly, Dec. 15, 2026.",
+   "url": "https://aiweekly.co/alerts/apple-ships-first-us-made-mac-minis-from-houston-site",
+   "audio": "https://audio.yeepost.com/applemacminihouston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/applemacminihouston.mp3"
+  },
+  "ensemble50houston": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 HOUSTON",
+   "title": "From a Car Trunk to Main Street: Houston's Ensemble Theatre Marks 50 Years",
+   "dek": "The oldest Black theatre in the Southwest is celebrating its golden season on Main Street, with The Wash in January and A Raisin in the Sun in April.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/The_theatre_stage_and_auditorium_of_the_Peacock_Performing_Arts_Center_in_Hayesville%2C_North_Carolina_01.jpg/960px-The_theatre_stage_and_auditorium_of_the_Peacock_Performing_Arts_Center_in_Hayesville%2C_North_Carolina_01.jpg",
+   "alt": "A theatre stage and auditorium (file photograph)",
+   "cap": "A theatre stage and auditorium (file photograph, not the Ensemble Theatre). Image: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Houston's Ensemble Theatre, the oldest Black theatre in the Southwest, is marking its 50th anniversary season, Houstonia Magazine reports. Founder George Hawkins started the company in 1976, touring the city with props and costumes stuffed in his car trunk alongside a troupe of Black artists.",
+    "The company found a storefront at 1010 Tuam in late 1979, spent about a year renovating it, and by 1985 had moved into a former Cadillac dealership on Main Street, where it remains at 3535 Main. Under longtime artistic director Eileen J. Morris, it has become one of the country's most respected theatre companies dedicated to Black creators.",
+    "The anniversary season opened with Branden Jacobs-Jenkins's Purpose. Ahead are Kelundra Smith's The Wash, about the 1881 Atlanta washerwomen's strike, from January 2027, and Lorraine Hansberry's A Raisin in the Sun in April 2027 \u2014 a play about housing discrimination landing in a city still arguing over who gets to live where."
+   ],
+   "src": "Reporting summarized from Houstonia Magazine and BroadwayWorld, Dec. 15, 2026.",
+   "url": "https://www.houstoniamag.com/arts-and-culture/theater-and-dance/ensemble-theatre-houston-50th-anniversary-eileen-morris/",
+   "audio": "https://audio.yeepost.com/ensemble50houston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ensemble50houston.mp3"
+  },
+  "davidotoyemokole": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'My Detty December Jam': Davido Hands His Megaphone to Toy\u00e9's Yoruba-Congolese 'Not Called Mokole'",
+   "dek": "One quote-post from Davido put a singer with under 12,000 followers in front of millions on Tuesday, days before the star's three-night Lagos run.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Lagos_Nigeria_2024.jpg",
+   "alt": "Lagos, Nigeria (file photograph)",
+   "cap": "Lagos, Nigeria (file photograph). Image: Shola4751, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Davido picked rising singer Toy\u00e9's 'Not Called Mokole' as his Detty December jam on Tuesday, sharing the Yoruba-meets-Congolese song with his followers on X. The post passed 60,000 views within about 15 minutes, TalkGlitz reported \u2014 a large audience for an artist with just under 12,000 followers of his own.",
+    "Toy\u00e9 describes his sound as 'Yoruba Congolese Muzique', a blend of Yoruba and Congolese music, and the video Davido shared leans into it, shot like an old-school VHS clip with the singer leading a line of dancers. The song was already moving: an earlier clip posted on December 11 drew about 20,000 likes.",
+    "The co-sign lands in a packed week for Davido, who opens a three-night concert run at the National Theatre in Lagos on Thursday, with shows on December 17, 18 and 19. For Toy\u00e9, the question now is the familiar one after a superstar shout-out: whether a borrowed audience stays."
+   ],
+   "src": "Reporting summarized from TalkGlitz, Dec. 15, 2026.",
+   "url": "https://talkglitz.media/news/davido-picks-rising-singer-toy-s-not-called-mokole-as-his-detty-december-jam-d976c6",
+   "audio": "https://audio.yeepost.com/davidotoyemokole.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidotoyemokole.mp3"
+  },
+  "africastablecoins492": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 REMITTANCES",
+   "title": "$492 Million in Stablecoin Remittances: Africa's Money Home Is Going Digital, Binance Says",
+   "dek": "Stablecoin transfers to sub-Saharan Africa more than doubled in a year, and the exchange says banks and institutions now decide how fast the market grows.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Smartphone_Use.jpg/960px-Smartphone_Use.jpg",
+   "alt": "A person using a smartphone (file photograph)",
+   "cap": "A person using a smartphone (file photograph). Image: Oc\u00e9anos y dados, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Stablecoin remittances to sub-Saharan Africa more than doubled over the past year, from $235 million to $492 million, according to Chainalysis figures cited by Binance on Tuesday, December 15. The exchange, an ecosystem partner in the 2026 Stablecon Salons Africa series across eight cities including Accra, Nairobi, Kigali and Johannesburg, said the technology is ready and institutions now decide the pace.",
+    "Chainalysis put the region's wider crypto economy at about $101 billion between July 2025 and June 2026, up 13.4 percent, with South Africa and Nigeria together accounting for more than three-quarters of activity. South Africa's market expanded 52 percent to $39.3 billion while Nigeria's contracted 3 percent to $38.1 billion.",
+    "For families receiving money from Houston and other diaspora cities, the stakes are practical: digital dollar transfers promise speed and lower fees than traditional corridors, but they still depend on local rules, cash-out options and trust. Ghana's Virtual Asset Service Providers Act of 2025 is among the laws now giving regulators a handle on the market."
+   ],
+   "src": "Reporting summarized from Ghana MMA, Dec. 15, 2026, citing Binance and Chainalysis.",
+   "url": "https://www.ghanamma.com/2026/12/15/africa-stablecoins-binance-says-institutions-must-now-catch-up-2/",
+   "audio": "https://audio.yeepost.com/africastablecoins492.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africastablecoins492.mp3"
+  },
+  "jfkplanescollide": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 AVIATION",
+   "title": "Two Planes' Tails Collide on the JFK Tarmac Overnight; Three People Hurt",
+   "dek": "An El Al jet being pushed back struck a Delta regional flight bound for Buffalo shortly after midnight, the FAA and Port Authority said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Washington_Dulles_International_Airport_at_Dusk.jpg/960px-Washington_Dulles_International_Airport_at_Dusk.jpg",
+   "alt": "An airport at dusk (file photograph)",
+   "cap": "An airport at dusk (file photograph, not JFK). Image: Joe Ravi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The tails of two aircraft collided on the tarmac at New York's John F. Kennedy International Airport overnight, leaving three people with minor injuries and prompting a large emergency response, authorities said early Tuesday, CNN reported.",
+    "El Al flight 8 from New York to Tel Aviv was being pushed back from a gate when it struck Delta Air Lines flight 5264, operated by Endeavor Air and heading to Buffalo, according to the Federal Aviation Administration. The Port Authority of New York and New Jersey put the contact at approximately 12:11 a.m.",
+    "Officials had not, in the first reports, detailed damage to either aircraft or how long operations at the affected gates would be disrupted. The collision adds a ground-safety scare to a holiday travel season when airports, including Houston's, are at their busiest."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/jfkplanescollide.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jfkplanescollide.mp3"
+  },
   "congocnsa371": {
    "time": "9:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
@@ -37457,6 +37607,12 @@
  },
  "lists": {
   "top": [
+   "somaliatps18",
+   "applemacminihouston",
+   "ensemble50houston",
+   "davidotoyemokole",
+   "africastablecoins492",
+   "jfkplanescollide",
    "congocnsa371",
    "pasadenaisd17m",
    "congofibre11000",
@@ -38844,6 +39000,7 @@
    "scotus"
   ],
   "politics": [
+   "somaliatps18",
    "h1benforcement153",
    "goplameduckchaos",
    "blanchejudgespause",
@@ -39142,6 +39299,8 @@
    "envoys"
   ],
   "business": [
+   "africastablecoins492",
+   "applemacminihouston",
    "kenyafuel3",
    "congofibre11000",
    "nigeriaexports2725",
@@ -39588,6 +39747,7 @@
    "foofighters"
   ],
   "world": [
+   "jfkplanescollide",
    "kinshasawater330",
    "congocnsa371",
    "greencardlotteryreopen",
@@ -40130,6 +40290,8 @@
    "rtxspark"
   ],
   "culture": [
+   "davidotoyemokole",
+   "ensemble50houston",
    "lormbongomakasi",
    "lubondoparis10years",
    "tshimankindafuneral",
@@ -41709,6 +41871,12 @@
   "congofibre11000": 1,
   "kinshasawater330": 1,
   "kenyafuel3": 1,
-  "lormbongomakasi": 1
+  "lormbongomakasi": 1,
+  "somaliatps18": 1,
+  "applemacminihouston": 1,
+  "ensemble50houston": 1,
+  "davidotoyemokole": 1,
+  "africastablecoins492": 1,
+  "jfkplanescollide": 1
  }
 }
