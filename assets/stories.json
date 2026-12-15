@@ -1,5 +1,130 @@
 {
  "articles": {
+  "beniebola7months": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EBOLA",
+   "title": "Seven Months Without Their Bonuses: Ebola Workers in Beni Take to the Street",
+   "dek": "More than 100 response workers \u2014 burial teams, community communicators, psychosocial staff \u2014 protested in Beni on Monday, disrupting the fight against an outbreak past 13,000 cases.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/97/Biosafety_level_4_hazmat_suit.jpg",
+   "alt": "A protective suit used in high-containment work (file photograph)",
+   "cap": "A protective suit for high-containment work (file photograph). Photograph: United States Army Medical Research Institute of Infectious Diseases, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "More than 100 Ebola response workers demonstrated in Beni, North Kivu, on Monday, December 14, demanding seven months of unpaid bonus arrears, Radio Okapi reported. The protesters included community communication teams, psychosocial support workers, safe-burial teams, logistics staff and security personnel, and the movement disrupted response activities in the city.",
+    "After vandalism was reported at the health zone offices, police dispersed the demonstrators with warning shots. North Kivu Vice-Governor Louis-Segond Karawa convened an emergency meeting, and safe-burial teams later resumed work temporarily after receiving assurances \u2014 but the dispute over the unpaid bonuses remains unresolved.",
+    "The protest lands in the middle of a vast outbreak: confirmed Ebola cases in the Democratic Republic of Congo have passed 13,000, with deaths reported above 6,500, and fighting in the east continues to block health workers. For families in Beni and for the diaspora watching from Houston, the question is plain: the people asked to bury the dead safely and trace contacts say they have not been paid their bonuses in seven months."
+   ],
+   "src": "Reporting summarized from Radio Okapi, Dec. 15, 2026.",
+   "url": "https://newsboulevard.com/news/ebola-response-workers-in-beni-demand-seven-months-of-unpaid-allowances-nE6JeJPca2qt4chhJ9dn",
+   "audio": "https://audio.yeepost.com/beniebola7months.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beniebola7months.mp3"
+  },
+  "mahamid13000yobe": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "YOBE STATE",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 REFUGEES",
+   "title": "13,000 Expelled From Niger Are Seeking Refuge in Nigeria, and More Are Coming",
+   "dek": "Nigerian authorities say about 13,000 Mahamid Arab nomads ordered out of Niger are now in Yobe State \u2014 far above the 3,345 documented a day earlier \u2014 and appealed for humanitarian help.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_clear_blue_desert_in_the_sahel_savannah_region_of_Northeastern_Nigeria.jpg/960px-A_clear_blue_desert_in_the_sahel_savannah_region_of_Northeastern_Nigeria.jpg",
+   "alt": "Sahel savannah in northeastern Nigeria (file photograph)",
+   "cap": "Sahel savannah in northeastern Nigeria (file photograph). Photograph: Musaddam Idriss, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "About 13,000 members of a nomadic community expelled from neighbouring Niger on security grounds are seeking refuge in northeastern Yobe State, with more expected to arrive, Nigerian authorities said late Monday, Reuters reported. The figure is far above the 3,345 people Nigeria's Immigration Service said it had documented across five local government areas a day earlier.",
+    "Abdullahi Bego, Yobe's information commissioner, said Nigeria is bound by international law to accept refugees but will examine each case individually, and warned that militants could exploit the influx in a state marked by a long-running Islamist insurgency. Mohammed Goje, secretary to the Yobe state government, appealed for humanitarian assistance. The Immigration Service said the arrivals are seeking asylum after Nigerien authorities gave them until the end of December to leave.",
+    "Mahamadou Bagadoma, governor of Niger's southern Diffa region, told traditional leaders and officials on Monday that the expulsion of the Mahamid Arab community was driven by alleged criminal activities, including arms trafficking and threats to peace. The Mahamid Arabs, also known as Diffa Arabs, are nomadic and semi-nomadic pastoralists found across the Sahel, particularly in southeastern Niger, Chad and Sudan."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026, and the Nigeria Immigration Service statement of Dec. 14, 2026.",
+   "url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+   "audio": "https://audio.yeepost.com/mahamid13000yobe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamid13000yobe.mp3"
+  },
+  "tshisekedirevenue14": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 CONGO",
+   "title": "Revenue Up 14 Percent, Hardship Still at the Table: Tshisekedi's Own Admission",
+   "dek": "Cumulative public revenue reached nearly 27,195 billion Congolese francs, the president told Parliament \u2014 while conceding families are not yet feeling the improvement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/2013-02-23_12.40.34_Kinshasa_%288756715059%29.jpg/960px-2013-02-23_12.40.34_Kinshasa_%288756715059%29.jpg",
+   "alt": "Kinshasa (file photograph)",
+   "cap": "Kinshasa (file photograph). Photograph: Antoine Moens de Hase, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Cumulative public revenue in the Democratic Republic of Congo reached nearly 27,195 billion Congolese francs, up 14 percent year on year, President F\u00e9lix Tshisekedi told both houses of Parliament in his state of the nation address on Monday, December 14. He nevertheless acknowledged that economic performance was not yet making enough difference to the daily lives of many families. Actualit\u00e9.cd noted the presidential figures had not been independently verified, and the period covered was not specified.",
+    "The reforms he described aim to bring domestic revenue to 13 percent of gross domestic product \u2014 a target, not an achieved result \u2014 through digitised payments, wider use of standardised invoices and new direct tax rules in force since January 1. On prices, he pointed to Lubumbashi, where his figures put a 25-kilogram bag of maize flour at 35,000 francs, down from 45,000 in May and June, and he put the cost to the state of freezing fuel prices at the pump at 374 million dollars over the first nine months of the year.",
+    "In mining, the president confirmed cobalt exports have again been suspended since November 30, a decision by the strategic minerals regulator that he said protects the resource's value and the country's economic interests. He also recalled that Congo's first international sovereign bond issue raised 1.25 billion dollars in April, intended, according to Actualit\u00e9.cd, to fund five road, hydropower and airport projects whose completion has not been established."
+   ],
+   "src": "Reporting summarized from Congo Opportunit\u00e9s (COP.cd) and Actualit\u00e9.cd, Dec. 14\u201315, 2026.",
+   "url": "https://www.cop.cd/en/article/a15e3dbd8a4e13694566418d",
+   "audio": "https://audio.yeepost.com/tshisekedirevenue14.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedirevenue14.mp3"
+  },
+  "houstonfreeze8am": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 WEATHER",
+   "title": "Freeze Warning North of I-10 Until 8 A.M.: Houston Wakes to Its Coldest Morning",
+   "dek": "Sub-freezing temperatures as low as 28 degrees are expected in counties north of Houston this morning, with another cold night to come before a brief warm-up.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/-Polytrichum_3-_-First_Snow_2-_%2851713733115%29.jpg/960px--Polytrichum_3-_-First_Snow_2-_%2851713733115%29.jpg",
+   "alt": "Frost on plants (file photograph)",
+   "cap": "Frost on plants (file photograph). Photograph: Tero Karppinen, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "A Freeze Warning is in effect until 8 a.m. this morning for areas generally north of Interstate 10, excluding Harris County, the National Weather Service in Houston/Galveston said in its 1:34 a.m. discussion. Places including The Woodlands, Brenham, Conroe and Livingston are in the likely freeze area, with sub-freezing temperatures as low as 28 degrees expected in parts of the warning zone.",
+    "Inside Houston, the metro area was expected to stay above freezing, with a forecast low around 36 degrees at Houston's main airport and afternoon highs in the 50s under sunshine. Forecasters said most pipes should be fine with lows in the upper 20s to low 30s, but tender plants north of the city should be covered or brought indoors, and exposed outdoor plumbing protected.",
+    "Another cold night is expected tonight into Wednesday morning, with lows from the upper 20s to the mid-30s inland, followed by a brief warming trend Wednesday ahead of a dry cold front on Thursday. For the school run and the morning commute, the message is simple: bundle up, and give the car a few extra minutes."
+   ],
+   "src": "Reporting summarized from the National Weather Service Houston/Galveston forecast discussion of Dec. 15, 2026, and FOX 26 Houston.",
+   "url": "https://www.fox.com/watch/clip/fmc-ezuggtlefuennmcl/houston-weather-freeze-warning-monday-night-for-some-chilly-tuesday-ahead",
+   "audio": "https://audio.yeepost.com/houstonfreeze8am.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonfreeze8am.mp3"
+  },
+  "goplameduckchaos": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS",
+   "title": "'Everything in Washington Right Now Is Stupid': The Republican Lame Duck Comes Apart",
+   "dek": "With a week left in power, the GOP's final agenda \u2014 the Pentagon bill, spy powers, even a college sports overhaul \u2014 is at risk in fights inside its own party, CNN reports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Capitol_Building_%2850233232923%29.jpg/960px-Capitol_Building_%2850233232923%29.jpg",
+   "alt": "The United States Capitol (file photograph)",
+   "cap": "The United States Capitol (file photograph). Photograph: Tom Mills, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "With just a week left in power, the Republican Party's lame-duck agenda is at risk of a total meltdown, CNN reported Tuesday. A Pentagon policy bill that has passed for 65 straight years is in danger, the White House's top priority \u2014 resurrecting a foreign surveillance authority that lapsed this spring \u2014 is threatened by conservative critics, and even a college sports overhaul championed by President Donald Trump could languish in intraparty disputes.",
+    "Speaker Mike Johnson insisted Monday that failing to reauthorise the Foreign Intelligence Surveillance Act or pass the National Defense Authorization Act for the first time in 65 years was, in his word, unfathomable \u2014 but he did not say how he would win over holdouts, instead hoping for Democratic help. Senate Majority Leader John Thune blamed Democrats, while conceding the difficulty after Trump suggested he would veto a Pentagon bill carrying the Iran restrictions Democrats demand. As of Monday night there was no agreement, only hours before a House vote.",
+    "Departing Texas Representative Chip Roy, one of the hardliners, vented on social media: everything happening in Washington right now is stupid. Meanwhile the bills actually reaching Trump's desk are hardly party triumphs \u2014 a farm bill delaying big food-stamp cuts, a government-transparency bill on the Epstein files that the White House opposed and Trump has not signed, a symbolic House vote to end the Iran war, and a stock-trading ban passed over Trump's objections."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/politics/republican-agenda-fisa-ndaa?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/goplameduckchaos.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/goplameduckchaos.mp3"
+  },
   "houstonshelvinmail": {
    "time": "4:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 4:00 AM CST",
@@ -36732,6 +36857,11 @@
  },
  "lists": {
   "top": [
+   "beniebola7months",
+   "mahamid13000yobe",
+   "tshisekedirevenue14",
+   "houstonfreeze8am",
+   "goplameduckchaos",
    "houstonshelvinmail",
    "mukunavictorieux",
    "mtntelkom44",
@@ -38090,6 +38220,7 @@
    "scotus"
   ],
   "politics": [
+   "goplameduckchaos",
    "blanchejudgespause",
    "minnesotafemafreeze",
    "headstarttexas7000",
@@ -38386,6 +38517,7 @@
    "envoys"
   ],
   "business": [
+   "tshisekedirevenue14",
    "dangotebotswana10",
    "malawikangankunde",
    "mtntelkom44",
@@ -38602,6 +38734,7 @@
    "ford"
   ],
   "houston": [
+   "houstonfreeze8am",
    "houstonshelvinmail",
    "travishsbusdeath",
    "texasteenmeta105",
@@ -38820,6 +38953,8 @@
    "foofighters"
   ],
   "world": [
+   "mahamid13000yobe",
+   "beniebola7months",
    "jfktailscollide",
    "cdcebolaentry30",
    "drcensusafdb90",
@@ -40897,6 +41032,11 @@
   "mtntelkom44": 1,
   "malawikangankunde": 1,
   "dangotebotswana10": 1,
-  "jfktailscollide": 1
+  "jfktailscollide": 1,
+  "beniebola7months": 1,
+  "mahamid13000yobe": 1,
+  "tshisekedirevenue14": 1,
+  "houstonfreeze8am": 1,
+  "goplameduckchaos": 1
  }
 }
