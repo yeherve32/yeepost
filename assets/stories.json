@@ -1,5 +1,280 @@
 {
  "articles": {
+  "cdcebolaentry30": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TRAVEL & HEALTH",
+   "title": "Been in Congo in the Last 21 Days? America's Ebola Entry Ban Now Runs Another 30 Days",
+   "dek": "The CDC has extended its Ebola entry suspension for travelers recently in DR Congo, Uganda or South Sudan \u2014 and it reaches green-card holders too. Here is what Houston families planning Christmas travel need to know.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2025-09-12_15_47_29_The_interior_of_Terminal_C_at_George_Bush_Intercontinental_Airport_in_Houston%2C_Harris_County%2C_Texas.jpg/960px-2025-09-12_15_47_29_The_interior_of_Terminal_C_at_George_Bush_Intercontinental_Airport_in_Houston%2C_Harris_County%2C_Texas.jpg",
+   "alt": "Inside Terminal C at George Bush Intercontinental Airport in Houston (file photograph)",
+   "cap": "Inside Terminal C at George Bush Intercontinental Airport in Houston (file photograph). Photograph: Famartin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "If you are flying home to Houston from Congo this Christmas, count your days carefully. The U.S. Centers for Disease Control and Prevention has extended its Ebola-related entry suspension for another 30 days: foreign nationals who were physically present in the Democratic Republic of Congo, Uganda or South Sudan at any point in the previous 21 days are barred from entering the United States. The renewed order took effect at 5 p.m. Eastern on December 10 and runs for 30 days unless the CDC changes it sooner.",
+    "The rule is broader than many families expect. It applies regardless of the traveler's own nationality, and it expressly includes lawful permanent residents \u2014 green-card holders \u2014 who were in one of the three countries during that 21-day window, subject to narrow exceptions for certain U.S. government and military personnel. U.S. citizens and nationals are exempt from the entry ban itself, but separate federal guidance still bars citizens who were in DR Congo within 21 days from boarding commercial flights bound for the United States, and citizens arriving from Uganda or South Sudan must enter through designated airports for enhanced screening. Since November 3, every passenger boarding an international flight to the United States must also sign a statement that they have not been in DR Congo in the previous 21 days.",
+    "The order, first issued in May 2026 and renewed roughly every month since, is tied to the Bundibugyo-strain Ebola outbreak in Congo, where confirmed cases passed 13,000 this month. The CDC says no case from this outbreak has been confirmed in the United States and that the risk to the American public remains low \u2014 but for diaspora families, the practical effect is a hard 21-day wait between leaving Kinshasa and boarding a U.S.-bound plane. Anyone with holiday travel booked should check the CDC's current order before finalizing plans, because the restrictions have changed with each renewal."
+   ],
+   "src": "Reporting summarized from the CDC order of Dec. 10, 2026, and Fragomen's summary of the extension.",
+   "url": "https://www.cdc.gov/port-health/legal-authorities/evdorder.html",
+   "audio": "https://audio.yeepost.com/cdcebolaentry30.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cdcebolaentry30.mp3"
+  },
+  "congocourtaudit981": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 PUBLIC FINANCE",
+   "title": "The Surplus That Was a Deficit: Congo's Auditors Recount 2025 and Find 981 Billion Francs in the Red",
+   "dek": "The Court of Auditors stripped out 1,381 billion francs of Treasury carryovers, counted some $2.87 billion paid outside real budget lines, and senators have now put the finance minister on the spot.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bd_Lumumba%2C_Kinshasa.jpg/960px-Bd_Lumumba%2C_Kinshasa.jpg",
+   "alt": "Boulevard Lumumba in Kinshasa (file photograph)",
+   "cap": "Boulevard Lumumba in Kinshasa (file photograph). Photograph: Sneedicture, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Congo's official accounts for 2025 told one story; its auditors tell another. In its report on the implementation of the 2025 finance law, the Court of Auditors removed 1,381.4 billion Congolese francs of Treasury carryovers from the books \u2014 and a reported surplus of 400.2 billion francs became a deficit of 981.2 billion. The Senate's economic and finance committee has now questioned the finance minister over the findings, the Senate announced on December 10.",
+    "The scale of the irregularities is what has Kinshasa talking. The court counted 6,472.7 billion francs \u2014 about $2.87 billion \u2014 paid on budget lines that were either absent from the amended budget or carried only nominal appropriations, equal to 16.8 percent of general budget payments. Domestic borrowing also ran far past what Parliament authorized: against a ceiling of 690 billion francs, net proceeds reached 2,401.2 billion, an excess the government acknowledges, explaining that Treasury securities helped it avoid advances from the central bank. The court further flagged an emergency-expenditure account of 3,848.4 billion francs it considers insufficiently substantiated, weak revenue collection, and poor traceability of Treasury transactions.",
+    "For the diaspora, the numbers matter beyond accounting. Money paid outside real budget lines is money that cannot be traced to the schools, hospitals and roads that remittances and taxes are meant to complement \u2014 and borrowing at nearly three and a half times the authorized ceiling raises the cost of every future loan the state takes. The auditors' findings describe budget irregularities, not sums established as stolen, and the finance ministry is being pressed to explain its corrective measures. What happens next \u2014 whether earlier recommendations are finally implemented \u2014 is the test senators say they are watching."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora and the DRC Senate's Dec. 10, 2026 communication on the Court of Auditors report.",
+   "url": "https://cgdc-rdc.com/articles/9e04daeb-57fa-4eb1-bda7-e168842e58f4?lang=en",
+   "audio": "https://audio.yeepost.com/congocourtaudit981.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocourtaudit981.mp3"
+  },
+  "texasteenmeta105": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 FAMILIES",
+   "title": "Two Hours a Day, Then the Phone Goes Dark: Texas Wins $1.05 Billion From Meta Over Teen Accounts",
+   "dek": "Facebook and Instagram will default Texas teens to a two-hour daily limit and a midnight-to-6 a.m. lockout, under a settlement Attorney General Ken Paxton announced Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Woman_holding_mobile_phone_with_laptop_and_colorful_pencils_on_table.jpg/960px-Woman_holding_mobile_phone_with_laptop_and_colorful_pencils_on_table.jpg",
+   "alt": "A hand holding a mobile phone (file photograph)",
+   "cap": "A hand holding a mobile phone (file photograph). Photograph: Chris Adamus, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "For Texas parents who have fought the midnight scroll, the state has now written the rule into a settlement. Attorney General Ken Paxton announced Monday that Meta, the parent company of Facebook, Instagram and WhatsApp, will pay Texas a guaranteed $1.05 billion and change how its platforms work for teenagers. The deal resolves the state's investigation into allegations that Meta misrepresented the safety of its platforms for children and failed to disclose how its algorithms and features keep young users engaged.",
+    "Under the agreement, Texas users aged 13 to 17 will default to a combined two-hour daily limit across Facebook and Instagram, with a lockout from midnight to 6 a.m. except for messaging. Notifications will be silenced overnight and during the school day, parents must approve any change that loosens the defaults, and Meta must offer a chronological feed option, hide like counts by default, limit certain filters and strengthen age verification. Messaging, settings and qualifying long-form content will not count toward the daily limit, and most requirements are scheduled to take effect by late February 2027. If Texas binds other major platforms \u2014 Snapchat, TikTok and YouTube among them \u2014 to the same standard, the limits tighten to one hour per app and a 10 p.m.-to-7 a.m. lockout, and Meta would owe up to $285 million more.",
+    "Half of the guaranteed payment, $525 million, is designated for programs addressing the harms of excessive social media use, including youth mental health, suicide prevention, digital literacy and after-school initiatives. Texas declined to join a multistate settlement with Meta and negotiated its own terms; it is Paxton's second billion-dollar recovery from the company, after the 2024 biometric-data agreement. For Houston families, the practical change arrives in February: the apps themselves, not just parents, will start saying time is up."
+   ],
+   "src": "Reporting summarized from the Texas Attorney General's Dec. 14, 2026 release and FOX 7 Austin.",
+   "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-signs-avc-finalizing-settlement-over-1-billion-and-securing-industry",
+   "audio": "https://audio.yeepost.com/texasteenmeta105.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasteenmeta105.mp3"
+  },
+  "blanchejudgespause": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION COURTS",
+   "title": "No More Pausing the Case: Immigration Judges Lose the Power to Shelve or End Removal Proceedings",
+   "dek": "Attorney General Todd Blanche has ruled that judges' general authority does not include administrative closure or termination \u2014 a change that reaches anyone waiting on a green-card or protection petition while in removal proceedings.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Air_Force_gavel_%28cropped%29.JPG/960px-Air_Force_gavel_%28cropped%29.JPG",
+   "alt": "A judge's gavel (file photograph)",
+   "cap": "A judge's gavel (file photograph). Photograph: U.S. Air Force photo by Airman 1st Class Grace Lee, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "One of the quiet tools immigration lawyers relied on \u2014 asking a judge to pause a removal case while a visa, green-card or protection petition was decided elsewhere \u2014 has been taken off the table. In a precedent decision issued December 11, Matter of F-B-, Attorney General Todd Blanche ruled that immigration judges' general power to manage their hearings does not authorize them to administratively close a case, which shelves it indefinitely, or to terminate it, which ends it permanently. The decision binds every immigration judge and the Board of Immigration Appeals, and overrules two earlier precedents from 2021 and 2022 to the extent they held otherwise.",
+    "The ruling follows a June 2026 federal court judgment in Texas that vacated the 2024 rule spelling out those powers. Blanche treated the whole rule as inoperative, and reasoned that if the general regulations cannot support the lesser step of pausing a case, they cannot support the greater step of ending one. Termination is not abolished altogether: it must now rest on specific regulatory grants that apply in defined circumstances, rather than on a judge's general case-management authority. The respondent in the case itself, a Mexican citizen who had filed a Violence Against Women Act petition and an adjustment application in 2022, was sent back to the immigration judge without any ruling on those applications.",
+    "For Houston's immigrant families, the practical meaning is that a pending petition with U.S. Citizenship and Immigration Services no longer guarantees breathing room in immigration court. Cases that might once have been parked can now be pushed forward on the removal docket, and what happens to cases judges already closed before the Texas judgment is left unanswered. Whether federal appeals courts accept the Attorney General's reading is the open question; the Fifth Circuit is separately weighing a challenge to the Texas ruling. Anyone in removal proceedings with a pending petition should talk to an immigration lawyer promptly about how the decision changes their options \u2014 this article is general information, not legal advice."
+   ],
+   "src": "Reporting summarized from Matter of F-B-, 30 I&N Dec. 324 (A.G. 2026), via the Executive Office for Immigration Review, and the Immigration Daybook of Dec. 15, 2026.",
+   "url": "https://www.justice.gov/eoir/volume-30",
+   "audio": "https://audio.yeepost.com/blanchejudgespause.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blanchejudgespause.mp3"
+  },
+  "travishsbusdeath": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "FORT BEND COUNTY",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "A Travis High School Student Is Dead After Being Hit by a School Bus in Fort Bend County",
+   "dek": "Fort Bend ISD confirmed the death Monday and said it is working with law enforcement; the student's name has not been released.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/School_Bus_Cornering_-_Austin_Texas.jpg/960px-School_Bus_Cornering_-_Austin_Texas.jpg",
+   "alt": "A school bus turning a corner in Texas (file photograph)",
+   "cap": "A school bus turning a corner in Texas (file photograph). Photograph: Michael Coghlan, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "A Travis High School student died Monday after being hit by a school bus in Fort Bend County, the school district confirmed. Fort Bend ISD said the incident happened in a neighborhood off the Grand Parkway near the school, and that it is working with law enforcement as the circumstances are investigated.",
+    "In a message to the Travis High School community, the district said it was deeply saddened to confirm the student's death and that, out of respect for the family's privacy, it would not release the student's name or additional details at this time. How the collision happened has not been explained publicly.",
+    "The death lands on a school community already shaken this week: separately, a contracted bus driver transporting Fort Bend ISD students was arrested in a DWI investigation after a crash into a Taco Bell in Missouri City, authorities announced Monday. The two incidents have not been linked by officials. YEE Post will update this story as the district and investigators release more information."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 14\u201315, 2026.",
+   "url": "https://www.thehouston.org/news/travis-high-school-student-dies-after-getting-hit-by-school-bus-in-fort-bend-county",
+   "audio": "https://audio.yeepost.com/travishsbusdeath.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/travishsbusdeath.mp3"
+  },
+  "ghanabanksprofit21": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 GHANA",
+   "title": "Ghana's Banks Earn a Fifth Less: Profit Falls 21.7 Percent as Rates Drop and Bad-Loan Provisions Jump",
+   "dek": "Combined profit after tax slid to GH\u00a29.9 billion in the ten months to October, the Bank of Ghana reports \u2014 still profitable, but a sharp turn from last year's surge.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Accra_02.jpg/960px-Accra_02.jpg",
+   "alt": "Accra, Ghana (file photograph)",
+   "cap": "Accra, Ghana (file photograph). Photograph: Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Ghana's banks are still making money, but far less of it. The industry's combined profit after tax fell 21.7 percent to GH\u00a29.9 billion in the first ten months of 2026, down from GH\u00a212.6 billion a year earlier, according to the Bank of Ghana's November Monetary Policy Report. The reversal is stark: in the same period of 2025, profit had grown 47.8 percent. Profit before tax dropped 22.4 percent, and return on equity slid from 32.2 percent to 19 percent.",
+    "Two forces squeezed the lenders. Falling interest rates cut what banks earn on loans and government paper \u2014 the 91-day Treasury bill rate dropped to 4.6 percent in October from 10.6 percent a year earlier, and net interest income contracted 14.4 percent \u2014 while provisions for bad debts and impairment losses jumped 80.4 percent, reversing a sharp contraction the year before. In November the central bank realigned its monetary policy rate to 11 percent from 14 percent, a move that helps borrowers even as it presses bank margins further.",
+    "For Ghanaian families in Houston sending money home or holding accounts in Accra, the figures describe a banking system that remains profitable but is earning through a cooler economy: cheaper credit for businesses and households, watched against rising bad loans. The central bank's own verdict was measured \u2014 the industry remained profitable at the end of October, although profitability weakened."
+   ],
+   "src": "Reporting summarized from MyJoyOnline's report on the Bank of Ghana's November 2026 Monetary Policy Report, Dec. 15, 2026.",
+   "url": "https://www.oyenewsgh.com/2026/12/15/ghana-banks-profit-falls-21-percent-gh9-9bn-october-2026-bog-mpr/",
+   "audio": "https://audio.yeepost.com/ghanabanksprofit21.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanabanksprofit21.mp3"
+  },
+  "ferregolacode16jan8": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGOLESE MUSIC",
+   "title": "Ferr\u00e9 Gola Gives 'Code 16' a Date: January 8, With Pre-Orders From December 18",
+   "dek": "The long-awaited album finally has a release day, announced Monday on the singer's Facebook page, with a first extract promised when pre-orders open.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/12in-Vinyl-LP-Record-Angle.jpg/960px-12in-Vinyl-LP-Record-Angle.jpg",
+   "alt": "A vinyl LP record (file photograph)",
+   "cap": "A vinyl LP record (file photograph). Photograph: Evan-Amos, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Ferr\u00e9 Gola has finally put a date on Code 16. The Congolese singer announced on Monday, December 14, through his Facebook account, that the long-awaited album will be released on January 8, 2027. Pre-orders open on December 18, accompanied by the unveiling of a first extract, so fans \u2014 the Golois \u2014 will hear the album's first sounds before the new year.",
+    "The date settles months of anticipation around the project, which is also at the centre of Ferr\u00e9 Gola's next Paris gamble: a concert at the Plenitude Arena in Nanterre on March 27, 2027, where he plans to present Code 16 after his Accor Arena success and a London show at the Copper Box Arena on November 28. The arena describes the first volume as an entirely solo project, without guests, from a more mature Ferr\u00e9 Gola attached to melody and lyrics.",
+    "For Congolese music lovers in Houston and across the diaspora, the calendar is now clear: a first taste on December 18, the full album on January 8, and Paris in March. Whether Code 16 can carry a 45,000-seat room will be the question of the spring."
+   ],
+   "src": "Reporting summarized from Digital Congo, Dec. 14, 2026.",
+   "url": "https://www.digitalcongo.org/detail18924-musique-ferre-gola-devoile-enfin-la-date-de-sortie-de-son-album-code-16",
+   "audio": "https://audio.yeepost.com/ferregolacode16jan8.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ferregolacode16jan8.mp3"
+  },
+  "tshisekediculturekuba": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGO HERITAGE",
+   "title": "Kuba Cloth Toward UNESCO, a National Cinema Centre \u2014 and One Silence on Artists' Royalties",
+   "dek": "In his State of the Nation address, President Tshisekedi promised protection for Kuba patterns and a film centre, but said nothing about the divided Socoda collecting society.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/African_Textile_Design_Pattern.jpg/960px-African_Textile_Design_Pattern.jpg",
+   "alt": "An African textile design pattern (file photograph)",
+   "cap": "An African textile design pattern (file photograph). Photograph: Shaire Productions, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Culture had a full page in President F\u00e9lix Tshisekedi's State of the Nation address to Parliament on Monday, December 14. He announced a national framework to protect the patterns of Kuba cloth, a first step toward UNESCO recognition for the ancestral know-how of the Grand Kasa\u00ef, and pointed to the creation of a National Centre for Congolese Cinema, with the film Rumba Royale selected to represent the DRC in the Oscars process.",
+    "The president also reaffirmed diplomatic efforts to recover Congolese cultural property and human remains held abroad since the colonial era, and suggested Congolese identity \u2014 music, rumba, dance, sape and national history \u2014 should find its way into video games. On copyright, he insisted on reforming how authors' and neighbouring rights are managed so creators are paid fairly and can live with dignity from their work.",
+    "Arts.cd notes one omission: the president did not mention the two-headed leadership dispute at Socoda, the Congolese authors' rights society. A public collective-management body promised in the 2025 address is still awaited a year later, the outlet says, leaving artists without their royalties. The ambitions are large; the test, as ever, is financing, infrastructure and whether musicians in Kinshasa \u2014 and the diaspora that streams them \u2014 finally see the money."
+   ],
+   "src": "Reporting summarized from Arts.cd, Dec. 14, 2026.",
+   "url": "https://arts.cd/article/culture-et-arts-les-grandes-lignes-du-president-f-tshisekedi-et-un-oubli",
+   "audio": "https://audio.yeepost.com/tshisekediculturekuba.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekediculturekuba.mp3"
+  },
+  "drcensusafdb90": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 ECONOMY",
+   "title": "Congo Has Not Counted Its People Since 1984. A $90 Million Loan Aims to Change That",
+   "dek": "The African Development Bank has approved funding for a census and economic governance project, with Kinshasa adding $30 million of its own.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Nsele_Valley_Park%2C_Kinshasa%2C_DR_Congo.jpg/960px-Nsele_Valley_Park%2C_Kinshasa%2C_DR_Congo.jpg",
+   "alt": "Nsele Valley Park, Kinshasa (file photograph)",
+   "cap": "Nsele Valley Park, Kinshasa (file photograph). Photograph: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The African Development Bank Group's board has approved $90 million for the Democratic Republic of Congo's Census and Economic Governance Support Project. The African Development Fund loan allocates $65 million to census operations and $25 million to strengthening the mining sector, while the Congolese government will contribute another $30 million.",
+    "The need is stark: the country's last census was conducted in 1984, more than four decades ago, leaving planners to govern one of Africa's largest populations on estimates. The project, implemented alongside the World Bank, UNFPA and UNICEF, aims to improve national statistics and mining governance, and includes training and internships to support economic opportunities for young people and women, alongside environmental and climate work.",
+    "For Congolese in Houston sending money home, better numbers are not an abstraction: a credible census shapes where schools, clinics and roads are built, how mining revenue is tracked, and how much weight Congo carries in every negotiation \u2014 from peace talks to investment deals."
+   ],
+   "src": "Reporting summarized from Actualite.cd via NewsBoulevard, Dec. 14, 2026.",
+   "url": "https://newsboulevard.com/news/drc-afdb-approves-90-million-in-funding-for-census-and-economic-governance-CBzxUcO9pQdaRqHTbIsK",
+   "audio": "https://audio.yeepost.com/drcensusafdb90.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/drcensusafdb90.mp3"
+  },
+  "springbranchstadiums165": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 SCHOOLS",
+   "title": "$165 Million to Rebuild West Houston's School Stadiums, Coliseum and Pool",
+   "dek": "State registrations put numbers on Spring Branch ISD's plans: $75 million for Tully Stadium, $27 million for Don Coleman Coliseum and $63 million for a new natatorium.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Del_Valle_High_School_Football_Field_2026.jpg/960px-Del_Valle_High_School_Football_Field_2026.jpg",
+   "alt": "A Texas high school football field (file photograph)",
+   "cap": "A Texas high school football field (file photograph). Photograph: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Three of western Houston's longstanding school athletic facilities are headed for substantial reconstruction. Construction registrations filed with the Texas Department of Licensing and Regulation on December 8, tied to Spring Branch ISD's 2025 bond program, put a combined $165 million price on rebuilding Darrell Tully Stadium's grandstands, renovating Don Coleman Coliseum and constructing a much larger swimming and diving facility.",
+    "Tully Stadium, home to the district's four comprehensive high schools \u2014 Memorial, Northbrook, Spring Woods and Stratford \u2014 is registered at $75 million, with rebuilt home and visitor grandstands for 10,000 seats, a press box, concessions, restrooms, ticketing and new field houses, running from July 2027 to August 2029. The coliseum renovation is registered at $27 million, phased around continued use, and the replacement natatorium at $63 million, with a 61-metre competition pool, a separate instructional pool and 1,000 fixed seats, finishing in March 2029.",
+    "The existing W.W. Emmons Natatorium, built in 1975, can ordinarily host only three of the four high schools' practices on a given day. For families across Spring Branch \u2014 including the district's many immigrant households \u2014 the projects promise facilities that match the crowds, though the district has not yet confirmed where teams will play while construction runs through 2027 and 2028."
+   ],
+   "src": "Reporting summarized from The City Changes Daily and Texas Department of Licensing and Regulation registrations, Dec. 14, 2026.",
+   "url": "https://thecitychangesdaily.com/houston",
+   "audio": "https://audio.yeepost.com/springbranchstadiums165.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/springbranchstadiums165.mp3"
+  },
+  "rocketsknicks113": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "sports",
+   "kicker": "SPORTS \u00b7 HOUSTON",
+   "title": "No Sengun, No VanVleet, No Coach: Knicks Hand the Short-Handed Rockets a 113-107 Loss",
+   "dek": "Mikal Bridges and Landry Shamet combined for 49 points at Toyota Center on Monday night, and Ime Udoka was ejected in the second quarter.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Toyota_Center_Game_7_2018_playoffs.jpg/960px-Toyota_Center_Game_7_2018_playoffs.jpg",
+   "alt": "Toyota Center in Houston during a playoff game (file photograph)",
+   "cap": "Toyota Center in Houston during a playoff game (file photograph). Photograph: Hhk1989, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The Rockets were missing too much on Monday night. Without starting point guard Fred VanVleet, who does not play both ends of back-to-backs, and All-Star Alperen Sengun, a late scratch through illness, Houston fell 113-107 to the New York Knicks at Toyota Center. Head coach Ime Udoka was ejected early in the second quarter for arguing a call, leaving lead assistant Ben Sullivan \u2014 with no head-coaching experience \u2014 in charge the rest of the way.",
+    "Mikal Bridges led all scorers with 30 points, two-thirds of them after half-time, and Landry Shamet added early damage as the pair combined for 49. Karl-Anthony Towns finished with 17 points and 13 rebounds for his 24th consecutive double-double to start the campaign. Kevin Durant scored 27 for Houston but shot just 9-for-29, and the Rockets shot 36 percent as a team.",
+    "Houston (19-7) led by a point at half-time before New York dominated the third quarter to take a 92-79 lead into the last period. It was the Rockets' second straight defeat after their seven-game winning streak was snapped in Chicago on Sunday \u2014 a reminder, even for one of the West's best teams, of how thin the margin gets when the rotation breaks."
+   ],
+   "src": "Reporting summarized from the New York Post, Dec. 14, 2026.",
+   "url": "https://nypost.com/2026/12/14/sports/mikal-bridges-landry-shamet-play-heroes-as-knicks-hold-off-rockets/",
+   "audio": "https://audio.yeepost.com/rocketsknicks113.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rocketsknicks113.mp3"
+  },
   "equatorialguineabread": {
    "time": "1:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
@@ -36307,6 +36582,17 @@
  },
  "lists": {
   "top": [
+   "cdcebolaentry30",
+   "congocourtaudit981",
+   "texasteenmeta105",
+   "blanchejudgespause",
+   "travishsbusdeath",
+   "ghanabanksprofit21",
+   "ferregolacode16jan8",
+   "tshisekediculturekuba",
+   "drcensusafdb90",
+   "springbranchstadiums165",
+   "rocketsknicks113",
    "equatorialguineabread",
    "houstonroadrage",
    "lakejacksoncrash",
@@ -37648,6 +37934,7 @@
    "scotus"
   ],
   "politics": [
+   "blanchejudgespause",
    "minnesotafemafreeze",
    "headstarttexas7000",
    "blanchenoclosure",
@@ -37943,6 +38230,8 @@
    "envoys"
   ],
   "business": [
+   "ghanabanksprofit21",
+   "congocourtaudit981",
    "buffettwillhq",
    "nalamonremit",
    "simandou2027",
@@ -38154,6 +38443,9 @@
    "ford"
   ],
   "houston": [
+   "travishsbusdeath",
+   "texasteenmeta105",
+   "springbranchstadiums165",
    "steverogerslightbills",
    "bakerripleyutility",
    "lakejacksoncrash",
@@ -38368,6 +38660,8 @@
    "foofighters"
   ],
   "world": [
+   "cdcebolaentry30",
+   "drcensusafdb90",
    "equatorialguineabread",
    "tshisekedikabilafrn",
    "tshisekedidialoguepact",
@@ -38828,6 +39122,7 @@
    "world1"
   ],
   "sports": [
+   "rocketsknicks113",
    "comets2027schedule",
    "drcwomenhandball4th",
    "rocketsbulls115107",
@@ -38894,6 +39189,8 @@
    "rtxspark"
   ],
   "culture": [
+   "tshisekediculturekuba",
+   "ferregolacode16jan8",
    "mommastamalesbellaire",
    "fally49yearend",
    "bouncecollabs2026",
@@ -40421,6 +40718,17 @@
   "lakejacksoncrash": 1,
   "bakerripleyutility": 1,
   "steverogerslightbills": 1,
-  "mommastamalesbellaire": 1
+  "mommastamalesbellaire": 1,
+  "ferregolacode16jan8": 1,
+  "tshisekediculturekuba": 1,
+  "drcensusafdb90": 1,
+  "springbranchstadiums165": 1,
+  "rocketsknicks113": 1,
+  "cdcebolaentry30": 1,
+  "congocourtaudit981": 1,
+  "texasteenmeta105": 1,
+  "blanchejudgespause": 1,
+  "travishsbusdeath": 1,
+  "ghanabanksprofit21": 1
  }
 }
