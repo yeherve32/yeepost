@@ -1,5 +1,155 @@
 {
  "articles": {
+  "equatorialguineabread": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MALABO",
+   "cat": "world",
+   "kicker": "DIASPORA \u00b7 THIRD-COUNTRY DEPORTATIONS",
+   "title": "They Bought Bread for U.S. Deportees. Equatorial Guinea Arrested the Hotel Workers",
+   "dek": "At least eight staff at a Malabo hotel were detained in November after buying bread, soap and pens for migrants deported from the United States, lawyers told Reuters on Monday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Malabo_%2816511251451%29.jpg/960px-Malabo_%2816511251451%29.jpg",
+   "alt": "Malabo, capital of Equatorial Guinea (file photograph)",
+   "cap": "Malabo, capital of Equatorial Guinea (file photograph). Photograph: Ben Sutherland, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "At least eight hotel employees in Equatorial Guinea were arrested for buying bread, pens and other provisions for migrants held there after being deported from the United States, two lawyers told Reuters on Monday, December 14. The staff at the Hotel Bamy in Malabo were detained in November after deportees gave them money and asked them to buy goods including deodorant, soap and paper.",
+    "Most of the workers were later released, some after more than a week in a facility operated by the interior ministry. Among them was a woman in her late 40s, a mother of six who had worked at the hotel for about 10 years, arrested on November 13 after buying bread for one deportee and released on November 28, the lawyers said.",
+    "Equatorial Guinea has since November 2025 been receiving people the Trump administration cannot legally send to their home countries because U.S. immigration judges granted them protection. About 65 people have been deported there, according to a tracker run by Refugees International. For African families in Houston watching third-country removals reach Congo, Cameroon, Ghana and now Malabo, the arrests show how far the policy's reach extends \u2014 even to the people who hand a deportee a loaf of bread."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 14, 2026.",
+   "url": "https://www.reuters.com/world/africa/equatorial-guinea-arrests-hotel-workers-who-bought-bread-trump-deportees-lawyers-2026-12-14/",
+   "audio": "https://audio.yeepost.com/equatorialguineabread.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/equatorialguineabread.mp3"
+  },
+  "houstonroadrage": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 NORTH FREEWAY",
+   "title": "Shot in Front of His Wife and Child: Road Rage on the North Freeway Ends in Gunfire",
+   "dek": "A man was shot multiple times Monday evening near I-45 and Richey Road after both drivers exited the freeway; his wife and child, inside the car, were not hurt.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/North_Freeway_SB.JPG/960px-North_Freeway_SB.JPG",
+   "alt": "The North Freeway in Houston (file photograph)",
+   "cap": "The North Freeway in Houston (file photograph). Photograph: Pderry, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "A man was shot multiple times Monday evening in what Harris County Precinct 4 deputies describe as an apparent road-rage incident near the North Freeway and Richey Road. Investigators say the victim and another driver were traveling on I-45 when the confrontation began; both exited at Richey Road, exchanged words at the feeder road, and the suspect opened fire as the victim tried to pull into a restaurant parking lot.",
+    "Deputies found the victim in the Buffalo Wild Wings parking lot. He was taken to a hospital with injuries reported as not life-threatening and is expected to recover. His wife and child were inside the vehicle and were not struck.",
+    "The suspect, described as a heavyset man driving a dark pickup truck, possibly brown or black, with a woman in the passenger seat, had not been caught Monday night. Investigators plan to use Flock cameras to identify the truck. Anyone who saw the shooting is asked to contact the Precinct 4 Constable's Office."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and the Harris County Precinct 4 Constable's Office, Dec. 14, 2026.",
+   "url": "https://fox26houston.com/news/harris-county-road-rage-incident-leads-shooting-north-freeway-near-richey-road",
+   "audio": "https://audio.yeepost.com/houstonroadrage.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonroadrage.mp3"
+  },
+  "lakejacksoncrash": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAKE JACKSON",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 BRAZORIA COUNTY",
+   "title": "Two Dead, Two Injured as Four Vehicles Collide and Burn on FM 2004 in Lake Jackson",
+   "dek": "Police say a BMW crossed into oncoming traffic over the Jones Creek bridge Sunday evening, killing its 62-year-old driver and a 19-year-old woman.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/2019-07-20_10_25_57_View_south_along_Interstate_45_%28North_Freeway%29_from_the_ramp_between_westbound_Interstate_10_and_southbound_Interstate_45_in_Houston%2C_Harris_County%2C_Texas.jpg/960px-thumbnail.jpg",
+   "alt": "A Houston freeway interchange (file photograph, not the crash scene)",
+   "cap": "A Houston freeway interchange (file photograph, not the crash scene). Photograph: Famartin, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Two people were killed and two injured in a four-vehicle crash Sunday evening in Lake Jackson, police said Monday. Just after 6 p.m. on December 13, officers, firefighters and medics were called to the 1300 block of FM 2004, where two of the four vehicles were already engulfed in flames.",
+    "Investigators say a black BMW traveling westbound over the Jones Creek bridge entered the oncoming lane while passing a gray Dodge Caravan and collided head-on with a black Chrysler 300. A blue Chrysler van behind the 300 then struck it, and both Chrysler vehicles caught fire. The BMW's 62-year-old driver and the Chrysler 300's 19-year-old driver were pronounced dead at the scene.",
+    "A 17-year-old passenger was treated for minor injuries, and the 46-year-old driver of the blue van was taken to hospital in serious condition. The Caravan's driver, 84, and passenger, 92, were not transported. FM 2004 was closed for about nine hours while reconstruction and criminal investigations teams worked; what caused the BMW to cross the center line is still under investigation, and names are being withheld until families are notified."
+   ],
+   "src": "Reporting summarized from the Lake Jackson Police Department, Dec. 14, 2026.",
+   "url": "http://www.lakejackson-tx.gov/m/newsflash/Home/Detail/836",
+   "audio": "https://audio.yeepost.com/lakejacksoncrash.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lakejacksoncrash.mp3"
+  },
+  "bakerripleyutility": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 DIASPORA PRACTICAL",
+   "title": "Help With the Light Bill Reopens in January: BakerRipley's Utility Aid, Explained",
+   "dek": "The program that pays electricity, gas and propane bills in Harris, Brazoria and Galveston counties expects to take applications again in January 2027 \u2014 gather the paperwork now.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Household_utilities_-_Arlington%2C_MA_-_DSC03191.jpg/960px-Household_utilities_-_Arlington%2C_MA_-_DSC03191.jpg",
+   "alt": "Household utility meters (file photograph)",
+   "cap": "Household utility meters (file photograph). Photograph: Daderot, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Houston households struggling with power and gas bills will have to wait through the winter for the area's main help: BakerRipley expects its Utility Assistance applications to reopen in January 2027, the nonprofit said Monday. The program helps qualifying households pay electricity, natural gas or propane bills in Harris, Brazoria and Galveston counties and can accept up to 3,000 applications a month.",
+    "Eligibility is based on household size and income. Christina Cade of BakerRipley said applicants need proof of income, identification for household members, and an electricity or gas bill \u2014 and should start gathering that paperwork before applying, because demand is very high and payments may take five to six weeks to arrive.",
+    "For families who cannot wait until January, Cade recommends calling 2-1-1, the United Way helpline that connects callers with nonprofits that may still have funding. The line does not pay bills directly, and its specialists warn that resources are limited at the end of the year \u2014 one more reason to have January's application ready the day the portal opens."
+   ],
+   "src": "Reporting summarized from KPRC reporting via WeHouston, Dec. 14\u201315, 2026.",
+   "url": "https://wehouston.org/news/2026/12/15/bakerripley-utility-aid-reopens-january-2027",
+   "audio": "https://audio.yeepost.com/bakerripleyutility.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bakerripleyutility.mp3"
+  },
+  "steverogerslightbills": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 COMMUNITY",
+   "title": "Ten Houston Families Will Have Their Light Bills Paid for Christmas \u2014 Nominations Close Dec. 20",
+   "dek": "Bar 5015 owner Steve Rogers is continuing his Christmas Light Bills initiative, with a free-gas giveaway to follow on December 21.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Christmas_lights_-_geograph.org.uk_-_5224349.jpg/960px-Christmas_lights_-_geograph.org.uk_-_5224349.jpg",
+   "alt": "Christmas lights at night (file photograph)",
+   "cap": "Christmas lights at night (file photograph). Photograph: Oast House Archive, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Steve Rogers, owner of Bar 5015 and the Almeda Hospitality Group, is continuing his Christmas Light Bills initiative, which pays the electricity bills of 10 Houston-area families. Nominations for families in need are open through December 20, 2026, by email to team@lemonlimelightmedia.com.",
+    "Rogers launched the initiative in 2024 after learning that families at his alma mater, North Forest High School, were facing financial hardship. It has become one of the season's quiet Houston traditions: a local business owner turning Christmas lights into something a family can actually feel \u2014 a bill that does not have to be feared in January.",
+    "The giving continues the next morning: Bar 5015 and Almeda Hospitality Group will host the annual Gas'Mas Free Gas Giveaway on Monday, December 21, starting at 9 a.m. at King Fuel, 2649 Almeda Plaza Drive in Houston. Families who know a household choosing between groceries and the light bill have until December 20 to put its name forward."
+   ],
+   "src": "Reporting summarized from 97.9 The Box reporting via WeHouston, Dec. 14, 2026.",
+   "url": "https://wehouston.org/news/2026/12/14/steve-rogers-christmas-light-bills-houston",
+   "audio": "https://audio.yeepost.com/steverogerslightbills.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/steverogerslightbills.mp3"
+  },
+  "mommastamalesbellaire": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BELLAIRE",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 HOUSTON FOOD",
+   "title": "2,400 Tamales a Day: Inside the Holiday Rush at a Family-Owned Bellaire Shop",
+   "dek": "Momma's Tamales is keeping a generations-old family tradition alive one handmade dozen at a time, as Houston's Christmas tables fill up.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tamales_norte%C3%B1os_con_salsa.jpg/960px-Tamales_norte%C3%B1os_con_salsa.jpg",
+   "alt": "Tamales norte\u00f1os with salsa (file photograph)",
+   "cap": "Tamales norte\u00f1os with salsa (file photograph). Photograph: AleMendz, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Momma's Tamales in Bellaire is making roughly 2,400 tamales a day to meet holiday demand, KHOU reported Monday, keeping a generations-old family tradition alive in the process. Owner Ana Soria honors her late mother's legacy in the small Cedar Street kitchen, where every tamale is still made by hand from her mother's recipe.",
+    "Soria started the business part-time in 2019, selling at farmers markets, and opened the Bellaire storefront in December 2020. The fillings run from pork and chicken to brisket and cheese, spinach and cheese, and jalape\u00f1o and cheese, with green salsa on the side \u2014 a menu built for the mixed tables Houston gathers at Christmas, where a dozen tamales can sit beside jollof, pondu or a Congolese Christmas spread without anyone blinking.",
+    "December is the shop's busiest season, with earlier hours and flavors that sell out as Christmas Eve approaches. For diaspora families who know what it means to cook a mother's recipe for a new country's holiday, the Bellaire rush needs no translation: it is the same labor of love, wrapped in corn husk instead of banana leaf."
+   ],
+   "src": "Reporting summarized from KHOU 11, Dec. 14, 2026.",
+   "url": "https://hendersonstar.com/stories/inside-the-holiday-rush-at-a-family-owned-bellaire-tamale-shop,2345732",
+   "audio": "https://audio.yeepost.com/mommastamalesbellaire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mommastamalesbellaire.mp3"
+  },
   "fally49yearend": {
    "time": "12:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 12:00 AM CST",
@@ -36157,6 +36307,12 @@
  },
  "lists": {
   "top": [
+   "equatorialguineabread",
+   "houstonroadrage",
+   "lakejacksoncrash",
+   "bakerripleyutility",
+   "steverogerslightbills",
+   "mommastamalesbellaire",
    "fally49yearend",
    "nalamonremit",
    "katyebikerules",
@@ -37998,6 +38154,10 @@
    "ford"
   ],
   "houston": [
+   "steverogerslightbills",
+   "bakerripleyutility",
+   "lakejacksoncrash",
+   "houstonroadrage",
    "humblefreezerlawsuit",
    "katyebikerules",
    "houstonfreezenorth",
@@ -38208,6 +38368,7 @@
    "foofighters"
   ],
   "world": [
+   "equatorialguineabread",
    "tshisekedikabilafrn",
    "tshisekedidialoguepact",
    "rutog20trade",
@@ -38733,6 +38894,7 @@
    "rtxspark"
   ],
   "culture": [
+   "mommastamalesbellaire",
    "fally49yearend",
    "bouncecollabs2026",
    "kalambaymonregard",
@@ -40253,6 +40415,12 @@
   "katyebikerules": 1,
   "comets2027schedule": 1,
   "humblefreezerlawsuit": 1,
-  "buffettwillhq": 1
+  "buffettwillhq": 1,
+  "equatorialguineabread": 1,
+  "houstonroadrage": 1,
+  "lakejacksoncrash": 1,
+  "bakerripleyutility": 1,
+  "steverogerslightbills": 1,
+  "mommastamalesbellaire": 1
  }
 }
