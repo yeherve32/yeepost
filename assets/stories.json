@@ -1,5 +1,135 @@
 {
  "articles": {
+  "blanchenoclosure": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Immigration Courts",
+   "title": "No Pause, No Early End: Blanche Tells Immigration Judges They Cannot Close Deportation Cases on Their Own",
+   "dek": "A binding December 11 decision from Attorney General Todd Blanche removes the general power judges used to pause or end removal cases while another agency decided a visa, family or survivor petition.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Air_Force_gavel.JPG/960px-Air_Force_gavel.JPG",
+   "alt": "A judge's gavel (file photograph)",
+   "cap": "A gavel (file photograph). Photograph: U.S. Air Force / Airman 1st Class Grace Lee, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Immigration judges do not have a general power to administratively close a deportation case, or to terminate it, Attorney General Todd Blanche ruled on December 11 in Matter of F-B-, a precedent decision that binds every immigration judge and the Board of Immigration Appeals.",
+    "Administrative closure merely suspends a case indefinitely, while termination ends it permanently, the decision says. The broad regulations that let judges manage hearings do not authorize either step, Blanche held, overruling two earlier precedents from 2021 and 2022 to the extent they said otherwise. Termination remains possible only where a specific regulation allows it.",
+    "The case involved a citizen of Mexico with a pending Violence Against Women Act self-petition and green-card application filed in 2022. His case goes back to the immigration judge; the decision does not rule on his petition and does not say what happens to cases closed before a Texas federal court vacated the 2024 rule that had spelled out both powers.",
+    "For Houston families, the practical change is immediate: a pending family, survivor or other petition with U.S. Citizenship and Immigration Services no longer supports asking a judge simply to pause or end the court case on general authority. A continuance may still be available, and specific termination rules still exist, so anyone with a hearing coming up should have an immigration lawyer review which route, if any, still fits before the date arrives."
+   ],
+   "src": "Reporting summarized from the Attorney General's Matter of F-B- decision, Dec. 11, 2026, and immigration-law reporting published Dec. 14, 2026.",
+   "url": "https://immigration.esq/news/2026/12/14/attorney-general-blanche-limits-immigration-judges-power-to-pause/",
+   "audio": "https://audio.yeepost.com/blanchenoclosure.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blanchenoclosure.mp3"
+  },
+  "houstoni45grants130": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Housing \u00b7 Diaspora Practical",
+   "title": "$130 Million for First-Time Buyers, $28.5 Million Still Waiting in Four Houston Neighborhoods",
+   "dek": "A Texas housing board votes Tuesday on homebuyer bonds, and hears an update on I-45 neighborhood grants approved in June that families still cannot apply for.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Garden_Villas%2C_Houston%2C_Texas_%2816454330596%29.jpg/960px-Garden_Villas%2C_Houston%2C_Texas_%2816454330596%29.jpg",
+   "alt": "A Houston residential neighborhood (file photograph)",
+   "cap": "Garden Villas, Houston (file photograph). Photograph: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The board of the Texas State Affordable Housing Corporation meets Tuesday, December 15, in Austin to vote on issuing up to $130 million in mortgage bonds to finance home loans for first-time buyers across Texas, with a public hearing on the bonds the following morning.",
+    "The corporation is a nonprofit created at the Legislature's direction, not a state agency, and raises its money in the bond market. The board is also expected to convert part of an unused bond reservation into mortgage credit certificates, which give a buyer a federal tax credit worth a share of the mortgage interest paid each year, alongside its down-payment help as money allows.",
+    "Further down the same agenda is the item Houston families have been waiting on: an update on $28.5 million in grants, part of a $30 million commitment, for four neighborhoods in the path of the I-45 rebuild \u2014 Independence Heights, Near Northside, Greater Fifth Ward and Greater Third Ward. The plan governing the money was approved in June, but the grants have still not opened, and guidelines and an application are expected only by the end of 2026.",
+    "If those guidelines do not appear this month, the four neighborhoods will have waited six months from the plan's approval with no way to apply. Families in the corridor should watch for the application opening and keep proof of residence, ownership or tenancy ready, because grant programs of this kind usually ask for documents first and answer questions later."
+   ],
+   "src": "Reporting summarized from The Texas Dispatch, Dec. 14, 2026, on the Texas State Affordable Housing Corporation's December 15 meeting.",
+   "url": "https://thetexasdispatch.com/texas-state-affordable-housing-corporation-december-15-2026-homebuyer-bonds/",
+   "audio": "https://audio.yeepost.com/houstoni45grants130.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstoni45grants130.mp3"
+  },
+  "anser118congo": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "Congo Briefing \u00b7 Energy",
+   "title": "From 75 to 118 Projects in a Year: Congo Counts Its Rural Electrification Portfolio Before Congress",
+   "dek": "President F\u00e9lix Tshisekedi told Congress the ANSER portfolio now covers more than 70 territories in 24 provinces, with 27 works finished, 43 under way and a target of 62 percent electricity access by 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Pyl%C3%B4nes_des_lignes_%C3%A9lectriques_d%27Inga_%C3%A0_Lubumbashi.jpg_01.jpg/960px-Pyl%C3%B4nes_des_lignes_%C3%A9lectriques_d%27Inga_%C3%A0_Lubumbashi.jpg_01.jpg",
+   "alt": "Electricity pylons on the Inga to Lubumbashi line in DR Congo (file photograph)",
+   "cap": "Pylons of the Inga\u2013Lubumbashi electricity lines (file photograph). Photograph: Guy GTK, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Congo's rural electrification agency, ANSER, has grown its project portfolio from 75 to 118 works in one year, President F\u00e9lix Tshisekedi told deputies and senators meeting in Congress in Kinshasa on Monday during his State of the Nation address.",
+    "The projects cover more than 70 territories across 24 provinces and represent programmed capacity of nearly 300 megawatts, which the president said could eventually benefit more than four million Congolese. Of the 118 works, 27 are completed and 43 are under execution, leaving the rest not yet at the construction stage.",
+    "The figures sit inside a larger promise: raising national electricity access from 21.5 percent in 2025 to 62 percent by 2030 under the national energy compact and the African Mission 300 initiative. Financing cited in the address includes the Mwinda Fund, with about $151 million mobilized.",
+    "For families in Houston sending money home for generators, solar kits and school fees paid in the dark, the number to watch is not the portfolio total but the completed works \u2014 27 finished, and how many of the 43 under way actually switch on in the territories where relatives live."
+   ],
+   "src": "Reporting summarized from Digital Congo, DosEco and LePoint.cd, Dec. 14, 2026, on the State of the Nation address.",
+   "url": "https://www.digitalcongo.org/detail18926-electrification-rurale-en-rdc-l-anser-porte-son-portefeuille-de-75-a-118-ouvrages-avec-70-territoires-cibles-revele-felix-tshisekedi",
+   "audio": "https://audio.yeepost.com/anser118congo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anser118congo.mp3"
+  },
+  "sugarlandgrandparkway": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "SUGAR LAND",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Roads",
+   "title": "One Dead in a Rollover That Closed the Grand Parkway Entrance in Sugar Land",
+   "dek": "Police shut the northbound entrance at East Riverpark Drive for hours Monday afternoon after a single-vehicle crash; the person who died had not been named in early reporting.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Texas_State_Highway_288%2C_Manvel%2C_Texas_%2816075440589%29.jpg/960px-Texas_State_Highway_288%2C_Manvel%2C_Texas_%2816075440589%29.jpg",
+   "alt": "A Texas highway south of Houston (file photograph)",
+   "cap": "Texas State Highway 288 at Manvel (file photograph). Photograph: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "One person was killed Monday afternoon in a single-vehicle rollover crash that closed the northbound entrance to the Grand Parkway at East Riverpark Drive in Sugar Land, police said.",
+    "Officers responded before 3 p.m. and expected crews to remain at the scene for several hours, into the evening rush. Drivers were directed to detour using East Riverpark Drive to Summit Creek.",
+    "Early reporting did not identify the person who died, the type of vehicle, or what caused the crash. Sugar Land police said they would share updates as they became available.",
+    "The closure is a reminder for the many Houston families whose work, school and church routes run through Fort Bend County toll roads: a single entrance ramp can hold an entire evening commute, and checking the route before leaving can save an hour spent sitting behind a closure."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, KHOU and ABC13 Houston, Dec. 14, 2026.",
+   "url": "https://fox26houston.com/news/sugar-land-crash-authorities-investigating-deadly-crash-northbound-entrance-grand-parkway",
+   "audio": "https://audio.yeepost.com/sugarlandgrandparkway.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sugarlandgrandparkway.mp3"
+  },
+  "houstonquilt52": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "culture",
+   "kicker": "Culture \u00b7 Houston",
+   "title": "After 52 Years, Houston's International Quilt Festival Closes for the Last Time",
+   "dek": "Organizers said Monday that the 2026 show was the final edition of what grew into the world's largest quilt show, canceling the October 2027 plans.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Crazy_quilt_-_DPLA_-_ef42013ff1d15bffb19e77afdcee64e1_%28page_1%29.jpg/960px-Crazy_quilt_-_DPLA_-_ef42013ff1d15bffb19e77afdcee64e1_%28page_1%29.jpg",
+   "alt": "A colorful patchwork quilt (file photograph)",
+   "cap": "A crazy quilt (file photograph). Photograph: Zella Dulin, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Houston's International Quilt Festival is ending after 52 years. Organizers Karey Patterson Bresenhan and Nancy O'Bryant announced Monday that the 2026 show was the last edition and that the October 2027 show will not take place.",
+    "Bresenhan, a Texas quilter, started the festival in 1975, and it grew to draw more than 50,000 attendees a year to Houston, with thousands of vendors and hundreds of classes and lecturers. The organizers said business models and demographics have changed since the COVID-19 pandemic, hurting the festival's success.",
+    "The final edition closed on Sunday, December 13. For five decades the founder had closed each show by telling attendees that all good things must come to an end; this year, the announcement said, those words take on a more permanent meaning.",
+    "Houston loses more than a show: it loses one of the gatherings that filled downtown hotels and convention space each fall and brought textile artists from around the world to the city. For African and diaspora quilters who traveled to exhibit, teach and sell in Houston, the closing ends a 52-year meeting place that no single smaller show is positioned to replace."
+   ],
+   "src": "Reporting summarized from KHOU and Quilts, Inc.'s December 14, 2026 announcement.",
+   "url": "https://www.quilts.com/category/news-and-information/",
+   "audio": "https://audio.yeepost.com/houstonquilt52.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonquilt52.mp3"
+  },
   "texasicehungerstrike72": {
    "time": "7:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
@@ -35487,6 +35617,11 @@
  },
  "lists": {
   "top": [
+   "blanchenoclosure",
+   "houstoni45grants130",
+   "anser118congo",
+   "sugarlandgrandparkway",
+   "houstonquilt52",
    "texasicehungerstrike72",
    "cbphome3000santa",
    "popeafricancardinals7",
@@ -36796,6 +36931,7 @@
    "scotus"
   ],
   "politics": [
+   "blanchenoclosure",
    "cbphome3000santa",
    "texasicehungerstrike72",
    "predictionmarkets24states",
@@ -37294,6 +37430,8 @@
    "ford"
   ],
   "houston": [
+   "sugarlandgrandparkway",
+   "houstoni45grants130",
    "houstonfreezewarningdec15",
    "texasmeta105billion",
    "talaricoholyfamilyice",
@@ -37497,6 +37635,7 @@
    "foofighters"
   ],
   "world": [
+   "anser118congo",
    "burkinazongotrial2027",
    "popeafricancardinals7",
    "khartoumdronearkaweet",
@@ -38015,6 +38154,7 @@
    "rtxspark"
   ],
   "culture": [
+   "houstonquilt52",
    "burnatiakolahello2",
    "funkeakindelethefour",
    "theodorasexytour",
@@ -39505,6 +39645,11 @@
   "popeafricancardinals7": 1,
   "texasmeta105billion": 1,
   "burkinazongotrial2027": 1,
-  "houstonfreezewarningdec15": 1
+  "houstonfreezewarningdec15": 1,
+  "blanchenoclosure": 1,
+  "houstoni45grants130": 1,
+  "anser118congo": 1,
+  "sugarlandgrandparkway": 1,
+  "houstonquilt52": 1
  }
 }
