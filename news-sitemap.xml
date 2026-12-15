@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=headstarttexas7000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00-06:00</news:publication_date>
+      <news:title>Born in Texas, Turned Away for a Parent&#x27;s Papers: Head Start Proposal Puts 7,000 Places at Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tshisekedi5priorities</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00-06:00</news:publication_date>
+      <news:title>Five Priorities, One Deadline: Tshisekedi Gives Suminwa Until March to Map 2027 and 2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonweekvotes350</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00-06:00</news:publication_date>
+      <news:title>$350 Million More for Repairs, $23 Million for a Courthouse: Houston&#x27;s Week of Votes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=spglobalagustoafrica</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00-06:00</news:publication_date>
+      <news:title>S&amp;P Global Takes Majority Control of Agusto, Africa&#x27;s Homegrown Ratings Agency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kalambaymonregard</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T21:00:00-06:00</news:publication_date>
+      <news:title>Mike Kalambay Drops &#x27;Mon Regard,&#x27; Another December Single for the Gospel Season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=blanchenoclosure</loc>
     <news:news>
       <news:publication>
@@ -3244,61 +3299,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T21:00:00-06:00</news:publication_date>
       <news:title>Robert Singleton, Who Rode the Freedom Buses and Built Black Studies at UCLA, Dies at 90</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=lumumbafanattack</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
-      <news:title>The Man Who Stood Still for Lumumba Is in Hospital After an Attack in Kinshasa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=ghanatankerjema</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
-      <news:title>A Tanker Explosion at Jema Kills Two and Injures About 100 in Ghana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=fallyjenaique</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
-      <news:title>Fally Ipupa Sings &#x27;Je n&#x27;aime que toi&#x27; — a New Video in French and Lingala From &#x27;XX : Délirium&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=unikinsinoafrican</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
-      <news:title>At UNIKIN, Congo Opens a China-Africa Research Centre — the Fifth of Its Kind</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=uhurumatiangi</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
-      <news:title>&#x27;We Did Not Choose a Kisii, We Chose a Kenyan&#x27;: Uhuru Campaigns for Matiang&#x27;i in Gusii Country</news:title>
     </news:news>
   </url>
 </urlset>
