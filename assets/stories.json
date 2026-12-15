@@ -1,5 +1,180 @@
 {
  "articles": {
+  "metrogulftonvote": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON AND TEXAS \u00b7 TRANSIT",
+   "title": "Gulfton's Buses Survive the First Cut: METRO Votes Thursday on a Revised Plan Riders Still Call a Reduction",
+   "dek": "METRO has pulled the proposed elimination of Gulfton's two circulator routes and Silver Line cuts, but advocates say the amended package would still hurt about 1,000 riders a day when it takes effect in February.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Houston_METRO_Nova_Bus_LFS_%2850562502357%29.jpg/960px-Houston_METRO_Nova_Bus_LFS_%2850562502357%29.jpg",
+   "alt": "A Houston METRO bus (file photograph)",
+   "cap": "A Houston METRO bus (file photograph). Image: Jason Lawrence, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "HOUSTON \u2014 The buses that move Gulfton residents to work, school, clinics and grocery stores have survived the first round of proposed cuts. METRO says the elimination of the 309 and 310 Gulfton circulator routes is no longer under consideration, and neither are reductions on the METRORapid Silver Line. Frequencies on the METRORail Green and Purple lines would also stay unchanged under the amended package the board votes on at 9 a.m. Thursday, December 17.",
+    "The retreat followed a December 7 public hearing where more than 30 people spoke and advocates submitted more than 200 petition signatures. The two Gulfton circulators carried about 141,000 and 152,000 riders a year in a September 2025 report, and LINK Houston says ridership at Gulfton stations has more than doubled from pre-pandemic levels. For a southwest Houston neighborhood with the city's lowest car ownership, riders argued, cutting the circulators would punish people who depend on them for healthcare and education.",
+    "Advocates are not declaring victory. Houston Justice executive director Durrell Douglas says the amended plan would still negatively affect about 1,000 riders a day, including a possible change on Route 54 Scott, where every other weekday bus may turn around at the MLK Health Center instead of continuing to the Hiram Clarke Transit Center. METRO says staff are still evaluating alternatives for that segment, which is affected by state highway construction. Whatever the board approves Thursday takes effect in February."
+   ],
+   "src": "Reporting summarized from the Houston Press, Dec. 15, 2026.",
+   "url": "https://www.houstonpress.com/news/metro-pumps-brakes-on-proposed-bus-route-reductions/",
+   "audio": "https://audio.yeepost.com/metrogulftonvote.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/metrogulftonvote.mp3"
+  },
+  "iceheartemoji": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "SAN FRANCISCO",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION ENFORCEMENT",
+   "title": "A Heart Emoji, Not a Warrant: ICE Officers Tell a Judge How Bay Area Arrests Were Cleared",
+   "dek": "Officers testified they picked vehicles at random, photographed occupants' IDs into a Microsoft Teams chat, and arrested the people whose photos a supervisor marked with a heart \u2014 with the paperwork signed afterward.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/New_and_old_federal_buildings%2C_James_R._Browning_U.S._Court_of_Appeals_Building%2C_San_Francisco%2C_California_LCCN2010719388.tif/lossy-page1-960px-New_and_old_federal_buildings%2C_James_R._Browning_U.S._Court_of_Appeals_Building%2C_San_Francisco%2C_California_LCCN2010719388.tif.jpg",
+   "alt": "Federal buildings in San Francisco (file photograph)",
+   "cap": "Federal buildings in San Francisco (file photograph). Image: Carol M. Highsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "SAN FRANCISCO \u2014 A supervisor's heart emoji in a Microsoft Teams chat, not a signed arrest order, was enough to detain immigrants picked up during vehicle stops in the San Francisco Bay Area, Immigration and Customs Enforcement officers testified Monday in federal court. The officers said they chose vehicles at random, had colleagues run the license plates and check the registered owners' immigration history, then stopped cars and photographed the IDs of everyone inside.",
+    "Supervisors marked the IDs of the people to be detained with a heart, the officers said. Asked about a passenger ordered out of a pickup truck \u2014 'You got a heart in the photo you sent and that's all you needed, correct?' \u2014 an officer identified as Remulla answered, 'Yes ma'am.' ICE normally arrests people using administrative warrants signed by a supervisor; Monday's testimony indicated Bay Area officers picked people up first and produced the orders afterward, making spontaneous arrests look targeted.",
+    "The testimony came in two cases brought by five people detained in November, represented by the ACLU of Northern California and La Raza Centro Legal. U.S. District Judge Vince Chhabria ordered the officers to testify after saying he was concerned ICE was creating arrest warrants after the fact to mislead courts into thinking the arrests were lawful. The officers said that about two weeks ago they began waiting for electronic copies of warrants before arresting people. The acting head of ICE's San Francisco field office is expected to testify later this week."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/us/ice-bay-area-detentions?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/iceheartemoji.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iceheartemoji.mp3"
+  },
+  "wydenchildrenstexas": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 UNACCOMPANIED CHILDREN",
+   "title": "Mass Transfers of Migrant Children to Texas Shelters Were Put on Hold. A Senator Wants the Paper Trail",
+   "dek": "Senator Ron Wyden says the administration tried to move unaccompanied children from long-term foster care to shelters near the southern border to speed deportations, and is demanding HHS preserve every record.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ron_Wyden_117th_Congress.jpeg/960px-Ron_Wyden_117th_Congress.jpeg",
+   "alt": "Senator Ron Wyden (file photograph)",
+   "cap": "Senator Ron Wyden (file photograph). Image: U.S. Senate Photographic Studio, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "WASHINGTON \u2014 Senator Ron Wyden has made public what he calls an attempted mass transfer of unaccompanied immigrant children from long-term foster care placements to shelters near the southern border, including in Texas, for the purpose of expediting deportations. The operation has been put on hold, but Wyden, the ranking member of the Senate Finance Committee, says concerns remain about how it began and whether it will be tried again.",
+    "In a letter to Health and Human Services Secretary Robert F. Kennedy Jr., Wyden wrote that removing children with pending appeals or active immigration proceedings for deportation staging violates federal law, and that transferring children without advance notice to their lawyers raises due-process problems. 'Mass transfers of unaccompanied children for deportation staging are unlawful, unsafe, and will not be tolerated as a recurring weekly operation or in any other form,' he wrote, accusing HHS of either bypassing its child-welfare obligations or directing staff to sign off on reviews they had not substantively conducted.",
+    "Wyden directed the department to preserve all documents on how the operation was conceived, executed and legally justified, and said Senate Democrats will investigate the Office of Refugee Resettlement in the new Congress, including on-site oversight. His office describes the episode as the third attempt in more than 15 months to move unaccompanied children out of federal care outside the framework Congress enacted."
+   ],
+   "src": "Reporting summarized from the U.S. Senate Finance Committee and Bloomberg Government, Dec. 15, 2026.",
+   "url": "https://www.finance.senate.gov/ranking-members-news/wyden-warns-of-renewed-endangerment-and-deportation-pressure-on-unaccompanied-children-by-trump-administration/",
+   "audio": "https://audio.yeepost.com/wydenchildrenstexas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/wydenchildrenstexas.mp3"
+  },
+  "zambiaimf143": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LUSAKA",
+   "cat": "business",
+   "kicker": "BUSINESS AND ECONOMY \u00b7 ZAMBIA",
+   "title": "$1.43 Billion, Half for the Budget and Half for Reserves: Zambia Signs a New Three-Year IMF Programme",
+   "dek": "The IMF board has approved a 36-month Extended Credit Facility for Zambia with about $205 million available immediately, five years after the country became Africa's first pandemic-era sovereign default.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Zambia_-_Street_in_Lusaka.jpg/960px-Zambia_-_Street_in_Lusaka.jpg",
+   "alt": "A street in Lusaka, Zambia (file photograph)",
+   "cap": "A street in Lusaka, Zambia (file photograph). Image: Mike Rosenberg, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "LUSAKA \u2014 The International Monetary Fund has approved a new $1.43 billion, 36-month loan programme for Zambia to support economic reforms and meet the country's financing needs. About $205 million is available immediately, with half of each disbursement going to budget financing and the rest to rebuilding foreign-exchange reserves. The money will be released in seven installments, subject to reviews every six months.",
+    "The programme succeeds a $1.7 billion arrangement that expired in January and helped Zambia emerge from a prolonged debt crisis after it became Africa's first sovereign default of the COVID-19 pandemic in 2020. IMF Deputy Managing Director Nigel Clarke said the authorities had made significant progress restoring macroeconomic stability through fiscal consolidation, debt restructuring and stronger policy frameworks, despite severe external and climate shocks.",
+    "The warning came with the money: restoring fiscal consolidation after this year's slippages is critical to keeping debt sustainable, Clarke said. Zambia aims to hold growth near 5 percent in 2027 while halving a budget deficit that swelled on fuel-tax cuts and higher-than-expected spending. The Fund also said the programme could accommodate a return to the Eurobond market if Zambia's authorities choose it."
+   ],
+   "src": "Reporting summarized from Reuters via CNBC Africa, Dec. 15, 2026.",
+   "url": "https://www.cnbc.africa/2026/imf-approves-new-1-43-billion-credit-facility-for-zambia",
+   "audio": "https://audio.yeepost.com/zambiaimf143.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zambiaimf143.mp3"
+  },
+  "houstoncouncil350": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON AND TEXAS \u00b7 CITY HALL",
+   "title": "$350 Million More for a Repair Contract Signed in August: Houston Council Votes Wednesday on a Heavy Agenda",
+   "dek": "Council members hear the public Tuesday evening, then vote on adding $350 million to a facility-maintenance deal, $69 million to design more water treatment, and the first $23 million for a new municipal courthouse.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Houston_May_2022_20_%28Houston_City_Hall%29.jpg/960px-Houston_May_2022_20_%28Houston_City_Hall%29.jpg",
+   "alt": "Houston City Hall (file photograph)",
+   "cap": "Houston City Hall (file photograph). Image: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "HOUSTON \u2014 City Council hears public speakers at 5 p.m. Tuesday and votes Wednesday at 9 a.m. on an agenda heavy with big-ticket items. The largest adds $350 million to TDIndustries' city facility-maintenance contract, less than four months after Council approved it on August 27, bringing the maximum to about $449.6 million. Most of the money, $348.3 million, comes from the Water and Sewer Operating Fund, and the deal was bought through a cooperative purchasing programme that state law counts as meeting bid rules.",
+    "Water runs through the rest of the agenda. Council is asked for $69.4 million for Black & Veatch to design an expansion of the East Water Purification Plant adding 360 million gallons a day of treatment capacity \u2014 design only, with construction money to be requested later. Another item authorizes acquiring 32 parcels, by purchase or eminent domain, for a 72-inch water line along Greenbriar Drive, and a sole-source water-testing award would nearly triple to $21.4 million through 2032.",
+    "Also on the list: the first $23.1 million to start a 144,000-square-foot Municipal Courts building in the 1200 block of Washington Avenue, and a lease of 83 respite rooms at Midtown Terrace for $104,563 a month, about $1,260 per room, paid from a federal grant so the Health Department can house patients needing medical respite care. Harris County Commissioners Court meets Thursday, with a proposed county AI policy chief and a $50 million constable complex among its items."
+   ],
+   "src": "Reporting summarized from HCF Wire's Houston City Council and Commissioners Court agenda review, updated Dec. 15, 2026.",
+   "url": "https://hcfwire.com/agenda-check/",
+   "audio": "https://audio.yeepost.com/houstoncouncil350.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstoncouncil350.mp3"
+  },
+  "anzorvictony": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "Rumba Meets Afrobeats: Congolese Artist Anzor Alem Names Victony as the Collaboration He Wants",
+   "dek": "The Congolese actor and singer says Victony's 'Kolomental' stays on repeat, and that a record blending Congolese rumba's melodic richness with Afrobeats energy is the project he wants to build.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Artisanal_guitar_made_in_Kinshasa%2C_Democratic_Republic_of_Congo.jpg/960px-Artisanal_guitar_made_in_Kinshasa%2C_Democratic_Republic_of_Congo.jpg",
+   "alt": "An artisanal guitar made in Kinshasa (file photograph)",
+   "cap": "An artisanal guitar made in Kinshasa, Democratic Republic of Congo (file photograph). Image: Vu Prod., CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "LAGOS \u2014 Congolese actor, singer-songwriter and filmmaker Anzor Alem has named the Nigerian artist he most wants in his corner: Victony. Alem says he admires Victony's artistic identity and sound, pointing to the song 'Kolomental' as a track he can play on repeat, and that the two were born the same year \u2014 Victony in January, Alem in April \u2014 a generation building its own identities in public.",
+    "The collaboration he imagines is not a routine feature. Alem wants a record that blends the melodic richness and emotional depth of Congolese rumba with the contemporary rhythm and energy of Afrobeats, with each culture keeping its identity inside the song. He says he does not want an ordinary collaboration, but something authentic that represents both nations and connects with listeners across Africa and beyond. He also acknowledged Rema's influence, naming 'Dumebi' among the early works that left a mark on him.",
+    "Alem's Nigerian ambitions run beyond music. He wants to produce a film that brings the Democratic Republic of Congo and Nigeria together, including an African action and superhero production built on the history, imagination and cultural heritage of both countries. Born in Kisangani and raised between Lubumbashi and Goma, he is known for roles in 'Baby Boy of House', 'Ima' and 'Tozoom', and appeared in 'Beast' with Idris Elba."
+   ],
+   "src": "Reporting summarized from MAD.TV, Dec. 15, 2026.",
+   "url": "https://mad.tv/nigeria/news/anzor-alem-wants-a-victony-collab-to-blend-congolese-rumba-with-afrobeats/",
+   "audio": "https://audio.yeepost.com/anzorvictony.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anzorvictony.mp3"
+  },
+  "afreximcaboverde5": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRAIA",
+   "cat": "business",
+   "kicker": "BUSINESS AND ECONOMY \u00b7 SMALL BUSINESS",
+   "title": "\u20ac5 Million for Cabo Verde's Small Businesses: Afreximbank Makes Its First SME Deal in the Island Nation",
+   "dek": "Afreximbank has disbursed a \u20ac5 million facility to iib West Africa, which will on-lend to eligible small and medium-sized enterprises under the bank's Export SME Development Programme.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Praia_Cabo_Verde.jpg/960px-Praia_Cabo_Verde.jpg",
+   "alt": "Praia, Cabo Verde (file photograph)",
+   "cap": "Praia, Cabo Verde (file photograph). Image: Ingo W\u00f6lbern, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "PRAIA \u2014 The African Export-Import Bank has disbursed a \u20ac5 million small-business finance facility to Intercontinental Investment Bank, known as iib West Africa, marking Afreximbank's first SME finance transaction in Cabo Verde. The local bank will on-lend the money to eligible small and medium-sized enterprises under agreed criteria, aimed at strengthening productive capacity, competitiveness and participation in regional and international trade.",
+    "The facility runs under Afreximbank's Export SME Development Programme, which combines access to finance with capacity building and export-readiness support for African small businesses. Kudakwashe Matereke, the bank's director of regional operations for Anglophone West Africa, said the deal reflects a commitment to expanding financing for SMEs across the continent, including in smaller island economies that are often last in line for trade finance.",
+    "For Cabo Verde, whose economy leans on tourism, services and remittances from a large diaspora, the channel matters as much as the amount: the money reaches local firms through a domestic institution rather than a foreign lender. iib West Africa, part of the Bahrain-based iib Group, serves corporate and institutional clients across the region."
+   ],
+   "src": "Reporting summarized from BusinessDay NG and Afreximbank's announcement, Dec. 15, 2026.",
+   "url": "https://businessday.ng/africa/article/afreximbank-expands-cabo-verde-footprint-with-e5m-sme-facility/",
+   "audio": "https://audio.yeepost.com/afreximcaboverde5.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afreximcaboverde5.mp3"
+  },
   "congomaternity36": {
    "time": "3:00 PM CST",
    "stamp": "Dec 15, 2026 \u00b7 3:00 PM CST",
@@ -38560,6 +38735,13 @@
  },
  "lists": {
   "top": [
+   "metrogulftonvote",
+   "iceheartemoji",
+   "wydenchildrenstexas",
+   "zambiaimf143",
+   "houstoncouncil350",
+   "anzorvictony",
+   "afreximcaboverde5",
    "congomaternity36",
    "burnaseyiakpan",
    "premiumprocessing30",
@@ -39989,6 +40171,8 @@
    "scotus"
   ],
   "politics": [
+   "wydenchildrenstexas",
+   "iceheartemoji",
    "charlestonshooting",
    "premiumprocessing30",
    "immigrationjudgesfb",
@@ -40293,6 +40477,8 @@
    "envoys"
   ],
   "business": [
+   "afreximcaboverde5",
+   "zambiaimf143",
    "namibiavitol390",
    "congoinformal215",
    "nnpc335refineries",
@@ -40529,6 +40715,8 @@
    "ford"
   ],
   "houston": [
+   "houstoncouncil350",
+   "metrogulftonvote",
    "travisscott1000tsu",
    "texasicehunger4",
    "aliefisd30years",
@@ -41312,6 +41500,7 @@
    "rtxspark"
   ],
   "culture": [
+   "anzorvictony",
    "burnaseyiakpan",
    "leopardswivesviral",
    "asikacreativestack",
@@ -42938,6 +43127,13 @@
   "congoinformal215": 1,
   "congowater330": 1,
   "namibiavitol390": 1,
-  "charlestonshooting": 1
+  "charlestonshooting": 1,
+  "metrogulftonvote": 1,
+  "iceheartemoji": 1,
+  "wydenchildrenstexas": 1,
+  "zambiaimf143": 1,
+  "houstoncouncil350": 1,
+  "anzorvictony": 1,
+  "afreximcaboverde5": 1
  }
 }
