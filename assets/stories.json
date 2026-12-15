@@ -1,5 +1,135 @@
 {
  "articles": {
+  "tshisekedikabilafrn": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 POWER AND THE GUN",
+   "title": "'Power Is Won at the Ballot Box': Tshisekedi Tells Kabila's Rebels There Is No Shortcut Into Government",
+   "dek": "In his State of the Nation address, President F\u00e9lix Tshisekedi said taking up arms gives no one a right to govern, demanded Rwanda withdraw its troops, and left the door open only to fighters who lay down their weapons.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Joseph_kabila.jpg/960px-Joseph_kabila.jpg",
+   "alt": "Former Congolese President Joseph Kabila (file photograph)",
+   "cap": "Former Congolese President Joseph Kabila (file photograph). Photograph: Helene C. Stikkel, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi used his State of the Nation address on Monday, December 14, to draw a hard line under the rebellion now led by his predecessor. Taking up arms, he told both chambers of Parliament sitting in Congress in Kinshasa, does not give anyone the right to join the government or decide how the country is run: power must be won through elections and constitutional processes.",
+    "The target was former President Joseph Kabila, who formally assumed leadership of the M23 movement and its allies when it was rebranded in Goma on October 12 as the Front pour la refondation de la nation, the FRN. The movement has changed its name, Tshisekedi said, but not its structure, its allies or the way it operates. In November, the United Nations sanctions committee added the FRN to the names associated with the Alliance Fleuve Congo and M23.",
+    "Tshisekedi again demanded that Rwanda withdraw its troops from Congolese territory and end its support for the rebels, as United Nations Security Council Resolution 2773 requires, and welcomed American sanctions on the Rwandan Defence Force. He said 806 people had been repatriated to Rwanda since December 2025, including 218 FDLR fighters, 153 members of other armed groups and 435 dependants.",
+    "He set four tests for peace in the east: a verifiable withdrawal of foreign troops, cutting the money that sustains armed groups, protecting civilians, and building peace through local development and reconciliation. Fighters willing to abandon violence, he said, still have a way back. A seat in government, he made clear, is not part of that offer."
+   ],
+   "src": "Reporting summarized from Kivu Post, Le Potentiel and Xinhua accounts of the Dec. 14, 2026 State of the Nation address in Kinshasa.",
+   "url": "https://www.kivupost.com/article/tshisekedi-shuts-out-kabila-s-frn-rebels-from-power-sharing",
+   "audio": "https://audio.yeepost.com/tshisekedikabilafrn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedikabilafrn.mp3"
+  },
+  "houstonfreezenorth": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 TONIGHT'S FREEZE",
+   "title": "Freeze Warning North of Houston Tonight: The Woodlands, Conroe and Brenham Drop Into the Upper 20s",
+   "dek": "A freeze warning runs from midnight to 8 a.m. Tuesday mainly north of Interstate 10. Protect pets, plants and people; most pipes should hold, but exposed ones are worth covering.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/The_Woodlands_Waterway_%285050352741%29.jpg/960px-The_Woodlands_Waterway_%285050352741%29.jpg",
+   "alt": "The Woodlands Waterway, north of Houston (file photograph)",
+   "cap": "The Woodlands Waterway, north of Houston (file photograph). Photograph: Social Woodlands, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The coldest night of this stretch arrives after midnight. The National Weather Service office in Houston and Galveston has a freeze warning in effect from midnight Monday night to 8 a.m. Tuesday for parts of southeast Texas, mainly north of Interstate 10, with sub-freezing temperatures as low as 28 degrees expected.",
+    "Places such as The Woodlands, Conroe, Brenham and Livingston are in the likely freeze area, FOX 26 meteorologist Remeisha Shade reported Monday evening. Frost and freeze conditions could kill crops and other sensitive vegetation and possibly damage unprotected outdoor plumbing, the weather service said.",
+    "The practical list is short: bring pets indoors, cover tender plants or move containers inside before midnight, and check on older neighbours and anyone without reliable heat. Most pipes should be fine with lows in the upper 20s to low 30s, FOX 26 said, but covering exposed outdoor pipes and faucets costs little and removes the risk.",
+    "Sunshine returns over the next few days, with cool afternoons in the 50s and 60s and overnight lows in the 30s and 40s. For Houston families heading out early Tuesday for work and school, the warning expires at 8 a.m., but the coldest hour is likely to be the one right before sunrise."
+   ],
+   "src": "Reporting summarized from the National Weather Service Houston/Galveston freeze warning issued Dec. 14, 2026 and FOX 26 Houston's Monday-evening forecast.",
+   "url": "https://www.fox.com/watch/clip/fmc-ezuggtlefuennmcl/houston-weather-freeze-warning-monday-night-for-some-chilly-tuesday-ahead",
+   "audio": "https://audio.yeepost.com/houstonfreezenorth.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonfreezenorth.mp3"
+  },
+  "tinubuminerals700": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "MIAMI",
+   "cat": "business",
+   "kicker": "DIASPORA HUB \u00b7 NIGERIA AT THE G20",
+   "title": "Tinubu Puts a $700 Billion Price Tag on Nigeria's Minerals and Asks America to Invest",
+   "dek": "At the G20 summit in Miami, President Bola Tinubu pitched lithium, tin and rare earths to United States capital, pointing to processing plants and jobs at home rather than raw exports.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bola_Tinubu_portrait_%28cropped%29.jpg/960px-Bola_Tinubu_portrait_%28cropped%29.jpg",
+   "alt": "Nigerian President Bola Tinubu (file photograph)",
+   "cap": "Nigerian President Bola Tinubu (file photograph). Photograph: Nosa Asemota, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Nigeria came to the G20 summit in Miami with a sales pitch. President Bola Tinubu is seeking United States capital for a solid-minerals sector his government estimates at about $700 billion, arguing that foreign money should fund commercial processing plants in Nigeria and create local jobs from lithium, tin and rare-earth deposits.",
+    "A statement issued Monday, December 14, by presidential spokesman Bayo Onanuga said bilateral agreements signed with the United States in September are already producing ventures. It pointed to Plateau-based tin miner Promethean Resources, which has formed four partnerships with American companies, including Virginia-backed fabricator Nathan Trotter, to supply tin concentrate and build a local smelter.",
+    "The numbers behind the pitch are large. United States Geological Survey estimates put Nigeria's monazite ore reserves at about six million tonnes across 11 states, including Plateau, Kaduna and Bauchi, while a processing project in Nasarawa State is projected to attract more than $400 million and create more than 10,000 jobs. Tinubu also targeted up to $50 billion in deep-offshore energy investment.",
+    "Writing on X on Monday, Tinubu paired the pitch with a complaint familiar across the continent: international borrowing costs penalise African entrepreneurs regardless of commercial risk, he said, and capital should be priced by performance rather than geography. For the Nigerian diaspora in Houston and beyond, the test will be whether processing, and the jobs that come with it, actually stay in Nigeria."
+   ],
+   "src": "Reporting summarized from the Nigerian presidency statement of Dec. 14, 2026 as reported by Premium Times, THISDAY and New Telegraph.",
+   "url": "https://thegisthq.com/tinubu-pitches-minerals-sector-g20-summit-miami/",
+   "audio": "https://audio.yeepost.com/tinubuminerals700.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tinubuminerals700.mp3"
+  },
+  "simandou2027": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CONAKRY",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 GUINEA'S IRON MOUNTAIN",
+   "title": "Guinea's Simandou to Ship Up to 30 Million Tonnes of Iron Ore in 2027, Rio Tinto Says",
+   "dek": "The miner expects sales from the SimFer operation to roughly triple next year, with the mine 92 percent built and the port 95 percent complete at the end of November.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Un_aper%C3%A7u_de_la_ville_de_conakry.jpg/960px-Un_aper%C3%A7u_de_la_ville_de_conakry.jpg",
+   "alt": "Conakry, capital of Guinea (file photograph)",
+   "cap": "Conakry, capital of Guinea (file photograph). Photograph: Alpha hmd, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "One of the world's richest known iron-ore deposits is moving from construction site to export ledger. Rio Tinto said in its investor update on Monday, December 14, that it expects iron-ore sales from its SimFer operation at Guinea's Simandou project to reach 20 million to 30 million wet metric tonnes in 2027, up from a forecast of 5 million to 10 million tonnes for 2026.",
+    "The company said the SimFer mine was 92 percent complete and the port 95 percent complete at the end of November. SimFer operates blocks 3 and 4 of the Simandou deposit; Rio Tinto holds an effective 45.05 percent economic interest through its partnership with a Chinalco-led consortium, alongside Guinea's 15 percent interest.",
+    "At full production, SimFer is designed for about 60 million dry tonnes a year, including Rio Tinto's attributable share of about 27 million tonnes. The company warned that the supply chain is long: a cycle of roughly 75 to 90 days from mining to recognised sales, with customer collection potentially adding up to 30 more days.",
+    "For Guinea, whose exports have long leaned on bauxite, Simandou diversifies the mineral base and puts high-grade ore into world steel markets. The question that follows the tonnage, for Guineans at home and in the diaspora, is the familiar one: how much of the value is processed, employed and taxed inside Guinea itself."
+   ],
+   "src": "Reporting summarized from Rio Tinto's Dec. 14, 2026 investor update as reported by Dow Jones, Bench Africa and SteelOrbis.",
+   "url": "https://bench.africa/rio-tinto-simandou-iron-ore-sales-2027/",
+   "audio": "https://audio.yeepost.com/simandou2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/simandou2027.mp3"
+  },
+  "minnesotafemafreeze": {
+   "time": "11:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 11:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ST. PAUL",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 DISASTER AID",
+   "title": "Trump Administration Freezes All Disaster Aid to Minnesota, FEMA Email Shows",
+   "dek": "Staff were told Monday to cease any obligation action to Minnesota effective immediately, putting millions in recovery and mitigation grants on hold while the administration investigates alleged fraud.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Minnesota_State_Capitol_in_winter_with_snow.jpg/960px-Minnesota_State_Capitol_in_winter_with_snow.jpg",
+   "alt": "The Minnesota State Capitol in winter snow (file photograph)",
+   "cap": "The Minnesota State Capitol in winter snow (file photograph). Photograph: Myotus, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "The Trump administration has frozen all disaster funding for Minnesota, ordering Federal Emergency Management Agency staff to stop dispersing aid after months of attacks over alleged waste, fraud and abuse in the state, CNN reported Monday night, December 14. The New York Times first reported the internal message.",
+    "In an email Monday morning reviewed by CNN, a Midwest FEMA leader told staff to cease any obligation action to Minnesota, effective immediately, until further instruction or clarification. Other internal messages said the pause would remain while the administration investigates alleged fraud and misuse of federal funds. The order puts millions of dollars on hold, including grants that help communities recover from disasters and protect against future ones.",
+    "The directive came two days after White House budget chief Russ Vought warned that major actions against Minnesota were imminent, calling it a grossly mismanaged state where fraud runs rampant. Democratic Governor Tim Walz fired back Monday night, saying Minnesota has yet to receive any explanation and calling the freeze the most brazen escalation of a campaign of retribution to date. The victims of fires and floods, he wrote, cannot be left to suffer because they did not vote for the president.",
+    "Minnesota Public Safety Commissioner Bob Jacobson said state officials contacted the FEMA Region 5 acting administrator to verify the order and demanded an immediate meeting with FEMA Administrator Cameron Hamilton, and had received no response by Monday night. CNN said it had reached out to FEMA and the Department of Homeland Security."
+   ],
+   "src": "Reporting summarized from CNN's Dec. 14, 2026 report, which reviewed the FEMA email first reported by The New York Times.",
+   "url": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/minnesotafemafreeze.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/minnesotafemafreeze.mp3"
+  },
   "rutog20trade": {
    "time": "10:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 10:00 PM CST",
@@ -35877,6 +36007,11 @@
  },
  "lists": {
   "top": [
+   "tshisekedikabilafrn",
+   "houstonfreezenorth",
+   "tinubuminerals700",
+   "simandou2027",
+   "minnesotafemafreeze",
    "rutog20trade",
    "tshisekedidialoguepact",
    "texasunemploymentmonday",
@@ -37201,6 +37336,7 @@
    "scotus"
   ],
   "politics": [
+   "minnesotafemafreeze",
    "headstarttexas7000",
    "blanchenoclosure",
    "cbphome3000santa",
@@ -37495,6 +37631,8 @@
    "envoys"
   ],
   "business": [
+   "simandou2027",
+   "tinubuminerals700",
    "spglobalagustoafrica",
    "totalcongooil65",
    "zimbabweremit3",
@@ -37702,6 +37840,7 @@
    "ford"
   ],
   "houston": [
+   "houstonfreezenorth",
    "texasunemploymentmonday",
    "houstonweekvotes350",
    "sugarlandgrandparkway",
@@ -37909,6 +38048,7 @@
    "foofighters"
   ],
   "world": [
+   "tshisekedikabilafrn",
    "tshisekedidialoguepact",
    "rutog20trade",
    "tshisekedi5priorities",
@@ -39940,6 +40080,11 @@
   "tshisekedidialoguepact": 1,
   "texasunemploymentmonday": 1,
   "metaoutagewhatsapp": 1,
-  "bouncecollabs2026": 1
+  "bouncecollabs2026": 1,
+  "tshisekedikabilafrn": 1,
+  "houstonfreezenorth": 1,
+  "tinubuminerals700": 1,
+  "simandou2027": 1,
+  "minnesotafemafreeze": 1
  }
 }
