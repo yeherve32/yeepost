@@ -1,5 +1,155 @@
 {
  "articles": {
+  "congocnsa371": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 NATIONAL ASSEMBLY",
+   "title": "371 Votes to Close an Institution: Congo's Deputies Vote to Abolish the CNSA and Let the Government Legislate by Decree",
+   "dek": "Hours after President Tshisekedi's state of the nation address, the National Assembly voted to scrap the body created to follow the 2016 political accord \u2014 and to hand the government decree powers until parliament returns.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Kinshasa_downtown.jpg",
+   "alt": "Downtown Kinshasa (file photograph)",
+   "cap": "Downtown Kinshasa (file photograph). Image: public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Congo's National Assembly voted on Monday, December 14, to abolish the National Council for Monitoring the Accord and the Electoral Process, the CNSA, an institution created under a 2018 organic law to follow the political accord signed on December 31, 2016. The proposal, carried by deputy Andr\u00e9 Mbata Betukumesu, passed with 371 votes in favour, one against and one abstention among 373 deputies present, Congolese outlets reported on Tuesday.",
+    "In the same sitting, deputies adopted the government's habilitation bill by 370 votes to two, authorising the executive to legislate by ordinance-law while parliament is in recess, under Article 129 of the Constitution. Justice Minister Guillaume Ngefa Atondoko Andali presented the text, which covers priority files including national security, energy, state financial commitments and business-law modernisation, with ratification bills due by March 30, 2027.",
+    "Mbata argued the CNSA had completed the mission it was created for and that abolishing it would rationalise public spending; debate also touched on what happens to its staff and assets. Neither text is final: both now go to the Senate for a second reading before they can take effect, so the CNSA's disappearance and the government's decree powers still depend on the upper house."
+   ],
+   "src": "Reporting summarized from Digital Congo and Journal de Kinshasa, Dec. 15, 2026.",
+   "url": "https://www.digitalcongo.org/detail18939-rdc-l-assemblee-nationale-adopte-la-loi-d-habilitation-du-gouvernement-et-acte-la-suppression-du-cnsa",
+   "audio": "https://audio.yeepost.com/congocnsa371.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocnsa371.mp3"
+  },
+  "pasadenaisd17m": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "PASADENA, TEXAS",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "A $17 Million Vote With the Premium Still Blank: Pasadena ISD Decides Tonight on Its Teachers' Health Insurance",
+   "dek": "Trustees could commit the district to the state TRS-ActiveCare plan for five years this evening \u2014 without the memo saying what employees themselves would pay each month.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Brother_Andre_CHS_Classroom.jpg",
+   "alt": "A classroom (file photograph)",
+   "cap": "A classroom (file photograph). Image: The Canadian Roadgeek, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Pasadena ISD trustees are scheduled to vote Tuesday evening, December 15, on moving employees from the district's self-funded health plan to TRS-ActiveCare, the Teacher Retirement System of Texas programme, starting September 1, 2027. Approval would commit the Houston-area district to the state plan for five years, at an estimated first-year cost to the district of about $17 million.",
+    "Administrators say the district would keep contributing $322 a month for each enrolled employee, and that both bids for fully insured coverage came in above the projected TRS-ActiveCare premiums. But the board memorandum does not state what employees would pay for individual or family coverage \u2014 the figure families most want before the vote \u2014 and premium rates for the coming plan year are not yet finalised.",
+    "The proposal returns nearly three months after the district withdrew a similar switch following employee backlash, when some family premiums were reported to face more than a tripling. KPRC 2 has asked the district to clarify an older proposal page still showing a January 1, 2027 start date, and to publish a side-by-side comparison of current and proposed costs; the board meeting is set for 5:30 p.m."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 15, 2026, and the Houston Standard, Dec. 11, 2026.",
+   "url": "https://www.thehouston.org/news/pasadena-isd-could-vote-on-health-insurance-switch-tuesday-but-new-premium-rates-arent-finalized",
+   "audio": "https://audio.yeepost.com/pasadenaisd17m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pasadenaisd17m.mp3"
+  },
+  "congofibre11000": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "business",
+   "kicker": "CONGO \u00b7 DIGITAL NATION 2030",
+   "title": "11,000 Kilometres of Fibre, Then 5G: Congo Sets Out Its Digital Map to 2030",
+   "dek": "President Tshisekedi used his state of the nation address to promise a fibre backbone linking cities and countryside, with schools, universities and public offices connected first.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Patrick_Chan_demonstrates_one_way_that_the_Fiber_Optic_Sensing_System_is_used_by_bending_a_fiber_with_a_3D_representation_of_the_fiber%E2%80%99s_shape_as_it_bends_%28AFRC2017-0092-04%29.jpg/960px-thumbnail.jpg",
+   "alt": "A fibre-optic strand being demonstrated (file photograph)",
+   "cap": "A fibre-optic strand being demonstrated (file photograph). Image: NASA Armstrong Flight Research Center, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The Democratic Republic of Congo plans to deploy more than 11,000 kilometres of fibre-optic infrastructure under a digital transformation project supported by the World Bank and the French Development Agency, President F\u00e9lix Tshisekedi told parliament on Monday, December 14. He also announced preparations for the commercial introduction of 5G and the development of artificial-intelligence applications adapted to the population's needs.",
+    "The programme, presented under the vision called DRC Digital Nation 2030, goes beyond laying cable: it aims to connect schools, universities and public institutions, digitise administrative services and strengthen digital skills. According to the project implementation unit, it covers all 26 provinces, with ten selected for the initial interventions, and technical completion is expected by December 2029.",
+    "For Congolese families in Houston and across the diaspora, the promise that matters is practical: a connected administration and connected classrooms would change how documents, money and news move between Congo and abroad. The address set the direction and the distances; the test now is the build itself, province by province, over the next four years."
+   ],
+   "src": "Reporting summarized from We Are Tech Africa and Digital Congo, Dec. 15, 2026.",
+   "url": "https://www.wearetech.africa/en/fils-uk/news/tech/drc-fibre-optics-5g-and-ai-felix-tshisekedi-outlines-his-digital-ambitions",
+   "audio": "https://audio.yeepost.com/congofibre11000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congofibre11000.mp3"
+  },
+  "kinshasawater330": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 KINSHASA DAILY LIFE",
+   "title": "330,000 Cubic Metres a Day: Kinshasa's Binza-Ozone Plant Grows, and 153 Kilometres of Pipe Follow",
+   "dek": "New modules at the Binza-Ozone water plant have lifted its production capacity, President Tshisekedi told parliament, alongside work at Ndjili and a new plant at Kamina.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Carrying_water_in_the_bucket.jpg/960px-Carrying_water_in_the_bucket.jpg",
+   "alt": "Carrying water in a bucket (file photograph)",
+   "cap": "Carrying water in a bucket (file photograph). Image: Cedars Grove, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "New modules at Kinshasa's Binza-Ozone drinking-water plant have raised its production capacity to 330,000 cubic metres a day, President F\u00e9lix Tshisekedi told the two chambers of parliament in his state of the nation address on Monday, December 14. The investment is complemented by rehabilitation of the Ndjili plant and the laying of 153 kilometres of pipes, he said.",
+    "Outside the capital, the president pointed to a new drinking-water plant put into service at Kamina, in Haut-Lomami, with a capacity of 7,000 cubic metres a day, and to work under way to improve supply in Kananga, Tshikapa and Mbuji-Mayi. Access to drinking water was presented alongside electricity and digital services among the national development priorities.",
+    "For households in Kinshasa, capacity at the plant is only half the story: what reaches the tap depends on the distribution network the new pipes are meant to strengthen. The figures announced on Monday give families \u2014 and relatives abroad who hear about shortages first \u2014 a concrete measure to watch as the Ndjili rehabilitation and the pipe-laying proceed."
+   ],
+   "src": "Reporting summarized from Digital Congo and ChallengeInfo, Dec. 15, 2026.",
+   "url": "https://www.digitalcongo.org/detail18937-eau-potable-a-kinshasa-binza-ozone-porte-sa-capacite-de-production-a-330-000-m-par-jour",
+   "audio": "https://audio.yeepost.com/kinshasawater330.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasawater330.mp3"
+  },
+  "kenyafuel3": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NAIROBI",
+   "cat": "business",
+   "kicker": "AFRICA BUSINESS \u00b7 KENYA",
+   "title": "Three Shillings Off Petrol, Nearly Twenty-Five Off Kerosene: Kenya Cuts Pump Prices for the Festive Season",
+   "dek": "The energy regulator used the fuel stabilisation fund alongside cheaper imports, bringing Nairobi petrol to 223.96 shillings a litre until mid-January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Roundabout%2C_Nairobi_%2820250805-P1048882%29.jpg/960px-Roundabout%2C_Nairobi_%2820250805-P1048882%29.jpg",
+   "alt": "A roundabout in Nairobi (file photograph)",
+   "cap": "A roundabout in Nairobi (file photograph). Image: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Kenya's Energy and Petroleum Regulatory Authority cut maximum pump prices from Tuesday, December 15, reducing super petrol and diesel by three shillings a litre and kerosene by 24.63 shillings. In Nairobi, petrol now caps at 223.96 shillings a litre, diesel at 224.76 and kerosene at 195.24, with the new rates running until January 14, 2027.",
+    "The government drew on the fuel price stabilisation fund to deliver the cut, applying a subsidy of 2.97 shillings a litre on petrol and 5.24 on diesel, alongside a decline in international oil prices and lower landed costs for imported refined products. No subsidy was applied to kerosene, whose larger fall reflects the import-cost drop directly.",
+    "The relief is modest for motorists but significant for households that cook and light with kerosene, arriving in the busy Christmas and New Year travel season. It also lands against annual inflation reported at 7.6 percent in November, above the central bank's target ceiling, so transport operators and families will be watching whether January's review holds the line."
+   ],
+   "src": "Reporting summarized from Capital FM and TNX Africa, Dec. 15, 2026.",
+   "url": "https://capitalfm.africa/govt-taps-fuel-subsidy-kitty-to-cut-petrol-diesel-prices-by-sh3/",
+   "audio": "https://audio.yeepost.com/kenyafuel3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyafuel3.mp3"
+  },
+  "lormbongomakasi": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGOLESE GOSPEL MUSIC",
+   "title": "'Pesa Ngai Makasi': Maman L'or Mbongo Adds Her Voice to Congo's December Gospel Wave",
+   "dek": "The Congolese gospel singer's new single arrives in a month already crowded with December releases from Mike Kalambay, Christian Mukuna and Deborah Lukalu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gospel_choir_%289179683371%29.jpg/960px-Gospel_choir_%289179683371%29.jpg",
+   "alt": "A gospel choir singing (file photograph)",
+   "cap": "A gospel choir singing (file photograph). Image: Quinn Dombrowski, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Maman L'or Mbongo, the Congolese gospel singer and composer, has released a new single titled 'Pesa ngai Makasi', Gospel Juice reported on Tuesday, December 15, describing her as once again unlocking another new song for the season. The title is a Lingala plea for strength \u2014 'give me strength' \u2014 a theme that sits naturally in the December gospel calendar.",
+    "The release joins a crowded Congolese gospel December: Mike Kalambay's 'Mon Regard' and 'Bisengo Ya Lola', Christian Mukuna's 'Victorieux' and Deborah Lukalu's 'Machozi' have all landed within days of one another, as artists time new music for Christmas services, end-of-year vigils and family gatherings at home and in the diaspora.",
+    "For Houston's Congolese churches and families, these December singles are the soundtrack that travels: played in services, shared in family groups and carried into the new year. 'Pesa ngai Makasi' now takes its place in that rotation, another voice in a month when Congolese gospel is releasing at full pace."
+   ],
+   "src": "Reporting summarized from Gospel Juice, Dec. 15, 2026.",
+   "url": "https://gospeljuice.net/gospel/maman-lor-mbongo-pesa-ngai-makasi/",
+   "audio": "https://audio.yeepost.com/lormbongomakasi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lormbongomakasi.mp3"
+  },
   "greencardlotteryreopen": {
    "time": "8:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 8:00 AM CST",
@@ -37307,6 +37457,12 @@
  },
  "lists": {
   "top": [
+   "congocnsa371",
+   "pasadenaisd17m",
+   "congofibre11000",
+   "kinshasawater330",
+   "kenyafuel3",
+   "lormbongomakasi",
    "greencardlotteryreopen",
    "sugarland95memorial",
    "zimbabweremittances274",
@@ -38986,6 +39142,8 @@
    "envoys"
   ],
   "business": [
+   "kenyafuel3",
+   "congofibre11000",
    "nigeriaexports2725",
    "zimbabweremittances274",
    "barkincyberfragility",
@@ -39206,6 +39364,7 @@
    "ford"
   ],
   "houston": [
+   "pasadenaisd17m",
    "uvaldeiceconstables",
    "sugarland95memorial",
    "tankdelltoygiveaway",
@@ -39429,6 +39588,8 @@
    "foofighters"
   ],
   "world": [
+   "kinshasawater330",
+   "congocnsa371",
    "greencardlotteryreopen",
    "africanyouthsurvey52",
    "iom15601nigerians",
@@ -39969,6 +40130,7 @@
    "rtxspark"
   ],
   "culture": [
+   "lormbongomakasi",
    "lubondoparis10years",
    "tshimankindafuneral",
    "mukunavictorieux",
@@ -41541,6 +41703,12 @@
   "zimbabweremittances274": 1,
   "uvaldeiceconstables": 1,
   "h1benforcement153": 1,
-  "nigeriaexports2725": 1
+  "nigeriaexports2725": 1,
+  "congocnsa371": 1,
+  "pasadenaisd17m": 1,
+  "congofibre11000": 1,
+  "kinshasawater330": 1,
+  "kenyafuel3": 1,
+  "lormbongomakasi": 1
  }
 }
