@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/?story=blanchenoclosure</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00-06:00</news:publication_date>
+      <news:title>No Pause, No Early End: Blanche Tells Immigration Judges They Cannot Close Deportation Cases on Their Own</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstoni45grants130</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00-06:00</news:publication_date>
+      <news:title>$130 Million for First-Time Buyers, $28.5 Million Still Waiting in Four Houston Neighborhoods</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=anser118congo</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00-06:00</news:publication_date>
+      <news:title>From 75 to 118 Projects in a Year: Congo Counts Its Rural Electrification Portfolio Before Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sugarlandgrandparkway</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00-06:00</news:publication_date>
+      <news:title>One Dead in a Rollover That Closed the Grand Parkway Entrance in Sugar Land</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonquilt52</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T20:00:00-06:00</news:publication_date>
+      <news:title>After 52 Years, Houston&#x27;s International Quilt Festival Closes for the Last Time</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/?story=texasicehungerstrike72</loc>
     <news:news>
       <news:publication>
@@ -3244,72 +3299,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T20:00:00-06:00</news:publication_date>
       <news:title>&#x27;We Did Not Choose a Kisii, We Chose a Kenyan&#x27;: Uhuru Campaigns for Matiang&#x27;i in Gusii Country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=kuluna700</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>More Than 700 Detained in One Night in Kinshasa as Police Sweep Targets Kuluna Gangs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=congoushealth900</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Prove It in the Provinces&#x27;: Congo Told $900 Million in U.S. Health Money Hinges on Results</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=gambiamigrants154</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>154 People Stopped in The Gambia on the Migration Route, Most of Them Malian</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=sanantoniouvisa</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>After an ICE Shooting in San Antonio, the Witnesses Ask for U Visas — and Protection From Deportation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=harristrainobject</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>A Train Struck Something Unknown in North Harris County. Deputies Closed the Crossing to Search.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/?story=israelhostagesrally</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T19:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Yes for Change, No for Hatred&#x27;: Hostages Square, a Place of Grief, Celebrates a New Government</news:title>
     </news:news>
   </url>
 </urlset>
