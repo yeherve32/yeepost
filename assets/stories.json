@@ -1,5 +1,180 @@
 {
  "articles": {
+  "congocobalt45": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LUBUMBASHI",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 MINING",
+   "title": "45 Companies, One Fuel File: Congo Holds Copper and Cobalt Exports at Customs",
+   "dek": "A Haut-Katanga customs notice orders exports from 45 mining firms retained until they document their fuel use \u2014 including state miner Gecamines and the state cobalt trader.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mina_de_Mutanda_na_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo.jpg/960px-Mina_de_Mutanda_na_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo.jpg",
+   "alt": "The Mutanda mine in the Democratic Republic of Congo (file photograph)",
+   "cap": "The Mutanda mine in the Democratic Republic of Congo (file photograph). Image: Coordena\u00e7\u00e3o-Geral de Observa\u00e7\u00e3o da Terra/INPE, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Congo's customs authority has ordered exports from 45 mining companies in the southern copper and cobalt belt to be retained over issues relating to their fuel use, according to an official notice dated December 10 and seen by Reuters. The notice, issued in Haut-Katanga province, does not explain in detail what the issues are.",
+    "The affected firms' exports must be held at customs facilities until the companies provide supporting documents to provincial authorities. Companies named include state miner Gecamines, the state-owned cobalt trader Entreprise Generale du Cobalt and several Chinese mining and processing firms. The document does not specify the volume or value of exports affected, or whether any shipments have already been held.",
+    "Congo is the world's largest cobalt producer and its second-largest copper producer, with copper exports hitting a record 1.72 million metric tons in the first half of 2026. The hold lands weeks after Kinshasa suspended cobalt exports from November 30 until further notice, citing oversupply, weak prices and rising inventories. A local customs representative declined to comment, and the mines and finance ministries did not immediately respond."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/world/africa/congo-restricts-exports-45-copper-cobalt-firms-over-fuel-use-2026-12-15/",
+   "audio": "https://audio.yeepost.com/congocobalt45.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocobalt45.mp3"
+  },
+  "kigalielevenpoints": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KIGALI",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 PEACE PROCESS",
+   "title": "Eleven Points Against One Sentence: Kigali Answers Tshisekedi in Public",
+   "dek": "Rwanda's government spokesperson replied to the Congolese president's state-of-the-nation address with an eleven-point fact check \u2014 and a rival count of FDLR repatriations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/An_aerial_of_Kigali_Convention_Center_on_June_19%2C_2019._Photo_by_Emmanuel_Kwizera.jpg/960px-An_aerial_of_Kigali_Convention_Center_on_June_19%2C_2019._Photo_by_Emmanuel_Kwizera.jpg",
+   "alt": "An aerial view of the Kigali Convention Center in Rwanda (file photograph)",
+   "cap": "An aerial view of the Kigali Convention Center, Kigali, Rwanda (file photograph). Image: Emmanuel Kwizera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "President F\u00e9lix Tshisekedi told Congress on Monday that the Democratic Republic of Congo harbours no hostile ambitions towards its neighbours. Rwanda's Office of the Government Spokesperson answered that his statements deserve to be weighed against the facts, The New Times reported on Tuesday, in a seven-post thread of eleven illustrated points published on X on December 14.",
+    "Kigali recalled past remarks it attributes to the president, listed Congolese letters to Arsenal, Paris Saint-Germain, Bayern Munich, the NBA and Formula One over Visit Rwanda partnerships, and cited alleged arbitrary arrests of Rwandan citizens in Kinshasa, at least two deaths in custody, closed airspace for Rwandan civilian flights, and more than 20 cross-border attacks and airspace violations since 2019. These are Kigali's allegations; Kinshasa had not answered the eleven points one by one in the sources consulted by Tuesday midday.",
+    "The sharpest clash is over numbers. Tshisekedi said MONUSCO operations since December 2025 had sent at least 806 people back to Rwanda, including 218 FDLR fighters. Foreign Minister Olivier Nduhungirehe replied that Kinshasa played no role in FDLR repatriation since Goma fell in January 2025 and that not a single FDLR combatant has been disarmed in territory Kinshasa controls since that date \u2014 the count the Washington and Doha mediators will have to settle, five days before MONUSCO's mandate expires on December 20."
+   ],
+   "src": "Reporting summarized from The New Times and Congo Embouteillage, Dec. 15, 2026.",
+   "url": "https://congoembouteillage.substack.com/p/kigali-eleven-slides-against-one",
+   "audio": "https://audio.yeepost.com/kigalielevenpoints.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kigalielevenpoints.mp3"
+  },
+  "hochulsubway350": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "politics",
+   "kicker": "DIASPORA \u00b7 IMMIGRANT SAFETY",
+   "title": "$350 Million for Fare Gates: New York Answers the Killing of Chef Jacky Liang",
+   "dek": "Governor Kathy Hochul announced modern fare gates for 50 more subway stations on Tuesday, saying she was highly motivated by the Brooklyn chef's death.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/New_Fare_Gates_at_Sutphin_Blvd-Archer_Av-JFK_Airport_Station_%2853374640687%29.jpg/960px-New_Fare_Gates_at_Sutphin_Blvd-Archer_Av-JFK_Airport_Station_%2853374640687%29.jpg",
+   "alt": "New fare gates at a New York City subway station (file photograph)",
+   "cap": "New fare gates at Sutphin Blvd\u2013Archer Av\u2013JFK Airport station, New York (file photograph). Image: Metropolitan Transportation Authority, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "New York Governor Kathy Hochul on Tuesday announced $350 million to install modern fare gates at 50 more New York City subway stations, weeks after the fatal beating of 42-year-old Brooklyn chef Liang Jie Cai, known as Jacky, renewed concerns about transit safety. The suspects charged in the attack entered the subway without paying, authorities have said.",
+    "Asked how much Liang's death motivated the announcement, Hochul said she was highly motivated by it and told her team to put money there and speed it up. The funding builds on a $1.1 billion MTA commitment covering 150 stations, expanding the overhaul to 200 stations serving more than 80 percent of daily riders, all completed or under construction by the end of 2029. A pilot of the new gates cut fare evasion by an average of 35 percent across 20 stations, the governor's office said.",
+    "Liang's death triggered protests and renewed fears among Asian Americans. Major transit crime is up 3 percent this year, with 2,072 incidents, according to the NYPD, though it remains at its second-lowest level in 15 years. The announcement came a day after two people were struck in the head with a hammer in separate attacks near Rockefeller Center."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/us/ny-hochul-subway-safety-announcement?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/hochulsubway350.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hochulsubway350.mp3"
+  },
+  "houstonsuburban60": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "More Than 60 Percent of Houston-Area Suburban Districts Are Losing Students",
+   "dek": "A Kinder Institute and Texas 2036 report ties the decline to falling birth rates, fewer newcomers and private-school competition \u2014 with the youngest grades hit hardest.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Canutillo_ISD_bus_in_Dell_City.jpg/960px-Canutillo_ISD_bus_in_Dell_City.jpg",
+   "alt": "A Texas school district bus (file photograph)",
+   "cap": "A Texas school district bus (file photograph). Image: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Houston-area suburban school districts are seeing enrollment growth decrease sharply, according to a report from Rice University's Kinder Institute and the policy group Texas 2036. More than 60 percent of districts are facing some form of enrollment decline.",
+    "The report attributes the drop to declining birth rates, fewer people moving to Texas, and competition from private schools. The decline is concentrated in the youngest grades: about 60 percent of it comes from kindergarten through fifth grade. Suburban schools are adapting by closing campuses and admitting students from outside their boundaries.",
+    "State enrollment data show Texas lost more than 75,000 students last year, a figure that could rise to nearly 140,000 this year. For Houston families weighing districts, campuses and school choice, the numbers signal more closures, boundary changes and open-enrollment offers ahead."
+   ],
+   "src": "Reporting summarized from the Kinder Institute / Texas 2036 report via Houston coverage, Dec. 14\u201315, 2026.",
+   "url": "https://3minuteread.com/news/686e9a63-62b9-4747-a5f4-7a9bf7655e21",
+   "audio": "https://audio.yeepost.com/houstonsuburban60.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonsuburban60.mp3"
+  },
+  "nigeriavoters100": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ABUJA",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 ELECTIONS",
+   "title": "100.6 Million Names, 4 Million Struck Off: Nigeria Hands Parties Its Final Voter Register",
+   "dek": "INEC presented the verified register for the 2027 elections on Tuesday, removing duplicates and fabricated entries \u2014 and deferring a full revalidation until after the polls.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voter_Registration_totals_by_Nigerian_state_%28January_2023%29.png/960px-Voter_Registration_totals_by_Nigerian_state_%28January_2023%29.png",
+   "alt": "Map of voter registration totals by Nigerian state (file image)",
+   "cap": "Voter registration totals by Nigerian state, January 2023 (file image). Image: Watercheetah99, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Nigeria's Independent National Electoral Commission on Tuesday presented political parties with the final verified register of 100,679,324 voters for the 2027 general elections. Chairman Joash Amupitan said the commission removed 4,026,443 invalid names, bringing the register down from a preliminary 103,428,715, with eligible voters who had been omitted validated and restored.",
+    "The clean-up removed 2,416,910 names from the historical register covering 2011 to 2023 and 1,608,660 from the current registration exercise, addressing duplicate registrations, photograph registrations and keyboard-stroke names. Details of the removed names were published polling unit by polling unit. The final register counts 52,102,801 female and 48,576,523 male voters.",
+    "Amupitan said INEC has deferred its planned nationwide voter revalidation until after the 2027 elections, warning that an independent audit now could disrupt the electoral timetable. The notice of poll is scheduled for December 29, with presidential and National Assembly elections on January 16, 2027."
+   ],
+   "src": "Reporting summarized from The Heron, ThisTimes and ThisAge, Dec. 15, 2026.",
+   "url": "https://theheron.ng/news/politics/2027-inec-gives-parties-final-register-of-100-6m-voters/",
+   "audio": "https://audio.yeepost.com/nigeriavoters100.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriavoters100.mp3"
+  },
+  "dangotecameroon40": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LIMBE",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 ENERGY",
+   "title": "First Tanker Unloaded: Dangote Begins Supplying 40 Percent of Cameroon's Fuel",
+   "dek": "The M/T Scala's 30,000 tons of gasoline finish unloading in Limbe on Tuesday, opening a 30-month deal between Sonara, Dangote and MRS.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Oil_Products_Tanker_MP_MR_Tanker_2_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2023_01.jpg/960px-Oil_Products_Tanker_MP_MR_Tanker_2_at_BP_Oil_Refinery_Jetty%2C_Kwinana%2C_October_2023_01.jpg",
+   "alt": "An oil products tanker at a refinery jetty (file photograph)",
+   "cap": "An oil products tanker at a refinery jetty (file photograph). Image: Calistemon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Nigeria's Dangote refinery has delivered its first shipment of gasoline to Cameroon under a 30-month agreement covering about 40 percent of the country's demand for refined petroleum products. The tanker M/T Scala arrived in Limbe on December 7 with 30,000 metric tons of premium gasoline, and state refiner Sonara expected unloading to finish on Tuesday, December 15.",
+    "The shipment opens a three-party agreement Sonara signed with Dangote and MRS Holding in Lagos on October 22. Sonara accounts for an estimated 80 percent of Cameroon's domestic fuel supply, and the contract covers half of that share: about 40,000 metric tons of diesel, 30,000 to 35,000 tons of gasoline and 15,000 tons of jet fuel on a recurring cycle, with the next gasoline shipment expected in January 2027.",
+    "Financing combines back-to-back letters of credit with a CFA 124 billion Islamic facility from the International Islamic Trade Finance Corporation. Cameroonian media estimate the first shipment may save the government CFA 1.4 billion against international traders' December terms, though the detailed pricing has not been made public."
+   ],
+   "src": "Reporting summarized from Business in Cameroon and Newswire Cameroon, Dec. 15, 2026.",
+   "url": "https://www.businessincameroon.com/energy/1512-17395-nigeria-s-dangote-to-supply-40-of-cameroon-s-fuel-needs-under-30-month-deal",
+   "audio": "https://audio.yeepost.com/dangotecameroon40.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dangotecameroon40.mp3"
+  },
+  "prisonerswap500": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 15, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KYIV",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 UKRAINE WAR",
+   "title": "500 for 500: Russia and Ukraine Begin the Biggest Prisoner Swap of the War",
+   "dek": "The first wave of a 3,404-prisoner exchange crossed the Belarus border on Tuesday, some men held since 2022.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Soldiers_raising_the_flag_of_the_100th_Mechanized_Brigade.jpg/960px-Soldiers_raising_the_flag_of_the_100th_Mechanized_Brigade.jpg",
+   "alt": "Ukrainian soldiers raising their brigade flag (file photograph)",
+   "cap": "Ukrainian soldiers raising the flag of the 100th Mechanized Brigade (file photograph). Image: 100th Mechanized Brigade, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Russia and Ukraine exchanged hundreds of prisoners on Tuesday in the first wave of what is expected to be the biggest swap of the war. President Volodymyr Zelensky said 500 Ukrainian soldiers had returned home, some seriously ill or severely wounded and some held since 2022; Russia's Defense Ministry confirmed 500 Russian troops returned in exchange.",
+    "The exchange at the Ukraine-Belarus border took many hours in freezing conditions, the 78th of the war. The youngest released soldier is 27 and the oldest 62, Ukraine's prisoner-of-war headquarters said, and the freed men will go to medical centers for examinations, treatment and rehabilitation.",
+    "President Donald Trump announced the exchange on Friday after a call with President Vladimir Putin, saying 3,404 prisoners \u2014 1,702 from each country \u2014 will be allowed to return home under the Abu Dhabi negotiations. The swap is the only tangible success so far of last month's U.S.-Russia-Ukraine talks in the United Arab Emirates, with no real progress since on ending the war itself."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/europe/russia-ukraine-prisoner-swap-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/prisonerswap500.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/prisonerswap500.mp3"
+  },
   "somaliatps18": {
    "time": "10:00 AM CST",
    "stamp": "Dec 15, 2026 \u00b7 10:00 AM CST",
@@ -37607,6 +37782,13 @@
  },
  "lists": {
   "top": [
+   "congocobalt45",
+   "kigalielevenpoints",
+   "hochulsubway350",
+   "houstonsuburban60",
+   "nigeriavoters100",
+   "dangotecameroon40",
+   "prisonerswap500",
    "somaliatps18",
    "applemacminihouston",
    "ensemble50houston",
@@ -39000,6 +39182,7 @@
    "scotus"
   ],
   "politics": [
+   "hochulsubway350",
    "somaliatps18",
    "h1benforcement153",
    "goplameduckchaos",
@@ -39299,6 +39482,8 @@
    "envoys"
   ],
   "business": [
+   "dangotecameroon40",
+   "congocobalt45",
    "africastablecoins492",
    "applemacminihouston",
    "kenyafuel3",
@@ -39523,6 +39708,7 @@
    "ford"
   ],
   "houston": [
+   "houstonsuburban60",
    "pasadenaisd17m",
    "uvaldeiceconstables",
    "sugarland95memorial",
@@ -39747,6 +39933,9 @@
    "foofighters"
   ],
   "world": [
+   "prisonerswap500",
+   "nigeriavoters100",
+   "kigalielevenpoints",
    "jfkplanescollide",
    "kinshasawater330",
    "congocnsa371",
@@ -41877,6 +42066,13 @@
   "ensemble50houston": 1,
   "davidotoyemokole": 1,
   "africastablecoins492": 1,
-  "jfkplanescollide": 1
+  "jfkplanescollide": 1,
+  "congocobalt45": 1,
+  "kigalielevenpoints": 1,
+  "hochulsubway350": 1,
+  "houstonsuburban60": 1,
+  "nigeriavoters100": 1,
+  "dangotecameroon40": 1,
+  "prisonerswap500": 1
  }
 }
