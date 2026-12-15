@@ -1,5 +1,180 @@
 {
  "articles": {
+  "texasicehunger4": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "CONROE",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 IMMIGRATION",
+   "title": "Four Texas Detention Centers, One Refusal to Eat: Detainees Report Hunger Strikes ICE Says Are Not Happening",
+   "dek": "Letters from Pearsall describe worms in food and mold in showers; a Houston advocacy group says more than 100 women began striking in Conroe on Dec. 3. ICE denies any hunger strike exists.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Downtown_Conroe_2_Wiki.jpg/960px-Downtown_Conroe_2_Wiki.jpg",
+   "alt": "Downtown Conroe, Texas, home to the Montgomery Processing Center (file photograph)",
+   "cap": "Downtown Conroe, Texas (file photograph). Image: Renelibrary, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Immigrants held in detention centers across Texas report they are on hunger strike over conditions they describe as inhumane \u2014 poor medical care, unsanitary dorms, rotting food and dirty water \u2014 according to advocates and letters written by the detainees, The Texas Tribune reported Tuesday. People at the South Texas ICE Processing Center in Pearsall wrote to news outlets and Democratic elected officials describing worms in the food and mold in the showers.",
+    "Advocates say detainees at the El Paso Processing Center, the Montgomery Processing Center in Conroe, north of Houston, and the T. Don Hutto Detention Center in Taylor have also taken part. Immigrating Youth Texas, a Houston-based advocacy group in contact with detainees in Conroe, said more than 100 women began a hunger strike there on Dec. 3. The Tribune could not independently confirm how many people are striking; the Detention Watch Network estimates about 1,000 detainees nationwide have participated since at least late November.",
+    "An unnamed ICE spokesperson said there are no hunger strikes at the facilities and called allegations of substandard conditions false. GEO Group, which operates the Conroe and Pearsall centers, referred questions to ICE and said it strongly refutes the allegations. A December Government Accountability Office report found ICE has scaled back detention inspections and reduced facility standards without studying the effect on medical care."
+   ],
+   "src": "Reporting summarized from The Texas Tribune via San Antonio Current, Dec. 15, 2026.",
+   "url": "https://www.sacurrent.com/news/texas-news/detainees-report-hunger-strikes-at-four-texas-ice-facilities-over-living-conditions/",
+   "audio": "https://audio.yeepost.com/texasicehunger4.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasicehunger4.mp3"
+  },
+  "congoebola50": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "BENI",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EBOLA",
+   "title": "One in Two: Congo's Ebola Fatality Rate Reaches 50 Percent as Cases Pass 13,278",
+   "dek": "Health ministry figures through Sunday count 6,635 deaths. In Mandima health zone alone, authorities report 781 cases and 511 deaths, while fighting keeps cutting into the response.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Map_of_the_2026_Ebola_epidemic_by_health_zone.svg/960px-Map_of_the_2026_Ebola_epidemic_by_health_zone.svg.png",
+   "alt": "Map of the 2026 Ebola epidemic in the Democratic Republic of Congo by health zone",
+   "cap": "Map of the 2026 Ebola epidemic by health zone. Image: Chaotic Enby and GRID3, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The case fatality rate in the Ebola outbreak in the Democratic Republic of Congo has reached 50 percent, Reuters reported Tuesday. As of Sunday, the latest date for which data is available, at least 13,278 cases and 6,635 deaths had been recorded, according to the country's Ministry of Public Health, Hygiene and Social Welfare.",
+    "Most new cases are concentrated in Ituri and North Kivu, accounting for 98.5 percent of new infections, the ministry said. In the Mandima health zone of Ituri, local health authorities reported Tuesday 781 confirmed cases and 511 deaths since the start of the outbreak, according to Actualit\u00e9.cd.",
+    "The response remains hampered by armed conflict in the east, including last week's fighting around the Plaine Savo displacement camp in Ituri, where Doctors Without Borders said a health post was attacked and two patients died after they could not be transferred. The World Health Organization has called for a six-month humanitarian truce so teams can reach affected communities."
+   ],
+   "src": "Reporting summarized from Reuters and Actualit\u00e9.cd, Dec. 15, 2026.",
+   "url": "https://ktbb.com/post/?p=1569168",
+   "audio": "https://audio.yeepost.com/congoebola50.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoebola50.mp3"
+  },
+  "sarapeloophole": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 SOUTH AFRICA",
+   "title": "'I Thought She Consented' Is No Longer a Shield: South Africa's Top Court Strikes Down the Rape Law Loophole",
+   "dek": "The Constitutional Court ruled parts of the law unconstitutional for letting accused men avoid conviction on a claimed belief in consent, and gave Parliament two years to fix the statute.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg/960px-Constitutional_Court%2C_Constitution_Hill%2C_Johannesburg10.jpg",
+   "alt": "The Constitutional Court at Constitution Hill, Johannesburg, South Africa (file photograph)",
+   "cap": "The Constitutional Court at Constitution Hill, Johannesburg (file photograph). Image: Olaniyan Olushola, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "South Africa's Constitutional Court ruled on Tuesday that parts of the country's rape law were unconstitutional because they let perpetrators avoid conviction based on a belief that a victim had consented to sex, Reuters reported. The judgment strengthens protections for rape survivors, partially upholding a 2024 High Court ruling that had struck down sections of the criminal law for allowing the loophole.",
+    "The case was brought by The Embrace Project, an organization campaigning against gender-based violence, and a rape survivor whose alleged attacker was acquitted after prosecutors failed to prove beyond reasonable doubt that he knew she had not consented.",
+    "The ruling addresses a major obstacle to prosecuting sexual violence in a country where rape and gender-based violence remain widespread: police recorded 9,908 rape cases in the second quarter of this year, down 2.4 percent from a year earlier. The judgment leaves Parliament two years to address the shortcomings in the law."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/world/africa/south-africas-top-court-strikes-down-rape-law-loophole-over-consent-2026-12-15/",
+   "audio": "https://audio.yeepost.com/sarapeloophole.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sarapeloophole.mp3"
+  },
+  "naira34best": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "LAGOS",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA",
+   "title": "Up 3.4 Percent in a Year of Falls: The Naira Is Africa's Best-Performing Currency of 2026",
+   "dek": "BusinessDay's analysis of Mansa Markets data puts the naira ahead of Zambia's kwacha, even as year-end dollar demand and falling reserves press it back toward 1,515 on the parallel market.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lagos_Island_City_Scape.jpg/960px-Lagos_Island_City_Scape.jpg",
+   "alt": "Lagos Island cityscape, Nigeria (file photograph)",
+   "cap": "Lagos Island, Nigeria (file photograph). Image: Jamie Tubers, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Nigeria's naira has overtaken Zambia's kwacha to become Africa's best-performing currency against the US dollar in 2026, according to exchange-rate data analysed by BusinessDay. The naira appreciated 3.4 percent between Jan. 2 and Dec. 15, ahead of the kwacha's 1.9 percent gain, in a comparison of 15 African currencies using Mansa Markets data.",
+    "The naira began the year near 1,445 to the dollar and traded around 1,397 on Tuesday, while Zambia's kwacha strengthened from 22.25 to 21.84. Most other African currencies lost ground over the period: Ghana's cedi fell 12.6 percent and Uganda's shilling 12.7 percent, among the steepest declines.",
+    "The year-end picture is tighter. Central Bank of Nigeria data show the naira weakening for nine consecutive trading days as reserves fell from $55.22 billion in October to $52.44 billion on Dec. 11, and parallel-market rates have slipped back above 1,500 to the dollar under festive-season import demand and positioning ahead of the 2027 elections."
+   ],
+   "src": "Reporting summarized from BusinessDay via The African Desk, Dec. 15, 2026.",
+   "url": "https://theafricandesk.com/2026/12/15/naira-overtakes-zambias-kwacha-as-africas-best-performing-currency-in-2026/",
+   "audio": "https://audio.yeepost.com/naira34best.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/naira34best.mp3"
+  },
+  "sainflation54": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "JOHANNESBURG",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 SOUTH AFRICA",
+   "title": "Inflation at 5.4 Percent, Rand Holding at 17.60: South Africa's Rate Path Splits the Economists",
+   "dek": "November consumer inflation accelerated on transport costs and fuel prices, leaving markets divided over whether the central bank hikes again in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Pretoria_%28ZA%29%2C_Palmen_--_2024_--_1658.jpg/960px-Pretoria_%28ZA%29%2C_Palmen_--_2024_--_1658.jpg",
+   "alt": "Palm trees in Pretoria, South Africa (file photograph)",
+   "cap": "Pretoria, South Africa (file photograph). Image: German photographer, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "The South African rand was steady on Tuesday as markets assessed an acceleration in inflation that left economists divided over the outlook for interest rates next year, Reuters reported. At 12:19 GMT the rand traded at 17.6050 against the dollar, a whisker away from its previous close.",
+    "Headline consumer inflation rose to 5.4 percent year on year in November, driven primarily by higher transport costs amid elevated fuel prices. The central bank held its policy rate in a split decision last month, with its governor saying monetary policy was sufficiently tight following two rate hikes since the outbreak of the Iran war.",
+    "Economists remain divided on the outlook, some expecting a 25-basis-point hike in January and others seeing no further increases. Attention now turns to November producer inflation figures due Thursday, expected to rise slightly to 8.2 percent from 8.1 percent in October. On the Johannesburg Stock Exchange, the Top-40 index was down 0.5 percent."
+   ],
+   "src": "Reporting summarized from Reuters via CNBC Africa, Dec. 15, 2026.",
+   "url": "https://cnbc.africa/2026/south-african-rand-steady-as-inflation-clouds-rate-outlook",
+   "audio": "https://audio.yeepost.com/sainflation54.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sainflation54.mp3"
+  },
+  "metlifebreach27": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "NEW YORK",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CYBERSECURITY",
+   "title": "Detected Nov. 18, Disclosed Dec. 15: MetLife Confirms Data Exposed in Its U.S. Group Benefits Portals",
+   "dek": "The insurer's SEC filing says certain customer data was exposed and systems were offline less than a day, but it has not said what data or how many people are affected.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/MetLife_Building_September_2024.jpg/960px-MetLife_Building_September_2024.jpg",
+   "alt": "The MetLife Building in New York (file photograph)",
+   "cap": "The MetLife Building, New York (file photograph). Image: Kidfly182, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "MetLife confirmed on Tuesday that a cyberattack exposed information in its U.S. group benefits portals, the websites where people covered through employer plans manage health, dental and other insurance coverage, TechCrunch reported. In a filing with the Securities and Exchange Commission, the insurer said it identified the security event on Nov. 18 and took certain systems offline for less than a day.",
+    "MetLife said it brought in outside forensic experts, notified law enforcement and added security measures, and that the portals are operational and stable with no impact on its ability to pay claims. It said it is not aware of any fraudulent or attempted misuse of the data and does not expect a material impact on its finances.",
+    "What the filing does not say is what kind of data was exposed or how many people may be affected. MetLife said it will notify affected customers and regulators as required by law. The disclosure is the latest in a wave of breaches hitting financial services and benefits firms this month, following Principal Financial's December incident."
+   ],
+   "src": "Reporting summarized from TechCrunch and MetLife's SEC Form 8-K, Dec. 15, 2026.",
+   "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+   "audio": "https://audio.yeepost.com/metlifebreach27.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/metlifebreach27.mp3"
+  },
+  "sundownslegacy": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "PRETORIA",
+   "cat": "sports",
+   "kicker": "SPORTS \u00b7 AFRICA",
+   "title": "'A Legacy for Generations': Sundowns Coach Cardoso Relishes the PSG Final Nobody Expected",
+   "dek": "Mamelodi Sundowns beat Palmeiras on penalties to reach Wednesday's FIFA Intercontinental Cup final against Paris Saint-Germain, and their coach is embracing the upset chance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Soccer_City_Stadium%2C_Johannesburg%2C_South_Africa_%284690804881%29.jpg/960px-Soccer_City_Stadium%2C_Johannesburg%2C_South_Africa_%284690804881%29.jpg",
+   "alt": "Soccer City Stadium, Johannesburg, South Africa (file photograph)",
+   "cap": "Soccer City Stadium, Johannesburg (file photograph). Image: NASA Goddard Space Flight Center, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "Mamelodi Sundowns coach Miguel Cardoso is relishing the opportunity to create an upset that will be spoken about for generations when his side faces Paris Saint-Germain in the FIFA Intercontinental Cup final on Wednesday, Reuters reported on Tuesday.",
+    "South Africa's Sundowns showed their steel when they edged Brazilian side Palmeiras on penalties to reach the final, a result that puts an African club one win from a world title against the European champions.",
+    "For Cardoso, the framing is simple: a legacy for generations is on offer. Sundowns now carry South African and continental hopes into Wednesday's final against one of the richest squads in world football."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/sports/soccer/sundowns-can-leave-legacy-generations-says-coach-cardoso-2026-12-15/",
+   "audio": "https://audio.yeepost.com/sundownslegacy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sundownslegacy.mp3"
+  },
   "tunisiaghannouchi30": {
    "time": "12:00 PM CST",
    "stamp": "Dec 15, 2026 \u00b7 12:00 PM CST",
@@ -37957,6 +38132,13 @@
  },
  "lists": {
   "top": [
+   "texasicehunger4",
+   "congoebola50",
+   "sarapeloophole",
+   "naira34best",
+   "sainflation54",
+   "metlifebreach27",
+   "sundownslegacy",
    "tunisiaghannouchi30",
    "aliefisd30years",
    "lonestarhinojosa",
@@ -39665,6 +39847,9 @@
    "envoys"
   ],
   "business": [
+   "metlifebreach27",
+   "sainflation54",
+   "naira34best",
    "flutterwavehk10b",
    "angolaqatar275",
    "ethiopiabond9846",
@@ -39894,6 +40079,7 @@
    "ford"
   ],
   "houston": [
+   "texasicehunger4",
    "aliefisd30years",
    "houstonsuburban60",
    "pasadenaisd17m",
@@ -40120,6 +40306,8 @@
    "foofighters"
   ],
   "world": [
+   "sarapeloophole",
+   "congoebola50",
    "tunisiaghannouchi30",
    "kenyavoters2544",
    "prisonerswap500",
@@ -40601,6 +40789,7 @@
    "world1"
   ],
   "sports": [
+   "sundownslegacy",
    "rocketsknicks113",
    "comets2027schedule",
    "drcwomenhandball4th",
@@ -42269,6 +42458,13 @@
   "ethiopiabond9846": 1,
   "angolaqatar275": 1,
   "flutterwavehk10b": 1,
-  "tunisiaghannouchi30": 1
+  "tunisiaghannouchi30": 1,
+  "texasicehunger4": 1,
+  "congoebola50": 1,
+  "sarapeloophole": 1,
+  "naira34best": 1,
+  "sainflation54": 1,
+  "metlifebreach27": 1,
+  "sundownslegacy": 1
  }
 }
