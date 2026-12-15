@@ -1,5 +1,161 @@
 {
  "articles": {
+  "texasicehungerstrike72": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "TEXAS",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 ICE Detention \u00b7 Texas",
+   "title": "Seventy-Two Hours Without Food: Detainees at a Texas ICE Center Plead for Help From the Windows",
+   "dek": "Immigrants held at a Texas detention center have refused food for more than three days over shortages, suspended medical care and alleged mistreatment, Univision reported Monday \u2014 with no official statement yet from the agency.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Rolls_of_razor_barbed_wire_fence_at_a_prison_correctional_facility.jpg/960px-Rolls_of_razor_barbed_wire_fence_at_a_prison_correctional_facility.jpg",
+   "alt": "Razor wire on a correctional facility fence (file photograph)",
+   "cap": "Razor wire at a correctional facility (file photograph). Photograph: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Immigrants in ICE custody at a Texas detention center have been on hunger strike for more than 72 hours, N+ Univision reported on Monday, displaying signs pleading for help from the windows while families report cuts to visits and phone calls.",
+    "The protest is over food shortages, the suspension of medical treatment and alleged mistreatment inside the center, according to the report. The federal agency had issued no official statement on the protest at the time Univision reported it around midday Central.",
+    "The Texas action comes as hunger strikes spread through immigration jails: advocates say strikes have run at at least eight ICE detention centers since late November, including El Paso, the Montgomery Processing Center near Houston, and the South Texas center, where an estimated 600 people began refusing food on December 9. ICE has denied that strikes are occurring and called allegations of poor conditions false.",
+    "For Houston families with a relative inside, the practical questions are immediate: whether visits and calls are still being allowed, whether medical care is being provided, and who is documenting each refusal of food. Families should keep names, A-numbers, dates and every answer they are given in writing, and get an immigration lawyer involved early rather than waiting for the agency to speak."
+   ],
+   "src": "Reporting summarized from N+ Univision, Dec. 14, 2026, and Detention Watch Network accounts of strikes at other centers.",
+   "url": "https://www.youtube.com/watch?v=Ari3B8O0N98",
+   "audio": "https://audio.yeepost.com/texasicehungerstrike72.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasicehungerstrike72.mp3"
+  },
+  "cbphome3000santa": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "Diaspora Practical \u00b7 Self-Deportation \u00b7 CBP Home",
+   "title": "Santa in a Tactical Vest: ICE Pushes a $3,000 Exit Bonus for Leaving Through the CBP Home App",
+   "dek": "A Christmas-themed ICE post urges people without legal status to get on the 'Nice List' by self-deporting \u2014 with free travel and $3,000 paid only after arrival is confirmed, and no change to the re-entry bars.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Commercial_Airplane_Wing_%28Starboard_side%29.jpg/960px-Commercial_Airplane_Wing_%28Starboard_side%29.jpg",
+   "alt": "A commercial airplane wing seen from a passenger window (file photograph)",
+   "cap": "An airplane wing in flight (file photograph). Photograph: Tmeers91, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "U.S. Immigration and Customs Enforcement rolled out a holiday-themed push on Sunday, urging people in the country without legal status to leave voluntarily through the Department of Homeland Security's CBP Home app, which now offers a $3,000 self-deportation payout, Fox News reported.",
+    "A banner on the DHS website says CBP Home is now granting an exit bonus of $3,000 to those who self-deport. The stipend is disbursed only after participants confirm through the app that their return is complete, on top of cost-free travel, help obtaining travel documents, and forgiveness of failure-to-depart fines. Departure is targeted within about 21 days of approval, and DHS says the program is open to people without criminal cases, with no deadline to apply.",
+    "The amount is not new: DHS tripled the payment to $3,000 as a holiday offer in December 2025, set it at $2,600 in January 2026, and now lists $3,000 again without saying when it rose or whether it is time-limited. The department has not published how many people have actually received the payment.",
+    "What the Christmas post does not mention matters most for diaspora families: leaving does not erase unlawful-presence bars. Someone who accrued more than 180 days but less than a year without status and then leaves can face a three-year bar on returning; a year or more can mean ten years \u2014 whether they left on their own or were deported. Anyone weighing the offer should take immigration legal advice first, in writing, before registering in the app."
+   ],
+   "src": "Reporting summarized from Fox News and the Department of Homeland Security CBP Home program page, Dec. 13\u201314, 2026.",
+   "url": "https://foxnews.com/politics/ice-posts-christmas-themed-message-illegal-immigrants-nice-list",
+   "audio": "https://audio.yeepost.com/cbphome3000santa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cbphome3000santa.mp3"
+  },
+  "popeafricancardinals7": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ROME",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Faith \u00b7 Vatican",
+   "title": "Two African Archbishops Among Pope Leo's First Seven Cardinals",
+   "dek": "Jos\u00e9 Manuel Imbamba of Saurimo, Angola, and Tesfaye Tadesse Gebresilasie of Addis Ababa, Ethiopia, will receive red hats on February 22 \u2014 the first cardinals of Leo XIV's pontificate.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+   "alt": "St Peter's Basilica in Vatican City (file photograph)",
+   "cap": "St Peter's Basilica, Vatican City (file photograph). Photograph: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Pope Leo XIV on Sunday announced his first new cardinals, adding seven new 'princes' of the church to the group that will eventually elect his successor, the Associated Press reported. He will create them at a consistory on February 22, 2027.",
+    "Two of the seven are African: Archbishop Jos\u00e9 Manuel Imbamba of Saurimo, Angola, who hosted Leo during the pope's four-nation Africa trip in April, and Archbishop Tesfaye Tadesse Gebresilasie of Addis Ababa, Ethiopia, head of the Ethiopian Catholic Church. The others are Filippo Iannone, the Vatican's bishops' prefect; Laurent Ulrich of Paris; Richard Moth of Westminster; Dra\u017een Kutle\u0161a of Zagreb; and Ronald Hicks of New York.",
+    "When the seven are created in February, the number of cardinal electors will stand at 122. The list includes no one from Asia, Latin America or Oceania, a point noted by Catholic commentators.",
+    "For African Catholics in Houston and across the diaspora, the appointments put Angola and Ethiopia at the table where the next pope will be chosen \u2014 another sign of how central Africa's growing church has become to Rome's future."
+   ],
+   "src": "Reporting summarized from the Associated Press and CNN, Dec. 13\u201314, 2026.",
+   "url": "https://www.cnn.com/2026/12/13/world/pope-leo-names-cardinals-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/popeafricancardinals7.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/popeafricancardinals7.mp3"
+  },
+  "texasmeta105billion": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "AUSTIN",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Families \u00b7 Social Media",
+   "title": "Two Hours a Day, Locked at Midnight: Texas Wins $1.05 Billion From Meta Over Teen Safety",
+   "dek": "Attorney General Ken Paxton's settlement forces Facebook and Instagram to limit Texas teens by default, silence notifications overnight and in school, and pay $525 million into youth programs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Black_smartphone_in_hand_%28Unsplash%29.jpg/960px-Black_smartphone_in_hand_%28Unsplash%29.jpg",
+   "alt": "A smartphone held in a hand (file photograph)",
+   "cap": "A smartphone in hand (file photograph). Photograph: Dennis Cort\u00e9s, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Attorney General Ken Paxton has secured a settlement worth over $1 billion with Meta Platforms, the parent company of Facebook, Instagram and WhatsApp, his office announced Monday, resolving an investigation into Meta's misrepresentations about the safety of its platforms for children.",
+    "Meta will pay Texas a guaranteed $1.05 billion, plus up to $285 million more when Texas holds the other major social media companies to the same standard. Half of the guaranteed payment, $525 million, will go to programs addressing the harms of excessive social media use, including the 988 Suicide and Crisis Lifeline, youth mental health, digital literacy and after-school programs.",
+    "The settlement forces Meta to change how its platforms work for Texas teens: a default two-hour daily limit across Facebook and Instagram, a midnight-to-6 a.m. lockout except for messages, and notifications silenced overnight and during the school day. The limits tighten to one hour per app and a 10 p.m.-to-7 a.m. lockout once Meta's major competitors are bound by the same rules. Meta must also use robust age assurance, hide like counts from teens by default, and ban cosmetic-surgery filters for teen users.",
+    "Texas declined to join a multistate settlement between Meta and other states, negotiating its own deal instead. For Houston parents, the practical change is coming to their children's phones by default \u2014 loosening the limits will require parental approval."
+   ],
+   "src": "Reporting summarized from the Office of the Texas Attorney General, Dec. 14, 2026.",
+   "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-signs-avc-finalizing-settlement-over-1-billion-and-securing-industry",
+   "audio": "https://audio.yeepost.com/texasmeta105billion.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasmeta105billion.mp3"
+  },
+  "burkinazongotrial2027": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "OUAGADOUGOU",
+   "cat": "world",
+   "kicker": "Africa \u00b7 Press Freedom \u00b7 Burkina Faso",
+   "title": "Twenty-Eight Years On: Burkina Faso Will Try Three Men Over Journalist Norbert Zongo's Killing",
+   "dek": "The prosecutor says the 1998 investigation is definitively closed and a trial is expected by early 2027 \u2014 including Paul Fran\u00e7ois Compaor\u00e9, brother of the former president, charged with incitement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Echangeur_du_Nord_%2C_Ouagadougou%2C_Burkina_Faso.jpg/960px-Echangeur_du_Nord_%2C_Ouagadougou%2C_Burkina_Faso.jpg",
+   "alt": "The \u00c9changeur du Nord interchange in Ouagadougou, Burkina Faso (file photograph)",
+   "cap": "Ouagadougou, Burkina Faso (file photograph). Photograph: Dakissaga Abdoul Phataho, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "Burkina Faso will put three men on trial over the 1998 deaths of investigative journalist Norbert Zongo and three companions, the national prosecutor said on Monday, closing an investigation that has run for 28 years and clearing the way for a hearing early next year.",
+    "Bakouli Blaise Bazi\u00e9, state prosecutor at the Ouaga I High Court, said in a statement dated December 13 that the Court of Cassation ruled on December 4 that appeals by two of the accused were inadmissible. The Ouagadougou Court of Appeal had already upheld the order sending the three for trial on July 30, 2026, and the trial is expected no later than the first quarter of 2027. No hearing date has been set, and an accused who does not appear may be tried in absentia.",
+    "Wanga Christophe Kombac\u00e9r\u00e9 is charged with assassination and intentional destruction of property, Banagoulo Yaro with complicity, and Paul Fran\u00e7ois Compaor\u00e9 \u2014 brother of former president Blaise Compaor\u00e9 \u2014 with incitement to assassination. None of the three has been convicted, and the charges remain allegations to be tested at trial.",
+    "Zongo, Blaise Ilboudo, Yembi Ernest Zongo and Abdoulaye Niki\u00e9ma were found dead near Sapouy on December 13, 1998. For journalists across Africa and its diaspora, the case has stood for a generation as the test of whether a reporter's killing can ever reach a courtroom."
+   ],
+   "src": "Reporting summarized from the Ouaga I prosecutor's statement of Dec. 13, 2026, via Africanews and regional outlets, Dec. 14, 2026.",
+   "url": "https://qncnews.com/2026/12/14/burkina-faso-to-try-three-men-over-1998-deaths-of-journalist-norbert-zongo/",
+   "audio": "https://audio.yeepost.com/burkinazongotrial2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burkinazongotrial2027.mp3"
+  },
+  "houstonfreezewarningdec15": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 14, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "Houston & Texas \u00b7 Weather Tonight",
+   "title": "Freeze Warning From Midnight: Southeast Texas Falls to 28 While Houston Holds Near 35",
+   "dek": "The National Weather Service warns areas north of I-10, excluding Harris County, from midnight to 8 a.m. Tuesday \u2014 protect pipes and plants, and expect near-freezing suburbs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Frozen_grass_in_the_early_morning.jpg/960px-Frozen_grass_in_the_early_morning.jpg",
+   "alt": "Frozen grass in the early morning (file photograph)",
+   "cap": "Frozen grass at dawn (file photograph). Photograph: Thoth1122, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 14, 2026",
+   "body": [
+    "A Freeze Warning is in effect for areas generally north of I-10, excluding Harris County, from midnight tonight to 8 a.m. Tuesday, the National Weather Service in Houston/Galveston said Monday, upgrading an earlier Freeze Watch as radiational cooling conditions lined up.",
+    "Sub-freezing temperatures as low as 28 are expected across a portion of southeast Texas, including Montgomery, Waller, Walker, Liberty and neighboring counties. Frost and freeze conditions could kill crops and sensitive vegetation and damage unprotected outdoor plumbing.",
+    "Houston itself is forecast to stay just above the mark, with a low around 35 under mostly clear skies and northwest winds gusting to 25 mph \u2014 but forecasters warn near-freezing temperatures will still be possible in suburban areas, and another light freeze is possible Wednesday morning over roughly the same areas.",
+    "Tonight is the night to cover tender plants, wrap exposed pipes and outdoor faucets, and bring pets inside \u2014 especially north of I-10, where the warning runs until 8 a.m. Tuesday."
+   ],
+   "src": "Reporting summarized from the National Weather Service Houston/Galveston forecast discussion and Freeze Warning, Dec. 14, 2026.",
+   "url": "https://wxd.app/office/HGX?show=following",
+   "audio": "https://audio.yeepost.com/houstonfreezewarningdec15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonfreezewarningdec15.mp3"
+  },
   "refugeegreencardvi": {
    "time": "6:00 PM CST",
    "stamp": "Dec 14, 2026 \u00b7 6:00 PM CST",
@@ -35331,6 +35487,12 @@
  },
  "lists": {
   "top": [
+   "texasicehungerstrike72",
+   "cbphome3000santa",
+   "popeafricancardinals7",
+   "texasmeta105billion",
+   "burkinazongotrial2027",
+   "houstonfreezewarningdec15",
    "refugeegreencardvi",
    "g20miamilulasouthafrica",
    "totalcongooil65",
@@ -36634,6 +36796,8 @@
    "scotus"
   ],
   "politics": [
+   "cbphome3000santa",
+   "texasicehungerstrike72",
    "predictionmarkets24states",
    "refugeegreencardvi",
    "comeydismissedleak",
@@ -37130,6 +37294,8 @@
    "ford"
   ],
   "houston": [
+   "houstonfreezewarningdec15",
+   "texasmeta105billion",
    "talaricoholyfamilyice",
    "fortbendbusdriver",
    "memorialcityrinkcloses",
@@ -37331,6 +37497,8 @@
    "foofighters"
   ],
   "world": [
+   "burkinazongotrial2027",
+   "popeafricancardinals7",
    "khartoumdronearkaweet",
    "g20miamilulasouthafrica",
    "safariparis18",
@@ -39331,6 +39499,12 @@
   "totalcongooil65": 1,
   "khartoumdronearkaweet": 1,
   "predictionmarkets24states": 1,
-  "talaricoholyfamilyice": 1
+  "talaricoholyfamilyice": 1,
+  "texasicehungerstrike72": 1,
+  "cbphome3000santa": 1,
+  "popeafricancardinals7": 1,
+  "texasmeta105billion": 1,
+  "burkinazongotrial2027": 1,
+  "houstonfreezewarningdec15": 1
  }
 }
