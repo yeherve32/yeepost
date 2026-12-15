@@ -31,6 +31,18 @@ const CRAWLER_RE =
 
 const CACHE_TTL_MS = 60_000;
 let cache = { at: 0, data: null };
+let slugCache = { at: 0, data: null };
+
+async function loadSlugs(request) {
+  const now = Date.now();
+  if (slugCache.data && now - slugCache.at < CACHE_TTL_MS) return slugCache.data;
+  const res = await fetch(new URL('/assets/story-slugs.json', request.url).toString(), {
+    headers: { 'User-Agent': 'YEEPost-OG-Middleware/1.0' },
+  });
+  if (!res.ok) return null;
+  slugCache = { at: now, data: await res.json() };
+  return slugCache.data;
+}
 let lookupCache = { at: 0, data: null };
 let monthCache = {}; // month -> { at, data }
 
@@ -93,10 +105,34 @@ export async function onRequest(context) {
   const { request } = context;
   const url = new URL(request.url);
 
+  // [09 SEO & Site Health] Dec 14, 2026: www.yeepost.com served a duplicate
+  // 200 copy of the site, splitting Google indexing between two hosts.
+  // 301 every www request to the apex, preserving path and query.
+  if (url.hostname === 'www.yeepost.com') {
+    url.hostname = 'yeepost.com';
+    return Response.redirect(url.toString(), 301);
+  }
+
   // Only the front page, only GET.
   if (request.method !== 'GET') return context.next();
   if (url.pathname !== '/' && url.pathname !== '/index.html') {
     return context.next();
+  }
+
+  // [09 SEO & Site Health] Dec 14, 2026: per-story static pages approved.
+  // Old ?story=<id> links 301 to the story's canonical /story/<slug>/ page
+  // for every visitor and crawler, so indexing and shares consolidate on
+  // one URL. Unknown ids fall through to the page unchanged.
+  const storyParam = url.searchParams.get('story');
+  if (storyParam) {
+    try {
+      const slugs = await loadSlugs(request);
+      const slug = slugs && slugs[storyParam];
+      if (slug) {
+        return Response.redirect(
+          'https://yeepost.com/story/' + slug + '/', 301);
+      }
+    } catch (e) { /* fall through to crawler rewrite below */ }
   }
 
   // Only social crawlers — normal visitors are never rewritten.
@@ -117,7 +153,13 @@ export async function onRequest(context) {
   const title = article.title || 'YEE Post';
   const desc = article.dek || article.title || '';
   const image = absImage(article.img);
-  const canonical = 'https://yeepost.com/?story=' + encodeURIComponent(storyId);
+  let canonical = 'https://yeepost.com/?story=' + encodeURIComponent(storyId);
+  try {
+    const slugs = await loadSlugs(request);
+    if (slugs && slugs[storyId]) {
+      canonical = 'https://yeepost.com/story/' + slugs[storyId] + '/';
+    }
+  } catch (e) {}
 
   const response = await context.next();
   const ct = response.headers.get('Content-Type') || '';
