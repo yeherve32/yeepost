@@ -1,5 +1,158 @@
 {
  "articles": {
+  "frnuviraoffensive": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Uvira",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU \u00b7 UVIRA",
+   "title": "A Year After Uvira Fell, Kabila's Rebels Are Pushing Back Toward the City",
+   "dek": "The Front for the Refoundation of the Nation, which absorbed M23, is advancing through the Ruzizi plain and the South Kivu highlands, trying to bypass army defences at Sange as thousands flee.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sunset_on_the_shores_of_lake_Tanganyika_%2820439983284%29.jpg/960px-Sunset_on_the_shores_of_lake_Tanganyika_%2820439983284%29.jpg",
+   "alt": "Sunset on the shores of Lake Tanganyika (file photograph)",
+   "cap": "Sunset on the shores of Lake Tanganyika (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "UVIRA \u2014 A rebel coalition led by former President Joseph Kabila has launched a new offensive in eastern Congo, pushing toward Uvira and forcing thousands of civilians to flee, Inside Africa reported on Wednesday, citing rights groups, conflict monitors and the United Nations.",
+    "The Front for the Refoundation of the Nation, known by its French initials FRN, incorporates the M23 armed group and succeeds the Congo River Alliance. Its fighters have advanced through the Ruzizi plain and the highlands of South Kivu in an apparent attempt to bypass Congolese army and allied Wazalendo defences at Sange, on the road to Uvira, with fighting reported at Kibirizi, Lugeje, Kigoma and Kanga. There was no confirmed capture of Sange or Uvira as of mid-December.",
+    "The offensive comes a year after M23 captured Uvira on December 10, 2025, six days after the presidents of Rwanda and Congo signed peace agreements brokered by the Trump administration; under US pressure M23 later withdrew, leaving residents exposed to widespread looting. Human Rights Watch said on December 11 it had documented serious abuses by M23 and Rwandan forces in South Kivu during the earlier fighting, including unlawful killings, rapes and forced recruitment, and warned that heavy artillery in populated areas and armed drones heighten the risk to civilians. Rwanda denies controlling M23.",
+    "A UN Commission of Inquiry has warned this month of escalating violence, and Congolese refugees are again crossing into neighbouring Burundi. For Houston's Congolese families with relatives in South Kivu, the road through Sange is the one to watch: it is the last line before Uvira itself."
+   ],
+   "src": "Reporting summarized from Inside Africa, Dec. 16, 2026, citing Human Rights Watch, Critical Threats, KivuMedia and the UN human rights office.",
+   "url": "https://insideafrica.net/article/144-kabila-led-rebel-coalition-storms-back-toward-uvira-as-thousands-flee-fresh-fighting-in-eastern-congo",
+   "audio": "https://audio.yeepost.com/frnuviraoffensive.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/frnuviraoffensive.mp3"
+  },
+  "okundjidialogue": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA \u00b7 DIALOGUE",
+   "title": "'No Concrete Answers': Opposition Figure Okundji Demands a Dialogue Without Exclusions",
+   "dek": "After President Tshisekedi's state-of-the-nation address, former minister Emery Okundji says talks must include all political and social forces \u2014 not only the president's coalition.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Congo_River_with_upstream_half_of_Pool_Malebo_and_Mbamu.jpg/960px-Congo_River_with_upstream_half_of_Pool_Malebo_and_Mbamu.jpg",
+   "alt": "The Congo River at Pool Malebo (file photograph)",
+   "cap": "The Congo River and Pool Malebo (file photograph). Photo: Dicklyon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix Tshisekedi's state-of-the-nation address to Congress on Monday drew calls from opposition figures for an inclusive dialogue, and praise from the governing majority, The African Street Journal reported, citing Radio Okapi and Eco News RDC.",
+    "Emery Okundji, a former minister and member of the C64 opposition coalition, said the speech listed achievements without addressing Congolese people's daily difficulties. Talks, he said, should bring together all political and social forces, without exclusions or preconditions; a consultation limited to members of the Union sacr\u00e9e, the president's political coalition, would not meet opposition expectations.",
+    "From the majority side, lawmaker Carly Nzanzu welcomed the president's directions on army reform, defence capacity and public safety, backed extending free basic education by 2027, and urged the government to carry through the announced plans while acknowledging remaining challenges.",
+    "The exchange sets the test for the dialogue the president has promised: whether the room holds everyone, or only his own camp."
+   ],
+   "src": "Reporting summarized from The African Street Journal, Dec. 16, 2026, citing Radio Okapi and Eco News RDC, Dec. 15, 2026.",
+   "url": "https://africanstreetjournal.com/cd/congo-opposition-demands-inclusive-dialogue-after-c44b46/",
+   "audio": "https://audio.yeepost.com/okundjidialogue.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/okundjidialogue.mp3"
+  },
+  "anzulunitanzania": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Dodoma",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIPLOMACY \u00b7 TANZANIA",
+   "title": "After Addis Ababa and Bujumbura, Tshisekedi's Envoy Anzuluni Takes the Eastern Congo File to Tanzania",
+   "dek": "Regional Integration Minister Floribert Anzuluni is continuing his diplomatic tour on the security crisis in the east, with the FDLR dossier also on the table.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Central_Dodoma.JPG/960px-Central_Dodoma.JPG",
+   "alt": "Central Dodoma, Tanzania (file photograph)",
+   "cap": "Central Dodoma, Tanzania (file photograph). Photo: Victor Mikheev, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DODOMA \u2014 President F\u00e9lix Tshisekedi has sent Regional Integration Minister Floribert Anzuluni to Tanzania as his special envoy on the security situation in eastern Congo, The African Street Journal reported, citing Actualite.cd.",
+    "The visit continues a diplomatic tour that has already taken Anzuluni to Addis Ababa and Bujumbura, part of Kinshasa's regional approach to the crisis in the east. The report also links the discussions to the dossier on the Democratic Forces for the Liberation of Rwanda, the FDLR, an armed group based in eastern Congo, but gives no details of the meetings or any decisions taken.",
+    "Tanzania is the latest capital Kinshasa is asking to help contain a war that has again sent Congolese families across borders \u2014 this month toward Burundi, as rebels push back toward Uvira."
+   ],
+   "src": "Reporting summarized from The African Street Journal, Dec. 16, 2026, citing Actualite.cd, Dec. 15, 2026.",
+   "url": "https://africanstreetjournal.com/cd/tshisekedi-sends-envoy-anzuluni-to-tanzania-on-eastern-3b382d/",
+   "audio": "https://audio.yeepost.com/anzulunitanzania.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anzulunitanzania.mp3"
+  },
+  "burnettbayland32": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 GULFTON \u00b7 PARKS",
+   "title": "400 Trees and a Soccer Field for Gulfton: Burnett Bayland Park's $32 Million First Phase Is Open",
+   "dek": "The first phase of a $101 million transformation brings a full-sized pitch, mini-pitches, a boardwalk, a community garden and a 14.7-million-gallon stormwater pond to southwest Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/PlazadelasAmericasGulfton.JPG/960px-PlazadelasAmericasGulfton.JPG",
+   "alt": "Plaza de las Americas in Gulfton, Houston (file photograph)",
+   "cap": "Plaza de las Americas, Gulfton (file photograph). Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The first phase of the $101 million Burnett Bayland Park project opened this month in Gulfton, adding a modern community greenspace to the southwest Houston neighbourhood, CultureMap Houston reported. The $32 million phase delivers a full-sized soccer field and pavilion, two mini-pitches, a boardwalk, a community garden, two new bridges, new trails and 400 new trees.",
+    "Harris County Precinct 4 Commissioner Lesley Briones cut the ribbon on December 9, 18 months after Phase 1 broke ground in June 2025. The design was shaped by more than 1,000 residents who shared 21,000 data points through more than 20 community meetings held in seven languages, and the park incorporates global design motifs honouring a variety of cultures. A retention pond holds 14.7 million gallons of stormwater.",
+    "Funding included an $11.3 million Outdoor Recreation Legacy Partnership grant from the National Park Service with Texas Parks and Wildlife, and $22 million from 15 private donors to Precinct4Forward. A public capital campaign launches in January 2027, Phase 2 construction is expected to begin in early 2027 with four more soccer fields, a basketball pavilion and pickleball courts, and the finished park will grow from 35 to 50 acres. It is open daily from 7 a.m. to 9 p.m.",
+    "For Gulfton's immigrant families \u2014 one of the most international corners of Houston \u2014 the new pitch and shade are not decoration. They are where the neighbourhood's children will play."
+   ],
+   "src": "Reporting summarized from CultureMap Houston and Harris County Precinct 4, Dec. 2026.",
+   "url": "https://houston.culturemap.com/news/city-life/burnett-bayland-park-renovations/",
+   "audio": "https://audio.yeepost.com/burnettbayland32.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burnettbayland32.mp3"
+  },
+  "mukokomarkets": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CONGO \u00b7 ECONOMY",
+   "title": "'Resilient but Fragmented': Congo's First Semiannual Report Maps an Economy That Cannot Move Its Own Goods",
+   "dek": "Economy Minister Daniel Mukoko Samba presented the first six-month report in Kinshasa, using economic basins to show what blocks goods, capital and inputs between provinces.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Market_In_Africa.jpg/960px-Market_In_Africa.jpg",
+   "alt": "A market in Africa (file photograph)",
+   "cap": "A market in Africa (file photograph). Photo: safaritravelplus, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Economy Minister Daniel Mukoko Samba presented the first edition of the government's semiannual report on the economy and territories in Kinshasa on Tuesday, The African Street Journal reported, citing Radio Okapi and Eco News RDC. The study covers the first half of 2026 and examines domestic markets, economic corridors and productive transformation.",
+    "The report uses economic basins to identify what different territories produce, where they complement one another, and what restricts the movement of goods, capital and production inputs. Mukoko said national statistics alone do not capture the economic conditions people experience across the country.",
+    "He described the economy as resilient but fragmented, with internal markets insufficiently connected. The government says the publication is meant to improve its understanding of economic dynamics and strengthen links between domestic markets \u2014 the unglamorous work that decides whether food grown in one province can reach a family in another at a fair price."
+   ],
+   "src": "Reporting summarized from The African Street Journal, Dec. 16, 2026, citing Radio Okapi and Eco News RDC, Dec. 15, 2026.",
+   "url": "https://africanstreetjournal.com/cd/dr-congo-report-maps-barriers-between-fragmented-domestic-8c6571/",
+   "audio": "https://audio.yeepost.com/mukokomarkets.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mukokomarkets.mp3"
+  },
+  "koffieternellement": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Brazzaville",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 KOFFI OLOMID\u00c9",
+   "title": "Koffi Against Koffi: 'Eternellement' Leads Congo's Chart, With 'Selfie' Second and Innoss'B Third",
+   "dek": "The live Muzey Afrobeats chart for Congo has the Grand Mopao holding the top two places on Wednesday morning \u2014 and his own featured voice on the song behind him.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Michel_Missy%2C_Bakolo_Music_International.jpg/960px-Michel_Missy%2C_Bakolo_Music_International.jpg",
+   "alt": "A Congolese rumba musician (file photograph)",
+   "cap": "Congolese rumba (file photograph). Photo: Vu Prod., CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "BRAZZAVILLE \u2014 Koffi Olomid\u00e9 holds the top two places on Congo's live Afrobeats chart on Wednesday morning: 'Eternellement' at No. 1 and 'Selfie' at No. 2, according to the Muzey chart, which is ordered by listener votes in the Muzey app and updated through the day.",
+    "Third is 'Elengi' by Innoss'B \u2014 featuring Koffi Olomide himself, which means the elder's voice sits on all three of the chart's leading songs. The order changes as votes land, and the chart locks at midnight, Brazzaville time.",
+    "For Houston's Congolese listeners, it is a familiar December story: the new generation charts, and the Grand Mopao is still standing at the top of it."
+   ],
+   "src": "Reporting summarized from the Muzey Congo Afrobeats chart, updated Dec. 16, 2026.",
+   "url": "https://muzey.cc/charts/congo/afrobeats/",
+   "audio": "https://audio.yeepost.com/koffieternellement.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/koffieternellement.mp3"
+  },
   "kinshasaebola12m": {
    "time": "1:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
@@ -40112,6 +40265,12 @@
  },
  "lists": {
   "top": [
+   "frnuviraoffensive",
+   "okundjidialogue",
+   "anzulunitanzania",
+   "burnettbayland32",
+   "mukokomarkets",
+   "koffieternellement",
    "kinshasaebola12m",
    "ghanadetention13m",
    "houstonpostalreturn",
@@ -41920,6 +42079,7 @@
    "envoys"
   ],
   "business": [
+   "mukokomarkets",
    "kodiakikea219",
    "mitsubishihouston335k",
    "ghanafuelcedi",
@@ -42164,6 +42324,7 @@
    "ford"
   ],
   "houston": [
+   "burnettbayland32",
    "houstonpostalreturn",
    "houstonairports33",
    "dilleywater2000",
@@ -42408,6 +42569,9 @@
    "foofighters"
   ],
   "world": [
+   "anzulunitanzania",
+   "okundjidialogue",
+   "frnuviraoffensive",
    "ghanadetention13m",
    "kinshasaebola12m",
    "zelenskyystepaside",
@@ -42982,6 +43146,7 @@
    "rtxspark"
   ],
   "culture": [
+   "koffieternellement",
    "fallyafricatourdec",
    "hoopdreamstoydrive",
    "rebomulunge",
@@ -44676,6 +44841,12 @@
   "houstonpostalreturn": 1,
   "fallyafricatourdec": 1,
   "kodiakikea219": 1,
-  "cnnndaafisa": 1
+  "cnnndaafisa": 1,
+  "frnuviraoffensive": 1,
+  "okundjidialogue": 1,
+  "anzulunitanzania": 1,
+  "burnettbayland32": 1,
+  "mukokomarkets": 1,
+  "koffieternellement": 1
  }
 }
