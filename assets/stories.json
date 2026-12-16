@@ -1,5 +1,161 @@
 {
  "articles": {
+  "kinshasaebola12": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 HEALTH \u00b7 KINSHASA",
+   "title": "$1.2 Million to Keep Ebola Out of Kinshasa: Congo Funds a Capital City Plan as Cases Pass 13,200",
+   "dek": "The central government promised the money on Tuesday for a provincial preparedness plan costed at $28 million, while the Bundibugyo outbreak concentrates in Ituri and North Kivu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kerry_Town_Ebola_Treatment_Centre_in_Sierra_Leone_MOD_45158318.jpg/960px-Kerry_Town_Ebola_Treatment_Centre_in_Sierra_Leone_MOD_45158318.jpg",
+   "alt": "An Ebola treatment centre (file photograph)",
+   "cap": "An Ebola treatment centre (file photograph). Photo: PO (Phot) Carl Osmond, OGL v1.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's central government has announced a contribution of $1.2 million to finance Kinshasa's provincial plan to prepare for and respond to a possible Ebola outbreak in the capital, the Congolese Press Agency reported on Tuesday, following a resource-mobilisation round table in the city.",
+    "Health Minister Roger Kamba said he had instructed his chief of staff to disburse the sum the next day. The full provincial plan is costed at $28,027,390, split between $13,153,040 for the first 30 days of priority interventions and $14,874,350 for a 90-day phase, according to the provincial finance minister, Magloire Kabemba, who is acting for his health colleague.",
+    "The 17th Ebola outbreak in Congo, caused by the Bundibugyo virus and officially declared on May 15, 2026, totalled 13,210 confirmed cases and 6,598 deaths as of December 13 \u2014 a fatality rate of 49.9 percent \u2014 with 52 new cases and 23 deaths in 24 hours, mainly in North Kivu and Ituri. The epidemic affects eight provinces and 69 of 178 health zones, with Ituri and North Kivu accounting for 94.3 percent of cases.",
+    "The round table, organised by the government with support from the World Health Organization, Africa CDC and other partners, is meant to prevent any spread toward the capital. For Congolese families in Houston, the number to watch is not only the $1.2 million promised, but whether the remaining $27 million of the Kinshasa plan is ever raised."
+   ],
+   "src": "Reporting summarized from the Congolese Press Agency (ACP), Dec. 15-16, 2026.",
+   "url": "https://news.xdigitex.com/article/rdc-le-gouvernement-central-annonce-1-2-million-de-dollars-pour-preparer-kinshasa-contre-ebola",
+   "audio": "https://audio.yeepost.com/kinshasaebola12.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasaebola12.mp3"
+  },
+  "baytownjury": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Baytown",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 COURTS \u00b7 BAYTOWN",
+   "title": "95 Miles an Hour, No Lights, Two Brothers Dead: A Baytown Jury Resumes Deliberations This Morning",
+   "dek": "Jurors deliberated more than an hour on Tuesday in the trial of Officer Michael Hightower, who testified he sped because he feared for fellow officers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011501_%2833820692006%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1704011501_%2833820692006%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston (file photograph)",
+   "cap": "The 1910 Harris County Courthouse in Houston (file photograph). Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "BAYTOWN \u2014 Jurors resume deliberations on Wednesday morning in the trial of Baytown police officer Michael Hightower, 29, accused of causing a crash that killed two young brothers, ABC13 Houston reported. The jury deliberated for more than an hour on Tuesday afternoon before adjourning for the night.",
+    "Investigators determined Hightower was driving his patrol unit at 95 miles an hour in a 40-mile-an-hour zone, without emergency lights or siren activated, when he struck a minivan making a left turn shortly after 7 p.m. on October 23, 2025, at West Baker Road and Goose Creek Drive. The minivan was carrying a mother and her five children. Jude Russell, 10, and his brother Ryver, 8, were critically injured and died five days later; their older sister was also seriously injured.",
+    "Hightower testified in his own defense, telling jurors he was driving at high speed because he feared for the safety of fellow officers. Originally indicted on manslaughter charges, he now faces aggravated assault by a public servant; if convicted, he could face five years to life in prison but remains eligible for probation, according to court documents.",
+    "More than a year after the crash, Hightower remains employed by the Baytown Police Department but is on administrative leave pending an internal investigation. For every Houston-area family that drives these roads at night, the verdict will say what the law expects of an officer who speeds without warning the street."
+   ],
+   "src": "Reporting summarized from ABC13 Houston (KTRK), Dec. 16, 2026.",
+   "url": "https://thepineypoint.com/news/jury-deliberating-in-trial-of-baytown-police-officer-accused-in-crash-that-killed-2-young-brothers",
+   "audio": "https://audio.yeepost.com/baytownjury.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baytownjury.mp3"
+  },
+  "congowcs": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 BIODIVERSITY \u00b7 KINSHASA",
+   "title": "Since the Late 1950s, Now in Law: Congo Signs a Headquarters Agreement With the Wildlife Conservation Society",
+   "dek": "Foreign Minister Th\u00e9r\u00e8se Kayikwamba Wagner presided over the signing in Kinshasa and pressed for the partnership to widen to youth training and innovative finance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bonobo_at_Nsele_Valley_Park%2C_Kinshasa%2C_DR_Congo.jpg/960px-Bonobo_at_Nsele_Valley_Park%2C_Kinshasa%2C_DR_Congo.jpg",
+   "alt": "A bonobo at Nsele Valley Park, Kinshasa (file photograph)",
+   "cap": "A bonobo at Nsele Valley Park, Kinshasa (file photograph). Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Foreign Minister Th\u00e9r\u00e8se Kayikwamba Wagner presided on Tuesday, December 15, over the signing in Kinshasa of a headquarters agreement between the Congolese government and the Wildlife Conservation Society, represented by its country director, Jo\u00ebl Wengamulay, Le Potentiel reported.",
+    "The official act consolidates the legal and institutional framework for the organisation's work in Congo, formalising a historic cooperation begun in the late 1950s alongside the Congolese Institute for Nature Conservation, the ICCN.",
+    "Kayikwamba Wagner praised the society's decisive support in drawing up the national '30x30' strategy and argued for widening the collaboration to ecosystem restoration, capacity building and training for Congolese youth, and the mobilisation of innovative financing.",
+    "Through the formalisation of the agreement, the Congolese executive reaffirms its strategic will to build durable, mutually beneficial international partnerships \u2014 in a country whose forests are among the planet's great carbon stores, and whose young people are asking what conservation pays them."
+   ],
+   "src": "Reporting summarized from Le Potentiel via Caritas Congo's press review, Dec. 16, 2026.",
+   "url": "https://caritasdev.cd/notre-revue-de-presse-du-mercredi-16-decembre-2026/",
+   "audio": "https://audio.yeepost.com/congowcs.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congowcs.mp3"
+  },
+  "cngn980": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Abuja",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA \u00b7 DIGITAL MONEY",
+   "title": "Nearly a Trillion Naira Through a Private Coin: Nigeria's cNGN Crosses 980 Billion in Transactions",
+   "dek": "Convexity says 4.3 billion naira of the stablecoin is in circulation across about 17,000 wallets, with a target of 30 billion in 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/POS_agent_in_Nigeria.jpg/960px-POS_agent_in_Nigeria.jpg",
+   "alt": "A point-of-sale agent in Nigeria (file photograph)",
+   "cap": "A point-of-sale agent in Nigeria (file photograph). Photo: Confidence24, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ABUJA \u2014 Nigeria's privately issued naira-backed stablecoin, cNGN, has recorded more than 980 billion naira in cumulative transactions since its launch in 2025, Punch reported on Wednesday, as adoption of blockchain-based financial services gathers momentum amid regulatory reform.",
+    "Adedeji Owonibi, co-founder and chief operating officer of Convexity Technologies, disclosed the figure to journalists on Tuesday during the company's end-of-year celebration and product showcase in Abuja. 'We launched last year when we got our provisional licence from the SEC. And from that time to now, we're close to over a trillion naira transaction volume, at least around 980-something billion naira transactions,' he said.",
+    "Co-founder and chief technology officer Charles Okafor said cNGN had 4.3 billion naira in circulation, held across about 17,000 digital wallets, after peaking at 5 billion in 2026; the consortium targets 30 billion in 2027. About 20 billion naira had been transferred directly between users by Tuesday afternoon.",
+    "The milestone comes as the Central Bank of Nigeria tightens the rules: Punch reported in November that issuers of naira-backed stablecoins must hold minimum paid-up capital of 10 billion naira, and 15 billion for foreign-currency-backed coins, with reserves of at least 100 percent of outstanding obligations plus a two percent buffer. For diaspora Nigerians who already move money home by phone, the question is whether a regulated naira coin becomes one more rail \u2014 or one more risk."
+   ],
+   "src": "Reporting summarized from Punch, Dec. 16, 2026.",
+   "url": "https://newsstand.ng/news/naira-backed-stablecoin-records-n980bn-transactions-since-launch-hhf884",
+   "audio": "https://audio.yeepost.com/cngn980.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cngn980.mp3"
+  },
+  "google100k": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Abuja",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA \u00b7 SKILLS",
+   "title": "100,000 Free Google Certificates for Nigerians: The 3MTT Scholarships Start Rolling Out in January",
+   "dek": "The courses \u2014 AI, cybersecurity, data, IT support \u2014 need no degree, but places are allocated through approved organisations, not open enrolment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/A_group_of_students_using_a_computer_laptop.jpg/960px-A_group_of_students_using_a_computer_laptop.jpg",
+   "alt": "Students using a laptop computer (file photograph)",
+   "cap": "Students using a laptop computer (file photograph). Photo: Kwameghana (Bright Kwame Ayisi), CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ABUJA \u2014 Google and Nigeria's Federal Government have announced 100,000 fully funded Google Career Certificate scholarships for Nigerians, Techpoint Africa reported on Wednesday. The initiative, announced on December 14, runs through the government's 3 Million Technical Talent programme, known as 3MTT, with scholarships expected to start rolling out in January 2027.",
+    "The courses cover artificial intelligence, cybersecurity, data analytics, digital marketing, IT support, project management and UX design, and require neither a university degree nor previous technical experience. Training is hosted on Coursera and delivered online at the learner's own pace \u2014 but this is not open enrolment: allocation happens through approved organisations in the 3MTT Delivery Network, with the ministry overseeing selection and progress.",
+    "Since its launch in November 2023, 3MTT has attracted more than 1.8 million registrations and trained 179,000 Fellows across four cohorts \u2014 about six percent of its three-million ambition. Fellow matching and screening for Cohort 5 are scheduled for January 18, 2027, with training expected to begin February 3; no separate application deadline has been announced, so registering does not guarantee a place.",
+    "Google's wider Skilling Africa initiative, announced November 2, aims to equip three million Africans with digital and AI skills by 2030. For Nigerian families in Houston watching relatives queue for a first tech job at home, the certificate is only the beginning: the test is whether it turns into paid work."
+   ],
+   "src": "Reporting summarized from Techpoint Africa, Dec. 16, 2026.",
+   "url": "https://techpoint.africa/insight/techpoint-digest-1498/",
+   "audio": "https://audio.yeepost.com/google100k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/google100k.mp3"
+  },
+  "bernarumba": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 CONGO CHART",
+   "title": "'Berna' at No. 1: Flavour, Fally Ipupa and Tekno Lead Congo's Rumba Chart This Morning",
+   "dek": "Fally holds the next two places alone with 'Associ\u00e9' and 'Aime-moi' on the live Muzey chart, updated Wednesday morning Kinshasa time.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ray_Lema_%C3%A0_la_Cin%C3%A9math%C3%A8que_fran%C3%A7aise.jpg/960px-Ray_Lema_%C3%A0_la_Cin%C3%A9math%C3%A8que_fran%C3%A7aise.jpg",
+   "alt": "Congolese musician Ray Lema (file photograph)",
+   "cap": "Congolese musician Ray Lema (file photograph). Photo: Romanceor, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 'Berna' by Flavour, Fally Ipupa and Tekno is No. 1 on Congo's live Rumba and Sebene chart this morning, Muzey reported on Wednesday, in a chart ordered by listener votes in its app and updated at 10:44 a.m. West Africa Time.",
+    "Behind the collaboration, Fally Ipupa holds the next two places alone: 'Associ\u00e9' at No. 2 and 'Aime-moi' at No. 3. The order changes as votes land, and the chart locks at midnight, Kinshasa time.",
+    "The top three tell the season's story in one line: a Nigerian-Congolese record in front, and the Eagle's own rumba catalogue filling the places behind it \u2014 in the same week Fally turned 49 after two Brussels nights for his 20 years as a solo artist, with Douala, Yaound\u00e9 and two Christmas nights in Abidjan still ahead.",
+    "For Houston dance floors this weekend, the chart is a playlist with a verdict attached: play 'Berna' first, and keep Fally close behind."
+   ],
+   "src": "Reporting summarized from the Muzey live chart, updated Dec. 16, 2026.",
+   "url": "https://muzey.cc/charts/dr-congo/rumba/",
+   "audio": "https://audio.yeepost.com/bernarumba.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bernarumba.mp3"
+  },
   "houstonnewamericans": {
    "time": "3:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
@@ -40423,6 +40579,12 @@
  },
  "lists": {
   "top": [
+   "kinshasaebola12",
+   "baytownjury",
+   "congowcs",
+   "cngn980",
+   "google100k",
+   "bernarumba",
    "houstonnewamericans",
    "walikaledisplaced",
    "libya6bnc130",
@@ -42243,6 +42405,8 @@
    "envoys"
   ],
   "business": [
+   "google100k",
+   "cngn980",
    "congocopper823",
    "remitdivergence",
    "mukokomarkets",
@@ -42490,6 +42654,7 @@
    "ford"
   ],
   "houston": [
+   "baytownjury",
    "houstonnewamericans",
    "burnettbayland32",
    "houstonpostalreturn",
@@ -42736,6 +42901,8 @@
    "foofighters"
   ],
   "world": [
+   "congowcs",
+   "kinshasaebola12",
    "libya6bnc130",
    "walikaledisplaced",
    "anzulunitanzania",
@@ -43315,6 +43482,7 @@
    "rtxspark"
   ],
   "culture": [
+   "bernarumba",
    "zozocelibataire",
    "koffieternellement",
    "fallyafricatourdec",
@@ -45023,6 +45191,12 @@
   "libya6bnc130": 1,
   "remitdivergence": 1,
   "congocopper823": 1,
-  "zozocelibataire": 1
+  "zozocelibataire": 1,
+  "kinshasaebola12": 1,
+  "baytownjury": 1,
+  "congowcs": 1,
+  "cngn980": 1,
+  "google100k": 1,
+  "bernarumba": 1
  }
 }
