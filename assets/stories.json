@@ -1,5 +1,160 @@
 {
  "articles": {
+  "texasenglish1445": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 LANGUAGE \u00b7 DIASPORA PRACTICAL",
+   "title": "'Para Espa\u00f1ol, Oprima Dos': A Texas Bill Would End Most Government Services in Any Language but English",
+   "dek": "House Bill 1445, filed Dec. 10 by Rep. Carl Tepper of Lubbock, would bar state and local agencies from conducting most official business in Spanish, French or any other language \u2014 with the attorney general able to sue and state money withheld from cities that do not comply.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2025_Texas_State_Capitol_01.jpg/960px-2025_Texas_State_Capitol_01.jpg",
+   "alt": "The Texas State Capitol in Austin (file photograph)",
+   "cap": "The Texas State Capitol in Austin (file photograph). Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The recorded voice that tells callers to press two for Spanish is familiar to anyone who has paid a Houston water bill, reported a pothole or called a government office. A bill filed ahead of the next Texas legislative session would put that voice, and much more, in question, KPRC 2 reported on Wednesday.",
+    "House Bill 1445, filed Dec. 10 by State Rep. Carl Tepper, a Republican from Lubbock, would make English the official language of Texas and prohibit government agencies from conducting most official business in any other language. The restriction would cover government websites and digital services, forms and documents, public meetings and hearings, public notices, licences and permits, educational materials, and telephone lines. It would apply to state agencies, cities, counties, public universities and other government entities.",
+    "Exceptions are narrow: agencies could still communicate in other languages during emergencies involving public health or safety, and interpreters in court and administrative cases would remain where due process requires them. Anyone could file a complaint with the Texas attorney general, and a city or county found in violation that did not cure it could see state money, including local sales-tax payments and grants, withheld. Two companion bills, HB 305 and SB 492, take softer approaches; all three would repeal the 2005 law asking state agencies to make a reasonable effort to offer website information in Spanish.",
+    "For Houston's African diaspora, the practical stakes go beyond Spanish. French, Lingala, Swahili, Amharic and other languages are how many new arrivals read a school notice, a clinic form or a court date. Nothing changes today: the bills are filed only, the 90th Legislature convenes in January, and HB 1445 as written would not take effect until Jan. 1, 2028. But the direction is now on paper, and families who rely on translated government services should watch the session."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 16, 2026, and the filed text of HB 1445.",
+   "url": "https://feed.lakeconroe.com/2026/12/16/para-espanol-oprima-dos-texas-bill-would-restrict-spanish-other-languages-in-government-services/",
+   "audio": "https://audio.yeepost.com/texasenglish1445.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasenglish1445.mp3"
+  },
+  "kinshasawater50m": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA \u00b7 WATER",
+   "title": "$50 Million for Kinshasa's Taps: OPEC Fund Backs Water for 4.2 Million People",
+   "dek": "The loan supports a wider programme to expand drinking-water services in the Congolese capital and sanitation for 200,000 residents, including a new raw-water intake on the Congo River and work at the N'djili treatment plant.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Congo_river_viewed_from_Kintambo.jpg/960px-Congo_river_viewed_from_Kintambo.jpg",
+   "alt": "The Congo River viewed from Kintambo, Kinshasa (file photograph)",
+   "cap": "The Congo River viewed from Kintambo, Kinshasa (file photograph). Photo: Max.kit, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 The OPEC Fund has approved a $50 million loan for a major water and sanitation project in Kinshasa, supporting efforts to expand drinking-water services and improve sanitation in the Congolese capital, Africa Monitoring reported on Wednesday.",
+    "The financing is earmarked for the Scaling Up Water Supply and Sanitation Access in Kinshasa Project. The fund expects the initiative to improve water services for approximately 4.2 million people and expand sanitation access for 200,000 residents, according to its Dec. 10 financing announcement.",
+    "Planned works include a new raw-water intake on the Congo River, rehabilitation and expansion of the N'djili water treatment plant, and improvements to distribution networks in selected parts of the capital. World Bank documentation outlines the wider programme, including institutional reforms and measures to improve the performance of water service providers; the OPEC Fund loan is one contribution to that broader initiative, not its total cost.",
+    "Implementation is assigned to the Ministry of Water Resources and Electricity through the water projects unit CEP-O. For Congolese families in Houston who send money home for water, generators and rent, the measure that matters is simple: whether the taps in Kinshasa run more often, and for more neighbourhoods, once the works are done."
+   ],
+   "src": "Reporting summarized from Africa Monitoring and the OPEC Fund announcement of Dec. 10, 2026.",
+   "url": "https://africamonitoring.com/news/africa/1365",
+   "audio": "https://audio.yeepost.com/kinshasawater50m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasawater50m.mp3"
+  },
+  "kagamedeporteu": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 RWANDA \u00b7 MIGRATION",
+   "title": "'A Second Chance': Kagame Defends Taking Europe's Rejected Asylum Seekers",
+   "dek": "Rwanda's president said Wednesday that five EU countries negotiating a deportation centre in Rwanda would give migrants a choice \u2014 go home, move on, or build a new life with the same support as Rwandan citizens.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/ASC_Leiden_-_Rwanda_2021_-_001_-_A_Dutch_librarian_is_paying_a_motorcycle_taxi_driver_-_Kigali.jpg/960px-ASC_Leiden_-_Rwanda_2021_-_001_-_A_Dutch_librarian_is_paying_a_motorcycle_taxi_driver_-_Kigali.jpg",
+   "alt": "A street scene in Kigali, Rwanda (file photograph)",
+   "cap": "A street scene in Kigali, Rwanda (file photograph). Photo: Elvire Eijkman, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KIGALI \u2014 Rwandan President Paul Kagame has defended plans to take in migrants deported from Europe, saying his country has experience receiving people seeking a second chance and mechanisms to support their integration, according to a government statement released on Wednesday.",
+    "Under the proposed migration agreements, migrants would be able to choose whether to return to their home countries, move to another place, or build a new life in Rwanda. Those who stay would be entitled to the same access and support as Rwandan citizens, Kagame said, and the agreements would create economic opportunities and attract investment. Migration, he said, is a complex global challenge, and regional migration is dangerous for countries of origin, destination and, most importantly, the people who undertake the journeys.",
+    "Germany, Austria, Denmark, Greece and the Netherlands intend to begin negotiations with Rwanda over a deportation centre in the East African country. Austrian Chancellor Christian Stocker announced in November that the aim is to begin transferring rejected asylum seekers who are required to leave as early as 2027; ministers from the five countries discussed the plan in Vienna. Earlier reporting put the proposed hub at about 100 people at a time, limited to adults who had exhausted legal remedies, and 47 organisations have urged the five governments to abandon it over the risk of abuse.",
+    "Rwanda has been here before: Britain's earlier scheme to send asylum seekers to Rwanda was ruled unlawful by its Supreme Court in 2023 and scrapped, and the United States began transferring migrants to Rwanda in 2025 under a separate agreement covering up to 250 people. For African families in Houston watching relatives navigate asylum systems on two continents, the question is whether a 'return centre' is a genuine second chance or deportation by another name."
+   ],
+   "src": "Reporting summarized from the Rwandan government statement via European news agencies, Dec. 16, 2026.",
+   "url": "https://24newslatest.com/post/rwandas-kagame-defends-deportee-plan-with-five-eu-countries",
+   "audio": "https://audio.yeepost.com/kagamedeporteu.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kagamedeporteu.mp3"
+  },
+  "nigeriareturnees15601": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 NIGERIA \u00b7 MIGRATION",
+   "title": "15,601 Journeys Home: Nigeria Receives Returnees From 65 Countries in One Year",
+   "dek": "The IOM says it coordinated 455 return movements in 2026, including 67 charter flights \u2014 and that nearly 1,500 of those who came home were survivors of human trafficking.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bus_in_Lagos%2C_Nigeria.jpg/960px-Bus_in_Lagos%2C_Nigeria.jpg",
+   "alt": "A bus in Lagos, Nigeria (file photograph)",
+   "cap": "A bus in Lagos, Nigeria (file photograph). Photo: Amehndall, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 The International Organization for Migration facilitated the safe return of 15,601 Nigerians from 65 countries in 2026, including nearly 1,500 survivors of human trafficking and more than 100 unaccompanied children, its chief of mission in Nigeria, Sharon Dimanche, said at a Lagos briefing for International Migrants Day.",
+    "Dimanche said the organisation coordinated 455 return movements, including 67 charter flights and five land movements, through reception centres in Lagos and Kano, with reintegration programmes to help returnees rebuild their lives, start businesses and regain economic independence. On Monday, the IOM and the European Union received 121 Nigerian returnees from Algiers at Lagos airport.",
+    "Since 2017, the IOM has facilitated the voluntary return of 73,508 Nigerians, with 58,110 receiving reintegration assistance. In 2026 alone, 17,235 returnees benefited from support: nearly 12,000 received economic assistance, more than 10,000 psychosocial support, and over 3,600 social or material help. Garment-making and livestock projects in Kano and solar-powered boreholes in Edo were cited as examples.",
+    "Dimanche also put the wider picture on the record: about 3.7 million people internally displaced across Nigeria's North-East, North-West and North-Central regions, more than 72,000 migration health assessments completed, and a revised National Migration Policy adopted by the Federal Executive Council. Her ask was for governments, employers and banks to fund the frontline services that decide whether coming home becomes a fresh start or another departure. For Houston's Nigerian community, these are not abstractions \u2014 they are the cousins and siblings whose journeys end at a reception centre in Lagos or Kano."
+   ],
+   "src": "Reporting summarized from AfriView, Dec. 16, 2026, on the IOM Nigeria briefing in Lagos.",
+   "url": "https://afriview.media/article/nigeria-receives-15-601-returnees-from-65-countries-with-iom-s-support-dimanche",
+   "audio": "https://audio.yeepost.com/nigeriareturnees15601.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriareturnees15601.mp3"
+  },
+  "houstonteencharged16": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 POLICE \u00b7 SOUTH LOOP",
+   "title": "Shot on the South Loop, Charged From a Hospital Bed: The 16-Year-Old Now Faces Two Counts",
+   "dek": "Houston police say the teenager wounded early Monday has been charged with unlawful control of a weapon and evading arrest, while the 19-year-old driver faces three charges. He remains in hospital.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Gfp-texas-houston-skyline-1.jpg/960px-Gfp-texas-houston-skyline-1.jpg",
+   "alt": "The Houston skyline (file photograph)",
+   "cap": "The Houston skyline (file photograph). Photo: Yinan Chen, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The teenager shot by Houston police early Monday morning has been charged with unlawful control of a weapon and evading arrest, the department reported on Wednesday, two days after the shooting on the South Loop East service road near Scott Street.",
+    "The 16-year-old remains in hospital, police said. The second suspect, 19-year-old Carl Lipez Humphries, was charged with unauthorized use of a motor vehicle, evading arrest with a vehicle, and evading arrest or detention with a previous conviction.",
+    "According to Assistant Chief Skelton, southeast patrol officers spotted a black Kia driving erratically at about 12:09 a.m. Monday and turned on their emergency lights; the car did not stop, and after a brief chase it came to rest along the service road. Both occupants ran south. Police say the teenager ignored verbal commands and kept reaching into his shoulder bag as he ran; officers R. Hernandez and A. Landaverde fired, hitting him, then detained him, gave medical aid and recovered a gun from the bag. He was taken to hospital in stable condition, and no officers were injured. Hernandez was sworn in in November 2024 and Landaverde in July 2026, both assigned to Southeast Patrol.",
+    "Police have not said why they initiated the traffic stop on the Kia Forte. That unanswered question \u2014 and the body-camera video expected within 30 days \u2014 is what Houston families will be watching, in a city where a traffic stop at midnight can change two young lives before sunrise."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 16, 2026, and the Houston Police Department briefing.",
+   "url": "https://fox26houston.com/news/16-year-old-shot-houston-police-charged-unlawful-control-weapon",
+   "audio": "https://audio.yeepost.com/houstonteencharged16.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonteencharged16.mp3"
+  },
+  "lizzotoys5000": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 HOUSTON \u00b7 MUSIC",
+   "title": "5,000 Toys at Daikin Park: Lizzo Comes Home This Afternoon",
+   "dek": "The Grammy-winning Houston artist distributes more than 5,000 toys to local children today from 4 to 7 p.m. with Trina's Kids Foundation. Families must register in advance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/City_National_Bank_Building_--_Houston%2C_Texas.jpg/960px-City_National_Bank_Building_--_Houston%2C_Texas.jpg",
+   "alt": "Downtown Houston, Texas (file photograph)",
+   "cap": "Downtown Houston, Texas (file photograph). Photo: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Grammy Award-winning artist Lizzo returns to her hometown on Wednesday, Dec. 16, to distribute more than 5,000 toys to local children at Daikin Park, local outlets reported.",
+    "The free event, held in partnership with Trina's Kids Foundation, runs from 4 to 7 p.m. at the ballpark at 501 Crawford Street. Families must register in advance to take part in the toy distribution \u2014 showing up without registration is not the plan.",
+    "For Houston families counting every dollar this December, including diaspora households stretching remittances and rent in the same month, a registered afternoon at Daikin Park is a practical piece of good news: 5,000 toys, one hometown star, and a reminder that the city's biggest stages can still be turned toward its smallest residents."
+   ],
+   "src": "Reporting summarized from Houston local outlets, Dec. 16, 2026.",
+   "url": "https://www.santaanaherald.com/stories/lizzo-to-give-away-more-than-5000-toys-at-houston-holiday-event,2350047",
+   "audio": "https://audio.yeepost.com/lizzotoys5000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lizzotoys5000.mp3"
+  },
   "cameroon550afdb": {
    "time": "10:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
@@ -41489,6 +41644,12 @@
  },
  "lists": {
   "top": [
+   "texasenglish1445",
+   "kinshasawater50m",
+   "kagamedeporteu",
+   "nigeriareturnees15601",
+   "houstonteencharged16",
+   "lizzotoys5000",
    "cameroon550afdb",
    "kenyarobustimf",
    "elebelingala",
@@ -43351,6 +43512,7 @@
    "envoys"
   ],
   "business": [
+   "kinshasawater50m",
    "cameroon550afdb",
    "kenyarobustimf",
    "congocopper45fuel",
@@ -43607,6 +43769,8 @@
    "ford"
   ],
   "houston": [
+   "houstonteencharged16",
+   "texasenglish1445",
    "uhredzone10m",
    "applemacminihou",
    "traetruth8",
@@ -43859,6 +44023,8 @@
    "foofighters"
   ],
   "world": [
+   "nigeriareturnees15601",
+   "kagamedeporteu",
    "saxenophobiaau",
    "nigeria13knomads",
    "ebola50pct13278",
@@ -44453,6 +44619,7 @@
    "rtxspark"
   ],
   "culture": [
+   "lizzotoys5000",
    "elnayaanstar",
    "lagosparisfeat",
    "elebelingala",
@@ -46212,6 +46379,12 @@
   "saxenophobiaau": 1,
   "lagosparisfeat": 1,
   "elnayaanstar": 1,
-  "cameroon550afdb": 1
+  "cameroon550afdb": 1,
+  "texasenglish1445": 1,
+  "kinshasawater50m": 1,
+  "kagamedeporteu": 1,
+  "nigeriareturnees15601": 1,
+  "houstonteencharged16": 1,
+  "lizzotoys5000": 1
  }
 }
