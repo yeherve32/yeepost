@@ -1,5 +1,135 @@
 {
  "articles": {
+  "houstonrepairapproved": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CITY COUNCIL \u00b7 WATER BILLS",
+   "title": "Approved: Houston Council Adds $350 Million to the Repair Contract, and Asks Whether It Needs 241 Buildings",
+   "dek": "Council voted Wednesday to raise TDIndustries' city facilities maintenance cap to nearly $450 million, most of the new money from water and sewer funds \u2014 the same funds ratepayers fill.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Houston%2C_Texas_Skyline_%2832614523857%29.jpg/960px-Houston%2C_Texas_Skyline_%2832614523857%29.jpg",
+   "alt": "The Houston skyline (file photograph)",
+   "cap": "The Houston skyline (file photograph). Photo: Tony Webster, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The vote YEE Post flagged this morning is done. City Council on Wednesday approved a $350 million expansion of its facilities maintenance contract with TDIndustries, nearly tripling the original deal and pushing the total cap to nearly $450 million, T-SPAN reported.",
+    "The contract was approved only on August 27. Item 30 on Wednesday's agenda raised the maximum to $449,647,511, with $348.3 million of the increase coming from the Water and Sewer Operating Fund, according to the posted agenda reviewed by HCF Wire.",
+    "Most of the new money coming from water and sewer funds raised concerns among city leaders \u2014 including Mayor John Whitmire \u2014 about whether Houston needs all 241 buildings currently covered under the agreement, T-SPAN reported. The expansion also widens coverage to more facilities.",
+    "For households, the question is not abstract: water and sewer funds are filled by ratepayers' monthly bills. A maintenance cap that grows by $350 million in one vote, four months after signing, is a decision about what those bills will carry \u2014 and about how many city buildings Houston intends to keep."
+   ],
+   "src": "Reporting summarized from T-SPAN and HCF Wire's agenda check, Dec. 16, 2026.",
+   "url": "https://tspantx.com/houston-city-council-raises-maintenance-contract-cap-by-350-million-expanding-coverage-to-more-facilities/",
+   "audio": "https://audio.yeepost.com/houstonrepairapproved.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonrepairapproved.mp3"
+  },
+  "easfstandbyforce": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Entebbe",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EASTERN AFRICA \u00b7 SECURITY",
+   "title": "'Fund What We Own, Deploy What We Pledge': Kagame and Museveni Press a Standby Force That Has Never Deployed to Congo",
+   "dek": "The Eastern Africa Standby Force held its first heads-of-state summit since 2014 on Wednesday, with Rwanda, Burundi and Uganda \u2014 three members on different sides of the Congo war \u2014 in the same virtual room. Congo itself is not a member.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Burundi_peacekeepers_prepare_for_next_rotation_to_Somalia%2C_Bjumbura%2C_Burundi_012210_%284325484802%29.jpg/960px-Burundi_peacekeepers_prepare_for_next_rotation_to_Somalia%2C_Bjumbura%2C_Burundi_012210_%284325484802%29.jpg",
+   "alt": "Burundian peacekeepers preparing for deployment (file photograph)",
+   "cap": "Burundian peacekeepers preparing for deployment (file photograph). Photo: U.S. Army Africa, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ENTEBBE \u2014 Eastern Africa has a standby force. On Wednesday its leaders met, for the first time at heads-of-state level since 2014, to ask why it is never used. Rwandan President Paul Kagame urged political will to make the Eastern Africa Standby Force effective: the region needs, he said, a force capable of responding whenever it is called upon, Kivu Post reported.",
+    "Ugandan President Yoweri Museveni, chairing the virtual Fifth Extraordinary Assembly from Entebbe, told member states to fund the force themselves and keep pledged troops available. A force pledged but never deployed cannot protect anybody, he said: fund what we own and deploy what we pledge.",
+    "The politics are the obstacle, and nowhere more than in eastern Congo. Rwanda, Burundi and Uganda all belong to the force, yet Burundi has troops supporting Kinshasa, Uganda operates alongside Congolese forces against the ADF, and a UN report in October said the FRN rebels had expanded with Rwandan Defence Force support \u2014 an allegation Kigali rejects. The force, established in 2004 and declared fully operational in 2014, has never deployed to Congo as a peace support force.",
+    "Leaders approved institutional reforms, the 2027 budget and a five-year digitalisation plan. President Tshisekedi was not listed among participants; Congo is not a member. For Congolese families watching from Houston, the summit's test is simple: whether a force built for the region's crises can ever agree to enter the region's biggest one."
+   ],
+   "src": "Reporting summarized from Kivu Post, Dec. 16, 2026.",
+   "url": "https://kivupost.com/article/eastern-africa-has-a-standby-force-can-it-agree-to-use-it",
+   "audio": "https://audio.yeepost.com/easfstandbyforce.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/easfstandbyforce.mp3"
+  },
+  "durbinimmigrationcourt": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION COURTS \u00b7 SENATE",
+   "title": "Take the Court Out of the Justice Department: Senate Democrats Say Immigration Judges Were Pressured to Deport Faster",
+   "dek": "A Senate Judiciary staff report released December 15, based on 30 judges surveyed and 11 interviewed, backs a bill for an independent Article I immigration court with 15-year judicial terms. The Justice Department denies pressuring judges.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_northeast_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg/960px-2018-03-26_%E2%80%93_United_States_Capitol_East_Front%2C_viewed_from_the_northeast_%E2%80%93_Washington%2C_D.C.%2C_United_States.jpg",
+   "alt": "The United States Capitol (file photograph)",
+   "cap": "The United States Capitol (file photograph). Photo: Beethoven, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 The immigration court that decides whether a Houston family stays or is removed works for the Justice Department, under the attorney general and ultimately the president. Senate Democrats now say that arrangement has been used to pressure judges, and they want the court taken out of the executive branch, The Washington Post reported.",
+    "The staff report, released Tuesday, December 15 by Senate Judiciary Committee Democrats, surveyed 30 current and former immigration judges and interviewed 11. Judges described pressure to rush deportation cases, give people without lawyers less time to find one, and avoid testimony or evidentiary hearings before ruling. The Post reported the department has fired at least 135 immigration judges since President Trump returned to office.",
+    "The Justice Department denies pressuring judges to reach predetermined outcomes and says cases are decided solely on the evidence and applicable law. These are allegations documented by committee staff, not findings of a court.",
+    "The remedy proposed is the Real Courts, Rule of Law Act, S. 5094, introduced in July by Senators Dick Durbin and Kirsten Gillibrand: an independent Article I immigration court, modelled on the Tax Court, with trial and appeals divisions and judges serving renewable 15-year terms with removal protections. No Republican has co-sponsored it, and the report changes no hearing or deadline \u2014 families with cases pending should keep following the notices they already have."
+   ],
+   "src": "Reporting summarized from The Washington Post via Missouri Lawyers Media and Immigration Analytics, Dec. 15-16, 2026.",
+   "url": "https://molawyersmedia.com/2026/12/15/democratic-senate-report-alleges-doj-meddling-in-immigration-courts/",
+   "audio": "https://audio.yeepost.com/durbinimmigrationcourt.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/durbinimmigrationcourt.mp3"
+  },
+  "arreaga245i": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New Orleans",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GREEN CARDS \u00b7 FIFTH CIRCUIT",
+   "title": "The Board Said No Labor Certification Existed. It Did. The Fifth Circuit Sends a Green-Card Case Back",
+   "dek": "In Olivarez Arreaga v. Blanche, decided December 15, the appeals court that covers Texas found the immigration appeals board had overlooked an approved labor certification \u2014 reviving a section 245(i) adjustment bid without granting a green card.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bourbon_St%2C_French_Quarter%2C_New_Orleans%2C_USA2.jpg/960px-Bourbon_St%2C_French_Quarter%2C_New_Orleans%2C_USA2.jpg",
+   "alt": "Bourbon Street, New Orleans, seat of the Fifth Circuit (file photograph)",
+   "cap": "Bourbon Street, New Orleans, seat of the Fifth Circuit (file photograph). Photo: Spanish photograph, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NEW ORLEANS \u2014 An old piece of paper can still open a door in immigration law, but only if the board deciding the case admits the paper exists. On December 15, the Fifth Circuit \u2014 the appeals court covering Texas \u2014 ordered the Board of Immigration Appeals to reconsider Javier Olivarez Arreaga's green-card claim, finding its conclusion that he lacked an approved labor certification unsupported by substantial evidence.",
+    "The board had rejected reconsideration on two grounds: no approved certification in the record, and his U.S.-citizen daughter's family petition, Form I-130, still pending. The court noted the government did not dispute the certification's approval, the board itself had acknowledged it in 2009, and the I-130 has since been approved. It vacated the denial and sent the adjustment question back; it separately dismissed his challenge on cancellation of removal, and it did not grant permanent residence.",
+    "The route at issue is section 245(i), which can let a person adjust status in the United States based on a qualifying immigrant petition or labor certification properly filed and approvable when filed on or before April 30, 2001 \u2014 with, for filings after January 14, 1998, physical presence in the United States on December 21, 2000, and generally a $1,000 statutory payment.",
+    "For Houston families holding decades-old filings, the lesson is narrow and practical: keep the filing and approval records, and have counsel check whether an old certification or petition still supports eligibility. A revived bid is not a green card \u2014 but a board that misreads its own record can be made to look again."
+   ],
+   "src": "Reporting summarized from the Fifth Circuit opinion in Olivarez Arreaga v. Blanche, No. 25-60280, Dec. 15, 2026, via VisaVerge.",
+   "url": "https://www.visaverge.com/greencard/fifth-circuit-revives-arreagas-green-card-bid-board-review/",
+   "audio": "https://audio.yeepost.com/arreaga245i.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/arreaga245i.mp3"
+  },
+  "publicchargebond960": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 PUBLIC CHARGE \u00b7 GREEN CARDS",
+   "title": "From 10 Filers to 960: USCIS Now Expects the Public-Charge Bond to Become Routine",
+   "dek": "A December 16 Federal Register notice revising Form I-945 projects 960 public-charge bond filings a year \u2014 96 times the January estimate. It is a paperwork estimate, not a new eligibility rule, and comments close February 16.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Left_hand_holding_several_%24100_bills.jpg/960px-Left_hand_holding_several_%24100_bills.jpg",
+   "alt": "A hand holding hundred-dollar bills (file photograph)",
+   "cap": "A hand holding hundred-dollar bills (file photograph). Photo: Fanti Salms, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 When USCIS revived the public-charge bond form in January, it expected about 10 people a year to file it. On Wednesday, December 16, the agency published a revised estimate: 960 filers a year, 96 times as many, in Federal Register notice 2026-25540 revising Form I-945.",
+    "The notice is a Paperwork Reduction Act step. It does not create a general obligation to post a bond and does not change who can obtain a green card. USCIS estimates 0.92 hours per response and 883 total burden hours a year, and accepts comments for 60 days, until February 16, 2027, under docket USCIS-2025-0173 on regulations.gov.",
+    "The bond itself matters in a narrow situation: a person found inadmissible only on public-charge grounds may, in certain cases, move forward with adjustment of status by posting a cash bond or a surety bond from a Treasury-certified surety company \u2014 and only after USCIS invites it, in a Notice of Intent to Deny. The jump in expected filings follows the July 20 final rule that rescinded the 2022 public-charge limits effective September 18, restoring broad officer discretion.",
+    "For applicants, nothing in Wednesday's notice requires action today, and a public comment should never include a case number or sensitive personal details. But anyone whose green-card case receives a public-charge notice of intent to deny should treat a bond offer, if USCIS makes one, as deadline-driven and get legal advice quickly. This is general information, not legal advice."
+   ],
+   "src": "Reporting summarized from the Federal Register notice 2026-25540 and Immigration Analytics, Dec. 16, 2026.",
+   "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
+   "audio": "https://audio.yeepost.com/publicchargebond960.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/publicchargebond960.mp3"
+  },
   "channelviewfirereduced": {
    "time": "4:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
@@ -42398,6 +42528,11 @@
  },
  "lists": {
   "top": [
+   "houstonrepairapproved",
+   "easfstandbyforce",
+   "durbinimmigrationcourt",
+   "arreaga245i",
+   "publicchargebond960",
    "channelviewfirereduced",
    "wazalendosixconditions",
    "bianoindefinitepause",
@@ -43977,6 +44112,9 @@
    "scotus"
   ],
   "politics": [
+   "publicchargebond960",
+   "arreaga245i",
+   "durbinimmigrationcourt",
    "icealexandriaopens",
    "bianoindefinitepause",
    "foxndaa216",
@@ -44564,6 +44702,7 @@
    "ford"
   ],
   "houston": [
+   "houstonrepairapproved",
    "channelviewfirereduced",
    "pasadenahighallclear",
    "channelviewshelterlifted",
@@ -44826,6 +44965,7 @@
    "foofighters"
   ],
   "world": [
+   "easfstandbyforce",
    "wazalendosixconditions",
    "kenya140americans",
    "monusco4days",
@@ -47226,6 +47366,11 @@
   "bianoindefinitepause": 1,
   "icealexandriaopens": 1,
   "syscorestaurantdepot": 1,
-  "nigeriag20trade100bn": 1
+  "nigeriag20trade100bn": 1,
+  "houstonrepairapproved": 1,
+  "easfstandbyforce": 1,
+  "durbinimmigrationcourt": 1,
+  "arreaga245i": 1,
+  "publicchargebond960": 1
  }
 }
