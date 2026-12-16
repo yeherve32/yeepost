@@ -1,5 +1,161 @@
 {
  "articles": {
+  "africagdp10": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Douala",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 AFRICA \u00b7 IMF",
+   "title": "Tenth in Africa at $122.3 Billion: Congo Enters the Continent's Top Ten Economies, the IMF Says",
+   "dek": "South Africa, Egypt and Nigeria still lead the 2026 nominal GDP ranking, while Cameroon sits 15th at $64.8 billion \u2014 nearly half of Congo's total.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/Kinshasa_%26_Brazzaville_-_ISS007-E-6305.jpg",
+   "alt": "Kinshasa and Brazzaville seen from orbit (file photograph)",
+   "cap": "Kinshasa and Brazzaville seen from orbit (file photograph). Photo: NASA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DOUALA \u2014 The Democratic Republic of Congo is Africa's tenth-largest economy in 2026, with nominal gross domestic product of $122.3 billion, according to International Monetary Fund projections published in its October World Economic Outlook and reported Wednesday by Mobile Money News.",
+    "South Africa remains first at $489.1 billion, ahead of Egypt at $442.9 billion and Nigeria at $386.7 billion. Algeria, Morocco, Angola, Kenya, Ghana and Ethiopia fill the places between Nigeria and Congo, while C\u00f4te d'Ivoire is eleventh at $110.5 billion and Cameroon fifteenth at $64.8 billion \u2014 almost half of Congo's total, though Cameroon remains the leading economy of the CEMAC bloc.",
+    "The ranking measures the value of everything a country produces in a year, in current dollars. It is sensitive to exchange rates: when a currency loses value, a country can fall in the table without producing less. A large total also does not mean each inhabitant lives well \u2014 Nigeria, third on the continent, has more than 200 million people dividing its wealth into far smaller shares.",
+    "For Congolese families in Houston sending money home, the figure is a measure of scale, not of household income. Congo's tenth place says the economy is big; whether that size reaches a family's table in Kinshasa, Lubumbashi or Goma is the question the ranking cannot answer."
+   ],
+   "src": "Reporting summarized from Mobile Money News, Dec. 16, 2026, citing IMF World Economic Outlook projections, October 2026.",
+   "url": "https://news.mobilemoney.co/article/art-classement-economies-afrique-2026-20261216?lang=en",
+   "audio": "https://audio.yeepost.com/africagdp10.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africagdp10.mp3"
+  },
+  "houstonrepair350": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 CITY HALL \u00b7 HOUSTON",
+   "title": "$350 Million More, Four Months Later: Houston Council Votes This Morning on a Repair Contract Now Near $450 Million",
+   "dek": "Item 30 would raise TDIndustries' city facility maintenance deal to $449.6 million, most of it from the water and sewer fund, alongside $69 million to design more water treatment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Downtown_Houston_7.jpg/960px-Downtown_Houston_7.jpg",
+   "alt": "Downtown Houston (file photograph)",
+   "cap": "Downtown Houston (file photograph). Photo: kwramsauer, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 City Council votes at 9 a.m. Wednesday on adding $350 million to TDIndustries' city facility maintenance contract, less than four months after approving it on August 27, HCF Wire reported from the posted agenda. The new maximum would be $449,647,511, with $348.3 million coming from the Water and Sewer Operating Fund.",
+    "The contract was not competitively bid by the city; it was bought through the OMNIA Partners cooperative, which state law counts as meeting bid rules. The same agenda carries $69,353,228 for Black & Veatch to design Project 2 of the East Water Purification Plant expansion, adding 360 million gallons a day of treatment capacity \u2014 design only, with construction money to be requested later.",
+    "Also before Council: $23,097,250 for Skanska to start a 144,000-square-foot Municipal Courts building in the 1200 block of Washington Avenue, and $17,676,000 for Tellepsen Builders on the Northwest Transfer Station. Two sole-source deals grow as well, including Hach Company's water-testing award, extended to 2032 and nearly tripled to $21.4 million.",
+    "For Houston households, the water items are the ones that eventually reach the bill. A maintenance contract that grows by $350 million in a single vote, paid mostly from the water and sewer fund, is a decision about what ratepayers will carry \u2014 taken this morning, in public, at City Hall."
+   ],
+   "src": "Reporting summarized from HCF Wire's agenda check, updated Dec. 15, 2026, from the posted City Council agenda.",
+   "url": "https://hcfwire.com/agenda-check/",
+   "audio": "https://audio.yeepost.com/houstonrepair350.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonrepair350.mp3"
+  },
+  "womaroyalties": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC BUSINESS \u00b7 LAGOS",
+   "title": "Six Stations in Botswana Paid More Than 600 in Nigeria: Afrobeats Confronts Its Royalties Failure",
+   "dek": "At the WOMA roundtable in Lagos, industry veterans warned that global applause means little while the people behind the music cannot track or collect what they are owed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Keith_Brown_in_the_studio_recording_%27African_Ripples%27_at_Samurai_Recording_Studio%2C_NYC_-2020.jpg/960px-Keith_Brown_in_the_studio_recording_%27African_Ripples%27_at_Samurai_Recording_Studio%2C_NYC_-2020.jpg",
+   "alt": "A musician recording in a studio (file photograph)",
+   "cap": "A musician recording in a studio (file photograph). Photo: Jazzisbam, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 Six broadcast stations in Botswana, serving about two million people, remitted more in publishing royalties in 2024 than more than 600 stations in Nigeria, serving about 200 million, music executive Efe Omorogbe told the 2026 Wale Olomu Memorial Awards roundtable, ThisDay reported. He qualified the comparison with 'if I am not mistaken', but used it to name a serious failure of the Nigerian music business.",
+    "The December 12 discussion, titled 'Afrobeats Is Bigger Than Ever \u2014 But Are the People Behind the Music Getting Their Fair Share?', brought together Omorogbe, music lawyer Akinyemi Ayinoluwa and veteran producer Lemmy Otu Jackson. Their verdict converged: global visibility means little if the structures that protect, reward and sustain creators remain weak.",
+    "Ayinoluwa warned that poor documentation still deprives creators and their families of income, with children and estates of musicians from the 1970s and 1980s now trying to establish interests in works exploited on digital platforms without ownership records. Many Nigerian rights owners prefer foreign collecting societies for their transparency, he said, but deductions and withholding taxes keep part of the earnings abroad.",
+    "The WOMA awards ceremony follows on Saturday, December 19. For Houston's Afrobeats audience \u2014 streaming, dancing and paying for the music every weekend \u2014 the roundtable's question travels: the songs are global, but the money trail home is still broken."
+   ],
+   "src": "Reporting summarized from ThisDay, Dec. 15, 2026.",
+   "url": "https://thisday.com.ng/afrobeats-global-success-nigerias-local-failure-woma-roundtable-challenges-music-industry/",
+   "audio": "https://audio.yeepost.com/womaroyalties.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/womaroyalties.mp3"
+  },
+  "bankullishatta": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 LAGOS\u2013ACCRA",
+   "title": "Lagos Meets Accra in Jamestown: Bankulli and Shatta Wale Release 'Shame On Dem'",
+   "dek": "The Nigerian executive-artist and Ghana's dancehall king filmed the video among Jamestown's wooden fishing boats, in the busiest week of the West African music calendar.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jamestown%2C_Accra_%28P1100266%29.jpg/960px-Jamestown%2C_Accra_%28P1100266%29.jpg",
+   "alt": "Jamestown, Accra (file photograph)",
+   "cap": "Jamestown, Accra (file photograph). Photo: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ACCRA \u2014 Bankulli, the Nigerian singer, songwriter and Grammy-nominated A&R executive, has released 'Shame On Dem' with Ghana's Shatta Wale, a three-minute-ten-second dancehall single that arrived on streaming platforms on December 9 through Bankulli Entertainment and MAD Solutions, with its official video following on December 10, StupidDope reported.",
+    "The video was shot on location in Jamestown, Accra, among the wooden fishing boats of one of the oldest communities in Ghana's capital. It is a cross-border record in every sense: a Lagos executive-artist, an Accra superstar, and a release timed for Detty December, the peak of the West African music calendar.",
+    "Bankulli, born Abisagboola Oluseun John, has spent two decades as one of the connectors between African music and the global industry, in A&R and executive roles. Shatta Wale, Ghana's biggest dancehall star and a Billboard-charting artist, brings one of the most mobilized fanbases in African music, the Shatta Movement.",
+    "The single is aimed first at the two home markets, Ghanaian dancehall fans and Nigerian Afrobeats listeners \u2014 and at the diaspora audiences in London, Toronto and the United States who program Detty December from abroad. Houston's Ghanaian and Nigerian dance floors are exactly that audience."
+   ],
+   "src": "Reporting summarized from StupidDope, Dec. 2026.",
+   "url": "https://stupiddope.com/2026/12/bankulli-and-shatta-wale-link-lagos-and-accra-on-shame-on-dem-in-3-minutes-and-10-seconds/",
+   "audio": "https://audio.yeepost.com/bankullishatta.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bankullishatta.mp3"
+  },
+  "kunyeafro3": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Cape Town",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 CAPE TOWN",
+   "title": "Four Collaborations, Then New Year's Day Outdoors: Kunye Completes 'The Future Is Afro III'",
+   "dek": "The South African label closed its EP on December 11 and follows it with a two-stage Cape Town show on January 1, with Msaki live and OSKIDO as special guest.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/CapeTown_CityHall.jpg/960px-CapeTown_CityHall.jpg",
+   "alt": "Cape Town City Hall (file photograph)",
+   "cap": "Cape Town City Hall (file photograph). Photo: Martinvl, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "CAPE TOWN \u2014 Kunye Records completed The Future Is Afro III on December 11 with 'The End Of Time', a collaboration between Portuguese producer Xinobi, ISIKO and Meta_, Viranova reported Wednesday. The track is the fourth and last in the series of singles that make up the EP.",
+    "Ape Drums of Major Lazer and South African producer Bun Xapa open the record with 'Shake The Room'. Cebow M, MentMusik, Maxi Ofe and Wagathoni share the credits on 'Gbao', and Gumz and Candy Man build 'Chants Of Africa' around a spoken chant and a rolling bassline.",
+    "The label follows the release with a New Year's Day show at The Ostrich in Cape Town, billed as its first fully outdoor Cape Town event. Two stages run from 2 p.m. on Friday, January 1, 2027 until 2 a.m. Saturday, with Msaki billed for a live set, OSKIDO as special guest, and Shimza, Dlala Thukzin, DJ Kent, Bun Xapa, Darque, Stimming and Dwson also on the programme.",
+    "For Houston listeners who meet Afro house through streaming and late-night sets, the EP is the portable half of the story: four collaborations to carry into the new year, while Cape Town dances them outdoors."
+   ],
+   "src": "Reporting summarized from Viranova, Dec. 16, 2026.",
+   "url": "https://viranova.co.za/article/kunye-the-future-is-afro-iii-cape-town-new-years-day-2027",
+   "audio": "https://audio.yeepost.com/kunyeafro3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kunyeafro3.mp3"
+  },
+  "houstontrees16": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL \u00b7 HOUSTON",
+   "title": "Sixteen Places to Take the Tree: Houston Opens Holiday Recycling From December 26 to January 30",
+   "dek": "Natural trees, stripped of lights, ornaments and stands, will be turned into mulch and compost; flocked, painted and artificial trees are not accepted.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Christmas_Tree_Recycling_with_Goats_%2820230107-OC-CDP-0091%29.jpg/960px-Christmas_Tree_Recycling_with_Goats_%2820230107-OC-CDP-0091%29.jpg",
+   "alt": "Christmas tree recycling (file photograph)",
+   "cap": "Christmas tree recycling (file photograph). Photo: USDAgov, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Residents can recycle natural Christmas trees at 16 locations from December 26 through January 30, Houston Public Works announced, KPRC 2 reported Wednesday. The trees will be turned into mulch and compost.",
+    "Trees must be undecorated, with all lights, ornaments, tinsel, wire, nails and stands removed. Flocked, painted and artificial trees will not be accepted.",
+    "Residential drop-off centers taking trees include Central at 2240 Central Street, Kirkpatrick at 5565 Kirkpatrick, Sommermeyer at 14400 Sommermeyer, North Main at 9003 North Main, and Southwest at 10785 Southwest Freeway, with Living Earth locations also accepting natural trees. Residents are encouraged to confirm hours before visiting during the holidays; details are available by calling 3-1-1.",
+    "For Houston families taking the tree down after Christmas, the practical point is the window: five weeks, sixteen sites, and a bare tree. Strip it first, or the trip is wasted."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 16, 2026, citing Houston Public Works.",
+   "url": "https://stpauldailynews.com/stories/houston-launches-holiday-tree-recycling-program,2349302",
+   "audio": "https://audio.yeepost.com/houstontrees16.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstontrees16.mp3"
+  },
   "kinshasaebola12": {
    "time": "4:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 4:00 AM CST",
@@ -40579,6 +40735,12 @@
  },
  "lists": {
   "top": [
+   "africagdp10",
+   "houstonrepair350",
+   "womaroyalties",
+   "bankullishatta",
+   "kunyeafro3",
+   "houstontrees16",
    "kinshasaebola12",
    "baytownjury",
    "congowcs",
@@ -42405,6 +42567,7 @@
    "envoys"
   ],
   "business": [
+   "africagdp10",
    "google100k",
    "cngn980",
    "congocopper823",
@@ -42654,6 +42817,8 @@
    "ford"
   ],
   "houston": [
+   "houstontrees16",
+   "houstonrepair350",
    "baytownjury",
    "houstonnewamericans",
    "burnettbayland32",
@@ -43482,6 +43647,9 @@
    "rtxspark"
   ],
   "culture": [
+   "kunyeafro3",
+   "bankullishatta",
+   "womaroyalties",
    "bernarumba",
    "zozocelibataire",
    "koffieternellement",
@@ -45197,6 +45365,12 @@
   "congowcs": 1,
   "cngn980": 1,
   "google100k": 1,
-  "bernarumba": 1
+  "bernarumba": 1,
+  "africagdp10": 1,
+  "houstonrepair350": 1,
+  "womaroyalties": 1,
+  "bankullishatta": 1,
+  "kunyeafro3": 1,
+  "houstontrees16": 1
  }
 }
