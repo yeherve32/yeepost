@@ -1,5 +1,161 @@
 {
  "articles": {
+  "channelviewshelterlifted": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Channelview",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CHANNELVIEW \u00b7 DEVELOPING",
+   "title": "Schools Out of Shelter, Neighborhoods Still Inside: Channelview Fire Contained, Advisory Holds North of U.S. 90",
+   "dek": "Channelview ISD lifted its campus shelter status at 1:30 p.m. and said all students and staff are safe, while the sheriff's shelter-in-place advisory remained for neighborhoods north of Highway 90 and along Miller Roads 1, 2 and 3.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Myers-Spalti_Manufacturing_Plant_--_Houston%2C_Texas.jpg/960px-Myers-Spalti_Manufacturing_Plant_--_Houston%2C_Texas.jpg",
+   "alt": "An industrial plant in Houston (file photograph)",
+   "cap": "An industrial plant in Houston (file photograph). Photo: i_am_jim, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "CHANNELVIEW \u2014 The schools came out of shelter first. Channelview ISD lifted its campus shelter status at 1:30 p.m. Wednesday, nearly two hours after students and staff were secured inside, and said all students and staff are safe, the district reported through local stations.",
+    "The wider advisory did not lift with it. In a 12:45 p.m. update, LyondellBasell said the Harris County Sheriff's Office had issued a shelter-in-place advisory for neighborhoods north of U.S. Highway 90 and for businesses and homes along Miller Roads 1, 2 and 3, and that people there should remain indoors and follow local authorities until the advisory is lifted. Sources checked through mid-afternoon did not report that it had been lifted.",
+    "The fire began at about 10:45 a.m. in a unit at the facility's North Plant on Sheldon Road. The company said the fire remained contained to the affected area, all workers were accounted for, and no injuries were associated with the incident. Its monitoring, and the Harris County Fire Marshal's hazmat readings, found no off-site air-quality impact requiring community action at that time.",
+    "Road closures continued at Sheldon Road at Wallisville Road and on U.S. 90 between FM 2100 and Beltway 8. Investigators were to conduct an origin-and-cause investigation once it was safe to enter, and after-school buses were expected to face delays."
+   ],
+   "src": "Reporting summarized from KHOU, KPRC 2 and LyondellBasell's statements via ReadyHarris, Dec. 16, 2026.",
+   "url": "https://www.readyharris.org/Newsroom/News-Releases/Ready-Harris-All-News-Releases/lyondellbasell-update-regarding-channelview-facility-north-plant-fire",
+   "audio": "https://audio.yeepost.com/channelviewshelterlifted.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/channelviewshelterlifted.mp3"
+  },
+  "pasadenahighallclear": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Pasadena",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 PASADENA \u00b7 SCHOOLS",
+   "title": "All-Clear at Pasadena High: A Suspected Swatting Call Locked Down the Campus, No Credible Threat Found",
+   "dek": "Pasadena High School was placed on lockdown Wednesday while police investigated a call from the campus; the district later gave the all-clear and called it a suspected swatting call, with no credible threat confirmed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bastrop_High_School_Bastrop_Texas_2025.jpg/960px-Bastrop_High_School_Bastrop_Texas_2025.jpg",
+   "alt": "A Texas high school building (file photograph)",
+   "cap": "A Texas high school building (file photograph). Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "PASADENA \u2014 Pasadena High School was placed on lockdown Wednesday as police investigated a call originating from the campus, a Pasadena ISD communications official told KHOU, saying the call was being investigated out of caution and that no credible threat had been confirmed.",
+    "The district later gave the campus the all-clear, describing the episode as a suspected swatting call \u2014 a false report meant to draw a heavy police response. There was no verified confirmation of gunfire at the school or of anyone injured.",
+    "Officers swept the campus with school personnel while families waited for word from the district. Officials reminded families to wait for verified messages directly from the school district and local police rather than sharing unconfirmed posts on social media.",
+    "Details about the caller and the exact content of the call were not released while detectives looked into how the report started."
+   ],
+   "src": "Reporting summarized from KHOU 11, Dec. 16, 2026.",
+   "url": "https://www.theactualnews.com/story/pasadena-high-school-on-lockdown-as-police-investigate-call-district-off-42d47e61",
+   "audio": "https://audio.yeepost.com/pasadenahighallclear.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pasadenahighallclear.mp3"
+  },
+  "kenya140americans": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "world",
+   "kicker": "DIASPORA \u00b7 KENYA \u00b7 HOMECOMING",
+   "title": "140 Americans Land in Kenya to Look at Houses, Hospitals and Businesses \u2014 Homecoming, or a New Divide?",
+   "dek": "A delegation of 140 Americans arrived in Kenya this week to explore investment, real estate, healthcare and relocation, in a visit that asks who the African homecoming economy is really for.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Skyline_of_Nairobi_02.jpg/960px-Skyline_of_Nairobi_02.jpg",
+   "alt": "The skyline of Nairobi, Kenya",
+   "cap": "The skyline of Nairobi, Kenya. Photo: Cynthia Omondi, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NAIROBI \u2014 A delegation of 140 Americans has arrived in Kenya through an initiative organised by Traverze Culture, with a programme of property tours, hospital visits, business masterclasses and meetings with potential investment partners, LNN Digital reported Wednesday.",
+    "Not all 140 have committed to permanent relocation. But the visit reflects a growing interest in Africa as a destination for living, working, investing and retirement \u2014 the same current that has brought African Americans to Ghana, which granted citizenship to 524 members of the diaspora in November 2024, and that Kenya has courted with measures such as its Class N digital nomad permit, requiring assured annual foreign income of $55,000.",
+    "The arithmetic cuts both ways. An American earning $3,000 a month from a pension or remote work would receive roughly 390,000 Kenyan shillings, in an economy where about 18.1 million people worked in the informal sector in 2025 and earnings can be irregular. Kenya's own diaspora sent home 931.8 billion shillings between June 2024 and May 2025, with the United States accounting for 43.5 percent.",
+    "For Houston families weighing the same questions \u2014 a house back home, care for parents, a business that straddles two countries \u2014 the delegation is a mirror: the homecoming is real, and so is the question of whether it lifts local livelihoods or prices them out."
+   ],
+   "src": "Reporting summarized from LNN Digital, Dec. 16, 2026.",
+   "url": "https://lnn.digital/the-african-dream-are-americans-coming-home/",
+   "audio": "https://audio.yeepost.com/kenya140americans.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenya140americans.mp3"
+  },
+  "dangoteafrexim10bn": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA \u00b7 FUEL",
+   "title": "Fuel Without Dollars: Dangote Refinery to Supply African Countries in Local Currencies Under a $10 Billion Afreximbank Programme",
+   "dek": "Dangote Petroleum Refinery will supply the first volumes under a financing arrangement that lets African countries pay for fuel imports in local currencies during the facility's first year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cdu-dangote-lekki3.jpg/960px-Cdu-dangote-lekki3.jpg",
+   "alt": "The Dangote refinery at Lekki, Lagos",
+   "cap": "The Dangote refinery at Lekki, Lagos. Photo: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 Dangote Petroleum Refinery will supply the initial volumes of petroleum products under a new $10 billion Afreximbank financing arrangement that allows African countries to pay for fuel imports in local currencies during the facility's first year, Peoples Gazette reported Wednesday.",
+    "The design attacks one of the continent's oldest drains: fuel bought in dollars, with scarce foreign exchange, from refineries outside Africa. Paying a Nigerian refinery in local currency keeps the transaction inside African payment systems and eases pressure on reserves.",
+    "For the diaspora, the stakes are practical. Fuel prices drive transport, food and generator costs for families back home, and every dollar not spent importing refined fuel is a dollar that stays in the economy remittances are trying to support.",
+    "The arrangement is in its first year, and the volumes, pricing and list of participating countries will decide whether it becomes a structural change or a pilot. But the direction \u2014 African crude, refined in Africa, sold in African currencies \u2014 is the one trade ministers have promised for decades."
+   ],
+   "src": "Reporting summarized from Peoples Gazette Nigeria via tralac Daily News, Dec. 16, 2026.",
+   "url": "https://www.tralac.org/news/article/17343-tralac-daily-news-16-december-2026.html",
+   "audio": "https://audio.yeepost.com/dangoteafrexim10bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dangoteafrexim10bn.mp3"
+  },
+  "bawumiapapss": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 GHANA \u00b7 WEST AFRICA",
+   "title": "'Drop the Eco': Bawumia Tells ECOWAS to Embrace PAPSS and Mobile Money Instead of a Single Currency",
+   "dek": "Ghana's Dr Mahamudu Bawumia urged West Africa on Wednesday to abandon the long-delayed single currency and build instead on the Pan-African Payment and Settlement System and mobile money interoperability.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Accra_Ghana.jpg/960px-Accra_Ghana.jpg",
+   "alt": "Accra, Ghana",
+   "cap": "Accra, Ghana. Photo: Mohamed.zaghllol, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ACCRA \u2014 Dr Mahamudu Bawumia, the New Patriotic Party's 2028 flagbearer, has urged the Economic Community of West African States to abandon its pursuit of a single regional currency, the ECO, and instead adopt the Pan-African Payment and Settlement System alongside mobile money interoperability, Modern Ghana reported Wednesday.",
+    "In a social media post on December 16, Bawumia described digital payment systems as a more practical and affordable alternative to establishing a common currency across West Africa \u2014 a project whose launch dates have slipped for years.",
+    "The argument lands where the diaspora lives. Money sent home already moves by phone; a system that lets a payment cross from Accra to Abidjan or Lagos without a dollar detour would cut costs for traders and families alike, without waiting for sixteen central banks to agree on one currency.",
+    "ECOWAS has not answered the proposal. But coming from a former central bank deputy governor who built his reputation on digital payments, the call reframes the question: not one money for West Africa, but one way for West Africa's money to move."
+   ],
+   "src": "Reporting summarized from Modern Ghana via tralac Daily News, Dec. 16, 2026.",
+   "url": "https://www.tralac.org/news/article/17343-tralac-daily-news-16-december-2026.html",
+   "audio": "https://audio.yeepost.com/bawumiapapss.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bawumiapapss.mp3"
+  },
+  "innossbelengi": {
+   "time": "3:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 CONGO CHART",
+   "title": "'Elengi' at No. 1: Innoss'B and Koffi Olomide Lead Congo's Afrobeats Chart, Ferre Gola Behind Them",
+   "dek": "Innoss'B's 'Elengi', featuring Koffi Olomide, sits at No. 1 on the live Afrobeats chart in DR Congo this evening, with Ferre Gola holding the next two places.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/BAALS_Music_Festival_2014_-_Crowd.png",
+   "alt": "A music festival crowd (file photograph)",
+   "cap": "A music festival crowd (file photograph). Photo: Abffw, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 'Elengi' by Innoss'B, featuring Koffi Olomide, is No. 1 on the live Afrobeats chart in DR Congo this evening, Muzey reported, in a chart ordered by listener votes in its app and updated at 6:22 p.m. West Africa Time.",
+    "Behind the collaboration, Ferre Gola holds the next two places: 'Court circuit' at No. 2 and 'Apprivois\u00e9' at No. 3. The order changes as votes land, and the chart locks at midnight, Kinshasa time.",
+    "The top three read like a family tree of Congolese music in December: the young star beside the Grand Mopao, and Ferre \u2014 the voice of a generation between them \u2014 filling the places behind. It is the same week the rumba chart had Flavour, Fally Ipupa and Tekno in front, with Fally alone behind them.",
+    "For Houston dance floors this weekend, the chart is a playlist with a verdict attached: play 'Elengi' first, and keep Ferre close behind."
+   ],
+   "src": "Reporting summarized from the Muzey live chart for DR Congo, updated Dec. 16, 2026.",
+   "url": "https://muzey.cc/charts/dr-congo/afrobeats/",
+   "audio": "https://audio.yeepost.com/innossbelengi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/innossbelengi.mp3"
+  },
   "channelviewfire1045": {
    "time": "2:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
@@ -42086,6 +42242,12 @@
  },
  "lists": {
   "top": [
+   "channelviewshelterlifted",
+   "pasadenahighallclear",
+   "kenya140americans",
+   "dangoteafrexim10bn",
+   "bawumiapapss",
+   "innossbelengi",
    "channelviewfire1045",
    "houstoninspectors1000",
    "harristransitfree",
@@ -43974,6 +44136,8 @@
    "envoys"
   ],
   "business": [
+   "bawumiapapss",
+   "dangoteafrexim10bn",
    "nigeriavirtualcouncil",
    "ghanacashew12",
    "nigeriagrid35mw",
@@ -44234,6 +44398,8 @@
    "ford"
   ],
   "houston": [
+   "pasadenahighallclear",
+   "channelviewshelterlifted",
    "harristransitfree",
    "houstoninspectors1000",
    "channelviewfire1045",
@@ -44493,6 +44659,7 @@
    "foofighters"
   ],
   "world": [
+   "kenya140americans",
    "monusco4days",
    "kagameplunderclaim",
    "ghirmayeritrea20",
@@ -45093,6 +45260,7 @@
    "rtxspark"
   ],
   "culture": [
+   "innossbelengi",
    "congofreshwashington",
    "afronation2027fally",
    "lizzotoys5000",
@@ -46878,6 +47046,12 @@
   "harristransitfree": 1,
   "congofreshwashington": 1,
   "nigeriavirtualcouncil": 1,
-  "foxndaa216": 1
+  "foxndaa216": 1,
+  "channelviewshelterlifted": 1,
+  "pasadenahighallclear": 1,
+  "kenya140americans": 1,
+  "dangoteafrexim10bn": 1,
+  "bawumiapapss": 1,
+  "innossbelengi": 1
  }
 }
