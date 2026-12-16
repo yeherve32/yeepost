@@ -1,5 +1,135 @@
 {
  "articles": {
+  "fizi240k": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Fizi, South Kivu",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU \u00b7 DISPLACED",
+   "title": "240,000 People in Fizi Need Aid: An Official Counts the Cost of the Hauts-Plateaux Fighting",
+   "dek": "Territorial administrator Sammy Badibanga says families who fled clashes in the Lulenge sector are living in difficult conditions, with infrastructure and livelihoods destroyed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Lamba_village%2C_Fizi%2C_South_Kivu_Province.jpg/960px-Lamba_village%2C_Fizi%2C_South_Kivu_Province.jpg",
+   "alt": "Lamba village in Fizi territory, South Kivu (file photograph)",
+   "cap": "Lamba village in Fizi territory, South Kivu (file photograph). Photo: MONUSCO, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "FIZI, South Kivu \u2014 At least 240,000 displaced people are living in difficult humanitarian conditions in Fizi territory, its administrator Sammy Badibanga said on Wednesday, after families fled armed clashes in the Hauts-Plateaux, particularly the Lulenge sector, Radio Okapi reported.",
+    "Badibanga blamed attacks by Twirwaneho and Red Tabara fighters, supported, he said, by rebels of the Front pour la refondation de la nation, the FRN coalition that absorbed M23. The repeated violence, he said, has destroyed infrastructure and livelihoods across the territory.",
+    "The Fizi figure lands in the same week as a separate United Nations count of at least 156,000 people displaced in neighbouring Uvira territory since November 20, who had yet to receive aid. Together they describe a South Kivu displacement crisis measured in the hundreds of thousands, running alongside the Ebola emergency further north.",
+    "For Congolese families in Houston with relatives in Fizi and Uvira, the two numbers are the ones to hold on to this morning: 240,000 in Fizi needing humanitarian aid, by the territory's own administrator, and no confirmed capture of Sange or Uvira as the FRN pushes through the Ruzizi plain."
+   ],
+   "src": "Reporting summarized from Radio Okapi via NewsBoulevard and Congo Ledger, Dec. 16, 2026, with United Nations OCHA figures.",
+   "url": "https://newsboulevard.com/news/at-least-240000-internally-displaced-people-need-humanitarian-aid-in-fizi-official-says-T66gr4tc0Ri01Y0u7O5V",
+   "audio": "https://audio.yeepost.com/fizi240k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fizi240k.mp3"
+  },
+  "kagameuwase": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 RWANDA \u00b7 MINERALS",
+   "title": "'They Are Punishing Rwanda': Kagame Swears In the Mining Minister the EU Just Sanctioned",
+   "dek": "Alice Uwase took charge of a new Ministry of Mineral Resources days after Brussels froze her assets over minerals from rebel-held eastern Congo. Kagame says she did nothing wrong.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kigali_City_Car_free_Zone_Monument.jpg/960px-Kigali_City_Car_free_Zone_Monument.jpg",
+   "alt": "A monument in Kigali (file photograph)",
+   "cap": "A monument in Kigali (file photograph). Photo: ROSEMURA250, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KIGALI \u2014 Rwanda's President Paul Kagame said on Tuesday that Alice Uwase, sanctioned by the European Union last week and sworn in the same day as minister of mineral resources, had done nothing wrong, Reuters reported.",
+    "The EU added Uwase to its Congo restrictive-measures list in a notice dated December 11, citing her role as chief executive of Rwanda's mines board, the regulator overseeing the sector and its mineral traceability. Brussels says minerals dug in areas of eastern Congo controlled by M23 are trafficked into Rwanda, mixed with domestic output and exported as Rwandan. The measures freeze her assets in the EU and ban her from entering or transiting its member states.",
+    "'It is not that Alice herself committed any wrongdoing; they are punishing Rwanda,' Kagame said at the swearing-in. Uwase, appointed on December 14 to head the newly created ministry, did not comment on the sanctions at the ceremony and has not responded to requests for comment.",
+    "Rwanda's mineral export earnings rose from 373.4 million dollars in 2017 to 1.75 billion dollars in 2024, and Kigali targets 2.17 billion dollars a year by 2029. Congo, Western governments and UN experts accuse Rwanda of backing M23; Kigali rejects the charge. For Houston's Congolese readers, the swearing-in is the signal: the official Brussels sanctioned over Congo's minerals now runs Rwanda's mining ministry."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15-16, 2026, and African Bulletin 24, Dec. 16, 2026.",
+   "url": "https://www.reuters.com/world/africa/rwandas-president-says-mining-minister-sanctioned-by-eu-did-nothing-wrong-2026-12-15/",
+   "audio": "https://audio.yeepost.com/kagameuwase.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kagameuwase.mp3"
+  },
+  "applemacminihou": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 BUSINESS \u00b7 JOBS",
+   "title": "Assembled in Houston: Apple's Mac Mini Starts Shipping From Texas",
+   "dek": "Final assembly of the M6 and M5 Pro Mac mini has begun at Apple's Houston site, with units reaching U.S. customers next week \u2014 parts still come from around the world.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Houston_seen_from_an_Air_Canada_flight.jpg/960px-Houston_seen_from_an_Air_Canada_flight.jpg",
+   "alt": "Houston seen from the air (file photograph)",
+   "cap": "Houston seen from the air (file photograph). Photo: Capvideo, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Apple has begun shipping Mac mini computers assembled at its Houston facility for the first time, the company announced on Tuesday, with units reaching U.S. customers next week.",
+    "The machines are the current Mac mini line, with M6 and M5 Pro chips. Houston does final assembly \u2014 the last stage where components become a finished computer \u2014 using parts sourced from around the world, Apple said. Production in China and Vietnam continues, and Apple has not said how many units Houston will build or whether buyers can tell a Houston-built machine from any other.",
+    "The Mac mini factory, announced in February and now operational, doubles the footprint of Apple's Houston site, which already ships AI servers for the company's data centers. An Advanced Manufacturing Center opened at the same facility in August to share production methods with small and medium-sized businesses. Apple counts the expansion toward its 600 billion dollar U.S. commitment and says its Houston operations will create thousands of jobs altogether.",
+    "For Houston's diaspora job seekers, the distinction matters as much as the headline: this is assembly and training work in Texas, inside a global supply chain \u2014 and the hiring pipeline runs through Apple's manufacturing partners and the training center on site, not through an Apple store."
+   ],
+   "src": "Reporting summarized from Apple's December 15, 2026 announcement and Business Wire.",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "audio": "https://audio.yeepost.com/applemacminihou.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/applemacminihou.mp3"
+  },
+  "sarapelaw24": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Johannesburg",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 SOUTH AFRICA \u00b7 COURTS",
+   "title": "An Unreasonable Belief Is No Defence: South Africa's Top Court Gives Parliament Two Years",
+   "dek": "The Constitutional Court ruled that parts of the rape law are unconstitutional \u2014 but suspended its order for 24 months, so the loophole stays open until Parliament acts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Constitutional_Court_of_South_Africa.jpg/960px-Constitutional_Court_of_South_Africa.jpg",
+   "alt": "The Constitutional Court of South Africa (file photograph)",
+   "cap": "The Constitutional Court of South Africa (file photograph). Photo: Stefan Sch\u00e4fer, Lich, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "JOHANNESBURG \u2014 South Africa's Constitutional Court ruled on Tuesday that parts of the country's rape law are unconstitutional because they let an accused person escape conviction by claiming a genuine but unreasonable belief that the complainant had consented, Reuters and the court reported.",
+    "The court confirmed the invalidity of sections 3 and 4 of the Sexual Offences Act \u2014 rape and compelled rape \u2014 only to the extent that they do not criminalise non-consensual sexual penetration where the accused wrongly and unreasonably believed there was consent. Mere submission, acquiescence or lack of resistance does not constitute consent, the judgment said. It declined to strike down the Act's other sexual-offence provisions and dismissed a bid to remove consent from the definitions altogether.",
+    "The case was brought by The Embrace Project, which campaigns against gender-based violence, and survivor Inge Holztr\u00e4ger, whose alleged attacker was acquitted after prosecutors failed to prove beyond reasonable doubt that he knew she had not consented.",
+    "Crucially, the court suspended its declaration of invalidity for 24 months, until December 2028, leaving the remedy and any sentencing changes to Parliament. Until the amendment passes, the gap the court found unconstitutional remains in the law \u2014 a two-year clock now runs over South Africa's Parliament."
+   ],
+   "src": "Reporting summarized from Reuters and the Constitutional Court judgment [2026] ZACC 46, Dec. 15-16, 2026.",
+   "url": "https://www.reuters.com/world/africa/south-africas-top-court-strikes-down-rape-law-loophole-over-consent-2026-12-15/",
+   "audio": "https://audio.yeepost.com/sarapelaw24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sarapelaw24.mp3"
+  },
+  "ugandamuntu": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kampala",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 UGANDA \u00b7 OPPOSITION",
+   "title": "The Army Chief Ordered It Himself: Uganda Arrests Ex-Commander Mugisha Muntu",
+   "dek": "Gen. Muhoozi Kainerugaba announced the arrest of the opposition leader, said he would seek the death sentence \u2014 then said Wednesday his father had told him not to kill Muntu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kampala_city.jpg/960px-Kampala_city.jpg",
+   "alt": "Kampala, Uganda (file photograph)",
+   "cap": "Kampala, Uganda (file photograph). Photo: Emolot, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KAMPALA \u2014 Uganda's military arrested retired Maj. Gen. Gregory Mugisha Muntu, a former army commander who now leads the opposition Alliance for National Transformation, and said he will be charged before the General Court Martial, Reuters and Ugandan outlets reported.",
+    "Acting defence spokesman Col. Chris Magezi said on Tuesday that Muntu would be presented and charged for involvement in subversive activities and other crimes against the state. The military has not specified the activities, the evidence, or a court date, and Muntu has not been convicted of any offence.",
+    "Chief of Defence Forces Gen. Muhoozi Kainerugaba, President Yoweri Museveni's son, announced on X that he had personally ordered the arrest and would seek the death sentence. On Wednesday he posted that he would not kill Muntu because, he said, his father had instructed him not to. Muntu's party rejected the allegations; its secretary general Alice Alaso called him one of the most disciplined and law-abiding citizens in the country.",
+    "Muntu, 68, commanded Uganda's army from 1989 to 1998 after fighting in the movement that brought Museveni to power in 1986, later led the Forum for Democratic Change, and founded his current party in 2019. He joins other opposition figures in detention, including former presidential candidate Kizza Besigye, held since November 2024 on treason charges he denies."
+   ],
+   "src": "Reporting summarized from Reuters, The Edge Uganda and Eagle, Dec. 15-16, 2026.",
+   "url": "https://www.reuters.com/world/africa/uganda-arrests-former-military-chief-turned-opposition-leader-subversion-2026-12-15/",
+   "audio": "https://audio.yeepost.com/ugandamuntu.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ugandamuntu.mp3"
+  },
   "congobelgiumdenial": {
    "time": "7:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
@@ -41047,6 +41177,11 @@
  },
  "lists": {
   "top": [
+   "fizi240k",
+   "kagameuwase",
+   "applemacminihou",
+   "sarapelaw24",
+   "ugandamuntu",
    "congobelgiumdenial",
    "traetruth8",
    "kenyaanthrax5",
@@ -43145,6 +43280,7 @@
    "ford"
   ],
   "houston": [
+   "applemacminihou",
    "traetruth8",
    "houstontrees16",
    "houstonrepair350",
@@ -43395,6 +43531,10 @@
    "foofighters"
   ],
   "world": [
+   "ugandamuntu",
+   "sarapelaw24",
+   "kagameuwase",
+   "fizi240k",
    "senegalmauritania15",
    "kenyaanthrax5",
    "congobelgiumdenial",
@@ -45719,6 +45859,11 @@
   "kenyaanthrax5": 1,
   "kadunalcng560": 1,
   "senegalmauritania15": 1,
-  "gracelokwakumama": 1
+  "gracelokwakumama": 1,
+  "fizi240k": 1,
+  "kagameuwase": 1,
+  "applemacminihou": 1,
+  "sarapelaw24": 1,
+  "ugandamuntu": 1
  }
 }
