@@ -1,5 +1,161 @@
 {
  "articles": {
+  "cameroon550afdb": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Yaound\u00e9",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 CAMEROON \u00b7 FINANCE",
+   "title": "\u20ac550 Million Over 15 Years at 5.61 Percent: Cameroon Borrows With an AfDB Guarantee",
+   "dek": "The sustainable financing, announced December 14, carries a partial credit guarantee of up to \u20ac466 million from the African Development Bank \u2014 84.7 percent of the loan, and a far longer tenor than January's issue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/1Place_de_l%27ind%C3%A9pendance_hypodrome_Yaound%C3%A9_%282%29.jpg/960px-1Place_de_l%27ind%C3%A9pendance_hypodrome_Yaound%C3%A9_%282%29.jpg",
+   "alt": "Place de l'Ind\u00e9pendance in Yaound\u00e9, Cameroon (file photograph)",
+   "cap": "Place de l'Ind\u00e9pendance in Yaound\u00e9, Cameroon (file photograph). Photo: Franco237, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "YAOUND\u00c9 \u2014 Cameroon has completed a \u20ac550 million sustainable financing transaction with a maturity of 15 years and an overall cost of 5.61 percent, supported by a partial credit guarantee of up to \u20ac466 million from the African Development Bank, the Ministry of Finance announced on December 14.",
+    "The guarantee covers up to 84.7 percent of the financing \u2014 about CFAF 360.8 billion in total, with CFAF 305.7 billion guaranteed \u2014 reducing lenders' exposure to default risk and helping Cameroon secure more favourable borrowing conditions, Business in Cameroon reported. The ministry did not disclose the lenders' identities, the projects to be funded, or whether the money has been disbursed.",
+    "The operation follows approval by the AfDB's Board of Directors and falls under the sustainable finance framework the government published in March 2025, under which eligible expenditures for funds raised in 2026 can span the 2024 to 2028 budget years. The government says it is diversifying financing sources, reducing borrowing costs and extending the average maturity of public debt while meeting debt sustainability targets \u2014 January's $750 million issue, by contrast, ran seven years at a far higher effective cost.",
+    "For Cameroonian families in Houston, the practical question is what the money builds: the guarantee lowers the price of borrowing, but the ministry has yet to name the projects or confirm disbursement, and that list \u2014 roads, water, schools, hospitals \u2014 is where a financing becomes a fact at home."
+   ],
+   "src": "Reporting summarized from Cameroon's Ministry of Finance, Dec. 14, 2026, and Business in Cameroon, Dec. 15, 2026.",
+   "url": "https://www.businessincameroon.com/finance/1512-17394-cameroon-secures-cfa-360-8-billion-loan-at-lower-cost-over-15-years-with-afdb-guarantee",
+   "audio": "https://audio.yeepost.com/cameroon550afdb.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cameroon550afdb.mp3"
+  },
+  "kenyarobustimf": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 KENYA \u00b7 IMF",
+   "title": "Robust Growth, Heavy Debt: The IMF Gives Kenya a Mixed Report Card",
+   "dek": "The Fund said Wednesday that growth is strong but debt vulnerabilities remain, with no new financing programme since the $3.6 billion deal expired \u2014 and an election next August on the horizon.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kenyatta_International_Convention_Centre.jpg/960px-Kenyatta_International_Convention_Centre.jpg",
+   "alt": "The Kenyatta International Convention Centre in Nairobi (file photograph)",
+   "cap": "The Kenyatta International Convention Centre in Nairobi (file photograph). Photo: Francis Akuka for the Wikimedia Foundation, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NAIROBI \u2014 The International Monetary Fund said on Wednesday that Kenya's economic growth was robust but debt vulnerabilities remained, and that additional policies were needed to reduce poverty and increase job opportunities, Reuters reported.",
+    "Kenya, which has been struggling with high debt repayments, has not had an IMF financing programme since a previous $3.6 billion deal expired in April last year. Several rounds of talks in Nairobi and Washington since then have not yielded a new programme, mainly because of a dispute over whether securitised loans taken on by the government for infrastructure projects should be treated as sovereign debt.",
+    "The latest IMF visit was structured as a regular review of the economy and policies rather than talks aimed at a new deal, with discussions focused on recent developments, the outlook, public finances, the authorities' governance reform agenda and inclusive growth. The Fund flagged a presidential election next August as a risk that could raise uncertainty and curb investment.",
+    "For Kenyan families in Houston sending money home, the report card cuts both ways: the economy they remit into is growing, but the government's debt bill \u2014 and the argument over how to count it \u2014 still stands between Nairobi and a new IMF anchor."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 16, 2026.",
+   "url": "https://www.reuters.com/world/africa/kenya-growth-is-robust-debt-vulnerabilities-remain-imf-says-2026-12-16/",
+   "audio": "https://audio.yeepost.com/kenyarobustimf.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyarobustimf.mp3"
+  },
+  "elebelingala": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGO \u00b7 LINGALA",
+   "title": "'Mundele de Paris' at the Ministry: Congo's Culture Minister Backs Lingala's Digital Creators",
+   "dek": "Yolande Elebe Ma Ndembo met Mukanga, the non-Congolese creator who learned Lingala from rumba and teaches it online \u2014 days after rumba's fifth UNESCO anniversary.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kinshasa_street.jpg/960px-Kinshasa_street.jpg",
+   "alt": "A street in Kinshasa (file photograph)",
+   "cap": "A street in Kinshasa (file photograph). Photo: Marc Vick, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 The promotion of Lingala also runs through digital platforms and content creators, and Congo's Minister of Culture, Arts and Heritage, Yolande Elebe Ma Ndembo, has met one of its most visible online ambassadors, Digital Congo reported on Wednesday.",
+    "The minister exchanged with Mukanga, known on social media as Mundele de Paris, a creator who introduces the language through videos mixing humour, SAPE culture and Lingala expressions. Of non-Congolese origin, Mukanga discovered Lingala through Congolese rumba before learning it as an autodidact, and his productions now carry the language to an international audience.",
+    "The meeting follows the National Day of Culture and Arts and the fifth anniversary of Congolese rumba's inscription on UNESCO's list of the intangible cultural heritage of humanity, marked on December 14. It puts back at the centre of debate the need to keep national languages alive beyond borders by encouraging digital creators to build them into their content.",
+    "For Houston's Congolese families \u2014 where Lingala is heard in church, at the salon and across the dinner table \u2014 the ministry's message travels well: the language their children inherit is now also a language strangers learn from rumba, one video at a time."
+   ],
+   "src": "Reporting summarized from Digital Congo, Dec. 16, 2026.",
+   "url": "https://digitalcongo.org/detail18949-rdc-yolande-elebe-encourage-la-promotion-internationale-du-lingala-a-travers-les-createurs-de-contenus-numeriques",
+   "audio": "https://audio.yeepost.com/elebelingala.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/elebelingala.mp3"
+  },
+  "saxenophobiaau": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Addis Ababa",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 AFRICAN UNION \u00b7 MIGRATION",
+   "title": "'Not in the Dock': South Africa Says the AU Summit Will Not Debate Xenophobia",
+   "dek": "Ghana and Nigeria asked for attacks on African migrants to reach next month's summit agenda; Pretoria says SADC is already handling migration and the AU should leave it to the region.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/130724-M-EV637-336_%289359242587%29.jpg/960px-130724-M-EV637-336_%289359242587%29.jpg",
+   "alt": "The African Union headquarters in Addis Ababa (file photograph)",
+   "cap": "The African Union headquarters in Addis Ababa (file photograph). Photo: Aaron Hostutler, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ADDIS ABABA \u2014 South Africa says attacks on African migrants in the country will not be debated at the African Union summit in Addis Ababa next month, even though Ghana and Nigeria have asked for it, Daily Maverick reported, in coverage summarised on Wednesday.",
+    "The two countries raised the matter at the AU Permanent Representatives Council on December 4. South Africa's Minister of International Relations and Cooperation, Ronald Lamola, said there would be no discussion of it at the summit, arguing that the Southern African Development Community, which South Africa currently chairs, is already dealing with migration and the AU should leave it to the region. SADC officials are meeting in Eswatini from December 15 to 17, with a ministerial dialogue planned for January.",
+    "Lamola described migration as a shared responsibility of countries of origin, transit and destination, and said the AU should not treat South Africa as an accused, like in the dock, though a closed session of heads of state could still discuss regional migration. Nigeria has been the louder voice: its Consul General condemned the killing of a Nigerian man, Peter Nonso Nnodu, by municipal police in Mthatha on December 5, and was reported as saying at least 120 Nigerians had been killed in South Africa in four years. At the ECOWAS summit in Abuja on December 13, President Tinubu, speaking through Vice President Kashim Shettima, called the situation unacceptable.",
+    "Ghana raised the issue at an AU foreign ministers' meeting in July, and President Mahama said he had secured a commitment to place the attacks on the summit agenda; Ghana has also evacuated hundreds of its citizens from South Africa this year. For African families in Houston with relatives working in South Africa, the argument is not procedural: it is about whether a continent will name, in its own summit hall, what is happening to its own migrants."
+   ],
+   "src": "Reporting summarized from Daily Maverick, Dec. 15, 2026, via PR Ghana, Dec. 16, 2026.",
+   "url": "https://prghana.com/2026/12/16/not-in-the-dock-south-africa-says-the-au-summit-will-not-debate-xenophobia-raised-by-ghana-and-nigeria-what-the-war-of-words-teaches-about-public-diplomacy/",
+   "audio": "https://audio.yeepost.com/saxenophobiaau.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/saxenophobiaau.mp3"
+  },
+  "lagosparisfeat": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 AFROBEATS",
+   "title": "Lagos Feat. Paris: Adekunle Gold and Tayc Headline a Week of French-Nigerian Music",
+   "dek": "The festival founded by Nigerian-French entrepreneur Wale Gbadamosi-Oyekanmi brought mentoring for young women producers, joint recording sessions and concerts to Detty December.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Process_of_Making_The_Experience_Lagos_Concert_Stage.%286%29.jpg/960px-Process_of_Making_The_Experience_Lagos_Concert_Stage.%286%29.jpg",
+   "alt": "A concert stage being built in Lagos (file photograph)",
+   "cap": "A concert stage being built in Lagos (file photograph). Photo: Koutchika Lihouenou Gaspard, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 The Lagos feat. Paris festival, which concluded this month, strengthened the collaboration between French and Nigerian artists in Afrobeats, B-Empire Magazine Africa reported on Wednesday.",
+    "Founded by Nigerian-French entrepreneur Wale Gbadamosi-Oyekanmi, the week-long event featured a music production mentoring programme for young women, joint recording sessions and concerts. It was headlined by Nigerian star Adekunle Gold and French-Cameroonian singer Tayc, and also included French-Nigerian singer F\u00e9f\u00e9 and Cotonou-based Afrobeats artist Opa.",
+    "The festival tapped into Lagos's annual Detty December festivities, when the city attracts global visitors for music and cultural events. Gbadamosi-Oyekanmi explained that the aim was not to build but to strengthen the existing bridge between French and Nigerian music cultures, noting the historical popularity of French-language songs in Nigeria and recent collaborations such as Tiakola and Asake's Badman Gangsta.",
+    "For Houston's francophone and anglophone African music fans \u2014 who often meet on the same dance floor \u2014 Lagos feat. Paris is the season's thesis in one name: the bridge between Paris and Lagos already exists, and December is when both ends of it sing at once."
+   ],
+   "src": "Reporting summarized from B-Empire Magazine Africa, Dec. 16, 2026.",
+   "url": "https://africa.b-empiremagazine.com/lagos-feat-paris-festival-strengthens-french-nigerian-afrobeats-collaboration/",
+   "audio": "https://audio.yeepost.com/lagosparisfeat.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lagosparisfeat.mp3"
+  },
+  "elnayaanstar": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 AFROBEATS",
+   "title": "EL Nayaan Wins Next Afrobeats Star \u2014 and the Real Test Starts Now",
+   "dek": "ONErpm announced the Season 2 winner on December 14 with a recording deal through U-Records; the advertised \u20a6225 million package and the 'six-figure' deal are not the same number, and no release date is public.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Concert_Stage_1.jpg/960px-Concert_Stage_1.jpg",
+   "alt": "A concert stage in Lagos (file photograph)",
+   "cap": "A concert stage in Lagos (file photograph). Photo: Koutchika Lihouenou Gaspard, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 EL Nayaan has won Season 2 of Next Afrobeats Star, with a recording deal through U-Records and Entertainment in collaboration with ONErpm, ONErpm announced on December 14, InterSpace Daily reported on Wednesday. Suzuki by CFAO Nigeria, the competition's car partner, separately congratulated him as the winner and says a car is part of the prize.",
+    "ONErpm says the arrangement is meant to provide music production, marketing, distribution and audience development beyond the show, describing U-Records as the recording-deal partner and itself as the show's official music partner. It does not publish the contract, name an initial release date, or disclose the ownership, term or recoupment provisions. The show was created and produced by Ultima Studios and powered by MTN Nigeria.",
+    "The prize value needs care. At the July launch, an advertised \u20a6225 million recording-deal package was reported, and Suzuki repeated that value in its winner announcement; ONErpm's December 14 statement instead calls the deal six-figure without specifying a currency. Neither announcement breaks down what is cash, recording or marketing spend, so the advertised value should not be read as a payment to the artist.",
+    "For Afrobeats fans in Houston, the practical marker is the first official release under the new arrangement: its label and distribution credits, and a clear release plan, will say more about the business outcome than the finale alone. Winning supplies the attention; the release will show whether the television audience carries over to the streaming platforms."
+   ],
+   "src": "Reporting summarized from InterSpace Daily, Dec. 16, 2026, and ONErpm's Dec. 14, 2026 announcement.",
+   "url": "https://interspacemusic.com/blog/el-nayaan-next-afrobeats-star-u-records-onerpm-deal/",
+   "audio": "https://audio.yeepost.com/elnayaanstar.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/elnayaanstar.mp3"
+  },
   "ebola50pct13278": {
    "time": "9:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
@@ -41333,6 +41489,12 @@
  },
  "lists": {
   "top": [
+   "cameroon550afdb",
+   "kenyarobustimf",
+   "elebelingala",
+   "saxenophobiaau",
+   "lagosparisfeat",
+   "elnayaanstar",
    "ebola50pct13278",
    "congocopper45fuel",
    "uhredzone10m",
@@ -43189,6 +43351,8 @@
    "envoys"
   ],
   "business": [
+   "cameroon550afdb",
+   "kenyarobustimf",
    "congocopper45fuel",
    "kadunalcng560",
    "egyptgold17",
@@ -43695,6 +43859,7 @@
    "foofighters"
   ],
   "world": [
+   "saxenophobiaau",
    "nigeria13knomads",
    "ebola50pct13278",
    "ugandamuntu",
@@ -44288,6 +44453,9 @@
    "rtxspark"
   ],
   "culture": [
+   "elnayaanstar",
+   "lagosparisfeat",
+   "elebelingala",
    "bakendanakoli",
    "benimanaoscar15",
    "gracelokwakumama",
@@ -46038,6 +46206,12 @@
   "uhredzone10m": 1,
   "nigeria13knomads": 1,
   "benimanaoscar15": 1,
-  "bakendanakoli": 1
+  "bakendanakoli": 1,
+  "kenyarobustimf": 1,
+  "elebelingala": 1,
+  "saxenophobiaau": 1,
+  "lagosparisfeat": 1,
+  "elnayaanstar": 1,
+  "cameroon550afdb": 1
  }
 }
