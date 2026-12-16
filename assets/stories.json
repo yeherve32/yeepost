@@ -1,5 +1,161 @@
 {
  "articles": {
+  "channelviewfirereduced": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Channelview",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CHANNELVIEW \u00b7 DEVELOPING",
+   "title": "Fire Reduced, Advisory Still On: Channelview Families Told to Stay Inside Into the Evening",
+   "dek": "LyondellBasell said at 2:30 p.m. its crews had reduced the North Plant fire, but the sheriff's shelter-in-place advisory had not been lifted and Sheldon Road and U.S. 90 remained closed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Petrochemical_Refineries_in_Metro_Houston%2C_Texas_%2816294430247%29.jpg/960px-Petrochemical_Refineries_in_Metro_Houston%2C_Texas_%2816294430247%29.jpg",
+   "alt": "Petrochemical refineries in metro Houston (file photograph)",
+   "cap": "Petrochemical refineries in metro Houston (file photograph). Photo: Ken Lund, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "CHANNELVIEW \u2014 The fire is smaller; the instruction to stay inside is not. In a 2:30 p.m. update Wednesday, LyondellBasell said its on-site firefighting and incident response teams had reduced the fire within a unit at the Channelview facility's North Plant, USA TODAY reported.",
+    "The shelter-in-place advisory, however, had not yet been lifted. Residents in the surrounding areas \u2014 neighborhoods north of U.S. Highway 90 and along Miller Roads 1, 2 and 3 \u2014 were urged to remain indoors until authorities deem it safe. Sheldon Road at Wallisville Road and U.S. 90 at County Road and Beltway 8 also remained closed.",
+    "The company confirmed no LyondellBasell workers were injured. Channelview ISD had lifted its campus shelter status at 1:30 p.m. and said all students and staff are safe, even as the wider neighborhood advisory continued \u2014 a split that left families collecting children from schools while being told to stay inside at home.",
+    "The fire began at about 10:45 a.m. in a North Plant unit on Sheldon Road. Its cause has not been disclosed; investigators are to conduct an origin-and-cause investigation once it is safe to enter."
+   ],
+   "src": "Reporting summarized from USA TODAY and LyondellBasell's statements, Dec. 16, 2026.",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/16/lyondellbasell-plant-fire-houston/93266199007/",
+   "audio": "https://audio.yeepost.com/channelviewfirereduced.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/channelviewfirereduced.mp3"
+  },
+  "wazalendosixconditions": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Minembwe",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU \u00b7 MINEMBWE",
+   "title": "Six Conditions Before Any Truce: Wazalendo Tell Tshisekedi Rwanda Must Sign, Rebels Must Withdraw",
+   "dek": "The Wazalendo collective's letter, made public Tuesday, demands Kigali's official adhesion, a verifiable withdrawal of FRN-linked groups, aid corridors through Burundi and Tanzania \u2014 and no aid routes through Rwanda, Uganda or Kenya.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kamanyola_Village%2C_DR_Congo.jpg/960px-Kamanyola_Village%2C_DR_Congo.jpg",
+   "alt": "Kamanyola village, DR Congo",
+   "cap": "Kamanyola village, DR Congo. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "MINEMBWE \u2014 A humanitarian truce in the Fizi highlands will not begin on trust. The Wazalendo collective has written to President F\u00e9lix-Antoine Tshisekedi with six conditions it calls indispensable before any pause around Minembwe, Cable.CD reported Wednesday; the letter was made public on Tuesday, December 15.",
+    "First, Rwanda must officially adhere to the truce \u2014 a prerequisite, the collective says, for its credibility. Second, armed groups it associates with the FRN \u2014 RED Tabara, Twirwaneho, the FNL and RDF elements \u2014 must withdraw totally, immediately and verifiably from Minembwe, the high and middle plateaus of Fizi and Uvira, parts of Mwenga, the Ruzizi plain, Kaziba and Nyangezi.",
+    "On aid, the collective demands expanded assistance for the Minembwe, Itombwe and Lemera health zones and the Uvira highlands, delivered through corridors via Burundi and Tanzania \u2014 explicitly not through Rwanda, Uganda or Kenya. Distribution should go to recognised international organisations: UNDP, the World Food Programme, M\u00e9decins Sans Fronti\u00e8res, the Red Cross and Tearfund, and not to several local organisations it contests. Finally, abusive use of the Goma and Kavumu airport infrastructure and the Minembwe airstrip must be prohibited during the truce.",
+    "The ball, Cable.CD notes, is now with the Congolese authorities and the other actors \u2014 while civilian protection and humanitarian access remain the priorities in this part of eastern Congo."
+   ],
+   "src": "Reporting summarized from Cable.CD, Dec. 16, 2026.",
+   "url": "https://www.cable.cd/2026/12/16/securite/sud-kivu-treve-humanitaire-minembwe-les-wazalendo-posent-six-conditions-tshisekedi",
+   "audio": "https://audio.yeepost.com/wazalendosixconditions.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/wazalendosixconditions.mp3"
+  },
+  "bianoindefinitepause": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION COURTS",
+   "title": "The Pause Button Is Gone: Immigration Judges Can No Longer Shelve Removal Cases Indefinitely",
+   "dek": "In Matter of Hernandez-Fuentes, decided December 15, the Board of Immigration Appeals overruled the 2012 precedent that let judges close cases over DHS objections; any pause now needs both parties' agreement and a fixed end date.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Bishop_Henry_Whipple_Federal_Building_%28EOIR_Immigration_Court%29.jpg/960px-Bishop_Henry_Whipple_Federal_Building_%28EOIR_Immigration_Court%29.jpg",
+   "alt": "An immigration court building (file photograph)",
+   "cap": "An immigration court building (file photograph). Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 For hundreds of thousands of families, the most important order in immigration court was the one that said nothing would happen for a while. That tool has now been sharply narrowed. In Matter of Hernandez-Fuentes, decided December 15, the Board of Immigration Appeals overruled Matter of Avetisyan, the 2012 precedent that let immigration judges administratively close removal cases over the government's objection.",
+    "Under the new rule, closure without a fixed end date exceeds the immigration courts' authority, and closing a case to wait for a Form I-601A provisional unlawful presence waiver is inappropriate. To the extent any closure authority remains, it may be used only until a fixed date and only with both parties' agreement \u2014 in practice, with the consent of the government's own lawyers.",
+    "The case itself was an ordinary family story: a man with an approved family petition asked in February 2026 to close his case so he could seek the waiver; the judge granted it over DHS opposition; the Board sustained the government's appeal, vacated the closure and sent the case back. The decision arrived four days after the Attorney General ruled immigration judges have no general, inherent power to close or terminate cases.",
+    "For Houston families with a case on pause, the practical point is urgent and narrow: a closed case confers no status, and the terms on which it can stay closed have changed. Anyone relying on administrative closure \u2014 especially while a waiver or family petition is pending \u2014 should ask their lawyer what the decision means for their file."
+   ],
+   "src": "Reporting summarized from Immigration Analytics and the Board of Immigration Appeals decision in Matter of Hernandez-Fuentes, Dec. 15, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/15/administrative-closure-bia-overrules-avetisyan/",
+   "audio": "https://audio.yeepost.com/bianoindefinitepause.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bianoindefinitepause.mp3"
+  },
+  "icealexandriaopens": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Alexandria, Louisiana",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 ICE \u00b7 LOUISIANA",
+   "title": "72 Hours Beside the Runway: ICE's New Alexandria Site for Families and Children Starts Receiving People",
+   "dek": "The 528-bed facility next to Alexandria International Airport \u2014 the nation's busiest deportation-flight hub \u2014 is holding a minimal number of people already scheduled for removal, ICE said, and is not at full capacity.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Alexandria_International_Airport_%28Louisiana%29.jpg/960px-Alexandria_International_Airport_%28Louisiana%29.jpg",
+   "alt": "Alexandria International Airport, Louisiana",
+   "cap": "Alexandria International Airport, Louisiana. Photo: Greyfiveys, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ALEXANDRIA, Louisiana \u2014 Immigrants have started arriving at a new ICE staging facility in central Louisiana designed to hold families and unaccompanied children, federal officials said Wednesday. The 528-bed site sits yards from Alexandria International Airport and has been billed as a final stop for women, families and unaccompanied minors who have chosen to be deported, held for up to 72 hours.",
+    "ICE said the facility had started accepting future deportees but was only housing a minimal number of individuals previously scheduled for removal, and was not open at full capacity. It did not say how many people are held there or whether any children are present. The agency said the site is intended for people who already have a final order of removal or a voluntary departure order, and that it does not hold unaccompanied minors except in rare instances.",
+    "The location is the point: more than 4,400 immigration enforcement flights came into and out of Alexandria in 2025, according to ICE Flight Monitor data, making it the nation's largest hub for deportations. The site \u2014 mobile homes and an old army barracks with dormitory rooms, soccer fields and a jungle gym \u2014 is run through the airport district with a LaSalle Corrections affiliate and Texas-based Anovaeon.",
+    "Advocates have raised concerns that people will be kept longer than 72 hours, and a coalition demanded the facility's immediate closure on Wednesday. For Texas families, Alexandria is the runway many removal flights already use; now it has beds beside it."
+   ],
+   "src": "Reporting summarized from the Associated Press via NOLA.com and Louisiana Week, Dec. 16, 2026.",
+   "url": "https://www.nola.com/news/politics/national_politics/ice-deportation-facility-families-alexandria/article_576746c8-df40-40d3-b319-aec8bf4c6661.html",
+   "audio": "https://audio.yeepost.com/icealexandriaopens.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icealexandriaopens.mp3"
+  },
+  "syscorestaurantdepot": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 HOUSTON \u00b7 FOOD",
+   "title": "Houston's Sysco Closes the $29 Billion Restaurant Depot Deal \u2014 172 Warehouses, 725,000 Small Restaurants",
+   "dek": "Sysco completed its acquisition of Jetro Restaurant Depot on Wednesday for $21.6 billion in cash plus stock, moving Houston's foodservice giant into the cash-and-carry channel where independent restaurants shop.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Modern_warehouse_with_pallet_rack_storage_system.jpg/960px-Modern_warehouse_with_pallet_rack_storage_system.jpg",
+   "alt": "A modern warehouse with pallet rack storage (file photograph)",
+   "cap": "A modern warehouse with pallet rack storage (file photograph). Photo: Axisadman, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Sysco has completed its acquisition of Jetro Restaurant Depot, the cash-and-carry food wholesaler, after receiving the regulatory clearances required to close, the Houston-based company announced Wednesday. The transaction closed December 16.",
+    "Jetro's equity holders received $21.6 billion in cash plus 91.5 million shares of Sysco Holdings, the new parent company \u2014 a package Sysco valued at about $29.1 billion. Restaurant Depot adds 172 large-format warehouse stores in 36 states serving more than 725,000 independent restaurants and foodservice operators who shop in person, pay at the register and take goods away themselves.",
+    "Restaurant Depot will operate as a standalone segment, keep its headquarters in Whitestone, New York, and remain under chief executive Richard Kirschner, who joins Sysco's executive leadership team. Sysco Holdings shares begin trading Thursday on the New York Stock Exchange under the same SYY ticker.",
+    "For Houston's African and immigrant restaurant owners \u2014 the small kitchens that buy by the case at Restaurant Depot rather than by truckload contract \u2014 the question is practical: whether the warehouse they depend on keeps its prices, hours and open-door model now that the world's largest foodservice distributor owns it."
+   ],
+   "src": "Reporting summarized from Sysco Holdings Corporation's Dec. 16, 2026 announcement via GlobeNewswire and Morningstar.",
+   "url": "https://www.morningstar.com/news/globe-newswire/9897134/sysco-completes-acquisition-of-jetro-restaurant-depot",
+   "audio": "https://audio.yeepost.com/syscorestaurantdepot.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/syscorestaurantdepot.mp3"
+  },
+  "nigeriag20trade100bn": {
+   "time": "4:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 4:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Miami",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA \u00b7 G20 MIAMI",
+   "title": "'$100 Billion, 80 Percent': Nigeria Tells Its Diaspora in Miami Where Its Trade Really Goes",
+   "dek": "Finance Minister Taiwo Oyedele told Nigerians in the diaspora on the G20 sidelines that trade with G20 countries is about $100 billion \u2014 roughly 80 percent of Nigeria's international trade \u2014 with the United States alone at about $15 billion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fontainebleau_Miami_Beach_Aerial_2025.jpg/960px-Fontainebleau_Miami_Beach_Aerial_2025.jpg",
+   "alt": "Miami Beach from the air",
+   "cap": "Miami Beach from the air. Photo: InvadingInvader, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "MIAMI \u2014 Nigeria's trade with Group of 20 countries stands at approximately $100 billion, accounting for about 80 percent of the country's international trade, Finance Minister Taiwo Oyedele told an interactive session between President Bola Tinubu's G20 delegation and Nigerians in the diaspora on the sidelines of the Miami summit.",
+    "The United States alone accounts for about $15 billion of that trade, Oyedele said \u2014 a figure he used to underline the weight of the Abuja\u2013Washington economic relationship for an audience of Nigerians living in America. Nigeria participated in the December 14\u201315 summit for the fourth consecutive year as a guest country, not a G20 member.",
+    "The published accounts do not specify the period the $100 billion covers or how it was calculated, and that gap matters: Nigeria's own statistics bureau put third-quarter merchandise trade at 44.93 trillion naira, with crude and petroleum products at 90.24 percent of exports. The structure, in other words, is still oil out and manufactured goods and food in.",
+    "For Houston's Nigerian community, the number is a mirror held up in Miami: the diaspora was in the room when its government priced its place in the world \u2014 and the trade being counted runs through the ports, refineries and remittance corridors its families use every month."
+   ],
+   "src": "Reporting summarized from Voice of Nigeria and Leadership, Dec. 16, 2026.",
+   "url": "https://von.gov.ng/g20-nigerias-trade-with-member-countries-hits-100-billion/",
+   "audio": "https://audio.yeepost.com/nigeriag20trade100bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriag20trade100bn.mp3"
+  },
   "channelviewshelterlifted": {
    "time": "3:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 3:00 PM CST",
@@ -42242,6 +42398,12 @@
  },
  "lists": {
   "top": [
+   "channelviewfirereduced",
+   "wazalendosixconditions",
+   "bianoindefinitepause",
+   "icealexandriaopens",
+   "syscorestaurantdepot",
+   "nigeriag20trade100bn",
    "channelviewshelterlifted",
    "pasadenahighallclear",
    "kenya140americans",
@@ -43815,6 +43977,8 @@
    "scotus"
   ],
   "politics": [
+   "icealexandriaopens",
+   "bianoindefinitepause",
    "foxndaa216",
    "scotuscarroll83",
    "epsteinlawtoday",
@@ -44136,6 +44300,8 @@
    "envoys"
   ],
   "business": [
+   "nigeriag20trade100bn",
+   "syscorestaurantdepot",
    "bawumiapapss",
    "dangoteafrexim10bn",
    "nigeriavirtualcouncil",
@@ -44398,6 +44564,7 @@
    "ford"
   ],
   "houston": [
+   "channelviewfirereduced",
    "pasadenahighallclear",
    "channelviewshelterlifted",
    "harristransitfree",
@@ -44659,6 +44826,7 @@
    "foofighters"
   ],
   "world": [
+   "wazalendosixconditions",
    "kenya140americans",
    "monusco4days",
    "kagameplunderclaim",
@@ -47052,6 +47220,12 @@
   "kenya140americans": 1,
   "dangoteafrexim10bn": 1,
   "bawumiapapss": 1,
-  "innossbelengi": 1
+  "innossbelengi": 1,
+  "channelviewfirereduced": 1,
+  "wazalendosixconditions": 1,
+  "bianoindefinitepause": 1,
+  "icealexandriaopens": 1,
+  "syscorestaurantdepot": 1,
+  "nigeriag20trade100bn": 1
  }
 }
