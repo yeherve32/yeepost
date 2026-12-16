@@ -1,5 +1,155 @@
 {
  "articles": {
+  "blacktexansresults": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON AND TEXAS \u00b7 BLACK VOTERS",
+   "title": "91 Percent, and Now the Bill Comes Due: Black Texans Who Powered Historic Wins Want Results",
+   "dek": "Black voters helped propel Democrats to historic victories in Texas, including 91 percent for Senator-elect James Talarico. Now community leaders say affordability and health care will decide whether that turnout was worth it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Texas_Southern_University.jpg/960px-Texas_Southern_University.jpg",
+   "alt": "Texas Southern University in Houston (file photograph)",
+   "cap": "Texas Southern University in Houston (file photograph). Image: 2C2K Photography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "HOUSTON \u2014 Black Texans who turned out in force for Democratic candidates in November are now asking what that vote buys. The Texas Tribune, via Houston Public Media, reports that voters and organizers want the winners held to their campaign promises, above all on affordability and health care.",
+    "The numbers explain the leverage. Senator-elect James Talarico won 91 percent of Black voters, a 16-point swing from 2024, and 94 percent of young Black voters, after months of outreach that included a July town hall in Houston. Texas Southern University political scientist Michael Adams called the Black vote pivotal to Democratic gains, especially in urban counties and Black suburbs.",
+    "The demand is practical. Organizers quoted in the report point to the cost of food, housing and protecting benefits, against a Black unemployment rate that rose to 8.2 percent in 2025. The legislative session ahead is where those voters say the historic victories must turn into results."
+   ],
+   "src": "Reporting summarized from Stephen Simpson, The Texas Tribune via Houston Public Media, Dec. 15, 2026.",
+   "url": "https://www.sacurrent.com/news/texas-news/black-texans-backed-democratic-candidates-in-historic-victories-now-they-want-results/",
+   "audio": "https://audio.yeepost.com/blacktexansresults.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/blacktexansresults.mp3"
+  },
+  "harrispurchasing1977": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "HOUSTON",
+   "cat": "houston",
+   "kicker": "HOUSTON AND TEXAS \u00b7 HARRIS COUNTY",
+   "title": "Split in 1977, Decided Thursday: Hidalgo's Last Motion Would Centralize Harris County Contracts",
+   "dek": "Item 301 on Thursday's Commissioners Court agenda would move department-run purchasing to the county's independent purchasing agent. County Judge Lina Hidalgo needs two commissioners, and the odds are long.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/HarrisCountyAdministrationBuildingHoustonTX.JPG/960px-HarrisCountyAdministrationBuildingHoustonTX.JPG",
+   "alt": "The Harris County Administration Building in Houston (file photograph)",
+   "cap": "The Harris County Administration Building in Houston (file photograph). Image: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "HOUSTON \u2014 Forty-nine years after Harris County split engineering contracts away from its independent purchasing department, County Judge Lina Hidalgo will ask Commissioners Court on Thursday to give them back. Houston Patriot reports the request is Item 301 on the December 17 agenda, covering purchasing now handled outside the Office of the Purchasing Agent, including its budgets and positions.",
+    "The case rests on audits. In October 2025, county auditors sampled flood control contracts: all five handled by the purchasing agent had documented support for the vendor choice, while six handled by the district itself lacked supporting documentation, including evaluation criteria and justification. The district said the audit covered a transition period and rejected any suggestion of unethical conduct.",
+    "Hidalgo needs at least two more votes, and a similar motion was turned down in 2024. The court meets Thursday at 9 a.m. at 1001 Preston Street. If the motion fails, the 1977 order stands and the question passes to a new county judge in January."
+   ],
+   "src": "Reporting summarized from Houston Patriot, Dec. 15, 2026.",
+   "url": "https://www.houstonpatriot.com/20261215-harris-county-purchasing-agent-centralize-contracts.html",
+   "audio": "https://audio.yeepost.com/harrispurchasing1977.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harrispurchasing1977.mp3"
+  },
+  "monuscocivilianprotection": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 MONUSCO",
+   "title": "Five Days to Expiry: Tshisekedi Asks the UN to Refocus MONUSCO on Protecting Civilians",
+   "dek": "With MONUSCO's mandate expiring December 20, President F\u00e9lix Tshisekedi wants its next mandate centered on civilian protection and implementing peace commitments in eastern Congo.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Organization_Stabilization_Mission_in_the_Democratic_Republic_of_the_Congo_%288228448787%29.jpg/960px-United_Nations_Organization_Stabilization_Mission_in_the_Democratic_Republic_of_the_Congo_%288228448787%29.jpg",
+   "alt": "MONUSCO, the United Nations mission in the Democratic Republic of the Congo (file photograph)",
+   "cap": "MONUSCO, the United Nations mission in the Democratic Republic of the Congo (file photograph). Image: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix Tshisekedi wants MONUSCO's next mandate to focus more on protecting civilians and implementing peace commitments, Actualit\u00e9.cd reports via Afreeque. He argued for the approach before Parliament on December 14, five days before the UN mission's mandate expires on December 20.",
+    "The current mandate, extended for one year by Resolution 2808 adopted December 19, 2025, authorizes MONUSCO to support the permanent ceasefire and the verification mechanism agreed in the Doha talks. The mission has supported verification operations in Minembwe, South Kivu, and Masisi, North Kivu.",
+    "Kinshasa plans to put its position before the UN Security Council during renewal discussions. The pressure runs both ways: the Kabila-led Front for the Refoundation of the Nation rejected renewal on November 4, while Britain on December 9 called for MONUSCO to receive more personnel, funding and operational capacity."
+   ],
+   "src": "Reporting summarized from Actualit\u00e9.cd via Afreeque, Dec. 15, 2026.",
+   "url": "https://afreeque.com/en/news/tshisekedi-wants-monusco-refocused-on-civilian-protection",
+   "audio": "https://audio.yeepost.com/monuscocivilianprotection.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monuscocivilianprotection.mp3"
+  },
+  "ghanafuelcedi": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "ACCRA",
+   "cat": "business",
+   "kicker": "BUSINESS AND ECONOMY \u00b7 GHANA",
+   "title": "Christmas at the Pump: Ghana's Petrol and Cooking Gas Edge Up as the Cedi Slides",
+   "dek": "For the December 16\u201331 pricing window, Ghana's petrol is projected up 0.57 percent and LPG up 0.85 percent, even as world prices fall \u2014 while diesel drops sharply.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Traffic%2C_Accra_%28P1090903%29.jpg/960px-Traffic%2C_Accra_%28P1090903%29.jpg",
+   "alt": "Traffic in Accra, Ghana (file photograph)",
+   "cap": "Traffic in Accra, Ghana (file photograph). Image: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "ACCRA \u2014 Ghanaian motorists and households will not fully benefit from falling global oil prices this Christmas, because the cedi's slide is expected to push petrol and liquefied petroleum gas prices up. The Chamber of Oil Marketing Companies, in its outlook for December 16 to 31 seen by JoyBusiness, projects petrol up 0.57 percent from about GH\u00a212.80 to GH\u00a213 per litre and LPG up 0.85 percent.",
+    "The cedi fell 1.51 percent to GH\u00a212.0681 per dollar on average interbank rates between November 27 and December 11, outweighing international price falls of 0.80 percent for petrol and 1.55 percent for LPG. Diesel moves the other way: down a projected 6.42 percent from GH\u00a217.95 per litre, after a 10.82 percent international drop.",
+    "The National Petroleum Authority's floors for the window are GH\u00a212.44 per litre for petrol, GH\u00a213.07 per kilogram for LPG and GH\u00a215.97 per litre for diesel. For families traveling home or sending money for Christmas cooking and transport, the small rises land in the busiest travel weeks of the year."
+   ],
+   "src": "Reporting summarized from MyJoyOnline/JoyBusiness and COMAC's pricing outlook, Dec. 15, 2026.",
+   "url": "https://ghtoday.com/cedi-slide-to-push-up-petrol-and-lpg-prices-despite-global-oil-dip-comac-warns/",
+   "audio": "https://audio.yeepost.com/ghanafuelcedi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanafuelcedi.mp3"
+  },
+  "rebomulunge": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "KINSHASA",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "For Her Panthers: Rebo's 'Mulunge' With Transco Leopard Breaks Into Congo's Top Five",
+   "dek": "Kinshasa singer Rebo's December 4 single 'Mulunge,' featuring Transco Leopard, has reached the Apple Music DR Congo top five, blending ndombolo and afrobeat energy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1er_concert_de_Yekima_%26_Le_N%C3%A9gro%27s_l%27%C3%A2me_%C3%A0_l%27Institut_fran%C3%A7ais_de_Kinshasa_en_2012.jpg/960px-1er_concert_de_Yekima_%26_Le_N%C3%A9gro%27s_l%27%C3%A2me_%C3%A0_l%27Institut_fran%C3%A7ais_de_Kinshasa_en_2012.jpg",
+   "alt": "A concert at the Institut fran\u00e7ais de Kinshasa (file photograph)",
+   "cap": "A concert at the Institut fran\u00e7ais de Kinshasa (file photograph). Image: Armando Manou Hermano, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "KINSHASA \u2014 Rebo's 'Mulunge' is a big return for the Kinshasa singer, dedicated to the fans she calls her panthers. The single, released December 4 and running two minutes and forty-nine seconds, features Transco Leopard and has placed inside the Apple Music DR Congo top five, TrendyHipHop reported Tuesday.",
+    "Smith Wiz composed the Afro-urban track, and playlist support included New Music Friday France that week. Songwriter credits name Transco Leopard, D\u00e9borah Mulanga Tshimpaka and Smith Wiz; Etienne Pro directed the official video, produced by W\u00e8r\u00e8 W\u00e8r\u00e8 Music.",
+    "Rebo, born in Kinshasa in 1997 and reported to have signed to Def Jam Africa during 2025, pairs a delicate voice with Transco Leopard's street energy. The record blends ndombolo and afrobeat, and streaming charts quickly showed strong Congolese support."
+   ],
+   "src": "Reporting summarized from TrendyHipHop, Dec. 15, 2026.",
+   "url": "https://www2.trendyhiphop.com/songs/rebo-ft-transco-leopard-mulunge/",
+   "audio": "https://audio.yeepost.com/rebomulunge.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rebomulunge.mp3"
+  },
+  "dccircuitbargaining": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 15, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "WASHINGTON",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 FEDERAL WORKERS",
+   "title": "Wrong Courtroom, 2\u20131: Appeals Court Sends Federal Unions' Bargaining Fight to the Labor Agency",
+   "dek": "The D.C. Circuit reversed three rulings blocking President Trump's order curbing federal collective bargaining, saying unions must take their claims to the Federal Labor Relations Authority first.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2014-04-06-Herbert-C-Hoover-Building.jpg/960px-2014-04-06-Herbert-C-Hoover-Building.jpg",
+   "alt": "The Herbert C. Hoover Building, a federal building in Washington (file photograph)",
+   "cap": "The Herbert C. Hoover Building, a federal building in Washington (file photograph). Image: Gunnar Klack, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 15, 2026",
+   "body": [
+    "WASHINGTON \u2014 A U.S. appeals court said Tuesday that unions challenging President Donald Trump's efforts to strip federal employees of collective bargaining over working conditions must bring their claims to a federal labor agency before suing in court, Reuters reports. The D.C. Circuit, in a 2\u20131 decision, reversed three rulings barring enforcement of the 2025 executive order.",
+    "The order expanded a national-security exclusion from bargaining \u2014 once covering workers such as FBI and CIA agents \u2014 to large parts of the Justice, State, Defense and Treasury departments. The cases were brought by the National Treasury Employees Union, the American Foreign Service Association and the Federal Education Association.",
+    "Circuit Judge Neomi Rao wrote that courts must enforce Congress's decision to channel claims away from district courts. Circuit Judge Brad Garcia dissented, saying the labor authority's power does not extend to the threshold question of which workers may bargain at all. Agency decisions can ultimately be reviewed in federal appeals courts."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-appeals-court-rejects-union-lawsuits-over-trump-order-curbing-federal-worker-2026-12-15/",
+   "audio": "https://audio.yeepost.com/dccircuitbargaining.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dccircuitbargaining.mp3"
+  },
   "houstonmidtownrespite": {
    "time": "6:00 PM CST",
    "stamp": "Dec 15, 2026 \u00b7 6:00 PM CST",
@@ -39035,6 +39185,12 @@
  },
  "lists": {
   "top": [
+   "blacktexansresults",
+   "harrispurchasing1977",
+   "monuscocivilianprotection",
+   "ghanafuelcedi",
+   "rebomulunge",
+   "dccircuitbargaining",
    "houstonmidtownrespite",
    "nigeriacitizenship119",
    "nigernomads13000",
@@ -40483,6 +40639,7 @@
    "scotus"
   ],
   "politics": [
+   "dccircuitbargaining",
    "icesanta3000bonus",
    "prettiochoacharged",
    "wydenchildrenstexas",
@@ -40791,6 +40948,7 @@
    "envoys"
   ],
   "business": [
+   "ghanafuelcedi",
    "njfp35000graduates",
    "airpeacemanchester2027",
    "nigeriainflation1392",
@@ -41032,6 +41190,8 @@
    "ford"
   ],
   "houston": [
+   "harrispurchasing1977",
+   "blacktexansresults",
    "houstonmidtownrespite",
    "houstoncouncil350",
    "metrogulftonvote",
@@ -41263,6 +41423,7 @@
    "foofighters"
   ],
   "world": [
+   "monuscocivilianprotection",
    "congofardcorientations",
    "nigernomads13000",
    "nigeriacitizenship119",
@@ -41822,6 +41983,7 @@
    "rtxspark"
   ],
   "culture": [
+   "rebomulunge",
    "tiakolayaoundeboxing",
    "darkoolagosheadline",
    "anzorvictony",
@@ -43470,6 +43632,12 @@
   "nigernomads13000": 1,
   "congofardcorientations": 1,
   "darkoolagosheadline": 1,
-  "tiakolayaoundeboxing": 1
+  "tiakolayaoundeboxing": 1,
+  "blacktexansresults": 1,
+  "harrispurchasing1977": 1,
+  "monuscocivilianprotection": 1,
+  "ghanafuelcedi": 1,
+  "rebomulunge": 1,
+  "dccircuitbargaining": 1
  }
 }
