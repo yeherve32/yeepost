@@ -2,6 +2,72 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/story/from-dallas-in-lingala-michel-bakenda-releases-nakoli-na-losambo-with-bakendanakoli/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>From Dallas, in Lingala: Michel Bakenda Releases &#x27;Nakoli na Losambo&#x27; With Ben Mavinga</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/fifteen-films-one-africa-rwanda-s-ben-imana-makes-the-oscar-shortlist-benimanaoscar15/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>Fifteen Films, One Africa: Rwanda&#x27;s &#x27;Ben&#x27;Imana&#x27; Makes the Oscar Shortlist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/retained-at-customs-congo-holds-exports-from-45-copper-and-cobalt-congocopper45fuel/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>Retained at Customs: Congo Holds Exports From 45 Copper and Cobalt Firms Over Fuel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/one-in-two-congo-s-ebola-fatality-rate-reaches-50-percent-with-13-278-ebola50pct13278/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>One in Two: Congo&#x27;s Ebola Fatality Rate Reaches 50 Percent, With 13,278 Cases</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/13-000-expelled-from-niger-nomadic-families-seek-refuge-in-nigeria-s-nigeria13knomads/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>13,000 Expelled From Niger: Nomadic Families Seek Refuge in Nigeria&#x27;s Yobe State</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/10-million-for-the-red-zone-uh-regents-approve-a-new-campus-gathering-uhredzone10m/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>$10 Million for the Red Zone: UH Regents Approve a New Campus Gathering District</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/story/assembled-in-houston-apple-s-mac-mini-starts-shipping-from-texas-applemacminihou/</loc>
     <news:news>
       <news:publication>
@@ -3123,72 +3189,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T10:00:00-06:00</news:publication_date>
       <news:title>44 Nigerians and Ghanaians on One Flight: Britain&#x27;s Record Deportation to West Africa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/rooms-at-400-to-900-world-leaders-pay-to-stay-at-trump-s-own-resort-doralg20rooms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>Rooms at $400 to $900: World Leaders Pay to Stay at Trump&#x27;s Own Resort for the G20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/383-containers-still-missing-ghana-recovers-most-of-the-power-ghanacontainers383/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>383 Containers Still Missing: Ghana Recovers Most of the Power Equipment Left at Tema Port</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/ordered-out-of-niger-3-345-mahamid-arabs-seek-protection-across-the-mahamidyobe/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>Ordered Out of Niger, 3,345 Mahamid Arabs Seek Protection Across the Border in Nigeria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/nigeria-pumps-1-716-million-barrels-a-day-in-november-above-its-opec-nigeriaoil1716/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>Nigeria Pumps 1.716 Million Barrels a Day in November, Above Its OPEC Quota a Seventh Month</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/four-houston-isd-campuses-on-the-state-f-list-families-at-272-texas-texasfschools/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>Four Houston ISD Campuses on the State F List: Families at 272 Texas Schools Can Seek Transfers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/texas-gave-musk-s-companies-nearly-1-9-billion-the-new-government-texasmuskreview/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T09:00:00-06:00</news:publication_date>
-      <news:title>Texas Gave Musk&#x27;s Companies Nearly $1.9 Billion. The New Government Wants a Review</news:title>
     </news:news>
   </url>
 </urlset>
