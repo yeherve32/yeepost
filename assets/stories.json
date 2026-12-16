@@ -1,5 +1,161 @@
 {
  "articles": {
+  "channelviewfire1045": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Channelview",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CHANNELVIEW \u00b7 DEVELOPING",
+   "title": "Smoke Over Sheldon Road: Channelview Plant Fire Puts Schools in Shelter, No Injuries Reported",
+   "dek": "A fire that began about 10:45 a.m. at LyondellBasell's Channelview complex prompted a shelter-in-place nearby and closed roads, while the company said at noon the fire was contained and no injuries had been reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Blue_hour_fog_over_Preemraff_oil_refinery_by_Brofjorden.jpg/960px-Blue_hour_fog_over_Preemraff_oil_refinery_by_Brofjorden.jpg",
+   "alt": "An industrial refinery complex (file photograph)",
+   "cap": "An industrial refinery complex (file photograph). Photo: W.carter, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "CHANNELVIEW \u2014 A fire at LyondellBasell's Channelview complex east of Houston sent a large plume of smoke into the sky Wednesday morning, prompting Harris County officials to activate a shelter-in-place in the immediate area and leading most Channelview ISD schools to keep students secured inside.",
+    "The fire broke out at about 10:45 a.m. within a unit at the facility's North Plant, the company said. The Harris County Fire Marshal's hazardous-materials team responded to assist. Sheriff Ed Gonzalez said the shelter-in-place covered the immediate area along Sheldon Road and that some area schools were closing.",
+    "Channelview ISD said all of its schools except De Zavala Elementary were placed under shelter status beginning at 11:32 a.m., with students and staff secured inside and heating, ventilation and air-conditioning systems shut off as a precaution. Families were notified.",
+    "In a noon update, LyondellBasell said the fire remained contained to the affected area, no injuries had been reported, and site monitoring had not detected off-site air-quality impacts. Authorities closed Sheldon Road at Wallisville Road and parts of U.S. Highway 90 and Beltway 8. A cause had not been released, and the situation was described as developing."
+   ],
+   "src": "Reporting summarized from KHOU and the Houston Chronicle via The Bay Area Brief, Dec. 16, 2026.",
+   "url": "https://thebayareabrief.com/articles/lyondellbasell-channelview-plant-fire-shelter-in-place-channelview-isd-schools-sheldon-road-smoke-harris-county-houston-explained-dec-16-2026",
+   "audio": "https://audio.yeepost.com/channelviewfire1045.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/channelviewfire1045.mp3"
+  },
+  "houstoninspectors1000": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CITY HALL \u00b7 CORRUPTION CHARGES",
+   "title": "Three City Inspectors Arrested: Houston Says a $1,000 Bribe Was Solicited From a Contractor",
+   "dek": "Mayor John Whitmire announced bribery arrests of three current or former city inspectors Wednesday; the charges are allegations, and two of the men had resigned after complaints.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Hermann_Square_and_Houston_City_Hall%2C_2024.jpg/960px-Hermann_Square_and_Houston_City_Hall%2C_2024.jpg",
+   "alt": "Hermann Square and Houston City Hall (file photograph)",
+   "cap": "Hermann Square and Houston City Hall (file photograph). Photo: Euthman, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Mayor John Whitmire announced Wednesday the arrests of three City of Houston inspectors accused of public corruption, at a news conference with Police Chief Noe Diaz and the Harris County district attorney.",
+    "Officials said one former employee solicited a $1,000 bribe from a general contractor, and another solicited a bribe from a homeowner during a residential plumbing job and was allegedly willing to falsify records. The three face bribery charges, which are allegations and not findings of guilt.",
+    "Two of the men identified in reporting had been city employees for two and four years and resigned after complaints were filed. One former employee was arrested at a home in Arlington Heights early Wednesday.",
+    "For Houston homeowners and small contractors \u2014 including many in the African diaspora building and renovating homes \u2014 the case is a reminder to report any inspector who asks for money outside official city payment channels."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and KPRC 2 Click2Houston, Dec. 16, 2026.",
+   "url": "https://www.sovereigntyledger.com/3-city-of-houston-employees-arrested-on-bribery-charges-mayor-whitmire-reports/",
+   "audio": "https://audio.yeepost.com/houstoninspectors1000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstoninspectors1000.mp3"
+  },
+  "harristransitfree": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 DIASPORA PRACTICAL \u00b7 TRANSIT",
+   "title": "Free Rides Through December 31 \u2014 Then Channelview Loses Its Buses the Same Evening",
+   "dek": "Harris County Transit is offering free rides December 16-31, but Channelview and Generation Park routes end at 6 p.m. on December 31 for lack of funding, with a public meeting this afternoon in Houston.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bus_stop_in_Upper_Kirby.jpg/960px-Bus_stop_in_Upper_Kirby.jpg",
+   "alt": "A bus stop in Houston (file photograph)",
+   "cap": "A bus stop in Houston (file photograph). Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Harris County Transit says riders can enjoy free rides from December 16 through December 31, a holiday break for families who depend on county buses to reach work, school and medical appointments.",
+    "The same notice carries a harder deadline. Because of a lack of funding, the county will cease bus service for the Channelview area and the Generation Park Transit Plus Beltway 8 corridor. Effective 6 p.m. on Friday, December 31, 2026, Bus Route 1112, Shuttle 13, Route 14 and Generation Park Transit Plus will be discontinued.",
+    "A public meeting is scheduled this afternoon, December 16, from 2 to 5 p.m. at Enclave at Lake Point Apartments, 12410 North Lake Houston Parkway in Houston. Harris County Transit lists 832-927-4953 for questions.",
+    "Holiday hours also apply: service is closed December 24 and 25, regular on December 26, closes at 6 p.m. December 31, and is closed January 1 before regular hours resume January 2."
+   ],
+   "src": "Reporting summarized from Harris County Transit's official notices, Dec. 16, 2026.",
+   "url": "https://transit.harriscountytx.gov/?utm_source=chatgpt.com",
+   "audio": "https://audio.yeepost.com/harristransitfree.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harristransitfree.mp3"
+  },
+  "congofreshwashington": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGO \u00b7 DIASPORA",
+   "title": "Twelve Congolese Artists in Washington, a Free Rap Concert in Kinshasa Tomorrow",
+   "dek": "Fresh Perspectives brings twelve artists from Congo to Georgetown through December 20, while in Kinshasa the Qu4trelements collective plays a free concert Thursday evening.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Christopher_Wool_Exhibit%2C_Guggenheim_Museum.jpg/960px-Christopher_Wool_Exhibit%2C_Guggenheim_Museum.jpg",
+   "alt": "Visitors at an art exhibition (file photograph)",
+   "cap": "Visitors at an art exhibition (file photograph). Photo: Sharon Mollerus, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 Twelve young artists from the Democratic Republic of Congo are showing work in Washington in Fresh Perspectives: New Voices in Contemporary Congolese Art, presented by Gallery Article 15 in Georgetown.",
+    "The exhibition, which explores memory, identity and social realities, includes Josu\u00e9 Fakiri, Sylva Ndabu, Shabani Bonela, Wilfried Bolembo and Abdel Manyala, and continues through December 20 at 1624 Wisconsin Avenue NW.",
+    "In Kinshasa, the collective Qu4trelements \u2014 Cromix Crome, Izy le Renoi, Ramses Rex and Stryker Jei \u2014 mixes rap, pop and Congolese sounds with social themes. Its Chez Biso eZa Rap initiative promotes new talent, and the group plays a free concert Thursday, December 17, at 6:30 p.m. at the Petite Halle of the Institut fran\u00e7ais de Kinshasa.",
+    "For Congolese readers in Houston, the two events are the same story on two continents: a new generation carrying Congolese creation into galleries abroad and onto stages at home."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora, Dec. 16, 2026.",
+   "url": "https://cgdc-rdc.com/articles/dfd0c827-0d96-4c93-9160-377937ac19e8?lang=fr",
+   "audio": "https://audio.yeepost.com/congofreshwashington.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congofreshwashington.mp3"
+  },
+  "nigeriavirtualcouncil": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Abuja",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 NIGERIA \u00b7 VIRTUAL ASSETS",
+   "title": "Police, Intelligence and the EFCC Join the Table: Nigeria Widens Its Virtual Assets Council",
+   "dek": "President Bola Tinubu has expanded the council coordinating crypto and virtual assets to include law-enforcement and intelligence agencies alongside the central bank and market regulators.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bitcoin_BTC_cryptocurrency_stock_image_%2852686690203%29.jpg/960px-Bitcoin_BTC_cryptocurrency_stock_image_%2852686690203%29.jpg",
+   "alt": "A Bitcoin illustration (file photograph)",
+   "cap": "A Bitcoin illustration (file photograph). Photo: Satheesh Sankaran, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ABUJA \u2014 President Bola Tinubu has signed a notice modifying Executive Order No. 17 of 2026 on Virtual Assets Coordination, expanding Nigeria's Virtual Asset Council.",
+    "The council now includes the Nigeria Police Force, the National Intelligence Agency and the Economic and Financial Crimes Commission, alongside the Central Bank of Nigeria as chair, the Nigeria Revenue Service, the Securities and Exchange Commission, the Nigerian Financial Intelligence Unit and the Office of the National Security Adviser. A joint taskforce was also created.",
+    "The change puts the agencies that investigate fraud and financial crime inside the same coordination body as the regulators who license and supervise virtual-asset businesses.",
+    "For Nigerians in Houston who send money home or hold crypto linked to Nigeria, the practical meaning is tighter coordination between market rules and enforcement \u2014 and a clearer signal that virtual assets will be policed as part of the financial system, not outside it."
+   ],
+   "src": "Reporting summarized from Radio Nigeria via ATN Africa, Dec. 15-16, 2026.",
+   "url": "https://atnafrica.com/news/8271",
+   "audio": "https://audio.yeepost.com/nigeriavirtualcouncil.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriavirtualcouncil.mp3"
+  },
+  "foxndaa216": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS \u00b7 DEFENSE BILL",
+   "title": "216 to 212: Four Holdouts Tank the Defense Bill's Path as the House Heads for Christmas",
+   "dek": "Fox News reports four Republican holdouts twice joined Democrats to block the $1.15 trillion defense bill, putting military pay raises and a 65-year streak at risk before a January 3 deadline.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Capitol_West_Front_at_Dawn_%288498066918%29.jpg/960px-Capitol_West_Front_at_Dawn_%288498066918%29.jpg",
+   "alt": "The west front of the U.S. Capitol at dawn (file photograph)",
+   "cap": "The west front of the U.S. Capitol at dawn (file photograph). Photo: USCapitol, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 Four Republican holdouts are putting military pay raises and a 65-year tradition of passing annual defense policy legislation at risk as the House weighs leaving Washington for Christmas without passing a $1.15 trillion defense bill, Fox News reported Wednesday.",
+    "Representatives Tim Burchett, Victoria Spartz, Warren Davidson and Thomas Massie twice joined Democrats in blocking the National Defense Authorization Act from advancing, amid disputes over President Donald Trump's war in Iran and restrictions on semiconductor exports to China. A procedural vote was held open 49 minutes and still failed, 216 to 212.",
+    "The impasse leaves Speaker Mike Johnson racing a January 3 deadline for legislation that includes an average 6 percent military pay raise, billions for military housing and new safeguards on advanced American technology. If Congress fails before January 3, rewriting the package could fall to Democrats in the next Congress.",
+    "The bill would require the Pentagon to detail the financial and operational costs of the Iran conflict, but would not impose new restrictions on military operations against Iran."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 16, 2026.",
+   "url": "https://foxnews.com/politics/republicans-buck-iran-funding-troop-pay-raise-christmas-recess-risks-65-year-defense-bill-streak",
+   "audio": "https://audio.yeepost.com/foxndaa216.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/foxndaa216.mp3"
+  },
   "headstartimmigration": {
    "time": "1:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
@@ -41930,6 +42086,12 @@
  },
  "lists": {
   "top": [
+   "channelviewfire1045",
+   "houstoninspectors1000",
+   "harristransitfree",
+   "congofreshwashington",
+   "nigeriavirtualcouncil",
+   "foxndaa216",
    "headstartimmigration",
    "kagameplunderclaim",
    "monusco4days",
@@ -43491,6 +43653,7 @@
    "scotus"
   ],
   "politics": [
+   "foxndaa216",
    "scotuscarroll83",
    "epsteinlawtoday",
    "iceiranflight",
@@ -43811,6 +43974,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriavirtualcouncil",
    "ghanacashew12",
    "nigeriagrid35mw",
    "kinshasawater50m",
@@ -44070,6 +44234,9 @@
    "ford"
   ],
   "houston": [
+   "harristransitfree",
+   "houstoninspectors1000",
+   "channelviewfire1045",
    "headstartimmigration",
    "houstondojsanctuary",
    "houstonteencharged16",
@@ -44926,6 +45093,7 @@
    "rtxspark"
   ],
   "culture": [
+   "congofreshwashington",
    "afronation2027fally",
    "lizzotoys5000",
    "elnayaanstar",
@@ -46704,6 +46872,12 @@
   "kagameplunderclaim": 1,
   "monusco4days": 1,
   "ghanacashew12": 1,
-  "afronation2027fally": 1
+  "afronation2027fally": 1,
+  "channelviewfire1045": 1,
+  "houstoninspectors1000": 1,
+  "harristransitfree": 1,
+  "congofreshwashington": 1,
+  "nigeriavirtualcouncil": 1,
+  "foxndaa216": 1
  }
 }
