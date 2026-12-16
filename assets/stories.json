@@ -1,5 +1,161 @@
 {
  "articles": {
+  "ebola50pct13278": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EBOLA \u00b7 ITURI AND NORTH KIVU",
+   "title": "One in Two: Congo's Ebola Fatality Rate Reaches 50 Percent, With 13,278 Cases",
+   "dek": "A health ministry report dated Monday puts confirmed cases at 13,278 and deaths at 6,635 as of December 13 \u2014 Ituri alone has lost 4,104 people.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/CDC_worker_incinerates_med-waste_from_Ebola_patients_in_Zaire.jpg/960px-CDC_worker_incinerates_med-waste_from_Ebola_patients_in_Zaire.jpg",
+   "alt": "An Ebola response worker in Congo (file photograph)",
+   "cap": "An Ebola response worker in Congo (file photograph). Photo: CDC / Dr. Lyle Conrad, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 The fatality rate in Congo's Ebola outbreak has reached 50 percent, Reuters reported on Tuesday, citing a health ministry report dated Monday: 13,278 confirmed cases and 6,635 deaths as of December 13.",
+    "Ituri province, where the Bundibugyo-virus outbreak was declared in mid-May, has recorded the highest number of deaths, 4,104, with a case fatality ratio of 47.7 percent. Neighbouring North Kivu, which now accounts for the majority of new infections, has recorded 2,233 deaths.",
+    "The United Nations said last week that violence in the east is one of the biggest obstacles to the response, with fighting around displacement camps displacing thousands and disrupting health services. The World Health Organization has warned that unless the violence stops, containing the disease will become almost impossible.",
+    "For Congolese families in Houston, the number to hold is the ratio itself: half of the confirmed patients in the world's second-largest Ebola outbreak on record have died, and the fighting in Ituri and North Kivu is now the response's main enemy."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026, and United Nations News, Dec. 11, 2026.",
+   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/fatality-rate-congos-ebola-outbreak-reaches-50-2026-12-15/",
+   "audio": "https://audio.yeepost.com/ebola50pct13278.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ebola50pct13278.mp3"
+  },
+  "congocopper45fuel": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lubumbashi",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 CONGO \u00b7 COPPER AND COBALT",
+   "title": "Retained at Customs: Congo Holds Exports From 45 Copper and Cobalt Firms Over Fuel",
+   "dek": "A December 10 notice from Haut-Katanga customs names Gecamines and the state cobalt trader among firms that must produce documents before shipments move.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Room_where_copper_is_electrolyzed_at_the_Gecamines_Luilu_refinery_near_Kolwezi.jpg/960px-Room_where_copper_is_electrolyzed_at_the_Gecamines_Luilu_refinery_near_Kolwezi.jpg",
+   "alt": "Copper electrolysis at the Gecamines Luilu refinery near Kolwezi (file photograph)",
+   "cap": "Copper electrolysis at the Gecamines Luilu refinery near Kolwezi (file photograph). Photo: G\u00e9camines, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LUBUMBASHI \u2014 Congo's customs authority has ordered exports from 45 mining companies in the southern copper and cobalt belt to be retained because of issues relating to their fuel use, Reuters reported on Tuesday, citing an official notice it had seen.",
+    "The notice, dated December 10 and issued by the customs authority in Haut-Katanga province, does not explain the issues in detail. The affected firms' exports must be held at customs facilities until the companies provide supporting documents to provincial authorities.",
+    "Companies named include state miner Gecamines, state-owned cobalt trader Entreprise G\u00e9n\u00e9rale du Cobalt and several Chinese mining and processing firms. The document does not specify the volume or value of exports affected, or whether any shipments have already been held back.",
+    "For Houston readers who follow Congo's minerals \u2014 the copper and cobalt inside batteries and wiring worldwide \u2014 the signal is administrative, not geological: Kinshasa is using the customs gate, and fuel paperwork, to squeeze the belt's biggest exporters, including its own state companies."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/world/africa/congo-restricts-exports-45-copper-cobalt-firms-over-fuel-use-2026-12-15/",
+   "audio": "https://audio.yeepost.com/congocopper45fuel.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocopper45fuel.mp3"
+  },
+  "uhredzone10m": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 UNIVERSITY OF HOUSTON \u00b7 CAMPUS",
+   "title": "$10 Million for the Red Zone: UH Regents Approve a New Campus Gathering District",
+   "dek": "The dining, retail and entertainment project at Cullen and Elgin is targeted for summer 2027, the university's centennial year \u2014 the larger Quantum district is design-only for now.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/University_of_Houston.jpg/960px-University_of_Houston.jpg",
+   "alt": "The University of Houston campus (file photograph)",
+   "cap": "The University of Houston campus (file photograph). Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The University of Houston System Board of Regents has approved up to 10 million dollars to develop the Red Zone, a new dining, retail, entertainment and gathering destination on the UH campus, the university announced on Tuesday.",
+    "The Red Zone, at the corner of Cullen Boulevard and Elgin Street near the arts and athletics districts, is the initial development of a broader vision called The Quantum, a potential multi-phase mixed-use campus district. The board authorized contracts for the Red Zone's design and construction, alongside concurrent planning and design \u2014 not construction \u2014 for a possible next phase.",
+    "Design and construction of the Red Zone are targeted for completion in summer 2027, during UH's centennial year, through a public-private partnership with developer Edgemoor Infrastructure and Real Estate. The university has not yet named individual tenants or announced opening dates.",
+    "For diaspora families with students at UH \u2014 and for the African restaurants and shops that live off campus foot traffic \u2014 the practical point is location and timing: a new gathering place at Cullen and Elgin by next summer, with the bigger district still on the drawing board."
+   ],
+   "src": "Reporting summarized from the University of Houston, Dec. 15, 2026.",
+   "url": "https://www.uh.edu/news-events/stories/2026/december/12152026-uh-red-zone-development.php",
+   "audio": "https://audio.yeepost.com/uhredzone10m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/uhredzone10m.mp3"
+  },
+  "nigeria13knomads": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Damaturu, Yobe State",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 NIGERIA AND NIGER \u00b7 REFUGEES",
+   "title": "13,000 Expelled From Niger: Nomadic Families Seek Refuge in Nigeria's Yobe State",
+   "dek": "Niger gave the Mahamid Arab community until the end of December to leave, citing alleged arms trafficking; Nigeria says it must accept refugees but will examine each case.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Fulani_herders_with_cows_near_Ngaji_River_bank.jpg/960px-Fulani_herders_with_cows_near_Ngaji_River_bank.jpg",
+   "alt": "Herders with cattle in northern Nigeria (file photograph)",
+   "cap": "Herders with cattle in northern Nigeria (file photograph). Photo: Musaddam Idriss, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DAMATURU, Yobe State \u2014 About 13,000 members of a nomadic community expelled from neighbouring Niger on security grounds are seeking refuge in northeastern Yobe state, with more expected to arrive, Nigerian authorities said, Reuters reported on Tuesday.",
+    "Yobe information commissioner Abdullahi Bego said late on Monday that Nigeria is bound by international law to accept refugees, but authorities would examine each case individually. The Nigeria Immigration Service said the refugees are seeking asylum after Nigerien authorities gave them until the end of December to leave the country.",
+    "Mahamadou Bagadoma, governor of Niger's southern Diffa region, told a meeting of traditional leaders and officials on Monday that the expulsion of members of the Mahamid Arab community was driven by their alleged criminal activities, including arms trafficking and threats to peace.",
+    "The Mahamid Arabs, also known as Diffa Arabs, are nomadic and semi-nomadic pastoralists found across the Sahel, particularly in southeastern Niger, Chad and Sudan. For diaspora readers, this is the Sahel's border politics arriving as a refugee count: 13,000 people, a December 31 deadline, and two governments arguing over who they are."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 15, 2026.",
+   "url": "https://www.reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+   "audio": "https://audio.yeepost.com/nigeria13knomads.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeria13knomads.mp3"
+  },
+  "benimanaoscar15": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 FILM \u00b7 RWANDA",
+   "title": "Fifteen Films, One Africa: Rwanda's 'Ben'Imana' Makes the Oscar Shortlist",
+   "dek": "Marie-Cl\u00e9mentine Dusabejambo's debut feature \u2014 Rwanda's first-ever Oscar submission \u2014 is the only African film among the 15 still in the race for Best International Feature.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/ASC_Leiden_-_Rwanda_2021_-_057_-_Tumenye_Sinema_Project%2C_Cinema_project_Goethe_Institut_Kigali.jpg/960px-ASC_Leiden_-_Rwanda_2021_-_057_-_Tumenye_Sinema_Project%2C_Cinema_project_Goethe_Institut_Kigali.jpg",
+   "alt": "A cinema project at the Goethe-Institut in Kigali (file photograph)",
+   "cap": "A cinema project at the Goethe-Institut in Kigali (file photograph). Photo: ASC Leiden, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KIGALI \u2014 Rwanda's Ben'Imana has become the only African film to make the shortlist for Best International Feature Film at the 99th Academy Awards, Sinema Focus and Screen Daily reported after the Academy announced its shortlists in 12 categories on Tuesday.",
+    "Directed by Marie-Cl\u00e9mentine Dusabejambo in her feature debut, the film follows V\u00e9n\u00e9randa, a survivor of the 1994 genocide against the Tutsi, as she helps survivors and the families of perpetrators speak to one another, confronting painful memories and her own moral ambiguity. It is Rwanda's first-ever submission in the category, and it cleared a field of 104 entries cut to 15.",
+    "Eleven African countries entered this year, including Kenya with One Woman One Bra; the other ten did not advance. Ben'Imana arrives with momentum: it premiered in Un Certain Regard at Cannes, where it won the Cam\u00e9ra d'Or for best first feature and the FIPRESCI Prize, then won Best International Feature at the 2026 Gotham Awards and earned a Film Independent Spirit nomination.",
+    "Nominations for the 99th Academy Awards will be announced on January 21, 2027, with the ceremony on March 14, 2027. For African film lovers in Houston, the line is simple: a first-time submitter, with a first-time feature director, now stands among the last fifteen in the world."
+   ],
+   "src": "Reporting summarized from Sinema Focus, Screen Daily and African Film Press, Dec. 15-16, 2026.",
+   "url": "https://www.sinemafocus.com/benimana-2027-oscars-shortlist/",
+   "audio": "https://audio.yeepost.com/benimanaoscar15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/benimanaoscar15.mp3"
+  },
+  "bakendanakoli": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Dallas",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 GOSPEL",
+   "title": "From Dallas, in Lingala: Michel Bakenda Releases 'Nakoli na Losambo' With Ben Mavinga",
+   "dek": "The Congolese gospel singer, now based in Texas, joins Congo's December gospel wave from the diaspora side of the Atlantic.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dallas_skyline_at_night_over_the_Trinity_River_in_2015.png/960px-Dallas_skyline_at_night_over_the_Trinity_River_in_2015.png",
+   "alt": "The Dallas skyline at night over the Trinity River (file photograph)",
+   "cap": "The Dallas skyline at night over the Trinity River (file photograph). Photo: IcedCowboyCoffee, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DALLAS \u2014 Congolese gospel singer and songwriter Michel Bakenda has released a new single, Nakoli na Losambo, featuring Ben Mavinga, GospelJuice reported on Tuesday.",
+    "Bakenda, a celebrated gospel artist from the Democratic Republic of Congo, is currently based in Dallas, Texas, GospelJuice notes \u2014 which makes this release a diaspora entry in a December wave that has so far been led from Kinshasa, with new singles from Mike Kalambay, Christian Mukuna, Deborah Lukalu, Maman L'or Mbongo and Grace Lokwa landing within days of one another.",
+    "The title is Lingala for a life grown in prayer, and the timing is the season's: December releases aim at Christmas services, end-of-year vigils and family gatherings, when a new song travels from a studio to church halls in Houston within the same week.",
+    "For Texas's Congolese churches finalising Christmas programs, Bakenda's single carries a local address: recorded from the diaspora, sung in the language of home, and arriving in the same week as the Kinshasa wave it now joins."
+   ],
+   "src": "Reporting summarized from GospelJuice, Dec. 15, 2026.",
+   "url": "https://gospeljuice.net/gospel/michel-bakenda-nakoli-na-losambo-ft-ben-mavinga/",
+   "audio": "https://audio.yeepost.com/bakendanakoli.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bakendanakoli.mp3"
+  },
   "fizi240k": {
    "time": "8:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 8:00 AM CST",
@@ -41177,6 +41333,12 @@
  },
  "lists": {
   "top": [
+   "ebola50pct13278",
+   "congocopper45fuel",
+   "uhredzone10m",
+   "nigeria13knomads",
+   "benimanaoscar15",
+   "bakendanakoli",
    "fizi240k",
    "kagameuwase",
    "applemacminihou",
@@ -43027,6 +43189,7 @@
    "envoys"
   ],
   "business": [
+   "congocopper45fuel",
    "kadunalcng560",
    "egyptgold17",
    "zimbabwelithium9",
@@ -43280,6 +43443,7 @@
    "ford"
   ],
   "houston": [
+   "uhredzone10m",
    "applemacminihou",
    "traetruth8",
    "houstontrees16",
@@ -43531,6 +43695,8 @@
    "foofighters"
   ],
   "world": [
+   "nigeria13knomads",
+   "ebola50pct13278",
    "ugandamuntu",
    "sarapelaw24",
    "kagameuwase",
@@ -44122,6 +44288,8 @@
    "rtxspark"
   ],
   "culture": [
+   "bakendanakoli",
+   "benimanaoscar15",
    "gracelokwakumama",
    "kunyeafro3",
    "bankullishatta",
@@ -45864,6 +46032,12 @@
   "kagameuwase": 1,
   "applemacminihou": 1,
   "sarapelaw24": 1,
-  "ugandamuntu": 1
+  "ugandamuntu": 1,
+  "ebola50pct13278": 1,
+  "congocopper45fuel": 1,
+  "uhredzone10m": 1,
+  "nigeria13knomads": 1,
+  "benimanaoscar15": 1,
+  "bakendanakoli": 1
  }
 }
