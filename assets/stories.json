@@ -1,5 +1,161 @@
 {
  "articles": {
+  "congobelgiumdenial": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA \u00b7 BELGIUM",
+   "title": "'A Carefully Thought-Out Campaign': Kinshasa Denounces the Belgian Cash Claims as Disinformation",
+   "dek": "The government says reports of vast sums found in searches linked to the presidential family are false \u2014 Belgium's federal prosecutor has already said the reported amounts do not correspond to reality.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/FONAREV%2C_Kinshasa.jpg/960px-FONAREV%2C_Kinshasa.jpg",
+   "alt": "A building in Kinshasa (file photograph)",
+   "cap": "A building in Kinshasa (file photograph). Photo: Kitangaza.1953, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's government on Wednesday denounced what it called false information and a disinformation campaign after Belgian reporting alleged that large sums of cash, gold and diamonds were found in searches of residences linked to President F\u00e9lix Tshisekedi and members of his family, Congo Uni M\u00e9dia reported.",
+    "The claims stem from a December 15 report in La Libre Belgique relaying Jean-Pierre Muteba, described as a complainant in a Belgian judicial procedure opened in July 2025. The reported searches took place on October 14, 2026, including at a residence in Uccle said to be rented by the presidential couple, with alleged amounts in Swiss francs, euros, dollars and pounds adding up to a reported figure near 446 million euros.",
+    "Belgium's federal prosecutor, asked by the Belga agency, said the published information does not correspond to reality, while giving no details about what, if anything, was seized, citing the secrecy of the investigation and the presumption of innocence. Lawyers for the Tshisekedi family, Thomas Metzger and Jean-Pierre Buyle, called the reported discoveries pure invention.",
+    "Kinshasa's Ministry of Communication and Media said the affair is being presented as established fact even though the prosecutor has contested it, and accused unnamed journalists, lawyers and influence networks of a carefully thought-out campaign against Congo's institutions. For Congolese readers in Houston, the distinction matters: an investigation exists, but the headline amounts have been denied by the prosecutor's own office."
+   ],
+   "src": "Reporting summarized from Congo Uni M\u00e9dia, Dec. 16, 2026, citing the Congolese government statement, La Libre Belgique and Belga.",
+   "url": "https://congounismedia.com/2026/12/16/rdc-kinshasa-denonce-une-campagne-de-desinformation-apres-les-revelations-sur-une-enquete-belge-visant-lentourage-de-tshisekedi/",
+   "audio": "https://audio.yeepost.com/congobelgiumdenial.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congobelgiumdenial.mp3"
+  },
+  "traetruth8": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CULTURE \u00b7 COMMUNITY",
+   "title": "'Allow Me to Introduce \u2014 Dr. Truth': Trae Tha Truth Counts an Honorary Doctorate Among Eight Honors",
+   "dek": "The Houston rapper shared photos in academic robes after a December spent stocking free grocery pantries at Fondren Middle School and Kashmere High School.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Houston%2C_TX_skyline_from_freeway.jpg/960px-Houston%2C_TX_skyline_from_freeway.jpg",
+   "alt": "The Houston skyline seen from a freeway (file photograph)",
+   "cap": "The Houston skyline seen from a freeway (file photograph). Photo: dbking, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Trae Tha Truth says the honorary doctorate he announced this week was one of eight honors he received, sharing photos of himself in academic robes with a medal around his neck, AllHipHop reported Wednesday.",
+    "In one photo he holds a trophy and a folder marked Texas Senate, and another shows someone holding out a stack of folders. Trae counted a Humanitarian of the Year honor and a second humanitarian award alongside the doctorate, plus a presidential volunteer award and four forms of government recognition. The institution granting the honorary doctorate was not specified in the details he shared.",
+    "The announcement follows a December of school work: Trae helped stock a free grocery store at Fondren Middle School on December 3 and brought the same idea to Kashmere High School five days later, so students can take food home without paying. In a separate December 14 post, he said he planned a special event for 100 families with the Houston Astros and their foundation, and a shopping trip for 10 children with Houston's Green Vintage Store.",
+    "Trae became the second artist to receive the Billboard Change Maker Award in 2021, a year after Killer Mike received the first. He closed his awards post with a new introduction: 'Allow me to Introduce \u2013 Dr. Truth.'"
+   ],
+   "src": "Reporting summarized from AllHipHop, Dec. 16, 2026.",
+   "url": "https://allhiphop.com/news/trae-tha-truth-honorary-doctorate-eight-awards/",
+   "audio": "https://audio.yeepost.com/traetruth8.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/traetruth8.mp3"
+  },
+  "kenyaanthrax5": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kilifi, Kenya",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 KENYA \u00b7 HEALTH",
+   "title": "Five Dead, 23 in Hospital: Anthrax in Hippo Meat Along Kenya's Sabaki River",
+   "dek": "A 12-year-old girl is among the dead; 156 people are showing symptoms and about 1,456 are considered at risk after villagers ate meat from a hippo found dead on December 1.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Hippo_pod_edit.jpg/960px-Hippo_pod_edit.jpg",
+   "alt": "Hippopotamuses in the water (file photograph)",
+   "cap": "Hippopotamuses in the water (file photograph). Photo: Paul Maritz, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KILIFI, Kenya \u2014 Five people have died and 23 others have been hospitalized after eating hippo meat contaminated with anthrax in Kenya's coastal Kilifi County, officials said Tuesday, the Associated Press reported Wednesday.",
+    "Another 156 people from villages near the Sabaki River are showing symptoms and being monitored, and about 1,456 people are considered at risk. County health executive Peter Mwarogo said villagers discovered dead hippos along the river on December 1, and laboratory tests confirmed anthrax in both the carcass and the patients. The dead include a 12-year-old girl, a woman and three young men; those hospitalized are aged between 10 and 33.",
+    "Authorities have tightened meat inspections across Kilifi County's slaughterhouses, and livestock official Agnetta Karembo said quarantine measures and a mass livestock vaccination campaign are being considered. Reuters reported at least four deaths, while county officials and the AP put the toll at five.",
+    "Anthrax is usually curable with prompt antibiotics, but it can be fatal when treatment comes late. For Kenyan families in Houston with relatives on the coast, the practical warning from Kilifi is plain: meat from an animal found dead, uninspected and shared quickly through a village, can carry the infection far beyond one household."
+   ],
+   "src": "Reporting summarized from the Associated Press and Reuters, Dec. 15-16, 2026.",
+   "url": "https://www.kcau9.com/news/health/ap-anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya/",
+   "audio": "https://audio.yeepost.com/kenyaanthrax5.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaanthrax5.mp3"
+  },
+  "kadunalcng560": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kaduna, Nigeria",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 NIGERIA \u00b7 ENERGY",
+   "title": "Gas by Truck, Not by Pipe: Kaduna Opens Two Stations to Fuel 560 Vehicles a Day",
+   "dek": "The Barnawa and Rigachikun LCNG stations have 12 refuelling points between them \u2014 and six tanker trucks bringing liquefied gas because the area has no pipeline yet.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Engen_Gas_Truck_in_Meadowridge%2C_Cape_Town.jpg/960px-Engen_Gas_Truck_in_Meadowridge%2C_Cape_Town.jpg",
+   "alt": "A gas tanker truck (file photograph)",
+   "cap": "A gas tanker truck (file photograph). Photo: Husskeyy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KADUNA, Nigeria \u2014 Nigeria's federal government has commissioned two liquefied compressed natural gas stations in Kaduna State, at Barnawa and Rigachikun, in a push to give motorists a cheaper alternative to petrol and diesel, Premium Times and ThisDay reported Wednesday.",
+    "Minister of State for Petroleum Resources (Gas) Ekperikpe Ekpo commissioned the Barnawa facility in person on Tuesday and the Rigachikun station virtually. The sites are a partnership between the private firm Rolling Energy and the government's Midstream and Downstream Gas Infrastructure Fund, known as MDGIF.",
+    "MDGIF executive director Oluwole Adama said the two stations have 12 refuelling points and can serve about 240 cars and 320 tricycles a day between 10 a.m. and 6 p.m. \u2014 roughly 560 vehicles \u2014 alongside trucks and buses. Barnawa has seven dispensers and four vehicle-conversion bays; Rigachikun has five dispensers and one conversion bay, so drivers can convert a petrol vehicle and buy gas in the same place.",
+    "Kaduna is not yet linked to a gas pipeline, so six tanker trucks carry liquefied gas to the stations, which warm and compress it on site. The partnership plans ten stations in all \u2014 three each in Kaduna, Kano and Borno and one at Jahi in Abuja \u2014 extending Nigeria's gas-to-transport push into the north, where transport costs decide what food and goods cost in the market."
+   ],
+   "src": "Reporting summarized from Premium Times via ThisDay, Dec. 16, 2026.",
+   "url": "https://thisday.com.ng/fg-commissions-two-lcng-stations-in-kaduna-targets-cheaper-transport-fuel/",
+   "audio": "https://audio.yeepost.com/kadunalcng560.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kadunalcng560.mp3"
+  },
+  "senegalmauritania15": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Dakar",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 SENEGAL \u00b7 MAURITANIA",
+   "title": "15 Accords and a Border to Retrace: Senegal and Mauritania Sign in Dakar",
+   "dek": "The two prime ministers closed their joint commission Tuesday with a 2027 roadmap, a fisheries protocol, and a joint technical commission to reconfirm the Senegal River frontier.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg/960px-Mauritanian_Ship_on_the_Senegal%27s_River-_Rosso.jpg",
+   "alt": "A Mauritanian ship on the Senegal River at Rosso (file photograph)",
+   "cap": "A Mauritanian ship on the Senegal River at Rosso (file photograph). Photo: Isselmou Sidi, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DAKAR \u2014 Senegal and Mauritania signed 15 agreements, protocols and memoranda in Dakar on Tuesday at the close of the 14th session of their joint cooperation commission, and adopted a joint roadmap for 2027, APS and the final communiqu\u00e9 reported Wednesday.",
+    "The two-day session was co-chaired by Mauritanian Prime Minister Mokhtar Ould Djay and his Senegalese counterpart Ahmadou Al Aminou Lo. The texts cover education, vocational training, Islamic affairs, crafts and tourism, culture, the environment, sport, housing, social action and food quality control.",
+    "One protocol creates a joint technical commission, with equal membership from both sides, to reconfirm the demarcation of the shared border along the Senegal River. It is also charged with managing the movement of herders and livestock, preventing disputes between riverside communities and supporting development in border areas. Another protocol implements the bilateral fisheries and aquaculture agreement of February 25, 2001.",
+    "Prime Minister Lo called on Senegalese fishermen to respect the rules in Mauritanian waters, saying a licence does not remove the obligation to follow Mauritanian regulations on fishing zones and landing rates, and announced an in-depth review of the fishing agreements. The two governments also reaffirmed their June 2025 agreements on irregular migration and on entry and residence, and called for the Rosso bridge across the river to enter service on schedule. The next session will be held in Nouakchott."
+   ],
+   "src": "Reporting summarized from APS and the joint commission communiqu\u00e9, Dec. 15-16, 2026.",
+   "url": "https://podiumnews.net/senegal-mauritania-sign-15-cooperation-agreements-dakar/",
+   "audio": "https://audio.yeepost.com/senegalmauritania15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/senegalmauritania15.mp3"
+  },
+  "gracelokwakumama": {
+   "time": "7:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 GOSPEL",
+   "title": "'Kumama': Grace Lokwa Joins Moses Bliss and Prinx Emmanuel in Congo's December Gospel Wave",
+   "dek": "The Congolese singer's new single, reported Tuesday, pairs her voice with two Nigerian gospel names in a month already crowded with Kinshasa releases.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Church_Choir_Band_-_Igbo_Tribe_-_Nike_-_Enugu_State_-_Nigeria_-_01.jpg/960px-Church_Choir_Band_-_Igbo_Tribe_-_Nike_-_Enugu_State_-_Nigeria_-_01.jpg",
+   "alt": "A church choir band in Nigeria (file photograph)",
+   "cap": "A church choir band in Nigeria (file photograph). Photo: Arch-Angel Raphael the Artist, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Congolese gospel singer Grace Lokwa has released a new single, 'Kumama', featuring Nigerian gospel artists Moses Bliss and Prinx Emmanuel, GospelJuice reported Tuesday.",
+    "The collaboration pairs a Kinshasa voice with two of Nigeria's best-known gospel names, in the same December wave that has brought new music from Mike Kalambay, Christian Mukuna, Deborah Lukalu and Maman L'or Mbongo within days of one another.",
+    "December is gospel's high season in Congo and in the diaspora: artists time releases for Christmas services, end-of-year vigils and family gatherings, when a new song travels from a Kinshasa studio to church halls in Houston within the same week.",
+    "For Houston's Congolese churches planning Christmas programs, 'Kumama' arrives as a ready-made bridge \u2014 a Congolese lead voice carried by Nigerian features, in a season when the two gospel scenes increasingly record together rather than apart."
+   ],
+   "src": "Reporting summarized from GospelJuice, Dec. 15, 2026.",
+   "url": "https://gospeljuice.net/gospel/grace-lokwa-kumama-ft-moses-bliss-prinx-emmanuel/",
+   "audio": "https://audio.yeepost.com/gracelokwakumama.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gracelokwakumama.mp3"
+  },
   "congosenate28": {
    "time": "6:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 6:00 AM CST",
@@ -40891,6 +41047,12 @@
  },
  "lists": {
   "top": [
+   "congobelgiumdenial",
+   "traetruth8",
+   "kenyaanthrax5",
+   "kadunalcng560",
+   "senegalmauritania15",
+   "gracelokwakumama",
    "congosenate28",
    "zimbabwefood206",
    "zimbabwelithium9",
@@ -42730,6 +42892,7 @@
    "envoys"
   ],
   "business": [
+   "kadunalcng560",
    "egyptgold17",
    "zimbabwelithium9",
    "africagdp10",
@@ -42982,6 +43145,7 @@
    "ford"
   ],
   "houston": [
+   "traetruth8",
    "houstontrees16",
    "houstonrepair350",
    "baytownjury",
@@ -43231,6 +43395,9 @@
    "foofighters"
   ],
   "world": [
+   "senegalmauritania15",
+   "kenyaanthrax5",
+   "congobelgiumdenial",
    "zimbabwefood206",
    "congosenate28",
    "congowcs",
@@ -43815,6 +43982,7 @@
    "rtxspark"
   ],
   "culture": [
+   "gracelokwakumama",
    "kunyeafro3",
    "bankullishatta",
    "womaroyalties",
@@ -45545,6 +45713,12 @@
   "zimbabwelithium9": 1,
   "iceiranflight": 1,
   "egyptgold17": 1,
-  "fireemissions1320": 1
+  "fireemissions1320": 1,
+  "congobelgiumdenial": 1,
+  "traetruth8": 1,
+  "kenyaanthrax5": 1,
+  "kadunalcng560": 1,
+  "senegalmauritania15": 1,
+  "gracelokwakumama": 1
  }
 }
