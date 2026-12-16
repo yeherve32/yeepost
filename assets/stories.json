@@ -1,5 +1,163 @@
 {
  "articles": {
+  "houstonnewamericans": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 DIASPORA PRACTICAL \u00b7 CITY HALL",
+   "title": "Houston Closes Its Office of New Americans and Scatters the Work: 'Relocated, Not Ending,' the City Says",
+   "dek": "The city has dispersed the staff and responsibilities of its immigrant-services office, and one grant-funded position will be eliminated.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Houston_May_2022_34_%28Houston_City_Hall%29.jpg/960px-Houston_May_2022_34_%28Houston_City_Hall%29.jpg",
+   "alt": "Houston City Hall (file photograph)",
+   "cap": "Houston City Hall (file photograph). Photo: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The City of Houston has closed its Office of New Americans, dispersing the office's staff and responsibilities across city government, the Houston Chronicle reported on Wednesday in an exclusive report.",
+    "The city says the office's services are being relocated, not ended. One grant-funded position will be eliminated in the move, the Chronicle reported.",
+    "For Houston's African and immigrant families, the office was a named front door at City Hall \u2014 a place whose job was to know where immigrant residents should go for information, referrals and citizenship help. Whether that help stays easy to find once it is scattered across departments is now the question residents will test, one phone call at a time.",
+    "YEE Post will follow where the services land and publish the new points of contact as the city confirms them."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle, Dec. 16, 2026.",
+   "url": "https://www.houstonchronicle.com/politics/houston/article/houston-closes-new-americans-immigration-services-22577006.php",
+   "audio": "https://audio.yeepost.com/houstonnewamericans.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonnewamericans.mp3"
+  },
+  "walikaledisplaced": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Walikale",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 NORTH KIVU \u00b7 WALIKALE",
+   "title": "Hundreds Flee Machumbi as Wazalendo and FRN Fight in Walikale, and Three Civilians Are Reported Killed",
+   "dek": "Families from the Luberike groupement have fled to the forest, to relatives, and to Kibua and Buhimba, civil society says, while children lose their schooling.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Village_in_North_Kivu_%2820439962134%29.jpg/960px-Village_in_North_Kivu_%2820439962134%29.jpg",
+   "alt": "A village in North Kivu (file photograph)",
+   "cap": "A village in North Kivu (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WALIKALE \u2014 Hundreds of residents of Machumbi and other villages in the Luberike groupement of Walikale territory, North Kivu, have fled their homes after weekend clashes between Wazalendo fighters allied with the Congolese army and rebels of the Front for the Refoundation of the Nation, Radio Okapi reported on Wednesday.",
+    "Civil society sources said tension remained high along the boundary of the Waloa Yungu and Luberike groupements despite two days of calm. Local sources reported that three civilians, suspected of belonging to the Wazalendo, were killed by FRN rebels on the Kashebere-Habula axis after the fighting on Saturday, December 12.",
+    "Some displaced families have taken refuge in the forest or with relatives; others have reached Kibua and Buhimba, considered safer. Many left their belongings behind and are living in difficult conditions, and their children are out of school. Machumbi and surrounding villages are reported almost entirely deserted, and Ngenge, about ten kilometres away, is also said to be threatened.",
+    "The Walikale flight adds a North Kivu front to a week already marked by the FRN push toward Uvira in South Kivu \u2014 the same war, arriving at two ends of the Kivus at once."
+   ],
+   "src": "Reporting summarized from Radio Okapi via Caritas Congo's press review, Dec. 16, 2026.",
+   "url": "https://caritasdev.cd/notre-revue-de-presse-du-mercredi-16-decembre-2026/",
+   "audio": "https://audio.yeepost.com/walikaledisplaced.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/walikaledisplaced.mp3"
+  },
+  "libya6bnc130": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Tripoli",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 LIBYA \u00b7 WASHINGTON",
+   "title": "A $6 Billion Bet on a Divided Libya: Washington Weighs C-130s for Both Sides, and Congress Is Alarmed",
+   "dek": "CNN reports the proposed sale, negotiated by Africa envoy Massad Boulos, would equip rival Libyan factions under a joint command that does not yet exist.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lockheed_C-130_Hercules.jpg/960px-Lockheed_C-130_Hercules.jpg",
+   "alt": "A Lockheed C-130 Hercules (file photograph)",
+   "cap": "A Lockheed C-130 Hercules (file photograph). Photo: Tech. Sgt. Howard Blair, U.S. Air Force, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "TRIPOLI \u2014 The Trump administration is proposing a $6 billion military sale to Libya that would share American cargo aircraft with a Russian-linked Libyan militia accused of human rights abuses, CNN reported on Wednesday, raising significant bipartisan concern in Congress.",
+    "The deal, negotiated by Massad Boulos, President Donald Trump's Africa envoy, would include up to a dozen C-130J military cargo aircraft, a dozen turboprop engines and training from US forces for the rival factions that split control of Libya \u2014 the UN-recognised Government of National Unity in the west and the Russia-aligned Libyan National Army in the east \u2014 operating under a new joint military command. CNN said the power-sharing arrangement the deal hinges on remains largely hypothetical.",
+    "Five congressional sources told CNN they feared the equipment could be misused, possibly risking violation of a UN arms embargo, and some questioned Boulos's role, as he has also promoted business deals with the oil-rich nation. Senator Jeanne Shaheen said she remained deeply concerned about Russia's entrenched military presence in Libya and the flow of arms from Libya to Sudan, where congressional sources fear the aircraft could supply the paramilitary Rapid Support Forces \u2014 an involvement the eastern forces have denied.",
+    "The proposal is still under initial, confidential review in Congress, and any sale would take years to deliver. A State Department spokesman declined to confirm or comment on a defence sale before formal notification, while saying American security cooperation is consistent with the UN resolution on Libya and its exemption procedures.",
+    "For Africans watching Washington's Africa policy, the Libya file is the test of its method: business and arms offered first, unification asked for after."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 16, 2026.",
+   "url": "https://www.cnn.com/2026/12/16/africa/us-military-equipment-sale-libya-intl-invs?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/libya6bnc130.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/libya6bnc130.mp3"
+  },
+  "remitdivergence": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 DIASPORA \u00b7 REMITTANCES",
+   "title": "Record Money Home to Lagos and Cairo, a Stall in Nairobi and Accra: Africa's Remittance Map Splits in Two",
+   "dek": "Torch Media Africa argues the difference is not the new American tax, but exchange rates at home and how concentrated each diaspora is in one corridor.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pos_agents_when_cash_can_be_transferred%2Cwithdrawn.jpg/960px-Pos_agents_when_cash_can_be_transferred%2Cwithdrawn.jpg",
+   "alt": "Point-of-sale agents where cash can be transferred and withdrawn (file photograph)",
+   "cap": "Point-of-sale agents where cash can be transferred and withdrawn (file photograph). Photo: Bigkotech, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "LAGOS \u2014 Money sent home by Africans abroad reached $124.2 billion in 2025, up 86 percent over a decade, with Egypt overtaking Nigeria as the continent's largest recipient, Torch Media Africa reported this week, citing the International Fund for Agricultural Development. But 2026 has split the map: recorded inflows are at record highs in Egypt and Nigeria, growing steadily in Morocco, and flat or falling in Kenya and Ghana.",
+    "The new American remittance tax \u2014 1 percent since January 1, 2026 on transfers funded with cash or money orders, while bank- and card-funded transfers are exempt \u2014 is not, on its own, decisive, the analysis argues. Nigeria, the country most exposed in pre-implementation modelling, has instead posted record formal inflows: $1.29 billion through money-transfer operators in the first quarter, about $1.57 billion in the second, and a record $947 million in July alone.",
+    "Kenya shows the other side. Remittances reached a record $5.04 billion in 2025, with the United States the largest source at roughly 43.5 percent of cash remittances; in the first half of 2026, money from the US fell 12.6 percent to $1.178 billion, and total inflows fell 3.03 percent. Ghana, after nearly $7.8 billion in 2025, saw private remittances of $3.65 billion in the first half of 2026, down from $3.93 billion a year earlier.",
+    "The explanation offered is exchange-rate credibility: Egypt and Nigeria closed the gap between official and parallel rates, pulling money into formal channels, while Kenya has no such premium to unwind and feels every shock in its single biggest corridor at once. Sending $200 to sub-Saharan Africa still cost an average of 8.46 percent in late 2025, World Bank data show \u2014 the most expensive region in the world.",
+    "For Houston families sending money home this Christmas, the practical point is in the design of the tax itself: a transfer funded from a US bank account or card is exempt, and digital services cost about 4.6 percent against 7.3 percent for non-digital ones."
+   ],
+   "src": "Reporting summarized from Torch Media Africa, Dec. 2026, citing IFAD, central bank and World Bank data.",
+   "url": "https://tmafrica.co.ug/news/diverging-diasporas-why-africas-remittance-lifeline-surging-cairo-and-lagos-stalling-nairobi?page=8",
+   "audio": "https://audio.yeepost.com/remitdivergence.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/remitdivergence.mp3"
+  },
+  "congocopper823": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CONGO \u00b7 COPPER",
+   "title": "823,887 Tonnes in One Quarter: Congo's Copper Exports Rise as Cobalt Is Held Back by Quotas",
+   "dek": "The government's first semiannual report puts Grand Katanga at the centre of the trade, with three producers accounting for more than half of first-half exports.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/85/Belgian_Congo_Katanga_copper_mine.jpg",
+   "alt": "A Katanga copper mine (file photograph)",
+   "cap": "A Katanga copper mine (file photograph). Photo: unknown author, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo exported 823,887 tonnes of copper in the second quarter of 2026, up 4.5 percent from the same period in 2025, Media Congo reported on Wednesday, citing the government's first semiannual report on the economy and territories, presented in Kinshasa on Tuesday by Economy Minister Daniel Mukoko Samba.",
+    "Grand Katanga remains the country's main mining basin. In the first half of 2026, three large producers in the region together produced 920,706 tonnes of copper, representing 53.4 percent of the 1,724,217 tonnes Congo exported over the same period.",
+    "Cobalt moved the other way: production at one of the sector's main producers fell 46 percent over a half-year, to 10,200 tonnes, in a market now governed by export quotas fixed at 96,600 tonnes a year for 2026 and 2027, of which 87,000 tonnes are the base quota, with unused volumes feeding a public reserve.",
+    "Local processing is growing, the report says: in the second quarter, the basin's metallurgical plants produced 62,072 tonnes of copper anodes and 2,256 tonnes of blister copper, the latter hit by a 56-day maintenance shutdown. Restrictions on copper and cobalt concentrate exports, announced in August with effect from the end of June, allow one-year ministerial exemptions.",
+    "The numbers describe a country trying to keep more of the value of its own ground at home \u2014 and a Katanga whose mines still decide whether the national accounts add up."
+   ],
+   "src": "Reporting summarized from Media Congo via Caritas Congo's press review, Dec. 16, 2026, citing the government's semiannual report presented Dec. 15, 2026.",
+   "url": "https://caritasdev.cd/notre-revue-de-presse-du-mercredi-16-decembre-2026/",
+   "audio": "https://audio.yeepost.com/congocopper823.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocopper823.mp3"
+  },
+  "zozocelibataire": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 KINSHASA",
+   "title": "Brothers on One Track: Zozo Machine's 'CELIBATAIRE' With Khonee Holds No. 4 in Kinshasa",
+   "dek": "The fourth track of the debut album IDENTITE, released December 11 on Le kode, peaked at No. 4 on Apple Music in Congo-Kinshasa during release week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Live_music_events_in_Odaiba.jpg/960px-Live_music_events_in_Odaiba.jpg",
+   "alt": "A live music event (file photograph)",
+   "cap": "A live music event (file photograph). Photo: Syced, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 Brothers share the microphone on 'CELIBATAIRE', Zozo Machine King's collaboration with his brother Khonee, the fourth track of his debut album IDENTITE, TrendyHipHop reported on Wednesday.",
+    "IDENTITE arrived on December 11, 2026 through Le kode, the label Zozo Machine runs, and Apple Music lists the project at seventeen songs and fifty-eight minutes, filed under hip-hop and rap. 'CELIBATAIRE' peaked at number four on the local Apple Music chart in Congo-Kinshasa during release week, behind only other IDENTITE tracks.",
+    "The album's first week has already put Zozo at the centre of Kinshasa's chart conversation. A family collaboration holding a top-five place says the audience is not only streaming a debut \u2014 it is streaming a household."
+   ],
+   "src": "Reporting summarized from TrendyHipHop, Dec. 16, 2026.",
+   "url": "https://www2.trendyhiphop.com/songs/zozo-machine-king-celibataire-ft-khonee/",
+   "audio": "https://audio.yeepost.com/zozocelibataire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zozocelibataire.mp3"
+  },
   "frnuviraoffensive": {
    "time": "2:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 2:00 AM CST",
@@ -40265,6 +40423,12 @@
  },
  "lists": {
   "top": [
+   "houstonnewamericans",
+   "walikaledisplaced",
+   "libya6bnc130",
+   "remitdivergence",
+   "congocopper823",
+   "zozocelibataire",
    "frnuviraoffensive",
    "okundjidialogue",
    "anzulunitanzania",
@@ -42079,6 +42243,8 @@
    "envoys"
   ],
   "business": [
+   "congocopper823",
+   "remitdivergence",
    "mukokomarkets",
    "kodiakikea219",
    "mitsubishihouston335k",
@@ -42324,6 +42490,7 @@
    "ford"
   ],
   "houston": [
+   "houstonnewamericans",
    "burnettbayland32",
    "houstonpostalreturn",
    "houstonairports33",
@@ -42569,6 +42736,8 @@
    "foofighters"
   ],
   "world": [
+   "libya6bnc130",
+   "walikaledisplaced",
    "anzulunitanzania",
    "okundjidialogue",
    "frnuviraoffensive",
@@ -43146,6 +43315,7 @@
    "rtxspark"
   ],
   "culture": [
+   "zozocelibataire",
    "koffieternellement",
    "fallyafricatourdec",
    "hoopdreamstoydrive",
@@ -44847,6 +45017,12 @@
   "anzulunitanzania": 1,
   "burnettbayland32": 1,
   "mukokomarkets": 1,
-  "koffieternellement": 1
+  "koffieternellement": 1,
+  "houstonnewamericans": 1,
+  "walikaledisplaced": 1,
+  "libya6bnc130": 1,
+  "remitdivergence": 1,
+  "congocopper823": 1,
+  "zozocelibataire": 1
  }
 }
