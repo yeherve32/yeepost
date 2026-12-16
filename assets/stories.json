@@ -1,5 +1,155 @@
 {
  "articles": {
+  "kinshasaebola12m": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA \u00b7 EBOLA",
+   "title": "$1.2 Million to Keep Ebola Out of Kinshasa: The Capital's 35 Health Zones Get a First Payment",
+   "dek": "Congo's central government pledged $1.2 million on Tuesday for Ebola preparedness across Kinshasa, with disbursement due to begin Wednesday \u2014 a small first share of a $28 million provincial plan.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/MEDFLAG_2010%2C_Kinshasa%2C_Democratic_Republic_of_Congo%2C_September_2010_%285029396439%29.jpg/960px-MEDFLAG_2010%2C_Kinshasa%2C_Democratic_Republic_of_Congo%2C_September_2010_%285029396439%29.jpg",
+   "alt": "Health workers in Kinshasa (file photograph)",
+   "cap": "Health work in Kinshasa (file photograph). Photo: US Army Africa, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 The Congolese government pledged $1.2 million on Tuesday, December 15, to fund emergency Ebola preparedness across Kinshasa's 35 health zones, the state press agency ACP reported. Public Health Minister Dr Samuel Roger Kamba told a resource-mobilisation roundtable in the capital that the money should begin disbursing on Wednesday, December 16.",
+    "The capital's full provincial plan is far larger: about $28 million, split between a 30-day priority phase of roughly $13.2 million and a 90-day phase of about $14.9 million, acting provincial minister Magloire Kabemba said. Kinshasa's provincial government has separately pledged nearly $300,000, leaving most of the budget to be covered by partners the authorities hope will contribute, among them the World Bank, the World Health Organization, the International Organization for Migration and the British and American embassies.",
+    "The drive is preventive. Congo's 17th Ebola epidemic, driven by the Bundibugyo strain, has so far been fought outside the capital, and officials want every Kinshasa health zone ready to trace contacts and treat patients before the virus arrives. For families in Houston with relatives in Kinshasa, the question in the coming days is simple: whether the pledged money actually reaches the 35 zones, and how fast."
+   ],
+   "src": "Reporting summarized from The Dar Times, citing Agence Congolaise de Presse, Dec. 15, 2026.",
+   "url": "https://thedartimes.com/article/congo-pledges-1-2m-to-shield-kinshasa-against-ebola-spread/",
+   "audio": "https://audio.yeepost.com/kinshasaebola12m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasaebola12m.mp3"
+  },
+  "ghanadetention13m": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GHANA \u00b7 DETENTION",
+   "title": "Seven to 24 Years in America, Two Weeks to 13 Months in Detention: Ghana's Embassy Visits Four Men in Virginia",
+   "dek": "Four Ghanaian nationals with pending immigration cases are held at the Caroline Detention Facility in Virginia. Their embassy came to check on them \u2014 a consular visit Houston's African families should know how to ask for.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Black_Star_Accra_2013-08-29_B002a.jpg/960px-Black_Star_Accra_2013-08-29_B002a.jpg",
+   "alt": "The Black Star in Accra, Ghana (file photograph)",
+   "cap": "The Black Star, Accra (file photograph). Photo: Official photographer of the US Embassy, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 Four Ghanaian nationals who have lived in the United States for between seven and 24 years are being held in immigration detention in Virginia while their cases remain pending, CediRates reported. The men are at the Caroline Detention Facility, where they have spent between two weeks and 13 months in the custody of US Immigration and Customs Enforcement.",
+    "Ghana's Embassy in Washington learned of their situation through a consular visit on Friday, December 11, led by Ambassador Victor Emmanuel Smith with Deputy Head of Consular Tsatsu Koku Selormey and other embassy officials. The delegation went to establish the circumstances of the men's arrests, assess their welfare and determine what assistance could be extended to them, the report said.",
+    "Under international consular conventions, a home country's mission has the right to visit and assist its detained nationals \u2014 a protection that matters far beyond Ghana. For African families in Houston, the practical lesson is to contact their own consulate or embassy as soon as a relative is detained, and to keep the person's full name, date of birth and detention location ready to share with consular staff."
+   ],
+   "src": "Reporting summarized from CediRates, Dec. 15, 2026.",
+   "url": "https://cedirates.com/news/ghana-embassy-steps-in-as-four-nationals-spend-up-to-13-months-in-us-detention/",
+   "audio": "https://audio.yeepost.com/ghanadetention13m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanadetention13m.mp3"
+  },
+  "houstonpostalreturn": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 WORK \u00b7 MEMORIAL PARK",
+   "title": "Back on the Route, Still Waiting on the Pay: Houston Carrier Bertram Shelvin Returns as a Congressman Steps In",
+   "dek": "After nearly a week on leave without pay, the 36-year Memorial Park letter carrier is back at work. His grievance for back pay has no timeline \u2014 and Rep. Christian Menefee says he will press USPS leadership.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/USPS-Mail-Truck.jpg/960px-USPS-Mail-Truck.jpg",
+   "alt": "A US Postal Service mail truck (file photograph)",
+   "cap": "A USPS mail truck (file photograph). Photo: IFCAR, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Bertram Shelvin, who marks 36 years with the US Postal Service this week, all of them at Houston's Memorial Park Post Office, returned to work on Monday after nearly a week on leave without pay, FOX 26 Houston reported. Shelvin said he was placed on leave without pay on December 8, after a video plea he recorded about working conditions drew national attention.",
+    "Returning has not settled the money. Shelvin told FOX 26 he has no assurance he will be compensated for his missed days; a supervisor told him to file a grievance, and a grievance over what he described as supervisory harassment has been filed, asking for proper pay and to be made whole, with no timeline given. Another Memorial Park employee told the station they were placed on unpaid status, allowed back, and have waited months for back pay.",
+    "Congressman Christian Menefee told FOX 26 on Tuesday that his staff has already communicated with USPS and that he plans to formally contact senior postal leadership about complaints over the treatment of employees in his district. A satisfactory resolution, he said, includes compensating Shelvin for his missed days and preventing similar situations for other postal employees."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 15\u201316, 2026.",
+   "url": "https://fox26houston.com/news/houston-postal-worker-returns-work-after-viral-plea-his-fight-isnt-over",
+   "audio": "https://audio.yeepost.com/houstonpostalreturn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonpostalreturn.mp3"
+  },
+  "fallyafricatourdec": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Abidjan",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 FALLY IPUPA",
+   "title": "Brussels Behind Him, Christmas in Abidjan: Fally Ipupa's December Run Goes Douala, Yaound\u00e9, Abidjan, Libreville",
+   "dek": "Three days after two ING Arena nights for his 20 solo years and a 49th birthday, the Eagle starts an African tour on Thursday in Douala \u2014 and spends Christmas on stage in Abidjan.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Abidjan_Centre_2.JPG/960px-Abidjan_Centre_2.JPG",
+   "alt": "Central Abidjan, C\u00f4te d'Ivoire (file photograph)",
+   "cap": "Central Abidjan (file photograph). Photo: Axe, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ABIDJAN \u2014 Fally Ipupa turned 49 on Monday, December 14, days after two evenings at Brussels' ING Arena marking 20 years of his solo career, Le M\u00e9dia 100 Filtre reported. The celebration barely pauses: his African tour opens Thursday, December 17 in Douala, then moves to Yaound\u00e9 on December 20.",
+    "The centrepiece is Christmas in Abidjan, with two concerts on December 24 and 25 at the F\u00e9lix-Houphou\u00ebt-Boigny stadium, where tickets have been on sale since September 11 through Tikerama. The run closes on December 30 in Libreville, at the Palais des Congr\u00e8s.",
+    "It caps a year of records for the Kinshasa-born star, whose eighth album XX was released in April, followed in September by XX: D\u00e9lirium, a 51-track return to the roots of Congolese rumba. For Houston's Congolese families, many of whom followed the Brussels nights from afar, the December dates are the home-continent leg of the same 20-year story."
+   ],
+   "src": "Reporting summarized from Le M\u00e9dia 100 Filtre, Dec. 15, 2026.",
+   "url": "https://lemedia100filtre.com/en/article/fally-ipupa-a-49-ans-bruxelles-conquis-abidjan-l-attend-pour-deux-nuits-de-noel",
+   "audio": "https://audio.yeepost.com/fallyafricatourdec.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallyafricatourdec.mp3"
+  },
+  "kodiakikea219": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 TEXAS \u00b7 DRIVERLESS TRUCKS",
+   "title": "Nobody in the Cab on I-45: Kodiak's Trucks Now Haul IKEA Freight Between Dallas and Houston Every Night",
+   "dek": "The first driverless trip ran on December 5 over 219 miles of Interstate 45. After four years and 800,000 supervised miles, the safety driver is gone \u2014 and Texas freight work is changing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Houston_from_I-45.JPG/960px-Houston_from_I-45.JPG",
+   "alt": "Houston seen from Interstate 45 (file photograph)",
+   "cap": "Houston from I-45 (file photograph). Photo: iodine127, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Kodiak AI announced on Monday, December 14, that it now runs daily driverless long-haul freight for IKEA between Dallas and Houston, with no human inside the cab, FreightWaves reported. The first fully driverless trip covered a 219-mile leg of Interstate 45 on Saturday, December 5, ending four years in which a safety driver rode along on every load.",
+    "The lane is familiar ground: IKEA freight first moved on Kodiak trucks in 2022, between the retailer's Baytown distribution centre east of Houston and its Frisco store north of Dallas, and over four years the supervised trucks delivered nearly 1,400 loads across more than 800,000 miles. The driverless runs happen at night, when IKEA freight usually moves, starting with a single Kodiak-owned truck that the company expects to scale quickly.",
+    "Kodiak plans to expand driverless operations in the first half of 2027, then launch a driver-as-a-service model in the second half, selling the driving system by the mile on trucks carriers own. For Houston's warehouse, trucking and delivery workers \u2014 including many in the African diaspora \u2014 the near-term question is not whether the technology works on I-45, but how fast one truck becomes a fleet."
+   ],
+   "src": "Reporting summarized from FreightWaves, Dec. 14, 2026.",
+   "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch",
+   "audio": "https://audio.yeepost.com/kodiakikea219.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kodiakikea219.mp3"
+  },
+  "cnnndaafisa": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS",
+   "title": "A Bill That Has Passed for 65 Straight Years Is Suddenly at Risk in Congress's Final Week",
+   "dek": "Republicans' lame-duck agenda is in trouble: the annual Pentagon policy bill and a lapsed foreign-surveillance authority both face collapse before Democrats take the keys, CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_the_United_States_Capitol_at_night_from_Union_Square.jpg/960px-View_of_the_United_States_Capitol_at_night_from_Union_Square.jpg",
+   "alt": "The United States Capitol at night (file photograph)",
+   "cap": "The US Capitol at night (file photograph). Photo: Ot\u00e1vio Astor Vaz Costa, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 With just a week left in power, the Republican Party's lame-duck agenda is at risk of total meltdown, CNN reported on Tuesday. A key Pentagon policy bill, the National Defense Authorization Act, which has passed for 65 straight years, is at risk of collapse, and the White House's single biggest priority \u2014 resurrecting a critical foreign surveillance authority that lapsed this spring \u2014 is under threat from conservative critics.",
+    "Speaker Mike Johnson on Monday refused to acknowledge that Republicans may not achieve their to-do list this week, calling it unfathomable that Congress would fail to reauthorize the Foreign Intelligence Surveillance Act or pass the defense bill for the first time in 65 years. But as of Monday night there was still no agreement, only hours before a House vote on that same bill.",
+    "The fight comes in the scheduled final week of work for both chambers, days after Republican leaders barely scraped together a plan to avert a federal government shutdown. The Senate is also set to take up a farm bill this week that delays the party's big spending cuts to food stamps, a major win for Democrats."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 15, 2026.",
+   "url": "https://www.cnn.com/2026/12/15/politics/republican-agenda-fisa-ndaa?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/cnnndaafisa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cnnndaafisa.mp3"
+  },
   "congoparliament4laws": {
    "time": "12:00 AM CST",
    "stamp": "Dec 16, 2026 \u00b7 12:00 AM CST",
@@ -39962,6 +40112,12 @@
  },
  "lists": {
   "top": [
+   "kinshasaebola12m",
+   "ghanadetention13m",
+   "houstonpostalreturn",
+   "fallyafricatourdec",
+   "kodiakikea219",
+   "cnnndaafisa",
    "congoparliament4laws",
    "eritreavisauk",
    "dilleywater2000",
@@ -41447,6 +41603,7 @@
    "scotus"
   ],
   "politics": [
+   "cnnndaafisa",
    "ndaacollapse65",
    "babsonmoot",
    "khannaiceprobe",
@@ -41763,6 +41920,7 @@
    "envoys"
   ],
   "business": [
+   "kodiakikea219",
    "mitsubishihouston335k",
    "ghanafuelcedi",
    "njfp35000graduates",
@@ -42006,6 +42164,7 @@
    "ford"
   ],
   "houston": [
+   "houstonpostalreturn",
    "houstonairports33",
    "dilleywater2000",
    "texasvouchers70k",
@@ -42249,6 +42408,8 @@
    "foofighters"
   ],
   "world": [
+   "ghanadetention13m",
+   "kinshasaebola12m",
    "zelenskyystepaside",
    "eritreavisauk",
    "congoparliament4laws",
@@ -42821,6 +42982,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fallyafricatourdec",
    "hoopdreamstoydrive",
    "rebomulunge",
    "tiakolayaoundeboxing",
@@ -44508,6 +44670,12 @@
   "dilleywater2000": 1,
   "houstonairports33": 1,
   "galleri799": 1,
-  "zelenskyystepaside": 1
+  "zelenskyystepaside": 1,
+  "kinshasaebola12m": 1,
+  "ghanadetention13m": 1,
+  "houstonpostalreturn": 1,
+  "fallyafricatourdec": 1,
+  "kodiakikea219": 1,
+  "cnnndaafisa": 1
  }
 }
