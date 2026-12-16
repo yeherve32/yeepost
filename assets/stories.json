@@ -1,5 +1,135 @@
 {
  "articles": {
+  "headstartimmigration": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 DIASPORA PRACTICAL \u00b7 HEAD START",
+   "title": "A Citizenship Test at the Preschool Door: Head Start Proposal Would Screen Parents Too",
+   "dek": "A proposed federal rule would make a child's Head Start place depend on the immigration status of the child and at least one parent \u2014 comments are due January 11, and nothing has changed yet for children already enrolled.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Boxwood_PS_kindergarten_classroom.jpg/960px-Boxwood_PS_kindergarten_classroom.jpg",
+   "alt": "A kindergarten classroom (file photograph)",
+   "cap": "A kindergarten classroom (file photograph). Photo: ChinaFlag, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 The federal government has proposed adding a citizenship and immigration-status test to Head Start, the preschool program many Houston immigrant families rely on for affordable early education, according to analyses published this week.",
+    "Under the proposal, a child could enroll only if the child and at least one parent or legal guardian are U.S. citizens, U.S. nationals or 'qualified aliens' under the 1996 welfare law \u2014 a category that includes green-card holders, refugees and people granted asylum, but not asylum applicants with pending cases, Temporary Protected Status holders or DACA recipients. A U.S.-citizen child whose parents cannot document a qualifying status could be turned away. Pregnant women seeking Early Head Start would have to meet the test themselves, and government-run programs would verify status through the Department of Homeland Security's SAVE system.",
+    "The rule is proposed, not final. It would apply only to newly enrolling families, children already in Head Start would not be affected, and programs should not be asking families about citizenship because of it. Public comments are due by January 11, 2027. Separately, a final rule published December 11 removed most national Head Start operating standards, including federal class-size and teacher-child ratio requirements, leaving more decisions to each state.",
+    "For Houston's African diaspora, the practical line is this: enrollment today has not changed, but the comment window is the moment when parents and community organizations can be heard before any test reaches the preschool door."
+   ],
+   "src": "Reporting summarized from Feldesman LLP, Child Care Aware of America and SchoolHouse Connection, Dec. 11-16, 2026.",
+   "url": "https://www.childcareaware.org/head-start/",
+   "audio": "https://audio.yeepost.com/headstartimmigration.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/headstartimmigration.mp3"
+  },
+  "kagameplunderclaim": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 RWANDA \u00b7 MINERALS",
+   "title": "'Those Stealing Congo's Wealth Are Known': Kagame Turns the Mineral Accusation Back on Kinshasa",
+   "dek": "Rwanda's president rejected claims that his country exploits Congo's minerals and accused Congolese leaders of plundering their own wealth \u2014 allegations Kinshasa denies and Brussels has answered with sanctions.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Le_pr%C3%A9sident_du_Rwanda_Paul_Kagame_lors_de_la_c%C3%A9r%C3%A9monie_de_d%C3%A9voilement_du_logo_BAL_%C3%A0_la_Kigali_Arena%2C_%C3%A0_Kigali%2C_Rwanda%2C_le_19_d%C3%A9cembre_2019.jpg/960px-Le_pr%C3%A9sident_du_Rwanda_Paul_Kagame_lors_de_la_c%C3%A9r%C3%A9monie_de_d%C3%A9voilement_du_logo_BAL_%C3%A0_la_Kigali_Arena%2C_%C3%A0_Kigali%2C_Rwanda%2C_le_19_d%C3%A9cembre_2019.jpg",
+   "alt": "Rwandan President Paul Kagame in Kigali (file photograph)",
+   "cap": "Rwandan President Paul Kagame in Kigali (file photograph). Photo: VOA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KIGALI \u2014 Rwandan President Paul Kagame has rejected accusations that Rwanda exploits minerals from the Democratic Republic of Congo, turning the charge around and accusing Congolese leaders of stealing their own country's wealth, Global South World reported Wednesday.",
+    "Speaking at Tuesday's swearing-in ceremony in Kigali, Kagame challenged claims that Rwanda depends on its neighbor's minerals and said those stealing Congo's wealth \u2014 'not just its minerals, but other resources as well' \u2014 are known. He pointed to investigations in Belgium that he said had uncovered luxury properties, cash, diamonds and gold allegedly belonging to Congolese leaders. YEE Post has not verified those claims, and Belgium's federal prosecutor has previously said reported cash amounts in that investigation do not correspond to reality, while the Congolese presidential family's lawyers have denied wrongdoing.",
+    "The remarks came as Alice Uwase was sworn in as Rwanda's minister of mineral resources, days after the European Union sanctioned her over alleged involvement in illicit mineral trade from eastern Congo. Brussels alleges minerals from territory controlled by the AFC/M23 group are trafficked into Rwanda and mixed with domestic output; Kigali denies backing M23 or profiting from conflict minerals.",
+    "For Congolese readers in Houston, the exchange matters because it is now the public argument on both sides of the peace process: Kinshasa and its partners accuse Kigali of taking Congo's minerals, and Kigali answers that Congo's own leaders are the thieves. The Washington and Doha agreements will be judged against which account the evidence supports."
+   ],
+   "src": "Reporting summarized from Global South World, Dec. 16, 2026, and Reuters reporting on the December 15 swearing-in.",
+   "url": "https://www.globalsouthworld.com/article/kagame-rejects-mineral-theft-accusations-accuses-congolese-leaders-of-plundering-wealth",
+   "audio": "https://audio.yeepost.com/kagameplunderclaim.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kagameplunderclaim.mp3"
+  },
+  "monusco4days": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 MONUSCO \u00b7 UNITED NATIONS",
+   "title": "Four Days Left on Paper: MONUSCO's Mandate Expires December 20, and Everyone Wants a Different Mission",
+   "dek": "The UN Security Council must decide this week whether the blue helmets stay in eastern Congo, what they may monitor in South Kivu, and how the ceasefire is verified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Indonesian_MONUSCO_Peacekeepers_on_Foot_During_a_Patrol_in_Ituri_Province.jpg/960px-Indonesian_MONUSCO_Peacekeepers_on_Foot_During_a_Patrol_in_Ituri_Province.jpg",
+   "alt": "MONUSCO peacekeepers on patrol in Ituri Province (file photograph)",
+   "cap": "MONUSCO peacekeepers on patrol in Ituri Province (file photograph). Photo: MONUSCO Photos, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NEW YORK \u2014 The legal basis for the United Nations peacekeeping mission in the Democratic Republic of Congo runs out in four days. Resolution 2808, adopted unanimously on December 19, 2025, extended MONUSCO until December 20, 2026, with an authorized ceiling of 11,500 military personnel, 600 military observers and staff officers, 443 police and 1,270 formed police personnel.",
+    "Kinshasa has presented four priorities for the next mandate: protection of civilians, a robust and mobile posture, support for the Doha ceasefire-verification mechanism with monitoring effectively extended to South Kivu, and disarmament alongside the return of state authority. The mission's current area of operations is North Kivu and Ituri; South Kivu monitoring is allowed only under security conditions and with prior notice to the Council, a limit Congo wants loosened now that the newest fighting is there.",
+    "Not everyone wants the mission renewed. The Front for the Refoundation of the Nation, the movement led by former President Joseph Kabila, opposes renewal, arguing that after more than two decades MONUSCO's record is a failure and withdrawal should continue. Western Council members backing renewal attach conditions to every party, including demands on Kinshasa as well as on the rebels and Rwanda.",
+    "For Congolese families in Houston with relatives in the east, the vote is not abstract: it decides whether an international force remains on the ground to protect civilians and verify the ceasefire the Washington and Doha processes promised. YEE Post will report the Council's decision when it is taken."
+   ],
+   "src": "Reporting summarized from Security Council Report's December 2026 forecast and Congo Embouteillage, Dec. 14-16, 2026.",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php",
+   "audio": "https://audio.yeepost.com/monusco4days.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monusco4days.mp3"
+  },
+  "ghanacashew12": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 GHANA \u00b7 CASHEW",
+   "title": "GH\u00a212 a Kilo, Rounded Up for the Farmer: Ghana Sets the Cashew Floor as the New Season Opens",
+   "dek": "The Tree Crops Development Authority set the minimum producer price for raw cashew nuts at GH\u00a212 per kilogram for 2026/27, above its own GH\u00a211.85 calculation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Accra.jpg/960px-Accra.jpg",
+   "alt": "Accra, Ghana (file photograph)",
+   "cap": "Accra, Ghana (file photograph). Photo: Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana has set the minimum producer price for raw cashew nuts at GH\u00a212 per kilogram for the 2026/2027 crop season, the Tree Crops Development Authority announced Tuesday, marking the official start of the season.",
+    "The price was agreed at a December 8 meeting in Accra between the authority's Cashew Value Chain Sub-committee and executives of the Cashew Council of Ghana. It is based on nuts meeting quality standards: a kernel outturn ratio of 46, 190 nuts per kilogram and maximum moisture content of 10 percent. The authority's own calculation came to GH\u00a211.85 per kilogram; stakeholders rounded it up to GH\u00a212 as a simplified, farmer-friendly figure.",
+    "The announcement date itself is part of the system: value-chain actors have agreed the minimum price should be declared by December 15 every year, so farmers know the floor before selling begins. The price is a minimum, not a ceiling \u2014 the least buyers should pay for nuts meeting the standard.",
+    "For Ghanaian families in Houston with relatives farming in Bono and Bono East, the question is enforcement: a floor price protects income only if buyers at the farm gate actually pay it. The season that opened Tuesday will test that."
+   ],
+   "src": "Reporting summarized from Channel One News and the Tree Crops Development Authority statement, Dec. 15-16, 2026.",
+   "url": "https://channelonenewsonline.com/2026/12/16/tcda-sets-minimum-cashew-producer-price-at-gh%c2%a212-for-2026-27-season/",
+   "audio": "https://audio.yeepost.com/ghanacashew12.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanacashew12.mp3"
+  },
+  "afronation2027fally": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Portim\u00e3o",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 AFRO NATION",
+   "title": "Davido and Rema Headline, Fally Ipupa Beside Them: Afro Nation Portugal Moves to June 2027",
+   "dek": "The world's biggest Afrobeats festival will run June 9 to 11, 2027 at Praia da Rocha, with Congolese legend Fally Ipupa returning three years after his 2024 appearance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Blick_auf_Portim%C3%A3o%2C_Praia_da_Rocha%2C_Algarve%2C_Portugal.jpg/960px-Blick_auf_Portim%C3%A3o%2C_Praia_da_Rocha%2C_Algarve%2C_Portugal.jpg",
+   "alt": "Praia da Rocha, Portim\u00e3o, Portugal (file photograph)",
+   "cap": "Praia da Rocha, Portim\u00e3o, Portugal (file photograph). Photo: Summerbrize, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "PORTIM\u00c3O \u2014 Afro Nation has announced that Davido and Rema will headline the 2027 edition of Afro Nation Portugal, set for June 9 to 11 at Praia da Rocha in Portim\u00e3o, with Congolese legend Fally Ipupa joining the bill.",
+    "The festival is moving to an earlier summer slot for what organizers call a landmark edition. Omah Lay, British R&B breakthrough artist Odeal, Jamaican dancehall sensations Shenseea and Valiant, and rising Nigerian talent Victony are also on the announced lineup. The 2026 edition was headlined by Burna Boy, Asake and Wizkid.",
+    "Fally Ipupa's return comes three years after his 2024 Afro Nation appearance, and at the end of a year in which he marked twenty years as a solo artist with arena nights in Paris, London and Brussels. His presence gives the Afrobeats festival its Central African anchor: rumba beside the Nigerian giants, on a Portuguese beach.",
+    "For Houston's diaspora, Afro Nation is the summer pilgrimage that proves the point YEE Post readers already know \u2014 African music now fills the world's festival fields, and Congolese music holds its place at the top of the poster."
+   ],
+   "src": "Reporting summarized from GNA TV's Afro Nation announcement coverage, updated Dec. 16, 2026.",
+   "url": "https://gnatv.org/article/davido-rema-to-headline-afro-nation-portugal-2027",
+   "audio": "https://audio.yeepost.com/afronation2027fally.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afronation2027fally.mp3"
+  },
   "houstondojsanctuary": {
    "time": "12:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 12:00 PM CST",
@@ -41800,6 +41930,11 @@
  },
  "lists": {
   "top": [
+   "headstartimmigration",
+   "kagameplunderclaim",
+   "monusco4days",
+   "ghanacashew12",
+   "afronation2027fally",
    "houstondojsanctuary",
    "sudantps2000",
    "ghirmayeritrea20",
@@ -43676,6 +43811,7 @@
    "envoys"
   ],
   "business": [
+   "ghanacashew12",
    "nigeriagrid35mw",
    "kinshasawater50m",
    "cameroon550afdb",
@@ -43934,6 +44070,7 @@
    "ford"
   ],
   "houston": [
+   "headstartimmigration",
    "houstondojsanctuary",
    "houstonteencharged16",
    "texasenglish1445",
@@ -44189,6 +44326,8 @@
    "foofighters"
   ],
   "world": [
+   "monusco4days",
+   "kagameplunderclaim",
    "ghirmayeritrea20",
    "sudantps2000",
    "nigeriareturnees15601",
@@ -44787,6 +44926,7 @@
    "rtxspark"
   ],
   "culture": [
+   "afronation2027fally",
    "lizzotoys5000",
    "elnayaanstar",
    "lagosparisfeat",
@@ -46559,6 +46699,11 @@
   "ghirmayeritrea20": 1,
   "nigeriagrid35mw": 1,
   "epsteinlawtoday": 1,
-  "scotuscarroll83": 1
+  "scotuscarroll83": 1,
+  "headstartimmigration": 1,
+  "kagameplunderclaim": 1,
+  "monusco4days": 1,
+  "ghanacashew12": 1,
+  "afronation2027fally": 1
  }
 }
