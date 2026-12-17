@@ -1,5 +1,180 @@
 {
  "articles": {
+  "salymediationcongo": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIALOGUE \u00b7 MEDIATION",
+   "title": "Quiet Talks in Saly, Another Door in South Africa: The Search for a Tshisekedi\u2013Kabila Rapprochement Moves Offshore",
+   "dek": "Congolese papers report a discreet two-day meeting in Senegal and a new South African initiative this week, even as the C64 opposition insists any national dialogue be mediated by the churches.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Plage_de_Saly_%28S%C3%A9n%C3%A9gal%29.jpg/960px-Plage_de_Saly_%28S%C3%A9n%C3%A9gal%29.jpg",
+   "alt": "The beach at Saly, Senegal (file photograph)",
+   "cap": "The beach at Saly, Senegal, where Congolese papers say a discreet meeting sought points of convergence (file photograph). Photo: Davric, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 While the argument over a national dialogue plays out in public in Kinshasa, Congolese newspapers say quieter work is happening offshore. La Manchette reported that two think tanks recently brought members of the majority and representatives of the opposition together for two discreet days at Saly, in Senegal \u2014 not, the paper said, to open a parallel mediation, but to find points of convergence that could unblock the situation.",
+    "La R\u00e9f\u00e9rence Plus reported a second initiative this week in South Africa under the In Transformation Initiative, with one track aimed at bringing the camps of President F\u00e9lix Tshisekedi and former president Joseph Kabila closer. Neither report, as summarized in Thursday's press review, named the participants or announced an agreement.",
+    "The offshore soundings land on a hard public line at home: the Coalition Article 64 says it will join a dialogue only under mediation by the Catholic CENCO and the Protestant ECC, and rejects any extension of the presidential mandate beyond 2028. For the diaspora watching from Houston and elsewhere, the question is whether the quiet rooms produce a table the loud ones will sit at."
+   ],
+   "src": "Reporting summarized from the Dec. 17, 2026 Congolese press review in Express M\u00e9dias, citing La Manchette and La R\u00e9f\u00e9rence Plus.",
+   "url": "https://expressmedias.net/actualite/REVUE-DE-PRESSE-DU-JEUDI-17-DECEMBRE-2026-Mediation-discrete-au-Senegal-perquisitions-en-Belgique-et-le-paradoxe-Tshisekedi",
+   "audio": "https://audio.yeepost.com/salymediationcongo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/salymediationcongo.mp3"
+  },
+  "epsteinvetoagain": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "WASHINGTON \u00b7 EPSTEIN FILES \u00b7 OVERRIDE VOTE",
+   "title": "'I Will VETO Again and Again': Trump Vows a Second Veto the Constitution Does Not Give Him, as the House Lines Up to Override",
+   "dek": "The House scheduled a 10:15 a.m. ET vote Thursday to override the late-night veto of the Epstein Files Transparency Act II \u2014 a bill that passed the House 419-4 and the Senate unanimously.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/960px-Donald_Trump_official_portrait.jpg",
+   "alt": "Official portrait of President Donald Trump (file photograph)",
+   "cap": "President Donald Trump (official portrait, file photograph). Photo: Shealeah Craighead, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 President Donald Trump said Thursday he would veto the Epstein files bill again and again if Congress overrides his first veto \u2014 a power the U.S. Constitution does not give him. If both chambers vote to override, the legislation automatically becomes law; there is no second veto, and a president cannot unilaterally repeal a law, Reuters reported.",
+    "Trump vetoed the Epstein Files Transparency Act II minutes before midnight, when it would have become law without his signature, calling it unconstitutional and saying it would force the Justice Department to release sensitive information about victims without their consent. The bill would let lawmakers, Epstein victims and state attorneys general challenge Justice Department decisions to withhold records.",
+    "The Republican-controlled House scheduled an override vote for 10:15 a.m. ET Thursday. The margins are not close on paper: the Senate passed the bill unanimously this month and the House approved it 419-4, both well above the two-thirds needed. Whether and when the Senate acts, amid an end-of-year logjam, was not clear Thursday morning. YEE Post's breaking coverage of the veto continues."
+   ],
+   "src": "Reporting summarized from Reuters and CNN reporting from Washington, Dec. 17, 2026.",
+   "url": "https://www.reuters.com/world/trump-vows-repeatedly-veto-epstein-files-bill-even-though-us-constitution-says-2026-12-17/",
+   "audio": "https://audio.yeepost.com/epsteinvetoagain.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/epsteinvetoagain.mp3"
+  },
+  "rwandaeudeportees2027": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 RWANDA \u00b7 EUROPE \u00b7 ASYLUM",
+   "title": "Ready by Mid-2027: Rwanda Says It Will Take the First EU Deportees From Five Countries",
+   "dek": "Interior Minister Vincent Biruta said Kigali aims to sign a memorandum with Austria, Denmark, Greece, the Netherlands and Germany in January, reviving a model rights groups warn puts vulnerable people at risk.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/ASC_Leiden_-_Rwanda_2021_-_003_-_A_road_with_trees_and_a_beer_advert_-_Kigali.jpg/960px-ASC_Leiden_-_Rwanda_2021_-_003_-_A_road_with_trees_and_a_beer_advert_-_Kigali.jpg",
+   "alt": "A tree-lined road in Kigali, Rwanda (file photograph)",
+   "cap": "A road in Kigali, Rwanda (file photograph). Photo: Elvire Eijkman, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KIGALI \u2014 Rwanda expects to be ready to receive a first group of rejected asylum seekers deported from five European Union countries by mid-2027, Interior Minister Vincent Biruta said Thursday. Kigali aims to sign a memorandum of understanding with Austria, Denmark, Greece, the Netherlands and Germany in January 2027, he told a press conference.",
+    "Under the details released so far, the five countries would send rejected asylum seekers to a centre in Rwanda, where deportees could choose to return home, settle in Rwanda or go elsewhere where they had a right to stay. The scheme is still being negotiated, Reuters reported, and forms part of a broader EU push to increase deportations and curb irregular migration.",
+    "Rights groups criticize the model, saying it could leave vulnerable people at risk of abuse \u2014 the same warning raised against third-country removals from the United States, including Africans sent to countries that are not their own. For African families in Europe and America alike, Rwanda is becoming the address where other governments' asylum politics land."
+   ],
+   "src": "Reporting summarized from Reuters reporting from Kigali, Dec. 17, 2026.",
+   "url": "https://www.reuters.com/world/africa/rwanda-says-it-will-be-ready-receive-first-group-eu-deportees-by-mid-2027-2026-12-17/",
+   "audio": "https://audio.yeepost.com/rwandaeudeportees2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rwandaeudeportees2027.mp3"
+  },
+  "houstonchristmascold": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 WEATHER \u00b7 CHRISTMAS WEEK",
+   "title": "Sixty Degrees, Then the 30s: Houston's Last Weekend Before Christmas Is Fine \u2014 Christmas Itself May Freeze",
+   "dek": "Space City Weather sees highs around 60 through Saturday, Sunday showers, a warmup into the 70s \u2014 then a sharp cold snap with lows in the 30s for Christmas Eve and Christmas morning.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Houston%27s_skyline_1.jpg/960px-Houston%27s_skyline_1.jpg",
+   "alt": "The Houston skyline (file photograph)",
+   "cap": "The Houston skyline (file photograph). Photo: Matthew Rutledge, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 Grab a jacket Thursday morning. A dry front brought colder, drier air after midnight, and Houston tops out around 60 degrees Thursday and Friday with lows in the lower 40s, Space City Weather reported. Saturday stays pleasant, partly to mostly sunny in the lower 60s \u2014 the last fine weekend day before Christmas.",
+    "Sunday turns: rain chances rise to 60 or 70 percent south of I-10, with a quarter to three-quarters of an inch possible, and daily rain chances continue Monday through Wednesday as highs push into the 70s in a muggier pattern. Some thunderstorms are possible ahead of the next front.",
+    "Then the drop. Forecasters see a sharp cold snap by Wednesday, with lows plunging into the 30s for Christmas Eve and Christmas morning and, Space City Weather said, a solid 50 percent chance of a light freeze by Christmas morning for much of the area \u2014 much cooler than last Christmas, with timing still to be fine-tuned. Families planning church, travel or a house full of relatives should plan for a cold one."
+   ],
+   "src": "Reporting summarized from Space City Weather and KPRC Click2Houston forecasts, Dec. 17, 2026.",
+   "url": "https://spacecityweather.com/expect-a-fine-saturday-before-the-possibility-of-showers-on-sunday/",
+   "audio": "https://audio.yeepost.com/houstonchristmascold.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonchristmascold.mp3"
+  },
+  "africafxholiday": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 AFRICA \u00b7 CURRENCIES \u00b7 REMITTANCES",
+   "title": "Steady for the Holidays: Africa's Currencies Hold as Remittances and Festive Dollars Flow In",
+   "dek": "Traders expect the cedi, shilling and naira to trade around current levels into Christmas week, helped by workers abroad \u2014 while Zambia's kwacha stays under pressure from dollar demand.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kenyan_currency%28500Ksh%29_01.jpg/960px-Kenyan_currency%28500Ksh%29_01.jpg",
+   "alt": "A Kenyan 500-shilling banknote (file photograph)",
+   "cap": "A Kenyan 500-shilling banknote (file photograph). Photo: NairobiPapel, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "ACCRA \u2014 The currencies of Ghana, Uganda, Kenya and Nigeria are expected to trade around their current levels in the week to next Thursday, while Zambia's kwacha will be under pressure, traders told Reuters on Thursday \u2014 a calm tape for the season when diaspora money moves most.",
+    "Ghana's cedi, at 11.95 to the dollar against 11.85 a week ago, should be supported by improved dollar inflows and easing demand as businesses wind down for the festive season. Uganda's shilling, quoted at 4,360/4,370, is seen stable on slow trade and healthy hard-currency inflows from Ugandan workers abroad. Kenya's shilling is expected to remain stable at 130.35/55.",
+    "Nigeria's naira could hold steady on the official market, quoted at 1,376 to the dollar Thursday, as central bank dollar sales and remittance inflows offset seasonal demand \u2014 though the parallel market, around 1,530, may feel election-related spending. Zambia's kwacha, at 22.25 against 21.77 a week ago, stays on the back foot as fuel importers chase dollars. For families sending Christmas money home, the rate this week is roughly the rate you planned on."
+   ],
+   "src": "Reporting summarized from Reuters Africa FX reporting, Dec. 17, 2026.",
+   "url": "https://www.reuters.com/world/africa/africa-fx-most-currencies-expected-be-stable-holiday-season-approaches-2026-12-17/",
+   "audio": "https://audio.yeepost.com/africafxholiday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/africafxholiday.mp3"
+  },
+  "ghanajematankerchecks": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Jema",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 GHANA \u00b7 SAFETY",
+   "title": "Every Six Months, No Exceptions: Ghana Orders Safety Checks on Every Gas Tanker After the Jema Market Blast",
+   "dek": "President John Mahama directed the petroleum regulator to inspect and certify LPG and fuel tankers twice a year, released GH\u00a21 million for victims, and said government will pay the hospital bills.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/85/Accra_Makola_Market_Offer_for_sale_2007_B002.jpg",
+   "alt": "Makola Market in Accra, Ghana (file photograph)",
+   "cap": "Makola Market in Accra, Ghana (file photograph; not the Jema scene). Photo: Michael Sean Gallagher, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "JEMA \u2014 Ghana will require gas and fuel tankers to pass a safety inspection every six months after a cooking-gas tanker exploded beside Jema Market in the Kintampo South District on Saturday, Dec. 12. The Ghana National Fire Service put the dead at three, up from two in first reports, with about 100 people hurt, including three firefighters; about 30 vehicles, 40 shops and 10 houses were destroyed.",
+    "President John Dramani Mahama visited Jema on Monday and directed the National Petroleum Authority to enforce mandatory inspections and certification of LPG and petroleum tankers every six months before they are allowed to operate. He released GH\u00a21 million through the Chief of Staff to support victims and said the government would cover the full cost of treatment for the injured.",
+    "Preliminary findings point to a sudden leak as the tanker, travelling from a Tema depot toward Kpalugu, approached Jema, with the explosion coming as the driver tried to decouple the truck head from the tank. The investigation continues, and the regulator says sanctions will follow if safety breaches are established."
+   ],
+   "src": "Reporting summarized from the Ghanaian Times, Ghana Guardian and Naira Energies reporting, Dec. 14\u201317, 2026.",
+   "url": "https://ghanaiantimes.com.gh/aftermath-of-tanker-explosion-at-jema-pres-orders-6-monthly-safety-checks-for-lpg-tankers-gh%C2%A21m-support-for-victims/",
+   "audio": "https://audio.yeepost.com/ghanajematankerchecks.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanajematankerchecks.mp3"
+  },
+  "teniburnadettydec": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 DETTY DECEMBER",
+   "title": "Teni's Party Pack, Burna Boy Says 'Hello' to Paris: Detty December's Playlist Gets Its December Drops",
+   "dek": "Teni's five-track EP brings Timaya, Shoday and Seyi Vibez to the dancefloor, while No Limit links Burna Boy with French-Congolese star Tiakola and producer Skread.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Burna_Boy_%28cropped%29.jpg",
+   "alt": "Burna Boy (file photograph)",
+   "cap": "Burna Boy (file photograph). Photo: Ameyaw Debrah, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 Detty December has its December drops. Teni's five-track EP Teni's Party Pack, released Dec. 11 through gamma. Africa and Sugar Mummy Records, is built for movement: Timaya joins her on 'WHINE AM', Shoday appears on 'ISSA VIBE', and Seyi Vibez features on 'AROMANCIA', with Teni carrying 'A1' and 'OG' herself.",
+    "Across the water, No Limit's 'Hello' links Burna Boy with French-Congolese star Tiakola and producer Skread \u2014 Afrobeats meeting French urban sound in a global-facing December release, the roundups agree. It lands in the same busy run as Flavour's eight-track MM\u1ee4\u1ecc, Blaqbonez's NOMADINHO deluxe and Minz's LO$ EP.",
+    "For Houston's diaspora, this is the soundtrack of the season's parties, church-hall dances and family kitchens \u2014 Lagos, Paris and the Congolese diaspora on one playlist, which is exactly where YEE Post readers live."
+   ],
+   "src": "Reporting summarized from Indetune, OkayNews and BellaNaija new-music roundups, Dec. 11\u201316, 2026.",
+   "url": "https://indetune.com.ng/2026/12/16/new-music-roundup-teni-flavour-blaqbonez-minz-and-burna-boy-drop-fresh-sounds/",
+   "audio": "https://audio.yeepost.com/teniburnadettydec.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/teniburnadettydec.mp3"
+  },
   "c64cencoeccdialogue": {
    "time": "8:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
@@ -44890,6 +45065,13 @@
  },
  "lists": {
   "top": [
+   "salymediationcongo",
+   "epsteinvetoagain",
+   "rwandaeudeportees2027",
+   "houstonchristmascold",
+   "africafxholiday",
+   "ghanajematankerchecks",
+   "teniburnadettydec",
    "c64cencoeccdialogue",
    "hrwhaitians1373",
    "fardcunitycommand",
@@ -46565,6 +46747,7 @@
    "scotus"
   ],
   "politics": [
+   "epsteinvetoagain",
    "hrwhaitians1373",
    "fisa702333",
    "foxpollcompromise67",
@@ -46905,6 +47088,7 @@
    "envoys"
   ],
   "business": [
+   "africafxholiday",
    "afdbnigeriasolar400",
    "eringetiminesclosed",
    "ngefacourt12",
@@ -47179,6 +47363,7 @@
    "ford"
   ],
   "houston": [
+   "houstonchristmascold",
    "houstonuhdhitrun",
    "houstonrent1497",
    "hisdmilesreforms",
@@ -47457,6 +47642,9 @@
    "foofighters"
   ],
   "world": [
+   "ghanajematankerchecks",
+   "rwandaeudeportees2027",
+   "salymediationcongo",
    "eisenkotmoroccoreset",
    "hrwethiopianroute",
    "fardcunitycommand",
@@ -48104,6 +48292,7 @@
    "rtxspark"
   ],
   "culture": [
+   "teniburnadettydec",
    "fallydoualamajestic",
    "fallyconakrydec26",
    "kinshasakermessesban",
@@ -50006,6 +50195,13 @@
   "hrwethiopianroute": 1,
   "houstonuhdhitrun": 1,
   "fallydoualamajestic": 1,
-  "eisenkotmoroccoreset": 1
+  "eisenkotmoroccoreset": 1,
+  "salymediationcongo": 1,
+  "epsteinvetoagain": 1,
+  "rwandaeudeportees2027": 1,
+  "houstonchristmascold": 1,
+  "africafxholiday": 1,
+  "ghanajematankerchecks": 1,
+  "teniburnadettydec": 1
  }
 }
