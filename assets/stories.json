@@ -1,5 +1,161 @@
 {
  "articles": {
+  "houstonicesuit": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 IMMIGRATION \u00b7 ICE",
+   "title": "Washington Sues Houston: The Justice Department Asks a Judge to Strike Down Whitmire's Limits on Police Calls to ICE",
+   "dek": "The 34-page lawsuit, filed Wednesday, targets the mayor's November 6 order barring Houston officers from contacting ICE about people they stop and release. Federal prosecutors say police have turned no one over since it took effect.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Houston_City_Hall%2C_Texas%2C_January_2012.JPG/960px-Houston_City_Hall%2C_Texas%2C_January_2012.JPG",
+   "alt": "Houston City Hall (file photograph)",
+   "cap": "Houston City Hall (file photograph). Photo: Another Believer, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 The Trump administration sued Houston on Wednesday over an executive order limiting police cooperation with federal immigration authorities, warning that other Texas cities with similar policies could face legal action, the Associated Press and the Texas Newsroom reported.",
+    "The Justice Department is asking a federal judge to permanently block Executive Order No. 1-74, which Mayor John Whitmire signed on November 6, three days after Election Day. Under the order, Houston officers may contact Immigration and Customs Enforcement about someone named in a federal immigration warrant only when that person is already being taken to jail on separate criminal charges or warrants.",
+    "According to the 34-page complaint, Houston police referred about 170 people to ICE this year before the order took effect, and ICE took 50 of them into custody, 23 with pending criminal charges, convictions or both. Federal prosecutors say Houston police have turned no one over to ICE since the order took effect. The department argues the order violates federal statutes barring local governments from restricting officers from sharing immigration-status information.",
+    "Whitmire defended the policy Wednesday and rejected the sanctuary-city label, saying police should pursue immigrants who pose a danger, not those going about family business, work and education. For Houston's diaspora families, the lawsuit now decides a practical question of daily life: whether a traffic stop that ends in release can still become a call to ICE."
+   ],
+   "src": "Reporting summarized from Associated Press and Texas Newsroom reporting and the U.S. Department of Justice announcement, Dec. 16, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-16/trump-administration-sues-houston-over-ice-restrictions-puts-other-texas-cities-on-notice",
+   "audio": "https://audio.yeepost.com/houstonicesuit.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonicesuit.mp3"
+  },
+  "congocobalt650": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Luisha",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 CONGO MINING \u00b7 HEALTH",
+   "title": "650 Millisieverts by the Cobalt Mine: Confidential Reports Say Congolese Families Live in Radioactivity 600 Times the Legal Limit",
+   "dek": "An investigation by Le Monde, RFI, Lighthouse Reports, The Initium and Semafor, published Thursday, says hundreds of people near cobalt mines in Haut-Katanga and Lualaba are exposed to uranium without being told the danger.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Cobalt_ore.jpg/960px-Cobalt_ore.jpg",
+   "alt": "Cobalt ore (file photograph)",
+   "cap": "Cobalt ore (file photograph). Photo: Crusier, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LUISHA \u2014 Residents living near several cobalt mines in south-eastern Democratic Republic of Congo are exposed to high levels of radioactivity, according to confidential documents obtained by Le Monde, the Lighthouse Reports consortium, Radio France internationale, The Initium and Semafor, in an investigation published Thursday.",
+    "Near Comilu, a cobalt mine in Luisha about 90 kilometers north-west of Lubumbashi, the annual dose reportedly exceeds 650 millisieverts \u2014 more than 600 times the exposure limit for the public, which Congolese law sets at less than 1 millisievert per year, following international recommendations. Le Monde compared the very localized contamination to that measured today around the Chernobyl plant in Ukraine.",
+    "Around Tenke Fungurume, one of the world's leading cobalt mines, residents of three villages \u2014 Lukotola, Mulumbu and Shungu \u2014 are also said to be exposed to abnormal doses, with a maximum of 314 millisieverts per year measured in Shungu in November 2025. The reports were prepared by specialist radioprotection firms for mining companies' mandatory environmental assessments and transmitted to the companies and to Congo's national radiation-protection committee. CMOC, which holds Tenke Fungurume, called the limit-breach allegation unfounded, and the investigation noted a dispute over how many hours residents are assumed to spend outdoors.",
+    "Non-governmental organizations cited in the investigation called on the Congolese government to act urgently, arguing that Congolese communities should not have to sacrifice their health so the rest of the world can turn to a greener future. Lualaba and Haut-Katanga together account for nearly three quarters of world cobalt production \u2014 the metal inside the phones, computers and electric cars Houston's diaspora uses every day."
+   ],
+   "src": "Reporting summarized from Le Monde and RFI / Lighthouse Reports investigation reporting, Dec. 17, 2026.",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+   "audio": "https://audio.yeepost.com/congocobalt650.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocobalt650.mp3"
+  },
+  "sudantpsfeb16": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION \u00b7 SUDAN",
+   "title": "February 16 Is the Date: Washington Ends Deportation Protection for About 2,000 Sudanese, Held Since 1997",
+   "dek": "The Department of Homeland Security announced Wednesday it is terminating Sudan's Temporary Protected Status, saying the country no longer meets the law's requirements \u2014 as Sudan's civil war and famine continue.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Al_Taif%2C_Khartoum%2C_Sudan_-_panoramio.jpg/960px-Al_Taif%2C_Khartoum%2C_Sudan_-_panoramio.jpg",
+   "alt": "Al Taif, Khartoum, Sudan (file photograph)",
+   "cap": "Al Taif, Khartoum, Sudan (file photograph). Photo: saminet, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 The Trump administration is ending the deportation protections that have shielded around 2,000 Sudanese immigrants in the United States, the Department of Homeland Security announced Wednesday. Sudan's Temporary Protected Status, known as TPS, will terminate on February 16, 2027, just over 60 days from now.",
+    "Sudan was first designated for TPS on November 4, 1997, because of armed conflict, and the department estimates about 2,018 people currently hold approved status. Homeland Security Secretary Markwayne Mullin said Sudan no longer meets the law's requirements for the designation and called the protections a de facto amnesty program, saying the program was designed to be temporary.",
+    "Once the date passes, people who held the status will lose their work permits and their protection from removal unless they have another basis to stay, such as a pending asylum claim, a family petition or a court ruling blocking the termination. Sudanese nationals with no other lawful status will have 60 days to leave voluntarily after the termination notice is published in the Federal Register, scheduled for Thursday, with work permits automatically extended through that date.",
+    "Sudan is the 15th of 17 TPS designations terminated or announced for termination since President Trump returned to office. Critics, including Amnesty International USA and the aid organisation World Relief Sudan, warned that Sudan's civil war between the army and the Rapid Support Forces, running since April 2023, has not produced lasting peace and that sending people home now would be premature."
+   ],
+   "src": "Reporting summarized from Associated Press, Al Jazeera and Vox reporting of the Department of Homeland Security announcement, Dec. 16-17, 2026.",
+   "url": "https://www.newsmadeclear.com/en/news/trump-administration-to-end-deportation-protections-for-nearly-1-800-sud--b3f23cca-b5f6-44fe-a88a-b2b2d9ef93de?reader=basic",
+   "audio": "https://audio.yeepost.com/sudantpsfeb16.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudantpsfeb16.mp3"
+  },
+  "congodisplaced260k": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Goma",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DISPLACEMENT \u00b7 OCHA",
+   "title": "260,000 Since October, 600,000 More in South Kivu: The UN Counts Eastern Congo's New Displacement",
+   "dek": "OCHA's December 8-14 humanitarian update, published this week, says fighting around Plaine Savo has disrupted health care for more than 76,000 displaced people and at least 10 South Kivu health centers have closed or moved.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Displaced_people_set_camp_in_Goma_outskirts_%287703449678%29.jpg/960px-Displaced_people_set_camp_in_Goma_outskirts_%287703449678%29.jpg",
+   "alt": "Displaced people set camp in Goma outskirts (file photograph)",
+   "cap": "Displaced people set camp in Goma outskirts (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "GOMA \u2014 Renewed fighting in the eastern Democratic Republic of Congo has displaced more than 260,000 people in North Kivu and Ituri provinces since October, according to the United Nations Office for the Coordination of Humanitarian Affairs, OCHA.",
+    "In a December 8 to 14 humanitarian update published this week, OCHA also reported that nearly 600,000 people in South Kivu had been affected by successive waves of displacement and return since November. The violence is increasingly restricting access to essential services: fighting around the Plaine Savo displacement site in Ituri has disrupted health care for more than 76,000 displaced people, and in South Kivu at least 10 health centers have closed or relocated because of insecurity.",
+    "Humanitarian operations have been suspended, delayed or redirected across Ituri, North Kivu, South Kivu and Haut-Uele, limiting the delivery of assistance to vulnerable communities. Two drivers working for a company contracted to deliver supplies for the World Health Organization's Ebola response were killed in Ituri, OCHA said.",
+    "The United Nations has called for an immediate de-escalation of violence, urging all parties to protect civilians and humanitarian personnel and ensure safe, unimpeded access for aid organizations \u2014 as displacement, insecurity and the Ebola emergency increasingly overlap in the east."
+   ],
+   "src": "Reporting summarized from the United Nations Office for the Coordination of Humanitarian Affairs December 8-14 update, via Africa Monitoring, Dec. 17, 2026.",
+   "url": "https://africamonitoring.com/news/security/1372",
+   "audio": "https://audio.yeepost.com/congodisplaced260k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congodisplaced260k.mp3"
+  },
+  "gbadolite12days": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Gbadolite",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 NORD-UBANGI \u00b7 POWER",
+   "title": "Twelve Days in the Dark: Gbadolite Has Had No Electricity Since Monday, and SNEL Says Repairs Will Take About Twelve More",
+   "dek": "A failure in an alternator coil at the Mobayi-Mbongo hydroelectric plant cut power to the Nord-Ubangi city on December 15, the national utility confirmed Thursday.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ubangi_river_near_Bangui.jpg",
+   "alt": "The Ubangi river near Bangui (file photograph)",
+   "cap": "The Ubangi river near Bangui (file photograph). Photo: Pete Chirico, USGS, CC BY-SA 1.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "GBADOLITE \u2014 The city of Gbadolite, in Nord-Ubangi Province, has been without electricity since Monday, December 15, after a failure at the Mobayi-Mbongo hydroelectric plant, the national power utility SNEL confirmed Thursday.",
+    "According to SNEL, the interruption is due to a failure of one of the alternator coils at the plant, which stopped electricity production. The breakdown was confirmed by engineer Maurice Ewango, SNEL's director of production and transport for Nord-Equateur.",
+    "Ewango said SNEL technical teams are already at work to bring the plant back into service. The repair work could nevertheless take about twelve days.",
+    "For families in Gbadolite \u2014 and for relatives in Houston sending money home for generators, fuel and phone charging \u2014 the outage means the Christmas season begins in the dark, with a repair clock measured in weeks, not hours."
+   ],
+   "src": "Reporting summarized from Congo24 reporting of SNEL statements, Dec. 17, 2026.",
+   "url": "https://www.congo24.info/articles/01a282bf-50f1-7387-9659-8ead25d1eaca",
+   "audio": "https://audio.yeepost.com/gbadolite12days.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gbadolite12days.mp3"
+  },
+  "fisa702333": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS \u00b7 SURVEILLANCE",
+   "title": "333 to 88: The House Revives the Lapsed Spy Authority Until June, and the Senate Fight Begins",
+   "dek": "A last-minute bipartisan deal passed the six-month Section 702 extension Wednesday night, the same evening the defense bill failed \u2014 with declassification and Judgment Fund conditions attached.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Capitol_Washington_October_2016-3.jpg/960px-Capitol_Washington_October_2016-3.jpg",
+   "alt": "The United States Capitol in Washington (file photograph)",
+   "cap": "The United States Capitol in Washington (file photograph). Photo: Alvesgaspar, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 The House of Representatives voted Wednesday to extend a divisive foreign intelligence surveillance program until June 2027, after the chamber's leaders reached a bipartisan agreement to allow time to reform the law, Reuters reported.",
+    "The House voted 333 to 88 to extend Section 702 of the Foreign Intelligence Surveillance Act, which intelligence leaders call an essential tool for collecting foreign intelligence. The law grants American spy agencies sweeping powers to collect and examine the communications of foreigners located outside the United States without first getting a warrant. It had expired in June after congressional efforts to extend it failed, though a March opinion from the secretive Foreign Intelligence Surveillance Court certified the program's renewal for another 12 months.",
+    "The measure extends the authority through June 17, 2027, meaning lawmakers will have to revisit the issue next year in a Democratic-controlled Congress. Under the deal with Democratic leaders, the extension requires declassification of a surveillance court opinion and a full accounting of Judgment Fund payouts within 45 days. The Washington Examiner reported 162 Democrats voted yes.",
+    "The vote sends the extension to the Senate, which must approve it before it can go to President Trump to sign or veto \u2014 with little time left in the current Congress, which ends January 3, and objections on both sides potentially slowing action."
+   ],
+   "src": "Reporting summarized from Reuters, Associated Press and Washington Examiner reporting, Dec. 16-17, 2026.",
+   "url": "https://www.reuters.com/legal/government/us-house-backs-short-term-extension-surveillance-program-2026-12-17/",
+   "audio": "https://audio.yeepost.com/fisa702333.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fisa702333.mp3"
+  },
   "monuscogina3000": {
    "time": "1:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
@@ -43748,6 +43904,12 @@
  },
  "lists": {
   "top": [
+   "houstonicesuit",
+   "congocobalt650",
+   "sudantpsfeb16",
+   "congodisplaced260k",
+   "gbadolite12days",
+   "fisa702333",
    "monuscogina3000",
    "houstonairport4pct",
    "innossbzando1",
@@ -45379,6 +45541,7 @@
    "scotus"
   ],
   "politics": [
+   "fisa702333",
    "foxpollcompromise67",
    "ndaa205216third",
    "alabamamapvacated",
@@ -45717,6 +45880,7 @@
    "envoys"
   ],
   "business": [
+   "congocobalt650",
    "berkoghana10yr",
    "dashenezremit",
    "tsmcbrazos226",
@@ -45986,6 +46150,7 @@
    "ford"
   ],
   "houston": [
+   "houstonicesuit",
    "houstonairport4pct",
    "houstoncoldfront62",
    "upperkirbybank",
@@ -46260,6 +46425,9 @@
    "foofighters"
   ],
   "world": [
+   "gbadolite12days",
+   "congodisplaced260k",
+   "sudantpsfeb16",
    "monuscogina3000",
    "somaliaclosedlist167",
    "israelun4nepal",
@@ -48732,6 +48900,12 @@
   "innossbzando1": 1,
   "alabamamapvacated": 1,
   "ndaa205216third": 1,
-  "foxpollcompromise67": 1
+  "foxpollcompromise67": 1,
+  "houstonicesuit": 1,
+  "congocobalt650": 1,
+  "sudantpsfeb16": 1,
+  "congodisplaced260k": 1,
+  "gbadolite12days": 1,
+  "fisa702333": 1
  }
 }
