@@ -2,40 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://yeepost.com/story/guilty-on-both-counts-the-baytown-officer-who-drove-95-without-lights-baytownverdict/</loc>
+    <loc>https://yeepost.com/?story=alisiddiqempire</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
-      <news:title>Guilty on Both Counts: The Baytown Officer Who Drove 95 Without Lights Faces Five Years to Life</news:title>
+      <news:publication_date>2026-12-16T22:00:00-06:00</news:publication_date>
+      <news:title>No Network, No Sitcom, an Arena: Ali Siddiq Built His Comedy Empire From Houston</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/warning-shots-in-beni-a-city-that-has-obeyed-for-six-months-asks-why-beniebolaprotest/</loc>
+    <loc>https://yeepost.com/?story=dashenezremit</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
-      <news:title>Warning Shots in Beni: A City That Has Obeyed for Six Months Asks Why the Dying Is Rising</news:title>
+      <news:publication_date>2026-12-16T22:00:00-06:00</news:publication_date>
+      <news:title>From an American Phone to an Ethiopian Account: Dashen Bank and EZRemit Open a New Money Road</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/i-really-like-who-i-am-here-the-detty-december-trip-that-no-longer-diasporareturnhome/</loc>
+    <loc>https://yeepost.com/?story=epsteinvetomidnight</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
-      <news:title>&#x27;I Really Like Who I Am Here&#x27;: The Detty December Trip That No Longer Ends at the Airport</news:title>
+      <news:publication_date>2026-12-16T22:00:00-06:00</news:publication_date>
+      <news:title>Hours Before Midnight: Trump Weighs Vetoing the Epstein Files Bill as It Nears Becoming Law</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/locked-doors-at-prayer-time-fort-bend-steps-up-mosque-patrols-as-hate-fortbendmosques/</loc>
+    <loc>https://yeepost.com/?story=fisajohnsonjeffries</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T22:00:00-06:00</news:publication_date>
+      <news:title>A Deal Minutes Before the Vote: Johnson and Jeffries Renew Spy Powers as Conservatives Revolt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fortbendmosques</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -46,7 +57,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/155-home-from-libya-somalia-s-repatriation-flight-lands-in-mogadishu-somalia155libya/</loc>
+    <loc>https://yeepost.com/?story=beniebolaprotest</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
+      <news:title>Warning Shots in Beni: A City That Has Obeyed for Six Months Asks Why the Dying Is Rising</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=baytownverdict</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
+      <news:title>Guilty on Both Counts: The Baytown Officer Who Drove 95 Without Lights Faces Five Years to Life</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=diasporareturnhome</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T21:00:00-06:00</news:publication_date>
+      <news:title>&#x27;I Really Like Who I Am Here&#x27;: The Detty December Trip That No Longer Ends at the Airport</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=somalia155libya</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -57,7 +101,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/scissors-on-a-bank-desk-a-woman-is-dead-in-upper-kirby-and-police-upperkirbybank/</loc>
+    <loc>https://yeepost.com/?story=upperkirbybank</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -68,18 +112,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/she-stopped-for-a-minor-crash-a-man-climbed-into-her-patrol-vehicle-a-constabledeputyattack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
-      <news:title>She Stopped for a Minor Crash. A Man Climbed Into Her Patrol Vehicle: A Precinct 4 Deputy Is in Hospital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/washington-sues-houston-over-the-order-that-told-police-not-to-call-dojhoustonice/</loc>
+    <loc>https://yeepost.com/?story=dojhoustonice</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -90,40 +123,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/8-5-million-for-houston-s-food-bank-too-late-for-christmas-and-just-houstonfoodbank85/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
-      <news:title>$8.5 Million for Houston&#x27;s Food Bank, Too Late for Christmas and Just in Time for January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-colombian-flute-an-old-nollywood-villain-mr-eazi-s-sugar-daddy-is-mrezaisugardaddy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
-      <news:title>A Colombian Flute, an Old Nollywood Villain: Mr Eazi&#x27;s &#x27;Sugar Daddy&#x27; Is Detty December&#x27;s Borrowed Melody</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/1-002-home-on-each-side-in-two-days-the-largest-prisoner-swap-of-the-powswap1002/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
-      <news:title>1,002 Home on Each Side in Two Days: The Largest Prisoner Swap of the War Reaches Its Second Stage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/four-provinces-quiet-four-still-burning-the-who-chief-flies-to-congo-tedroscongoebola/</loc>
+    <loc>https://yeepost.com/?story=tedroscongoebola</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -134,7 +134,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-22-6-billion-chip-campus-for-brazos-county-2-099-texas-jobs-261-tsmcbrazos226/</loc>
+    <loc>https://yeepost.com/?story=houstonfoodbank85</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
+      <news:title>$8.5 Million for Houston&#x27;s Food Bank, Too Late for Christmas and Just in Time for January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tsmcbrazos226</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -145,29 +156,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/one-wallet-six-countries-airtel-money-and-terrapay-wire-east-and-airteltterrapay/</loc>
+    <loc>https://yeepost.com/?story=mrezaisugardaddy</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
-      <news:title>One Wallet, Six Countries: Airtel Money and TerraPay Wire East and Southern Africa Together</news:title>
+      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
+      <news:title>A Colombian Flute, an Old Nollywood Villain: Mr Eazi&#x27;s &#x27;Sugar Daddy&#x27; Is Detty December&#x27;s Borrowed Melody</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/shot-in-september-sentenced-to-time-served-in-december-the-austin-austiniceplea/</loc>
+    <loc>https://yeepost.com/?story=constabledeputyattack</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
-      <news:title>Shot in September, Sentenced to Time Served in December: The Austin Driver&#x27;s Plea Ends the Criminal Case, Not the Deportation One</news:title>
+      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
+      <news:title>She Stopped for a Minor Crash. A Man Climbed Into Her Patrol Vehicle: A Precinct 4 Deputy Is in Hospital</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/ten-days-not-thirty-the-immigration-appeal-clock-shrinks-tomorrow-and-bia10day/</loc>
+    <loc>https://yeepost.com/?story=powswap1002</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:00:00-06:00</news:publication_date>
+      <news:title>1,002 Home on Each Side in Two Days: The Largest Prisoner Swap of the War Reaches Its Second Stage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bia10day</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -178,29 +200,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/more-than-600-000-through-his-wife-s-companies-the-ethics-panel-wants-cuellar600k/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
-      <news:title>More Than $600,000 Through His Wife&#x27;s Companies: The Ethics Panel Wants Cuellar Censured and Fined, but Found No Bribery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/the-judges-in-uniform-military-lawyers-have-ordered-more-than-10-000-jag10000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
-      <news:title>The Judges in Uniform: Military Lawyers Have Ordered More Than 10,000 Deportations From the Immigration Bench</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/seventy-eight-days-of-silence-congo-suspends-tv5monde-over-a-report-tv5monde78/</loc>
+    <loc>https://yeepost.com/?story=tv5monde78</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -211,40 +211,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-fire-is-out-channelview-s-shelter-order-lifted-crews-stay-channelviewfireout/</loc>
+    <loc>https://yeepost.com/?story=austiniceplea</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
-      <news:title>The Fire Is Out: Channelview&#x27;s Shelter Order Lifted, Crews Stay Overnight for Hot Spots</news:title>
+      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
+      <news:title>Shot in September, Sentenced to Time Served in December: The Austin Driver&#x27;s Plea Ends the Criminal Case, Not the Deportation One</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-lottery-order-stands-for-now-government-appeals-no-stay-yet-dvlotteryappeal/</loc>
+    <loc>https://yeepost.com/?story=cuellar600k</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
-      <news:title>The Lottery Order Stands — For Now: Government Appeals, No Stay Yet, Registration Still Not Open</news:title>
+      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
+      <news:title>More Than $600,000 Through His Wife&#x27;s Companies: The Ethics Panel Wants Cuellar Censured and Fined, but Found No Bribery</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/4-8-percent-growth-34-percent-to-interest-the-imf-praises-kenya-s-kenyaimf48/</loc>
+    <loc>https://yeepost.com/?story=airteltterrapay</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
-      <news:title>4.8 Percent Growth, 34 Percent to Interest: The IMF Praises Kenya&#x27;s Resilience and Warns About Its Debt</news:title>
+      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
+      <news:title>One Wallet, Six Countries: Airtel Money and TerraPay Wire East and Southern Africa Together</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/before-dawn-on-the-ruzizi-plain-fighting-returns-to-mutarule-and-mutaruleruzizi/</loc>
+    <loc>https://yeepost.com/?story=jag10000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:00:00-06:00</news:publication_date>
+      <news:title>The Judges in Uniform: Military Lawyers Have Ordered More Than 10,000 Deportations From the Immigration Bench</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mutaruleruzizi</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -255,7 +266,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/after-29-years-sudan-s-protection-ends-2-018-tps-holders-get-60-days-sudantpsfeb15/</loc>
+    <loc>https://yeepost.com/?story=sudantpsfeb15</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -266,7 +277,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/who-pays-for-the-data-centers-texas-votes-thursday-on-shifting-grid-texaspucdatacenter/</loc>
+    <loc>https://yeepost.com/?story=channelviewfireout</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
+      <news:title>The Fire Is Out: Channelview&#x27;s Shelter Order Lifted, Crews Stay Overnight for Hot Spots</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texaspucdatacenter</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -277,40 +299,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-board-said-no-labor-certification-existed-it-did-the-fifth-arreaga245i/</loc>
+    <loc>https://yeepost.com/?story=dvlotteryappeal</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
-      <news:title>The Board Said No Labor Certification Existed. It Did. The Fifth Circuit Sends a Green-Card Case Back</news:title>
+      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
+      <news:title>The Lottery Order Stands — For Now: Government Appeals, No Stay Yet, Registration Still Not Open</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/take-the-court-out-of-the-justice-department-senate-democrats-say-durbinimmigrationcourt/</loc>
+    <loc>https://yeepost.com/?story=kenyaimf48</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
-      <news:title>Take the Court Out of the Justice Department: Senate Democrats Say Immigration Judges Were Pressured to Deport Faster</news:title>
+      <news:publication_date>2026-12-16T18:00:00-06:00</news:publication_date>
+      <news:title>4.8 Percent Growth, 34 Percent to Interest: The IMF Praises Kenya&#x27;s Resilience and Warns About Its Debt</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/fund-what-we-own-deploy-what-we-pledge-kagame-and-museveni-press-a-easfstandbyforce/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Fund What We Own, Deploy What We Pledge&#x27;: Kagame and Museveni Press a Standby Force That Has Never Deployed to Congo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/approved-houston-council-adds-350-million-to-the-repair-contract-and-houstonrepairapproved/</loc>
+    <loc>https://yeepost.com/?story=houstonrepairapproved</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -321,7 +332,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/from-10-filers-to-960-uscis-now-expects-the-public-charge-bond-to-publicchargebond960/</loc>
+    <loc>https://yeepost.com/?story=easfstandbyforce</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Fund What We Own, Deploy What We Pledge&#x27;: Kagame and Museveni Press a Standby Force That Has Never Deployed to Congo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=durbinimmigrationcourt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
+      <news:title>Take the Court Out of the Justice Department: Senate Democrats Say Immigration Judges Were Pressured to Deport Faster</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=arreaga245i</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00-06:00</news:publication_date>
+      <news:title>The Board Said No Labor Certification Existed. It Did. The Fifth Circuit Sends a Green-Card Case Back</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=publicchargebond960</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -332,18 +376,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-pause-button-is-gone-immigration-judges-can-no-longer-shelve-bianoindefinitepause/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
-      <news:title>The Pause Button Is Gone: Immigration Judges Can No Longer Shelve Removal Cases Indefinitely</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/fire-reduced-advisory-still-on-channelview-families-told-to-stay-channelviewfirereduced/</loc>
+    <loc>https://yeepost.com/?story=channelviewfirereduced</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -354,40 +387,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/72-hours-beside-the-runway-ice-s-new-alexandria-site-for-families-and-icealexandriaopens/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
-      <news:title>72 Hours Beside the Runway: ICE&#x27;s New Alexandria Site for Families and Children Starts Receiving People</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/100-billion-80-percent-nigeria-tells-its-diaspora-in-miami-where-its-nigeriag20trade100bn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
-      <news:title>&#x27;$100 Billion, 80 Percent&#x27;: Nigeria Tells Its Diaspora in Miami Where Its Trade Really Goes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/houston-s-sysco-closes-the-29-billion-restaurant-depot-deal-172-syscorestaurantdepot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
-      <news:title>Houston&#x27;s Sysco Closes the $29 Billion Restaurant Depot Deal — 172 Warehouses, 725,000 Small Restaurants</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/six-conditions-before-any-truce-wazalendo-tell-tshisekedi-rwanda-must-wazalendosixconditions/</loc>
+    <loc>https://yeepost.com/?story=wazalendosixconditions</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -398,18 +398,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/drop-the-eco-bawumia-tells-ecowas-to-embrace-papss-and-mobile-money-bawumiapapss/</loc>
+    <loc>https://yeepost.com/?story=bianoindefinitepause</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Drop the Eco&#x27;: Bawumia Tells ECOWAS to Embrace PAPSS and Mobile Money Instead of a Single Currency</news:title>
+      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
+      <news:title>The Pause Button Is Gone: Immigration Judges Can No Longer Shelve Removal Cases Indefinitely</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/schools-out-of-shelter-neighborhoods-still-inside-channelview-fire-channelviewshelterlifted/</loc>
+    <loc>https://yeepost.com/?story=icealexandriaopens</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
+      <news:title>72 Hours Beside the Runway: ICE&#x27;s New Alexandria Site for Families and Children Starts Receiving People</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=syscorestaurantdepot</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
+      <news:title>Houston&#x27;s Sysco Closes the $29 Billion Restaurant Depot Deal — 172 Warehouses, 725,000 Small Restaurants</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriag20trade100bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00-06:00</news:publication_date>
+      <news:title>&#x27;$100 Billion, 80 Percent&#x27;: Nigeria Tells Its Diaspora in Miami Where Its Trade Really Goes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=channelviewshelterlifted</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -420,40 +453,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/fuel-without-dollars-dangote-refinery-to-supply-african-countries-in-dangoteafrexim10bn/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
-      <news:title>Fuel Without Dollars: Dangote Refinery to Supply African Countries in Local Currencies Under a $10 Billion Afreximbank Programme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/elengi-at-no-1-innoss-b-and-koffi-olomide-lead-congo-s-afrobeats-innossbelengi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Elengi&#x27; at No. 1: Innoss&#x27;B and Koffi Olomide Lead Congo&#x27;s Afrobeats Chart, Ferre Gola Behind Them</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/140-americans-land-in-kenya-to-look-at-houses-hospitals-and-kenya140americans/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
-      <news:title>140 Americans Land in Kenya to Look at Houses, Hospitals and Businesses — Homecoming, or a New Divide?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/all-clear-at-pasadena-high-a-suspected-swatting-call-locked-down-the-pasadenahighallclear/</loc>
+    <loc>https://yeepost.com/?story=pasadenahighallclear</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -464,7 +464,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/smoke-over-sheldon-road-channelview-plant-fire-puts-schools-in-channelviewfire1045/</loc>
+    <loc>https://yeepost.com/?story=kenya140americans</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
+      <news:title>140 Americans Land in Kenya to Look at Houses, Hospitals and Businesses — Homecoming, or a New Divide?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dangoteafrexim10bn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
+      <news:title>Fuel Without Dollars: Dangote Refinery to Supply African Countries in Local Currencies Under a $10 Billion Afreximbank Programme</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bawumiapapss</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Drop the Eco&#x27;: Bawumia Tells ECOWAS to Embrace PAPSS and Mobile Money Instead of a Single Currency</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=innossbelengi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T15:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Elengi&#x27; at No. 1: Innoss&#x27;B and Koffi Olomide Lead Congo&#x27;s Afrobeats Chart, Ferre Gola Behind Them</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=channelviewfire1045</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -475,40 +519,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/twelve-congolese-artists-in-washington-a-free-rap-concert-in-kinshasa-congofreshwashington/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
-      <news:title>Twelve Congolese Artists in Washington, a Free Rap Concert in Kinshasa Tomorrow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/216-to-212-four-holdouts-tank-the-defense-bill-s-path-as-the-house-foxndaa216/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
-      <news:title>216 to 212: Four Holdouts Tank the Defense Bill&#x27;s Path as the House Heads for Christmas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/free-rides-through-december-31-then-channelview-loses-its-buses-the-harristransitfree/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
-      <news:title>Free Rides Through December 31 — Then Channelview Loses Its Buses the Same Evening</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/three-city-inspectors-arrested-houston-says-a-1-000-bribe-was-houstoninspectors1000/</loc>
+    <loc>https://yeepost.com/?story=houstoninspectors1000</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -519,7 +530,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/police-intelligence-and-the-efcc-join-the-table-nigeria-widens-its-nigeriavirtualcouncil/</loc>
+    <loc>https://yeepost.com/?story=harristransitfree</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
+      <news:title>Free Rides Through December 31 — Then Channelview Loses Its Buses the Same Evening</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congofreshwashington</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
+      <news:title>Twelve Congolese Artists in Washington, a Free Rap Concert in Kinshasa Tomorrow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriavirtualcouncil</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -530,29 +563,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/davido-and-rema-headline-fally-ipupa-beside-them-afro-nation-portugal-afronation2027fally/</loc>
+    <loc>https://yeepost.com/?story=foxndaa216</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T13:00:00-06:00</news:publication_date>
-      <news:title>Davido and Rema Headline, Fally Ipupa Beside Them: Afro Nation Portugal Moves to June 2027</news:title>
+      <news:publication_date>2026-12-16T14:00:00-06:00</news:publication_date>
+      <news:title>216 to 212: Four Holdouts Tank the Defense Bill&#x27;s Path as the House Heads for Christmas</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/gh12-a-kilo-rounded-up-for-the-farmer-ghana-sets-the-cashew-floor-as-ghanacashew12/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T13:00:00-06:00</news:publication_date>
-      <news:title>GH¢12 a Kilo, Rounded Up for the Farmer: Ghana Sets the Cashew Floor as the New Season Opens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-citizenship-test-at-the-preschool-door-head-start-proposal-would-headstartimmigration/</loc>
+    <loc>https://yeepost.com/?story=headstartimmigration</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -563,7 +585,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/those-stealing-congo-s-wealth-are-known-kagame-turns-the-mineral-kagameplunderclaim/</loc>
+    <loc>https://yeepost.com/?story=kagameplunderclaim</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -574,7 +596,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/four-days-left-on-paper-monusco-s-mandate-expires-december-20-and-monusco4days/</loc>
+    <loc>https://yeepost.com/?story=monusco4days</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -585,29 +607,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/law-without-a-signature-the-second-epstein-files-bill-reaches-its-epsteinlawtoday/</loc>
+    <loc>https://yeepost.com/?story=ghanacashew12</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
-      <news:title>Law Without a Signature: The Second Epstein Files Bill Reaches Its Deadline Today</news:title>
+      <news:publication_date>2026-12-16T13:00:00-06:00</news:publication_date>
+      <news:title>GH¢12 a Kilo, Rounded Up for the Farmer: Ghana Sets the Cashew Floor as the New Season Opens</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-judge-said-he-could-not-be-sent-home-he-may-be-sent-home-on-ghirmayeritrea20/</loc>
+    <loc>https://yeepost.com/?story=afronation2027fally</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
-      <news:title>A Judge Said He Could Not Be Sent Home. He May Be Sent Home on December 20.</news:title>
+      <news:publication_date>2026-12-16T13:00:00-06:00</news:publication_date>
+      <news:title>Davido and Rema Headline, Fally Ipupa Beside Them: Afro Nation Portugal Moves to June 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/washington-sues-houston-the-justice-department-challenges-the-city-s-houstondojsanctuary/</loc>
+    <loc>https://yeepost.com/?story=houstondojsanctuary</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -618,29 +640,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/35-megawatts-for-a-whole-country-nigeria-s-grid-falls-to-near-zero-nigeriagrid35mw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
-      <news:title>35 Megawatts for a Whole Country: Nigeria&#x27;s Grid Falls to Near Zero</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/who-pays-the-83-million-the-supreme-court-takes-up-trump-s-carroll-scotuscarroll83/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
-      <news:title>Who Pays the $83 Million? The Supreme Court Takes Up Trump&#x27;s Carroll Appeal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/protection-ends-for-more-than-2-000-sudanese-in-america-war-or-no-war-sudantps2000/</loc>
+    <loc>https://yeepost.com/?story=sudantps2000</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -651,62 +651,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/shot-on-the-south-loop-charged-from-a-hospital-bed-the-16-year-old-houstonteencharged16/</loc>
+    <loc>https://yeepost.com/?story=ghirmayeritrea20</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
-      <news:title>Shot on the South Loop, Charged From a Hospital Bed: The 16-Year-Old Now Faces Two Counts</news:title>
+      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
+      <news:title>A Judge Said He Could Not Be Sent Home. He May Be Sent Home on December 20.</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-second-chance-kagame-defends-taking-europe-s-rejected-asylum-seekers-kagamedeporteu/</loc>
+    <loc>https://yeepost.com/?story=nigeriagrid35mw</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
-      <news:title>&#x27;A Second Chance&#x27;: Kagame Defends Taking Europe&#x27;s Rejected Asylum Seekers</news:title>
+      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
+      <news:title>35 Megawatts for a Whole Country: Nigeria&#x27;s Grid Falls to Near Zero</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/50-million-for-kinshasa-s-taps-opec-fund-backs-water-for-4-2-million-kinshasawater50m/</loc>
+    <loc>https://yeepost.com/?story=epsteinlawtoday</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
-      <news:title>$50 Million for Kinshasa&#x27;s Taps: OPEC Fund Backs Water for 4.2 Million People</news:title>
+      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
+      <news:title>Law Without a Signature: The Second Epstein Files Bill Reaches Its Deadline Today</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/5-000-toys-at-daikin-park-lizzo-comes-home-this-afternoon-lizzotoys5000/</loc>
+    <loc>https://yeepost.com/?story=scotuscarroll83</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
-      <news:title>5,000 Toys at Daikin Park: Lizzo Comes Home This Afternoon</news:title>
+      <news:publication_date>2026-12-16T12:00:00-06:00</news:publication_date>
+      <news:title>Who Pays the $83 Million? The Supreme Court Takes Up Trump&#x27;s Carroll Appeal</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/15-601-journeys-home-nigeria-receives-returnees-from-65-countries-in-nigeriareturnees15601/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
-      <news:title>15,601 Journeys Home: Nigeria Receives Returnees From 65 Countries in One Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/para-espanol-oprima-dos-a-texas-bill-would-end-most-government-texasenglish1445/</loc>
+    <loc>https://yeepost.com/?story=texasenglish1445</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -717,7 +706,62 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/550-million-over-15-years-at-5-61-percent-cameroon-borrows-with-an-cameroon550afdb/</loc>
+    <loc>https://yeepost.com/?story=kinshasawater50m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
+      <news:title>$50 Million for Kinshasa&#x27;s Taps: OPEC Fund Backs Water for 4.2 Million People</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kagamedeporteu</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
+      <news:title>&#x27;A Second Chance&#x27;: Kagame Defends Taking Europe&#x27;s Rejected Asylum Seekers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriareturnees15601</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
+      <news:title>15,601 Journeys Home: Nigeria Receives Returnees From 65 Countries in One Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonteencharged16</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
+      <news:title>Shot on the South Loop, Charged From a Hospital Bed: The 16-Year-Old Now Faces Two Counts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lizzotoys5000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T11:00:00-06:00</news:publication_date>
+      <news:title>5,000 Toys at Daikin Park: Lizzo Comes Home This Afternoon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cameroon550afdb</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -728,29 +772,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/mundele-de-paris-at-the-ministry-congo-s-culture-minister-backs-elebelingala/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Mundele de Paris&#x27; at the Ministry: Congo&#x27;s Culture Minister Backs Lingala&#x27;s Digital Creators</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/el-nayaan-wins-next-afrobeats-star-and-the-real-test-starts-now-elnayaanstar/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:00:00-06:00</news:publication_date>
-      <news:title>EL Nayaan Wins Next Afrobeats Star — and the Real Test Starts Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/robust-growth-heavy-debt-the-imf-gives-kenya-a-mixed-report-card-kenyarobustimf/</loc>
+    <loc>https://yeepost.com/?story=kenyarobustimf</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -761,18 +783,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/lagos-feat-paris-adekunle-gold-and-tayc-headline-a-week-of-french-lagosparisfeat/</loc>
+    <loc>https://yeepost.com/?story=elebelingala</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-16T10:00:00-06:00</news:publication_date>
-      <news:title>Lagos Feat. Paris: Adekunle Gold and Tayc Headline a Week of French-Nigerian Music</news:title>
+      <news:title>&#x27;Mundele de Paris&#x27; at the Ministry: Congo&#x27;s Culture Minister Backs Lingala&#x27;s Digital Creators</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/not-in-the-dock-south-africa-says-the-au-summit-will-not-debate-saxenophobiaau/</loc>
+    <loc>https://yeepost.com/?story=saxenophobiaau</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -783,40 +805,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/from-dallas-in-lingala-michel-bakenda-releases-nakoli-na-losambo-with-bakendanakoli/</loc>
+    <loc>https://yeepost.com/?story=lagosparisfeat</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
-      <news:title>From Dallas, in Lingala: Michel Bakenda Releases &#x27;Nakoli na Losambo&#x27; With Ben Mavinga</news:title>
+      <news:publication_date>2026-12-16T10:00:00-06:00</news:publication_date>
+      <news:title>Lagos Feat. Paris: Adekunle Gold and Tayc Headline a Week of French-Nigerian Music</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/fifteen-films-one-africa-rwanda-s-ben-imana-makes-the-oscar-shortlist-benimanaoscar15/</loc>
+    <loc>https://yeepost.com/?story=elnayaanstar</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
-      <news:title>Fifteen Films, One Africa: Rwanda&#x27;s &#x27;Ben&#x27;Imana&#x27; Makes the Oscar Shortlist</news:title>
+      <news:publication_date>2026-12-16T10:00:00-06:00</news:publication_date>
+      <news:title>EL Nayaan Wins Next Afrobeats Star — and the Real Test Starts Now</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/retained-at-customs-congo-holds-exports-from-45-copper-and-cobalt-congocopper45fuel/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
-      <news:title>Retained at Customs: Congo Holds Exports From 45 Copper and Cobalt Firms Over Fuel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/one-in-two-congo-s-ebola-fatality-rate-reaches-50-percent-with-13-278-ebola50pct13278/</loc>
+    <loc>https://yeepost.com/?story=ebola50pct13278</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -827,18 +838,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/13-000-expelled-from-niger-nomadic-families-seek-refuge-in-nigeria-s-nigeria13knomads/</loc>
+    <loc>https://yeepost.com/?story=congocopper45fuel</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
-      <news:title>13,000 Expelled From Niger: Nomadic Families Seek Refuge in Nigeria&#x27;s Yobe State</news:title>
+      <news:title>Retained at Customs: Congo Holds Exports From 45 Copper and Cobalt Firms Over Fuel</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/10-million-for-the-red-zone-uh-regents-approve-a-new-campus-gathering-uhredzone10m/</loc>
+    <loc>https://yeepost.com/?story=uhredzone10m</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -849,18 +860,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/assembled-in-houston-apple-s-mac-mini-starts-shipping-from-texas-applemacminihou/</loc>
+    <loc>https://yeepost.com/?story=nigeria13knomads</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T08:00:00-06:00</news:publication_date>
-      <news:title>Assembled in Houston: Apple&#x27;s Mac Mini Starts Shipping From Texas</news:title>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>13,000 Expelled From Niger: Nomadic Families Seek Refuge in Nigeria&#x27;s Yobe State</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/240-000-people-in-fizi-need-aid-an-official-counts-the-cost-of-the-fizi240k/</loc>
+    <loc>https://yeepost.com/?story=benimanaoscar15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>Fifteen Films, One Africa: Rwanda&#x27;s &#x27;Ben&#x27;Imana&#x27; Makes the Oscar Shortlist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bakendanakoli</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T09:00:00-06:00</news:publication_date>
+      <news:title>From Dallas, in Lingala: Michel Bakenda Releases &#x27;Nakoli na Losambo&#x27; With Ben Mavinga</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fizi240k</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -871,7 +904,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/they-are-punishing-rwanda-kagame-swears-in-the-mining-minister-the-eu-kagameuwase/</loc>
+    <loc>https://yeepost.com/?story=kagameuwase</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -882,7 +915,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/an-unreasonable-belief-is-no-defence-south-africa-s-top-court-gives-sarapelaw24/</loc>
+    <loc>https://yeepost.com/?story=applemacminihou</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:00:00-06:00</news:publication_date>
+      <news:title>Assembled in Houston: Apple&#x27;s Mac Mini Starts Shipping From Texas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=sarapelaw24</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -893,7 +937,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-army-chief-ordered-it-himself-uganda-arrests-ex-commander-mugisha-ugandamuntu/</loc>
+    <loc>https://yeepost.com/?story=ugandamuntu</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -904,7 +948,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-carefully-thought-out-campaign-kinshasa-denounces-the-belgian-cash-congobelgiumdenial/</loc>
+    <loc>https://yeepost.com/?story=congobelgiumdenial</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -915,51 +959,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/kumama-grace-lokwa-joins-moses-bliss-and-prinx-emmanuel-in-congo-s-gracelokwakumama/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Kumama&#x27;: Grace Lokwa Joins Moses Bliss and Prinx Emmanuel in Congo&#x27;s December Gospel Wave</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/gas-by-truck-not-by-pipe-kaduna-opens-two-stations-to-fuel-560-kadunalcng560/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
-      <news:title>Gas by Truck, Not by Pipe: Kaduna Opens Two Stations to Fuel 560 Vehicles a Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/five-dead-23-in-hospital-anthrax-in-hippo-meat-along-kenya-s-sabaki-kenyaanthrax5/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
-      <news:title>Five Dead, 23 in Hospital: Anthrax in Hippo Meat Along Kenya&#x27;s Sabaki River</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/15-accords-and-a-border-to-retrace-senegal-and-mauritania-sign-in-senegalmauritania15/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
-      <news:title>15 Accords and a Border to Retrace: Senegal and Mauritania Sign in Dakar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/allow-me-to-introduce-dr-truth-trae-tha-truth-counts-an-honorary-traetruth8/</loc>
+    <loc>https://yeepost.com/?story=traetruth8</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -970,7 +970,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/28-laws-and-a-24-billion-budget-congo-s-senate-closes-its-september-congosenate28/</loc>
+    <loc>https://yeepost.com/?story=kenyaanthrax5</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
+      <news:title>Five Dead, 23 in Hospital: Anthrax in Hippo Meat Along Kenya&#x27;s Sabaki River</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kadunalcng560</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
+      <news:title>Gas by Truck, Not by Pipe: Kaduna Opens Two Stations to Fuel 560 Vehicles a Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=senegalmauritania15</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
+      <news:title>15 Accords and a Border to Retrace: Senegal and Mauritania Sign in Dakar</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=gracelokwakumama</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T07:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Kumama&#x27;: Grace Lokwa Joins Moses Bliss and Prinx Emmanuel in Congo&#x27;s December Gospel Wave</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congosenate28</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -981,40 +1025,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/17-blocks-for-gold-egypt-awards-26-new-mineral-exploration-concessions-egyptgold17/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
-      <news:title>17 Blocks for Gold: Egypt Awards 26 New Mineral Exploration Concessions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/less-burning-in-tropical-africa-global-fire-emissions-fall-to-a-24-fireemissions1320/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
-      <news:title>Less Burning in Tropical Africa: Global Fire Emissions Fall to a 24-Year Low</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/before-dawn-from-louisiana-via-oman-the-first-ice-deportation-flight-iceiranflight/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
-      <news:title>Before Dawn From Louisiana, via Oman: The First ICE Deportation Flight to Iran Since the War Began</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-surplus-in-the-silos-hunger-in-the-villages-2-06-million-rural-zimbabwefood206/</loc>
+    <loc>https://yeepost.com/?story=zimbabwefood206</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1025,7 +1036,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/nine-more-months-to-build-the-plants-zimbabwe-opens-talks-on-delaying-zimbabwelithium9/</loc>
+    <loc>https://yeepost.com/?story=zimbabwelithium9</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1036,7 +1047,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/tenth-in-africa-at-122-3-billion-congo-enters-the-continent-s-top-ten-africagdp10/</loc>
+    <loc>https://yeepost.com/?story=iceiranflight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
+      <news:title>Before Dawn From Louisiana, via Oman: The First ICE Deportation Flight to Iran Since the War Began</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=egyptgold17</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
+      <news:title>17 Blocks for Gold: Egypt Awards 26 New Mineral Exploration Concessions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fireemissions1320</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T06:00:00-06:00</news:publication_date>
+      <news:title>Less Burning in Tropical Africa: Global Fire Emissions Fall to a 24-Year Low</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africagdp10</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1047,18 +1091,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/lagos-meets-accra-in-jamestown-bankulli-and-shatta-wale-release-shame-bankullishatta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
-      <news:title>Lagos Meets Accra in Jamestown: Bankulli and Shatta Wale Release &#x27;Shame On Dem&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/350-million-more-four-months-later-houston-council-votes-this-morning-houstonrepair350/</loc>
+    <loc>https://yeepost.com/?story=houstonrepair350</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1069,29 +1102,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/sixteen-places-to-take-the-tree-houston-opens-holiday-recycling-from-houstontrees16/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
-      <news:title>Sixteen Places to Take the Tree: Houston Opens Holiday Recycling From December 26 to January 30</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/four-collaborations-then-new-year-s-day-outdoors-kunye-completes-the-kunyeafro3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
-      <news:title>Four Collaborations, Then New Year&#x27;s Day Outdoors: Kunye Completes &#x27;The Future Is Afro III&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/six-stations-in-botswana-paid-more-than-600-in-nigeria-afrobeats-womaroyalties/</loc>
+    <loc>https://yeepost.com/?story=womaroyalties</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1102,62 +1113,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/95-miles-an-hour-no-lights-two-brothers-dead-a-baytown-jury-resumes-baytownjury/</loc>
+    <loc>https://yeepost.com/?story=bankullishatta</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
-      <news:title>95 Miles an Hour, No Lights, Two Brothers Dead: A Baytown Jury Resumes Deliberations This Morning</news:title>
+      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
+      <news:title>Lagos Meets Accra in Jamestown: Bankulli and Shatta Wale Release &#x27;Shame On Dem&#x27;</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/berna-at-no-1-flavour-fally-ipupa-and-tekno-lead-congo-s-rumba-chart-bernarumba/</loc>
+    <loc>https://yeepost.com/?story=kunyeafro3</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Berna&#x27; at No. 1: Flavour, Fally Ipupa and Tekno Lead Congo&#x27;s Rumba Chart This Morning</news:title>
+      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
+      <news:title>Four Collaborations, Then New Year&#x27;s Day Outdoors: Kunye Completes &#x27;The Future Is Afro III&#x27;</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/nearly-a-trillion-naira-through-a-private-coin-nigeria-s-cngn-crosses-cngn980/</loc>
+    <loc>https://yeepost.com/?story=houstontrees16</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
-      <news:title>Nearly a Trillion Naira Through a Private Coin: Nigeria&#x27;s cNGN Crosses 980 Billion in Transactions</news:title>
+      <news:publication_date>2026-12-16T05:00:00-06:00</news:publication_date>
+      <news:title>Sixteen Places to Take the Tree: Houston Opens Holiday Recycling From December 26 to January 30</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/since-the-late-1950s-now-in-law-congo-signs-a-headquarters-agreement-congowcs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
-      <news:title>Since the Late 1950s, Now in Law: Congo Signs a Headquarters Agreement With the Wildlife Conservation Society</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/100-000-free-google-certificates-for-nigerians-the-3mtt-scholarships-google100k/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
-      <news:title>100,000 Free Google Certificates for Nigerians: The 3MTT Scholarships Start Rolling Out in January</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/1-2-million-to-keep-ebola-out-of-kinshasa-congo-funds-a-capital-city-kinshasaebola12/</loc>
+    <loc>https://yeepost.com/?story=kinshasaebola12</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1168,18 +1157,62 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/823-887-tonnes-in-one-quarter-congo-s-copper-exports-rise-as-cobalt-congocopper823/</loc>
+    <loc>https://yeepost.com/?story=baytownjury</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
-      <news:title>823,887 Tonnes in One Quarter: Congo&#x27;s Copper Exports Rise as Cobalt Is Held Back by Quotas</news:title>
+      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
+      <news:title>95 Miles an Hour, No Lights, Two Brothers Dead: A Baytown Jury Resumes Deliberations This Morning</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/houston-closes-its-office-of-new-americans-and-scatters-the-work-houstonnewamericans/</loc>
+    <loc>https://yeepost.com/?story=congowcs</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
+      <news:title>Since the Late 1950s, Now in Law: Congo Signs a Headquarters Agreement With the Wildlife Conservation Society</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cngn980</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
+      <news:title>Nearly a Trillion Naira Through a Private Coin: Nigeria&#x27;s cNGN Crosses 980 Billion in Transactions</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=google100k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
+      <news:title>100,000 Free Google Certificates for Nigerians: The 3MTT Scholarships Start Rolling Out in January</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=bernarumba</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T04:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Berna&#x27; at No. 1: Flavour, Fally Ipupa and Tekno Lead Congo&#x27;s Rumba Chart This Morning</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonnewamericans</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1190,29 +1223,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-6-billion-bet-on-a-divided-libya-washington-weighs-c-130s-for-both-libya6bnc130/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
-      <news:title>A $6 Billion Bet on a Divided Libya: Washington Weighs C-130s for Both Sides, and Congress Is Alarmed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/record-money-home-to-lagos-and-cairo-a-stall-in-nairobi-and-accra-remitdivergence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
-      <news:title>Record Money Home to Lagos and Cairo, a Stall in Nairobi and Accra: Africa&#x27;s Remittance Map Splits in Two</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/hundreds-flee-machumbi-as-wazalendo-and-frn-fight-in-walikale-and-walikaledisplaced/</loc>
+    <loc>https://yeepost.com/?story=walikaledisplaced</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1223,7 +1234,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/brothers-on-one-track-zozo-machine-s-celibataire-with-khonee-holds-no-zozocelibataire/</loc>
+    <loc>https://yeepost.com/?story=libya6bnc130</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
+      <news:title>A $6 Billion Bet on a Divided Libya: Washington Weighs C-130s for Both Sides, and Congress Is Alarmed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=remitdivergence</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
+      <news:title>Record Money Home to Lagos and Cairo, a Stall in Nairobi and Accra: Africa&#x27;s Remittance Map Splits in Two</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congocopper823</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T03:00:00-06:00</news:publication_date>
+      <news:title>823,887 Tonnes in One Quarter: Congo&#x27;s Copper Exports Rise as Cobalt Is Held Back by Quotas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zozocelibataire</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1234,29 +1278,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/after-addis-ababa-and-bujumbura-tshisekedi-s-envoy-anzuluni-takes-the-anzulunitanzania/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
-      <news:title>After Addis Ababa and Bujumbura, Tshisekedi&#x27;s Envoy Anzuluni Takes the Eastern Congo File to Tanzania</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/400-trees-and-a-soccer-field-for-gulfton-burnett-bayland-park-s-32-burnettbayland32/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
-      <news:title>400 Trees and a Soccer Field for Gulfton: Burnett Bayland Park&#x27;s $32 Million First Phase Is Open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-year-after-uvira-fell-kabila-s-rebels-are-pushing-back-toward-the-frnuviraoffensive/</loc>
+    <loc>https://yeepost.com/?story=frnuviraoffensive</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1267,29 +1289,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/koffi-against-koffi-eternellement-leads-congo-s-chart-with-selfie-koffieternellement/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
-      <news:title>Koffi Against Koffi: &#x27;Eternellement&#x27; Leads Congo&#x27;s Chart, With &#x27;Selfie&#x27; Second and Innoss&#x27;B Third</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/resilient-but-fragmented-congo-s-first-semiannual-report-maps-an-mukokomarkets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Resilient but Fragmented&#x27;: Congo&#x27;s First Semiannual Report Maps an Economy That Cannot Move Its Own Goods</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/no-concrete-answers-opposition-figure-okundji-demands-a-dialogue-okundjidialogue/</loc>
+    <loc>https://yeepost.com/?story=okundjidialogue</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1300,51 +1300,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-bill-that-has-passed-for-65-straight-years-is-suddenly-at-risk-in-cnnndaafisa/</loc>
+    <loc>https://yeepost.com/?story=anzulunitanzania</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
-      <news:title>A Bill That Has Passed for 65 Straight Years Is Suddenly at Risk in Congress&#x27;s Final Week</news:title>
+      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
+      <news:title>After Addis Ababa and Bujumbura, Tshisekedi&#x27;s Envoy Anzuluni Takes the Eastern Congo File to Tanzania</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/brussels-behind-him-christmas-in-abidjan-fally-ipupa-s-december-run-fallyafricatourdec/</loc>
+    <loc>https://yeepost.com/?story=burnettbayland32</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
-      <news:title>Brussels Behind Him, Christmas in Abidjan: Fally Ipupa&#x27;s December Run Goes Douala, Yaoundé, Abidjan, Libreville</news:title>
+      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
+      <news:title>400 Trees and a Soccer Field for Gulfton: Burnett Bayland Park&#x27;s $32 Million First Phase Is Open</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/seven-to-24-years-in-america-two-weeks-to-13-months-in-detention-ghanadetention13m/</loc>
+    <loc>https://yeepost.com/?story=mukokomarkets</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
-      <news:title>Seven to 24 Years in America, Two Weeks to 13 Months in Detention: Ghana&#x27;s Embassy Visits Four Men in Virginia</news:title>
+      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Resilient but Fragmented&#x27;: Congo&#x27;s First Semiannual Report Maps an Economy That Cannot Move Its Own Goods</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/back-on-the-route-still-waiting-on-the-pay-houston-carrier-bertram-houstonpostalreturn/</loc>
+    <loc>https://yeepost.com/?story=koffieternellement</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
-      <news:title>Back on the Route, Still Waiting on the Pay: Houston Carrier Bertram Shelvin Returns as a Congressman Steps In</news:title>
+      <news:publication_date>2026-12-16T02:00:00-06:00</news:publication_date>
+      <news:title>Koffi Against Koffi: &#x27;Eternellement&#x27; Leads Congo&#x27;s Chart, With &#x27;Selfie&#x27; Second and Innoss&#x27;B Third</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/1-2-million-to-keep-ebola-out-of-kinshasa-the-capital-s-35-health-kinshasaebola12m/</loc>
+    <loc>https://yeepost.com/?story=kinshasaebola12m</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1355,7 +1355,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/nobody-in-the-cab-on-i-45-kodiak-s-trucks-now-haul-ikea-freight-kodiakikea219/</loc>
+    <loc>https://yeepost.com/?story=ghanadetention13m</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
+      <news:title>Seven to 24 Years in America, Two Weeks to 13 Months in Detention: Ghana&#x27;s Embassy Visits Four Men in Virginia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonpostalreturn</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
+      <news:title>Back on the Route, Still Waiting on the Pay: Houston Carrier Bertram Shelvin Returns as a Congressman Steps In</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=fallyafricatourdec</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
+      <news:title>Brussels Behind Him, Christmas in Abidjan: Fally Ipupa&#x27;s December Run Goes Douala, Yaoundé, Abidjan, Libreville</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kodiakikea219</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1366,7 +1399,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/four-laws-on-the-last-night-congo-s-parliament-closes-with-the-2027-congoparliament4laws/</loc>
+    <loc>https://yeepost.com/?story=cnnndaafisa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T01:00:00-06:00</news:publication_date>
+      <news:title>A Bill That Has Passed for 65 Straight Years Is Suddenly at Risk in Congress&#x27;s Final Week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congoparliament4laws</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1377,18 +1421,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/3-for-a-bottle-of-water-14-cents-at-the-store-families-sue-over-dilleywater2000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00-06:00</news:publication_date>
-      <news:title>$3 for a Bottle of Water, 14 Cents at the Store: Families Sue Over Dilley&#x27;s Tap Water</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/no-visitor-visas-at-all-britain-s-blanket-ban-on-eritreans-leaves-eritreavisauk/</loc>
+    <loc>https://yeepost.com/?story=eritreavisauk</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1399,18 +1432,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/one-blood-draw-about-100-cancers-the-fda-approves-galleri-and-the-galleri799/</loc>
+    <loc>https://yeepost.com/?story=dilleywater2000</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-16T00:00:00-06:00</news:publication_date>
-      <news:title>One Blood Draw, About 100 Cancers: The FDA Approves Galleri, and the Price Falls to $799</news:title>
+      <news:title>$3 for a Bottle of Water, 14 Cents at the Store: Families Sue Over Dilley&#x27;s Tap Water</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/3-3-million-holiday-travelers-and-terminal-b-s-front-door-is-open-houstonairports33/</loc>
+    <loc>https://yeepost.com/?story=houstonairports33</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1421,7 +1454,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/if-the-price-is-me-i-m-ready-yesterday-zelenskyy-offers-to-step-aside-zelenskyystepaside/</loc>
+    <loc>https://yeepost.com/?story=galleri799</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:00:00-06:00</news:publication_date>
+      <news:title>One Blood Draw, About 100 Cancers: The FDA Approves Galleri, and the Price Falls to $799</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=zelenskyystepaside</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1432,18 +1476,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/removed-despite-a-judge-s-stay-then-told-the-case-is-moot-the-babson-babsonmoot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:00:00-06:00</news:publication_date>
-      <news:title>Removed Despite a Judge&#x27;s Stay, Then Told the Case Is Moot: The Babson Student&#x27;s Appeal Ends</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/not-another-speech-in-congo-s-east-families-are-waiting-for-acts-not-congoeastacts/</loc>
+    <loc>https://yeepost.com/?story=congoeastacts</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1454,29 +1487,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/water-noise-and-a-letter-to-the-neighbors-houston-writes-its-first-houstondatacenter/</loc>
+    <loc>https://yeepost.com/?story=babsonmoot</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-15T23:00:00-06:00</news:publication_date>
-      <news:title>Water, Noise and a Letter to the Neighbors: Houston Writes Its First Data Center Rules</news:title>
+      <news:title>Removed Despite a Judge&#x27;s Stay, Then Told the Case Is Moot: The Babson Student&#x27;s Appeal Ends</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/65-years-then-tuesday-night-the-defense-bill-that-always-passes-ndaacollapse65/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T23:00:00-06:00</news:publication_date>
-      <news:title>65 Years, Then Tuesday Night: The Defense Bill That Always Passes Collapses in the House</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/the-vote-is-done-the-premium-is-still-blank-pasadena-isd-joins-the-pasadenavote17/</loc>
+    <loc>https://yeepost.com/?story=pasadenavote17</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1487,7 +1509,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/70-000-applications-in-a-week-texas-republicans-race-to-prove-the-texasvouchers70k/</loc>
+    <loc>https://yeepost.com/?story=houstondatacenter</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T23:00:00-06:00</news:publication_date>
+      <news:title>Water, Noise and a Letter to the Neighbors: Houston Writes Its First Data Center Rules</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=texasvouchers70k</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1498,29 +1531,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/four-of-every-ten-seats-empty-alief-isd-at-60-percent-capacity-weighs-alief60capacity/</loc>
+    <loc>https://yeepost.com/?story=ndaacollapse65</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
-      <news:title>Four of Every Ten Seats Empty: Alief ISD, at 60 Percent Capacity, Weighs Which Campuses Survive</news:title>
+      <news:publication_date>2026-12-15T23:00:00-06:00</news:publication_date>
+      <news:title>65 Years, Then Tuesday Night: The Defense Bill That Always Passes Collapses in the House</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/paying-for-speed-waiting-twice-as-long-dhs-proposes-doubling-premium-eb1premium30/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
-      <news:title>Paying for Speed, Waiting Twice as Long: DHS Proposes Doubling Premium Processing for Top Talent Visas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/their-sacrifice-obliges-us-kamerhe-backs-tshisekedi-s-demand-that-kamerhewithdrawal/</loc>
+    <loc>https://yeepost.com/?story=kamerhewithdrawal</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1531,29 +1553,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/we-cannot-have-elite-impunity-khanna-says-democrats-must-prosecute-khannaiceprobe/</loc>
+    <loc>https://yeepost.com/?story=eb1premium30</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
-      <news:title>&#x27;We Cannot Have Elite Impunity&#x27;: Khanna Says Democrats Must Prosecute ICE Officers Who Killed Americans</news:title>
+      <news:title>Paying for Speed, Waiting Twice as Long: DHS Proposes Doubling Premium Processing for Top Talent Visas</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/more-than-double-the-workforce-mitsubishi-power-breaks-ground-on-a-mitsubishihouston335k/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
-      <news:title>More Than Double the Workforce: Mitsubishi Power Breaks Ground on a 335,000-Square-Foot Houston Training Campus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/three-texas-prosecutors-one-question-can-local-courts-hold-ice-texasdasice/</loc>
+    <loc>https://yeepost.com/?story=texasdasice</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1564,7 +1575,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/no-renunciation-required-ghana-moves-to-let-dual-citizens-sit-in-ghanadualcitizensmp/</loc>
+    <loc>https://yeepost.com/?story=khannaiceprobe</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
+      <news:title>&#x27;We Cannot Have Elite Impunity&#x27;: Khanna Says Democrats Must Prosecute ICE Officers Who Killed Americans</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=alief60capacity</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
+      <news:title>Four of Every Ten Seats Empty: Alief ISD, at 60 Percent Capacity, Weighs Which Campuses Survive</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=mitsubishihouston335k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T22:00:00-06:00</news:publication_date>
+      <news:title>More Than Double the Workforce: Mitsubishi Power Breaks Ground on a 335,000-Square-Foot Houston Training Campus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ghanadualcitizensmp</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1575,51 +1619,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/20-000-holiday-boxes-packed-in-houston-for-military-families-across-houstonfoodboxes20k/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
-      <news:title>20,000 Holiday Boxes Packed in Houston for Military Families Across the Country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/before-dawn-before-the-deadline-deportation-flight-to-iran-leaves-irandeportflight/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
-      <news:title>Before Dawn, Before the Deadline: Deportation Flight to Iran Leaves Louisiana With Two Men a Judge Had Ordered Freed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/medication-until-april-kenyans-living-with-hiv-march-after-court-kenyahivmarchapril/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
-      <news:title>Medication Until April: Kenyans Living With HIV March After Court Voids the U.S. Health Deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/cases-doubled-after-the-guns-in-mabalako-the-ebola-response-is-mabalakoebola34k/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
-      <news:title>Cases Doubled After the Guns: In Mabalako, the Ebola Response Is Fighting Insecurity First</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/hostility-to-americans-is-now-a-visa-question-executive-order-14442-visavetting14442/</loc>
+    <loc>https://yeepost.com/?story=visavetting14442</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1630,7 +1630,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/450-million-euros-in-cash-announced-in-the-morning-denied-by-midday-tshisekedibrussels450/</loc>
+    <loc>https://yeepost.com/?story=mabalakoebola34k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
+      <news:title>Cases Doubled After the Guns: In Mabalako, the Ebola Response Is Fighting Insecurity First</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyahivmarchapril</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
+      <news:title>Medication Until April: Kenyans Living With HIV March After Court Voids the U.S. Health Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=irandeportflight</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
+      <news:title>Before Dawn, Before the Deadline: Deportation Flight to Iran Leaves Louisiana With Two Men a Judge Had Ordered Freed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonfoodboxes20k</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:00:00-06:00</news:publication_date>
+      <news:title>20,000 Holiday Boxes Packed in Houston for Military Families Across the Country</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tshisekedibrussels450</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1641,51 +1685,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/protection-abroad-skills-at-home-tshisekedi-puts-the-congolese-congoconsulardiaspora/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
-      <news:title>Protection Abroad, Skills at Home: Tshisekedi Puts the Congolese Diaspora in the State of the Nation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/another-year-on-the-list-europe-renews-its-congo-sanctions-until-eusanctionscongo2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
-      <news:title>Another Year on the List: Europe Renews Its Congo Sanctions Until December 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/after-almost-six-decades-of-family-ownership-the-galveston-county-galvestondailynewssale/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
-      <news:title>After Almost Six Decades of Family Ownership, the Galveston County Daily News Is Sold</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/one-unwrapped-toy-gets-you-in-propain-and-dj-xo-headline-houston-s-hoopdreamstoydrive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
-      <news:title>One Unwrapped Toy Gets You In: Propain and DJ XO Headline Houston&#x27;s Hoop Dreams Game Thursday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/76-million-meals-gone-from-harris-county-tables-as-snap-enrollment-houstonsnap76million/</loc>
+    <loc>https://yeepost.com/?story=houstonsnap76million</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1696,7 +1696,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/five-defenders-three-names-withheld-for-safety-the-julienne-lusenge-lusengeprize2026/</loc>
+    <loc>https://yeepost.com/?story=congoconsulardiaspora</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
+      <news:title>Protection Abroad, Skills at Home: Tshisekedi Puts the Congolese Diaspora in the State of the Nation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=galvestondailynewssale</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
+      <news:title>After Almost Six Decades of Family Ownership, the Galveston County Daily News Is Sold</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lusengeprize2026</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1707,7 +1729,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/91-percent-and-now-the-bill-comes-due-black-texans-who-powered-blacktexansresults/</loc>
+    <loc>https://yeepost.com/?story=eusanctionscongo2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
+      <news:title>Another Year on the List: Europe Renews Its Congo Sanctions Until December 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=hoopdreamstoydrive</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:00:00-06:00</news:publication_date>
+      <news:title>One Unwrapped Toy Gets You In: Propain and DJ XO Headline Houston&#x27;s Hoop Dreams Game Thursday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=blacktexansresults</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1718,29 +1762,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/wrong-courtroom-21-appeals-court-sends-federal-unions-bargaining-dccircuitbargaining/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:00-06:00</news:publication_date>
-      <news:title>Wrong Courtroom, 2–1: Appeals Court Sends Federal Unions&#x27; Bargaining Fight to the Labor Agency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/christmas-at-the-pump-ghana-s-petrol-and-cooking-gas-edge-up-as-the-ghanafuelcedi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T19:00:00-06:00</news:publication_date>
-      <news:title>Christmas at the Pump: Ghana&#x27;s Petrol and Cooking Gas Edge Up as the Cedi Slides</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/split-in-1977-decided-thursday-hidalgo-s-last-motion-would-centralize-harrispurchasing1977/</loc>
+    <loc>https://yeepost.com/?story=harrispurchasing1977</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1751,7 +1773,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/five-days-to-expiry-tshisekedi-asks-the-un-to-refocus-monusco-on-monuscocivilianprotection/</loc>
+    <loc>https://yeepost.com/?story=monuscocivilianprotection</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1762,7 +1784,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/for-her-panthers-rebo-s-mulunge-with-transco-leopard-breaks-into-rebomulunge/</loc>
+    <loc>https://yeepost.com/?story=ghanafuelcedi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T19:00:00-06:00</news:publication_date>
+      <news:title>Christmas at the Pump: Ghana&#x27;s Petrol and Cooking Gas Edge Up as the Cedi Slides</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rebomulunge</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1773,29 +1806,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/two-weeks-after-their-appointment-congo-s-three-new-deputy-chiefs-get-congofardcorientations/</loc>
+    <loc>https://yeepost.com/?story=dccircuitbargaining</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T18:00:00-06:00</news:publication_date>
-      <news:title>Two Weeks After Their Appointment, Congo&#x27;s Three New Deputy Chiefs Get Their Orders</news:title>
+      <news:publication_date>2026-12-15T19:00:00-06:00</news:publication_date>
+      <news:title>Wrong Courtroom, 2–1: Appeals Court Sends Federal Unions&#x27; Bargaining Fight to the Labor Agency</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/born-in-yaba-raised-in-south-london-darkoo-headlines-her-first-show-darkoolagosheadline/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:00:00-06:00</news:publication_date>
-      <news:title>Born in Yaba, Raised in South London: Darkoo Headlines Her First Show in Lagos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/104-563-a-month-for-83-rooms-houston-council-weighs-a-midtown-lease-houstonmidtownrespite/</loc>
+    <loc>https://yeepost.com/?story=houstonmidtownrespite</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1806,7 +1828,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/119-new-nigerians-and-a-message-home-do-not-abandon-the-country-nigeriacitizenship119/</loc>
+    <loc>https://yeepost.com/?story=nigeriacitizenship119</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1817,7 +1839,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/13-000-expelled-from-niger-nomad-families-seek-refuge-in-nigeria-s-nigernomads13000/</loc>
+    <loc>https://yeepost.com/?story=nigernomads13000</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1828,7 +1850,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/tiakola-brings-a-platinum-album-to-yaounde-boxing-day-at-stade-tiakolayaoundeboxing/</loc>
+    <loc>https://yeepost.com/?story=congofardcorientations</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:00-06:00</news:publication_date>
+      <news:title>Two Weeks After Their Appointment, Congo&#x27;s Three New Deputy Chiefs Get Their Orders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=darkoolagosheadline</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:00:00-06:00</news:publication_date>
+      <news:title>Born in Yaba, Raised in South London: Darkoo Headlines Her First Show in Lagos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tiakolayaoundeboxing</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1839,62 +1883,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/lagos-to-manchester-no-london-stop-air-peace-wins-uk-approval-for-a-airpeacemanchester2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
-      <news:title>Lagos to Manchester, No London Stop: Air Peace Wins UK Approval for a March 2027 Launch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/sixteen-matters-three-refused-congo-s-deputies-let-the-government-congongefa16matieres/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
-      <news:title>Sixteen Matters, Three Refused: Congo&#x27;s Deputies Let the Government Legislate — but Keep the Intelligence Services for March</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/santa-in-a-tactical-vest-ice-pushes-a-3-000-bonus-to-leave-and-the-icesanta3000bonus/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
-      <news:title>Santa in a Tactical Vest: ICE Pushes a $3,000 Bonus to Leave — and the Fine Print Matters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/13-92-percent-nigeria-s-inflation-falls-for-a-sixth-month-but-food-nigeriainflation1392/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
-      <news:title>13.92 Percent: Nigeria&#x27;s Inflation Falls for a Sixth Month, but Food Still Runs at 17.94</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/35-000-graduates-150-000-a-month-nigeria-s-eu-funded-fellows-njfp35000graduates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
-      <news:title>35,000 Graduates, ₦150,000 a Month: Nigeria&#x27;s EU-Funded Fellows Programme Prepares a Third Phase</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/eight-of-ten-shots-border-patrol-agent-charged-with-murder-in-alex-prettiochoacharged/</loc>
+    <loc>https://yeepost.com/?story=prettiochoacharged</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1905,51 +1894,62 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/5-million-for-cabo-verde-s-small-businesses-afreximbank-makes-its-afreximcaboverde5/</loc>
+    <loc>https://yeepost.com/?story=icesanta3000bonus</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
-      <news:title>€5 Million for Cabo Verde&#x27;s Small Businesses: Afreximbank Makes Its First SME Deal in the Island Nation</news:title>
+      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
+      <news:title>Santa in a Tactical Vest: ICE Pushes a $3,000 Bonus to Leave — and the Fine Print Matters</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/rumba-meets-afrobeats-congolese-artist-anzor-alem-names-victony-as-anzorvictony/</loc>
+    <loc>https://yeepost.com/?story=congongefa16matieres</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
-      <news:title>Rumba Meets Afrobeats: Congolese Artist Anzor Alem Names Victony as the Collaboration He Wants</news:title>
+      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
+      <news:title>Sixteen Matters, Three Refused: Congo&#x27;s Deputies Let the Government Legislate — but Keep the Intelligence Services for March</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/350-million-more-for-a-repair-contract-signed-in-august-houston-houstoncouncil350/</loc>
+    <loc>https://yeepost.com/?story=nigeriainflation1392</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
-      <news:title>$350 Million More for a Repair Contract Signed in August: Houston Council Votes Wednesday on a Heavy Agenda</news:title>
+      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
+      <news:title>13.92 Percent: Nigeria&#x27;s Inflation Falls for a Sixth Month, but Food Still Runs at 17.94</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-heart-emoji-not-a-warrant-ice-officers-tell-a-judge-how-bay-area-iceheartemoji/</loc>
+    <loc>https://yeepost.com/?story=airpeacemanchester2027</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
-      <news:title>A Heart Emoji, Not a Warrant: ICE Officers Tell a Judge How Bay Area Arrests Were Cleared</news:title>
+      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
+      <news:title>Lagos to Manchester, No London Stop: Air Peace Wins UK Approval for a March 2027 Launch</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/gulfton-s-buses-survive-the-first-cut-metro-votes-thursday-on-a-metrogulftonvote/</loc>
+    <loc>https://yeepost.com/?story=njfp35000graduates</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T17:00:00-06:00</news:publication_date>
+      <news:title>35,000 Graduates, ₦150,000 a Month: Nigeria&#x27;s EU-Funded Fellows Programme Prepares a Third Phase</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=metrogulftonvote</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1960,7 +1960,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/mass-transfers-of-migrant-children-to-texas-shelters-were-put-on-hold-wydenchildrenstexas/</loc>
+    <loc>https://yeepost.com/?story=iceheartemoji</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
+      <news:title>A Heart Emoji, Not a Warrant: ICE Officers Tell a Judge How Bay Area Arrests Were Cleared</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=wydenchildrenstexas</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1971,7 +1982,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/1-43-billion-half-for-the-budget-and-half-for-reserves-zambia-signs-a-zambiaimf143/</loc>
+    <loc>https://yeepost.com/?story=zambiaimf143</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -1982,40 +1993,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-verse-nobody-has-confirmed-burna-boy-and-seyi-vibez-tease-an-akpan-burnaseyiakpan/</loc>
+    <loc>https://yeepost.com/?story=houstoncouncil350</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
-      <news:title>A Verse Nobody Has Confirmed: Burna Boy and Seyi Vibez Tease an &#x27;Akpan Akpari&#x27; Remix in Lagos</news:title>
+      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
+      <news:title>$350 Million More for a Repair Contract Signed in August: Houston Council Votes Wednesday on a Heavy Agenda</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/multiple-people-shot-near-a-charleston-shopping-center-police-say-the-charlestonshooting/</loc>
+    <loc>https://yeepost.com/?story=anzorvictony</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
-      <news:title>Multiple People Shot Near a Charleston Shopping Center, Police Say the Scene Is Safe</news:title>
+      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
+      <news:title>Rumba Meets Afrobeats: Congolese Artist Anzor Alem Names Victony as the Collaboration He Wants</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/215-000-names-in-kinshasa-congo-s-informal-economy-pilot-registers-congoinformal215/</loc>
+    <loc>https://yeepost.com/?story=afreximcaboverde5</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
-      <news:title>215,000 Names in Kinshasa: Congo&#x27;s Informal-Economy Pilot Registers Its First Traders</news:title>
+      <news:publication_date>2026-12-15T16:00:00-06:00</news:publication_date>
+      <news:title>€5 Million for Cabo Verde&#x27;s Small Businesses: Afreximbank Makes Its First SME Deal in the Island Nation</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/3-6-million-births-covered-congo-s-free-maternity-programme-reaches-congomaternity36/</loc>
+    <loc>https://yeepost.com/?story=congomaternity36</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2026,29 +2037,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/330-000-cubic-metres-a-day-binza-ozone-lifts-kinshasa-s-water-congowater330/</loc>
+    <loc>https://yeepost.com/?story=burnaseyiakpan</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
-      <news:title>330,000 Cubic Metres a Day: Binza-Ozone Lifts Kinshasa&#x27;s Water Production</news:title>
+      <news:title>A Verse Nobody Has Confirmed: Burna Boy and Seyi Vibez Tease an &#x27;Akpan Akpari&#x27; Remix in Lagos</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/vitol-returns-as-namibia-s-main-fuel-supplier-with-22-million-in-namibiavitol390/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
-      <news:title>Vitol Returns as Namibia&#x27;s Main Fuel Supplier, With $22 Million in Discounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/15-business-days-becomes-30-dhs-proposes-slowing-premium-processing-premiumprocessing30/</loc>
+    <loc>https://yeepost.com/?story=premiumprocessing30</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2059,7 +2059,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/all-married-to-european-women-the-viral-leopards-claim-does-not-leopardswivesviral/</loc>
+    <loc>https://yeepost.com/?story=congoinformal215</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
+      <news:title>215,000 Names in Kinshasa: Congo&#x27;s Informal-Economy Pilot Registers Its First Traders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congowater330</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
+      <news:title>330,000 Cubic Metres a Day: Binza-Ozone Lifts Kinshasa&#x27;s Water Production</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=namibiavitol390</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
+      <news:title>Vitol Returns as Namibia&#x27;s Main Fuel Supplier, With $22 Million in Discounts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=charlestonshooting</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:00:00-06:00</news:publication_date>
+      <news:title>Multiple People Shot Near a Charleston Shopping Center, Police Say the Scene Is Safe</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=leopardswivesviral</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2070,40 +2114,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/from-global-influence-to-ownership-obi-asika-unveils-a-creative-stack-asikacreativestack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
-      <news:title>From Global Influence to Ownership: Obi Asika Unveils a Creative Stack to Help Nigerian Artists Keep Their Value</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/an-archipelago-of-seven-basins-congo-s-first-economy-and-territories-congocorridors7basins/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
-      <news:title>An Archipelago of Seven Basins: Congo&#x27;s First Economy-and-Territories Report Says the Corridors All Lead Out of the Country</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/no-pause-no-early-end-the-attorney-general-narrows-what-immigration-immigrationjudgesfb/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
-      <news:title>No Pause, No Early End: The Attorney General Narrows What Immigration Judges Can Do With Removal Cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/sanctioned-by-brussels-on-friday-sworn-in-as-minister-on-tuesday-kagameuwasedefense/</loc>
+    <loc>https://yeepost.com/?story=kagameuwasedefense</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2114,18 +2125,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/335-000-barrels-a-day-of-idle-capacity-nnpc-signs-with-a-chinese-nnpc335refineries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
-      <news:title>335,000 Barrels a Day of Idle Capacity: NNPC Signs With a Chinese Consortium to Revive Warri and Port Harcourt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/more-than-1-000-families-one-student-center-travis-scott-s-winter-travisscott1000tsu/</loc>
+    <loc>https://yeepost.com/?story=travisscott1000tsu</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2136,7 +2136,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/he-will-pay-for-all-his-crimes-uganda-s-army-chief-orders-the-arrest-ugandamuntuarrest/</loc>
+    <loc>https://yeepost.com/?story=immigrationjudgesfb</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
+      <news:title>No Pause, No Early End: The Attorney General Narrows What Immigration Judges Can Do With Removal Cases</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ugandamuntuarrest</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2147,73 +2158,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/one-in-two-congo-s-ebola-fatality-rate-reaches-50-percent-as-cases-congoebola50/</loc>
+    <loc>https://yeepost.com/?story=congocorridors7basins</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>One in Two: Congo&#x27;s Ebola Fatality Rate Reaches 50 Percent as Cases Pass 13,278</news:title>
+      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
+      <news:title>An Archipelago of Seven Basins: Congo&#x27;s First Economy-and-Territories Report Says the Corridors All Lead Out of the Country</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/detected-nov-18-disclosed-dec-15-metlife-confirms-data-exposed-in-its-metlifebreach27/</loc>
+    <loc>https://yeepost.com/?story=nnpc335refineries</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>Detected Nov. 18, Disclosed Dec. 15: MetLife Confirms Data Exposed in Its U.S. Group Benefits Portals</news:title>
+      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
+      <news:title>335,000 Barrels a Day of Idle Capacity: NNPC Signs With a Chinese Consortium to Revive Warri and Port Harcourt</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/up-3-4-percent-in-a-year-of-falls-the-naira-is-africa-s-best-naira34best/</loc>
+    <loc>https://yeepost.com/?story=asikacreativestack</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>Up 3.4 Percent in a Year of Falls: The Naira Is Africa&#x27;s Best-Performing Currency of 2026</news:title>
+      <news:publication_date>2026-12-15T14:00:00-06:00</news:publication_date>
+      <news:title>From Global Influence to Ownership: Obi Asika Unveils a Creative Stack to Help Nigerian Artists Keep Their Value</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/inflation-at-5-4-percent-rand-holding-at-17-60-south-africa-s-rate-sainflation54/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>Inflation at 5.4 Percent, Rand Holding at 17.60: South Africa&#x27;s Rate Path Splits the Economists</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/i-thought-she-consented-is-no-longer-a-shield-south-africa-s-top-sarapeloophole/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>&#x27;I Thought She Consented&#x27; Is No Longer a Shield: South Africa&#x27;s Top Court Strikes Down the Rape Law Loophole</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-legacy-for-generations-sundowns-coach-cardoso-relishes-the-psg-sundownslegacy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
-      <news:title>&#x27;A Legacy for Generations&#x27;: Sundowns Coach Cardoso Relishes the PSG Final Nobody Expected</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/four-texas-detention-centers-one-refusal-to-eat-detainees-report-texasicehunger4/</loc>
+    <loc>https://yeepost.com/?story=texasicehunger4</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2224,73 +2202,73 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/lowest-enrollment-in-30-years-alief-isd-votes-tonight-on-the-rules-aliefisd30years/</loc>
+    <loc>https://yeepost.com/?story=congoebola50</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>Lowest Enrollment in 30 Years: Alief ISD Votes Tonight on the Rules for Restructuring</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>One in Two: Congo&#x27;s Ebola Fatality Rate Reaches 50 Percent as Cases Pass 13,278</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/27-5-percent-of-block-28-angola-approves-qatarenergy-s-entry-into-angolaqatar275/</loc>
+    <loc>https://yeepost.com/?story=sarapeloophole</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>27.5 Percent of Block 28: Angola Approves QatarEnergy&#x27;s Entry Into Deepwater Exploration</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>&#x27;I Thought She Consented&#x27; Is No Longer a Shield: South Africa&#x27;s Top Court Strikes Down the Rape Law Loophole</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/98-46-percent-said-yes-ethiopia-s-bondholders-approve-the-swap-that-ethiopiabond9846/</loc>
+    <loc>https://yeepost.com/?story=naira34best</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>98.46 Percent Said Yes: Ethiopia&#x27;s Bondholders Approve the Swap That Ends a Three-Year Default</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>Up 3.4 Percent in a Year of Falls: The Naira Is Africa&#x27;s Best-Performing Currency of 2026</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/10-billion-a-month-by-mid-2027-flutterwave-opens-in-hong-kong-to-flutterwavehk10b/</loc>
+    <loc>https://yeepost.com/?story=sainflation54</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>$10 Billion a Month by Mid-2027: Flutterwave Opens in Hong Kong to Chase China-Africa Payments</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>Inflation at 5.4 Percent, Rand Holding at 17.60: South Africa&#x27;s Rate Path Splits the Economists</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/25-44-million-registered-2-98-million-to-go-kenya-takes-voter-kenyavoters2544/</loc>
+    <loc>https://yeepost.com/?story=metlifebreach27</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>25.44 Million Registered, 2.98 Million to Go: Kenya Takes Voter Registration to the Wards</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>Detected Nov. 18, Disclosed Dec. 15: MetLife Confirms Data Exposed in Its U.S. Group Benefits Portals</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/nine-republicans-one-letter-texas-delegation-asks-governor-elect-lonestarhinojosa/</loc>
+    <loc>https://yeepost.com/?story=sundownslegacy</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
-      <news:title>Nine Republicans, One Letter: Texas Delegation Asks Governor-Elect Hinojosa to Keep Operation Lone Star</news:title>
+      <news:publication_date>2026-12-15T13:00:00-06:00</news:publication_date>
+      <news:title>&#x27;A Legacy for Generations&#x27;: Sundowns Coach Cardoso Relishes the PSG Final Nobody Expected</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/life-plus-30-years-upheld-tunisia-s-appeal-court-keeps-ghannouchi-in-tunisiaghannouchi30/</loc>
+    <loc>https://yeepost.com/?story=tunisiaghannouchi30</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2301,7 +2279,73 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/45-companies-one-fuel-file-congo-holds-copper-and-cobalt-exports-at-congocobalt45/</loc>
+    <loc>https://yeepost.com/?story=aliefisd30years</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>Lowest Enrollment in 30 Years: Alief ISD Votes Tonight on the Rules for Restructuring</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lonestarhinojosa</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>Nine Republicans, One Letter: Texas Delegation Asks Governor-Elect Hinojosa to Keep Operation Lone Star</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyavoters2544</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>25.44 Million Registered, 2.98 Million to Go: Kenya Takes Voter Registration to the Wards</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ethiopiabond9846</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>98.46 Percent Said Yes: Ethiopia&#x27;s Bondholders Approve the Swap That Ends a Three-Year Default</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=angolaqatar275</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>27.5 Percent of Block 28: Angola Approves QatarEnergy&#x27;s Entry Into Deepwater Exploration</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=flutterwavehk10b</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00-06:00</news:publication_date>
+      <news:title>$10 Billion a Month by Mid-2027: Flutterwave Opens in Hong Kong to Chase China-Africa Payments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congocobalt45</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2312,40 +2356,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/first-tanker-unloaded-dangote-begins-supplying-40-percent-of-cameroon-dangotecameroon40/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
-      <news:title>First Tanker Unloaded: Dangote Begins Supplying 40 Percent of Cameroon&#x27;s Fuel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/350-million-for-fare-gates-new-york-answers-the-killing-of-chef-jacky-hochulsubway350/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
-      <news:title>$350 Million for Fare Gates: New York Answers the Killing of Chef Jacky Liang</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/more-than-60-percent-of-houston-area-suburban-districts-are-losing-houstonsuburban60/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
-      <news:title>More Than 60 Percent of Houston-Area Suburban Districts Are Losing Students</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/eleven-points-against-one-sentence-kigali-answers-tshisekedi-in-public-kigalielevenpoints/</loc>
+    <loc>https://yeepost.com/?story=kigalielevenpoints</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2356,7 +2367,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/100-6-million-names-4-million-struck-off-nigeria-hands-parties-its-nigeriavoters100/</loc>
+    <loc>https://yeepost.com/?story=hochulsubway350</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
+      <news:title>$350 Million for Fare Gates: New York Answers the Killing of Chef Jacky Liang</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonsuburban60</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
+      <news:title>More Than 60 Percent of Houston-Area Suburban Districts Are Losing Students</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriavoters100</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2367,7 +2400,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/500-for-500-russia-and-ukraine-begin-the-biggest-prisoner-swap-of-the-prisonerswap500/</loc>
+    <loc>https://yeepost.com/?story=dangotecameroon40</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T11:00:00-06:00</news:publication_date>
+      <news:title>First Tanker Unloaded: Dangote Begins Supplying 40 Percent of Cameroon&#x27;s Fuel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=prisonerswap500</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2378,62 +2422,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/492-million-in-stablecoin-remittances-africa-s-money-home-is-going-africastablecoins492/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
-      <news:title>$492 Million in Stablecoin Remittances: Africa&#x27;s Money Home Is Going Digital, Binance Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/first-mac-minis-made-in-america-ship-from-houston-bound-for-customers-applemacminihouston/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
-      <news:title>First Mac Minis Made in America Ship From Houston, Bound for Customers Next Week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/my-detty-december-jam-davido-hands-his-megaphone-to-toye-s-yoruba-davidotoyemokole/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
-      <news:title>&#x27;My Detty December Jam&#x27;: Davido Hands His Megaphone to Toyé&#x27;s Yoruba-Congolese &#x27;Not Called Mokole&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/from-a-car-trunk-to-main-street-houston-s-ensemble-theatre-marks-50-ensemble50houston/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
-      <news:title>From a Car Trunk to Main Street: Houston&#x27;s Ensemble Theatre Marks 50 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/two-planes-tails-collide-on-the-jfk-tarmac-overnight-three-people-hurt-jfkplanescollide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
-      <news:title>Two Planes&#x27; Tails Collide on the JFK Tarmac Overnight; Three People Hurt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/18-months-backdated-to-march-a-bill-would-restore-tps-for-nearly-4-somaliatps18/</loc>
+    <loc>https://yeepost.com/?story=somaliatps18</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2444,7 +2433,62 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/371-votes-to-close-an-institution-congo-s-deputies-vote-to-abolish-congocnsa371/</loc>
+    <loc>https://yeepost.com/?story=applemacminihouston</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
+      <news:title>First Mac Minis Made in America Ship From Houston, Bound for Customers Next Week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=ensemble50houston</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
+      <news:title>From a Car Trunk to Main Street: Houston&#x27;s Ensemble Theatre Marks 50 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=davidotoyemokole</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
+      <news:title>&#x27;My Detty December Jam&#x27;: Davido Hands His Megaphone to Toyé&#x27;s Yoruba-Congolese &#x27;Not Called Mokole&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africastablecoins492</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
+      <news:title>$492 Million in Stablecoin Remittances: Africa&#x27;s Money Home Is Going Digital, Binance Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jfkplanescollide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:00:00-06:00</news:publication_date>
+      <news:title>Two Planes&#x27; Tails Collide on the JFK Tarmac Overnight; Three People Hurt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congocnsa371</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2455,51 +2499,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/11-000-kilometres-of-fibre-then-5g-congo-sets-out-its-digital-map-to-congofibre11000/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
-      <news:title>11,000 Kilometres of Fibre, Then 5G: Congo Sets Out Its Digital Map to 2030</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/three-shillings-off-petrol-nearly-twenty-five-off-kerosene-kenya-cuts-kenyafuel3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
-      <news:title>Three Shillings Off Petrol, Nearly Twenty-Five Off Kerosene: Kenya Cuts Pump Prices for the Festive Season</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/330-000-cubic-metres-a-day-kinshasa-s-binza-ozone-plant-grows-and-153-kinshasawater330/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
-      <news:title>330,000 Cubic Metres a Day: Kinshasa&#x27;s Binza-Ozone Plant Grows, and 153 Kilometres of Pipe Follow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/pesa-ngai-makasi-maman-l-or-mbongo-adds-her-voice-to-congo-s-december-lormbongomakasi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Pesa Ngai Makasi&#x27;: Maman L&#x27;or Mbongo Adds Her Voice to Congo&#x27;s December Gospel Wave</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-17-million-vote-with-the-premium-still-blank-pasadena-isd-decides-pasadenaisd17m/</loc>
+    <loc>https://yeepost.com/?story=pasadenaisd17m</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2510,7 +2510,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-door-africans-use-most-must-reopen-by-december-28-a-judge-orders-greencardlotteryreopen/</loc>
+    <loc>https://yeepost.com/?story=congofibre11000</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
+      <news:title>11,000 Kilometres of Fibre, Then 5G: Congo Sets Out Its Digital Map to 2030</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kinshasawater330</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
+      <news:title>330,000 Cubic Metres a Day: Kinshasa&#x27;s Binza-Ozone Plant Grows, and 153 Kilometres of Pipe Follow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=kenyafuel3</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
+      <news:title>Three Shillings Off Petrol, Nearly Twenty-Five Off Kerosene: Kenya Cuts Pump Prices for the Festive Season</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=lormbongomakasi</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Pesa Ngai Makasi&#x27;: Maman L&#x27;or Mbongo Adds Her Voice to Congo&#x27;s December Gospel Wave</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=greencardlotteryreopen</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2521,29 +2565,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-153-000-bar-and-ten-year-bans-a-texas-bill-would-rewrite-the-rules-h1benforcement153/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
-      <news:title>A $153,000 Bar and Ten-Year Bans: A Texas Bill Would Rewrite the Rules for H-1B Work Visas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/nigeria-sold-27-25-trillion-abroad-in-one-quarter-but-factories-and-nigeriaexports2725/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
-      <news:title>Nigeria Sold ₦27.25 Trillion Abroad in One Quarter — but Factories and Farms Sold Less</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/500-000-for-the-sugar-land-95-a-permanent-memorial-moves-closer-for-sugarland95memorial/</loc>
+    <loc>https://yeepost.com/?story=sugarland95memorial</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2554,18 +2576,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/uvalde-county-says-no-to-ice-partnerships-commissioners-reject-100-uvaldeiceconstables/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
-      <news:title>Uvalde County Says No to ICE Partnerships: Commissioners Reject $100,000 Deals for Two Constable Offices</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/2-74-billion-sent-home-in-ten-months-zimbabwe-moves-to-make-diaspora-zimbabweremittances274/</loc>
+    <loc>https://yeepost.com/?story=zimbabweremittances274</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2576,18 +2587,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/fewer-young-africans-want-to-leave-for-good-survey-finds-the-dream-is-africanyouthsurvey52/</loc>
+    <loc>https://yeepost.com/?story=uvaldeiceconstables</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
-      <news:title>Fewer Young Africans Want to Leave for Good: Survey Finds the Dream Is Now to Go, Learn, Earn — and Come Back</news:title>
+      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
+      <news:title>Uvalde County Says No to ICE Partnerships: Commissioners Reject $100,000 Deals for Two Constable Offices</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/we-cannot-wait-for-the-big-dams-tshisekedi-orders-urgent-action-on-congoelectric62/</loc>
+    <loc>https://yeepost.com/?story=h1benforcement153</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
+      <news:title>A $153,000 Bar and Ten-Year Bans: A Texas Bill Would Rewrite the Rules for H-1B Work Visas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=nigeriaexports2725</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T08:00:00-06:00</news:publication_date>
+      <news:title>Nigeria Sold ₦27.25 Trillion Abroad in One Quarter — but Factories and Farms Sold Less</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=congoelectric62</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2598,29 +2631,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/15-601-nigerians-brought-home-in-one-year-iom-counts-the-returns-iom15601nigerians/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
-      <news:title>15,601 Nigerians Brought Home in One Year: IOM Counts the Returns, Including 249 From Algiers on Monday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/ten-years-of-gosette-lubondo-in-paris-a-congolese-photographer-s-lubondoparis10years/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
-      <news:title>Ten Years of Gosette Lubondo in Paris: A Congolese Photographer&#x27;s Retrospective Runs Until December 23</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/sent-to-sierra-leone-then-sent-home-amnesty-accuses-freetown-of-sierraleonerefoulement/</loc>
+    <loc>https://yeepost.com/?story=sierraleonerefoulement</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2631,7 +2642,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/free-toys-on-west-34th-street-tonight-tank-dell-joins-a-houston-tankdelltoygiveaway/</loc>
+    <loc>https://yeepost.com/?story=iom15601nigerians</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
+      <news:title>15,601 Nigerians Brought Home in One Year: IOM Counts the Returns, Including 249 From Algiers on Monday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=africanyouthsurvey52</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
+      <news:title>Fewer Young Africans Want to Leave for Good: Survey Finds the Dream Is Now to Go, Learn, Earn — and Come Back</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tankdelltoygiveaway</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2642,18 +2675,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-new-kind-of-fragility-a-fed-official-warns-one-outage-could-freeze-barkincyberfragility/</loc>
+    <loc>https://yeepost.com/?story=lubondoparis10years</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
-      <news:title>&#x27;A New Kind of Fragility&#x27;: A Fed Official Warns One Outage Could Freeze the U.S. Economy</news:title>
+      <news:publication_date>2026-12-15T07:00:00-06:00</news:publication_date>
+      <news:title>Ten Years of Gosette Lubondo in Paris: A Congolese Photographer&#x27;s Retrospective Runs Until December 23</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/eight-years-of-free-school-congo-extends-free-basic-education-to-the-congoeducation78/</loc>
+    <loc>https://yeepost.com/?story=congoeducation78</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2664,29 +2697,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/everything-should-have-been-over-court-video-shows-the-minutes-before-liangvideocourt/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Everything Should Have Been Over&#x27;: Court Video Shows the Minutes Before Jacky Liang Was Killed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/10-000-in-tuition-and-an-eviction-notice-on-the-door-a-montgomery-mogobeautyschool/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
-      <news:title>$10,000 in Tuition and an Eviction Notice on the Door: A Montgomery Beauty School Closes Without Warning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/southern-africa-sits-down-on-migration-sadc-opens-three-days-of-talks-sadcmigrationmbabane/</loc>
+    <loc>https://yeepost.com/?story=sadcmigrationmbabane</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2697,7 +2708,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/kinshasa-bids-farewell-to-jacques-tshimankinda-the-father-of-folblues-tshimankindafuneral/</loc>
+    <loc>https://yeepost.com/?story=mogobeautyschool</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
+      <news:title>$10,000 in Tuition and an Eviction Notice on the Door: A Montgomery Beauty School Closes Without Warning</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=tshimankindafuneral</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2708,7 +2730,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/seven-months-without-their-bonuses-ebola-workers-in-beni-take-to-the-beniebola7months/</loc>
+    <loc>https://yeepost.com/?story=barkincyberfragility</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
+      <news:title>&#x27;A New Kind of Fragility&#x27;: A Fed Official Warns One Outage Could Freeze the U.S. Economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=liangvideocourt</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T06:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Everything Should Have Been Over&#x27;: Court Video Shows the Minutes Before Jacky Liang Was Killed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=beniebola7months</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2719,29 +2763,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/everything-in-washington-right-now-is-stupid-the-republican-lame-duck-goplameduckchaos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T05:00:00-06:00</news:publication_date>
-      <news:title>&#x27;Everything in Washington Right Now Is Stupid&#x27;: The Republican Lame Duck Comes Apart</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/freeze-warning-north-of-i-10-until-8-a-m-houston-wakes-to-its-coldest-houstonfreeze8am/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T05:00:00-06:00</news:publication_date>
-      <news:title>Freeze Warning North of I-10 Until 8 A.M.: Houston Wakes to Its Coldest Morning</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/13-000-expelled-from-niger-are-seeking-refuge-in-nigeria-and-more-are-mahamid13000yobe/</loc>
+    <loc>https://yeepost.com/?story=mahamid13000yobe</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2752,7 +2774,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/revenue-up-14-percent-hardship-still-at-the-table-tshisekedi-s-own-tshisekedirevenue14/</loc>
+    <loc>https://yeepost.com/?story=tshisekedirevenue14</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2763,18 +2785,29 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/dangote-s-refinery-lists-in-botswana-25-94-million-receipts-3-288-dangotebotswana10/</loc>
+    <loc>https://yeepost.com/?story=houstonfreeze8am</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
-      <news:title>Dangote&#x27;s Refinery Lists in Botswana: 25.94 Million Receipts, 3,288 Investors, About $10 Million</news:title>
+      <news:publication_date>2026-12-15T05:00:00-06:00</news:publication_date>
+      <news:title>Freeze Warning North of I-10 Until 8 A.M.: Houston Wakes to Its Coldest Morning</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/thirty-six-years-carrying-houston-s-mail-then-a-phone-call-to-obama-a-houstonshelvinmail/</loc>
+    <loc>https://yeepost.com/?story=goplameduckchaos</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T05:00:00-06:00</news:publication_date>
+      <news:title>&#x27;Everything in Washington Right Now Is Stupid&#x27;: The Republican Lame Duck Comes Apart</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=houstonshelvinmail</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2785,40 +2818,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/two-tails-touch-at-jfk-an-el-al-787-and-a-delta-connection-jet-jfktailscollide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
-      <news:title>Two Tails Touch at JFK: An El Al 787 and a Delta Connection Jet Collide on the Ramp, Three Hurt</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/malawi-opens-its-first-rare-earths-mine-and-its-first-big-mine-in-malawikangankunde/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
-      <news:title>Malawi Opens Its First Rare Earths Mine, and Its First Big Mine in More Than 15 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/up-to-r44-billion-for-telkom-mtn-starts-due-diligence-on-the-fibre-mtntelkom44/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
-      <news:title>Up to R44 Billion for Telkom: MTN Starts Due Diligence on the Fibre Prize</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/victorieux-christian-mukuna-drops-a-new-single-in-a-december-wave-of-mukunavictorieux/</loc>
+    <loc>https://yeepost.com/?story=mukunavictorieux</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2829,18 +2829,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/no-more-pausing-the-case-immigration-judges-lose-the-power-to-shelve-blanchejudgespause/</loc>
+    <loc>https://yeepost.com/?story=mtntelkom44</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T03:00:00-06:00</news:publication_date>
-      <news:title>No More Pausing the Case: Immigration Judges Lose the Power to Shelve or End Removal Proceedings</news:title>
+      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
+      <news:title>Up to R44 Billion for Telkom: MTN Starts Due Diligence on the Fibre Prize</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/been-in-congo-in-the-last-21-days-america-s-ebola-entry-ban-now-runs-cdcebolaentry30/</loc>
+    <loc>https://yeepost.com/?story=malawikangankunde</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
+      <news:title>Malawi Opens Its First Rare Earths Mine, and Its First Big Mine in More Than 15 Years</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=dangotebotswana10</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
+      <news:title>Dangote&#x27;s Refinery Lists in Botswana: 25.94 Million Receipts, 3,288 Investors, About $10 Million</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=jfktailscollide</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T04:00:00-06:00</news:publication_date>
+      <news:title>Two Tails Touch at JFK: An El Al 787 and a Delta Connection Jet Collide on the Ramp, Three Hurt</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=cdcebolaentry30</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2851,7 +2884,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-surplus-that-was-a-deficit-congo-s-auditors-recount-2025-and-find-congocourtaudit981/</loc>
+    <loc>https://yeepost.com/?story=congocourtaudit981</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2862,18 +2895,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/ghana-s-banks-earn-a-fifth-less-profit-falls-21-7-percent-as-rates-ghanabanksprofit21/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:00:00-06:00</news:publication_date>
-      <news:title>Ghana&#x27;s Banks Earn a Fifth Less: Profit Falls 21.7 Percent as Rates Drop and Bad-Loan Provisions Jump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/two-hours-a-day-then-the-phone-goes-dark-texas-wins-1-05-billion-from-texasteenmeta105/</loc>
+    <loc>https://yeepost.com/?story=texasteenmeta105</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2884,7 +2906,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/a-travis-high-school-student-is-dead-after-being-hit-by-a-school-bus-travishsbusdeath/</loc>
+    <loc>https://yeepost.com/?story=blanchejudgespause</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T03:00:00-06:00</news:publication_date>
+      <news:title>No More Pausing the Case: Immigration Judges Lose the Power to Shelve or End Removal Proceedings</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=travishsbusdeath</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2895,18 +2928,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/congo-has-not-counted-its-people-since-1984-a-90-million-loan-aims-to-drcensusafdb90/</loc>
+    <loc>https://yeepost.com/?story=ghanabanksprofit21</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
-      <news:title>Congo Has Not Counted Its People Since 1984. A $90 Million Loan Aims to Change That</news:title>
+      <news:publication_date>2026-12-15T03:00:00-06:00</news:publication_date>
+      <news:title>Ghana&#x27;s Banks Earn a Fifth Less: Profit Falls 21.7 Percent as Rates Drop and Bad-Loan Provisions Jump</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/ferre-gola-gives-code-16-a-date-january-8-with-pre-orders-from-ferregolacode16jan8/</loc>
+    <loc>https://yeepost.com/?story=ferregolacode16jan8</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2917,29 +2950,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/no-sengun-no-vanvleet-no-coach-knicks-hand-the-short-handed-rockets-a-rocketsknicks113/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
-      <news:title>No Sengun, No VanVleet, No Coach: Knicks Hand the Short-Handed Rockets a 113-107 Loss</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/165-million-to-rebuild-west-houston-s-school-stadiums-coliseum-and-springbranchstadiums165/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
-      <news:title>$165 Million to Rebuild West Houston&#x27;s School Stadiums, Coliseum and Pool</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/kuba-cloth-toward-unesco-a-national-cinema-centre-and-one-silence-on-tshisekediculturekuba/</loc>
+    <loc>https://yeepost.com/?story=tshisekediculturekuba</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2950,18 +2961,40 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/help-with-the-light-bill-reopens-in-january-bakerripley-s-utility-aid-bakerripleyutility/</loc>
+    <loc>https://yeepost.com/?story=drcensusafdb90</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T01:00:00-06:00</news:publication_date>
-      <news:title>Help With the Light Bill Reopens in January: BakerRipley&#x27;s Utility Aid, Explained</news:title>
+      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
+      <news:title>Congo Has Not Counted Its People Since 1984. A $90 Million Loan Aims to Change That</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/they-bought-bread-for-u-s-deportees-equatorial-guinea-arrested-the-equatorialguineabread/</loc>
+    <loc>https://yeepost.com/?story=springbranchstadiums165</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
+      <news:title>$165 Million to Rebuild West Houston&#x27;s School Stadiums, Coliseum and Pool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=rocketsknicks113</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T02:00:00-06:00</news:publication_date>
+      <news:title>No Sengun, No VanVleet, No Coach: Knicks Hand the Short-Handed Rockets a 113-107 Loss</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://yeepost.com/?story=equatorialguineabread</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2972,7 +3005,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/shot-in-front-of-his-wife-and-child-road-rage-on-the-north-freeway-houstonroadrage/</loc>
+    <loc>https://yeepost.com/?story=houstonroadrage</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2983,7 +3016,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/two-dead-two-injured-as-four-vehicles-collide-and-burn-on-fm-2004-in-lakejacksoncrash/</loc>
+    <loc>https://yeepost.com/?story=lakejacksoncrash</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -2994,18 +3027,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/2-400-tamales-a-day-inside-the-holiday-rush-at-a-family-owned-mommastamalesbellaire/</loc>
+    <loc>https://yeepost.com/?story=bakerripleyutility</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-15T01:00:00-06:00</news:publication_date>
-      <news:title>2,400 Tamales a Day: Inside the Holiday Rush at a Family-Owned Bellaire Shop</news:title>
+      <news:title>Help With the Light Bill Reopens in January: BakerRipley&#x27;s Utility Aid, Explained</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/ten-houston-families-will-have-their-light-bills-paid-for-christmas-steverogerslightbills/</loc>
+    <loc>https://yeepost.com/?story=steverogerslightbills</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -3016,29 +3049,18 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/buffett-s-will-100-million-for-his-wife-20-million-for-each-child-and-buffettwillhq/</loc>
+    <loc>https://yeepost.com/?story=mommastamalesbellaire</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
-      <news:title>Buffett&#x27;s Will: $100 Million for His Wife, $20 Million for Each Child, and at Least $100,000 for Every Longtime HQ Employee</news:title>
+      <news:publication_date>2026-12-15T01:00:00-06:00</news:publication_date>
+      <news:title>2,400 Tamales a Day: Inside the Holiday Rush at a Family-Owned Bellaire Shop</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/the-comets-come-home-may-7-houston-opens-the-wnba-season-against-new-comets2027schedule/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
-      <news:title>The Comets Come Home May 7: Houston Opens the WNBA Season Against New York at Toyota Center</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/at-49-fally-ipupa-closes-the-year-of-his-20-years-at-the-top-of-fally49yearend/</loc>
+    <loc>https://yeepost.com/?story=fally49yearend</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -3049,29 +3071,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/trapped-20-minutes-at-27-below-zero-a-humble-technician-sues-for-100-humblefreezerlawsuit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
-      <news:title>Trapped 20 Minutes at 27 Below Zero: A Humble Technician Sues for $100 Million After Losing Fingers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/helmets-under-18-no-earbuds-10-mph-on-sidewalks-katy-approves-new-e-katyebikerules/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
-      <news:title>Helmets Under 18, No Earbuds, 10 mph on Sidewalks: Katy Approves New E-Bike Rules for Children</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/sending-money-home-gets-a-new-owner-nala-buys-a-british-payments-firm-nalamonremit/</loc>
+    <loc>https://yeepost.com/?story=nalamonremit</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -3082,51 +3082,51 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/freeze-warning-north-of-houston-tonight-the-woodlands-conroe-and-houstonfreezenorth/</loc>
+    <loc>https://yeepost.com/?story=katyebikerules</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
-      <news:title>Freeze Warning North of Houston Tonight: The Woodlands, Conroe and Brenham Drop Into the Upper 20s</news:title>
+      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
+      <news:title>Helmets Under 18, No Earbuds, 10 mph on Sidewalks: Katy Approves New E-Bike Rules for Children</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/trump-administration-freezes-all-disaster-aid-to-minnesota-fema-email-minnesotafemafreeze/</loc>
+    <loc>https://yeepost.com/?story=comets2027schedule</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
-      <news:title>Trump Administration Freezes All Disaster Aid to Minnesota, FEMA Email Shows</news:title>
+      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
+      <news:title>The Comets Come Home May 7: Houston Opens the WNBA Season Against New York at Toyota Center</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/guinea-s-simandou-to-ship-up-to-30-million-tonnes-of-iron-ore-in-2027-simandou2027/</loc>
+    <loc>https://yeepost.com/?story=humblefreezerlawsuit</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
-      <news:title>Guinea&#x27;s Simandou to Ship Up to 30 Million Tonnes of Iron Ore in 2027, Rio Tinto Says</news:title>
+      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
+      <news:title>Trapped 20 Minutes at 27 Below Zero: A Humble Technician Sues for $100 Million After Losing Fingers</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/tinubu-puts-a-700-billion-price-tag-on-nigeria-s-minerals-and-asks-tinubuminerals700/</loc>
+    <loc>https://yeepost.com/?story=buffettwillhq</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
-      <news:title>Tinubu Puts a $700 Billion Price Tag on Nigeria&#x27;s Minerals and Asks America to Invest</news:title>
+      <news:publication_date>2026-12-15T00:00:00-06:00</news:publication_date>
+      <news:title>Buffett&#x27;s Will: $100 Million for His Wife, $20 Million for Each Child, and at Least $100,000 for Every Longtime HQ Employee</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/power-is-won-at-the-ballot-box-tshisekedi-tells-kabila-s-rebels-there-tshisekedikabilafrn/</loc>
+    <loc>https://yeepost.com/?story=tshisekedikabilafrn</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
@@ -3137,58 +3137,47 @@
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/fally-meets-wizkid-on-jam-bounce-names-2026-s-best-afrobeats-bouncecollabs2026/</loc>
+    <loc>https://yeepost.com/?story=houstonfreezenorth</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-06:00</news:publication_date>
-      <news:title>Fally Meets Wizkid on &#x27;Jam&#x27;: Bounce Names 2026&#x27;s Best Afrobeats Collaborations</news:title>
+      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
+      <news:title>Freeze Warning North of Houston Tonight: The Woodlands, Conroe and Brenham Drop Into the Upper 20s</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/whatsapp-instagram-and-facebook-went-down-overnight-meta-says-it-was-metaoutagewhatsapp/</loc>
+    <loc>https://yeepost.com/?story=tinubuminerals700</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-06:00</news:publication_date>
-      <news:title>WhatsApp, Instagram and Facebook Went Down Overnight. Meta Says It Was Not a Cyberattack</news:title>
+      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
+      <news:title>Tinubu Puts a $700 Billion Price Tag on Nigeria&#x27;s Minerals and Asks America to Invest</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/more-trade-less-aid-ruto-and-tinubu-make-africa-s-case-at-trump-s-g20-rutog20trade/</loc>
+    <loc>https://yeepost.com/?story=simandou2027</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-06:00</news:publication_date>
-      <news:title>&#x27;More Trade, Less Aid&#x27;: Ruto and Tinubu Make Africa&#x27;s Case at Trump&#x27;s G20, Without South Africa</news:title>
+      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
+      <news:title>Guinea&#x27;s Simandou to Ship Up to 30 Million Tonnes of Iron Ore in 2027, Rio Tinto Says</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://yeepost.com/story/texas-unemployment-portals-still-down-monday-payments-continue-phones-texasunemploymentmonday/</loc>
+    <loc>https://yeepost.com/?story=minnesotafemafreeze</loc>
     <news:news>
       <news:publication>
         <news:name>YEE Post</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-06:00</news:publication_date>
-      <news:title>Texas Unemployment Portals Still Down Monday: Payments Continue, Phones Are the Way In</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/a-dialogue-in-all-26-provinces-but-no-power-sharing-tshisekedi-sets-tshisekedidialoguepact/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T22:00:00-06:00</news:publication_date>
-      <news:title>A Dialogue in All 26 Provinces, but No Power-Sharing: Tshisekedi Sets the Terms</news:title>
+      <news:publication_date>2026-12-14T23:00:00-06:00</news:publication_date>
+      <news:title>Trump Administration Freezes All Disaster Aid to Minnesota, FEMA Email Shows</news:title>
     </news:news>
   </url>
 </urlset>
