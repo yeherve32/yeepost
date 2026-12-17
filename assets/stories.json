@@ -1,5 +1,161 @@
 {
  "articles": {
+  "monuscogina3000": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Gina",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 ITURI \u00b7 MONUSCO",
+   "title": "Day and Night in Gina: Nepalese Peacekeepers Guard Nearly 3,000 Civilians Who Fled Ituri's Fighting",
+   "dek": "MONUSCO says its round-the-clock deterrent presence in Gina, about 30 kilometers from Bunia, has helped secure nearly 3,000 people displaced by clashes involving CODECO, the CRP and Congolese forces.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/MONUSCO%27s_Nepalese_peacekeepers%27_female_engagement_team_in_Gina_DRC_6_JUILLET_2022.jpg/960px-MONUSCO%27s_Nepalese_peacekeepers%27_female_engagement_team_in_Gina_DRC_6_JUILLET_2022.jpg",
+   "alt": "MONUSCO Nepalese peacekeepers in Gina, Ituri (file photograph)",
+   "cap": "MONUSCO Nepalese peacekeepers in Gina, Ituri (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "GINA \u2014 Nepalese peacekeepers with MONUSCO, the United Nations mission in the Democratic Republic of Congo, have strengthened their protection measures in Gina, about 30 kilometers from Bunia in Ituri Province, the mission reported Thursday.",
+    "Their deterrent presence, maintained around the clock, has helped secure nearly 3,000 civilians who fled armed violence between armed groups, as well as clashes between some of those groups and the Armed Forces of the Democratic Republic of Congo, the FARDC.",
+    "The deployment comes amid a worrying security situation, particularly tensions involving the CODECO and CRP armed groups. At the beginning of this week, peacekeepers continued security operations day and night, paying particular attention to displaced persons and the most vulnerable.",
+    "For Congolese families in Houston with relatives in Ituri, Thursday's report is both a shield and a measure of the danger: nearly 3,000 people are sleeping under United Nations guard in one town because home, for now, is not safe."
+   ],
+   "src": "Reporting summarized from MONUSCO via ReliefWeb, published Dec. 17, 2026.",
+   "url": "https://reliefweb.int/report/democratic-republic-congo/ituri-gina-monusco-peacekeepers-mobilized-day-and-night-protect-nearly-3000-civilians",
+   "audio": "https://audio.yeepost.com/monuscogina3000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monuscogina3000.mp3"
+  },
+  "houstonairport4pct": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 AIRPORTS \u00b7 WORKERS",
+   "title": "Four Percent at the Airport Counter: Houston Lets IAH and Hobby Vendors Charge More to Pay $20 an Hour",
+   "dek": "City Council voted unanimously Wednesday to allow a 4 percent recovery fee and lift price caps on some food and drinks at Bush and Hobby airports, writing a $20 hourly wage into concession contracts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Aerial_view_of_George_Bush_Intercontinental_Airport_%28IAH%29_-_Houston%2C_TX_%2854984753271%29.jpg/960px-Aerial_view_of_George_Bush_Intercontinental_Airport_%28IAH%29_-_Houston%2C_TX_%2854984753271%29.jpg",
+   "alt": "Aerial view of George Bush Intercontinental Airport in Houston (file photograph)",
+   "cap": "Aerial view of George Bush Intercontinental Airport in Houston (file photograph). Photo: ajay_suresh, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 Travelers buying food or shopping at George Bush Intercontinental Airport and William P. Hobby Airport could pay more under a deal Houston City Council approved Wednesday. The council voted unanimously to allow a 4 percent recovery fee and lift price caps on some food and drinks.",
+    "The additional revenue is intended to help operators pay a $20 hourly minimum wage, which Mayor John Whitmire set in an August 12 executive order. Wednesday's changes write that wage into the city's concession agreements with food, beverage and retail operators and with airport rental car companies.",
+    "The deal also extends airport concession agreements by three years. The new fee must be posted on appropriate signage and listed separately on receipts, and council approved the item without discussion. Price caps that used to hold items to a 15 percent premium above street prices are lifted on some categories.",
+    "For Houston's diaspora families flying home for Christmas \u2014 and for the many immigrant workers who staff the airport counters \u2014 Wednesday's vote ties the two sides of the receipt together: a higher price at the till, and a $20 floor under the person behind it."
+   ],
+   "src": "Reporting summarized from ABC13 Houston and Houston Chronicle reporting via Houston Standard and WeHouston, Dec. 16-17, 2026.",
+   "url": "https://houstonstandard.com/story/2026-12-16-houston-airport-concessions-wages-recovery-fee",
+   "audio": "https://audio.yeepost.com/houstonairport4pct.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonairport4pct.mp3"
+  },
+  "innossbzando1": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 CONGO CHARTS",
+   "title": "'ZANDO' at No. 1: Innoss'B Leads DR Congo's Top 10 Tonight, Fally Ipupa Holds the Next Two Places",
+   "dek": "The live Muzey Top 10 for DR Congo, updated early Thursday West Africa Time, puts Innoss'B's 'ZANDO' first, followed by Fally Ipupa's 'Kitamata' and 'Delirium.'",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Concert_Stage_Setup%2C_Ghana.jpg/960px-Concert_Stage_Setup%2C_Ghana.jpg",
+   "alt": "A concert stage set up in Ghana (file photograph)",
+   "cap": "A concert stage set up in Ghana (file photograph). Photo: Fanti Salms, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 'ZANDO' by Innoss'B is No. 1 on the live Muzey Top 10 for DR Congo tonight, in a chart ordered by listener votes in the Muzey app and updated at 6:43 a.m. West Africa Time on Thursday.",
+    "Behind him, Fally Ipupa holds the next two places: 'Kitamata' at No. 2 and 'Delirium' at No. 3 \u2014 the Eagle filling the podium behind the young star, in the same week Fally's 'Associ\u00e9' topped the rumba chart across both Congos.",
+    "The order changes as votes land, and the chart is a snapshot of this morning's listening, not a sales tally. But the shape of it tells December's story in Congolese music: a new generation in front, and the man who just closed twenty years at the top still holding the places behind.",
+    "For Houston's Congolese dance floors heading into Christmas week, tonight's Top 10 is the playlist argument in miniature \u2014 Innoss'B first, Fally everywhere else."
+   ],
+   "src": "Reporting summarized from the Muzey live Top 10 chart for DR Congo, updated Dec. 17, 2026, 06:43 WAT.",
+   "url": "https://muzey.cc/charts/dr-congo/",
+   "audio": "https://audio.yeepost.com/innossbzando1.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/innossbzando1.mp3"
+  },
+  "alabamamapvacated": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 VOTING RIGHTS \u00b7 ALABAMA",
+   "title": "Two Districts to One, and No Explanation: The Supreme Court Throws Out the Ruling That Alabama's Map Discriminated",
+   "dek": "The justices vacated a lower court's finding that Alabama's congressional map intentionally diluted Black voting power, without deciding whether that finding was right. Justice Jackson dissented, calling the move gratuitous.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Alabama_State_Capitol%2C_Montgomery%2C_South_view_20160713_1.jpg/960px-Alabama_State_Capitol%2C_Montgomery%2C_South_view_20160713_1.jpg",
+   "alt": "The Alabama State Capitol in Montgomery (file photograph)",
+   "cap": "The Alabama State Capitol in Montgomery (file photograph). Photo: DXR, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 The Supreme Court on Wednesday tossed out a lower court decision that found an Alabama congressional map intentionally diluted the voting power of Black citizens, the latest action in a long-running voting rights dispute, the Associated Press reported.",
+    "The justices vacated the three-judge panel's decision without explanation and sent the case back to lower courts without deciding whether the racial discrimination decision was right or wrong. Justice Ketanji Brown Jackson dissented, saying the ruling expired on its own after the midterms, so the court did not have to toss it out.",
+    "The map, approved by the Republican-led Legislature in 2023, dropped the number of districts where Black voters form a majority or near-majority from two to one of the state's seven U.S. House districts. The court had already allowed the map to be used in November's midterm elections, and even under the redrawn lines, Democratic Representative Shomari Figures, who is Black, won reelection.",
+    "Alabama Attorney General Steve Marshall welcomed the decision, while the National Redistricting Foundation, representing plaintiffs including Black voters, vowed to keep fighting as the litigation returns to the lower court \u2014 leaving the map for 2028 unsettled."
+   ],
+   "src": "Reporting summarized from Reuters and Associated Press reporting, Dec. 16, 2026.",
+   "url": "https://www.reuters.com/world/us-supreme-court-throws-out-ruling-against-alabama-republicans-voting-map-fight-2026-12-16/",
+   "audio": "https://audio.yeepost.com/alabamamapvacated.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/alabamamapvacated.mp3"
+  },
+  "ndaa205216third": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS \u00b7 DEFENSE",
+   "title": "205 to 216, a Third Time: The House Rejects the $1.15 Trillion Defense Bill and a 65-Year Streak Hangs",
+   "dek": "Speaker Johnson's last-ditch fast-track vote failed Wednesday night, with 15 Republicans voting no and only four Democrats voting yes. Hopes now rest with the Senate.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Capitol_at_Dusk.JPG/960px-Capitol_at_Dusk.JPG",
+   "alt": "The United States Capitol at dusk (file photograph)",
+   "cap": "The United States Capitol at dusk (file photograph). Photo: Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 The House on Wednesday night rejected the $1.15 trillion annual defense policy bill for a third time, voting 205 to 216 against the National Defense Authorization Act. Only four Democrats voted for the bill, while 15 Republicans broke ranks to vote against it.",
+    "Speaker Mike Johnson brought the bill to the floor under suspension of the rules, a fast-track procedure that requires a two-thirds majority to pass. The Hill described the vote as Johnson's last effort to get the bill through the chamber, after two earlier failures: a combined defense and surveillance rule that lost 197 to 224 on December 10, and a standalone rule that lost 212 to 216 on December 15.",
+    "The measure includes a 5 to 6 percent pay raise for service members and export controls on advanced artificial-intelligence chips, and would authorize funding for the Golden Dome missile defense program and new Trump-class battleships. Democrats largely opposed authorizing record Pentagon funding without restrictions on the president's power to continue waging war with Iran.",
+    "Attention now turns to the Senate, which is working on its own version. Johnson has told House members to be ready to work through Christmas and New Year if necessary, on 72 hours' notice, until the new Congress convenes on January 3. If no bill passes, it would be the first failure in 65 years."
+   ],
+   "src": "Reporting summarized from The New York Times, The Hill and Washington Examiner reporting, Dec. 16-17, 2026.",
+   "url": "https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/",
+   "audio": "https://audio.yeepost.com/ndaa205216third.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ndaa205216third.mp3"
+  },
+  "foxpollcompromise67": {
+   "time": "1:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 1:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 FOX NEWS POLL",
+   "title": "67 Percent Want Compromise, 59 Percent Expect Gridlock: America Ends the Year Frustrated, Fox News Poll Finds",
+   "dek": "Voters want leaders to compromise by more than two to one, yet expect congressional gridlock next year \u2014 and worry that homeownership is out of reach for young people.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/12-07-13-washington-by-RalfR-08.jpg/960px-12-07-13-washington-by-RalfR-08.jpg",
+   "alt": "Washington, D.C. (file photograph)",
+   "cap": "Washington, D.C. (file photograph). Photo: Ralf Roletschek, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 Voters end the year frustrated with the economy, worried homeownership is out of reach for young people, and skeptical Washington will bridge its partisan divide, according to a Fox News Poll released Wednesday.",
+    "By a more than two-to-one margin, voters want political leaders in Washington to compromise on key issues, 67 percent, rather than fight for their ideas, 31 percent. Yet they do not think lawmakers will deliver: 59 percent expect congressional gridlock next year, while 40 percent anticipate cooperation.",
+    "Majorities of Democrats, 66 percent, Republicans, 63 percent, and independents, 80 percent, favor compromise, but their expectations diverge. Most Republicans, 73 percent, and independents, 60 percent, expect gridlock, while a slim majority of Democrats, 53 percent, expect compromise.",
+    "The survey of 1,001 registered voters was conducted December 11 to 14 under the direction of Beacon Research and Shaw and Company Research, with a margin of sampling error of plus or minus 3 percentage points. For diaspora families watching Washington from Houston, the poll's message is the gap itself: a country asking for deals, and expecting a fight."
+   ],
+   "src": "Reporting summarized from the Fox News Poll, conducted Dec. 11-14, 2026, and released Dec. 16, 2026.",
+   "url": "https://foxnews.com/politics/fox-news-poll-voters-want-leaders-compromise-expect-gridlock",
+   "audio": "https://audio.yeepost.com/foxpollcompromise67.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/foxpollcompromise67.mp3"
+  },
   "epsteinvetooverride": {
    "time": "12:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 12:00 AM CST",
@@ -43592,6 +43748,12 @@
  },
  "lists": {
   "top": [
+   "monuscogina3000",
+   "houstonairport4pct",
+   "innossbzando1",
+   "alabamamapvacated",
+   "ndaa205216third",
+   "foxpollcompromise67",
    "epsteinvetooverride",
    "berkoghana10yr",
    "somaliaclosedlist167",
@@ -45217,6 +45379,9 @@
    "scotus"
   ],
   "politics": [
+   "foxpollcompromise67",
+   "ndaa205216third",
+   "alabamamapvacated",
    "epsteinvetooverride",
    "newsom166commute",
    "fisajohnsonjeffries",
@@ -45821,6 +45986,7 @@
    "ford"
   ],
   "houston": [
+   "houstonairport4pct",
    "houstoncoldfront62",
    "upperkirbybank",
    "baytownverdict",
@@ -46094,6 +46260,7 @@
    "foofighters"
   ],
   "world": [
+   "monuscogina3000",
    "somaliaclosedlist167",
    "israelun4nepal",
    "denmarksomali6yr",
@@ -46710,6 +46877,7 @@
    "rtxspark"
   ],
   "culture": [
+   "innossbzando1",
    "fallyassocierumba",
    "alisiddiqempire",
    "diasporareturnhome",
@@ -48558,6 +48726,12 @@
   "somaliaclosedlist167": 1,
   "africa9slots2030": 1,
   "houstoncoldfront62": 1,
-  "stateshaltai": 1
+  "stateshaltai": 1,
+  "monuscogina3000": 1,
+  "houstonairport4pct": 1,
+  "innossbzando1": 1,
+  "alabamamapvacated": 1,
+  "ndaa205216third": 1,
+  "foxpollcompromise67": 1
  }
 }
