@@ -1,5 +1,182 @@
 {
  "articles": {
+  "c64cencoeccdialogue": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIALOGUE \u00b7 OPPOSITION",
+   "title": "No Dialogue Without the Churches: Congo's C64 Coalition Holds Its Line Against Tshisekedi's Call",
+   "dek": "Signed by figures including Martin Fayulu, Mo\u00efse Katumbi and Augustin Matata Ponyo, the Coalition Article 64 says it will join a national dialogue only under CENCO-ECC mediation \u2014 and rejects any extension of the presidential mandate beyond 2028.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Sergio_Mattarella_F%C3%A9lix_Tshisekedi_al_Quirinale_2021_%285%29.jpg/960px-Sergio_Mattarella_F%C3%A9lix_Tshisekedi_al_Quirinale_2021_%285%29.jpg",
+   "alt": "President F\u00e9lix Tshisekedi with Italy's President Sergio Mattarella in Rome in 2021 (file photograph)",
+   "cap": "President F\u00e9lix Tshisekedi with Italy's President Sergio Mattarella in Rome in 2021 (file photograph). Photo: Presidenza della Repubblica, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 Despite a renewed appeal from President F\u00e9lix Tshisekedi to political forces still hesitating to join the national dialogue process, the Coalition Article 64 (C64) is maintaining its reservations and repeating its demand for an inclusive dialogue mediated by the National Episcopal Conference of Congo (CENCO) and the Church of Christ in Congo (ECC), Depeche.cd reported Thursday.",
+    "The coalition's document, signed notably by Martin Fayulu, Mo\u00efse Katumbi and Augustin Matata Ponyo, demands a commitment from Tshisekedi against a third term and rejects any prolongation of the presidential mandate beyond its 2028 deadline.",
+    "The standoff leaves the dialogue's shape unresolved: the presidency is inviting holdouts in, while the C64 insists the churches \u2014 not the presidency \u2014 must hold the mediation. For Congolese at home and in the diaspora, the question is whether talks begin at all before the constitutional argument hardens further."
+   ],
+   "src": "Reporting summarized from Depeche.cd reporting from Kinshasa, Dec. 17, 2026.",
+   "url": "https://www.congojournal.com/articles/18118/dialogue-national-malgre-lappel-renouvele-de-tshisekedi-la-c64-campe-sur-sa-position-et-exige-une-mediation-cenco-ecc",
+   "audio": "https://audio.yeepost.com/c64cencoeccdialogue.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/c64cencoeccdialogue.mp3"
+  },
+  "hrwhaitians1373": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 DEPORTATIONS \u00b7 HAITI",
+   "title": "1,373 People, 17 Flights, Seven American Children: Deported Haitians Face Danger at Home, Rights Group Says",
+   "dek": "Human Rights Watch says Haitians deported from the United States since Temporary Protected Status ended in late July face serious risks to their lives and safety \u2014 and is asking Congress to restore the protection.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/International_Airport_Cap_Haitien_%288070547595%29.jpg/960px-International_Airport_Cap_Haitien_%288070547595%29.jpg",
+   "alt": "Cap-Ha\u00eftien International Airport in Haiti (file photograph)",
+   "cap": "Cap-Ha\u00eftien International Airport, where the deportation flights land (file photograph, 2012). Photo: Stefan Krasowski, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 Haitians deported to Haiti from the United States have faced serious risks to their lives and safety, Human Rights Watch said Wednesday.",
+    "As of December 10, U.S. authorities had operated 17 deportation flights to Cap-Ha\u00eftien since Temporary Protected Status (TPS) for Haitian nationals ended in late July. Figures from the International Organization for Migration and Haiti's National Migration Office put the total at 1,373 people: 1,206 men, 149 women and 18 children traveling with their families. At least seven of the children were U.S. citizens, and six held Canadian, Brazilian or Chilean citizenship.",
+    "Between October and early December, the organization remotely interviewed 23 deported people, including two women. 'The rights and lives of many Haitians deported by the United States are at risk,' said Nathalye Cotrino, its senior Americas researcher.",
+    "Given the widespread security and human rights risks facing people removed to Haiti, Human Rights Watch said the U.S. Congress should pass legislation to reinstate TPS for Haitians."
+   ],
+   "src": "Reporting summarized from Human Rights Watch, Dec. 16, 2026.",
+   "url": "https://www.hrw.org/news/2026/12/16/us-deported-haitians-struggle-to-survive",
+   "audio": "https://audio.yeepost.com/hrwhaitians1373.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hrwhaitians1373.mp3"
+  },
+  "fardcunitycommand": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 FARDC \u00b7 COMMAND",
+   "title": "'Unity of Command and Results': Tshisekedi Lays Down the Law to Three New Military Chiefs",
+   "dek": "Johnny Luboya Nkashama, Richard Boyombo Engeba and Christophe Adjanga Massambi, named on December 1, were received by the president on Wednesday and told to respect the chain of decision.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/703A0789.jpg/960px-703A0789.jpg",
+   "alt": "Female officers of the FARDC and Congolese police on parade in Goma in 2019 (file photograph)",
+   "cap": "Female officers of the FARDC and the Congolese police on parade in Goma in 2019 (file photograph). Photo: MONUSCO/Michael Ali, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix Tshisekedi received three recently named general officers of the Armed Forces of the Democratic Republic of Congo (FARDC) high command on Wednesday, insisting on unity of command, respect for the decision chain and an obligation of results in their new functions, Radio Okapi reported Thursday.",
+    "The three officers are Lieutenant-General Johnny Luboya Nkashama, chief of the president's military household; Brigadier General Richard Boyombo Engeba, chief of military intelligence; and Brigadier General Christophe Adjanga Massambi, commander of the first defense zone. All three were named on December 1 by presidential ordinances.",
+    "According to the presidential press, Tshisekedi, as supreme commander of the armed forces, reminded the new chiefs of the importance of a single chain of command \u2014 a message aimed at an army fighting on several fronts while its command is being reshuffled."
+   ],
+   "src": "Reporting summarized from Radio Okapi reporting from Kinshasa, Dec. 17, 2026.",
+   "url": "https://rooney-rdc.rooneykalumba.tech/articles/62440",
+   "audio": "https://audio.yeepost.com/fardcunitycommand.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fardcunitycommand.mp3"
+  },
+  "hrwethiopianroute": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Beirut",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 MIGRATION \u00b7 HUMAN RIGHTS",
+   "title": "Beaten in Djibouti, Tortured in Yemen, Shot at the Saudi Border: The Eastern Route's Toll on Ethiopians",
+   "dek": "A 65-page Human Rights Watch report says Ethiopian migrants face killings, torture, trafficking and unlawful expulsion in every country they cross \u2014 and that Saudi border guards still fire on them, children included.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Danakil_Desert_01.jpg/500px-Danakil_Desert_01.jpg",
+   "alt": "The Danakil Desert in northeastern Ethiopia (file photograph)",
+   "cap": "The Danakil Desert in northeastern Ethiopia, near Djibouti and the Gulf of Aden (file photograph). Photo: Atypeek DGN, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "BEIRUT \u2014 Ethiopian migrants and asylum seekers traveling the 'Eastern Route' to Saudi Arabia face killings, torture, trafficking, arbitrary detention or unlawful expulsion in every country they pass through, Human Rights Watch said in a report released Wednesday.",
+    "The 65-page report, ''I Lost So Much': Killings and Abuses of Ethiopian Migrants Across the Eastern Route,' documents abuse by traffickers and authorities in Djibouti, Yemen and Saudi Arabia, based on interviews with 40 Ethiopian migrants who traveled the route between 2024 and 2026. Saudi border guards have continued to fire on Ethiopians, including children, three years after the organization documented mass killings at the same border.",
+    "An estimated 110,000 people crossed into Yemen in 2025, 97 percent of them Ethiopian, and nearly as many entered in the first six months of 2026. Fourteen interviewees said Saudi authorities detained them for up to eight months without charge, legal representation or consular access.",
+    "'Ethiopians trying to reach Saudi Arabia are detained and beaten in Djibouti, tortured for ransom in Yemen, shot at the Saudi border, and pushed back across the Gulf of Aden,' said Nadia Hardman, the organization's senior adviser on refugee and migrant rights. Human Rights Watch called on Saudi Arabia, Yemen and Djibouti to end unlawful pushbacks and collective expulsions."
+   ],
+   "src": "Reporting summarized from Human Rights Watch and Addis Standard reporting, Dec. 16, 2026.",
+   "url": "https://addisstandard.com/ethiopian-migrants-abused-at-every-border-on-dangerous-route-to-saudi-arabia-hrw-says/",
+   "audio": "https://audio.yeepost.com/hrwethiopianroute.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hrwethiopianroute.mp3"
+  },
+  "houstonuhdhitrun": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 DOWNTOWN \u00b7 POLICE",
+   "title": "Killed on Main Street Over Buffalo Bayou: Police Hunt the Driver Who Fled Near UH-Downtown",
+   "dek": "A pedestrian in his 40s or 50s was found dead in the southbound lanes Wednesday evening after a white SUV struck him and fled, Houston police said. Surveillance video is under review.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jensen_Drive_%28Hill_Street%29_Bridge_over_Buffalo_Bayou%2C_Houston%2C_Texas_1310261106_%2810577188325%29.jpg/960px-Jensen_Drive_%28Hill_Street%29_Bridge_over_Buffalo_Bayou%2C_Houston%2C_Texas_1310261106_%2810577188325%29.jpg",
+   "alt": "A bridge over Buffalo Bayou in downtown Houston (file photograph)",
+   "cap": "A bridge over Buffalo Bayou in downtown Houston (file photograph). Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 A man was struck and killed by a vehicle on Main Street over Buffalo Bayou near the University of Houston-Downtown on Wednesday evening, and the driver fled, the Houston Police Department said.",
+    "Downtown patrol officers were dispatched to the 100 block of Main Street about 6:30 p.m. Officers and Houston Fire Department crews found the man in the southbound lanes; he was deceased at the scene. Police estimated he was in his 40s or 50s. FOX 26 Houston, citing police, reported the vehicle was a white SUV and that Main Street over Buffalo Bayou near the university was closed.",
+    "At a news conference Wednesday evening, Houston police said they are reviewing surveillance video of the incident. METRO said no bus or light-rail vehicle was involved and METRORail service was not affected. The investigation is ongoing, and police had not announced an arrest."
+   ],
+   "src": "Reporting summarized from Houston Police Department information reported by Houston Stringer, FOX 26 Houston and KHOU, Dec. 16\u201317, 2026.",
+   "url": "https://www.houstonstringer.com/2026/12/16/man-killed-in-hit-and-run-crash-near-university-of-houston-downtown/",
+   "audio": "https://audio.yeepost.com/houstonuhdhitrun.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonuhdhitrun.mp3"
+  },
+  "fallydoualamajestic": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Douala",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC \u00b7 RUMBA",
+   "title": "Tonight in Douala: Fally Ipupa's 'Masterclass' at Le Majestic Opens His Cameroon Stop",
+   "dek": "The Congolese star plays Douala on Thursday at the former CanalOlympia hall, with tickets from 10,000 FCFA, before the grand concert in Yaound\u00e9 on Sunday \u2014 then Abidjan at Christmas and Conakry on December 26.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Port_autonome_de_Douala_02.JPG/960px-Port_autonome_de_Douala_02.JPG",
+   "alt": "The port of Douala, Cameroon (file photograph)",
+   "cap": "Douala, Cameroon (file photograph of the port). Photo: Alessandro Aceri, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "DOUALA \u2014 Fally Ipupa has two dates with the Cameroonian public before Christmas: Douala this Thursday, December 17, at Le Majestic in Bessengue, the former CanalOlympia, then Yaound\u00e9 on Sunday, December 20, at the Palais des Congr\u00e8s.",
+    "The Douala date is billed on the Tikerama ticket platform as an 'exclusive masterclass,' with places starting at 10,000 FCFA; listings differ on the start time, 7 p.m. in some agendas and 8 p.m. in others, so ticket holders should confirm before traveling. Sales have been open since October 3 on Tikerama and Max it. The Yaound\u00e9 'grand concert live' is set for Sunday at 6 p.m.",
+    "The two Cameroon dates are part of the tour celebrating his twenty years of solo career, after two Stade de France nights on May 2 and 3 and the return to Brussels' ING Arena on December 11 and 12. After Cameroon comes Abidjan, on December 24 and 25 at the F\u00e9lix-Houphou\u00ebt-Boigny stadium, then Conakry on December 26."
+   ],
+   "src": "Reporting summarized from Nilmirum and Camer360 concert reporting, Dec. 16\u201317, 2026.",
+   "url": "https://www.nilmirum.fr/musique-concerts/fally-ipupa-douala-yaounde-concerts-42808",
+   "audio": "https://audio.yeepost.com/fallydoualamajestic.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fallydoualamajestic.mp3"
+  },
+  "eisenkotmoroccoreset": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Jerusalem",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 ISRAEL \u00b7 MOROCCO",
+   "title": "A Letter From the King of Morocco: Israel's New Government Tries to Reset Its Image",
+   "dek": "Days into Gadi Eisenkot's government, CNN reports, foreign ministers are welcoming the change \u2014 while the new cabinet has already approved more than 3,000 housing units across the West Bank.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Gadi_Eisenkot_2.jpg/960px-Gadi_Eisenkot_2.jpg",
+   "alt": "Gadi Eisenkot, Israel's new prime minister (file photograph, 2026)",
+   "cap": "Gadi Eisenkot, Israel's new prime minister (file photograph, June 2026). Photo: Yahav Trudler, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "JERUSALEM \u2014 The letter from the Moroccan king to Israel's new leader was bursting with praise. King Mohammed VI said Gadi Eisenkot, whose family came from Morocco, had risen to lead the country through 'hard work, merit, and a sense of service,' CNN reported Thursday.",
+    "Now, just days into Eisenkot's new government, the two sides are ready to take relations to the next level, with an upgrade of diplomatic relations in view. 'The message that ran like a thread through all of Lapid's dozens of conversations with foreign ministers \u2014 mainly from Europe \u2014 was that everyone welcomed the change of government in Israel,' an Israeli official told CNN.",
+    "The reset will be tested quickly: analysts say Israel will have to show positive changes on the West Bank, Syria, Lebanon, Iran and Gaza. Since taking office, Eisenkot's government has conducted multiple strikes in Gaza and Lebanon and approved more than 3,000 housing units across the West Bank, CNN reported."
+   ],
+   "src": "Reporting summarized from CNN reporting, Dec. 17, 2026.",
+   "url": "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/eisenkotmoroccoreset.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eisenkotmoroccoreset.mp3"
+  },
   "kibambecndhprotection": {
    "time": "7:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 7:00 AM CST",
@@ -1129,9 +1306,9 @@
    "kicker": "BREAKING \u00b7 U.S. POLITICS \u00b7 EPSTEIN FILES",
    "title": "Minutes Before Midnight: Trump Vetoes the Epstein Files Bill, and the House Votes Thursday to Override Him",
    "dek": "The veto message was read on the House floor just before the Epstein Files Transparency Act II would have become law on its own. Speaker Johnson says an override vote comes Thursday morning and is likely to pass.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/United_States_Capitol_-_east_side_at_night.jpg/960px-United_States_Capitol_-_east_side_at_night.jpg",
-   "alt": "The United States Capitol at night (file photograph)",
-   "cap": "The United States Capitol at night (file photograph). Photo: APK, CC BY-SA 4.0, via Wikimedia Commons.",
+   "img": "assets/epstein-veto-trump-white-house.jpg",
+   "alt": "President Donald J. Trump at the Reagan National Defense Forum",
+   "cap": "President Donald J. Trump at the Reagan National Defense Forum. Photo: The White House, public domain.",
    "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
    "body": [
     "WASHINGTON \u2014 President Donald Trump vetoed the Epstein Files Transparency Act II late Wednesday night, minutes before the bill would have become law at midnight without his signature. The House clerk read his veto message on the House floor, returning H.R. 185 without his approval and calling the measure unconstitutional.",
@@ -1142,7 +1319,10 @@
    "src": "Reporting summarized from CNN, Reuters, the Wall Street Journal and USA TODAY reporting, Dec. 16-17, 2026.",
    "url": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump?cid=external-feeds_iluminar_meta",
    "audio": "https://audio.yeepost.com/epsteinvetooverride.mp3",
-   "audio_fr": "https://audio.yeepost.com/fr/epsteinvetooverride.mp3"
+   "audio_fr": "https://audio.yeepost.com/fr/epsteinvetooverride.mp3",
+   "img2": "assets/epstein-veto-trump-closeup.jpg",
+   "alt2": "Close-up of President Donald J. Trump at the Reagan National Defense Forum",
+   "cap2": "President Donald J. Trump, close-up from the photograph above. Photo: The White House, public domain."
   },
   "berkoghana10yr": {
    "time": "12:00 AM CST",
@@ -44710,6 +44890,13 @@
  },
  "lists": {
   "top": [
+   "c64cencoeccdialogue",
+   "hrwhaitians1373",
+   "fardcunitycommand",
+   "hrwethiopianroute",
+   "houstonuhdhitrun",
+   "fallydoualamajestic",
+   "eisenkotmoroccoreset",
    "kibambecndhprotection",
    "muyayatv5legitimate",
    "huaweiuniversitiesdrc",
@@ -46378,6 +46565,7 @@
    "scotus"
   ],
   "politics": [
+   "hrwhaitians1373",
    "fisa702333",
    "foxpollcompromise67",
    "ndaa205216third",
@@ -46991,6 +47179,7 @@
    "ford"
   ],
   "houston": [
+   "houstonuhdhitrun",
    "houstonrent1497",
    "hisdmilesreforms",
    "houstonicesuit",
@@ -47268,6 +47457,10 @@
    "foofighters"
   ],
   "world": [
+   "eisenkotmoroccoreset",
+   "hrwethiopianroute",
+   "fardcunitycommand",
+   "c64cencoeccdialogue",
    "abediradcommand",
    "muyayatv5legitimate",
    "kibambecndhprotection",
@@ -47911,6 +48104,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fallydoualamajestic",
    "fallyconakrydec26",
    "kinshasakermessesban",
    "innossbzando1",
@@ -49805,6 +49999,13 @@
   "kinshasakermessesban": 1,
   "abediradcommand": 1,
   "fallyconakrydec26": 1,
-  "afdbnigeriasolar400": 1
+  "afdbnigeriasolar400": 1,
+  "c64cencoeccdialogue": 1,
+  "hrwhaitians1373": 1,
+  "fardcunitycommand": 1,
+  "hrwethiopianroute": 1,
+  "houstonuhdhitrun": 1,
+  "fallydoualamajestic": 1,
+  "eisenkotmoroccoreset": 1
  }
 }
