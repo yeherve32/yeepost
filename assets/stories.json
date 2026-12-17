@@ -1,5 +1,161 @@
 {
  "articles": {
+  "biaappealblocked": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION \u00b7 APPEALS",
+   "title": "Thirty Days, Not Ten: A Federal Court Blocks the Rule That Would Have Fast-Tracked Deportation Appeals",
+   "dek": "The rule was set to take effect Thursday, cutting most appeal deadlines from 30 days to 10 and making summary dismissal the standard. The court blocked its most significant parts the day it was to begin.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/E._Barrett_Prettyman_United_States_Court_House_-_Federal_Court.jpg/960px-E._Barrett_Prettyman_United_States_Court_House_-_Federal_Court.jpg",
+   "alt": "The E. Barrett Prettyman United States Court House in Washington (file photograph)",
+   "cap": "The E. Barrett Prettyman United States Court House in Washington (file photograph). Photo: Tony Webster, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 A federal court on Thursday blocked the most significant parts of a Trump administration rule that would have made it dramatically harder for people facing deportation to appeal their cases, the American Immigration Council announced. The changes had been set to take effect the same day, December 17.",
+    "Under the current system, a person can appeal an immigration judge's decision to the Board of Immigration Appeals. The blocked rule would have cut the time most people have to file that appeal from 30 days to just 10, and would have made it standard practice to dismiss most appeals without substantive review in all but a handful of hundreds of thousands of cases. For people held in detention, the groups that sued said, filing within ten days would have been nearly impossible.",
+    "The lawsuit, Amica Center for Immigrant Rights et al. v. Executive Office for Immigration Review et al., was filed in February 2026 by five legal-service organizations. A federal court had already blocked key provisions of an earlier version of the rule in March, finding the administration had unlawfully bypassed the required public-comment process; the administration issued a final rule on November 17 reinstating many of the same changes, and the coalition returned to court.",
+    "For Houston families with a loved one in immigration proceedings, the practical meaning is immediate: the 30-day appeal clock stays, and an appeal must still receive a meaningful review. The ruling is not the end of the case, but the faster, thinner process does not begin today."
+   ],
+   "src": "Reporting summarized from the American Immigration Council's account of the federal court ruling, Dec. 17, 2026.",
+   "url": "https://live-americanimmigrationcouncilorg.pantheonsite.io/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
+   "audio": "https://audio.yeepost.com/biaappealblocked.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/biaappealblocked.mp3"
+  },
+  "ebola6678fifty": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EBOLA \u00b7 ITURI",
+   "title": "One in Two: Congo's Ebola Death Toll Reaches 6,678, and Half of All Confirmed Cases Have Died",
+   "dek": "Health authorities announced Thursday 13,346 confirmed cases with a 50 percent nationwide fatality rate \u2014 Ituri alone accounts for 64.7 percent of cases, North Kivu's rate is 57.1 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Ebola_Virus_%282%29.jpg/960px-Ebola_Virus_%282%29.jpg",
+   "alt": "Ebola virus particles under a microscope (file photograph)",
+   "cap": "Ebola virus particles under a microscope (file photograph). Photo: NIAID, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 The death toll from the Democratic Republic of Congo's Ebola outbreak has risen to 6,678 out of 13,346 confirmed cases, health authorities announced Thursday, according to the Saudi Press Agency.",
+    "The National Institute of Public Health put the nationwide case-fatality rate at 50 percent \u2014 one death for every two confirmed cases. Ituri Province remains the epicenter, accounting for 64.7 percent of all cases, while North Kivu, the second-hardest-hit province, has a fatality rate of 57.1 percent.",
+    "The institute said the current outbreak is the largest and deadliest in the country's history, surpassing the epidemic that lasted from 2018 to 2020. A situation report released Tuesday, reported by Xinhua, had counted 13,278 confirmed cases and 6,635 deaths as of Sunday, across 69 health zones in eight provinces, with Ituri and North Kivu together accounting for 94.3 percent of infections.",
+    "That report blamed delayed diagnosis, limited access to care and insecurity for hampering containment, and cited shortages of supplies and equipment, limited treatment capacity, health-worker strikes and security threats against frontline personnel in North Kivu. The outbreak, caused by the Bundibugyo virus, was declared on May 15."
+   ],
+   "src": "Reporting summarized from Saudi Press Agency reporting of Congo's National Institute of Public Health announcement, Dec. 17, 2026, and Xinhua situation-report reporting.",
+   "url": "https://spa.gov.sa/en/N2756621",
+   "audio": "https://audio.yeepost.com/ebola6678fifty.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ebola6678fifty.mp3"
+  },
+  "eurwandamineschief": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Brussels",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 MINERALS \u00b7 EUROPEAN UNION",
+   "title": "Brussels Names the Traceability Chief: The EU Sanctions Rwanda's Mines Director Over Congo's Conflict Minerals",
+   "dek": "The European Union says minerals from M23-controlled sites in eastern Congo are smuggled into Rwanda, mixed with national production, and exported as Rwandan. Alice Uwase, who oversees that system, is now on its sanctions list.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/ASC_Leiden_-_Rwanda_2021_-_008_-_A_view_from_H%C3%B4tel_des_Mille_Collines_-_Kigali.jpg/960px-ASC_Leiden_-_Rwanda_2021_-_008_-_A_view_from_H%C3%B4tel_des_Mille_Collines_-_Kigali.jpg",
+   "alt": "A view over Kigali, Rwanda (file photograph)",
+   "cap": "A view over Kigali, Rwanda (file photograph). Photo: Gerard van de Bruinhorst, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "BRUSSELS \u2014 The European Union has placed Alice Uwase, director general of Rwanda's Mines, Petroleum and Gas Board, on its sanctions list over conflict minerals from eastern Democratic Republic of Congo, KivuMedia reported Thursday.",
+    "The board, known by its English initials RMB, regulates Rwanda's mining sector and answers for the traceability and certification of minerals leaving the country. In its official notice, the EU said minerals continue to be extracted at sites controlled by the M23 movement in eastern Congo and smuggled into Rwanda, benefiting both the armed group and the Rwandan economy. Once in Rwanda, the notice said, the conflict minerals are mixed with national production and enter supply chains as minerals of Rwandan origin.",
+    "Because Uwase supervises the sector and its traceability, Brussels concluded she profits from the armed conflict, instability and insecurity in Congo, notably through illicit exploitation or trade in natural resources. EU sanctions generally take the form of an asset freeze and travel restrictions; a listing is an administrative measure, not a court conviction. Neither Uwase nor Rwandan government spokeswoman Yolande Makolo had responded to Reuters requests for comment by Monday.",
+    "Kinshasa, Western governments and United Nations experts accuse Rwanda of backing the AFC/M23 alliance; Kigali rejects the accusation, while acknowledging security coordination with the movement and saying it acts in self-defense. The EU step follows American ones: Washington sanctioned Rwanda's defense ministry in October, and in June the U.S. Treasury targeted the Gasabo Gold refinery in Kigali, its two leaders and three Rwandan mining companies accused of moving gold from South Kivu."
+   ],
+   "src": "Reporting summarized from KivuMedia reporting of the European Union sanctions notice and Reuters reporting, Dec. 17, 2026.",
+   "url": "https://www.kivumedia.com/minerais-de-l-est-de-la-rdc-l-union-europeenne-sanctionne-la-directrice-de-l-office-rwandais-des-mines/",
+   "audio": "https://audio.yeepost.com/eurwandamineschief.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eurwandamineschief.mp3"
+  },
+  "beni1831cleanup": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Beni",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 BENI \u00b7 EBOLA JOBS",
+   "title": "1,831 Brooms Against the Virus: Beni Hires Ebola-Hit Families for Six Months of Paid Clean-Up Work",
+   "dek": "Sweeping roads, clearing drains and filling potholes: each worker will do 100 paid days over six months, in a city that has recorded 1,392 Ebola cases and 907 deaths \u2014 and that shut itself down in protest on Wednesday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Beni%2C_North_Kivu_Province%2C_DR_Congo-_Ongoing_road_works_on_the_Mbau-Kamango_road.jpg/960px-Beni%2C_North_Kivu_Province%2C_DR_Congo-_Ongoing_road_works_on_the_Mbau-Kamango_road.jpg",
+   "alt": "Road works in Beni, North Kivu Province (file photograph)",
+   "cap": "Road works in Beni, North Kivu Province (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "BENI \u2014 In Beni, in North Kivu, 1,831 people affected by the Ebola epidemic have been hired for six months of paid city clean-up work, KivuMedia reported Thursday.",
+    "Sweeping roads, clearing drains and filling potholes are the tasks, along with other road maintenance \u2014 labor-intensive public works that employ many hands rather than machines. Each of the 1,831 workers will put in 100 working days over the six months, said Jean-Claude Kasomo, provincial coordinator of the Star RDC project in North Kivu. The program has two aims, he said: preserve the livelihoods of households struck by the disease, and tie residents more closely to prevention by having them clean their own neighborhoods. Neither the pay per worker nor how the 1,831 were chosen was made public at the launch.",
+    "Star RDC, the Congolese government's stabilization and recovery project, is financed by a 250-million-dollar World Bank grant approved in December 2022, and says it wants to extend the works to 17 health zones of North Kivu.",
+    "The jobs start in a city under strain. Beni has recorded 1,392 Ebola cases and 907 deaths since the epidemic began, according to health authorities. On Wednesday, two days after the launch, citizen movements and youth organizations observed a dead-city day, accusing response leaders of a lack of transparency in spending and demanding an audit. On Monday, the launch day itself, more than a hundred response workers gathered at the Beni health-zone office to demand seven months of unpaid bonuses."
+   ],
+   "src": "Reporting summarized from KivuMedia reporting of the Star RDC launch in Beni, Dec. 17, 2026.",
+   "url": "https://www.kivumedia.com/nord-kivu-a-beni-1-831-personnes-touchees-par-ebola-employees-pour-six-mois-a-l-assainissement-de-la-ville/",
+   "audio": "https://audio.yeepost.com/beni1831cleanup.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beni1831cleanup.mp3"
+  },
+  "nigeria15601returned": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 MIGRATION \u00b7 NIGERIA",
+   "title": "15,601 Journeys Home: Nigeria Counts a Year of Migrant Returns \u2014 and 3.7 Million Displaced at Home",
+   "dek": "The IOM says it brought Nigerians home from 65 countries in 2026, including nearly 1,500 trafficking survivors. In the same briefing, it counted about 3.7 million internally displaced people in the north.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2013_airport_Ikeja_Lagos_Nigeria_12999337914.jpg/960px-2013_airport_Ikeja_Lagos_Nigeria_12999337914.jpg",
+   "alt": "The airport at Ikeja, Lagos, Nigeria (file photograph)",
+   "cap": "The airport at Ikeja, Lagos, Nigeria (file photograph). Photo: T. Obi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 The International Organization for Migration facilitated the return of 15,601 Nigerian migrants from 65 countries in 2026, its Nigeria chief of mission, Sharon Dimanche, announced at a Lagos press conference for International Migrants Day, The Gazelle News reported Thursday.",
+    "The returns ran through 455 movements, including 67 charter flights and five land movements, with Lagos and Kano as the main reception points. The European Union-supported program goes beyond transport, Dimanche said, to protection, psychosocial care, economic assistance and reintegration. Nearly 1,500 survivors of human trafficking and more than 100 unaccompanied children received specialized help. She said she had witnessed 121 Nigerians repatriated from Algiers arrive at Lagos airport on Monday.",
+    "Since 2017, the IOM has assisted 73,508 Nigerians to return voluntarily, 58,110 of them with at least one form of reintegration support. In 2026 alone, 17,235 people received reintegration assistance \u2014 nearly 12,000 of them economic support, more than 10,000 psychosocial services, and over 3,600 social or material help, with some receiving several kinds.",
+    "The same briefing carried the other half of Nigeria's migration story: about 3.7 million internally displaced people identified earlier in 2026 across the North-East, North-West and North-Central, about 2.4 million of them in the North-East alone. Dimanche welcomed Nigeria's revised National Migration Policy and urged more regular pathways abroad, fair recruitment, and reliable information so prospective workers can verify job offers before accepting them \u2014 the practical lesson Houston's Nigerian families pass to relatives weighing a journey."
+   ],
+   "src": "Reporting summarized from The Gazelle News reporting of the IOM Nigeria briefing in Lagos, Dec. 17, 2026.",
+   "url": "https://www.thegazellenews.com/3-7m-nigerians-displaced-15601-migrants-returned-in-2026-iom/",
+   "audio": "https://audio.yeepost.com/nigeria15601returned.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeria15601returned.mp3"
+  },
+  "bakolekinshasanoon": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "sports",
+   "kicker": "SPORTS \u00b7 BOXING \u00b7 BAKOLE",
+   "title": "Noon in Kinshasa: Bakole Comes Home Thursday After the Wilder Knockout \u2014 From a Scottish Village",
+   "dek": "The Congolese heavyweight is expected in the capital at midday, days after knocking out Deontay Wilder in Cardiff, with a presidential-palace reception ahead \u2014 and a new family home in Greengairs, near Airdrie.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Entrance_to_Airdrie_-_geograph.org.uk_-_6848912.jpg/960px-Entrance_to_Airdrie_-_geograph.org.uk_-_6848912.jpg",
+   "alt": "The entrance to Airdrie, Scotland, near Bakole's new village of Greengairs (file photograph)",
+   "cap": "The entrance to Airdrie, Scotland, near Bakole's new village of Greengairs (file photograph). Photo: Scott Cormie, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 Martin Bakole is expected in Kinshasa at noon on Thursday, Congolese reports said, returning home after his third-round knockout of former world champion Deontay Wilder in Cardiff on the night of December 11 to 12.",
+    "The homecoming carries an official welcome. Bakole and his trainer Billy Nelson have been invited to a reception at the Presidential Palace in Kinshasa later this week, where they will meet the president, the Daily Record reported. Two years ago, almost 500,000 people lined the capital's streets for a motorcade when he returned home.",
+    "The report adds the other address in the champion's life: Bakole has moved his family from Congo to Greengairs, a small Scottish village near Airdrie, in his bid for the world title. The Kananga-born heavyweight, described as an African sporting superstar, now trains from that quiet base between homecomings.",
+    "For Houston's Congolese diaspora, the picture is familiar and proud at once: a son of Kananga living in a Scottish village, knocking out an American former champion in Wales, and flying home to a capital waiting at noon."
+   ],
+   "src": "Reporting summarized from Congolese reporting of Bakole's expected Kinshasa arrival and Daily Record reporting via Dosy Diary, Dec. 16-17, 2026.",
+   "url": "https://dosydiary.com/story/boxer-martin-bakole-moves-from-congo-to-scottish-village-22dd6c",
+   "audio": "https://audio.yeepost.com/bakolekinshasanoon.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bakolekinshasanoon.mp3"
+  },
   "houstonicesuit": {
    "time": "2:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 2:00 AM CST",
@@ -43904,6 +44060,12 @@
  },
  "lists": {
   "top": [
+   "biaappealblocked",
+   "ebola6678fifty",
+   "eurwandamineschief",
+   "beni1831cleanup",
+   "nigeria15601returned",
+   "bakolekinshasanoon",
    "houstonicesuit",
    "congocobalt650",
    "sudantpsfeb16",
@@ -45880,6 +46042,7 @@
    "envoys"
   ],
   "business": [
+   "eurwandamineschief",
    "congocobalt650",
    "berkoghana10yr",
    "dashenezremit",
@@ -46425,6 +46588,10 @@
    "foofighters"
   ],
   "world": [
+   "nigeria15601returned",
+   "beni1831cleanup",
+   "ebola6678fifty",
+   "biaappealblocked",
    "gbadolite12days",
    "congodisplaced260k",
    "sudantpsfeb16",
@@ -46972,6 +47139,7 @@
    "world1"
   ],
   "sports": [
+   "bakolekinshasanoon",
    "africa9slots2030",
    "sundownslegacy",
    "rocketsknicks113",
@@ -48906,6 +49074,12 @@
   "sudantpsfeb16": 1,
   "congodisplaced260k": 1,
   "gbadolite12days": 1,
-  "fisa702333": 1
+  "fisa702333": 1,
+  "biaappealblocked": 1,
+  "ebola6678fifty": 1,
+  "eurwandamineschief": 1,
+  "beni1831cleanup": 1,
+  "nigeria15601returned": 1,
+  "bakolekinshasanoon": 1
  }
 }
