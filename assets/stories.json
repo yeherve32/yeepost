@@ -1,5 +1,161 @@
 {
  "articles": {
+  "bia10day": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION COURT \u00b7 APPEALS",
+   "title": "Ten Days, Not Thirty: The Immigration Appeal Clock Shrinks Tomorrow, and Houston Families Must Move First",
+   "dek": "Unless a federal judge acts overnight, most appeals of immigration-judge decisions issued on or after December 17 must be filed within 10 calendar days, down from 30. Asylum granted or denied on the merits keeps 30 days; much else does not.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/%22Sand_clock%22.JPG/960px-%22Sand_clock%22.JPG",
+   "alt": "Sand running through an hourglass (file photograph)",
+   "cap": "Sand running through an hourglass (file photograph). Photo: Arivumathi, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 The most important number in immigration court changes tomorrow. Unless a federal judge intervenes first, most appeals of immigration-judge decisions issued on or after Thursday, December 17 must be filed with the Board of Immigration Appeals within 10 calendar days, down from 30, together with the filing fee or a fee-waiver request, TR Immigration reported Wednesday afternoon.",
+    "As of Wednesday afternoon, no ruling had been reported on the bid to postpone the rule. U.S. District Judge Randolph D. Moss heard arguments on December 14 from five legal-service groups seeking to delay it. The Justice Department has pointed to a Board backlog that grew from 35,837 pending cases in fiscal 2017 to 325,774 in fiscal 2026; the final rule was published November 17 after 1,615 public comments.",
+    "The new clock is not the only tightening. A single Board member must summarily dismiss an appeal unless a majority of the Board's permanent members vote within 10 days to take the case up. And any issue not listed in the notice of appeal is treated as waived \u2014 left out at filing, lost for good.",
+    "One protection survives: asylum decisions decided on the merits keep the 30-day window set by federal law. But where asylum was barred on a technical ground \u2014 for example, missing the one-year filing deadline \u2014 the 10-day deadline still applies. For Houston families with a hearing this month, the practical instruction is blunt: do not wait for the decision to find a lawyer, gather documents, or prepare the fee. Ten days, counting weekends, is not a runway. It is a sprint. This is general information, not legal advice."
+   ],
+   "src": "Reporting summarized from TR Immigration's Dec. 16, 2026 report on the Board of Immigration Appeals rule and the pending federal court challenge.",
+   "url": "https://trimmigration.com/bia-10-day-appeal-deadline-takes-effect/",
+   "audio": "https://audio.yeepost.com/bia10day.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bia10day.mp3"
+  },
+  "tv5monde78": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA \u00b7 MEDIA",
+   "title": "Seventy-Eight Days of Silence: Congo Suspends TV5Monde Over a Report on the President's Family",
+   "dek": "The media regulator CSAC suspended the French-language broadcaster for 78 days, accusing it of false information after a report on a Belgian investigation touching President Tshisekedi's family \u2014 a report that also carried the prosecutor's denial and the family's rejection.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Fleuve_Congo_Kinshasa_9.JPG/960px-Fleuve_Congo_Kinshasa_9.JPG",
+   "alt": "The Congo River at Kinshasa (file photograph)",
+   "cap": "The Congo River at Kinshasa (file photograph). Photo: Serein, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "KINSHASA \u2014 A television channel went dark by decree on Wednesday. The Democratic Republic of Congo's media regulator, the Superior Council of Audiovisual and Communication, suspended French-language broadcaster TV5Monde for 78 days, accusing it of spreading false information, Reuters reported.",
+    "The suspension follows a report first aired Tuesday about a Belgian judicial investigation involving members of President F\u00e9lix Tshisekedi's family. The regulator accused the channel of broadcasting unverified information and of failing to give the people named an opportunity to respond.",
+    "The report at the center of the dispute cited the Belgian newspaper La Libre Belgique, which alleged that Belgian police seized some 446 million euros \u2014 about 477 million dollars \u2014 in cash, plus gold and diamonds, in October searches of properties linked to the president's family. The same TV5Monde report also cited Belgium's Federal Prosecutor's Office saying the allegations did not correspond to reality, and quoted the family's lawyer rejecting them. TV5Monde said its report was balanced.",
+    "In a separate statement Wednesday, Congo's government accused journalists, lawyers and networks working with Rwanda and its proxies of spreading false information to discredit Congolese authorities. For Congolese viewers in Houston who follow Kinshasa through French-language satellite channels, the practical fact is simple: one of the main windows on home is closed for nearly eleven weeks, and the argument over what it showed is now itself the story."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 16, 2026.",
+   "url": "https://www.reuters.com/business/media-telecom/congo-suspends-french-language-broadcaster-over-report-presidents-family-2026-12-16/",
+   "audio": "https://audio.yeepost.com/tv5monde78.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tv5monde78.mp3"
+  },
+  "austiniceplea": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Austin",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 AUSTIN \u00b7 ICE",
+   "title": "Shot in September, Sentenced to Time Served in December: The Austin Driver's Plea Ends the Criminal Case, Not the Deportation One",
+   "dek": "Wilber Rafael Garces Perez, 28, pleaded guilty Wednesday to simple assault of a federal officer and walked out with time served and no fine. His lawyer expects him to be transferred imminently into immigration custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Austin%2C_TX_skyline_2026.jpg/960px-Austin%2C_TX_skyline_2026.jpg",
+   "alt": "The Austin, Texas skyline (file photograph)",
+   "cap": "The Austin, Texas skyline (file photograph). Photo: Quintin Soloviev, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "AUSTIN \u2014 The criminal case ended Wednesday in a federal courtroom; the immigration case is only beginning. Wilber Rafael Garces Perez, 28, a Venezuelan delivery driver shot by an immigration officer during a September traffic stop, pleaded guilty to simple assault of a federal officer, a Class A misdemeanor, CNN reported from Associated Press coverage.",
+    "Judge Dustin Howell sentenced him to time served since September 20, with no fine \u2014 he has no means to pay \u2014 and no supervised release, citing the likelihood that he will be deported. His immigration attorney, Kate Lincoln-Goldfinch, said he will likely be transferred imminently into immigration custody.",
+    "Even his status in the country is disputed. His lawyers say he was allowed into the United States while seeking asylum and held a valid work permit; the Department of Homeland Security says the permit expired last year and a judge had ordered him removed. The shooting itself also remains contested: authorities allege he struck an officer with his side mirror and tried to drive into the officer after a high-speed chase, while Garces Perez said he was shot after a law-enforcement SUV struck his car and spun it. He later had surgery to remove the bullet. The officer who shot him was not wearing a body camera, and another officer turned his camera off during the pursuit, according to the report.",
+    "For Texas immigrant families, the sequence is the lesson: a misdemeanor plea and a judge's mercy in criminal court do not stop the separate machinery of removal. The two systems run on different tracks, and Wednesday only one of them closed."
+   ],
+   "src": "Reporting summarized from CNN carrying Associated Press reporting, Dec. 16, 2026.",
+   "url": "https://www.cnn.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/austiniceplea.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/austiniceplea.mp3"
+  },
+  "cuellar600k": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 TEXAS \u00b7 CONGRESS",
+   "title": "More Than $600,000 Through His Wife's Companies: The Ethics Panel Wants Cuellar Censured and Fined, but Found No Bribery",
+   "dek": "A House Ethics subcommittee found substantial reason to believe Rep. Henry Cuellar of Texas accepted impermissible gifts linked to Azerbaijan's state oil company and a Mexican bank. Sanctions, if any, fall to the next Congress.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Capitol_Dome_Washington_DC.jpg/960px-Capitol_Dome_Washington_DC.jpg",
+   "alt": "The dome of the United States Capitol in Washington (file photograph)",
+   "cap": "The dome of the United States Capitol in Washington (file photograph). Photo: Mary Ann Reitano, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 A Texas congressman's family consulting income became a formal ethics case on Wednesday. A House Ethics investigative subcommittee found substantial reason to believe Representative Henry Cuellar, a Texas Democrat, violated House rules and laws by accepting more than 600,000 dollars in impermissible gifts, paid as compensation to his wife from foreign entities, Reuters reported.",
+    "The panel recommended censure and a fine of more than 600,000 dollars, on four counts: three involving gift rules and conflicts of interest, and one for incomplete financial disclosure. The payments were linked to SOCAR, Azerbaijan's state oil company, and to Mexico's Banco Azteca, routed through consulting companies owned by his wife, Imelda Cuellar. Reported figures range from 626,390 to 628,390 dollars between 2014 and 2019.",
+    "Just as important is what the panel did not find: it did not find substantial evidence of federal bribery, meaning no quid pro quo was established. But it said Cuellar orchestrated elaborate schemes and created undisclosed conflicts of interest. Cuellar disputed the findings, saying the payments were for consulting services and pointing to the absence of a bribery finding.",
+    "There is not enough time left in this Congress to complete the adjudicatory process, so any sanctions fall to the 120th Congress in January, when Democrats take control of the House. For Texas voters, the case now sits in an unusual place: formally accused by his own chamber's investigators, not found to have taken a bribe, and judged by a Congress that has not yet been seated."
+   ],
+   "src": "Reporting summarized from Reuters and Associated Press reporting, Dec. 16, 2026; first listed by The New York Times Wednesday evening.",
+   "url": "https://www.reuters.com/world/house-ethics-committee-recommends-censure-democrat-cuellar-taking-foreign-2026-12-16/",
+   "audio": "https://audio.yeepost.com/cuellar600k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cuellar600k.mp3"
+  },
+  "airteltterrapay": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Dubai",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 REMITTANCES \u00b7 MOBILE MONEY",
+   "title": "One Wallet, Six Countries: Airtel Money and TerraPay Wire East and Southern Africa Together",
+   "dek": "Customers in Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya can now send mobile money across borders wallet-to-wallet, without agent channels. Fees and limits were not disclosed \u2014 the number diaspora senders will ask for first.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Buildings_in_Kigali_CBD%2C_Rwanda.jpg/960px-Buildings_in_Kigali_CBD%2C_Rwanda.jpg",
+   "alt": "Buildings in the central business district of Kigali, Rwanda (file photograph)",
+   "cap": "Buildings in the central business district of Kigali, Rwanda (file photograph). Photo: Schlawgclart, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "DUBAI \u2014 The phone in a market trader's pocket just became a cross-border bank branch in six countries. Airtel Money and TerraPay announced Wednesday the launch of cross-border mobile-money transfers across Uganda, Tanzania, Malawi, Zambia, Rwanda and Kenya, letting customers send and receive directly from their Airtel Money wallets without separate agent-based channels.",
+    "The service runs on TerraPay's Xend wallet-interoperability network, which covers 30 corridors through a single integration handling routing, clearing, settlement and compliance. The companies say Xend is designed to expand beyond Africa to Latin America, the Middle East and Asia. Airtel Money already operates in 13 markets.",
+    "The announcement leaned on the scale of the shift: digital wallets accounted for 56 percent of global e-commerce value and a third of in-store spending in 2025, according to Worldpay's 2026 report, cited in the release.",
+    "What the announcement did not disclose is what families in Houston will ask about first: the fees, the transfer limits and how long settlement takes. For a diaspora that already moves money home by phone, a wallet-to-wallet rail inside Africa matters most at the second hop \u2014 when money sent to Nairobi or Kigali needs to reach a relative across the next border. Whether this rail is cheaper than the agent on the corner is the question Wednesday's announcement leaves open."
+   ],
+   "src": "Reporting summarized from the Airtel Money and TerraPay announcement via PR Newswire, Dec. 16, 2026.",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261216io20834/airtel-money-partners-with-terrapay-to-simplify-cross-border-payments",
+   "audio": "https://audio.yeepost.com/airteltterrapay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/airteltterrapay.mp3"
+  },
+  "jag10000": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION COURT \u00b7 MILITARY JUDGES",
+   "title": "The Judges in Uniform: Military Lawyers Have Ordered More Than 10,000 Deportations From the Immigration Bench",
+   "dek": "About 90 JAG officers on six-month assignments decided more than 17,000 cases, ordering people to leave in 93 percent. One who granted relief in seven of nine cases says he was fired for it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aspiring_litigator_learns_military_law_with_the_Cav_140730-A-TK117-003.jpg/960px-Aspiring_litigator_learns_military_law_with_the_Cav_140730-A-TK117-003.jpg",
+   "alt": "A U.S. Army lawyer at work on military law (file photograph)",
+   "cap": "A U.S. Army lawyer at work on military law (file photograph). Photo: Sgt. Angel Turner, U.S. Army, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 Some of the judges deciding who stays in America now wear uniforms. Since October 2025, military attorneys \u2014 judge advocates, or JAGs \u2014 serving six-month assignments as temporary immigration judges have ordered deportations in more than 10,000 cases and denied asylum in more than 3,000, according to a War Horse investigation published Wednesday analyzing Executive Office for Immigration Review and Deportation Data Project records through the end of August.",
+    "Only about 90 JAGs served between October 2025 and late September 2026, yet they decided more than 17,000 cases. They ordered deportation in 62 percent of cases and voluntary departure in 31 percent \u2014 together ordering immigrants to leave in 93 percent of cases. That is close to the 94 percent for other judges appointed since 2025, and well above the 85 percent for judges appointed earlier. On asylum, JAGs denied about 67 percent of roughly 4,500 cases analyzed, against 51 percent for judges appointed before 2025; on the merits alone, they denied 94 percent.",
+    "The assignments were not random: military lawyers were disproportionately given detained cases, often heard remotely by video from detention centers, where respondents have the least access to lawyers and evidence.",
+    "One case has become the test of independence. Army Reserve Lieutenant Colonel Christopher Day, in the first group of JAG judges, was fired after deciding nine removal cases and granting relief in seven; in a whistleblower letter he alleged JAGs were threatened with removal for not denying relief in almost all cases. The immigration court agency said the department is hearing cases fairly, expeditiously and uniformly. For a Houston family walking into court this winter, Wednesday's numbers carry a practical warning: ask who is on the bench, and do not assume the robe means a civilian career judge."
+   ],
+   "src": "Reporting summarized from The War Horse investigation by Sonner Kehrt and Amy DiPierro, Dec. 16, 2026, analyzing EOIR and Deportation Data Project records.",
+   "url": "https://thewarhorse.org/trump-military-lawyers-immigration-judges-deportations/",
+   "audio": "https://audio.yeepost.com/jag10000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jag10000.mp3"
+  },
   "mutaruleruzizi": {
    "time": "6:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
@@ -42684,6 +42840,12 @@
  },
  "lists": {
   "top": [
+   "bia10day",
+   "tv5monde78",
+   "austiniceplea",
+   "cuellar600k",
+   "airteltterrapay",
+   "jag10000",
    "mutaruleruzizi",
    "sudantpsfeb15",
    "channelviewfireout",
@@ -44274,6 +44436,9 @@
    "scotus"
   ],
   "politics": [
+   "jag10000",
+   "cuellar600k",
+   "bia10day",
    "dvlotteryappeal",
    "sudantpsfeb15",
    "publicchargebond960",
@@ -44602,6 +44767,7 @@
    "envoys"
   ],
   "business": [
+   "airteltterrapay",
    "kenyaimf48",
    "nigeriag20trade100bn",
    "syscorestaurantdepot",
@@ -44867,6 +45033,7 @@
    "ford"
   ],
   "houston": [
+   "austiniceplea",
    "texaspucdatacenter",
    "channelviewfireout",
    "houstonrepairapproved",
@@ -45132,6 +45299,7 @@
    "foofighters"
   ],
   "world": [
+   "tv5monde78",
    "mutaruleruzizi",
    "easfstandbyforce",
    "wazalendosixconditions",
@@ -47545,6 +47713,12 @@
   "channelviewfireout": 1,
   "texaspucdatacenter": 1,
   "dvlotteryappeal": 1,
-  "kenyaimf48": 1
+  "kenyaimf48": 1,
+  "bia10day": 1,
+  "tv5monde78": 1,
+  "austiniceplea": 1,
+  "cuellar600k": 1,
+  "airteltterrapay": 1,
+  "jag10000": 1
  }
 }
