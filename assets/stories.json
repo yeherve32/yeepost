@@ -1,5 +1,107 @@
 {
  "articles": {
+  "alisiddiqempire": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "culture",
+   "kicker": "HOUSTON & TEXAS \u00b7 CULTURE \u00b7 COMEDY",
+   "title": "No Network, No Sitcom, an Arena: Ali Siddiq Built His Comedy Empire From Houston",
+   "dek": "The Defender Network profiled Houston's Ali Siddiq on Wednesday: three specials released this year, an NAACP Image Award for a self-released YouTube special, a Third Ward restaurant bought for his daughter, and a New Year's Eve homecoming in Sugar Land.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/ThirdWardshotgunshacks.JPG/960px-ThirdWardshotgunshacks.JPG",
+   "alt": "Shotgun houses in Houston's Third Ward (file photograph)",
+   "cap": "Shotgun houses in Houston's Third Ward (file photograph). Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 Ali Siddiq doesn't need a Hollywood sitcom, a blockbuster movie, or the blessing of an entertainment executive to fill an arena. That is how the Defender Network opened its Wednesday profile of the Houston comedian, and the year's record backs it: three specials released in 2026, the third, The Dog, premiered Sunday on his own YouTube channel.",
+    "Siddiq, 53, found comedy while serving six years in a Texas prison after a drug conviction at 19, and spent two decades as a club headliner before his multi-part Domino Effect series drew tens of millions of views free on YouTube. This year My Two Sons won the NAACP Image Award for Outstanding Variety Series or Special, the first independently produced YouTube comedy special to do so, and Rugged won three Webby Awards. His Custom Fit tour moved him into arenas, with Radio City Music Hall ahead in the spring, and he closes 2026 at home: New Year's Eve at Smart Financial Centre in Sugar Land, with Kam Patterson and Roy Wood Jr.",
+    "The business is the point. Siddiq owns his catalogue, produces other comics under Ali Siddiq Presents, and bought Rado Market, a restaurant in Houston's historically Black Third Ward, for his daughter. Houston is the home of the independent, home of the self grind, he told Essence. I have an independent mindset because I'm from an independent place, Houston.",
+    "For Houston's Black and diaspora creators watching from the southwest side to the Third Ward, Wednesday's profile is a map as much as a celebration: own the work, sell the room yourself, and let the specials be the commercials. The gates are still there. Siddiq just stopped asking them to open."
+   ],
+   "src": "Reporting summarized from the Defender Network profile, Dec. 16, 2026, and VIBE and Essence interviews.",
+   "url": "https://www.thehouston.org/news/letters-to-santa-movies-in-the-park-4-lake-houston-area-events-to-attend-this-weekend-dec-18-20",
+   "audio": "https://audio.yeepost.com/alisiddiqempire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/alisiddiqempire.mp3"
+  },
+  "dashenezremit": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Addis Ababa",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 REMITTANCES \u00b7 ETHIOPIA",
+   "title": "From an American Phone to an Ethiopian Account: Dashen Bank and EZRemit Open a New Money Road",
+   "dek": "Dashen Bank partnered with U.S.-based EZRemit to let Ethiopians in the United States send digital transfers directly to bank accounts across Ethiopia. The service launched December 15 at the Sheraton Addis.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Golden_opportunities_in_Ethiopia_%288757866414%29.jpg/960px-Golden_opportunities_in_Ethiopia_%288757866414%29.jpg",
+   "alt": "Ethiopia (file photograph)",
+   "cap": "Ethiopia (file photograph). Photo: DFID - UK Department for International Development, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "ADDIS ABABA \u2014 The money road between America and Ethiopia got a new lane this week. Dashen Bank has partnered with U.S.-based digital remittance provider EZRemit to let Ethiopians in the United States send money directly to accounts at Dashen Bank and other banks across Ethiopia, the companies announced Wednesday.",
+    "The service was officially launched December 15 at a ceremony at the Sheraton Addis Hotel. It combines EZRemit's international transfer network and digital payment technology with Dashen Bank's domestic banking infrastructure, so a transfer sent from an American phone can land in an Ethiopian bank account without a cash pickup line at the other end.",
+    "Dashen Bank CEO Asfaw Alemu said the partnership is intended to strengthen Ethiopia's financial connections with its diaspora and encourage remittances through formal financial channels. Money sent home by citizens abroad remains an important source of foreign currency for Ethiopia, and every formal channel competes with the informal ones families have used for years on trust and speed.",
+    "For Ethiopian families in Houston, the test of the new road will be practical: the fee on a 200-dollar send, the exchange rate offered, and how fast the money is usable in Addis Ababa or beyond. The launch answers the first question, whether the road exists. The diaspora will answer the rest, one transfer at a time."
+   ],
+   "src": "Reporting summarized from Digital Economy Mag and Addis Herald reporting, Dec. 16, 2026.",
+   "url": "https://www.digitaleconomymag.com/2026/12/dashen-ank-partners-ezremit-to-expand-digital-remittance-services-in-ethiopia/",
+   "audio": "https://audio.yeepost.com/dashenezremit.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dashenezremit.mp3"
+  },
+  "epsteinvetomidnight": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 EPSTEIN FILES",
+   "title": "Hours Before Midnight: Trump Weighs Vetoing the Epstein Files Bill as It Nears Becoming Law",
+   "dek": "President Donald Trump is strongly considering vetoing legislation forcing the Justice Department to release more Jeffrey Epstein records, CNN reported Wednesday evening, hours before the bill becomes law at midnight without his action.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Capitol_Dome_%2827680172651%29.jpg/960px-Capitol_Dome_%2827680172651%29.jpg",
+   "alt": "The U.S. Capitol dome (file photograph)",
+   "cap": "The U.S. Capitol dome (file photograph). Photo: Tony Hisgett, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 The clock, not Congress, was deciding Wednesday night. President Donald Trump is strongly considering vetoing legislation aimed at forcing the Justice Department to release more records related to the investigation of Jeffrey Epstein, two sources familiar with the matter told CNN, hours before the bill is set to become law at midnight if he takes no action.",
+    "The bill passed the Republican-controlled Congress overwhelmingly earlier this month, according to the Republican lawmaker who spearheaded it. A veto would send it back to a Congress that voted for it by wide margins, and would put the president's name on stopping a release his own party's lawmakers demanded. Doing nothing lets it become law without his signature.",
+    "For families and survivors who have waited years for the records, Wednesday night's question is narrow and total: a signature, a veto, or silence at midnight. YEE Post will update this story when the deadline passes and the outcome is known."
+   ],
+   "src": "Reporting summarized from CNN reporting, Dec. 16, 2026.",
+   "url": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/epsteinvetomidnight.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/epsteinvetomidnight.mp3"
+  },
+  "fisajohnsonjeffries": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS \u00b7 SURVEILLANCE",
+   "title": "A Deal Minutes Before the Vote: Johnson and Jeffries Renew Spy Powers as Conservatives Revolt",
+   "dek": "Speaker Mike Johnson struck an eleventh-hour deal with Democratic leader Hakeem Jeffries to renew the controversial Section 702 surveillance program, CNN reported Wednesday night. It passed easily despite widespread Republican disgruntlement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/A_view_from_the_top_of_the_U.S._Capitol_Dome.jpg/960px-A_view_from_the_top_of_the_U.S._Capitol_Dome.jpg",
+   "alt": "A view from the top of the U.S. Capitol dome (file photograph)",
+   "cap": "A view from the top of the U.S. Capitol dome (file photograph). Photo: PLBechly, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 In one of his final acts in power, Speaker Mike Johnson struck an eleventh-hour deal with Democrats to renew a controversial government spying program that has infuriated the Republican base, capping a week of chaos for House Republicans, CNN reported Wednesday night.",
+    "Johnson's agreement with House Minority Leader Hakeem Jeffries came with almost no warning, just minutes before a late-night vote series many lawmakers believed would be their final for the year. The deal, renewing Section 702 of the Foreign Intelligence Surveillance Act, passed easily despite widespread Republican disgruntlement.",
+    "Section 702 lets the government collect communications of foreign targets abroad, and its critics in both parties warn that Americans' messages are swept in. For immigrant families in Houston who call, text and send money across borders every day, the program is not abstract: it is the legal frame around the wires their lives run on, renewed Wednesday night by a deal almost nobody saw coming."
+   ],
+   "src": "Reporting summarized from CNN reporting, Dec. 16, 2026.",
+   "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/fisajohnsonjeffries.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fisajohnsonjeffries.mp3"
+  },
   "fortbendmosques": {
    "time": "9:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
@@ -43178,6 +43280,10 @@
  },
  "lists": {
   "top": [
+   "alisiddiqempire",
+   "dashenezremit",
+   "epsteinvetomidnight",
+   "fisajohnsonjeffries",
    "fortbendmosques",
    "beniebolaprotest",
    "baytownverdict",
@@ -44787,6 +44893,8 @@
    "scotus"
   ],
   "politics": [
+   "fisajohnsonjeffries",
+   "epsteinvetomidnight",
    "jag10000",
    "cuellar600k",
    "bia10day",
@@ -45118,6 +45226,7 @@
    "envoys"
   ],
   "business": [
+   "dashenezremit",
    "tsmcbrazos226",
    "airteltterrapay",
    "kenyaimf48",
@@ -46266,6 +46375,7 @@
    "rtxspark"
   ],
   "culture": [
+   "alisiddiqempire",
    "diasporareturnhome",
    "mrezaisugardaddy",
    "innossbelengi",
@@ -48096,6 +48206,10 @@
   "baytownverdict": 1,
   "diasporareturnhome": 1,
   "somalia155libya": 1,
-  "upperkirbybank": 1
+  "upperkirbybank": 1,
+  "alisiddiqempire": 1,
+  "dashenezremit": 1,
+  "epsteinvetomidnight": 1,
+  "fisajohnsonjeffries": 1
  }
 }
