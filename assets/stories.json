@@ -1,5 +1,161 @@
 {
  "articles": {
+  "hisdbaileycap": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "'The Minute I Had the Authority, I Did': HISD's New Chief Lifts the Cap on Teacher Scores",
+   "dek": "Kasey Bailey's first act as acting superintendent removed a ceiling that could hold a teacher at 'progressing' even when the classroom score said 'proficient' \u2014 and those scores now help set pay.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Houston_Independent_School_District_offices_-_panoramio_-_Akil_Head.jpg/960px-Houston_Independent_School_District_offices_-_panoramio_-_Akil_Head.jpg",
+   "alt": "Houston Independent School District offices",
+   "cap": "The Houston Independent School District offices (file photograph). Photo: Akil Head, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 The first change Kasey Bailey made as Houston ISD's acting superintendent was aimed straight at teachers' paychecks. Bailey removed a cap that limited how high teachers could score on classroom observations in the district's evaluation system, a ceiling that could leave a teacher rated at the lower 'progressing' level even when the uncapped score would have qualified as 'proficient.'",
+    "'The minute I had the opportunity and authority to change that decision, I did,' Bailey told the Houston Chronicle editorial board, describing the move \u2014 made right after the Board of Managers appointed her on December 10 following Mike Miles' resignation \u2014 as a first-day gift to teachers and principals.",
+    "The stakes are concrete: observation scores feed a teacher's overall rating and, under HISD's Teacher Excellence System, performance-based pay that the district puts between $70,000 and $101,000 for returning teachers, based on effectiveness rather than seniority alone.",
+    "Bailey, an HISD educator since 2013, says she wants more input from educators, families and the elected trustees as the district moves back toward local control, and plans to restart union consultation meetings in January. She was scheduled to hold her first press conference as district leader Thursday afternoon. For diaspora families with children in HISD classrooms, the question now is whether the listening turns into lasting change."
+   ],
+   "src": "Reporting summarized from the Houston Chronicle editorial board interview as reported by Off the Kuff and WeHouston, and KPRC 2, Dec. 17, 2026.",
+   "url": "https://wehouston.org/news/2026/12/17/houston-isd-bailey-removes-observation-score-cap",
+   "audio": "https://audio.yeepost.com/hisdbaileycap.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdbaileycap.mp3"
+  },
+  "congonutrition303": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 HUMANITARIAN",
+   "title": "30.3 Million Hungry: Congo's Record Hunger Projection Reaches Far Beyond the War Zone",
+   "dek": "UN agencies project a record 30.3 million Congolese will face crisis-level hunger or worse in early 2027 \u2014 and a new nutrition alert names Sankuru, Lomami and the two Kasa\u00efs, provinces far from the eastern front.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Children_in_Kasai_Orientale%2C_DR_Congo%2C_washing_hands_using_a_low-tech_water_system_%288380385520%29.jpg/960px-Children_in_Kasai_Orientale%2C_DR_Congo%2C_washing_hands_using_a_low-tech_water_system_%288380385520%29.jpg",
+   "alt": "Children in Kasa\u00ef Oriental, DR Congo, washing hands at a low-tech water system",
+   "cap": "Children in Kasa\u00ef Oriental washing hands at a low-tech water system (file photograph). Photo: DFID \u2013 UK Department for International Development, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 The numbers describe a country where hunger is no longer only a war story. Four United Nations agencies \u2014 the FAO, the World Food Programme, UNICEF and the World Health Organization \u2014 project a record 30.3 million people in the Democratic Republic of Congo will face Crisis levels of acute food insecurity or worse between January and June 2027, up from 26.5 million in the first half of 2026.",
+    "Nearly 29 million people, almost a quarter of the population, already face Crisis or worse, including 3.6 million in Emergency, a figure expected to climb by nearly 600,000 to 4.2 million. The east remains hardest hit, with more than 11 million people in North Kivu, South Kivu and Ituri projected at Crisis or worse.",
+    "But the crisis reaches deep into the interior. A December 15 advocacy note from the Nutrition Cluster and UNICEF flagged a nutrition emergency in Sankuru, Lomami, Kasa\u00ef Oriental and Kasa\u00ef Central \u2014 provinces where disrupted farming, broken markets and low purchasing power, more than battle lines, are emptying plates. UNICEF estimates 5.2 million children under five will suffer wasting in 2026, with severe wasting rising 13 percent to 1.7 million children.",
+    "The agencies are calling for coordinated financing, protection of civilians and unimpeded humanitarian access. For Congolese families in Houston sending money home, the projection is a warning that remittances this season will be asked to cover not just school fees and rent, but food itself."
+   ],
+   "src": "Reporting summarized from the joint FAO/WFP/UNICEF/WHO IPC release and UNICEF's DR Congo appeal, and the Nutrition Cluster/UNICEF advocacy note of Dec. 15, 2026, via CGDC.",
+   "url": "https://www.unicef.org/appeals/drc",
+   "audio": "https://audio.yeepost.com/congonutrition303.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congonutrition303.mp3"
+  },
+  "channelviewflamesagain": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Channelview",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 EAST HARRIS COUNTY",
+   "title": "Declared Out, Then Seen Burning Again: Channelview Watches the Plant a Second Morning",
+   "dek": "Less than a day after LyondellBasell said Wednesday's six-hour fire was out, flames were spotted again at the Channelview complex Thursday \u2014 hot spots, the company says, with no offsite air impact.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/LyondellBasell_Houston_Refinery_-_3.jpg/960px-LyondellBasell_Houston_Refinery_-_3.jpg",
+   "alt": "LyondellBasell Houston refinery",
+   "cap": "A LyondellBasell refinery in Houston (file photograph; not the Channelview complex). Photo: Rifleman 82, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "CHANNELVIEW \u2014 The fire was declared out at 4:45 p.m. Wednesday. On Thursday morning, cameras spotted flames again at LyondellBasell's Channelview chemical complex along Sheldon Road, less than 24 hours after a six-hour blaze sent thick black smoke over east Harris County, triggered shelter-in-place advisories and forced nearby schools to keep students inside.",
+    "LyondellBasell said its internal emergency teams remained on site Thursday addressing hot spots, and warned residents they might see elevated flares, flame, smoke or hear a rumbling noise as part of normal safety processes. The company did not say whether the flames seen Thursday came from those hot spots or from routine flaring.",
+    "Air monitoring, the company said, continued to show no offsite impact, and no action was required from the surrounding community. Harris County Pollution Control took 52 readings Wednesday; six came back elevated, all in the yellow category, below the orange level of concern. The Environmental Protection Agency was conducting its own monitoring north of Highway 90.",
+    "No workers were injured. County officials believe quenching oil \u2014 used to cool the process that converts ethane into ethylene \u2014 fueled the fire, and the Harris County Fire Marshal's Office is investigating the origin and cause. For families in Channelview and east Houston, including diaspora households along the Ship Channel corridor, Thursday's question was simpler: when the plant says out, does out mean out?"
+   ],
+   "src": "Reporting summarized from KPRC 2 reporting on the LyondellBasell Channelview fire, Dec. 17, 2026, and company statements.",
+   "url": "https://feed.lakeconroe.com/2026/12/17/channelview-plant-flames-spotted-again-after-company-declared-fire-out/",
+   "audio": "https://audio.yeepost.com/channelviewflamesagain.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/channelviewflamesagain.mp3"
+  },
+  "olamideybnlempire": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC BUSINESS",
+   "title": "Building Something That Outlasts Him: Olamide's YBNL Empire, Fourteen Years On",
+   "dek": "From discovering Afrobeats superstars to owning the rights, Olamide tells Forbes Africa the real business is converting attention into sustainable revenue \u2014 as YBNL prepares its December 18 reunion.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Olamide_Live_In_Concert_%282014%29.jpg",
+   "alt": "Olamide performing live in concert in 2014",
+   "cap": "Olamide performing live in concert (file photograph, 2014). Photo: Ebronkers, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 Fourteen years after founding YBNL Nation in 2012, Olamide Gbenga Adedeji is thinking less like a rapper and more like an owner. In a Forbes Africa profile published Thursday, the Grammy-nominated artist \u2014 the first African rapper to pass one billion Spotify streams \u2014 describes expanding from talent discovery into intellectual property, live entertainment and visual art.",
+    "YBNL's alumni list reads like a generation of Afrobeats: Adekunle Gold, Fireboy DML, Asake, Lil Kesh, Young Jonn and Pheelz. His latest project, Time and Space, reportedly drew 37.9 million streams in two weeks \u2014 but Olamide insists streaming numbers alone do not determine profitability. Distribution, publishing rights, territories, subscription models and foreign exchange decide the economics.",
+    "'Streams are important, but the real business is how effectively you convert attention into sustainable revenue,' he says, pointing to YBNL's six-year joint venture with EMPIRE, the global music company that gives the label international distribution infrastructure.",
+    "On December 18, YBNL stages a reunion featuring Adekunle Gold, Lil Kesh, Fireboy DML, Young Jonn, Pheelz and DJ Enimoney \u2014 a celebration of the label's generations, and a statement of intent: 'The objective is to build a business that doesn't depend on one person carrying everything.' For Houston's Nigerian diaspora, it is the sound of home learning to own itself."
+   ],
+   "src": "Reporting summarized from Forbes Africa's profile of Olamide, Dec. 17, 2026.",
+   "url": "https://www.forbesafrica.com/current-affairs/2026/12/17/one-of-the-most-important-things-about-longevity-in-music-is-nigerian-rapper-olamide-on-building-a-music-empire",
+   "audio": "https://audio.yeepost.com/olamideybnlempire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/olamideybnlempire.mp3"
+  },
+  "nigeriamusic901": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 MUSIC",
+   "title": "From $39 Million to \u20a6901 Billion: Nigeria's Music Industry Repriced Itself in a Decade",
+   "dek": "A new intelligence report estimates Nigeria's music industry generated about $600 million in 2024 and could pass $1 billion by 2033 \u2014 if the ownership catches up with the sound.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Nightlife_at_Agege%2CLagos._01.jpg/960px-Nightlife_at_Agege%2CLagos._01.jpg",
+   "alt": "Nightlife in Agege, Lagos",
+   "cap": "Nightlife in Agege, Lagos (file photograph). Photo: Mir koks, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 A decade ago, PwC put Nigeria's formal music market at just $39 million. A new intelligence report, Basslines to Billions, from the National Council for Arts and Culture and RegalStone Capital now estimates the industry generated \u20a6901 billion \u2014 about $600 million \u2014 in 2024, with projections past \u20a61.5 trillion, over $1 billion, by 2033.",
+    "PwC's 2025-to-2029 outlook projects Nigeria will lead Africa's entertainment and media growth at 11.2 percent a year, outpacing Kenya at 7.1 percent and South Africa at 6.2 percent. The money is following the music: Universal Music Group bought a majority stake in Mavin Global, and Afreximbank raised its creative-economy commitment from $500 million to $2 billion for 2024 to 2027.",
+    "At December's Next Afrobeats Star Season 2 finale in Lagos, winner Elnayaan took home a prize package anchored by a \u20a6225 million recording deal, a car and a home \u2014 a measure of how far the local prize economy has come.",
+    "The caution, sounded at BusinessDay's Creative Entertainment Summit, is ownership: much of what Afrobeats built is still owned outside Africa, and clubs, lounges and transport operators across Nigeria play the music without paying for it. For diaspora investors in Houston watching the creative economy, the report's message is plain \u2014 the sound is already global; the question is who collects."
+   ],
+   "src": "Reporting summarized from SocietyNow on the NCAC/RegalStone Capital Basslines to Billions report and PwC outlooks, Dec. 17, 2026, and BusinessDay summit reporting.",
+   "url": "https://societynow.ng/from-39m-to-%e2%82%a6901b-how-nigerias-music-industry-repriced-itself-in-a-decade/",
+   "audio": "https://audio.yeepost.com/nigeriamusic901.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriamusic901.mp3"
+  },
+  "remahennessy": {
+   "time": "5:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "Rema, Global Partner: Hennessy Signs the Calm Down Star",
+   "dek": "The French cognac house names Rema its newest global partner, with a December campaign built around Very Special \u2014 another Afrobeats name turned into a global brand.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Rema_Performing_live_in_Boston_%28May_2025%29.jpg",
+   "alt": "Rema performing live in Boston in May 2025",
+   "cap": "Rema performing live in Boston, May 2025 (file photograph). Photo: Osaym, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 Rema says Hennessy was part of his story long before any contract showed up. Now the French cognac house is making it official, naming the Nigerian star its newest global partner in a deal that begins rolling out this December.",
+    "The campaign opens with a launch film and visual campaign built around Hennessy Very Special, the brand's V.S bottle \u2014 what the house calls the official beginning of its collaboration with the Mavin Global artist.",
+    "Hennessy, with a history stretching back more than 260 years and sales in over 150 countries, has built decades of cultural partnerships with artists across design, fashion, art and music. Signing one of Afrobeats' biggest exports puts the cognac maker where much of global listening is heading.",
+    "Rema's debut album Rave and Roses became the first album by an African artist to pass two billion streams on Spotify, powered largely by Calm Down. The Hennessy deal is the brand economy catching up with the streaming one \u2014 the same conversion of attention into ownership and income that Nigeria's music business is now measuring in hundreds of millions."
+   ],
+   "src": "Reporting summarized from DancehallMag on Rema's Hennessy global partnership, Dec. 17, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/17/news/rema-announced-as-hennessys-newest-global-partner.html",
+   "audio": "https://audio.yeepost.com/remahennessy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/remahennessy.mp3"
+  },
   "texaspopulation1988": {
    "time": "4:00 PM CST",
    "stamp": "Dec 17, 2026 \u00b7 4:00 PM CST",
@@ -46532,6 +46688,12 @@
  },
  "lists": {
   "top": [
+   "hisdbaileycap",
+   "congonutrition303",
+   "channelviewflamesagain",
+   "olamideybnlempire",
+   "nigeriamusic901",
+   "remahennessy",
    "texaspopulation1988",
    "kongocentralcensure",
    "hidalgofinalpaytoplay",
@@ -48604,6 +48766,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriamusic901",
    "nigeriarefineries51",
    "ngefacorruptionassets",
    "afreximfuel75",
@@ -48885,6 +49048,8 @@
    "ford"
   ],
   "houston": [
+   "channelviewflamesagain",
+   "hisdbaileycap",
    "hidalgofinalpaytoplay",
    "texaspopulation1988",
    "houstonmetrovoteapproved",
@@ -49172,6 +49337,7 @@
    "foofighters"
   ],
   "world": [
+   "congonutrition303",
    "ecowasid2027",
    "tanganyika175monusco",
    "kongocentralcensure",
@@ -49838,6 +50004,8 @@
    "rtxspark"
   ],
   "culture": [
+   "remahennessy",
+   "olamideybnlempire",
    "zandomarketaward",
    "melissadendisa",
    "ayrastarruma",
@@ -51798,6 +51966,12 @@
   "hidalgofinalpaytoplay": 1,
   "tanganyika175monusco": 1,
   "nigeriarefineries51": 1,
-  "ecowasid2027": 1
+  "ecowasid2027": 1,
+  "hisdbaileycap": 1,
+  "congonutrition303": 1,
+  "channelviewflamesagain": 1,
+  "olamideybnlempire": 1,
+  "nigeriamusic901": 1,
+  "remahennessy": 1
  }
 }
