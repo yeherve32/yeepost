@@ -1,5 +1,161 @@
 {
  "articles": {
+  "thirdcountry28000": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 DEPORTATIONS \u00b7 THIRD COUNTRIES",
+   "title": "Nearly 28,000 Sent to Countries That Are Not Theirs: Amnesty Names the Africans Removed to Sierra Leone",
+   "dek": "Amnesty International USA says Washington has agreements with at least 37 countries and has sent nearly 28,000 people to nations that are not their own \u2014 among them a Togolese, a Liberian and an Ivorian who had lived in America for more than 20 years.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20240128_amnesty_protest_plaza_de_espa%C3%B1a.jpg/960px-20240128_amnesty_protest_plaza_de_espa%C3%B1a.jpg",
+   "alt": "An Amnesty International protest (file photograph)",
+   "cap": "An Amnesty International protest (file photograph). Photo: Tim Adams, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 The United States has agreements with at least 37 countries for third-country removals and has sent nearly 28,000 people to countries that are not their country of origin, Amnesty International USA said Wednesday, in a new account of the practice.",
+    "Third-country removals send a person not home but to a different country \u2014 often, Amnesty said, without clear agreements or oversight, and even when the person has never been there, has no connections there and does not speak the language. In some cases, the organization said, the administration is paying other countries to take part; in others it is pressing them into complicity.",
+    "Amnesty named three Africans among those removed: Abalo Agba from Togo, Alfred Kamara from Liberia and Fatou Treori from C\u00f4te d'Ivoire. All three had been living in the United States for more than 20 years when they were forcibly removed to Sierra Leone, the organization said.",
+    "For Houston's African families, the practical point is the distance between a removal order and a destination: a person protected from return to one country can still be flown to another. Amnesty called the practice cruel and unlawful and urged an end to it; the administration has defended removals as necessary to its expulsion drive."
+   ],
+   "src": "Reporting summarized from Amnesty International USA's account of third-country removals, Dec. 16, 2026.",
+   "url": "https://www.amnestyusa.org/blog/why-we-need-to-end-third-country-removals/",
+   "audio": "https://audio.yeepost.com/thirdcountry28000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/thirdcountry28000.mp3"
+  },
+  "bazaibabeni": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Beni",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 BENI \u00b7 DISPLACED FAMILIES",
+   "title": "Jeudi-Solidarit\u00e9 in Beni: \u00c8ve Bazaiba Brings Reintegration Kits to Families the War Displaced",
+   "dek": "The social-affairs minister is expected Thursday at Beni's Arche de l'Alliance displaced site, then in Butembo and Lubero \u2014 the first stops of a national solidarity campaign that officially launches in North Kivu on Sunday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Beni_PHOTO_DU_DIMANCHE_15_MAI_2022.jpg/960px-Beni_PHOTO_DU_DIMANCHE_15_MAI_2022.jpg",
+   "alt": "Beni, North Kivu (file photograph)",
+   "cap": "Beni, North Kivu (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "BENI \u2014 \u00c8ve Bazaiba, Congo's minister of state for social affairs, humanitarian action and national solidarity, is expected in Beni and Butembo from Thursday, the North Kivu provincial government announced, according to Actu30 and KivuMedia.",
+    "The visit belongs to the National Solidarity Campaign for permanent social and humanitarian action, launched on August 27 by President F\u00e9lix-Antoine Tshisekedi Tshilombo. An official statement signed December 15 by the province's police vice-governor, divisional commissioner Louis Segond Karawa, said the mission will assist populations displaced by the war and put national-solidarity initiatives to work in the province.",
+    "The first activity is set for Thursday in Beni, at the Arche de l'Alliance displaced site. Called Jeudi-Solidarit\u00e9, it will hand social-reintegration kits to displaced households living at the site. The delegation also plans humanitarian assistance for war-displaced people settled in Butembo and in Lubero territory.",
+    "The campaign's official North Kivu launch is scheduled for Sunday, December 20. What the kits contain, how many households will receive them and what follows the launch were not stated in the announcement \u2014 the measures by which displaced families in Beni will judge whether solidarity outlasts the ceremony."
+   ],
+   "src": "Reporting summarized from Actu30 and KivuMedia reporting of the North Kivu provincial government's announcement, Dec. 16-17, 2026.",
+   "url": "https://www.kivumedia.com/sujet/beni/",
+   "audio": "https://audio.yeepost.com/bazaibabeni.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bazaibabeni.mp3"
+  },
+  "anzulunimuseveni": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Entebbe",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIPLOMACY \u00b7 UGANDA",
+   "title": "A Sealed Message in Entebbe: Tshisekedi's Envoy Anzuluni Carries the Eastern Congo File to Museveni",
+   "dek": "Regional-integration minister Floribert Anzuluni delivered a special presidential message whose contents were not disclosed, as Kinshasa presses its neighbors to turn diplomatic commitments into progress on the ground.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Brazilian_Photographer%2C_Entebbe%2C_Uganda_%2816877927999%29.jpg/960px-Brazilian_Photographer%2C_Entebbe%2C_Uganda_%2816877927999%29.jpg",
+   "alt": "Entebbe, Uganda (file photograph)",
+   "cap": "Entebbe, Uganda (file photograph). Photo: Rod Waddington, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "ENTEBBE \u2014 Floribert Anzuluni Isiloketshi, Congo's regional-integration minister and special envoy of President F\u00e9lix Tshisekedi, delivered a special presidential message to Uganda's President Yoweri Kaguta Museveni in Entebbe, Beto.cd and Actualit\u00e9.cd reported.",
+    "Received in audience by the Ugandan head of state, Tshisekedi's envoy reaffirmed Kinshasa's determination to consolidate regional cooperation against the security challenges affecting the Great Lakes region. The talks covered security and a durable settlement of the crisis in eastern Congo; the contents of the special message itself were not revealed.",
+    "Anzuluni pressed for better coordination among neighboring states so that diplomatic commitments become concrete advances on the ground. Kinshasa says it has concluded two protocols with FDLR components on voluntary surrender and disarmament, with demobilized fighters to be repatriated to Rwanda or relocated to a third country.",
+    "The Entebbe stop extends a regional tour that has already taken the envoy to Addis Ababa, Bujumbura and Tanzania with the same file: the disarmament of the FDLR and the application of the Washington agreement. What Museveni answered, beyond receiving the message, has not been made public."
+   ],
+   "src": "Reporting summarized from Beto.cd and Actualit\u00e9.cd reporting of the Entebbe meeting, Dec. 16-17, 2026.",
+   "url": "https://beto.cd/paix-dans-lest-de-la-rdc-floribert-anzuluni-remet-un-message-special-de-felix-tshisekedi-a-yoweri-museveni/",
+   "audio": "https://audio.yeepost.com/anzulunimuseveni.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/anzulunimuseveni.mp3"
+  },
+  "ngefacourt12": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 JUSTICE \u00b7 CORRUPTION",
+   "title": "Twelve Months to a Court That Can Take the Money Back: Ngefa Promises Congo an Economic Crimes Tribunal",
+   "dek": "Justice Minister Guillaume Ngefa says the specialized court and its prosecutor's office could work within a year \u2014 and that the law must change so a corruption conviction finally means the stolen funds return to the Treasury.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/2010_boulevard_du_30_juin_Kinshasa_4428896245.jpg/960px-2010_boulevard_du_30_juin_Kinshasa_4428896245.jpg",
+   "alt": "Boulevard du 30 Juin in Kinshasa (file photograph)",
+   "cap": "Boulevard du 30 Juin in Kinshasa (file photograph). Photo: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's Economic and Financial Criminal Tribunal and its prosecutor's office could be operational within twelve months, Minister of State for Justice Guillaume Ngefa Atondoko announced at a press briefing on anti-corruption reforms, Congolese outlets reported Thursday.",
+    "The specialized court would try financial offenses with career magistrates supported by experts from the financial administrations and economic-intelligence services \u2014 banking, tax, customs and intelligence skills the minister said such cases require. A steering committee is working on the installation, and Ngefa said he hopes to inaugurate its seat within about six months.",
+    "The tribunal is paired with a legal repair. Current law, the minister said, does not let the state directly recover diverted sums after a corruption conviction. The government intends to amend the 1959 code of criminal procedure \u2014 under the authorization Parliament granted this week \u2014 to build a mechanism for seizing, confiscating and recovering illicit assets, in line with Financial Action Task Force recommendations.",
+    "Ngefa also cited more than 57 instructions sent to prosecutors since he took office in August 2025, most of them for corruption, and talks with several countries on sharing confiscated assets held abroad. The people, he said, always keep a legitimate right of recovery \u2014 the promise the new court will be measured against."
+   ],
+   "src": "Reporting summarized from Focus Actu, Profondeur and DeskEco reporting of Justice Minister Guillaume Ngefa's briefing, Dec. 17, 2026.",
+   "url": "https://www.focus-actu.cd/2026/12/17/rdc-le-tribunal-penal-economique-et-financier-attendu-dans-les-12-mois/",
+   "audio": "https://audio.yeepost.com/ngefacourt12.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ngefacourt12.mp3"
+  },
+  "hisdmilesreforms": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS \u00b7 HISD",
+   "title": "Mike Miles Is Out, the Numbers Are Up: Houston Asks Whether the School Reforms Survive Local Control",
+   "dek": "D- and F-rated campuses fell from 120 to 13 under the state-appointed superintendent, and Houston students now meet or beat the state average on 13 of 20 assessments. The elected board returning early next year can change almost all of it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Houston%2C_Tx._Downtown.jpg/960px-Houston%2C_Tx._Downtown.jpg",
+   "alt": "Downtown Houston (file photograph)",
+   "cap": "Downtown Houston (file photograph). Photo: Beniray, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 After three and a half years of sweeping change, Houston Independent School District superintendent Mike Miles has stepped down, as the state takeover of the district nears its end and a return to local control looms early next year, the Fordham Institute reported Thursday.",
+    "Miles cited the approaching end of the state intervention as the right time to move on, while the state-appointed board of managers prepares to hand control back to the elected board. The record he leaves is the argument: D- and F-rated campuses fell from 120 in 2023 to 13 in 2026, A-rated campuses more than doubled from 36 to 92, and Houston students now meet or exceed the state average on 13 of 20 Texas assessments after trailing on every exam.",
+    "The district also reports retaining 90 percent of its top-rated teachers against 20 percent of its lowest-rated, while paying most top performers at least 80,000 dollars a year. Against that stand the costs critics cite: teacher turnover at double the state average, enrollment down more than 30,000 students, and a loss of community trust underscored by voters rejecting a 4.4-billion-dollar bond in 2024.",
+    "For Houston families \u2014 including the diaspora parents whose children fill these classrooms \u2014 the question is now practical. The New Education System, the library conversions and the AI-powered Future 2 model can all be altered by the next superintendent or the elected board. The gains are on paper; whether they survive the handover is the school story of the coming year."
+   ],
+   "src": "Reporting summarized from the Fordham Institute's analysis of Houston ISD after Superintendent Mike Miles's departure, Dec. 17, 2026.",
+   "url": "https://fordhaminstitute.org/national/commentary/mike-miles-out-can-houstons-reforms-stick",
+   "audio": "https://audio.yeepost.com/hisdmilesreforms.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdmilesreforms.mp3"
+  },
+  "mobonga100k": {
+   "time": "4:00 AM CST",
+   "stamp": "Dec 17, 2026 \u00b7 4:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SUD-UBANGI \u00b7 PUBLIC MONEY",
+   "title": "A $100,000 Loan in the Governor's Own Hands: Sud-Ubangi's Mobonga Faces the Court of Accounts",
+   "dek": "Prosecutors say Governor Mich\u00e9e Mobonga Lobo personally received a loan meant for his province and repaid it outside the regular public-accounting circuit. The court has taken the case under advisement, with a provisional ruling expected within two weeks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/2013-02-23_12.30.12_Kinshasa_%288757839660%29.jpg/960px-2013-02-23_12.30.12_Kinshasa_%288757839660%29.jpg",
+   "alt": "Kinshasa (file photograph)",
+   "cap": "Kinshasa (file photograph). Photo: Antoine Moens de Hase, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 Mich\u00e9e Mobonga Lobo, governor of Sud-Ubangi, is before the Court of Accounts over alleged de facto management of public funds, in a case centered on a 100,000-dollar loan he is said to have personally received in the province's name, Actu30 and Beto.cd reported.",
+    "The court examined the case Wednesday, pitting the public prosecutor against the provincial executive chief. The file, registered as RGF/001/CCDM/2026/MMD, began with a denunciation by the president of the Sud-Ubangi provincial assembly after a parliamentary commission audited the provincial executive's administrative and financial management.",
+    "Prosecutors say the governor handled public money without the status or mandate of a public accountant: he allegedly received the 100,000 dollars directly from an economic operator, and the repayment \u2014 285 million Congolese francs \u2014 was then made in August 2024 by bank transfers from provincial and decentralized-entity accounts, outside the regular public-accounting circuit.",
+    "After the hearing, the Court of Accounts took the matter under advisement; a provisional ruling is expected within two weeks. The allegations remain allegations until the court rules \u2014 and they land the same week Kinshasa promises a specialized court to recover diverted public money."
+   ],
+   "src": "Reporting summarized from Actu30 and Beto.cd reporting of the Court of Accounts hearing, Dec. 16-17, 2026.",
+   "url": "https://www.peacerwandacongo.org/2026/12/sud-ubangi-un-emprunt-de-100-000.html",
+   "audio": "https://audio.yeepost.com/mobonga100k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mobonga100k.mp3"
+  },
   "biaappealblocked": {
    "time": "3:00 AM CST",
    "stamp": "Dec 17, 2026 \u00b7 3:00 AM CST",
@@ -44060,6 +44216,12 @@
  },
  "lists": {
   "top": [
+   "thirdcountry28000",
+   "bazaibabeni",
+   "anzulunimuseveni",
+   "ngefacourt12",
+   "hisdmilesreforms",
+   "mobonga100k",
    "biaappealblocked",
    "ebola6678fifty",
    "eurwandamineschief",
@@ -46042,6 +46204,7 @@
    "envoys"
   ],
   "business": [
+   "ngefacourt12",
    "eurwandamineschief",
    "congocobalt650",
    "berkoghana10yr",
@@ -46313,6 +46476,7 @@
    "ford"
   ],
   "houston": [
+   "hisdmilesreforms",
    "houstonicesuit",
    "houstonairport4pct",
    "houstoncoldfront62",
@@ -46588,6 +46752,10 @@
    "foofighters"
   ],
   "world": [
+   "mobonga100k",
+   "anzulunimuseveni",
+   "bazaibabeni",
+   "thirdcountry28000",
    "nigeria15601returned",
    "beni1831cleanup",
    "ebola6678fifty",
@@ -49080,6 +49248,12 @@
   "eurwandamineschief": 1,
   "beni1831cleanup": 1,
   "nigeria15601returned": 1,
-  "bakolekinshasanoon": 1
+  "bakolekinshasanoon": 1,
+  "thirdcountry28000": 1,
+  "bazaibabeni": 1,
+  "anzulunimuseveni": 1,
+  "ngefacourt12": 1,
+  "hisdmilesreforms": 1,
+  "mobonga100k": 1
  }
 }
