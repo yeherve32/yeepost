@@ -1,5 +1,161 @@
 {
  "articles": {
+  "fortbendmosques": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Sugar Land",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL \u00b7 FAITH",
+   "title": "Locked Doors at Prayer Time: Fort Bend Steps Up Mosque Patrols as Hate Incidents Rise",
+   "dek": "Sheriff Eric Fagan and Islamic leaders announced Wednesday more patrols, visibility and surveillance around Fort Bend County mosques. No specific local threat was named; the warning is national, and two Texas mosques burned this month.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Minaret_mosque_of_Paris.jpg/960px-Minaret_mosque_of_Paris.jpg",
+   "alt": "A mosque minaret (file photograph)",
+   "cap": "A mosque minaret (file photograph, not a Fort Bend County mosque). Photo: Jebulon, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "SUGAR LAND \u2014 The doors will be locked during the day now, including at mosques with schools, and parents will no longer simply walk in. That is the new normal Fort Bend County Islamic leaders described Wednesday, standing beside Sheriff Eric Fagan to announce stronger security at mosques across one of America's most diverse counties.",
+    "Fagan said the sheriff's office will increase law-enforcement visibility, communication and patrols around mosques and other houses of worship, and will use surveillance technology including automated license-plate readers, known as Flock cameras, if necessary. No particular Fort Bend mosque was named Wednesday as having received a threat; officials urged residents to report threats or suspicious activity immediately. Ameer Hamza of the Maryam Islamic Center in Sugar Land said hostility has forced local mosques to heighten protocols and lean on volunteers to protect worshippers.",
+    "The announcement follows fires earlier this month at two Islamic centers in the Rio Grande Valley \u2014 one in Weslaco significantly damaged, one in Edinburg destroyed \u2014 which federal authorities are investigating. It also follows a national wave of threats against mosques and Islamic schools this year.",
+    "For Houston's African diaspora, including Muslim families from West and East Africa who pray in Fort Bend, the practical message is double: protection is being stepped up, and vigilance is now part of worship. A locked door at prayer time is a safety measure. It is also a measure of the moment."
+   ],
+   "src": "Reporting summarized from Houston Public Media reporting published by KEDT, Dec. 16, 2026.",
+   "url": "https://www.kedt.org/texas-news/2026-12-16/fort-bend-increases-security-protections-for-mosques-amid-anti-muslim-hate-crimes",
+   "audio": "https://audio.yeepost.com/fortbendmosques.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fortbendmosques.mp3"
+  },
+  "beniebolaprotest": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Beni",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 EBOLA \u00b7 BENI",
+   "title": "Warning Shots in Beni: A City That Has Obeyed for Six Months Asks Why the Dying Is Rising",
+   "dek": "Police dispersed Ebola-response protesters in Beni on Wednesday after roadblocks and burned market stalls. Beni is now the epidemic's most active hotspot, with 1,392 cases and 907 deaths recorded.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Roads_in_Beni_PHOTO_DU_JOUR_DU_WEDNESDAY_8_JUIN_2022.jpg/960px-Roads_in_Beni_PHOTO_DU_JOUR_DU_WEDNESDAY_8_JUIN_2022.jpg",
+   "alt": "Roads in Beni, North Kivu (file photograph)",
+   "cap": "Roads in Beni, North Kivu (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "BENI \u2014 The barricades went up Wednesday in the city that has buried more Ebola victims than any other in this epidemic. Dozens of demonstrators blocked roads and burned market stalls in Beni, North Kivu, after civil-society groups called a citywide shutdown to protest the management of Congo's deadliest Ebola outbreak on record. Police dispersed some gatherings with warning shots, AFP reported, briefly disrupting business in the city centre.",
+    "Protest representative Jack Sinzaera said residents had observed preventive measures for more than six months yet had seen an unexplained rise in deaths over the past two weeks. Demonstrators demanded the closure of schools, churches and bars, and organisers called for response coordinators to be replaced, better care at treatment centres, and payment of overdue bonuses \u2014 the same bonuses Beni health workers began striking over on Monday.",
+    "The figures explain the anger. Health authorities count 6,678 deaths among 13,346 recorded cases nationally, and Beni alone has recorded 1,392 infections and 907 deaths, making it the epidemic's most active hotspot, with 10 to 30 new cases a day over the past week. The response is hampered by armed-group violence in North Kivu and Ituri and by mistrust in the communities it must persuade.",
+    "Wednesday's protest came a day before the WHO chief's planned arrival in Congo to plead for a six-month truce. Beni's message travels with him: safe passage for health teams matters, and so does trust on the street where the teams must work."
+   ],
+   "src": "Reporting summarized from AFP reporting published Dec. 16, 2026, via Africa Eye and Radio Okapi accounts of the Beni shutdown.",
+   "url": "https://africa-eye.com/en/2026/12/16/dr-congo-protesters-denounce-ebola-response-as-cases-surge-in-beni/",
+   "audio": "https://audio.yeepost.com/beniebolaprotest.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beniebolaprotest.mp3"
+  },
+  "baytownverdict": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Baytown",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 COURTS \u00b7 BAYTOWN",
+   "title": "Guilty on Both Counts: The Baytown Officer Who Drove 95 Without Lights Faces Five Years to Life",
+   "dek": "A Harris County jury convicted Officer Michael Hightower on Wednesday of aggravated assault by a public servant in the 2025 crash that killed brothers Jude Russell, 10, and Ryver Russell, 8. Sentencing has begun; he is eligible for probation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Texas_Avenue_Baytown_Texas.jpg/960px-Texas_Avenue_Baytown_Texas.jpg",
+   "alt": "Texas Avenue in Baytown (file photograph)",
+   "cap": "Texas Avenue in Baytown (file photograph). Photo: Baytownbert, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "BAYTOWN \u2014 The verdict came after nearly six hours of deliberations over two days. A Harris County jury on Wednesday found Baytown police officer Michael Hightower, 29, guilty on two counts of aggravated assault by a public servant in the October 23, 2025 crash that killed two young brothers, Jude Russell, 10, and Ryver Russell, 8.",
+    "Investigators determined Hightower was driving his marked patrol vehicle at 95 miles an hour in a 40-mile-an-hour zone, without emergency lights or siren, when he struck the family's minivan at West Baker Road shortly after 7 p.m. The boys died days later; their older sister was seriously injured. Hightower testified he sped because he feared for fellow officers while responding to a weapons call. He was originally indicted on manslaughter charges.",
+    "The trial moved immediately into its punishment phase. The reported range is five years to life in prison, and because he has no felony convictions, Hightower is eligible for probation. He remains employed by the Baytown Police Department on administrative leave while an internal investigation continues.",
+    "For the Russell family, Wednesday answered the question of guilt and opened the harder one of consequence. For every Houston-area parent who has watched a patrol car fly past without lights, the jury's answer sets a line: urgency explains speed, it does not excuse it."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, ABC13 Houston and Houston Chronicle reporting, Dec. 16, 2026.",
+   "url": "https://fox26houston.com/news/baytown-police-officer-found-guilty-october-2025-crash-killed-2-children",
+   "audio": "https://audio.yeepost.com/baytownverdict.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/baytownverdict.mp3"
+  },
+  "diasporareturnhome": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "culture",
+   "kicker": "DIASPORA HUB \u00b7 CULTURE \u00b7 RETURN",
+   "title": "'I Really Like Who I Am Here': The Detty December Trip That No Longer Ends at the Airport",
+   "dek": "Young Black diasporans from Britain, America, Canada and Scandinavia are turning holiday returns to Lagos, Accra and Nairobi into permanent moves, the Guardian reported Wednesday. Community, cost and identity are doing what policy could not.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nairobi_City_County_Skyline.jpg/960px-Nairobi_City_County_Skyline.jpg",
+   "alt": "The Nairobi skyline (file photograph)",
+   "cap": "The Nairobi skyline (file photograph). Photo: Antony Trivet, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NAIROBI \u2014 The suitcases still land in Lagos, Accra and Nairobi every December, labelled by batch. What has changed, the Guardian reported Wednesday, is that for a growing number of young Black diasporans the trip home no longer ends with a flight back west. It ends with a lease.",
+    "Jaylene Mbararia, 27, a freelance writer born in Kenya and raised in Oxford from age six, moved to Nairobi a month ago and found a warm community of local and diaspora professionals, including remote workers and tech talent. I really like who I am here, she said. Tomi Akintemi, 22, born in the United States and raised between Lagos and twelve years in London, relocated to Lagos this year, citing a British job market where almost a million young people are out of work or education, and a city she says always felt like home.",
+    "The pull is economic and personal at once: tighter Western job markets, rising living costs, cheaper life and creative freedom in African cities, and a sense of identity their parents' generation crossed oceans to trade away. A 2023 study led by The Voice found fewer than half of Black Britons under 25 considered Britain their permanent home. Ghana's 2019 Year of Return turned visiting into citizenship for hundreds, and the movement of Black Americans to the continent has its own name: Blaxit.",
+    "For Houston's African diaspora, Wednesday's story is a mirror held up at Christmas. The question Detty December now asks is not only who is going home for the holidays. It is who is staying, and what that means for the families, remittances and futures split between two homes."
+   ],
+   "src": "Reporting summarized from The Guardian's Long Wave newsletter by Claudia Efemini and OkayAfrica's Dec. 16, 2026 roundup.",
+   "url": "https://www.okayafrica.com/today-in-africa-december-16-2026-young-black-diasporans-are-leaving-the-west-to-build-fulfilling-lives-across-africa-victor-osimhen-sweeps-turkish-football-awards-to-claim-third-major-individual-honor/1443065",
+   "audio": "https://audio.yeepost.com/diasporareturnhome.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/diasporareturnhome.mp3"
+  },
+  "somalia155libya": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Mogadishu",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 MIGRATION \u00b7 SOMALIA",
+   "title": "155 Home From Libya: Somalia's Repatriation Flight Lands in Mogadishu and Hargeisa",
+   "dek": "Somalia brought 155 citizens home from hardship and detention in Libya on Wednesday, with IOM and European Union support. The returnees were promised food, shelter, medical care, phones and identity cards.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/A_view_of_Aden_Abdulle_International_airport_in_Mogadishu.jpg/960px-A_view_of_Aden_Abdulle_International_airport_in_Mogadishu.jpg",
+   "alt": "Aden Abdulle International Airport in Mogadishu (file photograph)",
+   "cap": "Aden Abdulle International Airport in Mogadishu (file photograph). Photo: AMISOM Public Information, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "MOGADISHU \u2014 The flight split its homecoming in two: 122 returnees landed in Mogadishu and 33 in Hargeisa, where many had begun the journeys that stranded them in Libya. Somalia's National Commission for Refugees and Internally Displaced Persons repatriated 155 citizens on Wednesday \u2014 153 men and two women \u2014 in an operation coordinated with the International Organization for Migration and funded by the European Union.",
+    "Commissioner Liban Abdi Igal met the returnees at a reception centre and outlined the help prepared for them: food, temporary accommodation, medical care, telephones to reconnect with family, and assistance obtaining national identity cards. Presidential envoy Maryan Yasin Haji Yusuf said the voluntary programme remains open to Somalis in Libya and other African countries who wish to return.",
+    "Libya remains a major transit country for migrants from Somalia and across Africa attempting the Mediterranean crossing to Europe, and detention there has become a byword for hardship and abuse. Each repatriation flight is therefore both a rescue and an admission: the route north keeps filling, and the way home runs through an airport reception line.",
+    "For Somali families in Houston and across the diaspora, Wednesday's number carries a familiar weight. Behind every returnee is a household that once paid, prayed or waited for news from Libya \u2014 and now has a phone call to make."
+   ],
+   "src": "Reporting summarized from Hiiraan Online and Dawan Africa reporting, Dec. 16, 2026.",
+   "url": "https://www.hiiraan.net/news4/2026/Dec/207013/somalia_repatriates_155_citizens_stranded_in_libya.aspx",
+   "audio": "https://audio.yeepost.com/somalia155libya.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/somalia155libya.mp3"
+  },
+  "upperkirbybank": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 UPPER KIRBY",
+   "title": "Scissors on a Bank Desk: A Woman Is Dead in Upper Kirby and Police Have Not Named Her",
+   "dek": "Houston police say a woman threatened a Chase Bank manager and then an armed security guard with scissors Wednesday afternoon on West Alabama Street. The guard shot her; she died at the scene and no charges were announced.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Cheek_Neal_Coffee_Company_Building_--_Houston%2C_Texas.jpg/960px-Cheek_Neal_Coffee_Company_Building_--_Houston%2C_Texas.jpg",
+   "alt": "A historic commercial building in Houston (file photograph)",
+   "cap": "A historic commercial building in Houston (file photograph, not the bank). Photo: Jim Evans, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "HOUSTON \u2014 It began outside, with an argument with a landscaping crew, and ended inside a bank on West Alabama Street. Houston police say a woman entered the Chase Bank branch in the 2500 block of West Alabama, near Kirby Drive, shortly before 1 p.m. Wednesday, argued with a manager, grabbed a pair of scissors from a desk and threatened to stab him.",
+    "An armed security guard intervened, police said, and when the woman threatened the guard with the scissors, he shot her. She was pronounced dead at the scene. No other injuries were reported, and the guard stayed and spoke with detectives. Police described the woman only as possibly in her 50s or 60s; her identity had not been released Wednesday evening, and it was not clear whether anyone will be charged.",
+    "The investigation is continuing, and what started the argument outside the bank remained unknown. The facts so far are the police account; detectives said further details, including the woman's name, are expected once witnesses have been interviewed.",
+    "Upper Kirby is a neighbourhood of banks, restaurants and afternoon errands, minutes from the Galleria. Wednesday it became the latest Houston address where an ordinary dispute turned fatal in under an hour \u2014 and where a family somewhere is still waiting to learn a name the city has not yet released."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston and ABC13 Houston reporting of the Houston Police Department account, Dec. 16, 2026.",
+   "url": "https://fox26houston.com/news/houston-chase-bank-shooting-2026",
+   "audio": "https://audio.yeepost.com/upperkirbybank.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/upperkirbybank.mp3"
+  },
   "dojhoustonice": {
    "time": "8:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 8:00 PM CST",
@@ -43022,6 +43178,12 @@
  },
  "lists": {
   "top": [
+   "fortbendmosques",
+   "beniebolaprotest",
+   "baytownverdict",
+   "diasporareturnhome",
+   "somalia155libya",
+   "upperkirbybank",
    "dojhoustonice",
    "tedroscongoebola",
    "houstonfoodbank85",
@@ -45223,6 +45385,9 @@
    "ford"
   ],
   "houston": [
+   "upperkirbybank",
+   "baytownverdict",
+   "fortbendmosques",
    "constabledeputyattack",
    "houstonfoodbank85",
    "dojhoustonice",
@@ -45492,6 +45657,8 @@
    "foofighters"
   ],
   "world": [
+   "somalia155libya",
+   "beniebolaprotest",
    "powswap1002",
    "tedroscongoebola",
    "tv5monde78",
@@ -46099,6 +46266,7 @@
    "rtxspark"
   ],
   "culture": [
+   "diasporareturnhome",
    "mrezaisugardaddy",
    "innossbelengi",
    "congofreshwashington",
@@ -47922,6 +48090,12 @@
   "tsmcbrazos226": 1,
   "mrezaisugardaddy": 1,
   "constabledeputyattack": 1,
-  "powswap1002": 1
+  "powswap1002": 1,
+  "fortbendmosques": 1,
+  "beniebolaprotest": 1,
+  "baytownverdict": 1,
+  "diasporareturnhome": 1,
+  "somalia155libya": 1,
+  "upperkirbybank": 1
  }
 }
