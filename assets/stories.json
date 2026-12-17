@@ -1,5 +1,161 @@
 {
  "articles": {
+  "mutaruleruzizi": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Uvira",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU \u00b7 RUZIZI PLAIN",
+   "title": "Before Dawn on the Ruzizi Plain: Fighting Returns to Mutarule and Luberizi as the Ceasefire Paper Meets the Road to Uvira",
+   "dek": "Local media reported Wednesday clashes from about 5 a.m. at Kibirizi, Rwenena, Sango, Nyamugali and Mutarule on National Road 5, with residents fleeing and a reported cholera alert. Casualty claims remain unverified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Luvungi%2C_Uvira_Territory%2C_South_Kivu%2C_DR_congo.jpg/960px-Luvungi%2C_Uvira_Territory%2C_South_Kivu%2C_DR_congo.jpg",
+   "alt": "Luvungi, in Uvira Territory, South Kivu (file photograph)",
+   "cap": "Luvungi, in Uvira Territory, South Kivu (file photograph). Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "UVIRA \u2014 The guns came back before dawn. New clashes between Congolese army forces backed by Wazalendo fighters and elements of the Front for the Refoundation of the Nation, the FRN, were reported Wednesday, December 16, in several localities of the Luberizi groupement, in the Ruzizi plain chiefdom of Uvira territory, Express M\u00e9dias reported from local sources.",
+    "Combat was reported at Kibirizi, Rwenena, Sango and Nyamugali, where government forces and their allies were said to be trying to retake villages previously occupied by armed groups. On a second axis, at about 5:30 a.m., FRN fighters and their allies reportedly attacked army and Wazalendo positions at Mutarule, on National Road 5, the road linking Bukavu to Uvira. The fighting was still under way when that report was written, and detonations at Kibirizi and Rwenena sent residents fleeing toward places judged safer.",
+    "Local information cited in the same reporting spoke of about twenty lifeless bodies buried at Luberizi after the violence, and of a cholera alert at Kibirizi and Rwenena with a reported toll of seven deaths and twenty people contaminated. YEE Post could not independently verify those figures Wednesday evening, and no official toll had been published in the sources consulted. The numbers should be read as local reports, not as a confirmed count.",
+    "For Congolese families in Houston with relatives in the plain, the geography is the story: Mutarule sits on the Bukavu\u2013Uvira road, and every renewed clash there tests whether the peace and ceasefire-monitoring language signed far from South Kivu can reach the villages where people actually run. Wednesday, it had not."
+   ],
+   "src": "Reporting summarized from Express M\u00e9dias and Radio Ndenga News local reporting, Dec. 16, 2026.",
+   "url": "https://expressmedias.net/actualite/Sud-Kivu-nouveaux-combats-entre-les-FARDC-et-le-FRN-a-Mutarule-et-dans-la-plaine-de-la-Ruzizi",
+   "audio": "https://audio.yeepost.com/mutaruleruzizi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mutaruleruzizi.mp3"
+  },
+  "sudantpsfeb15": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TPS \u00b7 SUDAN",
+   "title": "After 29 Years, Sudan's Protection Ends: 2,018 TPS Holders Get 60 Days, to February 15",
+   "dek": "DHS announced Wednesday it is terminating Sudan's Temporary Protected Status, first granted in 1997. The notice is set for December 17 publication; status and work permits run 60 days after that. South Sudan is a separate designation and is not this notice.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/The_Nile_Khartoum_Bahri.jpg/960px-The_Nile_Khartoum_Bahri.jpg",
+   "alt": "The Nile at Khartoum Bahri, Sudan (file photograph)",
+   "cap": "The Nile at Khartoum Bahri, Sudan (file photograph). Photo: David Stanley, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "WASHINGTON \u2014 A protection older than many of the people holding it is ending. The Department of Homeland Security announced Wednesday, December 16, that it is terminating Sudan's Temporary Protected Status designation, first granted on November 4, 1997, Reuters reported from a notice posted for the Federal Register.",
+    "Homeland Security Secretary Markwayne Mullin said that after reviewing country conditions and consulting other agencies, he determined Sudan no longer meets the law's requirements for TPS, and that the administration is returning the program to its original temporary intent. Humanitarian advocates dispute that conclusion while war and severe food shortages continue in Sudan. DHS estimates 2,018 current approved beneficiaries under the Sudan designation, based on a USCIS estimate as of August 4, 2026.",
+    "The termination does not bite immediately. The notice went on public inspection Wednesday for scheduled publication Thursday, December 17, and the designation ends 60 days after publication \u2014 February 15, 2027, if it publishes as scheduled, at 11:59 p.m. local time. During the transition, beneficiaries keep TPS and employment authorization, and certain work permits under the Sudan designation, marked A-12 or C-19 with listed expiration dates including October 19, 2026, are automatically extended through the termination date.",
+    "Two cautions for Houston families. First, Sudan is not South Sudan: they are separate countries with separate TPS designations, and this notice concerns Sudan only. Second, 60 days is the statutory minimum transition, not a long runway \u2014 anyone holding Sudan TPS should get immigration counsel now to check whether another status, asylum claim, or family or employment route exists before February. This is general information, not legal advice."
+   ],
+   "src": "Reporting summarized from the Department of Homeland Security announcement and Federal Register notice 2026-25758 on public inspection, Dec. 16, 2026, via Reuters.",
+   "url": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan",
+   "audio": "https://audio.yeepost.com/sudantpsfeb15.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudantpsfeb15.mp3"
+  },
+  "channelviewfireout": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Channelview",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CHANNELVIEW \u00b7 PLANT FIRE",
+   "title": "The Fire Is Out: Channelview's Shelter Order Lifted, Crews Stay Overnight for Hot Spots",
+   "dek": "LyondellBasell confirmed late Wednesday afternoon that the North Plant fire that sheltered neighborhoods and schools east of Houston was out, with no injuries and no off-site air impact detected. The cause is still under investigation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/LyondellBasell_Houston_Refinery_-_2.jpg/960px-LyondellBasell_Houston_Refinery_-_2.jpg",
+   "alt": "A LyondellBasell refinery in the Houston area (file photograph, not the Channelview unit)",
+   "cap": "A LyondellBasell refinery in the Houston area (file photograph, not the Channelview unit). Photo: Rifleman 82, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "CHANNELVIEW \u2014 The smoke that kept east Harris County indoors Wednesday is finished. LyondellBasell confirmed late Wednesday afternoon, December 16, that the fire in a unit at its Channelview North Plant was out \u2014 declared out at about 4:45 p.m. Central \u2014 after burning since about 10:45 a.m. Crews were to stay overnight to watch for hot spots, and the company said flaring could still produce visible flames, smoke or a rumbling sound.",
+    "The day's precautions unwound in stages. Channelview ISD lifted shelter status at its schools at 1:30 p.m. and said all students and staff were safe, though buses were delayed. The Harris County Sheriff's shelter-in-place advisory for neighborhoods north of U.S. 90 and homes and businesses along Miller Roads 1, 2 and 3 was lifted at 3 p.m. Harris County Judge Lina Hidalgo said U.S. 90 had reopened, while Sheldon Road closures lingered into the afternoon.",
+    "No injuries were reported, all workers were accounted for, and LyondellBasell said its air monitoring had not detected off-site impacts. County hazmat readings earlier in the day found no community action needed beyond the advisory itself. Preliminary information indicated quenching oil used in the plant's ethane-to-ethylene process was burning; the cause remains under investigation, and investigators planned an origin-and-cause review once it was safe to enter.",
+    "For families who spent the day with windows closed and children held at school, Wednesday ends with the order lifted and the fire out \u2014 and with the question every plant neighborhood asks after the smoke clears: what burned, why, and who will say so plainly. That answer is still owed."
+   ],
+   "src": "Reporting summarized from LyondellBasell's Dec. 16, 2026 statements via FOX 26 Houston, ABC13 and Harris County officials.",
+   "url": "https://staycurrentnews.com/update-channelview-plant-fire-shelter-in-place-lifted/",
+   "audio": "https://audio.yeepost.com/channelviewfireout.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/channelviewfireout.mp3"
+  },
+  "texaspucdatacenter": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Austin",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 ELECTRIC BILLS \u00b7 DATA CENTERS",
+   "title": "Who Pays for the Data Centers? Texas Votes Thursday on Shifting Grid Costs Off Household Bills",
+   "dek": "The Public Utility Commission votes December 17 on monthly peak billing and a 20-year minimum charge for large loads \u2014 while Houston's own first data-center ordinance, proposed this week, would add water, noise and neighbor-notice rules.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Electricity_pylons_at_sunset_in_Quebec_City.jpg/960px-Electricity_pylons_at_sunset_in_Quebec_City.jpg",
+   "alt": "Electricity pylons at sunset (file photograph)",
+   "cap": "Electricity pylons at sunset (file photograph). Photo: Wilfredo Rodr\u00edguez, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "AUSTIN \u2014 The bill for Texas's data-center boom gets its first real answer Thursday. The Public Utility Commission of Texas votes December 17 on rule changes meant to shield ordinary consumers from the cost of connecting new data centers and other large loads to the state grid, Houston Public Media reported Wednesday, in a story updated at 5 p.m. with industry reaction.",
+    "Today, transmission costs are divided by who uses the most power during four 15-minute peak intervals in June, July, August and September \u2014 a formula large users can plan around. The proposed rule would instead count the highest 30-minute interval in every month. It would also add minimum billing: a data center would pay transmission costs tied to the full peak demand it requested, for 20 years, even if it never uses that much. A commission report found residential users paid 47 percent of transmission costs from 2020 to 2024 while accounting for 38 percent of peak demand.",
+    "The Data Center Coalition said Wednesday it supports both the new cost division and minimum billing, while asking regulators to count the other fees data centers already pay to connect. How much a Houston household would actually save is contested: one analysis put the year-round formula's saving in the CenterPoint region at about $10 a year, and the final minimum-billing terms were still before the commissioners.",
+    "Houston is moving on its own track at the same time. Council Member Mario Castillo presented the city's first proposed data-center ordinance to a committee Tuesday, December 15: cooling technology that protects drinking water, noise rules for new facilities, mailed construction notices to neighbors within 1,000 feet, and a city website listing every facility \u2014 in a city with no zoning and, until now, no data-center-specific rules. He aims for a council vote early in 2027. Between Austin's vote Thursday and City Hall's draft, the question for Houston renters and homeowners is the same: when the servers arrive, who gets the bill?"
+   ],
+   "src": "Reporting summarized from Houston Public Media via KEDT, Dec. 16, 2026, and ABC13 Houston's report on the proposed Houston ordinance.",
+   "url": "https://www.kedt.org/texas-news/2026-12-16/data-centers-can-drive-up-texans-electric-bills-new-state-regulations-could-shield-consumers",
+   "audio": "https://audio.yeepost.com/texaspucdatacenter.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texaspucdatacenter.mp3"
+  },
+  "dvlotteryappeal": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "San Diego",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GREEN-CARD LOTTERY \u00b7 DV-2027",
+   "title": "The Lottery Order Stands \u2014 For Now: Government Appeals, No Stay Yet, Registration Still Not Open",
+   "dek": "A judge ordered DV-2027 announced by December 28 and open by December 31 for 30 days. The government appealed December 15 and, as of a December 16 docket check, no stay had been entered. Anyone selling entries today is selling nothing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2017_United_States_Passport_page_8_no_stamps_and_page_9_with_stamps_South_Korea_Visas.jpg/960px-2017_United_States_Passport_page_8_no_stamps_and_page_9_with_stamps_South_Korea_Visas.jpg",
+   "alt": "Passport pages with visa stamps (file photograph)",
+   "cap": "Passport pages with visa stamps (file photograph). Photo: Ranch9613, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "SAN DIEGO \u2014 The green-card lottery has a court-ordered calendar, and the government is racing it. On Monday, December 14, U.S. District Judge Jinsook Ohta ordered the State Department to announce the fiscal year 2027 Diversity Visa registration by midnight Eastern on December 28 and open it by midnight Eastern on December 31, for 30 days, with screening finished by February 6, 2027 and selectees notified by February 13. The program makes up to 55,000 immigrant visas a year available by random draw.",
+    "Secretary of State Marco Rubio filed a notice of appeal on December 15, and Judge Ohta denied the government's request to pause her own order. As of a December 16 check of the public Ninth Circuit docket, no appellate stay had been entered \u2014 which means, for now, the December 28 and December 31 deadlines stand. A stay, if the appeals court grants one, would stop that clock, as happened in October when an earlier order to reopen the program was suspended on appeal.",
+    "Registration is not open today. The State Department had announced no dates as of this week, and the only official entry site is dvprogram.state.gov. For the African diaspora \u2014 for whom the Diversity Visa is one of the few doors that does not require a sponsor, an employer, or a family member already inside \u2014 that distinction is protection: anyone charging money now to enter, reserve a place, or guarantee selection is selling something that does not exist.",
+    "Two shadows remain over the timetable. Diversity-visa issuances themselves were paused under State Department guidance updated in August 2026, and officials have not said how that pause would meet a court-ordered registration. And the appeal is live. YEE Post will report the December 28 announcement \u2014 or the stay that replaces it \u2014 when either lands. Until then: prepare documents, trust no seller, and watch only the official site."
+   ],
+   "src": "Reporting summarized from the preliminary injunction in Kuznetsova v. Rubio, No. 3:26-cv-06835 (S.D. Cal., Dec. 14, 2026), and Dec. 16, 2026 docket reporting.",
+   "url": "https://immigration.esq/news/2026/12/16/judge-orders-state-department-to-reopen-green-card-lottery-by-year-end/",
+   "audio": "https://audio.yeepost.com/dvlotteryappeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dvlotteryappeal.mp3"
+  },
+  "kenyaimf48": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 16, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 KENYA \u00b7 IMF",
+   "title": "4.8 Percent Growth, 34 Percent to Interest: The IMF Praises Kenya's Resilience and Warns About Its Debt",
+   "dek": "After its November 30\u2013December 11 Article IV mission, the Fund projected 4.8 percent Kenyan growth in 2026 \u2014 and said interest payments eating 34 percent of government revenue are squeezing schools, clinics and development.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Britam_Tower_Nairobi_Kenya_Night.jpg/960px-Britam_Tower_Nairobi_Kenya_Night.jpg",
+   "alt": "Britam Tower in Nairobi at night (file photograph)",
+   "cap": "Britam Tower in Nairobi at night (file photograph). Photo: Antony Trivet, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 16, 2026",
+   "body": [
+    "NAIROBI \u2014 Kenya is growing and borrowing at the same time, and the International Monetary Fund put both facts in one sentence Wednesday. After an Article IV mission in Nairobi from November 30 to December 11, the Fund estimated Kenya's economy will grow 4.8 percent in 2026, supported by a diversified economy, a strong private sector and foreign-exchange reserves covering more than five months of imports, Capital FM reported.",
+    "The warning sat beside the praise. Interest payments accounted for 34 percent of government revenue in the 2025/26 financial year, mission chief Pablo Lopez-Murphy said, and persistent deficits, rising public debt and growing debt-service costs constrain the budget and limit resources for priority social and development spending. Governance weaknesses, he added, continue to undermine revenue collection, spending efficiency and public trust.",
+    "The remedy the Fund prescribed is a large and credible fiscal consolidation, supported by stronger governance and reforms to foster private-sector-led growth. Inflation had reached 7.6 percent in November, above the central bank's 7.5 percent ceiling for the first time in more than three years, as food and transport prices climbed \u2014 the household side of the same squeeze.",
+    "For Kenyans in Houston sending money home, the numbers explain the pressure at both ends of the remittance: an economy resilient enough to grow near 5 percent, and a treasury where more than a third of every shilling collected is already spoken for by interest before a classroom, a clinic or a road sees it."
+   ],
+   "src": "Reporting summarized from the IMF Article IV mission statement on Kenya, Dec. 16, 2026, via Capital FM.",
+   "url": "https://capitalfm.africa/imf-warns-kenya-over-rising-debt-and-calls-for-tougher-fiscal-reforms/",
+   "audio": "https://audio.yeepost.com/kenyaimf48.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyaimf48.mp3"
+  },
   "houstonrepairapproved": {
    "time": "5:00 PM CST",
    "stamp": "Dec 16, 2026 \u00b7 5:00 PM CST",
@@ -42528,6 +42684,12 @@
  },
  "lists": {
   "top": [
+   "mutaruleruzizi",
+   "sudantpsfeb15",
+   "channelviewfireout",
+   "texaspucdatacenter",
+   "dvlotteryappeal",
+   "kenyaimf48",
    "houstonrepairapproved",
    "easfstandbyforce",
    "durbinimmigrationcourt",
@@ -44112,6 +44274,8 @@
    "scotus"
   ],
   "politics": [
+   "dvlotteryappeal",
+   "sudantpsfeb15",
    "publicchargebond960",
    "arreaga245i",
    "durbinimmigrationcourt",
@@ -44438,6 +44602,7 @@
    "envoys"
   ],
   "business": [
+   "kenyaimf48",
    "nigeriag20trade100bn",
    "syscorestaurantdepot",
    "bawumiapapss",
@@ -44702,6 +44867,8 @@
    "ford"
   ],
   "houston": [
+   "texaspucdatacenter",
+   "channelviewfireout",
    "houstonrepairapproved",
    "channelviewfirereduced",
    "pasadenahighallclear",
@@ -44965,6 +45132,7 @@
    "foofighters"
   ],
   "world": [
+   "mutaruleruzizi",
    "easfstandbyforce",
    "wazalendosixconditions",
    "kenya140americans",
@@ -47371,6 +47539,12 @@
   "easfstandbyforce": 1,
   "durbinimmigrationcourt": 1,
   "arreaga245i": 1,
-  "publicchargebond960": 1
+  "publicchargebond960": 1,
+  "mutaruleruzizi": 1,
+  "sudantpsfeb15": 1,
+  "channelviewfireout": 1,
+  "texaspucdatacenter": 1,
+  "dvlotteryappeal": 1,
+  "kenyaimf48": 1
  }
 }
