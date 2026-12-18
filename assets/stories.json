@@ -1,5 +1,180 @@
 {
  "articles": {
+  "lampedusa14migrantsday": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Lampedusa",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "Metres From Safety, on Migrants Day: Fourteen Women and Children Drown Off Lampedusa",
+   "dek": "A rubber dinghy from Libya struck rocks in the dark near Cala Maluk early Friday. Thirty-two people survived; the coast guard was still searching for two more.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
+   "alt": "The island of Lampedusa, Italy",
+   "cap": "Lampedusa, Italy's southernmost island, closer to North Africa than to the Italian mainland (file photograph). Photo: Luca Siragusa, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LAMPEDUSA \u2014 At least 14 people, eight women and six children, drowned early Friday, December 18, after their rubber dinghy struck rocks as it tried to reach Italy's Lampedusa island in the dark, the Italian coast guard and the Red Cross said. The black, eight-metre boat hit the rocks near Cala Maluk, on the island's south side, shortly after midnight. Thirty-two people survived, and a search was still under way for two people believed missing.",
+    "The dinghy had set out from Zuwarah in Libya on Wednesday morning with 49 people aboard from Ethiopia, Ghana, Nigeria, Sudan and Somalia, survivors told rescuers; one person fell overboard during the crossing. Passengers had paid between 700 and 6,000 euros each, according to Italy's ANSA news agency. Lampedusa's mayor, Filippo Mannino, said he saw the bodies of three small children on the beach. The wreck appeared to be the deadliest to affect the island since April 1, when 19 bodies were recovered from a boat that broke down at sea.",
+    "The deaths fell on International Migrants Day, which the United Nations marks every December 18. Save the Children said the boat capsized just metres from safety. The International Organization for Migration counts at least 1,186 people dead or missing this year on the central Mediterranean route, the world's deadliest migration crossing \u2014 a toll that includes, now, six children who nearly reached shore."
+   ],
+   "src": "Reporting summarized from AFP and Reuters, Dec. 18, 2026, via the Sowetan and other outlets.",
+   "url": "https://www.sowetan.co.za/news/world/2026-12-18-fourteen-african-migrants-including-children-drown-off-italys-lampedusa/",
+   "audio": "https://audio.yeepost.com/lampedusa14migrantsday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lampedusa14migrantsday.mp3"
+  },
+  "netmigration72years": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION",
+   "title": "More Left Than Arrived: America's Net Migration Turns Negative for the First Time in 72 Years",
+   "dek": "The Census Bureau puts net international migration at minus 28,344 for the year to June 30, 2026 \u2014 down from plus 2.7 million two years earlier, as population growth slows to a record-low 0.15 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Census_Bureau_headquarters%2C_Suitland%2C_Maryland%2C_2007.jpg/1280px-Census_Bureau_headquarters%2C_Suitland%2C_Maryland%2C_2007.jpg",
+   "alt": "United States Census Bureau headquarters in Suitland, Maryland",
+   "cap": "The U.S. Census Bureau headquarters in Suitland, Maryland (file photograph, 2007). Photo: U.S. Census Bureau, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 More people left the United States than moved into it in the year ending June 30, 2026, a net international migration loss of 28,344 people and the first negative reading in 72 years, the U.S. Census Bureau said in its Vintage 2026 population estimates, released Thursday, December 17. The reversal is steep: net migration added 2.7 million people in 2024 and a net gain of 1.3 million in 2025 before turning negative. The Washington Post reported that migration into the country had hit its lowest point in 72 years amid the Trump administration's immigration policies.",
+    "The country did not shrink. Its population grew by 507,881 people, or 0.15 percent, to 342.3 million \u2014 the slowest growth rate on record \u2014 because births outnumbered deaths by 536,225. Seventeen states and the District of Columbia lost population, the most since the end of the Second World War, and 26 states recorded net losses of international migrants. The bureau's historical work found net migration has turned negative only 10 times since 1911, most recently in 1954, amid a federal deportation campaign in several Southwestern states.",
+    "For Houston's diaspora, the number is a balance, not a headcount of arrivals: it counts the foreign-born and the U.S.-born, and this year it includes deportations and removals in the math. Excluding removals, the bureau notes, the last negative year would be 1933. Metro and county estimates, due in March 2027, will show which cities \u2014 Houston among them \u2014 absorbed the slowdown and which escaped it."
+   ],
+   "src": "Reporting summarized from the U.S. Census Bureau's Vintage 2026 estimates, Dec. 17, 2026, and Washington Post reporting on the release.",
+   "url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html",
+   "audio": "https://audio.yeepost.com/netmigration72years.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/netmigration72years.mp3"
+  },
+  "ugandadiasporaconvention": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Kampala",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "'Strategic Partners,' Not Just Senders: Uganda Opens Its Third Diaspora Convention in Munyonyo",
+   "dek": "The foreign ministry's convention runs Friday and Saturday at Speke Resort Munyonyo, with field visits to follow \u2014 built around investment, skills transfer and a draft diaspora policy.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kampala_sunset_20221101.jpg/1280px-Kampala_sunset_20221101.jpg",
+   "alt": "Kampala, Uganda, at sunset",
+   "cap": "Kampala, Uganda, at sunset (file photograph, 2022). Photo: Isac Fridlund, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KAMPALA \u2014 The third annual Uganda Diaspora Convention opens today, Friday, December 18, at Speke Resort Munyonyo in Kampala, hosted by the Ministry of Foreign Affairs under the theme 'The Diaspora as Strategic Partners in Uganda's Ten-Fold Growth Agenda.' Formal sessions run Friday and Saturday, December 19, with proposed field visits from December 20 to 22. President Yoweri Museveni is expected to attend as chief guest, and Ambassador Johnny Muhindo, who heads the ministry's Diaspora Services Department, runs the programme day to day.",
+    "The agenda is built to move the conversation past remittances. Friday covers priority sectors, panels led by government institutions, business meetings and service clinics; Saturday is set aside for skills and technology transfer, stories from diaspora members who have invested at home, trade networks and enterprise finance. Investment talks follow the four priority areas of the national growth plan \u2014 agro-industrialisation, tourism, minerals including oil and gas, and science, technology and innovation \u2014 and the ministry plans to present screened investment and trade opportunities with project contacts and entry requirements.",
+    "Organisers say money sent home by Ugandans abroad has risen above 3 billion U.S. dollars in recent years. A draft National Diaspora Support and Engagement Policy, drawing on study visits to Ethiopia and India with Kenya named as a benchmark, is on the table again, and the 2026 programme adds an outcome report with an action table naming responsible institutions and timelines. For Ugandans in Houston, the test is whether the closing plenary on Saturday assigns names and dates \u2014 or only themes."
+   ],
+   "src": "Reporting summarized from The Nile Wires and 3-4ug, Dec. 18, 2026.",
+   "url": "https://thenilewires.com/ministry-of-foreign-affairs-set-to-host-the-3rd-uganda-annual-diaspora-convention-2026/",
+   "audio": "https://audio.yeepost.com/ugandadiasporaconvention.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ugandadiasporaconvention.mp3"
+  },
+  "ghanahomecomingunesco": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 DIASPORA HUB",
+   "title": "Black Star Square, Sunday: Ghana and UNESCO Join Forces for Diaspora Homecoming 2026",
+   "dek": "The Diaspora Affairs Office and UNESCO Ghana have partnered for a December 20 homecoming at Black Star Square, timed to Highlife at 100 and International Migrants Day.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Black_Star_Square_and_Independence_Arch%2C_Accra%2C_Ghana.jpg",
+   "alt": "Black Star Square and the Independence Arch in Accra, Ghana",
+   "cap": "Black Star Square and the Independence Arch, Accra, Ghana (file photograph). Photo: Wgsohne, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's Diaspora Affairs Office at the Office of the President has entered a strategic partnership with UNESCO Ghana to organize Diaspora Homecoming 2026, scheduled for Sunday, December 20, at Black Star Square in Accra, MyJoyOnline reported Thursday, December 17. The event has the backing of President John Dramani Mahama and is designed to coincide with the Highlife at 100 centenary celebrations and International Migrants Day, marked December 18.",
+    "The partnership, unveiled at a joint stakeholder briefing in Accra, rests on three pillars: heritage site restoration, intellectual exchanges highlighting pan-African history, and a secure investment corridor for returning diaspora entrepreneurs. UNESCO has committed technical assistance to upgrade heritage documentation standards across historical landmarks, while the Diaspora Affairs Office is streamlining administrative pathways for diaspora members looking to establish businesses, acquire real estate, or engage in philanthropic ventures in Ghana, with work focused on the Central and Greater Accra regions.",
+    "Organizers present the homecoming not as a seasonal celebration but as a sustained, year-long engagement programme, with a full calendar of events and flagship project locations still to be unveiled and regional stakeholder forums to follow. For Ghanaians in Houston weighing a December trip home, Sunday's square is the visible part; the investment corridor and the paperwork behind it are the part to watch."
+   ],
+   "src": "Reporting summarized from MyJoyOnline, Dec. 17, 2026, and Country Ghana News, Dec. 18, 2026.",
+   "url": "https://countryghana.com/blog/daoop-unesco-diaspora-homecoming-2026/",
+   "audio": "https://audio.yeepost.com/ghanahomecomingunesco.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanahomecomingunesco.mp3"
+  },
+  "tsustadium60mstudy": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SPORTS",
+   "title": "A Home of Their Own in the Third Ward: Texas Southern Studies a $50\u201360 Million On-Campus Stadium",
+   "dek": "Athletic director Ashley Robinson says feasibility studies are under way and the university hopes to break ground in two or three years, inside a $1.7 billion campus master plan.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/BBVA_Compass_Stadium_-_Southern_Jaguars_vs._Texas_Southern_Tigers.jpg/1280px-BBVA_Compass_Stadium_-_Southern_Jaguars_vs._Texas_Southern_Tigers.jpg",
+   "alt": "Texas Southern Tigers playing at the stadium now called Shell Energy Stadium in Houston",
+   "cap": "The Texas Southern Tigers against the Southern Jaguars at the Houston stadium now called Shell Energy Stadium (file photograph). Photo: 2C2K Photography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Texas Southern University is studying a new on-campus football stadium in the Third Ward with an estimated price tag of $50 million to $60 million, athletic director Ashley Robinson said in an interview with Chron published Tuesday, December 16. Feasibility studies are under way, Robinson and university President J.W. Crawford III are committed to the project, and, in Robinson's words, 'We hope in the next two or three years we'll be breaking ground.' The proposed facility would include a fieldhouse, locker rooms, training facilities and meeting rooms.",
+    "The stadium sits inside Texas Southern's $1.7 billion campus master plan, unveiled in July, which calls for extensive improvements to the Third Ward campus over the next decade. Robinson also wants the building to work beyond football: bringing the TSU Relays back to campus, hosting high school football games, and serving as a recruiting tool for the university as a whole. Funding and a firm construction timeline have yet to be finalized, and the project would likely require capital investment, sponsorship and possibly naming rights.",
+    "In the meantime, the Tigers will play all of their 2027 home games at Shell Energy Stadium, Robinson announced Tuesday at the introduction of new head coach Mike Minter. Texas Southern has not regularly played at its on-campus Durley Stadium, capacity 5,500, since 2011, splitting home games among Houston venues since. For Third Ward families, the question is whether the study becomes a groundbreaking \u2014 and what a permanent home field would mean for the neighborhood around it."
+   ],
+   "src": "Reporting summarized from Chron via HBCU Sports and HBCU Gameday, Dec. 16\u201317, 2026.",
+   "url": "https://hbcusports.com/2026/12/16/texas-southern-eyes-60-million-on-campus-football-stadium/",
+   "audio": "https://audio.yeepost.com/tsustadium60mstudy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tsustadium60mstudy.mp3"
+  },
+  "ghlobalassemblyropaa": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "The Vote From Abroad: Ghana's Diaspora Council Convenes Saturday on ROPAA and the Next 70 Years",
+   "dek": "The GHLOBAL Diaspora Council's fourth-quarter general assembly meets virtually at noon GMT December 19, with diaspora voting rights and constitutional reform at the center.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Independence_Arch_Accra_Ghana.jpg",
+   "alt": "The Independence Arch in Accra, Ghana",
+   "cap": "The Independence Arch, Accra, Ghana (file photograph). Photo: Flowizm, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "ACCRA \u2014 The GHLOBAL Diaspora Council will bring together Ghanaian diaspora leaders, professionals, advocates and representatives from across the world for its fourth-quarter general assembly on Saturday, December 19, SankofaOnline reported Thursday, December 17. The virtual gathering begins at 12 noon Ghana Mean Time under the theme 'Ghlobal's Role in Ghana's Next 70 Years of Transformational Development,' led by chairman Jermaine Nkrumah and general secretary Eric Osei Addai.",
+    "At the center sits the Representation of the People Amendment Act, known as ROPAA: Dr. Arthur Kennedy is scheduled to lead a session titled 'New Push for ROPAA Implementation,' examining practical arrangements that would let eligible Ghanaians living outside the country exercise their voting rights. The programme also features a session on the Ministry of Foreign Affairs' new Diaspora Affairs Director, with Daniel Okaiteye listed as presenter, the introduction of a newly appointed Global Governing Board, and recognition of the council's Personality of the Fourth Quarter of 2026.",
+    "The assembly lands in a week when Accra is courting its diaspora on two tracks at once: Sunday's Diaspora Homecoming at Black Star Square, and now a Saturday debate about whether Ghanaians abroad will vote in the country's elections. For Ghanaians in Houston, ROPAA is the practical question \u2014 remittances and homecomings are welcomed; the ballot is the part still being negotiated."
+   ],
+   "src": "Reporting summarized from SankofaOnline, Dec. 17, 2026.",
+   "url": "https://sankofaonline.com/ghlobal-diaspora-council-to-convene-global-leaders-for-landmark-general-assembly-on-ghanas-future/",
+   "audio": "https://audio.yeepost.com/ghlobalassemblyropaa.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghlobalassemblyropaa.mp3"
+  },
+  "mangionesentencingfriday": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 COURTS",
+   "title": "Life, or Twenty-Five Years: Luigi Mangione Is Sentenced Friday at 10 A.M. Houston Time",
+   "dek": "Prosecutors seek life in prison for the killing of UnitedHealthcare chief executive Brian Thompson; Mangione's lawyers ask for no more than 25 years. A separate state murder trial follows in February.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Civic_Center%2C_Manhattan_from_One_World_Observatory.JPG/1280px-Civic_Center%2C_Manhattan_from_One_World_Observatory.JPG",
+   "alt": "Manhattan's Civic Center, home to New York's federal courts",
+   "cap": "Manhattan's Civic Center, home to New York's federal courts, seen from One World Observatory (file photograph). Photo: MusikAnimal, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "NEW YORK \u2014 Luigi Mangione is due to be sentenced in federal court on Friday, December 18, and could be sent to prison for life for stalking and fatally shooting UnitedHealthcare chief executive Brian Thompson on a Manhattan sidewalk, Reuters reported Friday morning. Mangione, 28, admitted in August to shooting Thompson, who was in New York for an investor conference in December 2024, and pleaded guilty to two federal stalking counts. The hearing before U.S. District Judge Margaret Garnett is set for 11 a.m. Eastern, 10 a.m. Houston time.",
+    "Prosecutors have recommended a life sentence, arguing in a December filing that only life is sufficient to account for the crime and deter followers; Mangione's lawyers have asked for no more than 25 years, citing his health issues and negative experience with the insurance industry. His legal defense fund had raised more than $1.6 million from online donors as of December 17, and crowds of supporters regularly attend his court appearances \u2014 a measure of how deeply the killing divided a country frustrated with health insurance practices.",
+    "Friday's sentence will not end the case. Judge Garnett earlier threw out federal murder and weapons charges, eliminating the death penalty, but Mangione still faces murder, weapons possession and forgery charges in a separate New York state case, with a trial scheduled for February. Fox News and The New York Times both led their Friday coverage with the sentencing; YEE Post will report the judge's decision when it lands."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 18, 2026, with Fox News and New York Times Friday coverage.",
+   "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+   "audio": "https://audio.yeepost.com/mangionesentencingfriday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mangionesentencingfriday.mp3"
+  },
   "kagame40bnmonusco": {
    "time": "5:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 5:00 AM CST",
@@ -36,9 +211,9 @@
    "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
    "title": "January 10, the Commissioner's Term Ends. January 19, Hinojosa Takes Office. Houston ISD Sits in Between",
    "dek": "Governor-elect Gina Hinojosa is still interviewing candidates to lead the Texas Education Agency \u2014 and whoever she picks could replace the appointed board managers running Houston ISD.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/2025_Texas_State_Capitol_dome_02.jpg/960px-2025_Texas_State_Capitol_dome_02.jpg",
-   "alt": "The dome of the Texas State Capitol in Austin",
-   "cap": "The dome of the Texas State Capitol in Austin (file photograph, 2025). Photo: Farragutful, CC BY-SA 4.0, via Wikimedia Commons.",
+   "img": "assets/gina-hinojosa-closeup.jpg",
+   "alt": "Gina Hinojosa",
+   "cap": "Gina Hinojosa. Photo supplied to YEE Post.",
    "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
    "body": [
     "AUSTIN \u2014 Governor-elect Gina Hinojosa and her transition team are still interviewing candidates for Texas education commissioner and had named no pick as of this week, the Texas Ed Brief reported in its Friday, December 18 issue. Commissioner Mike Morath, appointed in January 2016 and now in his third term, sees his appointment expire on January 10 \u2014 nine days before Hinojosa takes office on January 19.",
@@ -260,17 +435,22 @@
    "cat": "culture",
    "kicker": "CULTURE \u00b7 MUSIC",
    "title": "A Bottle, a Blocked Ferrari, a Gun Taken From His Own Guard: Burna Boy's Lagos Street Confrontation",
-   "dek": "Video circulating Friday shows Burna Boy confronting street touts in Lagos after a security officer was reportedly struck on the head with a bottle; no official statement had been issued.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Untold_2024_-Burna_Boy_%2853927188618%29.jpg/960px-Untold_2024_-Burna_Boy_%2853927188618%29.jpg",
-   "alt": "Burna Boy performing",
-   "cap": "Burna Boy performing (file photograph, 2024). Photo: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "dek": "Video circulating Friday shows Burna Boy confronting street touts in Lagos after a security officer was reportedly struck on the head with a bottle; Lagos police have reportedly invited him for questioning, and no statement from his management had been issued.",
+   "img": "assets/burna-lagos-closeup.jpg",
+   "alt": "Burna Boy close-up",
+   "cap": "Burna Boy. Photo supplied to YEE Post.",
    "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
    "body": [
     "LAGOS \u2014 Grammy-winning Nigerian singer Burna Boy has sparked widespread reactions after a dramatic confrontation with suspected street touts, known as agberos, in Lagos, in video circulating on social media and reported on Friday, December 18. The incident reportedly followed his return to Nigeria from performing at the Rolling Loud India festival in Navi Mumbai, on the night of December 16 or 17.",
     "According to the reports and footage, a group of men blocked the singer's convoy, the windscreen of his black Ferrari SF90 was reportedly damaged, and one of his security personnel was allegedly struck on the head with a bottle. Burna Boy then stepped out of his vehicle, collected what appeared to be a firearm from one of his security operatives, and walked toward the crowd to confront the person blocking his motorcade.",
-    "As of Friday, neither Burna Boy's management nor the Lagos State authorities had issued an official statement, and it was unclear whether any arrests had been made. The circumstances of any alleged gunfire and whether anyone was injured have not been independently confirmed. YEE Post reports the video and the claims around it as unconfirmed until an official account exists."
+    {
+     "video": "https://www.instagram.com/reel/DhDb-jBhaXg/embed",
+     "alt": "Video of Burna Boy's Lagos street confrontation",
+     "cap": "The confrontation as it circulated: nighttime footage shared on Instagram by @ifinediehub on Dec. 17, 2026, with on-screen text reading \u201cWho vex burna like this\u201d and \u201cOmo dem break bottle for one of burna bouncer head.\u201d The clip first spread on X via @JbrandyOfficial. YEE Post has not independently verified the footage."
+    },
+    "Later Friday, Nigerian outlets reported that the Lagos State Police Command's Criminal Investigation Department had invited Burna Boy for questioning over the viral video, with police spokesperson SP Abimbola Adebisi confirming the invitation and saying the singer had promised to honour it. Neither Burna Boy nor his management had issued a public statement. The circumstances of any alleged gunfire and whether anyone was injured have not been independently confirmed. YEE Post reports the video and the claims around it as unconfirmed until an official account of the incident itself exists."
    ],
-   "src": "Reporting summarized from Very Nigerian and Wahala Room, Dec. 18, 2026.",
+   "src": "Reporting summarized from Very Nigerian, Wahala Room, NigerianWaves and The News Chronicle, Dec. 18, 2026. Video via @ifinediehub on Instagram, first spread on X via @JbrandyOfficial.",
    "url": "https://verynigerian.com/burna-boy-collects-gun-from-bodyguard-confronts-touts-in-lagos-for-damaging-his-ferrari/",
    "audio": "https://audio.yeepost.com/burnalagosferrari.mp3",
    "audio_fr": "https://audio.yeepost.com/fr/burnalagosferrari.mp3"
@@ -48543,6 +48723,13 @@
  },
  "lists": {
   "top": [
+   "lampedusa14migrantsday",
+   "netmigration72years",
+   "ugandadiasporaconvention",
+   "ghanahomecomingunesco",
+   "tsustadium60mstudy",
+   "ghlobalassemblyropaa",
+   "mangionesentencingfriday",
    "kagame40bnmonusco",
    "teacommissionerjan10",
    "iommigrantsmatter63",
@@ -50347,6 +50534,8 @@
    "scotus"
   ],
   "politics": [
+   "mangionesentencingfriday",
+   "netmigration72years",
    "epsteinlawsequelcnn",
    "jackyliangfuneral",
    "dcsuesprojects31",
@@ -51006,6 +51195,7 @@
    "ford"
   ],
   "houston": [
+   "tsustadium60mstudy",
    "teacommissionerjan10",
    "icechristmassurge",
    "hpdicezero50",
@@ -51311,6 +51501,9 @@
    "foofighters"
   ],
   "world": [
+   "ghlobalassemblyropaa",
+   "ugandadiasporaconvention",
+   "lampedusa14migrantsday",
    "apchukdiaspora15bn",
    "kagame40bnmonusco",
    "mukwegemonusco20",
@@ -51999,6 +52192,7 @@
    "rtxspark"
   ],
   "culture": [
+   "ghanahomecomingunesco",
    "newmusicfridaydec18",
    "burnalagosferrari",
    "werrasonmuzikin19",
@@ -54046,6 +54240,13 @@
   "apchukdiaspora15bn": 1,
   "dangotecameroon30k": 1,
   "newmusicfridaydec18": 1,
-  "epsteinlawsequelcnn": 1
+  "epsteinlawsequelcnn": 1,
+  "lampedusa14migrantsday": 1,
+  "netmigration72years": 1,
+  "ugandadiasporaconvention": 1,
+  "ghanahomecomingunesco": 1,
+  "tsustadium60mstudy": 1,
+  "ghlobalassemblyropaa": 1,
+  "mangionesentencingfriday": 1
  }
 }
