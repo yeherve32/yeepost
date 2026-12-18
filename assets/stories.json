@@ -1,5 +1,180 @@
 {
  "articles": {
+  "rutshurukillingsweek": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Rutshuru",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "A Week of Killings in Rutshuru: A Money-Changer Shot at Home, Eleven Households Looted, Two Riders Found Dead",
+   "dek": "Civilians were killed and homes stripped across Bukoma, Binza and Bunagana this week in Rutshuru territory, North Kivu; two motorcycle riders kidnapped two weeks earlier were found dead on the Rwindi-Kibirizi road.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Bunagana.jpg/960px-Bunagana.jpg",
+   "alt": "Bunagana in North Kivu",
+   "cap": "Bunagana, North Kivu (file photograph, not a photograph of this week\u2019s attacks). Photo: VOA, Nicolas Pinault, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "RUTSHURU \u2014 A succession of killings, lootings and kidnappings has struck civilians this week across Rutshuru territory in North Kivu, in the groupements of Bukoma and Binza and around Bunagana, ReelActu reported Friday, December 18. In Bunagana, a money-changer identified as Sande, originally from Gasave, was shot dead at his home in the night of Thursday to Friday; his wife was gravely wounded, and provincial deputy Ngaruye Muhozi Emmanuel, who denounced the attack, said the assailants also cut the victim's fingers.",
+    "The same night, in Kibututu in Bukoma groupement, eleven households were looted and a man was killed during the incursion. In Binza groupement, two other civilians were killed this week at Kiseguru, according to local sources. And on Thursday, two motorcycle riders \u2014 Daramu, of Kiwanja, and another man from Kibirizi, both kidnapped two weeks earlier \u2014 were found dead on the Rwindi-Kibirizi road.",
+    "No armed group was named in the reports, and the incidents were not attributed. For Congolese families in Houston with people in Rutshuru, the pattern is the news: a money-changer at home, households emptied in a night, riders taken and not returned \u2014 in a territory where the ceasefire paper has yet to become safety on the road."
+   ],
+   "src": "Reporting summarized from ReelActu, Dec. 18, 2026.",
+   "url": "https://www.reelactu.com/nord-kivu-une-serie-d-assassinats-et-de-pillages-signalee-dans-le-territoire-de-",
+   "audio": "https://audio.yeepost.com/rutshurukillingsweek.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rutshurukillingsweek.mp3"
+  },
+  "onipidentificationdiaspora": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIASPORA HUB",
+   "title": "Congo Starts Counting Its Own: Population Identification Launches in Four Kinshasa Communes, Diaspora Included in the Plan",
+   "dek": "The ONIP began identifying residents in Ngaliema, Ngiri-Ngiri, Lemba and Masina on Thursday, the first phase of a general population file meant to give every citizen an identification number and a national identity card \u2014 with Congolese abroad named as a possible extension.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2007_Kinshasa_2127406497.jpg/960px-2007_Kinshasa_2127406497.jpg",
+   "alt": "A street in Kinshasa",
+   "cap": "Kinshasa (file photograph). Photo: Irene2005, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 The Democratic Republic of Congo officially launched population identification operations on Thursday, December 17, beginning in four pilot communes of Kinshasa \u2014 Ngaliema, Ngiri-Ngiri, Lemba and Masina \u2014 where agents of the National Population Identification Office, ONIP, are identifying residents in a process meant to extend progressively across the country, ReelActu reported Friday.",
+    "Interior Vice-Prime Minister Jacquemain Shabani Lukoo, at ONIP headquarters for the launch, announced the ambition to extend identification to all 26 provinces and 145 territories. Today, December 17, identification begins in the Democratic Republic of Congo, he said, also raising the possibility of extending the operation to Congolese living abroad so they can benefit from the same right.",
+    "The general population file is meant to give every citizen an identification number and an official identity document, and to supply the government with statistics for public policy. For Congolese in Houston, the line to watch is the diaspora one: if identification reaches Congolese abroad, the identity card question \u2014 long settled by passports and voter cards \u2014 gets a new answer. No timetable for that extension was announced."
+   ],
+   "src": "Reporting summarized from ReelActu, Dec. 18, 2026.",
+   "url": "https://www.reelactu.com/rdc-l-identification-de-la-population-officiellement-lancee-a-kinshasa-dans-quat",
+   "audio": "https://audio.yeepost.com/onipidentificationdiaspora.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/onipidentificationdiaspora.mp3"
+  },
+  "mitenditankerfire": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Fire on the RN1 at Mitendi: A Fuel Tanker Burns Through Two Clinics and Homes, No Deaths Reported",
+   "dek": "A fuel truck overturned Thursday evening on National Road 1 in Mont-Ngafula, Kinshasa, and the fire spread to two health facilities, shops and houses; the commune mayor said Friday morning that no deaths had been recorded.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/2007_vehicle_Kinshasa_377324169.jpg/960px-2007_vehicle_Kinshasa_377324169.jpg",
+   "alt": "A vehicle in Kinshasa",
+   "cap": "A vehicle in Kinshasa (file photograph, not a photograph of the Mitendi fire). Photo: Sand Paper, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 A truck carrying fuel overturned on Thursday evening, December 17, on National Road 1 in the Mitendi quarter, near the Mbenseke cemetery in Mont-Ngafula commune, and the fire spread to buildings on both sides of the road, ReelActu reported Friday. The blaze was reported at about 8:30 p.m.; by Friday the truck lay burned out and overturned at the roadside, two health facilities, several shops and homes had been ravaged, a tree was consumed and SNEL power cables lay on the ground, with electricity disrupted in the sector, the Congolese Press Agency also reported.",
+    "On the human toll, the mayor of Mont-Ngafula said on Friday morning that no deaths had been recorded, and the Mitendi quarter chief had likewise reported no loss of life in the first hours. The final toll \u2014 including any wounded and the people affected by the destruction of the two health facilities \u2014 remains to be established.",
+    "The exact circumstances are not yet known. A judicial police officer cited by ACP mentioned an explosion that may have preceded the spread of the flames; the causes of the overturn and the fire are for the competent services to determine, along with the extent of the damage and the work needed to secure the site, damaged power cables included."
+   ],
+   "src": "Reporting summarized from ReelActu and the Congolese Press Agency (ACP), Dec. 18, 2026.",
+   "url": "https://www.reelactu.com/kinshasa-un-camion-citerne-prend-feu-a-mitendi-deux-structures-hospitalieres-et-",
+   "audio": "https://audio.yeepost.com/mitenditankerfire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mitenditankerfire.mp3"
+  },
+  "farmbillsenate889": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "88 to 9: The Senate Passes the First Farm Bill in Eight Years, and the SNAP Cuts Wait Until 2029",
+   "dek": "Congress has passed a five-year farm bill delaying planned food-stamp changes by two years, until the end of 2029; the measure now goes to President Trump, who had pressed his party to pass it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_FoodLand_grocery_store_in_Blairsville%2C_Ga.jpg/960px-A_FoodLand_grocery_store_in_Blairsville%2C_Ga.jpg",
+   "alt": "A grocery store in Georgia",
+   "cap": "A grocery store in Blairsville, Georgia (file photograph). Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 Congress has passed a new five-year farm bill, the first sweeping agriculture and nutrition bill since 2018, after the Senate approved it Friday, December 18, by 88 to 9, following House passage last week, CNN reported. The measure now goes to President Donald Trump, who had called on lawmakers of his party to pass a farm bill while they still held the majority; Democrats take control of the House and Senate in January.",
+    "For Houston households, the operative line is food stamps. The bill delays by two years the SNAP changes enacted in the president's big, beautiful bill \u2014 originally set for 2027, now punted to the end of 2029. Those changes would make states pay a share of SNAP costs if their error rates stay above 6 percent, a threshold at least 43 states and territories exceeded last year; the Congressional Budget Office forecast $41 billion in federal savings over eight years, with states potentially cutting at least 300,000 people, including 96,000 children. The work requirements already in effect remain unchanged, and SNAP enrollment has already fallen sharply this year.",
+    "The bill also makes E15 ethanol fuel available year-round and extends the Environmental Protection Agency's pesticide safety review deadline from the end of this year to 2031, over bipartisan objections. Democrats are betting the two-year delay lets a future Congress kill the SNAP cost-shift entirely; Senate Majority Leader John Thune insisted the delay was the price of Democratic votes, not regret: just because we are delaying it does not mean the policy is going away."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 18, 2026.",
+   "url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/farmbillsenate889.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/farmbillsenate889.mp3"
+  },
+  "hisdbaileylibraries": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SCHOOLS",
+   "title": "'Not Committed to Anything': HISD's New Chief Puts the Miles Playbook \u2014 Libraries Included \u2014 Up for Review",
+   "dek": "Acting Superintendent Kasey Bailey, speaking to reporters Thursday for the first time since Mike Miles resigned, said the New Education System and its AI programs are not locked in, and left the door open to bringing back school libraries and librarians.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/13-11-02-olb-by-RalfR-03.jpg/960px-13-11-02-olb-by-RalfR-03.jpg",
+   "alt": "A public library interior",
+   "cap": "A public library (file photograph, not an HISD campus). Photo: Ralf Roletschek, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston ISD Acting Superintendent Kasey Bailey spoke to reporters Thursday afternoon for the first time since stepping into the role after Mike Miles' resignation, and made clear the Miles-era playbook is not locked in. I am not committed to anything that was under the previous reforms, she said, including the New Education System model and its AI programs, Houston Signal reported Friday.",
+    "Bailey, who has spent 13 years in HISD as a teacher, assistant principal, principal and district leader, said her main focus is stability in classrooms and listening to teachers, families and elected trustees. She has already lifted a cap on teacher evaluations, retroactively, and ended required scripting for classroom turn and talk exercises. She also left the door open to bringing back school libraries and librarians \u2014 converted to team centers under NES \u2014 while noting the cost of staffing them, and said she is reviewing staffing and spending ahead of spring budget planning.",
+    "She acknowledged missteps in special education this year and said the district is on track with state compliance requirements. How long she serves in the acting role, she said, is still unknown. For diaspora families with children in HISD classrooms, the practical questions are now open ones: whether NES stays, whether libraries return, and what the spring budget does to both."
+   ],
+   "src": "Reporting summarized from Houston Signal, Dec. 18, 2026, on Kasey Bailey\u2019s Thursday remarks to reporters.",
+   "url": "https://houstonsignal.beehiiv.com/p/friday-december-18-hisds-new-chief-signals-a-reset",
+   "audio": "https://audio.yeepost.com/hisdbaileylibraries.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdbaileylibraries.mp3"
+  },
+  "council105smartphone": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CONGO",
+   "title": "Ebola, the Exchange Rate and a Smartphone Factory: Tshisekedi Chairs the 105th Council of Ministers",
+   "dek": "President F\u00e9lix Tshisekedi presided Friday at the Cit\u00e9 de l'Union africaine over a council agenda running from security and Ebola to reviving the CADECO savings bank, special economic zones in all 26 provinces, and a plant to assemble mobile phones.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Centre_Financier_de_Kinshasa.jpg/960px-Centre_Financier_de_Kinshasa.jpg",
+   "alt": "The Financial Centre of Kinshasa",
+   "cap": "The Financial Centre of Kinshasa (file photograph). Photo: Kitangaza.1953, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix-Antoine Tshisekedi Tshilombo presided Friday, December 18, at the Cit\u00e9 de l'Union africaine over the 105th meeting of the Council of Ministers, the presidency announced. The security and humanitarian situation, the movement of the exchange market, the Ebola response and financing the revival of the Caisse g\u00e9n\u00e9rale d'\u00e9pargne du Congo, CADECO, were among the main items on the agenda.",
+    "The council also took up preparation of a National Pact for academic, scientific, technological excellence and innovation for 2027-2035, and examined files on improving the business climate, developing special economic zones in the country's 26 provinces, and building a factory to assemble mobile phones and smartphones, aimed at narrowing the digital divide. Three draft texts on electricity, diplomacy and financial markets were also submitted to the government.",
+    "The presidency published the agenda, not decisions. For Congolese in Houston sending money home, the items to watch are the exchange market and CADECO: a revived public savings bank and a steadier franc are the difference between a remittance that lands whole and one that shrinks on arrival."
+   ],
+   "src": "Reporting summarized from the Presidency of the Democratic Republic of Congo, Dec. 18, 2026.",
+   "url": "https://presidence.cd/actualite-detail/actualite/le_chef_de_letat_felix_antoine_tshisekedi_tshilombo_preside_ce_vendredi_18_decembre_2026_a_la_cite_de_lunion_africaine_la_105_reunion_du_conseil_des_ministres",
+   "audio": "https://audio.yeepost.com/council105smartphone.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/council105smartphone.mp3"
+  },
+  "ayisobafoyetemakasoma": {
+   "time": "11:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Fo Yete Makasoma': Big Twins Africa and Grammy Nominee King Ayisoba Release a Song of Heritage",
+   "dek": "The Ghanaian traditional group Big Twins Africa joined King Ayisoba for a single released worldwide Friday, as Ayisoba prepares for the 69th Grammy Awards, where he is nominated with Rocky Dawuni for Best African Music Performance.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/A_chief_dancing_to_traditional_music.jpg/960px-A_chief_dancing_to_traditional_music.jpg",
+   "alt": "A chief dancing to traditional music in Ghana",
+   "cap": "A chief dancing to traditional music in Ghana (file photograph, not a photograph of Big Twins Africa or King Ayisoba). Photo: Kofiarkohbaidoo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "ACCRA \u2014 Ghanaian traditional music group Big Twins Africa has joined forces with King Ayisoba for a new single, Fo Yete Makasoma, released worldwide on Friday, December 18, on major digital streaming platforms, Ghana Guardian reported. The track brings together two acts whose work centres on celebrating Ghana's cultural heritage and maintaining indigenous African musical traditions.",
+    "The song had already been performed before its official launch, including at shows in the United Kingdom, Morgan Heritage's Ghana x Jamaica Festival at the University of Ghana Stadium, and the 2026 Afro Gastro Festival at the Kwame Nkrumah Memorial Park, where Big Twins Africa said audiences reacted encouragingly.",
+    "The collaboration arrives as King Ayisoba prepares for the 69th Annual Grammy Awards, where he is nominated alongside Rocky Dawuni in the Best African Music Performance category for their song No Tradition, No Africa. For Houston's Ghanaian community, Friday's release is traditional music travelling the modern road: performed at home festivals first, then streamed everywhere at once."
+   ],
+   "src": "Reporting summarized from Ghana Guardian, Dec. 18, 2026.",
+   "url": "https://ghanaguardian.com/big-twins-africa-and-king-ayisoba-announce-new-single-fo-yete-makasoma/",
+   "audio": "https://audio.yeepost.com/ayisobafoyetemakasoma.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ayisobafoyetemakasoma.mp3"
+  },
   "largucodeco10": {
    "time": "10:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
@@ -49247,6 +49422,13 @@
  },
  "lists": {
   "top": [
+   "rutshurukillingsweek",
+   "onipidentificationdiaspora",
+   "mitenditankerfire",
+   "farmbillsenate889",
+   "hisdbaileylibraries",
+   "council105smartphone",
+   "ayisobafoyetemakasoma",
    "largucodeco10",
    "icefalsetestimony40",
    "onokombamakalaevac",
@@ -51079,6 +51261,7 @@
    "scotus"
   ],
   "politics": [
+   "farmbillsenate889",
    "trumpauthoritysplinters",
    "icefalsetestimony40",
    "biaappeal10dayblocked",
@@ -51445,6 +51628,7 @@
    "envoys"
   ],
   "business": [
+   "council105smartphone",
    "dangotecameroon30k",
    "iommigrantsmatter63",
    "stablecoinremittance636",
@@ -51743,6 +51927,7 @@
    "ford"
   ],
   "houston": [
+   "hisdbaileylibraries",
    "pasadenaisdclosures3",
    "houstontrail25mmemorial",
    "golfcrest144apartments",
@@ -52053,6 +52238,9 @@
    "foofighters"
   ],
   "world": [
+   "mitenditankerfire",
+   "onipidentificationdiaspora",
+   "rutshurukillingsweek",
    "onokombamakalaevac",
    "largucodeco10",
    "mahamidstatelessunwarns",
@@ -52752,6 +52940,7 @@
    "rtxspark"
   ],
   "culture": [
+   "ayisobafoyetemakasoma",
    "unclewafflesbaddie",
    "wendyshaygirlfromghana",
    "chef187rjkanierra",
@@ -54834,6 +55023,13 @@
   "pasadenaisdclosures3": 1,
   "wendyshaygirlfromghana": 1,
   "unclewafflesbaddie": 1,
-  "trumpauthoritysplinters": 1
+  "trumpauthoritysplinters": 1,
+  "rutshurukillingsweek": 1,
+  "onipidentificationdiaspora": 1,
+  "mitenditankerfire": 1,
+  "farmbillsenate889": 1,
+  "hisdbaileylibraries": 1,
+  "council105smartphone": 1,
+  "ayisobafoyetemakasoma": 1
  }
 }
