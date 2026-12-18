@@ -1,5 +1,180 @@
 {
  "articles": {
+  "hisdbaileyreset": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "Not Locked In: HISD's New Chief Opens the Miles Playbook for Review",
+   "dek": "Acting Superintendent Kasey Bailey, a week into the job, told reporters Thursday she will review New Education System staffing, reconsider how many schools use the model, and treat unions as partners \u2014 while defending the academic gains of the takeover years.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/A_media_center-library_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_06.jpg/960px-A_media_center-library_in_a_modern_public_high_school_in_the_United_States_%E2%80%93_Hayesville_High_School_in_Clay_County%2C_North_Carolina_06.jpg",
+   "alt": "A school media center and library",
+   "cap": "A school media center-library (file photograph, Hayesville High School, North Carolina \u2014 not an HISD campus). Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston ISD Acting Superintendent Kasey Bailey, who took the job on December 11 after Mike Miles resigned, used her first press conference on Thursday to signal course corrections without repudiating the takeover era, the Houston Press reported Friday. She endorsed the academic gains made under Miles but criticized decisions including the movement of some 3,000 special-education students out of their home schools \u2014 a consolidation now under investigation by the U.S. Department of Education and the Texas Education Agency.",
+    "Bailey said she has met Jackie Anderson, president of the Houston Federation of Teachers, and called union representatives partners, not obstacles \u2014 a reversal from Miles, who ended regular superintendent-union meetings. As budget planning approaches, she said the district will examine staffing at New Education System schools, the roughly 130 campuses built around daily timed tests, and is willing to reconsider how many schools use the model. She also left open reimagining the Team centers that effectively shut many NES libraries, and has already lifted the cap on teacher observation scores.",
+    "The money frames every choice: HISD has lost more than 12,000 students since fall 2025, and their state funding went with them. Bailey said she does not know how long she will serve or when elected trustees will replace the state-appointed board \u2014 that, she said, will be the new commissioner's decision once Governor-elect Gina Hinojosa takes office. For diaspora families with children in HISD, the practical questions are now on the table in public: libraries, special education, teacher scripting, and whether the NES model survives its founder."
+   ],
+   "src": "Reporting summarized from the Houston Press, Dec. 18, 2026, and the Houston Standard, Dec. 18, 2026.",
+   "url": "https://www.houstonpress.com/news/appears-change-is-afoot-at-hisd-with-new-acting-superintendent/",
+   "audio": "https://audio.yeepost.com/hisdbaileyreset.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hisdbaileyreset.mp3"
+  },
+  "rwandaeujanuarydeal": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "January Signatures, Mid-2027 Flights: Rwanda Sets a Date for Europe's Deportation Hub",
+   "dek": "Interior Minister Vincent Biruta said Thursday that Rwanda will sign memoranda with Austria, Denmark, Germany, Greece and the Netherlands in January and expects a first pilot group of rejected asylum seekers by mid-2027 \u2014 over rights groups' warnings.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/A_building_in_Kigali%2C_Rwanda.jpg/960px-A_building_in_Kigali%2C_Rwanda.jpg",
+   "alt": "A building in Kigali, Rwanda",
+   "cap": "A building in Kigali, Rwanda (file photograph). Photo: Schlawgclart, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KIGALI \u2014 Rwanda expects to receive a first pilot group of people whose asylum claims have been definitively rejected in Austria, Denmark, Germany, Greece and the Netherlands by mid-2027, Interior Minister Vincent Biruta announced Thursday, December 17, in Kigali, InfoMigrants reported Friday. Rwanda will sign memoranda of understanding with the five countries in January, Biruta said, with separate bilateral agreements to follow. Greece has said it expects first transfers in April, earlier than Biruta's estimate, and the timeline is not settled.",
+    "The center would not assess asylum claims; it would take only people who have been through procedures in one of the five countries and face an enforceable removal decision. Rwandan sources told AFP there would be no nationality restrictions, though minors would be excluded, and the Netherlands has said the first phase would involve only single men. Biruta rejected the term return hub, saying arrivals would be registered, given legal documents, and could return home, settle in Rwanda, or move where they have a right to stay, with Europe covering operating costs. He did not say how many people Rwanda has agreed to take; diplomatic sources previously put the pilot at about 100.",
+    "Human Rights Watch called the idea a particularly cruel departure from the European Union's founding values, and UN human rights chief Volker Turk questioned sending people to a country with which they have no genuine connection. The Democratic Republic of Congo said the plan contrasts with EU countries' commitment to international law. For African families split between Houston and Europe, Friday's announcement turns a November idea into a calendar: signatures in January, and \u2014 if the governments hold their course \u2014 the first flights before the middle of 2027."
+   ],
+   "src": "Reporting summarized from InfoMigrants, Dec. 18, 2026, with AFP, dpa and Reuters.",
+   "url": "https://www.infomigrants.net/en/post/75352/rwanda-expects-first-migrants-from-five-eu-countries-by-mid2027",
+   "audio": "https://audio.yeepost.com/rwandaeujanuarydeal.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rwandaeujanuarydeal.mp3"
+  },
+  "nigeriapmikenya": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY",
+   "title": "56.9: Nigeria Passes Kenya as Africa's Fastest-Improving Business Economy",
+   "dek": "Nigeria's purchasing managers' index rose 7.2 points between January and November to 56.9, the biggest improvement among eight African economies tracked, BusinessDay reported Friday \u2014 with inflation easing to 13.92 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lagos-centre-from-executive-lounge-Continental-hotel-2026-IMG_7970_%28cropped%29.jpg/960px-Lagos-centre-from-executive-lounge-Continental-hotel-2026-IMG_7970_%28cropped%29.jpg",
+   "alt": "Central Lagos seen from above",
+   "cap": "Central Lagos (file photograph, 2026). Photo: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LAGOS \u2014 Nigeria recorded the biggest improvement in business activity among eight African economies in 2026, displacing Kenya, which led the group a year earlier, BusinessDay reported Friday, December 18, in its analysis of the Purchasing Managers' Index compiled by Stanbic IBTC Bank and S&P Global. Nigeria's index rose 7.2 points to 56.9 in November from 49.7 in January \u2014 its tenth consecutive month of improvement and the strongest expansion since February 2022 \u2014 ahead of Kenya at 53.6 and Uganda at 53.5.",
+    "Annual inflation eased to 13.92 percent in November from 14.06 percent in October, a sixth consecutive monthly decline and the lowest since September 2020. Stanbic IBTC kept its forecast for Nigeria to grow 4.27 percent in 2026 and 4.65 percent in 2027, after third-quarter growth of 4.99 percent. The picture was uneven across the continent: Ghana and Mozambique kept expanding, while South Africa's index fell to 48.8 and Egypt's to 46.4, and Kenya's inflation rose to 7.6 percent, above its central bank's target band.",
+    "For Nigerian Houstonians deciding where remittances, land purchases and business money go next year, the numbers describe a private sector hiring and ordering again \u2014 with a caution inside the same survey: purchase-cost inflation accelerated for a fourth straight month in November, and business confidence weakened to a near two-year low. Momentum and nerves, in the same index."
+   ],
+   "src": "Reporting summarized from BusinessDay, Dec. 18, 2026, analysing Stanbic IBTC Bank and S&P Global PMI data.",
+   "url": "https://businessday.ng/africa/article/nigeria-overtakes-kenya-as-africas-fastest-improving-business-activity-hub/",
+   "audio": "https://audio.yeepost.com/nigeriapmikenya.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriapmikenya.mp3"
+  },
+  "sterlingshireeasthouston": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "200 Homes, Half at Half the Median Income: A $70 Million Bet on East Houston",
+   "dek": "Fairstead has closed a $70 million acquisition and rehabilitation of the 200-unit Sterlingshire Apartments in East Houston, keeping every unit income-restricted under a Section 8 contract, with renovations due within 22 months.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/LasAmericasApartmentsGulftonHouston.JPG/960px-LasAmericasApartmentsGulftonHouston.JPG",
+   "alt": "Apartment buildings in Houston",
+   "cap": "Apartment buildings in Houston (file photograph, Las Americas Apartments, Gulfton \u2014 not Sterlingshire). Photo: WhisperToMe, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Fairstead has closed on a $70 million acquisition and rehabilitation of Sterlingshire Apartments, a 200-unit affordable housing community at 9002 Sterlingshire Street in East Houston, We Are Houston reported Friday, December 18. Renovation work is already underway and is expected to finish within 22 months, covering kitchens and bathrooms, new cabinetry and countertops, updated appliances, new doors and hardware, and accessibility work to meet HUD and ADA requirements.",
+    "The 1971 community of one- to three-bedroom units across 22 two-story buildings operates under a project-based Section 8 contract: half the units are reserved for residents earning up to 50 percent of area median income, and the rest for residents earning up to 60 percent. The financing combines $36 million in tax-exempt bonds from the Houston Housing Finance Corporation, $2.9 million in annual federal low-income housing tax credits through the Texas Department of Housing and Community Affairs, a Freddie Mac tax-exempt loan and a PNC bridge note.",
+    "Sterlingshire is Fairstead's sixth affordable purchase in Houston, bringing its local portfolio to nearly 2,000 units. For diaspora families watching Houston rents, the significance is preservation: 200 homes that stay income-restricted through a renovation, rather than converting to market rate \u2014 the opposite direction from much of the city's apartment market."
+   ],
+   "src": "Reporting summarized from We Are Houston, Dec. 18, 2026.",
+   "url": "https://wehouston.org/news/2026/12/18/fairstead-sterlingshire-apartments-east-houston",
+   "audio": "https://audio.yeepost.com/sterlingshireeasthouston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sterlingshireeasthouston.mp3"
+  },
+  "delphiallenoverturned": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Delphi, Indiana",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS",
+   "title": "130 Years, Undone: An Appeals Court Throws Out the Delphi Murder Convictions",
+   "dek": "An Indiana appeals court ruled 2-1 on Friday that Richard Allen's confessions \u2014 made while psychotic after months in isolation \u2014 should never have reached the jury, overturning his convictions in the killings of Abby Williams and Libby German and ordering a new trial.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Civil_War_monument%2C_Delphi_Indiana%2C_USA%2C_detail%2C_ca._4888.jpeg/960px-Civil_War_monument%2C_Delphi_Indiana%2C_USA%2C_detail%2C_ca._4888.jpeg",
+   "alt": "The Civil War monument in Delphi, Indiana",
+   "cap": "The Civil War monument in Delphi, Indiana (file photograph). Photo: Carptrash, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "DELPHI, Indiana \u2014 An Indiana appeals court on Friday overturned the murder convictions of Richard Allen, sentenced to 130 years for killing Abigail Williams, 13, and Liberty German, 14, in the small community of Delphi, and ordered a new trial, CNN reported. In a 2-1 decision, the court held the trial judge should not have admitted Allen's confessions, made while he was experiencing psychosis after months in isolation awaiting trial. Whatever the gravity of the crimes charged, neither the United States Constitution nor the Indiana Constitution permits a conviction built on confessions obtained under such conditions, Judge Elaine Brown wrote, in an opinion also signed by Judge Nancy Vaidik. The confessions cannot be used in any future trial.",
+    "The court also ruled the trial judge erred in barring defense expert testimony \u2014 on whether the girls were killed by unknown participants in a pagan ritual, and on whether marks on an unfired bullet can be traced to a specific gun, as prosecutors had asserted. Judge Robert Altice dissented, calling the 99-page majority opinion a reweighing of the evidence. The Indiana Attorney General's Office did not immediately say whether it will appeal.",
+    "Allen was convicted in 2024, more than five years after the girls were found near an abandoned railroad trestle on February 14, 2017, a day after they went missing; one had recorded a man nearby saying, down the hill. Prosecutors said an unspent bullet between the bodies had been cycled through Allen's handgun; the defense said no witness identified him on the trail and no fingerprint, DNA or forensic evidence linked him to the scene. Friday's ruling does not free Allen or declare him innocent \u2014 it sends one of America's most watched murder cases back to a courtroom, without the confessions at its center."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 18, 2026.",
+   "url": "https://www.cnn.com/2026/12/18/us/delphi-murder-convictions-overturned?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/delphiallenoverturned.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/delphiallenoverturned.mp3"
+  },
+  "dcsuestrumpprojects": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS",
+   "title": "New Year's Eve, Rammed Through? Washington Sues to Stop Trump's Pet Projects",
+   "dek": "The District of Columbia sued the Trump administration Thursday evening to block a December 31 vote approving a championship golf course, a painted White House office building and a Lincoln Memorial promenade before Congress changes hands.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lincoln_Memorial%2C_Washington%2C_DC.jpg/960px-Lincoln_Memorial%2C_Washington%2C_DC.jpg",
+   "alt": "The Lincoln Memorial in Washington",
+   "cap": "The Lincoln Memorial in Washington (file photograph). Photo: Euelbenul, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 The District of Columbia filed a lawsuit against the Trump administration on Thursday evening to prevent a New Year's Eve vote by the National Capital Planning Commission to approve several of President Donald Trump's construction projects in the capital, CNN reported Friday. Attorney General Brian Schwalb argues the administration is circumventing normal procedures to fast-track the projects before Democrats take control of Congress in the new year.",
+    "The commission, which oversees federal construction in Washington and is currently made up of Trump allies, set a December 31 special meeting to vote on final approval for a proposed championship golf course, plans to paint a historic White House office building white, and a promenade around the Lincoln Memorial. Schwalb said the approvals would cause irreparable harm, including destroying cherry blossom trees and eliminating East Potomac Park's recreational amenities, among them three public golf courses. The Interior Department and the National Park Service are also named; the Park Service said it does not comment on litigation.",
+    "In January, two top Democrats on Capitol Hill will be able to replace two sitting Republicans on the commission, balancing it between Democratic picks and Trump loyalists. Numerous lawsuits have already been filed to halt construction on several of the president's projects. Friday's suit asks a court to decide whether a capital can be remade by a calendar \u2014 a vote scheduled for the last day the votes are there."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 18, 2026.",
+   "url": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/dcsuestrumpprojects.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dcsuestrumpprojects.mp3"
+  },
+  "lousyakuzalonely": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Brussels",
+   "cat": "culture",
+   "kicker": "MUSIC",
+   "title": "'Lonely,' Between Three Countries: Lous and the Yakuza Closes Her Year of Singles",
+   "dek": "OkayAfrica's Friday roundup highlights 'Lonely' by Lous and the Yakuza, the singer-songwriter who grew up between Congo, Belgium and Rwanda \u2014 the follow-up to October's 'Close My Eyes' in a suite of singles released this year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Brussels%2C_straatzicht_Rue_Lebeau_foto9_2015-06-07_13.06.jpg/960px-Brussels%2C_straatzicht_Rue_Lebeau_foto9_2015-06-07_13.06.jpg",
+   "alt": "Rue Lebeau in Brussels",
+   "cap": "Rue Lebeau in Brussels (file photograph, 2015 \u2014 not the artist). Photo: Michielverbeek, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "BRUSSELS \u2014 OkayAfrica's weekly roundup of African songs to hear, published Friday, December 18, highlights Lonely by Lous and the Yakuza, the singer-songwriter who grew up between Congo, Belgium and Rwanda. Soon as I open my eyes, I think about my dreams, she sings, in a track the roundup describes as indie to its bones, with Lous riding the beat like she has nothing to lose.",
+    "Lonely is the follow-up to October's Close My Eyes and part of a suite of singles she has released this year, the roundup notes \u2014 a slow, deliberate drip of songs rather than an album announcement. That geography in her biography is the music's engine: Congolese roots, a Belgian upbringing, Rwandan years, and a voice that moves between languages and scenes without asking any of them for permission.",
+    "For Houston's Congolese listeners, Lous is one of the clearest examples of the diaspora sound YEE Post follows each week: not rumba, not afrobeats, but the in-between music of children raised across borders. Friday's list puts her alongside Obongjayar and Ayra Starr's film song and Uncle Waffles' gqom \u2014 three different answers, in one week, to what African music sounds like now."
+   ],
+   "src": "Reporting summarized from OkayAfrica, Dec. 18, 2026.",
+   "url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+   "audio": "https://audio.yeepost.com/lousyakuzalonely.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lousyakuzalonely.mp3"
+  },
   "bukavumourning28": {
    "time": "1:00 PM CST",
    "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
@@ -49772,6 +49947,13 @@
  },
  "lists": {
   "top": [
+   "hisdbaileyreset",
+   "rwandaeujanuarydeal",
+   "nigeriapmikenya",
+   "sterlingshireeasthouston",
+   "delphiallenoverturned",
+   "dcsuestrumpprojects",
+   "lousyakuzalonely",
    "bukavumourning28",
    "gitmoicedetentionbarred",
    "houstonicesuitwhitmire",
@@ -51625,6 +51807,8 @@
    "scotus"
   ],
   "politics": [
+   "dcsuestrumpprojects",
+   "delphiallenoverturned",
    "sudantpsterminates",
    "gitmoicedetentionbarred",
    "eritreanrefugeedeportdec20",
@@ -51995,6 +52179,7 @@
    "envoys"
   ],
   "business": [
+   "nigeriapmikenya",
    "lobitowomenlubumbashi",
    "council105smartphone",
    "dangotecameroon30k",
@@ -52295,6 +52480,8 @@
    "ford"
   ],
   "houston": [
+   "sterlingshireeasthouston",
+   "hisdbaileyreset",
    "houstonicesuitwhitmire",
    "houstonmidtownrespite83",
    "houstonnewamericansclose",
@@ -52609,6 +52796,7 @@
    "foofighters"
   ],
   "world": [
+   "rwandaeujanuarydeal",
    "kamtoballotcameroon",
    "rubayayouthsflee",
    "bukavumourning28",
@@ -53317,6 +53505,7 @@
    "rtxspark"
   ],
   "culture": [
+   "lousyakuzalonely",
    "ayraobongjayarsomethinggood",
    "ayisobafoyetemakasoma",
    "unclewafflesbaddie",
@@ -55422,6 +55611,13 @@
   "sudantpsterminates": 1,
   "rubayayouthsflee": 1,
   "kamtoballotcameroon": 1,
-  "ayraobongjayarsomethinggood": 1
+  "ayraobongjayarsomethinggood": 1,
+  "hisdbaileyreset": 1,
+  "rwandaeujanuarydeal": 1,
+  "nigeriapmikenya": 1,
+  "sterlingshireeasthouston": 1,
+  "delphiallenoverturned": 1,
+  "dcsuestrumpprojects": 1,
+  "lousyakuzalonely": 1
  }
 }
