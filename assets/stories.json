@@ -1,5 +1,180 @@
 {
  "articles": {
+  "sb4deportationsletter": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Austin",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL",
+   "title": "Arrested Under a Blocked Law, Then Deported: Texas Democrats Demand the Count From Washington",
+   "dek": "Seven Texas Democrats in Congress, led by Rep. Joaquin Castro, asked Homeland Security on Thursday how many people arrested under Senate Bill 4 have been handed to federal custody or deported since 2024.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/A_service_road_at_the_US_Border_fence_in_El_Paso%2C_TX_%28a6e930e8-da2c-4c67-b39a-5c72f86402a5%29.JPG/960px-A_service_road_at_the_US_Border_fence_in_El_Paso%2C_TX_%28a6e930e8-da2c-4c67-b39a-5c72f86402a5%29.JPG",
+   "alt": "A service road at the U.S. border fence in El Paso, Texas",
+   "cap": "A service road at the U.S. border fence in El Paso, Texas (file photograph). Photo: National Trails Office, U.S. National Park Service, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "AUSTIN \u2014 Seven Texas Democrats in Congress demanded answers Thursday, December 17, about the Trump administration's role in deporting immigrants arrested by police under a state law a federal judge had said was likely unconstitutional, The Texas Tribune reported Friday. In a letter led by U.S. Rep. Joaquin Castro of San Antonio, the lawmakers asked Homeland Security Secretary Markwayne Mullin how his department coordinates with state and local officials enforcing Senate Bill 4, which makes illegally crossing the Texas-Mexico border a state crime.",
+    "The letter follows a Tribune investigation published this month that found state and local police arrested at least 48 people under SB 4 during a period when a court order temporarily blocked Texas from enforcing the law, and that at least 29 of them were handed to federal officials and deported. The lawmakers asked for the number of people transferred to federal custody or deported since 2024 after an SB 4 arrest, and pressed for details on private contractors who transport people arrested under SB 4 or 287(g) agreements to federal custody. \u201cTexas cannot operationalize this unconstitutional scheme without federal support,\u201d the letter said.",
+    "U.S. District Judge David Ezra found SB 4 likely unconstitutional and temporarily blocked enforcement; the 5th Circuit later tossed that lawsuit without deciding the underlying questions, and a new challenge is pending before the appeals court, which has allowed the law to take effect while the case plays out. In the first five months after SB 4 took effect, the Tribune found, state and local police made at least 91 arrests under it. For Houston families, the question in the letter is practical: how a traffic stop far from the border can become a deportation."
+   ],
+   "src": "Reporting summarized from The Texas Tribune, Dec. 18, 2026.",
+   "url": "https://www.more.md/agent/texas-tribune/content/general/democrats-in-congress-seek-answers-on-deportations-tied-to-previously-blocked-texas-immigration-law",
+   "audio": "https://audio.yeepost.com/sb4deportationsletter.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sb4deportationsletter.mp3"
+  },
+  "biaappeal10dayblocked": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION",
+   "title": "Thirty Days, Not Ten: A Federal Judge Blocks the Rule That Would Have Fast-Tracked Deportation Appeals",
+   "dek": "Judge Randolph Moss held that cutting the time to appeal a deportation order from 30 days to 10 was arbitrary and capricious, a day before the new immigration appeals rule was to take effect.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Norges_lover_rettssal.jpg/960px-Norges_lover_rettssal.jpg",
+   "alt": "A courtroom interior",
+   "cap": "A courtroom interior (file photograph). Photo: Glenn Stangeland, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 A federal court has blocked the most significant parts of a Trump administration rule that would have made it dramatically harder for people facing deportation to appeal their cases, the American Immigration Council said Thursday, December 17. The rule, set to take effect December 17, would have cut the time most people have to file an appeal with the Board of Immigration Appeals from 30 days to just 10, and made it standard practice to dismiss most appeals without substantive review.",
+    "U.S. District Judge Randolph Moss in Washington issued a 77-page opinion on Wednesday, a day before the regulations were scheduled to take effect, holding that the 10-day deadline, on its own and combined with the other restrictions, was \u201carbitrary and capricious.\u201d The court also put on hold a provision requiring dismissal of most appeals within 15 days unless a majority of the board's permanent members agreed to consider them further. The lawsuit was brought by five immigrant legal services organizations, including the Amica Center for Immigrant Rights, Brooklyn Defender Services and the National Immigrant Justice Center.",
+    "The administration first introduced the changes in February; in March the court struck down three provisions for failure to follow the public comment process, and the Justice Department published final regulations on November 17, prompting the coalition to return to court. The Board of Immigration Appeals is the highest administrative body for interpreting immigration law, and most appeals before it involve deportation orders and applications for relief. For now, the 30-day clock families and their lawyers know remains the clock."
+   ],
+   "src": "Reporting summarized from the American Immigration Council and Reuters reporting, Dec. 17\u201318, 2026.",
+   "url": "https://immigrationrights.org/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
+   "audio": "https://audio.yeepost.com/biaappeal10dayblocked.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/biaappeal10dayblocked.mp3"
+  },
+  "cenireferendumc64lines": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "The Referendum Machinery Moves, the Opposition Draws Its Lines: Kinshasa's Friday Papers",
+   "dek": "Congo's electoral commission has adopted the rules for a possible constitutional referendum, while the C64 opposition coalition threatens civil disobedience against any third-term path.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Felix_Tshisekedi%2C_President_of_the_Democratic_Republic_of_the_Congo_%2855078564106%29_%28cropped%29.jpg",
+   "alt": "President F\u00e9lix Tshisekedi of the Democratic Republic of Congo",
+   "cap": "President F\u00e9lix Tshisekedi of the Democratic Republic of Congo (file photograph). Photo: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's Friday newspapers are dominated by two moves in opposite directions. The National Independent Electoral Commission (CENI), meeting under its president Denis Kadima Kazadi, adopted unanimously on Wednesday, December 16, the implementing measures for the law governing a possible popular consultation, Infos27 reported \u2014 the regulatory machinery of a constitutional referendum taking shape, step by step.",
+    "Against it, the Coalition Article 64 (C64) \u2014 Martin Fayulu, Jean-Marc Kabund, Mo\u00efse Katumbi, Matata Ponyo and Delly Sesanga \u2014 hardened its language toward President F\u00e9lix Tshisekedi after his state-of-the-nation address to parliament in congress, Le Potentiel reported. The five opposition figures threaten a civil disobedience campaign against any constitutional revision, third presidential term or slip in the 2028 electoral calendar, and set three demands: renounce any change to the fundamental law, take political de-escalation measures including the return of exiles, and convene an inclusive national dialogue mediated by the CENCO and ECC churches. The coalition rejects both the referendum and the dialogue proposed by the president, AfricaNews reported.",
+    "The same press review carries the east: violent fighting in the Ruzizi plain around Mutarule, in Uvira territory, South Kivu, where the FARDC say they inflicted heavy losses on Rwandan forces and their auxiliaries, La R\u00e9f\u00e9rence Plus reported, and the army accuses former president Joseph Kabila of recruiting mercenaries. For Congolese in Houston watching two clocks at once \u2014 a referendum file in Kinshasa and a war in South Kivu \u2014 Friday's papers say neither is waiting for the other."
+   ],
+   "src": "Reporting summarized from the Congolese press review of Dec. 18, 2026 (Le Potentiel, Forum des As, Infos27, via Digitalcongo and Beta Lisolo).",
+   "url": "https://www.digitalcongo.org/detail18984-le-potentiel-la-c64-fixe-ses-lignes-rouges-a-tshisekedi-revue-de-presse-de-ce-vendredi-18-decembre-2026",
+   "audio": "https://audio.yeepost.com/cenireferendumc64lines.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cenireferendumc64lines.mp3"
+  },
+  "tsiboeclearance1000": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "Clearances for Sale, $3,000 at a Time: A Ghana-Born Contractor Is Among Five Charged in Washington",
+   "dek": "Prosecutors say more than 1,000 people were fraudulently sponsored into the Secret and Top Secret clearance process; buyers have until January 17 to report themselves to the FBI.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/9th_Street_dry_moat_-_J_Edgar_Hoover_Building_-_Washington_DC_-_2012.jpg/960px-9th_Street_dry_moat_-_J_Edgar_Hoover_Building_-_Washington_DC_-_2012.jpg",
+   "alt": "The J. Edgar Hoover Building, FBI headquarters, in Washington",
+   "cap": "The J. Edgar Hoover Building, FBI headquarters, in Washington (file photograph). Photo: Tim Evanson, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 A Ghana-born former U.S. Air Force contractor is among five people arrested over an alleged scheme that gave more than 1,000 people fraudulent access to the Secret and Top Secret security clearance process, the U.S. Attorney's Office for the District of Columbia announced Thursday, December 17. Kwame Tsiboe, 29, a naturalized U.S. citizen born in Ghana who has held a Secret clearance since about January 2020, is accused of recruiting buyers and bundling their money; prosecutors say customers paid up to $3,000 for sponsorship into clearance applications despite having no legitimate need to access classified information.",
+    "The alleged operation ran from about May 2024 to September 2026 and raised close to $1 million. Two security specialists at the Naval Facilities Engineering Systems Command, William Scurlock Casselle Jr., 36, and Mia Charity Brown, 34, are charged with falsifying records in a security-clearance database and honest-services fraud; Casselle allegedly received about $675,000, and more than 1,000 of his nearly 1,500 sponsorships lacked a legitimate basis, with about 240 people actively using the clearances, many at the Department of War. Monty Terraze Capri Fenner, 31, Mohammad Usman Pirzada, 28, and Tsiboe face the same alleged offences and aiding-and-abetting charges. The FBI Washington Field Office and the Naval Criminal Investigative Service lead the investigation, which began with a tip to the Justice Department's Corporate Whistleblower Awards Program.",
+    "Authorities have asked anyone who paid the defendants, or anyone else, to obtain a security clearance to report themselves to the FBI within 30 days, by January 17, 2027, for the possibility of a non-prosecution agreement. The charges are allegations in criminal complaints, and all five defendants are presumed innocent unless proven guilty. For Ghanaian and African professionals in Houston's federal and defense workforce, the case is a warning with a deadline attached: a clearance bought is a career, and possibly a prosecution, waiting."
+   ],
+   "src": "Reporting summarized from the U.S. Attorney\u2019s Office for the District of Columbia announcement of Dec. 17, 2026, via Ghana Guardian and 3News reporting, Dec. 18, 2026.",
+   "url": "https://ghanaguardian.com/ghana-born-man-among-five-arrested-in-alleged-us-security-clearance-scheme/",
+   "audio": "https://audio.yeepost.com/tsiboeclearance1000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tsiboeclearance1000.mp3"
+  },
+  "zimbabwehomecomingtoday": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Harare",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "'Zimbabwe's 11th Province' Comes Home: The Diaspora Summit Opens Friday in Harare",
+   "dek": "The Zimbabwe Diaspora Homecoming business summit and awards gala run Friday at the Golden Conifer Conference Centre, under the theme of turning remittances into investment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Harare_montage.png/960px-Harare_montage.png",
+   "alt": "A montage of Harare, Zimbabwe",
+   "cap": "Harare, Zimbabwe (file montage). Photo: Jgefd, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HARARE \u2014 The Zimbabwe Diaspora Homecoming Celebration and Business Summit opens Friday, December 18, at the Golden Conifer Conference Centre in Strathaven, Harare, organized by the Zimbabweans in Diaspora Organisation (ZIDO), with Economic Development and Investment Promotion Minister Kudakwashe Tagwirei expected to headline and Diaspora Insurance as headline sponsor of the evening awards. The summit runs from 8 a.m. to 3 p.m., with the Homecoming Dinner and Zimbabwe Diaspora Excellence Awards gala from 6 p.m.",
+    "The programme is built around one argument: turning remittances into investment, with the diaspora described as Zimbabwe's 11th province. Panels cover protecting diaspora investments through estate planning and digital title deeds, remittance platforms connecting diaspora capital to home, and financing the diaspora dream \u2014 SME funding, mortgages, business loans and banking from abroad \u2014 closing with a 60-second pitch challenge for diaspora attendees. Speakers and topics are proposed subject to confirmation, the programme notes.",
+    "The money behind the argument is not small. Zimbabweans abroad sent home a recorded $2.74 billion in the first ten months of 2026, already more than the $2.45 billion recorded in all of 2025, the Reserve Bank of Zimbabwe said this week as it launched an 18-month project with the International Organization for Migration to cut the cost of sending money home from 12 percent toward 3 percent by 2030. Friday in Harare, the question is what that river of money builds next."
+   ],
+   "src": "Reporting summarized from the Zimbabweans in Diaspora Organisation programme and Zimbabwean press reporting, Dec. 18, 2026.",
+   "url": "https://www.zimbabweandiaspora.org/programme",
+   "audio": "https://audio.yeepost.com/zimbabwehomecomingtoday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zimbabwehomecomingtoday.mp3"
+  },
+  "golfcrest144apartments": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 HOUSING",
+   "title": "144 Affordable Apartments on Westover Street: Houston Opens the Comment Window in Golfcrest",
+   "dek": "New Hope Housing's Boyd at Westover proposal would replace six residential buildings with six three-story buildings; written comments on the floodplain review are open through January 5.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BroadwaySquareAptsHouston.JPG/960px-BroadwaySquareAptsHouston.JPG",
+   "alt": "An apartment complex in Houston, Texas",
+   "cap": "An apartment complex in Houston, Texas (file photograph, not the Westover Street site). Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 New Hope Housing's Boyd at Westover proposal would replace six residential buildings on Westover Street in Golfcrest with six three-story buildings containing about 144 affordable apartments for families, the City of Houston said in a public notice this week. The plans include one-, two- and three-bedroom homes, a courtyard and a separate community and leasing building, on a site partly in a floodplain.",
+    "The flood review turns on a difference of just over two feet: the plans put the finished floors of habitable buildings at 35.10 feet, compared with the site's 33.01-foot elevation for a flood with a 0.2 percent chance of occurring in any year. The city will accept written comments through January 5, 2027; the proposal is still under environmental review and Friday's notice carries no leasing timetable. It is one of three Houston projects open for comment this week, alongside a proposed $25 million trail linking Memorial Park and Uptown under the West Loop and over Buffalo Bayou, and a Sunnyside detention project whose two basins, covering about 38 acres of a 79.4-acre site near Sims Bayou, could store some 204 million gallons of stormwater, with comments due January 4.",
+    "For Houston's African diaspora families hunting two- and three-bedroom homes that stay within reach, 144 family apartments in Golfcrest will not settle the search this month \u2014 there is no leasing date yet. But the comment window is the moment when neighbors, and future tenants, are actually heard. The notice, with the city's environmental review contact, is posted on the City of Houston housing public notices page."
+   ],
+   "src": "Reporting summarized from City of Houston public notices, Dec. 17\u201318, 2026, via The City Changes Daily, Dec. 18, 2026.",
+   "url": "https://thecitychangesdaily.com/houston/2026-12-18/articles/golfcrest-boyd-at-westover",
+   "audio": "https://audio.yeepost.com/golfcrest144apartments.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/golfcrest144apartments.mp3"
+  },
+  "fabregasmameje": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "Congolese Guitars, Ndombolo Energy: Fabregas Le M\u00e9tis Noir Steps Out With 'Ma Meje'",
+   "dek": "The four-minute single, listed on Apple Music from December 11, links Fabregas to preparations for an album called \u00c9lys\u00e9e \u2014 rumba roots, dancefloor bounce.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Guitariste_jouant_au_concert_du_groupe_Eden_2.jpg/960px-Guitariste_jouant_au_concert_du_groupe_Eden_2.jpg",
+   "alt": "A guitarist performing in concert",
+   "cap": "A guitarist in concert (file photograph, not Fabregas Le M\u00e9tis Noir). Photo: African Hope, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Fabregas Le M\u00e9tis Noir's \u201cMa Meje\u201d brings Congolese guitars, street dancing and ndombolo dancefloor energy in a four-minute single, TrendyHipHop reported Friday, December 18. Apple Music lists the single from December 11, 2026, running about four minutes, and reports link the release to preparations for an album called \u00c9lys\u00e9e.",
+    "Guitars drive the record in classic Congolese fashion: Bokote Bolese Ben handles lead guitar and shares rhythm work with Kunodi Mwinda Again, while Mboshi Kashama adds percussion. Recording took place at Haxo and Bomaye studios, with Vincent Forgue mixing. Fabrice Mbuyulu started in a church choir, passed through Wenge Musica Maison M\u00e8re, then built a solo name with records like Mascara; he now leads Villanova.",
+    "Rumba roots, ndombolo bounce and a dancer's instinct all sit in one package \u2014 exactly where Fabregas sounds most at home. In a December when Fally Ipupa holds the top of Congo's charts and Werrason headlines Kinshasa's Muzikin festival Saturday night, \u201cMa Meje\u201d is the week's reminder that the Maison M\u00e8re family tree is still putting out new branches. Houston's Congolese dance floors have a new four minutes to test this weekend."
+   ],
+   "src": "Reporting summarized from TrendyHipHop, Dec. 18, 2026, and Apple Music listing details.",
+   "url": "https://www2.trendyhiphop.com/songs/fabregas-le-metis-noir-ma-meje/",
+   "audio": "https://audio.yeepost.com/fabregasmameje.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fabregasmameje.mp3"
+  },
   "lampedusa14migrantsday": {
    "time": "6:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 6:00 AM CST",
@@ -48723,6 +48898,13 @@
  },
  "lists": {
   "top": [
+   "sb4deportationsletter",
+   "biaappeal10dayblocked",
+   "cenireferendumc64lines",
+   "tsiboeclearance1000",
+   "zimbabwehomecomingtoday",
+   "golfcrest144apartments",
+   "fabregasmameje",
    "lampedusa14migrantsday",
    "netmigration72years",
    "ugandadiasporaconvention",
@@ -50534,6 +50716,7 @@
    "scotus"
   ],
   "politics": [
+   "biaappeal10dayblocked",
    "mangionesentencingfriday",
    "netmigration72years",
    "epsteinlawsequelcnn",
@@ -51195,6 +51378,8 @@
    "ford"
   ],
   "houston": [
+   "golfcrest144apartments",
+   "sb4deportationsletter",
    "tsustadium60mstudy",
    "teacommissionerjan10",
    "icechristmassurge",
@@ -51501,6 +51686,9 @@
    "foofighters"
   ],
   "world": [
+   "zimbabwehomecomingtoday",
+   "tsiboeclearance1000",
+   "cenireferendumc64lines",
    "ghlobalassemblyropaa",
    "ugandadiasporaconvention",
    "lampedusa14migrantsday",
@@ -52192,6 +52380,7 @@
    "rtxspark"
   ],
   "culture": [
+   "fabregasmameje",
    "ghanahomecomingunesco",
    "newmusicfridaydec18",
    "burnalagosferrari",
@@ -54247,6 +54436,13 @@
   "ghanahomecomingunesco": 1,
   "tsustadium60mstudy": 1,
   "ghlobalassemblyropaa": 1,
-  "mangionesentencingfriday": 1
+  "mangionesentencingfriday": 1,
+  "sb4deportationsletter": 1,
+  "biaappeal10dayblocked": 1,
+  "cenireferendumc64lines": 1,
+  "tsiboeclearance1000": 1,
+  "zimbabwehomecomingtoday": 1,
+  "golfcrest144apartments": 1,
+  "fabregasmameje": 1
  }
 }
