@@ -1,5 +1,180 @@
 {
  "articles": {
+  "bukavumourning28": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Bukavu",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Bukavu Goes Quiet: A Day of Mourning for 28 Dead Takes On the Air of a Dead City",
+   "dek": "Friday was decreed a day of mourning across FRN-controlled South Kivu for the 28 people killed in Sunday's building collapse in Nguba \u2014 and by mid-morning, Jambo's reporters found markets deserted, schools shut and traders asking whether they had been compelled to close.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Ville_de_Bukavu_vue_de_nguba_3.jpg",
+   "alt": "Bukavu seen from Nguba",
+   "cap": "Bukavu seen from Nguba, the quarter where the building collapsed (file photograph). Photo: Gloiremutaliko21, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "BUKAVU \u2014 Friday, December 18, was decreed a day of mourning across the FRN-controlled areas of South Kivu for the 28 people killed when a building under construction collapsed on Sunday, December 13, on Avenue Tanganyika in the Nguba/Nyalukemba quarter of Ibanda commune, Jambo RDC reported. Eighteen survivors were pulled from the rubble, according to the provincial governor's communiqu\u00e9 of December 17, signed by chief of staff Jean Richard Bwino Nacigemwa; the toll had risen from 22 dead in the December 14 count.",
+    "Jambo's reporters on the ground between 9 and 10 a.m. Friday found galleries and shops closed at Baba Chingazi, deserted stalls at Nyawera market and shops shut along Boulevard Patrice Emery Lumumba. Pharmacies and petrol stations stayed open and public transport ran, but several schools did not open and pupils were sent home. Some traders told Jambo they felt compelled to close without prior notice. Juvenal Lushule, rapporteur of the South Kivu civil-society coordination bureau, said residents may have confused a day of mourning \u2014 flags at half-mast, in the communiqu\u00e9's terms \u2014 with a ville morte, a dead-city shutdown: is it coercion, or is it confusion, he asked.",
+    "Funerals are set for Saturday, December 19, after the community work known as Salongo, with costs borne by the FRN, according to the communiqu\u00e9, and the FRN-installed governor, Patrick Busu Bwa Ngwi Nshombo, pledged to restore order in land, urban planning and construction. For Bukavu families in Houston, the day said two things at once: a city grieving 28 of its own, and a city unsure whether its quiet was chosen or imposed."
+   ],
+   "src": "Reporting summarized from Jambo RDC, Dec. 18, 2026, with the South Kivu provincial governor's communiqu\u00e9 of Dec. 17, 2026.",
+   "url": "https://jambordc.info/bukavu-la-journee-de-deuil-prend-les-allures-dune-ville-morte/",
+   "audio": "https://audio.yeepost.com/bukavumourning28.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bukavumourning28.mp3"
+  },
+  "gitmoicedetentionbarred": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "Authority That Stops at the Border: A Judge Bars ICE Detention at Guantanamo",
+   "dek": "Federal Judge Sparkle Sooknanan ruled Friday that the Trump administration cannot hold ICE detainees at Naval Station Guantanamo Bay, where at least 227 noncitizens in removal proceedings have been held, averaging a month each.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/A_detainee_bunk_and_area%2C_at_Camp_Delta_Guantanamo_Bay%2C_Cuba_%28CUB%29%2C_during_Operation_ENDURING_FREEDOM.jpg/960px-A_detainee_bunk_and_area%2C_at_Camp_Delta_Guantanamo_Bay%2C_Cuba_%28CUB%29%2C_during_Operation_ENDURING_FREEDOM.jpg",
+   "alt": "A detainee bunk area at Camp Delta, Guantanamo Bay",
+   "cap": "A detainee bunk area at Camp Delta, Guantanamo Bay (file photograph). Photo: SSGT Stephen Lewald, USA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 A federal judge ruled Friday, December 18, that the Trump administration cannot use Naval Station Guantanamo Bay in Cuba to hold ICE detainees, CNN reported. Judge Sparkle Sooknanan held that federal law does not give the Department of Homeland Security the power to use foreign locations for immigration detention \u2014 Congress conferred authority that stops at the U.S. border, she wrote \u2014 and that DHS had also failed to take required steps under the Administrative Procedure Act.",
+    "At least 227 noncitizens in removal proceedings have been held at Guantanamo, averaging a month each, according to the reporting; as of this week, none were there awaiting deportation, a source familiar with the matter said. CNN reached out to DHS for comment. The ruling closes, for now, one of the administration's most symbolic detention routes: a naval base outside the country, beyond the easy reach of family, lawyers and consulates.",
+    "For African families in Houston with a relative in removal proceedings, the practical meaning is narrower and important: detention must happen where the law Congress wrote actually reaches. Where a person is held decides who can visit, who can call, and how fast a lawyer can file \u2014 and on Friday a judge said Guantanamo is not such a place."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 18, 2026.",
+   "url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/gitmoicedetentionbarred.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gitmoicedetentionbarred.mp3"
+  },
+  "houstonicesuitwhitmire": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "Washington Sues Houston Over the Mayor's ICE Order \u2014 and Whitmire Won't Back Down",
+   "dek": "The Justice Department sued Houston on December 16 over Mayor John Whitmire's order limiting when police contact ICE; Whitmire answered that the city will leave immigration enforcement to the federal government.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Houston_Police_Department_Chevy_Tahoe_No.44145.jpg/960px-Houston_Police_Department_Chevy_Tahoe_No.44145.jpg",
+   "alt": "A Houston Police Department vehicle",
+   "cap": "A Houston Police Department vehicle (file photograph). Photo: Jason Lawrence, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 The U.S. Department of Justice sued the City of Houston on Wednesday, December 16, over Mayor John Whitmire's November 6 executive order directing Houston police to contact ICE only when arresting someone who also has an administrative ICE warrant \u2014 no longer when a person with such a warrant is stopped but not arrested, Police Chief J. Noe Diaz has said. Smart Cities Dive reported the suit and the mayor's response on Friday, December 18.",
+    "The Justice Department alleges the order violates the Supremacy Clause and puts public safety at risk. U.S. Attorney Aaron Reitz for the Southern District of Texas called it the beginning of a new campaign of local-government rebellion against federal law enforcement. Homeland Security figures cited in the reporting put ICE administrative arrests in Houston at 51,317 between January 20, 2025, and December 9, 2026 \u2014 more than a quarter of the 194,605 recorded statewide.",
+    "Whitmire said on December 16 that the city has hired 1,200 new officers since 2024 and will leave immigration enforcement and border security to the federal government. For every diaspora family member who drives in Houston, the case now in federal court is a practical one: whether a traffic stop that ends without an arrest can still end in a call to ICE."
+   ],
+   "src": "Reporting summarized from Smart Cities Dive, Dec. 18, 2026.",
+   "url": "https://www.smartcitiesdive.com/news/houstons-new-ice-policy-triggers-federal-lawsuit/886302/",
+   "audio": "https://audio.yeepost.com/houstonicesuitwhitmire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonicesuitwhitmire.mp3"
+  },
+  "sudantpsterminates": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "Sudan TPS Is Ending: Protection Runs Out on February 16, 2027",
+   "dek": "DHS published a Federal Register notice on December 17 terminating Temporary Protected Status for Sudan, effective February 16, 2027; about 2,018 people hold the status, and work permits are extended through the 60-day transition.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/All_Saints%27_Cathedral%2C_Khartoum.jpg/960px-All_Saints%27_Cathedral%2C_Khartoum.jpg",
+   "alt": "All Saints' Cathedral in Khartoum",
+   "cap": "All Saints' Cathedral in Khartoum (file photograph). Photo: unknown author, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 The Department of Homeland Security published a Federal Register notice on Thursday, December 17, terminating Temporary Protected Status for Sudan, effective February 16, 2027, USCIS announced. Secretary Markwayne Mullin determined that Sudan no longer meets the law's requirements for the designation, the agency said. Employment Authorization Documents issued under Sudan TPS are automatically extended through the 60-day transition period.",
+    "DHS estimates about 2,018 people currently hold approved Sudan TPS. The designation dates to November 1997 and was most recently extended through October 19, 2026. USCIS says beneficiaries can use the CBP Home app to report voluntary departure when the status terminates \u2014 a sentence that lands hard in a community whose country has been at war, and one every affected family should read alongside advice from an immigration lawyer, not instead of it.",
+    "For Sudanese Houstonians on TPS, the calendar is now the story: roughly 60 days to find another status \u2014 asylum, a family green card, another lawful route \u2014 or lose work authorization when the transition ends. The date to circle is February 16, 2027, and the work of the next two months starts now, not in February."
+   ],
+   "src": "Reporting summarized from USCIS, Dec. 17, 2026.",
+   "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+   "audio": "https://audio.yeepost.com/sudantpsterminates.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sudantpsterminates.mp3"
+  },
+  "rubayayouthsflee": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Rubaya",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Called to March on Kinshasa, Rubaya's Youths Ran the Other Way",
+   "dek": "At a rally in Rubaya on Thursday, the rebellion's installed governor called on youths to join its ranks and march on Kinshasa; several young men in the crowd fled instead, Reporter.cd reported Friday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Changing_land_use_in_the_Masisi_-_Julien_Harneis_-_May_2_2007_-_1.jpg/960px-Changing_land_use_in_the_Masisi_-_Julien_Harneis_-_May_2_2007_-_1.jpg",
+   "alt": "Hills of Masisi, North Kivu",
+   "cap": "The hills of Masisi territory, North Kivu (file photograph, 2007). Photo: Julien Harneis, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "RUBAYA \u2014 On Thursday, December 17, Erasto Musanga, the governor installed by the rebellion, held a rally at Rubaya in Masisi territory, North Kivu, presenting the movement's ideology and calling on youths to join its ranks and march on Kinshasa to overthrow President Felix Tshisekedi. Several youths and men in the crowd fled in different directions, ending the gathering, Reporter.cd reported Friday, December 18.",
+    "Reporter.cd frames the aborted rally as evidence of the FRN's difficulty winning voluntary support in the areas it controls, citing forced recruitment, looting, killings and torture attributed to its fighters. On the military front, the outlet says Sange, about 30 kilometers from Uvira, remains under FARDC and Wazalendo control despite reports of its occupation, with rebel attacks so far failing to take the town.",
+    "The same reporting carries a warning about numbers: a provisional local civil-society toll of nine dead and five wounded from a kamikaze-drone attack attributed to the FRN at Katobi on December 17 differs from Actualite.cd-sourced reporting of at least six civilians killed that day across Katobi and Mpety/Mera, with the wounded taken to Pinga hospital. Neither toll is independently verified, and no FRN statement was reported. For families in Houston fearing forced enlistment of young relatives in Masisi, Rubaya's answer on Thursday was visible: they ran."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Dec. 18, 2026.",
+   "url": "https://www.reporter.cd/rdc-du-meeting-avorte-de-rubaya-a-la-resistance-des-fardc-a-sange-le-frn-m23-en-difficulte-au-nord-et-sud-kivu/",
+   "audio": "https://audio.yeepost.com/rubayayouthsflee.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rubayayouthsflee.mp3"
+  },
+  "kamtoballotcameroon": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Yaounde",
+   "cat": "world",
+   "kicker": "AFRICA",
+   "title": "Kamto Stays on the Ballot: Cameroon's Top Court Rejects the Minister",
+   "dek": "The Constitutional Council on Friday rejected Territorial Administration Minister Paul Atanga Nji's bid to annul Maurice Kamto's MRC list in Mfoundi, confirming Elecam's validation for the February 7, 2027 legislative elections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Maurice_Kamto%2C_November_2018.jpg/960px-Maurice_Kamto%2C_November_2018.jpg",
+   "alt": "Maurice Kamto in November 2018",
+   "cap": "Maurice Kamto in November 2018 (file photograph). Photo: Ngassamlandry, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "YAOUNDE \u2014 Cameroon's Constitutional Council, sitting Friday, December 18, at the Palais des Congres in Yaounde, rejected the appeal by Territorial Administration Minister Paul Atanga Nji seeking annulment of the MRC list led by Maurice Kamto in the Mfoundi department, Camer.be reported. The ruling confirms Elecam's validation of December 8, 2026, and Kamto remains a candidate in Yaounde for the February 7, 2027 legislative elections.",
+    "The minister's appeal, number 306, argued that Kamto had joined MANIDEM for the October 2025 presidential election without signaling his return to the MRC, and alleged irregularities among three running mates, including simultaneous candidacies and a tax-compliance certificate under another identity. MRC lawyers replied that Kamto rejoined the party in August 2025 after his MANIDEM candidacy was rejected, that dual legislative and municipal candidacy is not banned, and that the tax certificate is authentic.",
+    "The Council is examining 124 appeals in total, 122 of them filed within the legal deadline; still pending are RDPC appeals against MRC lists in Haut-Nkam and Mayo-Tsanaga Nord and a PDC appeal on Wouri-Centre. It was the first major legislative dispute under Council president Remy Nama, appointed October 16, 2026, after Clement Atangana's death. For Cameroonian Houstonians who follow Kamto closely, Friday kept the opposition's most prominent figure in the capital race \u2014 and tested the new Council's independence in public."
+   ],
+   "src": "Reporting summarized from Camer.be, Dec. 18, 2026.",
+   "url": "https://camer.be/actualites/legislatives-et-municipales/cameroun-conseil-constitutionnel-le-recours-contre-la-liste-de-kamto-rejete",
+   "audio": "https://audio.yeepost.com/kamtoballotcameroon.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kamtoballotcameroon.mp3"
+  },
+  "ayraobongjayarsomethinggood": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "MUSIC",
+   "title": "'Something Good' for a Blood-and-Bone World: Obongjayar and Ayra Starr Sing the Film",
+   "dek": "OkayAfrica's weekly roundup on Friday highlights Obongjayar and Ayra Starr's 'Something Good,' written for the film adaptation of Tomi Adeyemi's Children of Blood and Bone \u2014 Afrobeats meeting a diaspora fantasy epic.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki%2C_Lagos_where_she_spoke_about_her_song_%22Commas%22._She_is_wearing_a_Honda%E2%80%93Supreme_top.jpg/960px-Ayra_Starr_during_a_radio_interview_at_Ultima_Studios_in_Lekki%2C_Lagos_where_she_spoke_about_her_song_%22Commas%22._She_is_wearing_a_Honda%E2%80%93Supreme_top.jpg",
+   "alt": "Ayra Starr during a radio interview in Lekki, Lagos",
+   "cap": "Ayra Starr during a radio interview at Ultima Studios in Lekki, Lagos (file photograph). Photo: Ultima Studios Nigeria, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LAGOS \u2014 OkayAfrica's weekly roundup of African songs to hear, published Friday, December 18, highlights Something Good by Obongjayar and Ayra Starr, written for the film adaptation of Tomi Adeyemi's novel Children of Blood and Bone. Ayra Starr arrives on the track riding her album Starrgirl, the roundup notes, in a week of releases that also includes Lous and the Yakuza \u2014 who grew up between Congo, Belgium and Rwanda \u2014 with Lonely, the follow-up to October's Close My Eyes.",
+    "The pairing matters beyond a playlist slot. Adeyemi's books built a West African-inspired fantasy world that diaspora readers claimed as their own; a film song carried by two of the most distinctive voices in contemporary African music puts that world on the soundtrack before it reaches the screen. Other picks in the roundup include FOLA featuring Olamide on swagged out, shifting into amapiano for Detty December.",
+    "For Houston listeners, Friday's list is a small map of where the music is going: a Congolese-diaspora singer between three countries, a Nigerian star singing a diaspora author's film, and amapiano bending every December party playlist. YEE Post will follow the Children of Blood and Bone film as its release approaches."
+   ],
+   "src": "Reporting summarized from OkayAfrica, Dec. 18, 2026.",
+   "url": "https://www.okayafrica.com/the-african-songs-you-need-to-hear-this-week/1443156",
+   "audio": "https://audio.yeepost.com/ayraobongjayarsomethinggood.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ayraobongjayarsomethinggood.mp3"
+  },
   "fardcuviraheavy": {
    "time": "12:00 PM CST",
    "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
@@ -49597,6 +49772,13 @@
  },
  "lists": {
   "top": [
+   "bukavumourning28",
+   "gitmoicedetentionbarred",
+   "houstonicesuitwhitmire",
+   "sudantpsterminates",
+   "rubayayouthsflee",
+   "kamtoballotcameroon",
+   "ayraobongjayarsomethinggood",
    "fardcuviraheavy",
    "houstonnewamericansclose",
    "tshisekedimaisonmilitaire",
@@ -51443,6 +51625,8 @@
    "scotus"
   ],
   "politics": [
+   "sudantpsterminates",
+   "gitmoicedetentionbarred",
    "eritreanrefugeedeportdec20",
    "farmbillsenate889",
    "trumpauthoritysplinters",
@@ -52111,6 +52295,7 @@
    "ford"
   ],
   "houston": [
+   "houstonicesuitwhitmire",
    "houstonmidtownrespite83",
    "houstonnewamericansclose",
    "hisdbaileylibraries",
@@ -52424,6 +52609,9 @@
    "foofighters"
   ],
   "world": [
+   "kamtoballotcameroon",
+   "rubayayouthsflee",
+   "bukavumourning28",
    "gomamunyomo200k",
    "tshisekedimaisonmilitaire",
    "fardcuviraheavy",
@@ -53129,6 +53317,7 @@
    "rtxspark"
   ],
   "culture": [
+   "ayraobongjayarsomethinggood",
    "ayisobafoyetemakasoma",
    "unclewafflesbaddie",
    "wendyshaygirlfromghana",
@@ -55226,6 +55415,13 @@
   "gomamunyomo200k": 1,
   "lobitowomenlubumbashi": 1,
   "eritreanrefugeedeportdec20": 1,
-  "houstonmidtownrespite83": 1
+  "houstonmidtownrespite83": 1,
+  "bukavumourning28": 1,
+  "gitmoicedetentionbarred": 1,
+  "houstonicesuitwhitmire": 1,
+  "sudantpsterminates": 1,
+  "rubayayouthsflee": 1,
+  "kamtoballotcameroon": 1,
+  "ayraobongjayarsomethinggood": 1
  }
 }
