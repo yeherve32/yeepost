@@ -1,5 +1,161 @@
 {
  "articles": {
+  "icechristmashouston": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 IMMIGRATION ENFORCEMENT",
+   "title": "Christmas in Houston, With ICE Surging: Reuters Says the Crackdown Is Coming Before Democrats Take Texas",
+   "dek": "Two people familiar with the plan told Reuters that ICE will ramp up operations in Texas around Christmas, focusing on Houston \u2014 weeks before Democrats who vowed to limit state cooperation take office in January.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aerial_of_Texas_Medical_Center_with_Downtown_Houston_in_the_background_%28cropped%29.jpg/960px-Aerial_of_Texas_Medical_Center_with_Downtown_Houston_in_the_background_%28cropped%29.jpg",
+   "alt": "Downtown Houston seen behind the Texas Medical Center",
+   "cap": "Downtown Houston (file photograph). Photo: University of Texas Health Science Center at Houston Office of Communications, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 U.S. Immigration and Customs Enforcement plans to ramp up operations in Texas around Christmas, focusing on Houston, two people familiar with the matter told Reuters on Thursday \u2014 weeks before Democrats take power in the state after sweeping statewide offices in last month's midterm elections.",
+    "Texas has been central to President Donald Trump's mass deportation campaign, accounting for a quarter of ICE arrests nationwide during his second term through the beginning of August, according to ICE data made public by the Deportation Data Project at the University of California, Berkeley. Democrats, propelled to power in part by anger over immigration raids, have vowed to limit state cooperation with the agency when they take office in January.",
+    "A Department of Homeland Security official told Reuters ICE was already preparing for Texas to scale back cooperation, and could compensate by increasing its own field operations: 'We just have to adjust our resources.' One person familiar with the matter said the operation is expected to be similar to a recent surge in California; its size and scope are not entirely clear. DHS declined to discuss operations, citing operational security.",
+    "Houston is already a flashpoint: an ICE officer shot and killed Mexican national Lorenzo Salgado Araujo in the East End after a traffic stop in July, and earlier this week the Justice Department sued the city over Mayor John Whitmire's November order barring police from alerting ICE about people stopped and released on federal immigration warrants. For African and other immigrant families in Houston, the practical message of the Reuters report is plain \u2014 expect more federal enforcement activity around the holidays, and know your rights before any encounter."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 17, 2026.",
+   "url": "https://985theriver.com/2026/12/17/exclusive-ice-plans-christmas-crackdown-in-texas-before-democrats-take-office/",
+   "audio": "https://audio.yeepost.com/icechristmashouston.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icechristmashouston.mp3"
+  },
+  "lobitocopper12000": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lobito",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 COPPER & THE LOBITO CORRIDOR",
+   "title": "12,000 Tonnes of Copper, Lobito to New Orleans: Congo's Atlantic Route Reaches American Industry",
+   "dek": "The U.S. Development Finance Corporation announced Thursday that a bulk shipment of copper cathodes loaded at Angola's Lobito port arrived in New Orleans on December 9 \u2014 the first delivery of its kind to the United States through the corridor.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Copper_cathode_UMMCII_Uralelectromed.jpg/960px-Copper_cathode_UMMCII_Uralelectromed.jpg",
+   "alt": "Copper cathodes stacked for shipment",
+   "cap": "Copper cathodes (file photograph). Photo: Niklitov, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LOBITO \u2014 The U.S. International Development Finance Corporation (DFC) announced on December 17 the arrival at the port of New Orleans, on December 9, of 12,000 tonnes of copper cathodes shipped in bulk from Lobito, in Angola. According to the agency, it is the first delivery of this type to the United States through the Lobito Corridor, and most of the metal is to be sold to American industrial buyers.",
+    "The volume is close to the operation carried out in November by Lobito Atlantic Railway, which between November 9 and 16 moved 12,143 tonnes of cathodes from the Kolwezi region to Lobito's mineral terminal and loaded them directly into a bulk carrier's holds. The DFC named neither the producer, nor the buyer, nor the ship.",
+    "The DFC finances Lobito Atlantic Railway, the 30-year concessionaire of the railway and mineral port, through a $553 million loan facility covering rehabilitation and operation of the port and some 1,300 kilometres of rail to Luau, at the Congolese border; the Development Bank of Southern Africa co-finances the operation. The investment is meant to multiply Lobito's capacity tenfold, to 4.6 million tonnes, and cut critical-mineral transport costs by up to 30 percent.",
+    "For producers in Lualaba and Haut-Katanga, the cargo confirms a direct outlet to the American market without passing through Indian Ocean ports. In 2026, U.S. imports of Congolese copper already hit records \u2014 53,290 tonnes in July alone, 23.9 percent of U.S. copper imports that month. For the Congolese diaspora in Houston, the corridor is the economic story behind the diplomacy: Congo's copper now sails the Atlantic to the Gulf Coast."
+   ],
+   "src": "Reporting summarized from LePoint.cd reporting of the U.S. DFC announcement, Dec. 17, 2026.",
+   "url": "https://lepoint.cd/lobito-cuivre-12000-tonnes-vrac-nouvelle-orleans-dfc/",
+   "audio": "https://audio.yeepost.com/lobitocopper12000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lobitocopper12000.mp3"
+  },
+  "immigrationappeals30": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION APPEALS",
+   "title": "30 Days, Not 10: A Federal Court Blocks the Rule That Would Have Gutted Deportation Appeals",
+   "dek": "The rule, set to take effect Thursday, would have cut the time to appeal an immigration judge's decision from 30 days to 10 and made summary dismissal the default in most cases. A federal court blocked its most significant parts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/3D_Judges_Gavel.jpg/960px-3D_Judges_Gavel.jpg",
+   "alt": "A judge's gavel",
+   "cap": "A judge's gavel (file photograph). Photo: Chris Potter, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 A federal court on Thursday blocked the most significant parts of a Trump administration rule that would have made it dramatically harder for people facing deportation to appeal their cases, the American Immigration Council announced. The sweeping changes to the immigration appeals process were set to take effect on December 17.",
+    "The rule would have cut the time most people have to file an appeal from 30 days to just 10, and made it standard practice to dismiss most appeals without any substantive review in all but a handful of hundreds of thousands of cases. Under the current system, people facing deportation can appeal an immigration judge's decision before the Board of Immigration Appeals, the body responsible for reviewing cases and helping prevent wrongful deportations.",
+    "'Thanks to today's ruling, people facing deportation will continue to have a meaningful opportunity to challenge immigration court decisions that could upend their lives,' said Michelle Lapointe, legal director at the American Immigration Council. The lawsuit, Amica Center for Immigrant Rights et al. v. Executive Office for Immigration Review et al., was filed in February 2026 by legal service organizations; in March a court blocked key provisions of an earlier version of the rule, and the administration issued a final rule reinstating many of the same changes on November 17.",
+    "For diaspora families in Houston with a relative in removal proceedings, the practical point is the calendar: the 30-day appeal window survives, for now. Immigration lawyers say deadlines in these cases are unforgiving, and anyone with a judge's decision in hand should confirm their exact filing date with counsel immediately."
+   ],
+   "src": "Reporting summarized from the American Immigration Council, Dec. 17, 2026.",
+   "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
+   "audio": "https://audio.yeepost.com/immigrationappeals30.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/immigrationappeals30.mp3"
+  },
+  "abbiekamin825233": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 HARRIS COUNTY",
+   "title": "825,233 Votes Later: Abbie Kamin Takes the Oath as Harris County's First Woman Elected County Attorney",
+   "dek": "Kamin, appointed in June as the first woman and mother to serve as the county's top civil lawyer, was sworn in Thursday for the elected term she won in November \u2014 also the first Jewish person elected countywide outside the judiciary in Harris County.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1309051231_%289684642517%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1309051231_%289684642517%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston",
+   "cap": "The 1910 Harris County Courthouse in Houston (file photograph). Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 Abbie Kamin has officially been sworn in as Harris County Attorney after winning election in November, marking another milestone for the county's top civil lawyer. Kamin took the oath of office Thursday during a ceremony at the Sylvester Turner Building in Houston, with Judge Germaine Tanner of the 311th Judicial District Court administering it.",
+    "Kamin previously made history in June, when Commissioners Court appointed her as the first woman and mother to serve as Harris County Attorney. Her November victory made her the first woman elected to the position, and the first Jewish person elected to a countywide office outside of the judiciary in Harris County. Judge Tanner noted that 825,233 people determined Kamin was the right person for the job.",
+    "The County Attorney represents Harris County in all civil legal matters and serves as legal counsel to more than 60 county departments and elected officials, leading one of the largest public law offices in the nation, with more than 300 attorneys and staff. Kamin outlined work already underway since June: expanding domestic violence prevention programs, improving county contract processes, finding cost savings, and partnering with law enforcement on illegal businesses associated with human trafficking.",
+    "The ceremony doubled as a community open house at the County Attorney's Office. For Houston's diaspora communities \u2014 who meet this office through county contracts, consumer complaints and civil enforcement \u2014 the elected term now begins with the same lawyer voters first met as an appointee."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston reporting via Houston Public Media, Dec. 17, 2026.",
+   "url": "https://feed.lakeconroe.com/2026/12/17/abbie-kamin-sworn-in-as-harris-county-attorney-after-historic-election-victory/",
+   "audio": "https://audio.yeepost.com/abbiekamin825233.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/abbiekamin825233.mp3"
+  },
+  "mozambiquehealth183": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Maputo",
+   "cat": "world",
+   "kicker": "AFRICA & AMERICA \u00b7 GLOBAL HEALTH",
+   "title": "$1.83 Billion Through 2030: Mozambique Signs On to Washington's New Health Deal \u2014 as Ghana and South Africa Said No",
+   "dek": "Mozambique's finance minister and the U.S. charg\u00e9 d'affaires signed the health agreement in Maputo on December 14 under the America First Global Health Strategy, targeting 90 percent of people living with HIV on treatment by 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2005_Maputo_Mozambique_623948096.jpg/960px-2005_Maputo_Mozambique_623948096.jpg",
+   "alt": "Maputo, capital of Mozambique",
+   "cap": "Maputo, Mozambique (file photograph). Photo: bachmont, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "MAPUTO \u2014 Mozambique and the United States have signed a health assistance agreement valued at $1,829,380,000, guiding U.S. support for the country's health sector from 2026 to 2030. Finance Minister Carla Loveira signed for Mozambique and U.S. Charg\u00e9 d'Affaires Abigail L. Dressel for Washington in Maputo on Monday, December 14; the U.S. Embassy announced the deal the next day, and U.S. Assistant Secretary of State for African Affairs Frank Garcia witnessed the signing.",
+    "The agreement sits under the Trump administration's America First Global Health Strategy and puts into effect commitments the two governments made in December 2025. Its stated goals include helping Mozambique coordinate a full response to major diseases \u2014 especially HIV and AIDS, malaria and tuberculosis \u2014 with 2030 targets of 90 percent of people living with HIV receiving treatment and mother-to-child transmission reduced to 5 percent.",
+    "Mozambique opted in where others refused: Ghana, Zimbabwe, Zambia and South Africa rejected the program over concerns about sharing sensitive health data without guarantees of access to medical innovations, according to reporting on the signing. The deal also follows the closure of the USAID office in Mozambique, after which most U.S.-funded health projects were forced to close, worsening medicine shortages.",
+    "For African families in Houston watching Washington redraw its Africa health map country by country, Mozambique is now the signed example \u2014 money committed through 2030, with greater responsibility placed on Maputo to manage programs and gradually finance its own system."
+   ],
+   "src": "Reporting summarized from the U.S. Embassy Maputo statement via APO Group and AllAfrica, Dec. 15\u201317, 2026.",
+   "url": "https://angle360news.com/mozambique-health-agreement-us-1-8bn/",
+   "audio": "https://audio.yeepost.com/mozambiquehealth183.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mozambiquehealth183.mp3"
+  },
+  "burnaapplelive2": {
+   "time": "7:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "London",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "First Artist Asked Back: Burna Boy's Second Apple Music Live Album Turns a 600-Seat Room Into a Catalogue",
+   "dek": "Released December 16, the two-hour-plus set was recorded October 29 at Apple Music Hall inside London's Battersea Power Station \u2014 with Spaceship licensing the recording to Atlantic for the world excluding Africa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Untold_2024_-Burna_Boy_%2853926047497%29.jpg/960px-Untold_2024_-Burna_Boy_%2853926047497%29.jpg",
+   "alt": "Burna Boy performing live",
+   "cap": "Burna Boy performing at Untold 2024 (file photograph). Photo: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LONDON \u2014 Burna Boy released his second Apple Music Live album on December 16, documenting a performance at Apple Music Hall in London. Apple Music describes him as the first artist to return for a second instalment of its live series, and the new release sits on his artist page alongside his earlier 2023 Apple Music Live album from London Stadium.",
+    "Apple Music dates the album to December 16 and lists 30 items running two hours and 25 minutes, including audio performances and corresponding videos; a separate audio listing counts 15 tracks at about one hour and 13 minutes \u2014 two versions of the same performance package, not 30 distinct songs. The set was recorded at Apple Music Hall inside Battersea Power Station before an audience of about 600, with Burna Boy's band The Outsiders, at a show dated October 29 that was first livestreamed and has now become on-demand catalogue.",
+    "The programme opens with 'On Form' and includes 'Ye,' 'For My Hand,' 'On The Low' and 'City Boys,' with medleys such as '4 Kamp\u00e9 x Gbona' and 'Jerusalema x No Panic.' Apple's notes say Burna Boy created two new songs on stage, without identifying a separate commercial release plan for them.",
+    "The credits carry the business story: a phonogram line naming Spaceship, Bad Habit and Atlantic, and a licence line stating Spaceship licensed the recording exclusively to Atlantic Recording Corporation for the world excluding Africa. The metadata does not disclose what Apple paid or who distributes in Africa \u2014 but for Houston's Afrobeats audience, the headline is simpler: the biggest live draw in African music was asked back, first."
+   ],
+   "src": "Reporting summarized from InterSpace Daily's review of the Apple Music listing and credits, Dec. 17, 2026.",
+   "url": "https://interspacemusic.com/blog/burna-boy-second-apple-music-live-album-2026/",
+   "audio": "https://audio.yeepost.com/burnaapplelive2.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burnaapplelive2.mp3"
+  },
   "houstonrentals2100": {
    "time": "6:00 PM CST",
    "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
@@ -46844,6 +47000,12 @@
  },
  "lists": {
   "top": [
+   "icechristmashouston",
+   "lobitocopper12000",
+   "immigrationappeals30",
+   "abbiekamin825233",
+   "mozambiquehealth183",
+   "burnaapplelive2",
    "houstonrentals2100",
    "tshisekediunitycommand",
    "noble170layoffs",
@@ -48581,6 +48743,7 @@
    "scotus"
   ],
   "politics": [
+   "immigrationappeals30",
    "trumpvictimsbill",
    "blanchefightincourt",
    "epsteincongressoverride",
@@ -48928,6 +49091,7 @@
    "envoys"
   ],
   "business": [
+   "lobitocopper12000",
    "kenyadebt34",
    "nigeriamusic901",
    "nigeriarefineries51",
@@ -49211,6 +49375,8 @@
    "ford"
   ],
   "houston": [
+   "abbiekamin825233",
+   "icechristmashouston",
    "noble170layoffs",
    "houstonrentals2100",
    "channelviewflamesagain",
@@ -49502,6 +49668,7 @@
    "foofighters"
   ],
   "world": [
+   "mozambiquehealth183",
    "ghanastudentloans369",
    "diasporagreatreturn",
    "tshisekediunitycommand",
@@ -50172,6 +50339,7 @@
    "rtxspark"
   ],
   "culture": [
+   "burnaapplelive2",
    "remahennessy",
    "olamideybnlempire",
    "zandomarketaward",
@@ -52146,6 +52314,12 @@
   "noble170layoffs": 1,
   "diasporagreatreturn": 1,
   "kenyadebt34": 1,
-  "ghanastudentloans369": 1
+  "ghanastudentloans369": 1,
+  "icechristmashouston": 1,
+  "lobitocopper12000": 1,
+  "immigrationappeals30": 1,
+  "abbiekamin825233": 1,
+  "mozambiquehealth183": 1,
+  "burnaapplelive2": 1
  }
 }
