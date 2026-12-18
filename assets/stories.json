@@ -1,5 +1,180 @@
 {
  "articles": {
+  "largucodeco10": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Djugu",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Before Dawn at Largu: At Least Ten Killed in a CODECO Attack on a Trading Centre in Djugu",
+   "dek": "Gunmen attributed to the CODECO militia struck the Largu commercial centre in Ituri at about 5:15 a.m. Friday; local civil society puts the provisional toll at at least ten, including women and children, with shops looted and burned.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Djugu_en_Ituri.jpg/960px-Djugu_en_Ituri.jpg",
+   "alt": "Djugu in Ituri province",
+   "cap": "Djugu, Ituri (file photograph, not a photograph of the Largu attack). Photo: Juska Kanduvula, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "DJUGU \u2014 At least ten people were killed Friday, December 18, in an armed attack attributed to militiamen of the Cooperative for the Development of Congo, CODECO, on the Largu commercial centre, in the village of Dhesa, Buku groupement, Bahema-Nord chiefdom, Djugu territory, Ituri province. Charit\u00e9 Banza, president of the local civil society, said the attackers came from the Walendu-Tatsi, Walendu-Jatsi and Walendu-Pitsi sectors and struck at about 5:15 a.m. local time. The provisional toll includes children, women and men; one later report put the number at twelve, and the count is not final.",
+    "Shops were systematically looted, motorcycles and goods carried off, and houses and businesses burned, according to local reports, with several people gravely wounded. Much of Largu's population fled toward neighbouring localities and the displaced-persons sites around Rhoo and Djugu, leaving the trading centre largely emptied. The Djugu territorial administrator, Colonel Ruphin Mapela, was reported to have confirmed the attack and said Congolese army forces, with MONUSCO support, intervened to restore order.",
+    "The attack lands on the day the UN Security Council is expected to vote on MONUSCO's new mandate, with ceasefire verification at its centre. For Congolese families in Houston following Ituri from afar, Largu is the other side of that vote: a market town attacked before dawn, and a toll still being counted."
+   ],
+   "src": "Reporting summarized from Reporter.cd, Kivu Morning Post and Actualit\u00e9.cd reporting, Dec. 18, 2026.",
+   "url": "https://www.reporter.cd/ituri-au-moins-10-morts-dans-une-attaque-attribuee-aux-miliciens-de-la-codeco-au-centre-commercial-de-largu/",
+   "audio": "https://audio.yeepost.com/largucodeco10.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/largucodeco10.mp3"
+  },
+  "icefalsetestimony40": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "'A Culture of Outright Lying': Judges Have Found ICE Officers Gave False Testimony More Than 40 Times",
+   "dek": "An Associated Press review of hundreds of court opinions found more than 40 instances since early 2025 in which judges concluded ICE officers provided false information in testimony or records; the Department of Homeland Security says it disagrees with many findings.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1309051232_%289684642673%29.jpg/960px-1910_Harris_County_Courthouse%2C_Houston%2C_Texas_1309051232_%289684642673%29.jpg",
+   "alt": "The 1910 Harris County Courthouse in Houston, Texas",
+   "cap": "The 1910 Harris County Courthouse, Houston (file photograph). Photo: Patrick Feller, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 Federal judges have concluded in more than 40 instances since early 2025 that Immigration and Customs Enforcement officers provided false information in testimony or official records, the Associated Press found in a review of hundreds of court opinions. The false statements were used to justify arrests, uses of force, violations of court orders and poor detention conditions, and they came from newly hired officers, veterans and supervisors alike; judges held at least four ICE field office directors responsible for false testimony.",
+    "The cases AP describes include an Oregon officer who wrote that ICE had warrants for two men followed from a Walmart, then admitted no warrant existed; a New York operation in which officers arrested the wrong men, one an injured United States citizen, and falsified records including an arrest warrant; and an Iowa case in which ICE created a notice to appear after the fact to cover its tracks. A Massachusetts judge, Brian Murphy, called the pattern an apparent culture of outright lying to win in court. AP says its count is likely incomplete, because it includes only rulings in which a judge made such a finding.",
+    "The Department of Homeland Security declined to discuss individual cases, said it disagreed with many of the judges' conclusions, and said it had appealed when appropriate. For immigrant families in Houston, where ICE enforcement is set to ramp up over Christmas, the practical lesson is plain: what an officer writes in a record is not always what a judge will believe, and a lawyer who can test that record matters."
+   ],
+   "src": "Reporting summarized from the Associated Press review published Dec. 15-16, 2026.",
+   "url": "https://immigration-analytics.com/2026/12/16/ice-false-statements-ap-court-findings/",
+   "audio": "https://audio.yeepost.com/icefalsetestimony40.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/icefalsetestimony40.mp3"
+  },
+  "onokombamakalaevac": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Sick in Makala, Waiting on a Signature: ASADHO Demands Nathana\u00ebl Onokomba Be Allowed Out for Surgery",
+   "dek": "The human-rights group ASADHO asked Friday for the prosecutor to authorise an urgent medical evacuation for detainee Nathana\u00ebl Onokomba, whose health has deteriorated in Kinshasa's Makala central prison.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kinshasa_2.jpg/960px-Kinshasa_2.jpg",
+   "alt": "Kinshasa, Democratic Republic of Congo",
+   "cap": "Kinshasa (file photograph, not a photograph of Makala prison or of Nathana\u00ebl Onokomba). Photo: Detsed1, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 The African Association for the Defence of Human Rights, ASADHO, called Friday, December 18, on the public prosecutor to authorise the urgent medical evacuation of Nathana\u00ebl Onokomba, detained at Makala central prison, whose state of health has deteriorated in recent days. Its national president, Jean-Claude Katende, asked that Onokomba be allowed to undergo surgery outside the prison.",
+    "His lawyer, Gabriel Isamba, said his client's condition had become particularly worrying and that he had suffered further crises on Friday morning. The transfer remains subject to authorisation by the prosecutor at the Kinshasa/Gombe high court, the lawyer said, which leaves the decision with a single signature while the detainee's condition worsens.",
+    "The appeal lands a day after Justice Minister Guillaume Ngefa accused those charged with rehabilitating Makala of diverting the money and simply painting over paint. For the Congolese diaspora in Houston, the two stories belong together: a prison whose repair funds are in question, and a sick man inside it waiting to be let out for an operation."
+   ],
+   "src": "Reporting summarized from Kivu Morning Post, Dec. 18, 2026.",
+   "url": "https://kivumorningpost.com/2026/12/18/rdc-lasadho-reclame-levacuation-sanitaire-urgente-de-nathanael-onokomba-detenu-a-makala/",
+   "audio": "https://audio.yeepost.com/onokombamakalaevac.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/onokombamakalaevac.mp3"
+  },
+  "pasadenaisdclosures3": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Pasadena",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "Three Schools to Close, a Fourth to Change: Pasadena ISD Weighs Its Map for 2027-28",
+   "dek": "Pasadena ISD is considering closing Morris and De Zavala middle schools and Parkview Intermediate, and converting Kendrick Middle School, citing declining enrollment, aging buildings and underused space; a decision is not expected until February.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/PasadenaTXEntrancesign.jpg/960px-PasadenaTXEntrancesign.jpg",
+   "alt": "Entrance sign for Pasadena, Texas",
+   "cap": "Entrance sign for Pasadena, Texas (file photograph). Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "PASADENA \u2014 Pasadena ISD is considering closing three campuses and converting a fourth for the 2027-28 school year, following a recommendation presented to its board this week. Morris Middle School, De Zavala Middle School and Parkview Intermediate would close, and Kendrick Middle School would be converted into an intermediate school.",
+    "Board members said declining enrollment is the main reason, and the team also cited aging buildings and underused space; one campus, De Zavala, was reported at 44 percent utilisation, and the district has lost about 12,000 students in a decade. Trustees did not vote on the draft plan, several meetings are planned in the new year for public concerns, and a decision is not expected until February.",
+    "For families on Houston's southeast side, including African and other immigrant households whose children fill these classrooms, the next two months are the window to be heard: which school a child attends, how far the bus ride becomes, and whether a neighbourhood keeps its campus are all still open questions."
+   ],
+   "src": "Reporting summarized from ABC13 Houston reporting via Daily League City, Dec. 18, 2026.",
+   "url": "https://dailyleaguecity.com/news/2026-12-18/pasadena-isd-closures",
+   "audio": "https://audio.yeepost.com/pasadenaisdclosures3.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/pasadenaisdclosures3.mp3"
+  },
+  "wendyshaygirlfromghana": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Girl From Ghana': Wendy Shay Closes the Year With an 11-Track Album of Home",
+   "dek": "Wendy Shay released Girl From Ghana on Friday, an 11-song album with KiDi, Joey B, Sarkodie and Lasmid among the guests, landing in the middle of Accra's homecoming December.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Ghana_Logo_Black_Keys_Concert_2017-Feb-25.jpg/960px-Ghana_Logo_Black_Keys_Concert_2017-Feb-25.jpg",
+   "alt": "A concert in Ghana in 2017",
+   "cap": "A concert in Ghana, 2017 (file photograph, not a photograph of Wendy Shay). Photo: official photographer of the U.S. Embassy in Ghana, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "ACCRA \u2014 Wendy Shay has released Girl From Ghana, a new 11-song album that puts her alongside some of the biggest names in Ghanaian music, from KiDi and Joey B to Sarkodie and Lasmid. The album arrived on streaming platforms on Friday, December 18, just over a year after Ready, and in the middle of the December season, when Accra is at its busiest with concerts, homecoming crowds and new music.",
+    "The album opens with Grateful, a solo song, and closes with the title track. Between them sit three more solo songs, Lifestyle, Joana and Cry, and four collaborations that are new to fans: Temperature with KiDi, Honey Moon with Joey B, Psalm 23 with AlorG and Sad Love Song with Jay Bahd, the Kumasi drill rapper.",
+    "For Houston's Ghanaian families, many of them watching Accra's homecoming season from Texas this year, the title says the rest: a girl from Ghana, singing home, in the month when home is fullest."
+   ],
+   "src": "Reporting summarized from AfroYard and Afromixx, Dec. 18, 2026.",
+   "url": "https://afroyard.net/wendy-shay-girl-from-ghana-album/",
+   "audio": "https://audio.yeepost.com/wendyshaygirlfromghana.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/wendyshaygirlfromghana.mp3"
+  },
+  "unclewafflesbaddie": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Johannesburg",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Jamapiano': Uncle Waffles and Skillibeng Fuse Amapiano and Dancehall on 'BADDIE'",
+   "dek": "Uncle Waffles released BADDIE on Friday with Jamaican dancehall star Skillibeng and producer Ice Beats Slide, a four-minute-six-second single fans had already nicknamed Jamapiano.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Qness_on_set.jpg/960px-Qness_on_set.jpg",
+   "alt": "South African DJ Qness on set",
+   "cap": "South African DJ Qness on set (file photograph, not a photograph of Uncle Waffles). Photo: Kat Grudko, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "JOHANNESBURG \u2014 Uncle Waffles, the DJ-producer often called the Princess of Amapiano, released her new single BADDIE on Friday, December 18, with Jamaican dancehall heavyweight Skillibeng and South African producer Ice Beats Slide. The record, four minutes and six seconds on the KO-SIGN label, is built around Waffles' high-energy beats and Skillibeng's cadence, with the hook yes, she's a baddie.",
+    "Waffles spent the run-up teasing snippets online, and comment sections landed on a label of their own: Jamapiano, a dancehall-flavoured spin on amapiano. BADDIE is full of energy and brings amapiano and dancehall together on the dancefloor, she said, adding that merging their signature sounds took the song to a whole new level.",
+    "The release caps a landmark year in which Waffles became the first amapiano act to perform at London's All Points East festival. For Houston's African and Caribbean dancefloors, Friday's single is a ready-made bridge: Johannesburg and Kingston on one record, in time for the last parties of the year."
+   ],
+   "src": "Reporting summarized from DancehallMag, The Source and TrendyHipHop, Dec. 18, 2026.",
+   "url": "https://www.dancehallmag.com/2026/12/18/news/uncle-waffles-and-skillibeng-fuse-amapiano-and-dancehall-on-new-single-baddie.html",
+   "audio": "https://audio.yeepost.com/unclewafflesbaddie.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/unclewafflesbaddie.mp3"
+  },
+  "trumpauthoritysplinters": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS",
+   "title": "415 to 5, 98 to 1: CNN Reads a Presidency Estranged From Its Own Party",
+   "dek": "CNN's Friday analysis argues President Trump's authority in the GOP is splintering after Congress overrode his Epstein-files veto by overwhelming margins and his commerce secretary's Nvidia testimony drew Republican fire.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/c5/1_May_2025_Donald_Trump_%28cropped%29.jpg",
+   "alt": "President Donald Trump in May 2025",
+   "cap": "President Donald Trump, May 1, 2025 (file photograph). Photo: The White House, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 President Donald Trump finds himself estranged from previously obedient Republicans over two fast-expanding scandals, CNN argued Friday, after the Senate voted 98-1 and the House 415-5 on Thursday to override his veto of a law forcing the Justice Department to release more Jeffrey Epstein files. Even Representative Jim Jordan, who will serve as House Republican minority leader, voted to override, and Tennessee Representative Tim Burchett told CNN he had no earthly idea why Trump would veto the bill.",
+    "As that played out, Commerce Secretary Howard Lutnick's Senate testimony on the Nvidia chip scandal drew Republican criticism of its own: Banking Committee Chair Tim Scott told Fox News the testimony was hogwash in some ways, and Senator Jim Banks called the underlying affair crazy. Attorney General Todd Blanche insisted Thursday he plans to fight the Epstein law through the courts, which CNN notes could delay accountability while deepening the president's alienation from his base.",
+    "CNN places the week against last month's midterm rout, in which Republicans lost their congressional majorities. For diaspora readers in Houston, the practical stakes run through the same Congress: immigration enforcement money, deportation policy and the courts that will hear those fights are all being shaped by a party now voting against its own president."
+   ],
+   "src": "Reporting summarized from CNN analysis, Dec. 18, 2026.",
+   "url": "https://www.cnn.com/2026/12/18/politics/trump-epstein-veto-nvidia-lutnick?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/trumpauthoritysplinters.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/trumpauthoritysplinters.mp3"
+  },
   "monuscovotetoday": {
    "time": "9:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
@@ -49072,6 +49247,13 @@
  },
  "lists": {
   "top": [
+   "largucodeco10",
+   "icefalsetestimony40",
+   "onokombamakalaevac",
+   "pasadenaisdclosures3",
+   "wendyshaygirlfromghana",
+   "unclewafflesbaddie",
+   "trumpauthoritysplinters",
    "monuscovotetoday",
    "fardctrust44southkivu",
    "mahamidstatelessunwarns",
@@ -50897,6 +51079,8 @@
    "scotus"
   ],
   "politics": [
+   "trumpauthoritysplinters",
+   "icefalsetestimony40",
    "biaappeal10dayblocked",
    "mangionesentencingfriday",
    "netmigration72years",
@@ -51559,6 +51743,7 @@
    "ford"
   ],
   "houston": [
+   "pasadenaisdclosures3",
    "houstontrail25mmemorial",
    "golfcrest144apartments",
    "sb4deportationsletter",
@@ -51868,6 +52053,8 @@
    "foofighters"
   ],
   "world": [
+   "onokombamakalaevac",
+   "largucodeco10",
    "mahamidstatelessunwarns",
    "fardctrust44southkivu",
    "monuscovotetoday",
@@ -52565,6 +52752,8 @@
    "rtxspark"
   ],
   "culture": [
+   "unclewafflesbaddie",
+   "wendyshaygirlfromghana",
    "chef187rjkanierra",
    "denamwanajamais2daddy",
    "marvelhoustonmuseumopens",
@@ -54638,6 +54827,13 @@
   "houstontrail25mmemorial": 1,
   "marvelhoustonmuseumopens": 1,
   "denamwanajamais2daddy": 1,
-  "chef187rjkanierra": 1
+  "chef187rjkanierra": 1,
+  "largucodeco10": 1,
+  "icefalsetestimony40": 1,
+  "onokombamakalaevac": 1,
+  "pasadenaisdclosures3": 1,
+  "wendyshaygirlfromghana": 1,
+  "unclewafflesbaddie": 1,
+  "trumpauthoritysplinters": 1
  }
 }
