@@ -1,5 +1,155 @@
 {
  "articles": {
+  "hpdicezero50": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL",
+   "title": "Fifty Handoffs, Then Zero: Washington's Own Numbers Show What Whitmire's Order Did in Houston",
+   "dek": "Federal prosecutors say Houston police referrals led ICE to take 50 people into custody between February and early November \u2014 and that since Mayor John Whitmire's November 6 order took effect, HPD has turned no one over.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Downtown_Houston_%28272814813%29.jpg/960px-Downtown_Houston_%28272814813%29.jpg",
+   "alt": "Downtown Houston",
+   "cap": "Downtown Houston (file photograph). Photo: Ed Schipul, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston police have turned no one over to federal immigration authorities since a city order took effect last month restricting when officers can contact them, federal prosecutors said this week, in figures reported on Thursday, December 17. Immigration and Customs Enforcement picked up 50 people from February through early November, each time after a Houston officer called to verify an immigration hit in a national database, according to the complaint the Justice Department filed in the Southern District of Texas. Since November 6, the figure has been zero.",
+    "Mayor John Whitmire signed Executive Order No. 1-74 three days after Election Day. Under it, an officer who stops someone named in a federal administrative immigration warrant and then releases that person can no longer notify ICE or ask the agency to confirm it; the call is permitted only when the person is already being booked into jail on separate charges. The Justice Department, which announced Wednesday it had sued Houston \u2014 the 23rd jurisdiction sued over what it calls unlawful sanctuary policies \u2014 asks a federal judge to strike the order down, arguing City Hall cannot muzzle local police from sharing immigration information.",
+    "For Houston's African diaspora, the numbers are the story behind the lawsuit: 50 handoffs, then none in nearly six weeks, in a county federal prosecutors say holds an estimated 610,000 people in the country illegally. A traffic stop in Houston today is not supposed to become an ICE call. Washington is in court to change that back \u2014 and Reuters reports ICE is planning its own Christmas surge in this city either way."
+   ],
+   "src": "Reporting summarized from the Justice Department complaint as reported Dec. 17, 2026, and Reuters' Dec. 17, 2026 report.",
+   "url": "https://www.breitbart.com/immigration/2026/12/17/houston-police-turnover-zero-illegal-aliens-ice-mayors-order/",
+   "audio": "https://audio.yeepost.com/hpdicezero50.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hpdicezero50.mp3"
+  },
+  "rubayaluwech": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CONGO",
+   "title": "Rubaya, Luw\u00e9ch\u00e9, Kibali Sud: Top American Firms Are Circling Congo's Strategic Mines",
+   "dek": "Economy Minister Daniel Mukoko Samba said Thursday that leading United States companies have shown clear interest in Rubaya, Luw\u00e9ch\u00e9 and Kibali Sud under the Kinshasa\u2013Washington strategic partnership \u2014 with legal titles to be clarified before any deal.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/Phone_Story_Coltan_mining.png",
+   "alt": "Illustration of coltan mining",
+   "cap": "An illustration of coltan mining (file image). Image: Molleindustria, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Leading American companies are showing interest in several strategic mining assets in the Democratic Republic of Congo, notably Rubaya in North Kivu, Luw\u00e9ch\u00e9 and Kibali Sud, BETO reported on Friday, December 18. Deputy Prime Minister and Economy Minister Daniel Mukoko Samba announced it on Thursday at a press briefing with Communication Minister Patrick Muyaya, in the framework of the strategic partnership between Kinshasa and Washington.",
+    "'Today, I believe we can say there is clear interest shown by leading companies, leading American companies, in certain sites, like the Luw\u00e9ch\u00e9 site, like the Kibali Sud site,' Mukoko Samba said. Rubaya is considered one of Africa's main coltan production sites \u2014 the mineral behind the tantalum in phones and electronics \u2014 and its exploitation still faces the security challenges of the east.",
+    "Interest is not a contract. The government says it will first clarify the legal situation of the mining titles concerned, to guarantee investors assets free of prior commitments, and to ensure effective Congolese state participation beyond foreign capital. For the diaspora, the names matter: Rubaya is where coltan, armed groups and Washington's mineral strategy meet, and Thursday's briefing says American boardrooms are now looking at the map by name."
+   ],
+   "src": "Reporting summarized from BETO's Dec. 18, 2026 report of Daniel Mukoko Samba's Dec. 17 briefing.",
+   "url": "https://beto.cd/rdc-usa-des-entreprises-americaines-de-premier-rang-manifestent-leur-interet-pour-rubaya-luweche-et-kibali-sud/",
+   "audio": "https://audio.yeepost.com/rubayaluwech.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rubayaluwech.mp3"
+  },
+  "goldmanicebill": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "Abolish ICE as It Is: A New Bill Would Split Enforcement and Fund Lawyers for the Deportation Court",
+   "dek": "Congressman Dan Goldman introduced the Immigration System Reform Act of 2026 on Thursday, proposing to dismantle ICE in its current form, make immigration courts independent, and give government-funded counsel to people who cannot afford a lawyer.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Capitol%2C_Washington%2C_D.C._USA12.jpg/960px-Capitol%2C_Washington%2C_D.C._USA12.jpg",
+   "alt": "The United States Capitol in Washington",
+   "cap": "The United States Capitol in Washington (file photograph). Photo: Spanish photographer, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 A proposed overhaul of the United States immigration system could change how foreign nationals without valid documents are treated in deportation proceedings, 254 News reported on Friday, December 18. The Immigration System Reform Act of 2026, introduced by Congressman Dan Goldman on Thursday, seeks to dismantle Immigration and Customs Enforcement in its current form and establish new agencies to oversee enforcement.",
+    "Under the bill, ICE would cease operating in its current capacity under the Department of Homeland Security. A new United States Immigration Compliance Administration would handle civil enforcement, Homeland Security Investigations would become an independent agency focused on criminal investigations, and immigration courts would be removed from the Justice Department into an independent judicial system. Immigrants who cannot afford private lawyers would be eligible for government-funded legal assistance, and officers would be barred from using race, ethnicity, nationality, language, accent or occupation as grounds for targeting.",
+    "It is a bill, not a law. Nothing in its introduction suspends a deportation, a work-permit deadline or an ICE operation \u2014 a point that matters in Houston this Christmas week. But for diaspora families who have watched a relative face a judge alone, Thursday's text names the two reforms lawyers ask for most: an independent court, and a lawyer for the person who cannot pay for one."
+   ],
+   "src": "Reporting summarized from 254 News' Dec. 18, 2026 report on the Immigration System Reform Act of 2026.",
+   "url": "https://254news.co.ke/kenyans-in-us-could-get-new-deportation-protections-under-proposed-immigration-law-overhaul/?v=1797571438",
+   "audio": "https://audio.yeepost.com/goldmanicebill.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/goldmanicebill.mp3"
+  },
+  "mahamidrelocatedyobe": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Yobe",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "Moved to One Place: Nigeria Says the Expelled Mahamid Families Are Now Being Profiled in Yobe",
+   "dek": "Interior Minister Olubunmi Tunji-Ojo said the Mahamid Arab families who entered Nigeria after expulsion from Niger have been moved to a designated location for identification and monitoring \u2014 12,998 people counted across six Yobe areas.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/Yusufari%2C_Yobe_State%2C_Nigeria.jpg",
+   "alt": "Yusufari, Yobe State, Nigeria",
+   "cap": "Yusufari, Yobe State, Nigeria (file photograph). Photo: Ebiojo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "YOBE \u2014 The Nigerian federal government says members of the Mahamid Arab community who entered the country after their expulsion from Niger have been moved to a designated location for profiling and monitoring, Peoplesmind reported on Friday, December 18. Interior Minister Olubunmi Tunji-Ojo told journalists the families were kept in one place to monitor their activities, establish their identities and ensure proper control of their presence.",
+    "The numbers behind the move are large. Yobe State Governor Mai Mala Buni said on December 14 that preliminary assessments showed 12,998 Mahamid Arabs, in 1,878 households, had arrived in six local government areas: Geidam, Machina, Nguru, Yunusari, Yusufari and Karasuwa. The Nigeria Immigration Service separately documented 3,345 people seeking asylum, and said Nigeria has humanitarian obligations under the 1951 Refugee Convention and its own 2022 refugee law.",
+    "Niger ordered the Mahamid to leave by December 31. What Nigeria does next \u2014 protection, profiling, or pressure to return \u2014 is now the question, and Friday's announcement answers only the first part: the families are gathered, counted and watched. For a diaspora that knows what an expulsion order does to a household, the designated location is either shelter or a waiting room. The minister did not say which."
+   ],
+   "src": "Reporting summarized from Peoplesmind's Dec. 18, 2026 report and Yobe State figures reported Dec. 14, 2026.",
+   "url": "http://www.peoplesmind.com.ng/2026/12/fg-relocates-expelled-mahamid-arabs.html",
+   "audio": "https://audio.yeepost.com/mahamidrelocatedyobe.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamidrelocatedyobe.mp3"
+  },
+  "werrasonmuzikin19": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "The King of the Forest at 9 P.M. Saturday: Werrason Headlines Kinshasa's Muzikin Festival",
+   "dek": "After the intercommunal football tournament and the solidarity march at the Stade des Martyrs, the Jeux de Kinshasa turn to music \u2014 two days of the Muzikin Festival at the former ISC, with Werrason's big concert Saturday, December 19 at 9 p.m.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Amani_festival_-_Goma_2016_%2825043636895%29.jpg/960px-Amani_festival_-_Goma_2016_%2825043636895%29.jpg",
+   "alt": "A music festival crowd in Goma in 2016",
+   "cap": "A music festival crowd in Goma in 2016 (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 The Jeux de Kinshasa pass to a new stage with the Muzikin Festival, Le Potentiel reported on Thursday, December 17. After the launch of the intercommunal football tournament at Sainte-Th\u00e9r\u00e8se in N'djili and the Grande Marche of solidarity, compassion and peace at the Stade des Martyrs, the festival is planned over two days at the former Institut sup\u00e9rieur de commerce, now the Haute \u00c9cole de commerce.",
+    "The high point will be a big concert by the Congolese artist Werrason, nicknamed the King of the Forest, announced for Saturday, December 19 at 9 p.m. The event aims to gather the women and men of Kinshasa around music, culture and the promotion of local talent.",
+    "For Houston's Congolese families, the name needs no introduction: Werrason is one of the pillars of the ndombolo era that still fills dance floors from Kinshasa to Bissonnet. A free-season festival in the capital, headlined by the King of the Forest on the Saturday before Christmas, is the home country's answer to a hard December \u2014 gather, sing, and be counted together."
+   ],
+   "src": "Reporting summarized from Le Potentiel's Dec. 17, 2026 report on the Muzikin Festival.",
+   "url": "https://lepotentiel.cd/2026/12/17/jeux-de-kinshasa-le-festival-muzikin-promet-deux-jours-de-celebration-musicale/",
+   "audio": "https://audio.yeepost.com/werrasonmuzikin19.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/werrasonmuzikin19.mp3"
+  },
+  "dcsuesprojects31": {
+   "time": "3:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 3:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS",
+   "title": "New Year's Eve, a Golf Course and a White-Painted Building: DC Sues to Stop Trump's Pet-Project Vote",
+   "dek": "The District of Columbia sued the Trump administration Thursday evening to prevent a December 31 vote by a federal commission of Trump allies to approve the president's championship golf course and other capital projects, CNN reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/2014-04-06-Lincoln-Memorial-Washington-DC.jpg/960px-2014-04-06-Lincoln-Memorial-Washington-DC.jpg",
+   "alt": "The Lincoln Memorial in Washington",
+   "cap": "The Lincoln Memorial in Washington (file photograph). Photo: Gunnar Klack, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "WASHINGTON \u2014 The District of Columbia filed a lawsuit against the Trump administration on Thursday evening to prevent an eleventh-hour vote on New Year's Eve to ram through approval of the president's pet projects in the nation's capital, CNN reported on Thursday, December 17.",
+    "The suit targets the National Capital Planning Commission, which oversees federal construction projects in Washington and is currently made up of Trump allies. The panel set a meeting for December 31 to vote on final approval for several projects, including the president's proposed championship golf course, plans to paint a historic White House office building white, and a promenade around the Lincoln Memorial.",
+    "CNN reached out to the commission, the Interior Department, the National Park Service and the White House for comment. The fight is about process as much as marble: whether a commission can lock in a president's building program on the last night of the year, before a new Congress arrives. For readers far from Washington, it is another measure of the same December \u2014 a presidency using every remaining calendar square, and opponents suing to take the squares back."
+   ],
+   "src": "Reporting summarized from CNN's Dec. 17, 2026 report.",
+   "url": "https://www.cnn.com/2026/12/17/politics/dc-sues-trump-construction-projects?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/dcsuesprojects31.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dcsuesprojects31.mp3"
+  },
   "ebolakisanganiriver": {
    "time": "2:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 2:00 AM CST",
@@ -48068,6 +48218,12 @@
  },
  "lists": {
   "top": [
+   "hpdicezero50",
+   "rubayaluwech",
+   "goldmanicebill",
+   "mahamidrelocatedyobe",
+   "werrasonmuzikin19",
+   "dcsuesprojects31",
    "ebolakisanganiriver",
    "delegalization15m",
    "kazaditfm615",
@@ -49853,6 +50009,8 @@
    "scotus"
   ],
   "politics": [
+   "dcsuesprojects31",
+   "goldmanicebill",
    "delegalization15m",
    "dccapitolprojectsuit",
    "sudantpsfeb2027",
@@ -50210,6 +50368,7 @@
    "envoys"
   ],
   "business": [
+   "rubayaluwech",
    "mpesacrossborder",
    "kazaditfm615",
    "volivobridge169",
@@ -50504,6 +50663,7 @@
    "ford"
   ],
   "houston": [
+   "hpdicezero50",
    "katyfreewayfirei10",
    "houstoni45proposals214",
    "littlewhiteoakbody",
@@ -50806,6 +50966,7 @@
    "foofighters"
   ],
   "world": [
+   "mahamidrelocatedyobe",
    "ebolakisanganiriver",
    "kitonafdlr40",
    "ecowasbiometricid",
@@ -51489,6 +51650,7 @@
    "rtxspark"
   ],
   "culture": [
+   "werrasonmuzikin19",
    "fallydeliriumwire",
    "fallyliputachart",
    "burnaapplelive2",
@@ -53514,6 +53676,12 @@
   "kazaditfm615": 1,
   "mpesacrossborder": 1,
   "fallydeliriumwire": 1,
-  "lutnicknvidiahearing": 1
+  "lutnicknvidiahearing": 1,
+  "hpdicezero50": 1,
+  "rubayaluwech": 1,
+  "goldmanicebill": 1,
+  "mahamidrelocatedyobe": 1,
+  "werrasonmuzikin19": 1,
+  "dcsuesprojects31": 1
  }
 }
