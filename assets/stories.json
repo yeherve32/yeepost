@@ -1,5 +1,161 @@
 {
  "articles": {
+  "kalenzigreencard": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Denver",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 CONGOLESE IN AMERICA",
+   "title": "Freed Without His Green Card: A Judge Holds ICE in Contempt in a Congolese Refugee's Case",
+   "dek": "Theophile Kalenzi, a lawful permanent resident and former refugee from the Democratic Republic of Congo, walked out of detention in Aurora on December 1 without his green card or Colorado ID. On December 15, a federal judge formally found ICE in civil contempt.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Denver-federal-courthouse.jpg/960px-Denver-federal-courthouse.jpg",
+   "alt": "A federal courthouse in Denver, Colorado",
+   "cap": "A federal courthouse in Denver (file photograph). Photo: Dtobias, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "DENVER \u2014 U.S. District Judge Nina Y. Wang ruled on December 15 that federal immigration officials were in civil contempt of her November 30 order requiring that Theophile Kalenzi \u2014 a lawful permanent resident and former refugee from the Democratic Republic of Congo \u2014 be released from ICE custody with his belongings and identity documents, Immigration Analytics reported from the 10-page order in Kalenzi v. Baltazar.",
+    "Kalenzi, who has held a green card since 2012 and was arrested by ICE in July 2026, filed a habeas petition on November 22 arguing the warrant for his arrest was invalid. He was released from the detention center in Aurora on December 1, but his green card and Colorado ID were not returned; testimony later showed the documents had gone with his immigration file to the National Records Center in Lee's Summit, Missouri.",
+    "After a December 4 hearing, Judge Wang set a 5 p.m. deadline on December 7 for returning the documents, at the government's cost, and the respondents met it. In the December 15 order she found all three elements of civil contempt met \u2014 a valid order, knowledge of it, and disobedience \u2014 and called the failure a blatant violation of the order's plain language. Because the cards were back, she imposed no fine or further sanction, entered judgment for Kalenzi, closed the case and awarded him costs.",
+    "For Congolese and other African permanent residents in Houston, the case carries a practical warning: federal law requires permanent residents 18 and older to carry proof of registration at all times, so being released without a green card is not a paperwork nuisance \u2014 it puts the person in legal jeopardy. Anyone released from immigration custody should check every document before leaving, and tell a lawyer immediately if anything is missing."
+   ],
+   "src": "Reporting summarized from Immigration Analytics' report of the court order in Kalenzi v. Baltazar, Dec. 16, 2026, and VisaVerge, Dec. 2026.",
+   "url": "https://immigration-analytics.com/2026/12/16/ice-held-in-contempt-over-withheld-green-card-in-colorado-case/",
+   "audio": "https://audio.yeepost.com/kalenzigreencard.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kalenzigreencard.mp3"
+  },
+  "childremoval221300": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 CHILDREN IN IMMIGRATION COURT",
+   "title": "221,300 Children Ordered to Leave: Nearly 9 in 10 Decided Cases Ended in Removal This Year",
+   "dek": "A Washington Post analysis of Justice Department court data found immigration judges have ordered more children deported in President Trump's second term than in all four years of the Biden administration \u2014 and two-thirds never appeared at their hearing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Austin_us_courthouse_2011.jpg/960px-Austin_us_courthouse_2011.jpg",
+   "alt": "A federal courthouse in Austin, Texas",
+   "cap": "A federal courthouse in Austin, Texas (file photograph). Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "WASHINGTON \u2014 Immigration judges have ordered more than 220,000 children deported since the start of President Donald Trump's second term \u2014 221,300 removal orders in all, exceeding the roughly 167,800 issued over President Joe Biden's four years \u2014 according to a Washington Post analysis of court data from the Justice Department's Executive Office for Immigration Review, published December 16. Removal orders are court rulings, not a count of children actually deported.",
+    "Nearly 90 percent of children's cases decided in 2026 ended in removal orders, roughly double the rate under Biden, the Post found. More than 75,000 children were ordered removed in absentia this year after failing to appear at their hearings, and about two-thirds of the child removal orders issued under this administration involved children who did not appear. More than 20,000 of the children ordered deported were infants when their cases were filed.",
+    "An independent count of the same court data by Mobile Pathways, a legal-services technology nonprofit, cross-checks the scale: 224,847 removal orders involving children from January 2025 through September 2026, including 117,575 in the first nine months of 2026, up 41 percent from the same period in 2025. The group notes only about 84 percent of court decisions carry a usable date of birth, so its counts should be read as a floor.",
+    "For diaspora families in Houston, the numbers carry one urgent lesson: a missed hearing can decide a child's case. The Post observed proceedings at Dallas Immigration Court, where young children arrived with their parents, and interviewed more than 80 immigration lawyers, officials, data experts and advocates. Families with a child's case in court should confirm every hearing date, keep the court's address for notices current, and get legal help before \u2014 not after \u2014 the hearing."
+   ],
+   "src": "Reporting summarized from The Washington Post's analysis of Executive Office for Immigration Review data, Dec. 16, 2026.",
+   "url": "https://www.washingtonpost.com/immigration/2026/12/16/under-trump-child-migrants-ordered-deported-record-speed-scale/",
+   "audio": "https://audio.yeepost.com/childremoval221300.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/childremoval221300.mp3"
+  },
+  "inga3april2027": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 GRAND INGA & THE U.S. PARTNERSHIP",
+   "title": "'A Few Months to Tell the World How We Will Build Inga 3': Kinshasa Sets April 2027 for the Big Decisions",
+   "dek": "Deputy Prime Minister Daniel Mukoko Samba told a Thursday briefing that Congo will decide Inga 3's final capacity \u2014 now envisaged at 3,300 to 5,000 megawatts \u2014 and how its shared works will be financed, in April 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Inga03.jpg/960px-Inga03.jpg",
+   "alt": "The Inga site on the Congo River",
+   "cap": "The Inga site on the Congo River (file photograph). Photo: Alaindg, CC BY 2.5, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 The Congolese government wants its strategic partnership with the United States to work as both a security and an economic lever, Deputy Prime Minister and National Economy Minister Daniel Mukoko Samba told a press briefing on Thursday, December 17, at RTNC's Studio Maman Angebi, alongside Communications Minister and government spokesman Patrick Muyaya, Le Potentiel reported.",
+    "Mukoko Samba cited the withdrawal of Rwandan troops and their M23 proxies from Uvira, in South Kivu, as evidence that American diplomatic pressure in the peace process is working. On the economic side, he said Kinshasa is preparing joint ventures between Congolese and American partners for strategic minerals \u2014 naming cooperation between G\u00e9camines and Mercuria, and talks to come with the American firm Kobold over several sites of interest to it. The Congolese administration's steps, he said, are administrative and should not take long.",
+    "The other major file was Grand Inga, whose energy potential is estimated at 42,000 megawatts. Two major decisions on Inga 3, the programme's first strategic phase, are expected in April 2027: the plant's definitive production capacity \u2014 currently envisaged between 3,300 and 5,000 megawatts \u2014 and the financing mechanism for the shared works it requires, whether state-only or a public-private partnership. Technical studies by the firm AECOM are expected in February 2027, a strategic consultant is to be recruited by January 2027 at the latest, and the Grand Inga strategic committee, chaired by the head of state, must meet before the second Congo\u2013U.S. joint committee meeting on the project, also in April 2027.",
+    "'We are a few months away from the DRC being able to tell the world how we will build Inga 3,' Mukoko Samba said. The shared infrastructure built for Inga 3 is meant to serve Inga 4, Inga 5 and later phases, avoiding repeated costs. For the Congolese diaspora in Houston, April 2027 is now the date to watch: it is when Kinshasa says the world's largest hydropower promise gets a size, a price tag and a payer."
+   ],
+   "src": "Reporting summarized from Le Potentiel's report of the Dec. 17, 2026 government briefing in Kinshasa.",
+   "url": "https://lepotentiel.cd/2026/12/18/partenariat-strategique-rdc-usa-mukoko-samba-met-en-avant-les-premieres-avancees-et-annonce-des-decisions-majeures-sur-inga-3-en-avril-2027/",
+   "audio": "https://audio.yeepost.com/inga3april2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/inga3april2027.mp3"
+  },
+  "congocrossborder4017": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 CROSS-BORDER TRADE",
+   "title": "$40,173,902 for the Border Markets: Congo Adopts Its 2027 Cross-Border Trade Budget",
+   "dek": "The interministerial committee steering the World Bank-backed Great Lakes trade facilitation project adopted its 2027 work plan unanimously on Thursday \u2014 covering Kavimvira, Kasindi-Lubiriha and the port of Kalundu, and extending toward Lobito and Banana.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/VILLE_D%27UVIRA.jpg",
+   "alt": "The town of Uvira in South Kivu, near the Kavimvira border post and Kalundu port",
+   "cap": "Uvira, South Kivu, near the Kavimvira border post and the port of Kalundu (file photograph). Photo: Mukengere karume, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 The interministerial steering committee of the Great Lakes Trade Facilitation and Integration Project adopted its 2027 annual work plan and budget unanimously on Thursday, December 17, in Kinshasa, set at $40,173,902, RDC Eco reported. The programme, financed with World Bank support, aims to modernise trade infrastructure and strengthen the capacity of producers and economic operators to meet standards, taking the security situation on the ground into account.",
+    "The seventh ordinary session reviewed progress on key sites in South Kivu and North Kivu \u2014 notably the Kavimvira border post, the Kavimvira/Kagando and Kasindi-Lubiriha cross-border markets and the port of Kalundu \u2014 alongside work in Haut-Katanga and the rollout of the simplified trade regime between the DRC and Burundi.",
+    "Project coordinator Thierry Kayembe said the orientations adopted are to accelerate work on the ground and extend the system to Haut-U\u00e9l\u00e9, Bas-U\u00e9l\u00e9 and Ituri provinces, as well as to the Lobito and Banana corridors. Foreign Trade Minister Julien Paluku Kahongya, who chaired the session, insisted on better linking and coordinating the technical services working at these crossing points. Agriculture Minister Muhindo Nzangi, Gender Minister Micheline Ombae and Youth Minister Gr\u00e2ce Kutino also took part.",
+    "With an envelope of more than $40.17 million, the authorities say they want regional trade to be smoother, safer and more accessible to small traders and local producers. For Congolese families in Houston who send goods and money to traders back home, the border markets named in the plan \u2014 Kavimvira, Kasindi, Kalundu \u2014 are where that money lands."
+   ],
+   "src": "Reporting summarized from RDC Eco, Dec. 17, 2026.",
+   "url": "https://www.rdc-eco.com/fr/article/le-budget-2027-du-commerce-transfrontalier-adopte-a-lest-de-la-rdc",
+   "audio": "https://audio.yeepost.com/congocrossborder4017.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congocrossborder4017.mp3"
+  },
+  "mastercardsme90": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "AFRICA BUSINESS \u00b7 SMALL BUSINESS & DIGITAL PAYMENTS",
+   "title": "90 Percent Say Digital Payments Help Them Grow: Africa's Small Businesses Are Optimistic \u2014 and Short of Credit",
+   "dek": "A Mastercard\u2013Ipsos study of small businesses in Kenya, Nigeria, Morocco and South Africa finds strong optimism and deep digital adoption, but 57 percent cite rising costs and 32 percent say access to credit still blocks growth.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Mobile_money_agent_with_MTN_and_Airtel.jpg",
+   "alt": "A mobile money agent's stall with MTN and Airtel signs",
+   "cap": "A mobile money agent's stall (file photograph). Photo: Emolot, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "LAGOS \u2014 Africa's small and medium-sized enterprises are optimistic, ambitious and ready to grow, according to a Mastercard study developed with Ipsos and published Thursday, December 17, covering Kenya, Nigeria, Morocco and South Africa. Ninety percent of SMEs agree digital and online payments help their business grow, and 69 percent expect the rise of e-commerce to have a positive impact, Forbes Africa reported.",
+    "The constraints are just as clear: 57 percent cite the rising cost of doing business as a concern, and 32 percent identify insufficient access to credit as a barrier to growth. The study's argument is that digital transactions build the records lenders need \u2014 when businesses transact digitally and through dedicated business accounts, they create transaction histories that open the door to credit. Some 92 percent of SMEs agree simple, seamless payment methods help them grow, and 91 percent say the same of secure payment processing.",
+    "By country: in Kenya, mobile payments are accepted by 95 percent of SMEs and 96 percent believe accepting digital payments across multiple channels helps growth. In South Africa, online payments are accepted by 80 percent. In Nigeria, optimism stands at 81 percent and internet transfers account for 52 percent of non-cash retail e-payment transactions. Morocco records the highest optimism of the four markets at 87 percent. The index was fielded between January and March 2026 among SME decisionmakers in Kenya (302), Nigeria (306), South Africa (212) and Morocco (100).",
+    "'Across Africa, small businesses are building, adapting and investing in their own future, often with little more than a phone and the trust of their customers,' said Gabriel Swanepoel, Mastercard's division president for Africa. For Houston's African business owners \u2014 many running shops, salons and remittance-linked services on the same phone-first model \u2014 the study reads like a mirror: the payments are digital, the ambition is real, and credit is still the missing piece."
+   ],
+   "src": "Reporting summarized from Forbes Africa's report of the Mastercard\u2013Ipsos SME study, Dec. 17, 2026.",
+   "url": "https://www.forbesafrica.com/brand-voice/2026/12/17/africas-small-businesses-are-ready-to-grow-but-access-to-capital-remains-a-barrier",
+   "audio": "https://audio.yeepost.com/mastercardsme90.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mastercardsme90.mp3"
+  },
+  "amazondelivery418": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "business",
+   "kicker": "JOBS & DELIVERY \u00b7 NEW YORK",
+   "title": "41 to 8: New York Passes a First-in-the-Nation Law on How Amazon Delivers",
+   "dek": "The Delivery Protection Act, backed by Mayor Zohran Mamdani, forces large delivery operators to hire drivers directly or truly let go of control over subcontractors. Amazon warns of $5 more per order and 5,000 jobs at risk.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/169th_St_81st_Av_td_%282019-06-10%29_01_-_Amazon_Prime_Van.jpg/960px-169th_St_81st_Av_td_%282019-06-10%29_01_-_Amazon_Prime_Van.jpg",
+   "alt": "An Amazon Prime delivery van in Queens, New York",
+   "cap": "An Amazon Prime delivery van in Queens, New York (file photograph). Photo: Tdorante10, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "NEW YORK \u2014 The New York City Council approved the Delivery Protection Act on Thursday by a vote of 41-8, sending Mayor Zohran Mamdani a first-in-the-nation measure to license and regulate large last-mile delivery networks used by Amazon and other operators, CNN and Fox News reported. The bill, Introduction 518-A, sponsored by Council Member Tiffany Cab\u00e1n, now goes to Mamdani, who supports it and has 30 days to sign or veto it.",
+    "Operators making 3,000 or more delivery stops a month in the city would need a $390 license, valid for two years, and meet safety and transparency standards. Companies get four compliance paths: hire delivery drivers directly; let third-party delivery service providers operate with genuine independence; use established carriers such as UPS or FedEx, which are also covered; or use independently contracted individuals through Amazon Flex. Crucially, the bill strips companies of the ability to dictate routes, set delivery targets, install van-monitoring technology, or hire, fire and discipline drivers working for subcontracted firms.",
+    "'Delivery workers and their neighbors organized, and they beat Jeff Bezos,' Mamdani said, arguing Amazon's system set impossible quotas for drivers working for subcontractors. Amazon warned the rules could add up to $5 to each order and threaten more than 5,000 local jobs, and said a group of delivery service partners is expected to sue the city, challenging the law as unconstitutional \u2014 'We'll stand alongside them in every effort to invalidate it,' a company spokesperson said. Council Speaker Julie Menin said the city was prepared for a potential legal battle.",
+    "New York would be the first city in the country to regulate large delivery companies this way. For Houston's diaspora \u2014 where delivery driving and warehouse work are first jobs for many newcomers \u2014 the fight is a preview: the same subcontractor model runs the vans on Houston streets, and what New York just voted on is whether the company whose name is on the van can also set the driver's quota."
+   ],
+   "src": "Reporting summarized from CNN and Fox News, Dec. 17, 2026.",
+   "url": "https://www.cnn.com/2026/12/17/economy/amazon-delivery-new-york",
+   "audio": "https://audio.yeepost.com/amazondelivery418.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/amazondelivery418.mp3"
+  },
   "icechristmashouston": {
    "time": "7:00 PM CST",
    "stamp": "Dec 17, 2026 \u00b7 7:00 PM CST",
@@ -47000,6 +47156,12 @@
  },
  "lists": {
   "top": [
+   "kalenzigreencard",
+   "childremoval221300",
+   "inga3april2027",
+   "congocrossborder4017",
+   "mastercardsme90",
+   "amazondelivery418",
    "icechristmashouston",
    "lobitocopper12000",
    "immigrationappeals30",
@@ -48743,6 +48905,8 @@
    "scotus"
   ],
   "politics": [
+   "childremoval221300",
+   "kalenzigreencard",
    "immigrationappeals30",
    "trumpvictimsbill",
    "blanchefightincourt",
@@ -49091,6 +49255,10 @@
    "envoys"
   ],
   "business": [
+   "amazondelivery418",
+   "mastercardsme90",
+   "congocrossborder4017",
+   "inga3april2027",
    "lobitocopper12000",
    "kenyadebt34",
    "nigeriamusic901",
@@ -52320,6 +52488,12 @@
   "immigrationappeals30": 1,
   "abbiekamin825233": 1,
   "mozambiquehealth183": 1,
-  "burnaapplelive2": 1
+  "burnaapplelive2": 1,
+  "kalenzigreencard": 1,
+  "childremoval221300": 1,
+  "inga3april2027": 1,
+  "congocrossborder4017": 1,
+  "mastercardsme90": 1,
+  "amazondelivery418": 1
  }
 }
