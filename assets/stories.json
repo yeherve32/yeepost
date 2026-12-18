@@ -1,5 +1,179 @@
 {
  "articles": {
+  "monuscovotetoday": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Today in New York, a Vote on Congo's Witness: MONUSCO's New Mandate Would Watch the Ceasefire and Return, Carefully, to South Kivu",
+   "dek": "The Security Council is expected to vote Friday on extending MONUSCO to December 20, 2027, making ceasefire verification a fourth priority and opening a conditional, gradual return to South Kivu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Bintou_Keita_and_Monusco_withdrawal_plans_in_South_Kivu_03.jpg/960px-Bintou_Keita_and_Monusco_withdrawal_plans_in_South_Kivu_03.jpg",
+   "alt": "MONUSCO chief Bintou Keita during discussions of the mission withdrawal plans in South Kivu",
+   "cap": "MONUSCO chief Bintou Keita during discussions of the mission's withdrawal plans in South Kivu (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "NEW YORK \u2014 The United Nations Security Council is expected to vote Friday, December 18, on a draft resolution extending the mandate of MONUSCO, the UN stabilization mission in the Democratic Republic of Congo, for another year, to December 20, 2027, Beto reported Friday morning, citing Security Council Report. The text, France's fifth version after two rounds of negotiations and three silence procedures, would make monitoring and verification of the ceasefire a fourth priority of the mission, alongside protection of civilians, disarmament and reintegration, and security sector reform.",
+    "The Expanded Joint Verification Mechanism, part of the ceasefire arrangement between the Congolese government and the M23 under the Qatar-led Doha process, would have to send the Council its findings within six weeks of each field mission. More than two years after the Blue Helmets completed their withdrawal from South Kivu in June 2024, the draft also opens the door to a gradual, conditional strengthening of the mission's presence there, mainly for ceasefire verification, when conditions set out in the Secretary General's February 27, 2026 letter are met \u2014 with written notice to the Council, which could object.",
+    "The draft also takes up Kinshasa's request, made by President F\u00e9lix Tshisekedi in a September letter, for MONUSCO to support the July 28, 2026 protocol on disarming and cantoning FDLR fighters, and asks the Secretary General for an assessment of the mandate by July 1, 2027. For Congolese families in Houston with relatives in the east, Friday's vote decides whether the peace processes in Washington and Doha get a named witness on the ground \u2014 or only the word witness."
+   ],
+   "src": "Reporting summarized from Beto, Dec. 18, 2026, citing Security Council Report, Dec. 17, 2026.",
+   "url": "https://beto.cd/rdc-retour-au-sud-kivu-surveillance-du-cessez-le-feu-et-desarmement-des-fdlr-ce-que-prevoit-le-nouveau-mandat-de-la-monusco/",
+   "audio": "https://audio.yeepost.com/monuscovotetoday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monuscovotetoday.mp3"
+  },
+  "fardctrust44southkivu": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Where the War Is, Trust Falls to 44 Percent: South Kivu's Verdict on the Army, in a New National Survey",
+   "dek": "A GeoPoll survey for Ebuteli finds 73 percent of Congolese trust the FARDC nationally, but only 44 percent in South Kivu, down from 52 percent in April; the country splits 40.1 to 39.9 on war versus negotiations.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Boat_and_life_preserver_on_Lake_Tanganyika.jpg/960px-Boat_and_life_preserver_on_Lake_Tanganyika.jpg",
+   "alt": "A boat and life preserver on Lake Tanganyika",
+   "cap": "A boat on Lake Tanganyika, which borders South Kivu (file photograph). Photo: AmyAbroad, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Trust in Congo's army has fallen in South Kivu, where the war is, even as it holds nationally. The second national GeoPoll survey for the Ebuteli institute, reported Friday, December 18, by Actualit\u00e9.cd, puts trust in the FARDC at 44 percent in South Kivu, down from 52 percent in April 2026, against 73 percent nationally. The survey interviewed 1,350 adults across the 26 provinces by telephone between October 27 and November 18, 2026.",
+    "Henry Pacifique Mayala, coordinator of the Kivu Security Barometer, links the fall to disappointed expectations and promises not followed by tangible results, with the situation around Uvira feeding a sense of abandonment. The same survey splits the country almost evenly on the way out of the M23 crisis: 40.1 percent favour a military solution, 39.9 percent negotiations, and 17.5 percent diplomatic pressure. Among women, 46 percent favour negotiations; among men, 49 percent choose military action.",
+    "On the Washington and Doha processes, 52 percent nationally believe they could end the M23 crisis \u2014 but that falls to 45 percent in South Kivu and 33 percent in North Kivu. For the Congolese diaspora in Houston, the numbers draw a map of two countries: one that still believes the paper, and one, closest to the front, that is waiting to see it delivered."
+   ],
+   "src": "Reporting summarized from Actualit\u00e9.cd, Dec. 18, 2026, on the second Ebuteli\u2013GeoPoll national survey.",
+   "url": "https://congoembouteillage.substack.com/p/south-kivu-and-new-york-two-days",
+   "audio": "https://audio.yeepost.com/fardctrust44southkivu.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fardctrust44southkivu.mp3"
+  },
+  "mahamidstatelessunwarns": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Niamey",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 DIASPORA HUB",
+   "title": "Expelled, Papers Revoked, Now at Risk of Statelessness: The UN Warns Niger Over the Mahamid Arabs",
+   "dek": "Nearly 15,000 Mahamid Arabs have fled to Nigeria and Chad since Niger ordered their expulsion; a senior UNHCR official warns the mass removal risks rendering tens of thousands stateless.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Niger_camel_herder_Ahmed_Koutan_Jan_2008.jpg",
+   "alt": "A camel herder in Niger",
+   "cap": "A camel herder in Niger (file photograph, 2008; not a photograph of the expelled families). Photo: Phuong Tran, Voice of America, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "NIAMEY \u2014 Niger's mass expulsion of Mahamid Arabs risks rendering tens of thousands of the nomads stateless, a senior United Nations refugee official told AFP on Thursday, December 17, in reporting published Friday. Nearly 15,000 Mahamid Arabs \u2014 a minority community in Niger \u2014 have fled to Nigeria and Chad since Niger ordered their expulsion last month, accusing the community of supporting extremists, with more expected to leave by the December 31, 2026 deadline. Niger's government has revoked their passports and identity cards, and those who reached Nigeria told AFP their homes and belongings had been seized and burned.",
+    "Emmanuelle Mitte, a senior UNHCR official for Africa, said the agency had warned the authorities in Niamey against violating international law, and that any measures must respect human rights and include safeguards against collective expulsion. People denied a nationality and legal identity, UNHCR says, are condemned to a life in limbo, often excluded from education, health care and jobs, and many pass statelessness to their children. At least 14,759 expelled Mahamid Arabs have fled to Nigeria and Chad, by UNHCR's preliminary count, with 12,998 people in 1,878 households counted in Nigeria's Yobe state alone.",
+    "The Mahamids first settled in Niger in the early 1970s after being forced out of their home region of Abeche, in eastern Chad, with later waves driven by conflicts in Chad and Sudan. One man who reached Geidam, 30 kilometres south of the Niger border, told AFP: \"We have lost everything. We want to start a new life here because we have nowhere else to go.\""
+   ],
+   "src": "Reporting summarized from AFP reporting via AfriView, Dec. 18, 2026.",
+   "url": "https://afriview.media/article/un-warns-niger-republic-over-mass-expulsion-of-mahamid-arabs-as-migrants-threaten-nigerian",
+   "audio": "https://audio.yeepost.com/mahamidstatelessunwarns.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mahamidstatelessunwarns.mp3"
+  },
+  "houstontrail25mmemorial": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "Under the West Loop, Over Buffalo Bayou: Houston Opens Comment on a $25 Million Trail From Memorial Park to Uptown",
+   "dek": "The proposed 1.7-mile path would run from Memorial Drive to Post Oak Park with a bridge spanning the bayou without piles in the channel; written comments are due by January 5.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Buffalo_Bayou_as_it_passes_by_Houston%27s_Memorial_Park%2C_May_2014.jpg/960px-Buffalo_Bayou_as_it_passes_by_Houston%27s_Memorial_Park%2C_May_2014.jpg",
+   "alt": "Buffalo Bayou passing Memorial Park in Houston",
+   "cap": "Buffalo Bayou as it passes Houston's Memorial Park (file photograph, 2014). Photo: JoanLouise, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 A proposed walking and cycling path would take Houstonians under the West Loop and over Buffalo Bayou on the same trip. The city laid out the route Friday, December 18, in an environmental notice inviting residents to weigh in on the West Loop Shared-Use Path and Bayou Bridge, a project estimated at $25 million, including a proposed $4 million federal community project grant.",
+    "Near Woodway Drive, a person riding south along the western edge of Memorial Park would make two crossings: first under the existing West Loop bridge to the west side of the freeway, then across Buffalo Bayou on a separate bridge designed to span the water without support piles in the channel. The notice traces the roughly 1.7-mile, 10-foot-wide concrete route from Memorial Drive along the northbound frontage road, across Woodway and on to Post Oak Park at Loop 610 and Post Oak Boulevard, with another tenth of a mile near the park's archery range.",
+    "The trail is one of three projects open for comment this week. In Sunnyside, two proposed detention basins on a 79.4-acre site near Sims Bayou could store about 204 million gallons of stormwater, with written comments due January 4, 2027. Comments on the trail must reach the city's HCD Environmental Team by January 5, 2027. For families in the Galleria and Uptown corridor, the question is a practical one: whether the park and the job centre finally connect without a car."
+   ],
+   "src": "Reporting summarized from City of Houston notices via The City Changes Daily, Dec. 18, 2026.",
+   "url": "https://thecitychangesdaily.com/houston/2026-12-18",
+   "audio": "https://audio.yeepost.com/houstontrail25mmemorial.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstontrail25mmemorial.mp3"
+  },
+  "marvelhoustonmuseumopens": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "culture",
+   "kicker": "HOUSTON & TEXAS \u00b7 CULTURE",
+   "title": "More Than 150 Artifacts, One Weekend to Start: Marvel's Super Heroes Open Saturday at the Houston Museum of Natural Science",
+   "dek": "Members preview Marvel: The Exhibition \u2013 Universe of Super Heroes on Friday; the public opening follows Saturday at 5555 Hermann Park Drive, with reported tickets at $40 for adults and $30 for children.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%27Pugpool%27_Deadpool_Dog_Sidekick.jpg/960px-%27Pugpool%27_Deadpool_Dog_Sidekick.jpg",
+   "alt": "A dog dressed as Deadpool",
+   "cap": "A dog dressed as the Marvel character Deadpool (file photograph, not from the exhibition). Photo: DaPuglet, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Marvel: The Exhibition \u2013 Universe of Super Heroes opens to the public Saturday, December 19, at the Houston Museum of Natural Science, 5555 Hermann Park Drive, after a members' preview on Friday. The exhibition brings more than 150 artifacts \u2014 costumes, props and original comic art \u2014 to Hermann Park for the holiday season.",
+    "Reported tickets are $40 for adults, $30 for children and $25 for members; families should confirm their date's total at checkout. The opening lands on a full Houston weekend: the 12K of Christmas runs Saturday at 7:30 a.m. from Sam Houston Park downtown, and Houston's Urban Nutcracker \u2014 ballet, tap, jazz and hip-hop \u2014 plays Stafford Centre Saturday and Sunday.",
+    "For Houston's African and diaspora families, Saturday offers a simple plan: super heroes in the morning at the museum, and a Houston-made Nutcracker by afternoon."
+   ],
+   "src": "Reporting summarized from Houston Signal, Dec. 18, 2026, citing the Houston Museum of Natural Science.",
+   "url": "https://houstonsignal.beehiiv.com/p/friday-december-18-hisds-new-chief-signals-a-reset",
+   "audio": "https://audio.yeepost.com/marvelhoustonmuseumopens.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/marvelhoustonmuseumopens.mp3"
+  },
+  "denamwanajamais2daddy": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Jamais Sans 2daddy': Dena Mwana Adds Another Single to Congolese Gospel's December Run",
+   "dek": "The Congolese gospel singer and composer launched the new single on Friday, in a week that also brought her 'Mon Oreille' and new releases from Mike Kalambay.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Amen_Ministry_Church%2C_Kinshasa-RDC.jpg/960px-Amen_Ministry_Church%2C_Kinshasa-RDC.jpg",
+   "alt": "Amen Ministry Church in Kinshasa",
+   "cap": "Amen Ministry Church, Kinshasa (file photograph, not a photograph of Dena Mwana). Photo: Dorisbon, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Congolese gospel singer and composer Dena Mwana has launched a new single, \"Jamais Sans 2daddy,\" GospelJuice reported Friday, December 18, adding another title to a crowded December for Congolese gospel. The release follows her \"Mon Oreille (Yhwh),\" featuring Samuel Makanua, earlier in the week.",
+    "The same Friday listings carry Rachel Kunda's live \"Bulelela\" and Mike Kalambay's \"Exode,\" after Kalambay's \"Togumbami\" on Thursday \u2014 a release run that keeps Congolese gospel voices in front of the diaspora's holiday playlists. Houston's Congolese churches, which carry this music from Kinshasa to the Galleria corridor every Sunday, have new material for the Christmas services."
+   ],
+   "src": "Reporting summarized from GospelJuice, Dec. 18, 2026.",
+   "url": "https://gospeljuice.net/gospel/dena-mwana-jamais-sans-2daddy/",
+   "audio": "https://audio.yeepost.com/denamwanajamais2daddy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/denamwanajamais2daddy.mp3"
+  },
+  "chef187rjkanierra": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 18, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lusaka",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "A Congolese Voice on a Zambian Album: RJ Kanierra Joins Chef 187 on 'Efyombukile Fye'",
+   "dek": "Track 13 of Chef 187's 27-track album Win Lose or Draw, released Friday, pairs the Zambian host with Congolese guest RJ Kanierra in a near four-minute cross-border collaboration.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Downtown_Lusaka.JPG/960px-Downtown_Lusaka.JPG",
+   "alt": "Downtown Lusaka, Zambia",
+   "cap": "Downtown Lusaka, Zambia (file photograph). Photo: Mgrollne, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LUSAKA \u2014 Chef 187's new album Win Lose or Draw, released Friday, December 18, by Alpha Entertainment, widens its map at track 13: \"Efyombukile Fye\" brings in RJ Kanierra, from the Democratic Republic of Congo, as one of the 27-track project's notable international pairings, TrendyHipHop reported Friday.",
+    "The album follows Broke Nolunkumbwa from January 2023 and gathers more than twenty featured artists, yet the cross-border collaboration still stands out on the tracklist. The near four-minute runtime \u2014 3:54 \u2014 gives the pairing room, with Chef 187 keeping his own name and language at the centre while an outside voice stretches the sound.",
+    "For Houston's Congolese listeners, it is another December sign of the same traffic: Kinshasa voices travelling into neighbouring scenes, and coming back with new audiences."
+   ],
+   "src": "Reporting summarized from TrendyHipHop, Dec. 18, 2026.",
+   "url": "https://www2.trendyhiphop.com/songs/chef-187-ft-rj-kanierra-efyombukile-fye/",
+   "audio": "https://audio.yeepost.com/chef187rjkanierra.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/chef187rjkanierra.mp3"
+  },
   "sb4deportationsletter": {
    "time": "8:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 8:00 AM CST",
@@ -48898,6 +49072,13 @@
  },
  "lists": {
   "top": [
+   "monuscovotetoday",
+   "fardctrust44southkivu",
+   "mahamidstatelessunwarns",
+   "houstontrail25mmemorial",
+   "marvelhoustonmuseumopens",
+   "denamwanajamais2daddy",
+   "chef187rjkanierra",
    "sb4deportationsletter",
    "biaappeal10dayblocked",
    "cenireferendumc64lines",
@@ -51378,6 +51559,7 @@
    "ford"
   ],
   "houston": [
+   "houstontrail25mmemorial",
    "golfcrest144apartments",
    "sb4deportationsletter",
    "tsustadium60mstudy",
@@ -51686,6 +51868,9 @@
    "foofighters"
   ],
   "world": [
+   "mahamidstatelessunwarns",
+   "fardctrust44southkivu",
+   "monuscovotetoday",
    "zimbabwehomecomingtoday",
    "tsiboeclearance1000",
    "cenireferendumc64lines",
@@ -52380,6 +52565,9 @@
    "rtxspark"
   ],
   "culture": [
+   "chef187rjkanierra",
+   "denamwanajamais2daddy",
+   "marvelhoustonmuseumopens",
    "fabregasmameje",
    "ghanahomecomingunesco",
    "newmusicfridaydec18",
@@ -54443,6 +54631,13 @@
   "tsiboeclearance1000": 1,
   "zimbabwehomecomingtoday": 1,
   "golfcrest144apartments": 1,
-  "fabregasmameje": 1
+  "fabregasmameje": 1,
+  "monuscovotetoday": 1,
+  "fardctrust44southkivu": 1,
+  "mahamidstatelessunwarns": 1,
+  "houstontrail25mmemorial": 1,
+  "marvelhoustonmuseumopens": 1,
+  "denamwanajamais2daddy": 1,
+  "chef187rjkanierra": 1
  }
 }
