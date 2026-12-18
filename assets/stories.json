@@ -1,5 +1,161 @@
 {
  "articles": {
+  "houstonrentals2100": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 HOUSING",
+   "title": "Renting a House in Houston Still Costs $2,100 at the Middle \u2014 and November Was the Busiest in Three Years",
+   "dek": "Single-family leases hit a three-year November high while the median rent did not move at all, the Houston Association of Realtors reports \u2014 steady prices, fierce competition for the good houses.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/James_L_Autry_House_on_Courtlandt_Place_in_Houston%2C_Texas.jpg/960px-James_L_Autry_House_on_Courtlandt_Place_in_Houston%2C_Texas.jpg",
+   "alt": "A house on Courtlandt Place in Houston, Texas",
+   "cap": "A house on Courtlandt Place in Houston (file photograph). Photo: Wiki_name, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston families hunting for a rental house this winter face a market that is busy but not, for once, more expensive. Single-family leases reached 3,501 in November, up 1.5 percent from a year earlier and the highest November total in at least three years, according to the Houston Association of Realtors' November rental report, released December 16.",
+    "The median single-family lease held exactly where it was a year ago, at $2,100 a month, while the average lease rose 1.6 percent to $2,285. Townhome and condominium leases jumped 10.4 percent, to 531, as more renters traded space for a lower entry price.",
+    "Fewer new single-family rentals came onto the market even as leasing volume climbed, a combination that keeps landlords selective: documented income, clean rental history and quick applications matter more than haggling over the listed rent.",
+    "For diaspora families in Houston \u2014 often housing three generations or newly arrived relatives under one roof \u2014 the flat median is the good news, and the competition is the warning. A $2,100 house that fits a family will not wait while paperwork is gathered."
+   ],
+   "src": "Reporting summarized from the Houston Association of Realtors November 2026 rental report, released Dec. 16, 2026, as reported by KHOU 11, Dec. 17, 2026.",
+   "url": "https://www.realestatewithhope.com/blog/houston-market-update-november-2026",
+   "audio": "https://audio.yeepost.com/houstonrentals2100.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonrentals2100.mp3"
+  },
+  "tshisekediunitycommand": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 HIGH COMMAND",
+   "title": "'Unity of Command, and Results': Tshisekedi Sets His Terms for Congo's New Military Chiefs",
+   "dek": "Two weeks after their appointment, the president received the head of his military household, the military intelligence chief and the first defence zone commander \u2014 and told them the chain of decision will be respected.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/09.08.2023_-_Reuni%C3%A3o_bilateral_com_o_Presidente_da_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo%2C_F%C3%A9lix_Tshisekedi_-_53104809907.jpg/960px-09.08.2023_-_Reuni%C3%A3o_bilateral_com_o_Presidente_da_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo%2C_F%C3%A9lix_Tshisekedi_-_53104809907.jpg",
+   "alt": "President F\u00e9lix Tshisekedi of the Democratic Republic of Congo",
+   "cap": "President F\u00e9lix Tshisekedi (file photograph, 2023). Photo: Lula Oficial, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix Tshisekedi used his first working session with three newly appointed senior officers on Wednesday to lay down a rule and a demand: unity of command, respect for the decision chain, and an obligation of results in their new posts, the presidency reported Thursday.",
+    "The three are Lieutenant General Johnny Luboya Nkashama, head of the president's military household; Brigadier General Richard Boyombo Engeba, head of military intelligence; and Brigadier General Christophe Adjanga Massambi, commander of the first defence zone. They were appointed by presidential ordinances at the start of December and took up their duties under the supervision of the president's chief of staff, Anthony Nkinzo Kamole.",
+    "Tshisekedi, as supreme commander of the Congolese armed forces, reaffirmed his full confidence in the three generals and promised his support in carrying out their missions, the presidency said.",
+    "The meeting followed a session chaired a day earlier by Defence Minister Guy Kabombo Muadiamvita with the deputy chiefs of staff for operations and intelligence in the Grand-Oriental, Grand-Katanga and Grand-Kivu operational zones, where discipline, communication and coordination were also the themes. The reshuffle comes while the army is engaged on several eastern fronts \u2014 North Kivu, South Kivu and Ituri \u2014 and while Congolese families in Houston watch every change of command for what it means on the ground."
+   ],
+   "src": "Reporting summarized from the Congolese presidency as reported by Beto.cd, Dec. 17, 2026, and CGDC.",
+   "url": "https://beto.cd/rdc-tshisekedi-exige-lunicite-du-commandement-et-des-resultats-des-nouveaux-responsables-militaires/",
+   "audio": "https://audio.yeepost.com/tshisekediunitycommand.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekediunitycommand.mp3"
+  },
+  "noble170layoffs": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 JOBS",
+   "title": "170 Houston Jobs on the Line: Noble's Drillship Contract Ends Months Early",
+   "dek": "The Houston-based drilling company has filed notice to cut 170 workers tied to the Noble Stanley Lafosse, with layoffs expected to begin February 7 as the Gulf contract winds down ahead of schedule.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A_drilling_ship_in_the_Saronic_Gulf_on_July_27%2C_2021.jpg/960px-A_drilling_ship_in_the_Saronic_Gulf_on_July_27%2C_2021.jpg",
+   "alt": "A drilling ship at sea",
+   "cap": "A drilling ship in the Saronic Gulf, 2021 (file photograph; not the Noble Stanley Lafosse). Photo: George E. Koronaios, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston-based Noble plans up to 170 layoffs as a Gulf drillship contract ends earlier than expected, the Houston Business Journal reported Thursday. The cuts are expected to begin February 7 and continue through March 31, 2027.",
+    "Noble Drilling (U.S.) LLC filed a Texas WARN notice dated December 9 covering 170 workers tied to the drillship Noble Stanley Lafosse, whose contract the company now expects to end in December 2026 or January 2027 \u2014 months earlier than the July 2027 date it gave before. The Texas Workforce Commission listing gives the job site as the Noble Stanley Lafosse, in Harris County and the Gulf Coast workforce area.",
+    "The schedule change was first disclosed in Noble's third-quarter filing in October; the company has not commented publicly on the notice, and the listing does not say which jobs are affected or whether the cuts are permanent.",
+    "For Houston's energy workforce \u2014 including diaspora engineers, technicians and offshore crews who built careers in the Gulf \u2014 a February start date makes the holidays a planning season: severance terms, retraining funds and the next rig contract will decide how many of the 170 land on their feet."
+   ],
+   "src": "Reporting summarized from the Houston Business Journal via KHOU 11 and the Texas Workforce Commission WARN listing, Dec. 17, 2026.",
+   "url": "https://crudequant.com/news/noble-to-cut-170-jobs-as-stanley-lafosse-drillship-contract-ends-early/",
+   "audio": "https://audio.yeepost.com/noble170layoffs.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/noble170layoffs.mp3"
+  },
+  "diasporagreatreturn": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 THE GREAT RETURN",
+   "title": "The Great Return: Young Africans in America and Europe Are Building Futures Back Home",
+   "dek": "A Guardian report on young Black professionals relocating to Kenya, Ghana and Nigeria meets a survey finding fewer young Africans want to leave at all \u2014 and an African Union plan to turn diaspora money into investment.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Accra_settlement.jpg/960px-Accra_settlement.jpg",
+   "alt": "A settlement in Accra, Ghana",
+   "cap": "A settlement in Accra, Ghana (file photograph). Photo: Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "ACCRA \u2014 An increasing number of young people of African origin living in Western countries are reconsidering where to build their futures. A report published by The Guardian on December 16 highlighted young Black people from the United States and Britain relocating to African countries including Kenya, Ghana and Nigeria, driven by identity, economic opportunity and quality of life.",
+    "The shift is not yet a mass migration, analysts caution, but it raises a practical question: can Africa attract the talent, retain the capital and use the professional experience its diaspora has accumulated? Kenya offers fintech and professional services, Ghana a growing creative and tech scene, Nigeria scale.",
+    "The pull is matched by a change at home. Research published in December by the Ichikowitz Family Foundation, from its African Youth Survey 2026 across 16 countries, found the share of young Africans considering emigration had fallen to 52 percent, from 62 percent in 2024 \u2014 and among those considering leaving, 68 percent described migration as temporary, a route to skills and experience before returning.",
+    "The African Union is trying to organize the money side: in August 2026 its Economic, Social and Cultural Council and Citizens and Diaspora Organizations Directorate discussed an African-Diaspora Investment Corridor to connect diaspora investors with verified projects and financial institutions. For Houston's African diaspora, the Great Return is less an exodus than a second address \u2014 build here, invest there, and keep both doors open."
+   ],
+   "src": "Reporting summarized from Who Owns Africa on The Guardian's Dec. 16, 2026 report and the Ichikowitz Family Foundation African Youth Survey 2026, Dec. 17, 2026.",
+   "url": "https://www.whoownsafrica.com/diaspora/the-great-return-how-the-african-diaspora-is-reinvesting-back-home/",
+   "audio": "https://audio.yeepost.com/diasporagreatreturn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/diasporagreatreturn.mp3"
+  },
+  "kenyadebt34": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 KENYA",
+   "title": "A Third of Every Shilling Goes to Interest: The IMF Warns Kenya on Debt",
+   "dek": "Kenya will grow 4.8 percent in 2026, the Fund estimates \u2014 but interest payments took 34 percent of government revenue, squeezing the money for schools, clinics and jobs.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/A_clash_of_worlds_-_Nairobi_skyline_from_the_Nairobi_National_park.jpg/960px-A_clash_of_worlds_-_Nairobi_skyline_from_the_Nairobi_National_park.jpg",
+   "alt": "The Nairobi skyline seen from Nairobi National Park",
+   "cap": "The Nairobi skyline from Nairobi National Park (file photograph). Photo: Shadychiri, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "NAIROBI \u2014 The International Monetary Fund estimates Kenya's economy will grow 4.8 percent in 2026, but warned Thursday that rising debt costs and governance weaknesses are limiting the government's ability to fund development and social programmes.",
+    "Interest payments amounted to 34 percent of government revenue in the 2025/26 financial year, the Fund said after an Article IV mission to Nairobi from November 30 to December 11, led by mission chief Pablo Lopez-Murphy, who met President William Ruto, Treasury Cabinet Secretary John Mbadi and Central Bank Governor Kamau Thugge. Public debt stood at about 13.5 trillion shillings at the end of September 2026, up from 12.05 trillion a year earlier.",
+    "Persistent deficits, rising debt and expensive servicing 'constrain fiscal space and limit resources for priority social and development spending,' Lopez-Murphy said, calling for a large and credible fiscal consolidation, better tax administration and stronger expenditure controls. A more conducive business environment, he added, would unlock private investment and jobs.",
+    "The assessment goes to the IMF Executive Board in February 2027. For Kenyan families in Houston sending remittances home, the warning translates plainly: when a third of revenue services debt, the school, clinic and road money must come from somewhere else \u2014 too often, from the diaspora itself."
+   ],
+   "src": "Reporting summarized from the IMF Article IV concluding statement via Business Times Kenya, People Daily and Capital FM, Dec. 17, 2026.",
+   "url": "https://businesstimes.co.ke/imf-kenya-debt-interest-34-percent-government-revenue/",
+   "audio": "https://audio.yeepost.com/kenyadebt34.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyadebt34.mp3"
+  },
+  "ghanastudentloans369": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 17, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GHANA EDUCATION",
+   "title": "GH\u00a236.9 Million to 13,924 Students: Ghana Pays, Slowly, Through a Bank Glitch",
+   "dek": "The Students Loan Trust Fund says payments for 2026/27 are rolling since November across four schemes \u2014 delayed, it admits, by internet-banking failures that forced manual transfers.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ADB_Bank_Legon_Campus_2.jpg/960px-ADB_Bank_Legon_Campus_2.jpg",
+   "alt": "A bank building on the Legon campus in Accra, Ghana",
+   "cap": "A bank on the Legon campus, Accra (file photograph). Photo: Nanakwafoa, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 17, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's Students Loan Trust Fund has paid GH\u00a236,895,549.34 to 13,924 verified tertiary students for the 2026/27 academic year, the Fund announced Wednesday, with disbursements that began in November still rolling.",
+    "The money spans four schemes: 11,877 students on the Regular Student Loan, 1,161 on Student Loan Plus, 484 students with disabilities under free tertiary education, and 402 under the No Academic Fees policy. Education Minister Haruna Iddrisu told Parliament on Tuesday that the broader No Fees Stress policy has paid GH\u00a2900 million for about 320,000 students since it began in 2025.",
+    "The Fund admits the rollout has been slow: internet-banking problems at partner GCB Bank PLC forced some transfers to be processed manually, and it rejected claims the bank had stopped payments altogether. Payments continue on a rolling basis as institutions confirm student status, it said, warning against fabricated notices; its portal currently lists new applications as closed.",
+    "For Ghanaian families in Houston who top up school fees from abroad, the figures carry a practical lesson: the state money is real but staggered, so the family transfer that bridges a delayed disbursement is still what keeps a student registered."
+   ],
+   "src": "Reporting summarized from the Students Loan Trust Fund statement via 3News and Ghana Guardian, Dec. 16\u201317, 2026.",
+   "url": "https://ghanaguardian.com/sltf-pays-gh%c2%a236-9m-to-nearly-14000-students-for-2026-2027-academic-year/",
+   "audio": "https://audio.yeepost.com/ghanastudentloans369.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanastudentloans369.mp3"
+  },
   "hisdbaileycap": {
    "time": "5:00 PM CST",
    "stamp": "Dec 17, 2026 \u00b7 5:00 PM CST",
@@ -46688,6 +46844,12 @@
  },
  "lists": {
   "top": [
+   "houstonrentals2100",
+   "tshisekediunitycommand",
+   "noble170layoffs",
+   "diasporagreatreturn",
+   "kenyadebt34",
+   "ghanastudentloans369",
    "hisdbaileycap",
    "congonutrition303",
    "channelviewflamesagain",
@@ -48766,6 +48928,7 @@
    "envoys"
   ],
   "business": [
+   "kenyadebt34",
    "nigeriamusic901",
    "nigeriarefineries51",
    "ngefacorruptionassets",
@@ -49048,6 +49211,8 @@
    "ford"
   ],
   "houston": [
+   "noble170layoffs",
+   "houstonrentals2100",
    "channelviewflamesagain",
    "hisdbaileycap",
    "hidalgofinalpaytoplay",
@@ -49337,6 +49502,9 @@
    "foofighters"
   ],
   "world": [
+   "ghanastudentloans369",
+   "diasporagreatreturn",
+   "tshisekediunitycommand",
    "congonutrition303",
    "ecowasid2027",
    "tanganyika175monusco",
@@ -51972,6 +52140,12 @@
   "channelviewflamesagain": 1,
   "olamideybnlempire": 1,
   "nigeriamusic901": 1,
-  "remahennessy": 1
+  "remahennessy": 1,
+  "houstonrentals2100": 1,
+  "tshisekediunitycommand": 1,
+  "noble170layoffs": 1,
+  "diasporagreatreturn": 1,
+  "kenyadebt34": 1,
+  "ghanastudentloans369": 1
  }
 }
