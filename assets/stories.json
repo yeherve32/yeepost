@@ -1,5 +1,180 @@
 {
  "articles": {
+  "fardcuviraheavy": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Uvira",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Heavy Losses at Uvira, Kinshasa Says: The Army Reports a 3,000-Man Brigade Crossed From Bugarama",
+   "dek": "The FARDC general staff said Thursday that fighting this week in the Ruzizi plain, notably at Matarule in Uvira territory, inflicted heavy losses on the RDF/M23 coalition \u2014 a claim YEE Post could not independently verify.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bukavu%2C_DR_congo%2C_2020.jpg/960px-Bukavu%2C_DR_congo%2C_2020.jpg",
+   "alt": "Bukavu, South Kivu",
+   "cap": "Bukavu, capital of South Kivu (file photograph, not a photograph of the fighting at Uvira). Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "UVIRA \u2014 The Armed Forces of the Democratic Republic of Congo say they inflicted heavy losses on the RDF/M23/FRN/Twirwaneho/Red-Tabara coalition in fighting reported since the start of the week in the Ruzizi plain, notably at Matarule in Uvira territory, South Kivu, RTPA reported Friday, December 18. In a communication made public Thursday, December 17, the FARDC general staff said the coalition deployed, from the Rwandan town of Bugarama, a brigade of about 3,000 men backed by special forces, battle tanks, drones and mercenaries.",
+    "According to the same source, the clashes caused heavy losses in the opposing ranks. The Congolese army said mercenaries of Caucasian nationality, whom it presents as recruited by Joseph Kabila, as well as Rwandan elements, were among the fighters killed. The FARDC also denounced what it called new violations of Congo's territorial integrity, accusing Rwandan troops of crossing the Congolese border through Kamanyola while combat drones took off from Bugarama or directly from Kigali. YEE Post could not independently verify the casualty claims, and no response from the coalition was included in the report.",
+    "On the humanitarian side, the Congolese army rejected talk of opening a humanitarian corridor, saying the move aims to divert national and international public opinion from military operations and the territorial ambitions it attributes to the opposing coalition. The FARDC reaffirmed its determination to prevent any advance by Rwandan forces and their auxiliaries on Congolese territory and called on the population to show patriotic resistance to disinformation campaigns. For families in Houston with people in Uvira and the Ruzizi plain, the army's account is a claim to weigh, not yet a confirmed toll."
+   ],
+   "src": "Reporting summarized from RTPA, Dec. 18, 2026, on the FARDC general staff communication of Dec. 17, 2026.",
+   "url": "https://www.rtpa.cd/sud-kivu-les-fardc-affirment-avoir-inflige-de-lourdes-pertes-a-la-coalition-rdf-m23-et-ses-allies-a-uvira/",
+   "audio": "https://audio.yeepost.com/fardcuviraheavy.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/fardcuviraheavy.mp3"
+  },
+  "houstonnewamericansclose": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA HUB",
+   "title": "The Office That Welcomed New Houstonians Closes Its Doors as a Standalone Office",
+   "dek": "Houston's Office of New Americans, launched in 2016 to help immigrant and refugee families with citizenship, legal consultations and language services, has been dispersed through the Department of Neighborhoods; the mayor says services continue through BakerRipley.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Aris_Market_Square%2C_Houston%2C_Texas.jpg/960px-Aris_Market_Square%2C_Houston%2C_Texas.jpg",
+   "alt": "Aris Market Square, Houston",
+   "cap": "Aris Market Square, Houston (file photograph). Photo: Kenneth C. Zirkel, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston's Office of New Americans has closed as a standalone office, with its staff and duties dispersed through the Department of Neighborhoods, Houston Signal reported Friday, December 18. The office was launched in 2016 to help immigrant and refugee families with citizenship and legal consultations and language services \u2014 the exact front door many African families in Houston used first.",
+    "Mayor John Whitmire says the services will continue through the nonprofit BakerRipley and are expanding citywide beyond the office's previous Gulfton focus. Councilmember Joaquin Martinez framed the change as efficiency and cost savings while keeping the same resources. The closure was discussed at City Council this week.",
+    "For diaspora families, the practical question is where the door is now. A dispersed service can still work, but only if people can find it: citizenship consultations, legal referrals and language help now run through neighborhood departments and BakerRipley rather than one named office. YEE Post will watch whether the city publishes a clear new point of contact \u2014 and whether the Gulfton families who relied on the office feel the expansion the mayor promised, or the loss of the name on the door."
+   ],
+   "src": "Reporting summarized from Houston Signal, Dec. 18, 2026.",
+   "url": "https://houstonsignal.beehiiv.com/p/friday-december-18-hisds-new-chief-signals-a-reset",
+   "audio": "https://audio.yeepost.com/houstonnewamericansclose.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonnewamericansclose.mp3"
+  },
+  "tshisekedimaisonmilitaire": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Unity of Command, Obligation of Results: Tshisekedi Sets His Expectations for Three New Generals",
+   "dek": "The president held a working session Thursday with the new chief of his Military House, the new head of military intelligence and the new commander of the first defence zone, more than ten days after their appointments.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2014_Lubumbashi_military_parade.jpg/960px-2014_Lubumbashi_military_parade.jpg",
+   "alt": "A military parade in Lubumbashi in 2014",
+   "cap": "A military parade in Lubumbashi in 2014 (file photograph, not a photograph of Thursday\u2019s meeting). Photo: Amuri Aleka, MONUSCO Force, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix-Antoine Tshisekedi held a working session Thursday with three general officers recently promoted within the FARDC high command, more than ten days after their appointment to new functions, the Gabonese Press Agency reported Friday, December 18, citing the Congolese Press Agency. They are Lieutenant-General Johnny Luboya Nkashama, named chief of the president's Military House; Brigadier General Richard Boyombo Engeba, designated to head military intelligence, formerly DEMIAP, replacing Major-General Makombo Mwinaminayi Jean Roger; and Brigadier General Christophe Adjanga Massambi, named commander of the first defence zone, replacing Major-General Chico Tshitambwe, now assigned to head the Grand Kivu operational zone.",
+    "According to the presidency, the meeting allowed the head of state, as supreme commander of the FARDC, to transmit his orientations and instructions and his expectations for their new responsibilities. The presidency said he insisted particularly on unity of command, respect for the decision chain and an obligation of results, reaffirmed his full confidence in the three officers and assured them of his support.",
+    "The three were named on December 1, 2026, by presidential ordinances read on Friday, December 4, on RTNC; the handover ceremony at the Military House was supervised by the president's chief of staff, Anthony Nkinzo Kamole. The reorganisation comes as the security and humanitarian situation remains worrying in the east, with the AFC/M23 rebellion, now FRN, occupying vast territories in North and South Kivu and approaching Uvira after taking Bukavu \u2014 the command question behind every ceasefire paper."
+   ],
+   "src": "Reporting summarized from the Gabonese Press Agency (AGP), Dec. 18, 2026, citing the Congolese Press Agency and the Presidency.",
+   "url": "https://agpgabon.ga/rdc-felix-tshisekedi-fixe-ses-attentes-aux-trois-nouveaux-responsables-de-la-maison-militaire/",
+   "audio": "https://audio.yeepost.com/tshisekedimaisonmilitaire.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedimaisonmilitaire.mp3"
+  },
+  "gomamunyomo200k": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Goma",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIASPORA HUB",
+   "title": "$20 on the Phone for Christmas: A Goma Deputy Sends $200,000 to 10,000 Residents by Airtel Money",
+   "dek": "National deputy Patrick Munyomo Basilwango deposited a $200,000 family envelope with Airtel on Friday, to transfer $20 each to 10,000 beneficiaries in Goma and its surroundings for the year-end holidays.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2015_Goma_%26_volcano_Nyiragongo_in_background_-_North_Kivu_%2820875766889%29.jpg/960px-2015_Goma_%26_volcano_Nyiragongo_in_background_-_North_Kivu_%2820875766889%29.jpg",
+   "alt": "Goma with the Nyiragongo volcano in the background",
+   "cap": "Goma with the Nyiragongo volcano in the background, 2015 (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "GOMA \u2014 As Christmas and New Year 2027 approach, national deputy Patrick Munyomo Basilwango, elected in Goma, announced a family envelope of 200,000 US dollars for the population of the North Kivu capital, Jambo News Channel reported Friday, December 18. According to his team, the fund was deposited Friday with the mobile operator Airtel, chosen to ensure the electronic disbursement and distribution of the money to final recipients.",
+    "Operationally, the operation provides for the direct transfer of 20 US dollars to the Airtel Money account of each of 10,000 beneficiaries selected in Goma and its surroundings. Using mobile payment avoids long physical gatherings while ensuring traceability of the transactions. Beneficiary selection, based notably on a draw among eligible subscribers in the city, aims to offer an equitable chance to residents, the report said.",
+    "The gesture, presented as a personal and family contribution associated with his wife and children, comes in a particularly trying economic and security context for the volcanic city, where the persistent crisis in eastern Congo and the high cost of living have weakened purchasing power. Observers quoted in the report welcomed the immediate impact on local consumption while recalling the importance of durable public policies for the province's economic recovery \u2014 the same argument Houston families make when a remittance lands: relief today, structure tomorrow."
+   ],
+   "src": "Reporting summarized from Jambo News Channel, Dec. 18, 2026.",
+   "url": "https://www.jambonewschannel.com/article/goma-patrick-munyomo-mobilise-200-000-dollars-americains-pour-soutenir-10-000-habitants-a-loccasion-des-fetes-de-fin-dannee",
+   "audio": "https://audio.yeepost.com/gomamunyomo200k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gomamunyomo200k.mp3"
+  },
+  "lobitowomenlubumbashi": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lubumbashi",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 CONGO",
+   "title": "The Lobito Corridor Starts With the Women Who Trade Along It: Registration Opens Monday in Lubumbashi",
+   "dek": "Identification and registration of women micro-entrepreneurs in the Lobito corridor begin December 21-22 in Lubumbashi, Entrepreneurship Minister Justin Kalumba announced Friday, under the Transforme project.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/2007_Lubumbashi_373252959.jpg/960px-2007_Lubumbashi_373252959.jpg",
+   "alt": "Lubumbashi in 2007",
+   "cap": "Lubumbashi (file photograph). Photo: Mike Rosenberg, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LUBUMBASHI \u2014 Identification and registration activities for women micro-entrepreneurs in the Lobito corridor will begin Monday, December 21 to 22, 2026, in Lubumbashi, capital of Haut-Katanga province in south-eastern Congo, Foxtime.cd reported Friday, December 18. The announcement was made Friday by Entrepreneurship Minister Justin Kalumba, in a message addressed to women entrepreneurs of the Lobito and Peace corridors.",
+    "Today, the commitments made at Kindu enter their operational phase. From this Monday, December 21, 2026, we start in Lubumbashi, in Haut-Katanga province, the first field activities of this extension with an information session for stakeholders, the minister declared. This first step will be followed by a mission of awareness, identification and registration of women micro-entrepreneurs, conducted by the firm Target, mandated within the Transforme project.",
+    "The information session in Lubumbashi aims to engage the different stakeholders before field activities deploy, marking the move to the operational phase of extending the scheme in the Lobito corridor, in line with the commitments the minister cited at Kindu. No further detail was communicated on the detailed calendar, the number of expected beneficiaries or the selection criteria. For Congolese women in Houston who fund a sister's stall or shop back home, registration is the paper that can turn a family remittance into a business the corridor's banks and buyers can see."
+   ],
+   "src": "Reporting summarized from Foxtime.cd, Dec. 18, 2026.",
+   "url": "https://foxtime.cd/rdc-le-gouvernement-lance-les-activites-didentification-des-femmes-micro-entrepreneures-du-corridor-de-lobito-du-21-au-22-decembre-a-lubumbashi/",
+   "audio": "https://audio.yeepost.com/lobitowomenlubumbashi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lobitowomenlubumbashi.mp3"
+  },
+  "eritreanrefugeedeportdec20": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Geneva",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL",
+   "title": "A Flight Booked for Sunday: UN Experts Urge Equatorial Guinea to Halt an Eritrean Refugee's Deportation",
+   "dek": "Filimon Ghirmay, 26, transferred from the United States to Equatorial Guinea in November 2025 despite US protection against removal to Eritrea, faces a December 20 flight back \u2014 a return experts say would violate non-refoulement.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Assembly_Hall_UN_Geneva_centered.JPG/960px-Assembly_Hall_UN_Geneva_centered.JPG",
+   "alt": "The Assembly Hall of the United Nations in Geneva",
+   "cap": "The Assembly Hall of the United Nations in Geneva (file photograph). Photo: St\u00e9phane Magnenat, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "GENEVA \u2014 The Government of Equatorial Guinea must immediately halt the planned deportation of Filimon Ghirmay, a 26-year-old Eritrean Christian refugee, back to Eritrea, UN and regional experts said Friday, December 18, warning that he faces a credible risk of religious and political persecution, torture and other serious human rights violations, including enforced disappearance if he is returned. We are deeply alarmed by reports of Mr Ghirmay's imminent forced return to Eritrea, the experts said. His deportation would violate the fundamental principle of non-refoulement.",
+    "The experts received information that Ghirmay was informed by security authorities that a flight has been booked for his deportation to Eritrea on December 20, 2026. Despite presenting documentation issued by UNHCR and explaining the serious risks he would face if returned, security officials reportedly disregarded his protection concerns. Ghirmay was transferred from the United States to Equatorial Guinea in November 2025, despite having been granted protection against removal to Eritrea by a US immigration judge on grounds of religious and political persecution. Since his transfer, he has been arbitrarily detained at a hotel in Malabo, where he has faced ill-treatment and inadequate medical care, the experts said.",
+    "The experts said they had raised serious concerns with Equatorial Guinea through three communications dated April 23, June 15 and August 31, 2026, and recalled that in July 2026 the African Commission ordered provisional measures requesting Equatorial Guinea to refrain from forcibly removing applicants pending resolution of their cases. Equatorial Guinea must immediately suspend Mr Ghirmay's deportation, refrain from reprisals or intimidation against him, and facilitate his safe departure to a third country willing to admit him, including by providing necessary travel documentation, they said. For African asylum seekers in Houston, the case is the third-country transfer question in one name and one date: Sunday."
+   ],
+   "src": "Reporting summarized from the UN Human Rights Office (OHCHR), Dec. 18, 2026.",
+   "url": "https://www.ohchr.org/en/press-releases/2026/12/human-rights-experts-urge-equatorial-guinea-halt-imminent-deportation",
+   "audio": "https://audio.yeepost.com/eritreanrefugeedeportdec20.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eritreanrefugeedeportdec20.mp3"
+  },
+  "houstonmidtownrespite83": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "83 Rooms on Main Street to Recover In: Houston Approves the Midtown Respite Lease",
+   "dek": "City Council approved a lease Wednesday for Midtown Terrace at 4640 Main Street, with $5,133,095 in grant funds for 83 residential rooms; hospital partners would provide care in 20 spaces, and opening is expected by next summer.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/609_Main_Street_at_Texas_Downtown_Houston_DSC_7811_ad.JPG/960px-609_Main_Street_at_Texas_Downtown_Houston_DSC_7811_ad.JPG",
+   "alt": "Main Street in downtown Houston",
+   "cap": "Main Street in downtown Houston (file photograph, not a photograph of Midtown Terrace). Photo: Adavyd, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Houston City Council approved a lease Wednesday for Midtown Terrace at 4640 Main Street, Houston Standard reported Friday, December 18. The vote moves the city's respite and transitional housing program beyond the proposal stage and gives it a site for people experiencing homelessness who need somewhere to recover after hospital discharge.",
+    "The Houston Chronicle reported that hospital partners would provide medical care in 20 spaces. The remaining capacity is intended for people in longer-term recovery from substance use. The center is expected to begin operating by next summer, according to the paper.",
+    "The agreement approved at City Hall lists $5,133,095 in grant funds for 83 residential rooms and office space. Cloudbreak Houston is the landlord. The initial term is two years, with two one-year extensions available to the city. For Houston families \u2014 diaspora families included \u2014 who have watched a relative discharged to nowhere to heal, 83 rooms is a small number against a big city, and a real address where last week there was only a proposal."
+   ],
+   "src": "Reporting summarized from Houston Standard, Dec. 18, 2026, citing the Houston Chronicle.",
+   "url": "https://www.houstonstandard.com/story/2026-12-18-midtown-respite-center-hospital-care",
+   "audio": "https://audio.yeepost.com/houstonmidtownrespite83.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonmidtownrespite83.mp3"
+  },
   "rutshurukillingsweek": {
    "time": "11:00 AM CST",
    "stamp": "Dec 18, 2026 \u00b7 11:00 AM CST",
@@ -49422,6 +49597,13 @@
  },
  "lists": {
   "top": [
+   "fardcuviraheavy",
+   "houstonnewamericansclose",
+   "tshisekedimaisonmilitaire",
+   "gomamunyomo200k",
+   "lobitowomenlubumbashi",
+   "eritreanrefugeedeportdec20",
+   "houstonmidtownrespite83",
    "rutshurukillingsweek",
    "onipidentificationdiaspora",
    "mitenditankerfire",
@@ -51261,6 +51443,7 @@
    "scotus"
   ],
   "politics": [
+   "eritreanrefugeedeportdec20",
    "farmbillsenate889",
    "trumpauthoritysplinters",
    "icefalsetestimony40",
@@ -51628,6 +51811,7 @@
    "envoys"
   ],
   "business": [
+   "lobitowomenlubumbashi",
    "council105smartphone",
    "dangotecameroon30k",
    "iommigrantsmatter63",
@@ -51927,6 +52111,8 @@
    "ford"
   ],
   "houston": [
+   "houstonmidtownrespite83",
+   "houstonnewamericansclose",
    "hisdbaileylibraries",
    "pasadenaisdclosures3",
    "houstontrail25mmemorial",
@@ -52238,6 +52424,9 @@
    "foofighters"
   ],
   "world": [
+   "gomamunyomo200k",
+   "tshisekedimaisonmilitaire",
+   "fardcuviraheavy",
    "mitenditankerfire",
    "onipidentificationdiaspora",
    "rutshurukillingsweek",
@@ -55030,6 +55219,13 @@
   "farmbillsenate889": 1,
   "hisdbaileylibraries": 1,
   "council105smartphone": 1,
-  "ayisobafoyetemakasoma": 1
+  "ayisobafoyetemakasoma": 1,
+  "fardcuviraheavy": 1,
+  "houstonnewamericansclose": 1,
+  "tshisekedimaisonmilitaire": 1,
+  "gomamunyomo200k": 1,
+  "lobitowomenlubumbashi": 1,
+  "eritreanrefugeedeportdec20": 1,
+  "houstonmidtownrespite83": 1
  }
 }
