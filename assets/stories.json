@@ -1,5 +1,155 @@
 {
  "articles": {
+  "mutsuvabenitrial": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Beni, North Kivu",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIASPORA HUB",
+   "title": "Sick After Five Months in a Cell, Clovis Mutsuva Finally Faces His Judges in Beni",
+   "dek": "The 32-year-old former LUCHA activist took medicine in the hearing itself; the military court sent the case to Tuesday, December 22, with the charges still untested.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/19_mai_2015%2C_Beni%2C_Province_du_Nord-Kivu%2C_RD_Congo_-_Des_Casques_bleus_de_l%E2%80%99ONU_m%C3%A8nent_une_patrouille_terrestre_dans_les_environs_de_Beni._%2817823913164%29.jpg/960px-19_mai_2015%2C_Beni%2C_Province_du_Nord-Kivu%2C_RD_Congo_-_Des_Casques_bleus_de_l%E2%80%99ONU_m%C3%A8nent_une_patrouille_terrestre_dans_les_environs_de_Beni._%2817823913164%29.jpg",
+   "alt": "UN peacekeepers on patrol near Beni, North Kivu (file photograph)",
+   "cap": "UN peacekeepers on patrol near Beni, North Kivu (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "BENI, North Kivu \u2014 After nearly five months in detention, activist and opposition figure Clovis Kakule Mutsuva appeared for the first time on Friday, December 18, before the Beni garrison military court, Digital Congo reported on Saturday. His physical state drew the attention of the room: visibly weakened, he took medication during the hearing itself. He has been held since July 18, 2026, at Beni-Kangbayi central prison, and Friday's session \u2014 largely procedure and a preliminary examination of the file, Kivu Info reported \u2014 was adjourned to Tuesday, December 22, when the prosecution must answer a defence procedural request.",
+    "Mutsuva, 32, a law graduate, former LUCHA citizen-movement activist and a youth leader of Mo\u00efse Katumbi's Ensemble pour la R\u00e9publique in North Kivu, is prosecuted for alleged direct provocation to disobey the laws or defy public authority, spreading false rumours, spreading false information by digital means and insulting the army. The referral decision, issued October 15, cites remarks aimed at Brigadier General Mugisha of the Sukola 1 Grand Nord operational sector and publications across six TikTok accounts, and the case is linked to the May 14 'ville morte' day in Beni. He is presumed innocent; none of the charges has been tested.",
+    "His health is the second case inside the first. In early December an outside doctor who examined him reported a strong deterioration, and relatives have asked for provisional release so he can be treated outside prison. Young people and citizen-movement members travelled to attend Friday's opening. For Congolese in Houston who know the LUCHA generation by name, Tuesday's hearing is the next date: a sick detainee, a military court, and words posted online at the centre of the file."
+   ],
+   "src": "Reporting summarized from Digital Congo and Kivu Info, Dec. 19, 2026, and Africa-Infos.cd, Dec. 15, 2026.",
+   "url": "https://digitalcongo.org/detail19000-rdc-malade-et-detenu-depuis-cinq-mois-l-activiste-clovis-mutsuva-comparait-devant-le-tribunal-militaire-de-beni",
+   "audio": "https://audio.yeepost.com/mutsuvabenitrial.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mutsuvabenitrial.mp3"
+  },
+  "suminwa13500mw": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 BUSINESS",
+   "title": "From 5,400 to 13,500 Megawatts: Suminwa Tells Congo's Power Agencies to Double the Pace",
+   "dek": "Access stands at 22 percent and the compact promises 62 percent by 2030; the regulator says 1,000 megawatts a year will not get there \u2014 it must be 2,000.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Judith_Suminwa_Tuluka_2023.jpg",
+   "alt": "Prime Minister Judith Suminwa Tuluka (file photograph)",
+   "cap": "Prime Minister Judith Suminwa Tuluka (file photograph). Photo: Embassy of Japan in the DRC, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 Prime Minister Judith Suminwa received the heads of ANSER, the rural and peri-urban electrification agency, and ARE, the electricity regulator, this week to press the national energy compact, Digital Congo and Le Potentiel reported on Saturday. The compact aims to lift electricity access in Congo from 22 percent today to 62 percent by 2030, backed by installed capacity that rose 40 percent between 2020 and 2025, from 2.9 to 4.13 gigawatts.",
+    "The arithmetic is the story. 'From the 3,000 megawatts installed in 2024, we must reach 13,500 megawatts by 2030. Today we are happy to say we are at 5,400 megawatts,' ARE director general Soraya Aziz Souleymane Moto said. 'Instead of installing 1,000 megawatts a year, as was the case in 2026, we must move to 2,000 for the next four years if we want the 8,000 megawatts still missing.' Suminwa told ANSER director general Cyprien Musimar Ndele to strengthen private partnerships, diversify financing, spread infrastructure fairly across the provinces and accelerate solar plants, which take four to six months to build; ARE was told to protect consumers and improve the quality of the current supplied.",
+    "For the diaspora, this is the light bill behind every remittance: a family in Kinshasa or Kananga with reliable power needs less money sent for generators and fuel, and a small business can plan a working day. The compact is the fourth pillar of the government's 2024\u20132028 programme. Whether 2,000 megawatts a year actually gets financed and connected \u2014 province by province, not only in the capital \u2014 is the test YEE Post will keep measuring."
+   ],
+   "src": "Reporting summarized from Digital Congo and Le Potentiel, Dec. 19, 2026, on the Prime Minister's meetings with ANSER and ARE.",
+   "url": "https://digitalcongo.org/detail19003-electricite-en-rdc-judith-suminwa-accelere-les-reformes-pour-atteindre-62-d-acces-d-ici-2030",
+   "audio": "https://audio.yeepost.com/suminwa13500mw.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/suminwa13500mw.mp3"
+  },
+  "bakolefeb27london": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "London",
+   "cat": "sports",
+   "kicker": "Sports \u00b7 Boxing",
+   "title": "February 27, Copper Box: Bakole Gets His London Date, Opponent Still to Come",
+   "dek": "Zuffa Boxing 17 puts the Congolese heavyweight and Johnny Fisher in separate 10-round bouts; Houston can watch on Paramount+, tickets on sale Tuesday.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Copper_Box%2C_16_April_2012.jpg",
+   "alt": "The Copper Box Arena in London (file photograph)",
+   "cap": "The Copper Box Arena in London, where Martin Bakole fights on February 27 (file photograph). Photo: EG Focus, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LONDON \u2014 Martin Bakole has a date and a building. Zuffa Boxing announced on Friday that the Congolese heavyweight will return on Saturday, February 27, 2027, at London's Copper Box Arena, co-headlining Zuffa Boxing 17 with Johnny Fisher in separate 10-round bouts, Sky Sports and FightNews reported. Neither opponent has been named; Zuffa says both will be announced shortly. Tickets go on presale Monday, December 21, at 10 a.m. GMT, with general sale through Ticketmaster on Tuesday, December 22.",
+    "The booking comes eight days after Bakole's third-round demolition of former heavyweight world champion Deontay Wilder in Cardiff, on the undercard of Anthony Joshua's win over Tyson Fury, and two days after he signed a multi-fight deal with Zuffa Boxing, the TKO\u2013Sela joint venture. Bakole, 22-2-1 with 17 knockouts, spent much of his career based in Scotland. Sky Sports will show the card live in the United Kingdom and Ireland; Paramount+ streams it exclusively in the United States and Canada, which puts the fight on Houston screens without a pay-per-view detour. One dispute still hangs over the signing: Boxxer has said Bakole remains under contract with it.",
+    "For Congolese Houston, February 27 is now a date to circle: the man from Kananga who stopped Wilder gets a London stage built around his name, and the opponent announcement will tell us whether Zuffa is protecting its new signing or testing him. YEE Post will report the name when it lands."
+   ],
+   "src": "Reporting summarized from Sky Sports and FightNews, Dec. 18, 2026, on Zuffa Boxing's announcement.",
+   "url": "https://www.skysports.com/boxing/news/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february",
+   "audio": "https://audio.yeepost.com/bakolefeb27london.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bakolefeb27london.mp3"
+  },
+  "jolandalassaifortbend": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Richmond, Texas",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL",
+   "title": "'I Don't Feel Safe': Jolanda Jones Vows Her Own Investigation Into the Deputies Who Left Royale Lassai",
+   "dek": "The Richmond woman asked dispatchers for police protection before her ex-husband fatally shot her and injured her son; the family's lawyer asks why law enforcement left.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jolanda_Jones_2023.jpg/960px-Jolanda_Jones_2023.jpg",
+   "alt": "Texas Representative Jolanda Jones (file photograph)",
+   "cap": "Texas Representative Jolanda Jones (file photograph). Photo: 2C2K Photography, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "RICHMOND, Texas \u2014 Texas Representative Jolanda Jones, whose Jones and Jones Law Firm represents the family of Royale Lassai, says the family will conduct its own independent investigation into the law-enforcement response before Lassai was fatally shot by her ex-husband in a Fort Bend County murder-suicide that also injured her son, KPRC 2 reported on Saturday. A 911 call captured Lassai telling dispatchers, 'I don't feel safe,' and asking for police protection before the shooting at an apartment on Peek Road earlier this month.",
+    "'She made it clear that she was not going back to the apartment without police protection. She asked for help because she feared for her safety. Law enforcement came, but the protection she requested did not continue,' Jones said. 'The fundamental question is simple. Why did law enforcement leave a woman who had expressly communicated that she did not feel safe?' Jones said Lassai did what domestic-violence victims are encouraged to do: contact law enforcement, communicate their fears and ask for help. 'We intend to conduct a thorough independent investigation and pursue every available avenue of accountability,' she said; the specific legal actions that may follow have not been detailed.",
+    "For Houston-area families \u2014 including diaspora households where a call to police can carry extra fear about status, language or being believed \u2014 the case is a test of the promise behind the advice every victim hears: call, say you are afraid, and help will stay. YEE Post will follow what the independent investigation finds and what Fort Bend County answers."
+   ],
+   "src": "Reporting summarized from KPRC 2 / Click2Houston, Dec. 19, 2026.",
+   "url": "https://thepineypoint.com/news/texas-rep-jolanda-jones-vows-independent-investigation-into-deputies-response-before-fort-bend-count",
+   "audio": "https://audio.yeepost.com/jolandalassaifortbend.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/jolandalassaifortbend.mp3"
+  },
+  "waecwassce354": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 DIASPORA PRACTICAL",
+   "title": "354 Results Cancelled Whole, 639 by Subject: WAEC Releases Ghana's Private WASSCE and Warns the Scammers Off",
+   "dek": "Of 33,887 registered candidates, phones, impersonation and collusion erased nearly a thousand results; English passed at 76 percent, core mathematics at 41.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Students_they%27re_writing_the_examination_in_the_hall.jpg",
+   "alt": "Students writing an examination in a hall (file photograph)",
+   "cap": "Students writing an examination in a hall (file photograph). Photo: Hauwasysy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 The West African Examinations Council has released the provisional results of the 2026 WASSCE for Private Candidates, Second Series, cancelling the entire results of 354 candidates and the subject results of 639 others for examination malpractice, WAEC said in a statement dated Friday, December 18, signed by head of public affairs Lilian Frimpong. The offences included collusion, impersonation, bringing mobile phones and foreign materials into examination halls, and seeking assistance from outside the room. A total of 33,887 candidates registered \u2014 14,073 males and 19,814 females \u2014 while 2,463 never showed up.",
+    "Performance split sharply by subject. In English Language, 12,897 candidates, 76.08 percent, obtained grades A1 to C6. In Core Mathematics, 9,962 candidates, 41.43 percent, reached A1 to C6, while 11,556 \u2014 48.06 percent \u2014 recorded F9. Candidates can check provisional results at waecgh.org; those whose results were cancelled were directed to the irregularity portal, irreg.waecgh.org. WAEC also warned against fraudsters promising to upgrade results in exchange for mobile-money payments, saying its database is secure and results can be authenticated.",
+    "Private WASSCE is the second-chance door: adults and school-leavers rewriting subjects to qualify for university, nursing, teaching or a visa file. For Ghanaian families in Houston paying exam fees from abroad, the two numbers that matter are the cancellations \u2014 nearly a thousand candidates erased for malpractice \u2014 and the mathematics line, where fewer than half the candidates passed. A result that can be authenticated is worth more than a promised upgrade; WAEC's warning is the practical one."
+   ],
+   "src": "Reporting summarized from WAEC's Dec. 18, 2026 statement via The Herald Ghana and Info Ghana News, Dec. 19, 2026.",
+   "url": "https://theheraldghana.com/waec-cancels-results-of-354-candidates-over-malpractice-in-2026-wassce-private-exams/",
+   "audio": "https://audio.yeepost.com/waecwassce354.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/waecwassce354.mp3"
+  },
+  "mundubilebailcustody": {
+   "time": "6:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 6:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lusaka",
+   "cat": "world",
+   "kicker": "DIASPORA HUB",
+   "title": "Bail in the Treason Case, Still in a Cell: Zambia's Opposition Leaders Win the Ruling and Keep the Custody",
+   "dek": "A three-judge panel found 1,136 hours without a court appearance broke the constitution \u2014 but a separate sedition case, where bail was refused Tuesday, still holds Mundubile and Zulu.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Ballynahatty_Gaol%2C_%28interior%29_-_geograph.org.uk_-_746664.jpg",
+   "alt": "A prison interior (file photograph)",
+   "cap": "A prison interior (file photograph; not a Zambian facility). Photo: Kenneth Allen, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LUSAKA \u2014 Zambia's Lusaka High Court granted constitutional bail on Friday, December 18, to opposition leader Brian Mundubile, his running mate Makebi Zulu and 12 others in their treason-related case, the Zambian Observer and Zambia Monitor reported \u2014 and the men remain in custody anyway. A three-judge panel of Justices Derrick Mulenga, Davies Chibwili and Ireen Wishimanga dismissed the State's application to halt the ruling and found the accused had been held more than 1,136 hours without being brought before a court, against the 24 hours the law provides. Bail was set at K50,000 cash each, with two sureties bound in like sums, passports surrendered and movement restricted; breach would let the State seek revocation.",
+    "Treason is ordinarily non-bailable under section 123(1) of Zambia's Criminal Procedure Code; Friday's was a constitutional bail, built on unreasonable detention, and it is not an acquittal. What keeps Mundubile and Zulu inside is a second file: two counts of seditious practices over Facebook statements declaring themselves winners of the August 2026 general election, to which they have pleaded not guilty. On Tuesday, December 15, Principal Resident Magistrate Webster Milumbe refused bail in that case, reasoning it would serve no practical purpose while the treason detention stood. Defence lawyers say Friday's ruling changes that premise; the State has not said whether it will appeal, and the main constitutional petition is to be heard in January 2027.",
+    "The 14 were committed for trial in November after more than 100 days in custody, counted from August 27. For Zambians in Houston watching a post-election opposition sit in cells through Christmas, the sequence is the lesson: a court can name a constitutional breach, set bail, and still not open the door, because another remand order holds it shut."
+   ],
+   "src": "Reporting summarized from The Zambian Observer and Zambia Monitor via Daily Zambian, Dec. 18\u201319, 2026.",
+   "url": "https://zambianobserver.com/mundubile-and-makebi-granted-constitutional-bail-but-remain-in-custody/",
+   "audio": "https://audio.yeepost.com/mundubilebailcustody.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mundubilebailcustody.mp3"
+  },
   "minembwedrone1235": {
    "time": "5:00 AM CST",
    "stamp": "Dec 19, 2026 \u00b7 5:00 AM CST",
@@ -52181,6 +52331,12 @@
  },
  "lists": {
   "top": [
+   "mutsuvabenitrial",
+   "suminwa13500mw",
+   "bakolefeb27london",
+   "jolandalassaifortbend",
+   "waecwassce354",
+   "mundubilebailcustody",
    "minembwedrone1235",
    "congocouncil5dossiers",
    "malawipassportfifo",
@@ -54515,6 +54671,7 @@
    "envoys"
   ],
   "business": [
+   "suminwa13500mw",
    "congocouncil5dossiers",
    "congosankuru34m",
    "ghanapowerworkersprotest",
@@ -54835,6 +54992,7 @@
    "ford"
   ],
   "houston": [
+   "jolandalassaifortbend",
    "jerseyvillagecopper2",
    "houstonkashmerecrash",
    "houstonbeltway102",
@@ -55164,6 +55322,9 @@
    "foofighters"
   ],
   "world": [
+   "mundubilebailcustody",
+   "waecwassce354",
+   "mutsuvabenitrial",
    "malawipassportfifo",
    "minembwedrone1235",
    "ghanathirdterm421",
@@ -55832,6 +55993,7 @@
    "world1"
   ],
   "sports": [
+   "bakolefeb27london",
    "rocketsgrizzlies131104",
    "senegalafconcas",
    "bakolezuffasigned",
@@ -58122,6 +58284,12 @@
   "malawipassportfifo": 1,
   "jerseyvillagecopper2": 1,
   "fallyassociechart19": 1,
-  "epsteinvetofalloutcnn": 1
+  "epsteinvetofalloutcnn": 1,
+  "mutsuvabenitrial": 1,
+  "suminwa13500mw": 1,
+  "bakolefeb27london": 1,
+  "jolandalassaifortbend": 1,
+  "waecwassce354": 1,
+  "mundubilebailcustody": 1
  }
 }
