@@ -1,5 +1,180 @@
 {
  "articles": {
+  "monusco2845year": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "11,500 Soldiers, One More Year: The Security Council Keeps MONUSCO in Congo Until December 2027",
+   "dek": "Resolution 2845, drafted by France and adopted unanimously on Friday, extends the mission to December 20, 2027, orders civilian protection first, and tells the M23 to halt its offensive and Rwanda to withdraw.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/703A7843_MONUSCO_officials_%2840924221713%29.jpg/960px-703A7843_MONUSCO_officials_%2840924221713%29.jpg",
+   "alt": "MONUSCO officials in Congo (file photograph)",
+   "cap": "MONUSCO officials in Congo (file photograph). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "NEW YORK \u2014 The United Nations Security Council voted unanimously on Friday to extend its peacekeeping mission in the Democratic Republic of Congo for another year, adopting France's Resolution 2845 and keeping MONUSCO in the country until December 20, 2027, Al Jazeera and the Associated Press reported on Saturday, December 19. The mandate's stated top priorities are protecting civilians caught in the fighting in the volatile east and targeted offensive operations to neutralise armed groups.",
+    "The resolution sets a ceiling of 11,500 military personnel, 600 military observers and 1,713 international police \u2014 a step up from the roughly 10,500 civilian and military personnel the mission had at the end of June \u2014 and continues operations in South Kivu, including a small new base meant to give the mission more flexibility against the Allied Democratic Forces. It names the rapidly deteriorating security and humanitarian crisis in North and South Kivu as caused by the M23 with the direct support of the Rwanda Defense Forces, urges the M23 to halt its offensive immediately, and calls on Rwanda to withdraw its forces from eastern Congo. France's ambassador, J\u00e9r\u00f4me Bonnafont, warned the mission can only bear fruit if there is concrete progress on the ground, starting with an immediate and effective cessation of hostilities.",
+    "More than 100 armed groups operate in Congo's east, where fighting escalated last year as the M23 seized Goma, Bukavu and Uvira, and it has not stopped despite the Washington-brokered deal Congo and Rwanda signed in December 2025. Kinshasa demands Rwandan forces and the M23 leave its territory; Kigali says it will withdraw only after the FDLR is disabled. For Congolese families in Houston watching relatives in the Kivus, Friday's vote answers one question \u2014 the blue helmets stay \u2014 and leaves the harder one open: whether a renewed mandate with civilian protection written first changes anything on the road to Uvira."
+   ],
+   "src": "Reporting summarized from Al Jazeera English and the Associated Press via ABC News, Dec. 18-19, 2026.",
+   "url": "https://thesunreport.com/article/un-extends-peacekeeping-mission-in-dr-congo-for-a-year-626628/",
+   "audio": "https://audio.yeepost.com/monusco2845year.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/monusco2845year.mp3"
+  },
+  "somalirefugees4400": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 IMMIGRATION",
+   "title": "More Than 4,400 Somali Refugees: Rubio's Signature Opens the Door to Their Removal",
+   "dek": "The secretary of state determined Friday that Somali refugees without green cards pose serious adverse foreign policy consequences; the White House says Homeland Security can now begin removal proceedings against all of them still in refugee status.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Marco_Rubio_%2812992399875%29.jpg/960px-Marco_Rubio_%2812992399875%29.jpg",
+   "alt": "Secretary of State Marco Rubio (file photograph)",
+   "cap": "Marco Rubio (file photograph). Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "WASHINGTON \u2014 Secretary of State Marco Rubio determined on Friday that thousands of Somali refugees admitted to the United States under special humanitarian status are subject to deportation because they pose serious adverse foreign policy consequences, Reuters reported on Saturday, December 19. Assistant Secretary Dylan Johnson said the determination will allow the Department of Homeland Security to begin removal operations against thousands of Somali nationals who have not integrated into American society, citing a presidential proclamation asserting that a persistent terrorist threat emanates from Somalia's territory.",
+    "The declaration, made under the Immigration and Nationality Act, applies to Somali nationals admitted as refugees who have not acquired lawful permanent residency. The White House said it sets the stage for removal proceedings against more than 4,400 Somali nationals \u2014 all those still present in the United States with refugee status. Roughly 8,600 Somali refugees resettled since October 2022 will not be affected, immigration advocates said. Global Refuge, a faith-based resettlement group, condemned the move as cruel, noting every person affected passed the most extensive security screening the federal government applies, and that federal law requires refugees to apply for a green card after one year while the citizenship agency has largely frozen decisions on those applications.",
+    "The step follows January's move to revoke Temporary Protected Status for 1,100 Somalis, with 1,400 applications pending, and a year of federal immigration surges in Minnesota, home to some 76,000 Somali immigrants. For African refugee families in Houston, the mechanism matters as much as the headline: people who entered lawfully, were vetted, and then waited on a government that stopped deciding their green cards are now removable for lacking the very status that delay denied them. Whether courts intervene is the next question; the signature itself is already on paper."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 19, 2026.",
+   "url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
+   "audio": "https://audio.yeepost.com/somalirefugees4400.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/somalirefugees4400.mp3"
+  },
+  "sanantonioabolishice": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "San Antonio",
+   "cat": "local",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "'Abolish and Replace': San Antonio's Council Votes on ICE While Houston Fights Washington in Court",
+   "dek": "Thursday's San Antonio resolution urges Congress to abolish and replace ICE and demands transparency on police assistance, as Governor-elect Hinojosa promises no help beyond the law and $7.5 billion back for Texas.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Casa_Rio_in_San_Antonio.jpg/960px-Casa_Rio_in_San_Antonio.jpg",
+   "alt": "The River Walk in San Antonio, Texas (file photograph)",
+   "cap": "Casa Rio on the River Walk, San Antonio (file photograph). Photo: Daniel J Simanek, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "SAN ANTONIO \u2014 The San Antonio City Council on Thursday passed a resolution urging Congress to abolish and replace U.S. Immigration and Customs Enforcement, and approved a measure requiring greater transparency about when and how the San Antonio Police Department assists ICE with enforcement actions, the Bexar County Herald reported on Saturday, December 19. The votes came the same week the Justice Department sued Houston over Mayor John Whitmire's November order limiting when Houston police alert ICE about people wanted on administrative immigration warrants.",
+    "Governor-elect Gina Hinojosa told NBC News on Thursday that her administration will not help ICE beyond what the law requires and will ask the Trump administration to release $7.5 billion in federal funds reimbursing Texas taxpayers for border-security spending under Governor Greg Abbott. She cited concerns about the training and conduct of federal immigration personnel, referenced the shooting of Honduran migrant Jos\u00e9 Marcos Izaguirre by an ICE agent in San Antonio earlier this month, and said what Texas is seeing is chaos in the streets that her administration will not facilitate. She also said Texas would cooperate with Minnesota authorities seeking the extradition of Border Patrol agent Jesus Ochoa, charged with second-degree murder in the January shooting of Minneapolis nurse Alex Pretti.",
+    "A city resolution cannot abolish a federal agency, and state laws requiring local cooperation remain in force until the Legislature changes them. What Thursday's vote does is put Texas' second-largest city on record beside Houston's courtroom fight, weeks before a new governor takes office and while ICE is reported to be planning a Christmas enforcement surge focused on Houston. For diaspora families driving between the two cities, the map of who helps ICE, who refuses, and who must say so in public is being redrawn in real time."
+   ],
+   "src": "Reporting summarized from the Bexar County Herald, Dec. 19, 2026, citing NBC News.",
+   "url": "http://bexarcountyherald.com/article/texas-governor-elect-gina-hinojosa-limits-cooperation-with-ice/",
+   "audio": "https://audio.yeepost.com/sanantonioabolishice.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanantonioabolishice.mp3"
+  },
+  "ecowasidmobility2027": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TRAVEL",
+   "title": "One Card From January 1: West Africa Opens Its Borders as America Raises Its Price",
+   "dek": "ECOWAS has directed airlines and border officials to accept its biometric identity card at every crossing from January 1, while U.S. visa bonds reach $20,000 and the UK shortens graduate stays \u2014 TechCabal's map of African mobility in 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/%28Photo-walk_Nigeria%29_wide_view_of_the_entrance_to_the_Muritala_Muhamed_airport_Ikeja%2C_Lagos_State.jpg/960px-%28Photo-walk_Nigeria%29_wide_view_of_the_entrance_to_the_Muritala_Muhamed_airport_Ikeja%2C_Lagos_State.jpg",
+   "alt": "Entrance to Murtala Muhammed Airport in Lagos, Nigeria (file photograph)",
+   "cap": "Entrance to Murtala Muhammed Airport, Ikeja, Lagos (file photograph). Photo: Yemi festus, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAGOS \u2014 From January 1, the Economic Community of West African States wants its biometric identity card accepted at every official air, land and sea crossing between member states, and has directed airlines and border agencies to recognise it, TechCabal reported on Saturday, December 19, in its final Digital Nomads column of the year. Nigeria began issuing the card in November 2025; its value now depends on what happens when a passenger hands it over at an airline desk in Lagos or shows it to an immigration officer in Accra. The bloc also agreed to remove air transport taxes and cut passenger and security charges by 25 percent, with Nigeria saying it will remove its international air transport taxes from January 1, 2027.",
+    "The same column maps the doors narrowing elsewhere. The U.S. visa bond programme covered 30 African countries by April, with bonds listed up to $20,000 per applicant by October; immigrant visas issued to Nigerians fell to 59 in February from 1,022 a year earlier, and Ghana's fell from 498 to three, under the 75-country suspension a federal judge has now ordered reviewed by March 19, 2027. The H-1B lottery now gives higher-paying job offers up to four entries against one for the lowest band, and most UK graduates applying from January 1, 2027 will get 18 months to stay and work instead of two years.",
+    "Other routes are opening: Canada awards 100 Express Entry points for qualifying high-wage job offers, China has extended reduced visa fees for Kenyans through 2027, and Germany is working with Kenya on recognising qualifications and German-language preparation for workers. For Houston's West African families, the practical reading is two-directional \u2014 travel inside the region is meant to get easier and cheaper in thirteen days, while every route west now demands more money, more salary, or less time."
+   ],
+   "src": "Reporting summarized from TechCabal's Digital Nomads column, Dec. 19, 2026.",
+   "url": "https://techcabal.com/2026/12/19/global-mobility-trends-africans-2027/",
+   "audio": "https://audio.yeepost.com/ecowasidmobility2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowasidmobility2027.mp3"
+  },
+  "cashappsong964m": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "business",
+   "kicker": "CULTURE \u00b7 BUSINESS",
+   "title": "A Nigerian Song in a $964 Million Case: Washington Cites Bella Shmurda to Fine Cash App",
+   "dek": "The Justice Department pointed to the 2020 'Cash App' by Bella Shmurda, Zlatan and Lincoln as proof of how far the app's abuse had spread; Block will forfeit $764.4 million and pay a $200 million penalty. The musicians are accused of nothing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bella_Shmurda_2021.jpg/960px-Bella_Shmurda_2021.jpg",
+   "alt": "Nigerian singer Bella Shmurda (file photograph)",
+   "cap": "Bella Shmurda (file photograph). Photo: Ola Lightening, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "NEW YORK \u2014 Block Inc., the payments company run by Jack Dorsey, has agreed to $964 million in penalties and forfeiture to resolve a U.S. criminal case over anti-money-laundering failures at its Cash App service, Billionaires.Africa reported on Saturday, December 19. Federal prosecutors in Manhattan charged the company on December 17 with failing to maintain an effective anti-money-laundering programme under the Bank Secrecy Act and settled the same day through a three-year deferred prosecution agreement: Block will forfeit $764,432,110 and pay a $200 million criminal penalty, with $200 million paid in 2025 regulatory settlements credited, leaving a net payment of about $764.4 million.",
+    "Prosecutors said that from about November 2019 to March 2023 Block removed controls that stopped banned users returning, let customers open unlimited accounts, and ran weak identity checks, while international fraud rings stole and laundered more than $500 million, including fraudulent state unemployment benefits. To show how widespread the abuse had become, the Justice Department pointed to 'Cash App', the 2020 song by Nigerian artists Bella Shmurda, Zlatan and Lincoln, whose video shows armed men robbing a bank with the Cash App name prominent. The department said Block knew criminal networks in high-risk countries including Nigeria, Ghana and Bangladesh were using the app to move proceeds. The three musicians were not named as defendants and are not accused of any wrongdoing.",
+    "Block said it has tightened account limits and safeguards, and that the department acknowledged its remedial measures; if it meets the agreement's requirements, the charge will be dismissed after three years. For Houston's Nigerian community, the case carries a familiar sting: a Lagos street anthem entered an American court file as evidence of a San Francisco company's failures, while the artists who made it stand accused of nothing at all. The fine belongs to Block. The song, as ever, belongs to the street that named the app before the prosecutors did."
+   ],
+   "src": "Reporting summarized from Billionaires.Africa, Dec. 19, 2026, and the U.S. Department of Justice announcement of Dec. 17, 2026.",
+   "url": "https://www.billionaires.africa/2026/12/19/american-billionaire-jack-dorseys-block-agrees-to-964-million-cash-app-penalty/",
+   "audio": "https://audio.yeepost.com/cashappsong964m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cashappsong964m.mp3"
+  },
+  "kizzdecemberbacklash": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'December' Lands Wrong: Kizz Daniel's New Single Draws Fire Over One Line",
+   "dek": "Released Friday as the teaser for his 12-track album Radio Gidi, the song's suggestion that the singer is untouched by Nigeria's hardship struck listeners as dismissive \u2014 in the month Detty December is supposed to belong to everyone.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kiss_Daniels_at_Award_Show.jpg/960px-Kiss_Daniels_at_Award_Show.jpg",
+   "alt": "Kizz Daniel at an award show (file photograph)",
+   "cap": "Kizz Daniel at an award show (file photograph). Photo: EppMePlix, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAGOS \u2014 Afrobeats singer Kizz Daniel is facing criticism online over a lyric in his new single 'December', Trend Naija reported on Saturday, December 19. The track was released on Friday, December 18, and shared on his Instagram page as a build-up to his upcoming album Radio Gidi, a 12-track project originally scheduled for October featuring Seyi Vibez, BNXN, FOLA, Qing Madi, Shatta Wale and Tinie Tempah; an earlier single, 'Owo Oluwa', features Young Jonn, Krizbeatz and Wave Choir.",
+    "One line in 'December' was widely understood to mean the singer is unaffected by the country's economic hardship. Given the financial difficulties many Nigerians are facing, the lyric struck a nerve, with some listeners accusing Kizz Daniel \u2014 born Daniel Oluwatobiloba Anidugbe \u2014 of being dismissive and out of touch. The backlash arrives in the heart of Detty December, the season when Lagos stages, diaspora returns and new singles are meant to carry everybody at once.",
+    "YEE Post reported the song's release on Friday in its New Music roundup; Saturday's argument is about what a December record owes the people dancing to it. For Houston's Nigerian listeners streaming the single this weekend, the test will be familiar: whether the line reads as celebration or as distance, in a year when the cost of coming home \u2014 flights, bonds, exchange rates \u2014 is the conversation underneath every party."
+   ],
+   "src": "Reporting summarized from Trend Naija, Dec. 19, 2026.",
+   "url": "https://trendnaija.com/gist/kizz-daniel-december-lyrics-backlash/",
+   "audio": "https://audio.yeepost.com/kizzdecemberbacklash.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kizzdecemberbacklash.mp3"
+  },
+  "dunesday380m": {
+   "time": "1:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Los Angeles",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 FILM",
+   "title": "$380 Million and $80 Million: 'Dunesday' Is Rewriting the Box-Office Record Book",
+   "dek": "Avengers: Doomsday and Dune: Part Three opening together have theatres running around the clock; CNN reports the highest-grossing weekend in box-office history and Hollywood closing on $10 billion for 2026.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/CenturyTheatreVenturaCA.jpg",
+   "alt": "A cinema theatre in California (file photograph)",
+   "cap": "Century Theatre, Ventura, California (file photograph). Photo: Carol M. Highsmith, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LOS ANGELES \u2014 The 'Dunesday' combination of Avengers: Doomsday and Dune: Part Three has yielded a record-setting weekend for movie theatres, CNN reported on Saturday, December 19. With many theatres staying open around the clock, Doomsday is on track to make almost $380 million in North America this weekend \u2014 enough to beat the opening-weekend record set by Spider-Man: Brand New Day last summer \u2014 while Dune is on pace for about $80 million, making this the highest-grossing weekend in box-office history, analysts say.",
+    "Disney reported $105 million in Friday ticket sales alone, a Friday record, and Doomsday has already made more than $350 million outside North America, putting it on track for more than $600 million internationally. Theatres hired additional staff and stockpiled concessions for the dual launches, many selling out Thursday and Friday showings. Dune has been well reviewed by critics and fans; Doomsday, by contrast, sits at a disappointing 40 percent on Rotten Tomatoes with critics against 84 percent from fans, which may hurt repeat viewings in coming weeks.",
+    "Hollywood is on track to top $10 billion in domestic box-office revenue in 2026, a first since the Covid-19 pandemic altered moviegoing, likely in the days before Christmas. For Houston families weighing holiday tickets, the numbers explain the sold-out boards: two franchises, one weekend, and a year the industry will cite as the box office's return. Whether the record survives its own asterisks \u2014 higher prices, upgraded theatres \u2014 is next week's argument."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 19, 2026.",
+   "url": "https://www.cnn.com/2026/12/19/business/dunesday-weekend-box-office-record?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/dunesday380m.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/dunesday380m.mp3"
+  },
   "ghanaevisaonlysite": {
    "time": "12:00 PM CST",
    "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
@@ -53236,6 +53411,13 @@
  },
  "lists": {
   "top": [
+   "monusco2845year",
+   "somalirefugees4400",
+   "sanantonioabolishice",
+   "ecowasidmobility2027",
+   "cashappsong964m",
+   "kizzdecemberbacklash",
+   "dunesday380m",
    "ghanaevisaonlysite",
    "cadeco15million",
    "kenyamining10percent",
@@ -55228,6 +55410,7 @@
    "scotus"
   ],
   "politics": [
+   "somalirefugees4400",
    "vanceamericafest2028",
    "epsteinvetofalloutcnn",
    "texashuffines5mgold",
@@ -55613,6 +55796,7 @@
    "envoys"
   ],
   "business": [
+   "cashappsong964m",
    "picknpayasapback",
    "zimbabweremittance274",
    "kenyamining10percent",
@@ -56277,6 +56461,8 @@
    "foofighters"
   ],
   "world": [
+   "ecowasidmobility2027",
+   "monusco2845year",
    "ghanaevisaonlysite",
    "syrianepalunprobe",
    "chagosroadmap2months",
@@ -57049,6 +57235,8 @@
    "rtxspark"
   ],
   "culture": [
+   "dunesday380m",
+   "kizzdecemberbacklash",
    "toyemokoleomahlay",
    "sarkodieyesuglobalspin",
    "fallyassociechart19",
@@ -57291,6 +57479,9 @@
   ],
   "us": [
    "dilleygiftboxes"
+  ],
+  "local": [
+   "sanantonioabolishice"
   ]
  },
  "newStories": {
@@ -59303,6 +59494,13 @@
   "kenyamining10percent": 1,
   "zimbabweremittance274": 1,
   "picknpayasapback": 1,
-  "vanceamericafest2028": 1
+  "vanceamericafest2028": 1,
+  "monusco2845year": 1,
+  "somalirefugees4400": 1,
+  "sanantonioabolishice": 1,
+  "ecowasidmobility2027": 1,
+  "cashappsong964m": 1,
+  "kizzdecemberbacklash": 1,
+  "dunesday380m": 1
  }
 }
