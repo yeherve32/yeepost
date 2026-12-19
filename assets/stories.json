@@ -1,5 +1,155 @@
 {
  "articles": {
+  "ghanaevisaonlysite": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GHANA",
+   "title": "Only One Site Is Genuine: Ghana Warns December Travellers Off Fake eVisa Pages",
+   "dek": "The Ghana Immigration Service says evisa.immigration.gov.gh is its only authorised portal; applications and payments made anywhere else cannot be traced, verified or refunded by the Service.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Accra_Kotoka_International_Airport.JPG/960px-Accra_Kotoka_International_Airport.JPG",
+   "alt": "Kotoka International Airport in Accra (file photograph)",
+   "cap": "Kotoka International Airport, Accra (file photograph). Photo: Banku, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 The Ghana Immigration Service has warned travellers applying for Ghanaian visas to use only its official portal, evisa.immigration.gov.gh, after finding applicants submitting through unofficial websites and third-party agents, the Service said in a public notice issued on Friday, December 18. It can process, monitor and support only applications made directly through that portal; applications, payments and documents sent elsewhere cannot be tracked or verified, and anyone who uses another platform does so at their own risk.",
+    "The warning lands in the busiest travel weeks of the year, when diaspora families fly home for December. The Service said extra service or processing fees charged by third-party sites are not collected by, or payable to, the Immigration Service, and urged applicants to confirm the address begins with evisa.immigration.gov.gh before entering personal information, uploading documents or paying. Its applicant guide lists a standard single-entry eVisa at US$260 with a decision expected within 96 hours, priority at US$338 and express at US$442, valid for 90 days from issue; support runs around the clock on +233 (0) 308 249 682.",
+    "For Houston's Ghanaian families booking Christmas flights, the test is one line long: if the address is not the official portal, the money and the passport details are going somewhere the Ghanaian state cannot follow. The Service has not named the fake sites or said how many applicants have been affected \u2014 which is precisely why the check has to happen before payment, not after."
+   ],
+   "src": "Reporting summarized from the Ghana Immigration Service public notice of Dec. 18, 2026, via Ghana Guardian, 7DS Online and 3News, Dec. 19, 2026.",
+   "url": "https://ghanaguardian.com/ghana-immigration-service-warns-travellers-to-use-official-evisa-website/",
+   "audio": "https://audio.yeepost.com/ghanaevisaonlysite.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanaevisaonlysite.mp3"
+  },
+  "cadeco15million": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 BUSINESS",
+   "title": "$15 Million to Restart the People's Savings Bank: Kinshasa Puts a Price on the CADECO Relaunch",
+   "dek": "Finance Minister Doudou Fwamba told Friday's Council of Ministers the state will mobilise $15 million through the industry promotion fund against CADECO's $29 million claim on the Treasury, via a five-year dollar bond at 5 percent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bank_of_Africa_at_Kinshasa%2C_DRC.jpg/960px-Bank_of_Africa_at_Kinshasa%2C_DRC.jpg",
+   "alt": "A bank building in Kinshasa (file photograph)",
+   "cap": "A bank building in Kinshasa (file photograph; not CADECO). Photo: Rahul Tilak, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's government has put figures on the relaunch of CADECO, the general savings bank founded in 1950. At Friday's 105th Council of Ministers, Finance Minister Doudou Fwamba Likunde Li-Botayi set out a mechanism to regularise the $29 million claim CADECO holds on the Congolese state, government spokesperson Patrick Muyaya read in the meeting's account, Le Potentiel reported on Saturday, December 19.",
+    "In the first step, the government will mobilise $15 million from the Fonds de promotion de l'industrie in CADECO's favour through the Treasury, by issuing a dollar-denominated Treasury bond at 5 percent annual interest with a five-year maturity. A securitisation protocol is to be signed between the government, the industry fund and CADECO SAU; the principal and interest will be deducted from the institution's initial claim on the state. For the remaining balance, a cross-checking of accounts with the tax administrations is under way, after which a second protocol will frame settlement of the rest.",
+    "The aim, the government says, is to put CADECO back inside the national financial system and restore its role in mobilising savings and financing the economy. What remains is execution: signing the protocols, actually raising the $15 million, and finishing the account reconciliation. For Congolese families in Houston who send savings home, a public savings bank that can be trusted with deposits is not nostalgia \u2014 it is the missing half of every transfer. YEE Post will watch whether the money moves, not only whether it is announced."
+   ],
+   "src": "Reporting summarized from Le Potentiel, Dec. 19, 2026, on the 105th Council of Ministers account read by Patrick Muyaya.",
+   "url": "https://lepotentiel.cd/2026/12/19/finance-le-gouvernement-congolais-mise-sur-un-mecanisme-de-15-millions-usd-pour-relancer-la-cadeco/",
+   "audio": "https://audio.yeepost.com/cadeco15million.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cadeco15million.mp3"
+  },
+  "kenyamining10percent": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "business",
+   "kicker": "DIASPORA HUB \u00b7 KENYA",
+   "title": "Parliament Gave the State Ten Percent, the Ministry Tried to Take More: Kenya's Court Draws the Line",
+   "dek": "The High Court upheld the compulsory 10 percent free carried interest in large mining projects but voided regulations that added non-dilutable shares, board seats and governance rights beyond the statute.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/A_mine.jpg/960px-A_mine.jpg",
+   "alt": "A mine in Kenya (file photograph)",
+   "cap": "A mine (file photograph). Photo: Lawrence Kinuthia Njoroge, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "NAIROBI \u2014 Kenya's High Court has ruled that the state keeps its compulsory 10 percent free carried interest in qualifying large-scale and strategic mining projects \u2014 and nothing beyond it by regulation. Justice Roselyne Aburili declared the offending sections of the Mining (State Participation) Regulations, 2017 null and void, holding that delegated legislation cannot expand, amend or supplement the substance of a parent statute, the Daily Nation reported on Saturday, December 19.",
+    "The ruling struck down parts of Regulation 6 that imposed compulsory non-dilutable equity, director appointments, transfer rights and governance privileges beyond the 10 percent sanctioned by Section 48 of the Mining Act, 2016. At the same time, the court rejected the mining industry's bid to invalidate the mandatory stake itself: a licence, the judge clarified, is permission to extract public assets under legislative conditions, not absolute ownership of unmined minerals. The case began with a petition by the Kenya Chamber of Mines arguing the 2017 rules interfered with private shareholding without parliamentary backing; individual licence-conversion and compliance disputes are left to separate litigation.",
+    "The line the court drew is one every African resource state argues over, and Houston's Kenyan investors will recognise it: the public's share is real, set by parliament, and the executive cannot enlarge it quietly by regulation. Ten percent stands. The extras fall."
+   ],
+   "src": "Reporting summarized from the Daily Nation via The Horizon Wire, Dec. 19, 2026.",
+   "url": "https://thehorizonwire.co.ke/article/high-court-limits-state-mining-powers-while-upholding-10pc-stake",
+   "audio": "https://audio.yeepost.com/kenyamining10percent.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kenyamining10percent.mp3"
+  },
+  "zimbabweremittance274": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Harare",
+   "cat": "business",
+   "kicker": "DIASPORA PRACTICAL \u00b7 REMITTANCES",
+   "title": "$2.74 Billion in Ten Months: Zimbabwe's Diaspora Already Beat Last Year's Total, and a Project to Cut the Cost Begins",
+   "dek": "Recorded diaspora inflows reached $2.74 billion by October, above all of 2025; IOM and the central bank launched an 18-month, $200,000 project to make sending money home cheaper, safer and easier.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Harare%2C_Zimbabwe._03.JPG/960px-Harare%2C_Zimbabwe._03.JPG",
+   "alt": "Harare, Zimbabwe (file photograph)",
+   "cap": "Harare, Zimbabwe (file photograph). Photo: Suesen, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HARARE \u2014 Zimbabweans abroad sent home $2.74 billion through money-transfer agencies and banks in the first ten months of 2026, already more than the $2.45 billion recorded for all of 2025, the International Organization for Migration and the Reserve Bank of Zimbabwe said as they launched a joint project this week. On a like-for-like January-to-October basis, inflows were 38.3 percent higher than the $1.98 billion of the same period in 2025 and represented 16.0 percent of total foreign-currency receipts.",
+    "The 18-month project, launched on December 14 and co-funded by the Government of Switzerland and the African Development Bank through a $200,000 technical-assistance grant, aims to make remittances cheaper, safer and easier and to expand what the transfers can support. It begins by examining how money from abroad reaches Zimbabwe, how it is recorded and where the data is missing. The country's development strategy targets cutting the cost of sending money home from 12 percent in 2025 to 3 percent by 2030, alongside a diaspora investment fund.",
+    "Every percentage point of cost is school fees, rent or medicine at the other end. For Zimbabwean families in Houston, the figures say the diaspora is already the country's steady foreign-exchange earner; the project is a bet that the pipes, not the senders, are what need fixing."
+   ],
+   "src": "Reporting summarized from IOM Zimbabwe and the Reserve Bank of Zimbabwe, Dec. 14, 2026.",
+   "url": "https://zimbabwe.iom.int/news/beyond-sending-money-home-zimbabwe-launches-us200000-initiative-strengthen-diaspora-remittances",
+   "audio": "https://audio.yeepost.com/zimbabweremittance274.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zimbabweremittance274.mp3"
+  },
+  "picknpayasapback": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Cape Town",
+   "cat": "business",
+   "kicker": "DIASPORA HUB \u00b7 SOUTH AFRICA",
+   "title": "Six Days Dark, Then Back: Pick n Pay Restores Its Delivery App and Says 34 Customers' Data Was Accessed",
+   "dek": "The asap! app and pnp.co.za returned Friday after a precautionary shutdown over a sophisticated, automated attack; the retailer says no customer information was accessed at scale and no full card details were exposed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Pick_n_Pay_Store_in_Cape_Town.jpg/960px-Pick_n_Pay_Store_in_Cape_Town.jpg",
+   "alt": "A Pick n Pay store in Cape Town (file photograph)",
+   "cap": "A Pick n Pay store in Cape Town (file photograph). Photo: Husskeyy, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "CAPE TOWN \u2014 Pick n Pay has restored its asap! delivery app and pnp.co.za website after a six-day precautionary shutdown triggered by what it calls a sophisticated, automated cyberattack, the retailer said on Friday, December 18. It detected and blocked unauthorised access attempts on December 11 and took the platforms offline the next day; stores and grocery deliveries through Mr D continued as normal, executive head of online Enrico Ferigolli said.",
+    "The company says it found no evidence of customer information being accessed at scale: the personal information of 34 customers was accessed, they were contacted directly, and the Information Regulator was notified. Depending on the profile, the data may include names, contact details, ID numbers, Smart Shopper numbers, delivery addresses and order histories. No full credit-card details were exposed, Pick n Pay says, because it does not store them. Teams and independent specialists tightened access controls, changed credentials and tested extensively before restoring service; customers must log in again, the AI shopping companion returns later, and the Hypermarkets and Clothing sites remain offline for now. It is the retailer's second disclosed breach of 2026.",
+    "For South African families in Houston who order groceries for parents back home, the practical facts are the 34 names, the forced re-login, and a promo code promised to paying Pro members who could not use the service. Six days dark in the week before Christmas is the cost of going offline early; Pick n Pay's argument is that the alternative would have cost more."
+   ],
+   "src": "Reporting summarized from TechCentral and the African News Agency, Dec. 18-19, 2026, citing Pick n Pay's statement.",
+   "url": "https://techcentral.co.za/pick-n-pay-asap-back-online/289753/",
+   "audio": "https://audio.yeepost.com/picknpayasapback.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/picknpayasapback.mp3"
+  },
+  "vanceamericafest2028": {
+   "time": "12:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 12:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Phoenix",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS",
+   "title": "Boos on Friday, the Stage on Saturday: Vance Tests His 2028 Message on the Young Conservatives Who Drifted Away",
+   "dek": "The vice president addresses Turning Point's AmericaFest at noon Phoenix time, pitching economic populism to voters who abandoned Republicans in November; CNN found the room divided over whether he is their future.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/J._D._Vance_%2855022889987%29.jpg/960px-J._D._Vance_%2855022889987%29.jpg",
+   "alt": "Vice President JD Vance (file photograph)",
+   "cap": "JD Vance (file photograph). Photo: Gage Skidmore, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "PHOENIX \u2014 Vice President JD Vance takes the stage Saturday at Turning Point USA's AmericaFest conference, scheduled for noon local time, in what Reuters calls a prime opportunity to pitch his vision to young voters who abandoned the Republican Party in November's midterms and could prove crucial to his 2028 presidential ambitions. CNN, reporting from the hall on Friday, found demoralised young conservatives divided over their future \u2014 and over Vance: one panel's impromptu poll of 2028 contenders drew boos for the vice president that drowned out his supporters.",
+    "In two major speeches and a Wall Street Journal opinion piece since the midterms, Vance has championed an economic-populist message \u2014 that the party must do more to help working Americans afford homes, raise families and achieve financial security rather than simply tout economic growth. The message, criticised as socialist by some in President Donald Trump's MAGA movement, aims at young voters who swung toward Democrats amid concerns about their economic futures and persistent inflation. A Vance spokesperson said he will speak from the heart to deliver a rallying cry for young Americans and lay out the stakes for the fight ahead.",
+    "Vance and Secretary of State Marco Rubio are early favourites for the 2028 Republican nomination; neither has committed to running. For Houston's diaspora families, the argument in Phoenix matters beyond party politics: immigration, national identity and the cost of housing and healthcare are the very issues this movement debates under its Restore the Culture theme \u2014 and the young voters in that hall will help decide who carries them into 2028."
+   ],
+   "src": "Reporting summarized from Reuters and CNN, Dec. 19, 2026.",
+   "url": "https://www.cnn.com/2026/12/19/politics/jd-vance-turning-point-americafest?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/vanceamericafest2028.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/vanceamericafest2028.mp3"
+  },
   "tinubukanoharmattan": {
    "time": "11:00 AM CST",
    "stamp": "Dec 19, 2026 \u00b7 11:00 AM CST",
@@ -53086,6 +53236,12 @@
  },
  "lists": {
   "top": [
+   "ghanaevisaonlysite",
+   "cadeco15million",
+   "kenyamining10percent",
+   "zimbabweremittance274",
+   "picknpayasapback",
+   "vanceamericafest2028",
    "tinubukanoharmattan",
    "gabonbiliebyze9months",
    "gambiacandles420",
@@ -55072,6 +55228,7 @@
    "scotus"
   ],
   "politics": [
+   "vanceamericafest2028",
    "epsteinvetofalloutcnn",
    "texashuffines5mgold",
    "harvardforeignstudentsmoot",
@@ -55456,6 +55613,10 @@
    "envoys"
   ],
   "business": [
+   "picknpayasapback",
+   "zimbabweremittance274",
+   "kenyamining10percent",
+   "cadeco15million",
    "ghanagoldbod3bn",
    "bolgatangaairport24",
    "equity25million",
@@ -56116,6 +56277,7 @@
    "foofighters"
   ],
   "world": [
+   "ghanaevisaonlysite",
    "syrianepalunprobe",
    "chagosroadmap2months",
    "gambiacandles420",
@@ -59135,6 +59297,12 @@
   "gambiacandles420": 1,
   "chagosroadmap2months": 1,
   "ghanagoldbod3bn": 1,
-  "syrianepalunprobe": 1
+  "syrianepalunprobe": 1,
+  "ghanaevisaonlysite": 1,
+  "cadeco15million": 1,
+  "kenyamining10percent": 1,
+  "zimbabweremittance274": 1,
+  "picknpayasapback": 1,
+  "vanceamericafest2028": 1
  }
 }
