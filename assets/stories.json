@@ -1,5 +1,130 @@
 {
  "articles": {
+  "kinshasa67carrefours": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIASPORA HUB",
+   "title": "67 Intersections Before the Holidays: Kinshasa Reorganizes Its Traffic as the Year-End Crowds Arrive",
+   "dek": "Governor Daniel Bumba's plan puts mixed police teams in rotation at 67 sensitive junctions, moves bus stops and pirate markets off the main arteries, and bans long truck parking along the roads.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/2013_Boulevard_du_30_juin_Kinshasa_8756681993.jpg/960px-2013_Boulevard_du_30_juin_Kinshasa_8756681993.jpg",
+   "alt": "Boulevard du 30 Juin in Kinshasa in 2013 (file photograph)",
+   "cap": "Boulevard du 30 Juin in Kinshasa in 2013 (file photograph). Photo: Antoine Moens de Hase, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 Governor Daniel Bumba has announced new measures to unclog 67 intersections in the Congolese capital during the year-end holidays, Politique.cd reported on Saturday, December 19. The decisions came out of a special meeting of the provincial security committee held the same day, as traffic swells ahead of the festivities.",
+    "At the center of the plan, 67 junctions judged sensitive will be reorganized, with mixed teams from the Congolese National Police deployed in rotation to keep traffic officers permanently in place. The governor also ordered some bus stops and pirate markets installed on the main arteries to be relocated, the road-regulation support brigade redeployed, and prolonged parking by heavy trucks along the roadways banned.",
+    "The Kinshasa pound and technical-inspection authority, the RFCK, is to remove abandoned vehicles and wrecks occupying public roads, provincial transport minister J\u00e9sus-No\u00ebl Sheke said in presenting the meeting's conclusions. For diaspora families flying home for December, the test is simple: whether the road from N'djili into the city moves any faster this year."
+   ],
+   "src": "Reporting summarized from Politique.cd, Dec. 19, 2026.",
+   "url": "https://politique.cd/kinshasa-daniel-bumba-annonce-de-nouvelles-mesures-pour-desengorger-67-carrefours-pendant-les-fetes-de-fin-dannee/",
+   "audio": "https://audio.yeepost.com/kinshasa67carrefours.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasa67carrefours.mp3"
+  },
+  "harvardforeignstudentsmoot": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Boston",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 U.S. POLITICS",
+   "title": "The Ban Expired, the Injunction Stays: An Appeals Court Ends the Harvard Foreign-Student Case Without Ruling on It",
+   "dek": "A First Circuit panel dismissed the administration's appeal as moot on Friday because President Trump's proclamation barring new foreign students at Harvard lapsed a year ago and was never extended, Reuters reported.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ambassador_Burns_chatting_with_students_from_Harvard_and_Fudan_University.jpg/960px-Ambassador_Burns_chatting_with_students_from_Harvard_and_Fudan_University.jpg",
+   "alt": "Ambassador Nicholas Burns chatting with students from Harvard and Fudan University (file photograph)",
+   "cap": "Ambassador Nicholas Burns chatting with students from Harvard and Fudan University (file photograph). Photo: Ambassador Nicholas Burns, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "BOSTON \u2014 A federal appeals court dealt the Trump administration a setback on Friday in its campaign against Harvard University, holding that it could not review a judge's decision blocking a ban on foreign nationals entering the United States to study at the school, Reuters reported on December 18. The New York Times also carried the ruling in its latest headlines overnight.",
+    "A three-judge panel of the Boston-based First Circuit said the case was moot because President Donald Trump's proclamation imposing the ban expired in December 2025 and was never extended. Citing the unusual fact pattern, the court left it to the lower-court judge, Allison Burroughs, to decide whether her June 2025 injunction should now be thrown out \u2014 a step the appeals court would ordinarily consider itself.",
+    "The proclamation had barred foreign nationals from entering the country to study at Harvard or join its exchange programs for an initial six months, and directed Secretary of State Marco Rubio to consider revoking visas of students already enrolled. For African and diaspora students, the practical result is continuity: no entry ban is in force, and the order that blocked the last one has not been erased \u2014 but nothing in Friday's ruling stops a new proclamation, which would face a fresh legal challenge."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 18, 2026; also carried in The New York Times latest headlines, Dec. 19, 2026.",
+   "url": "https://www.reuters.com/world/court-deals-trump-setback-effort-ban-foreign-students-harvard-2026-12-18/",
+   "audio": "https://audio.yeepost.com/harvardforeignstudentsmoot.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/harvardforeignstudentsmoot.mp3"
+  },
+  "houstongreenspointrobbery": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 HOUSTON AFTER DARK",
+   "title": "A Father Shot, Children Held at Gunpoint: A 17-Year-Old Faces Five Aggravated-Robbery Counts in Greenspoint",
+   "dek": "ABC13 Houston reported overnight that court records show the teenage suspect was arrested and charged with five counts of aggravated robbery after a robbery spree in the Greenspoint area.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GreenspointHoustonmarker.JPG/960px-GreenspointHoustonmarker.JPG",
+   "alt": "A Greenspoint marker in Houston (file photograph, not the scene)",
+   "cap": "A Greenspoint marker in Houston (file photograph, not the scene). Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 A father was shot and children were held at gunpoint during a robbery spree in the Greenspoint area, investigators said, ABC13 Houston reported on Saturday, December 19. Court records show a 17-year-old suspect was arrested and charged with five counts of aggravated robbery.",
+    "The report, by Luke Jones, was published overnight as Houston police worked a string of violent Friday-night cases across the north side. ABC13's account does not name the suspect, and the charges are allegations: an arrest and a charge sheet are not a conviction.",
+    "Greenspoint is home to many immigrant and working families who run the area's small shops and apartment corridors. For them, a spree that reaches children at gunpoint is not a statistic \u2014 it is the reason doors get locked earlier and parents walk their kids to the bus stop. YEE Post will update this story as police release the father's condition and the court record develops."
+   ],
+   "src": "Reporting summarized from ABC13 Houston (KTRK), Dec. 19, 2026.",
+   "url": "https://thebellair.com/news/father-shot-children-held-at-gunpoint-during-robbery-spree-in-greenspoint-area-investigators-say",
+   "audio": "https://audio.yeepost.com/houstongreenspointrobbery.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstongreenspointrobbery.mp3"
+  },
+  "eacopdec20pumping": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Tanga",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 DIASPORA HUB",
+   "title": "Sunday, the Oil Moves: Uganda's Crude Starts Through the 1,443-Kilometre Pipeline to Tanga",
+   "dek": "Tanzania's vice-president said pumping from Hoima to the Chongoleani terminal is expected to begin December 20, with the first tanker at Tanga between February and March 2027 and the $5.65 billion line 97 percent complete.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Uganda-Tanzania_Proposed_Pipeline.jpg/960px-Uganda-Tanzania_Proposed_Pipeline.jpg",
+   "alt": "Map of the proposed Uganda-Tanzania crude oil pipeline route (file image)",
+   "cap": "Map of the Uganda-Tanzania crude oil pipeline route (file image). Image: Sputink, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "TANGA \u2014 Uganda is expected to begin pumping crude oil through the $5.65 billion East African Crude Oil Pipeline to Tanzania's Indian Ocean coast on Sunday, December 20, Tanzanian Vice-President Deogratius Ndejembi said during an inspection of the Chongoleani terminal, Xinhua and Tanzanian outlets reported on Friday, December 18.",
+    "Pumping operations for crude oil from Hoima, Uganda, to Chongoleani, Tanga, are expected to commence on December 20, 2026, with the first tanker expected to arrive between February and March 2027, Ndejembi said. The 1,443-kilometre line \u2014 296 kilometres in Uganda and 1,147 in Tanzania \u2014 is 97 percent complete with pipe-laying finished, and is designed to carry up to 246,000 barrels a day as the world's longest electrically heated crude pipeline, its waxy oil kept warm to flow.",
+    "Uganda holds an estimated 6.5 billion barrels in place, with 1.4 to 1.7 billion recoverable, and its Tilenga and Kingfisher fields are expected to peak near 230,000 barrels a day. Starting to pump is not the same as exporting: a line this long must fill before oil reaches the coast, which is why the first tanker waits until early 2027. No statement from Uganda's government or the pipeline company confirming the December 20 start had been seen in the reports reviewed."
+   ],
+   "src": "Reporting summarized from Xinhua and Tranquility News, Dec. 18-19, 2026.",
+   "url": "https://tranquilitynews.com/ugandas-oil-ready-to-roll-as-tanzania-eyes-windfall/energy/ad33/2026/12/18/17596/13/19/40/",
+   "audio": "https://audio.yeepost.com/eacopdec20pumping.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/eacopdec20pumping.mp3"
+  },
+  "ghanapowerworkersprotest": {
+   "time": "2:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 DIASPORA HUB",
+   "title": "'ECG Is Not for Sale': Ghana's Power Workers March in Red Against Private Operators",
+   "dek": "Staff of ECG, VRA and NEDCo protested nationwide on Friday against bringing private firms into electricity distribution from January 2027, while the energy ministry insisted ownership stays with the state.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Accra_Interchange.jpg/960px-Accra_Interchange.jpg",
+   "alt": "The Accra Interchange in Ghana's capital (file photograph)",
+   "cap": "The Accra Interchange in Ghana's capital (file photograph). Photo: Kwasi Rex, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 Workers of Ghana's state power companies marched nationwide on Friday, December 18 against the government's plan to bring private operators into electricity distribution, Ghana Guardian and Naira Energies reported on Saturday. ECG and NEDCo staff marched to Jubilee House in Accra with a petition, colleagues marched in Kumasi, and VRA and NEDCo senior staff in red handed a petition to the Upper West Regional Coordinating Council in Wa.",
+    "The workers say the private-sector participation framework, due to begin in January 2027, goes far beyond billing and revenue collection: a private operator would take control of distribution from the bulk supply point to the customer, including technical, commercial and customer-service functions. Senior Staff Association chairman Wonderlin Komlatse said staff submitted formal objections earlier in the year and received neither acknowledgment nor an invitation to talk. Placards read: VRA and NEDCo staff reject privatization.",
+    "The energy ministry answered that ECG is not for sale: spokesman Richmond Rockson told TV3 that private firms would tackle billing, revenue collection and maintenance while the state keeps ownership, and that the sector costs the treasury about $1.4 billion a year. Cabinet approved the plan in April 2025. For Ghanaian families in Houston sending money home for light bills, the argument that matters is the one workers raised in Wa \u2014 whether private operation raises what households pay."
+   ],
+   "src": "Reporting summarized from Ghana Guardian and Naira Energies, Dec. 18-19, 2026.",
+   "url": "https://ghanaguardian.com/vra-and-nedco-workers-protest-planned-private-sector-takeover-of-electricity-distribution/",
+   "audio": "https://audio.yeepost.com/ghanapowerworkersprotest.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanapowerworkersprotest.mp3"
+  },
   "congouranium7days": {
    "time": "1:00 AM CST",
    "stamp": "Dec 19, 2026 \u00b7 1:00 AM CST",
@@ -51632,6 +51757,11 @@
  },
  "lists": {
   "top": [
+   "kinshasa67carrefours",
+   "harvardforeignstudentsmoot",
+   "houstongreenspointrobbery",
+   "eacopdec20pumping",
+   "ghanapowerworkersprotest",
    "congouranium7days",
    "congoebola13392tedros",
    "houstonmotelspanishtrail",
@@ -53560,6 +53690,7 @@
    "scotus"
   ],
   "politics": [
+   "harvardforeignstudentsmoot",
    "trumpkoreatroops90b",
    "irandcscramble",
    "vandykeverdict400k",
@@ -53941,6 +54072,8 @@
    "envoys"
   ],
   "business": [
+   "ghanapowerworkersprotest",
+   "eacopdec20pumping",
    "congouranium7days",
    "iranfujairahoil60",
    "congofmi771ebola",
@@ -54257,6 +54390,7 @@
    "ford"
   ],
   "houston": [
+   "houstongreenspointrobbery",
    "houstonmotelspanishtrail",
    "houstonteenaldinebender",
    "icechristmashoustonpush",
@@ -54582,6 +54716,7 @@
    "foofighters"
   ],
   "world": [
+   "kinshasa67carrefours",
    "congoebola13392tedros",
    "ghanamahamaunassent",
    "ghanacrash20asitey",
@@ -57507,6 +57642,11 @@
   "houstonmotelspanishtrail": 1,
   "trumpkoreatroops90b": 1,
   "eileenguliang111k": 1,
-  "rocketsgrizzlies131104": 1
+  "rocketsgrizzlies131104": 1,
+  "kinshasa67carrefours": 1,
+  "harvardforeignstudentsmoot": 1,
+  "houstongreenspointrobbery": 1,
+  "eacopdec20pumping": 1,
+  "ghanapowerworkersprotest": 1
  }
 }
