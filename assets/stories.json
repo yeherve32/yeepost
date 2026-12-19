@@ -1,5 +1,205 @@
 {
  "articles": {
+  "beninafrodescendant100": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Cotonou",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 CITIZENSHIP",
+   "title": "$100 and a Three-Year Certificate: Benin's Door Home, and the Doors That Are Not Open",
+   "dek": "A citizenship-pathways guide checked Saturday maps Benin's live Afro-descendant law against Ghana's paused route, Congo's exclusive nationality and the offers the diaspora should not pay for.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Congress_palace_in_Cotonou%2C_Benin.JPG/960px-Congress_palace_in_Cotonou%2C_Benin.JPG",
+   "alt": "Congress Palace in Cotonou, Benin (file photograph)",
+   "cap": "Congress Palace, Cotonou, Benin (file photograph). Photo: Sophie Graubert, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "COTONOU \u2014 Benin's Afro-descendant citizenship route is live, costs $100 on the My Afro Origins platform, and gives descendants of deported sub-Saharan Africans who hold a non-African nationality a three-year certificate, then registration in Benin, with full rights after two years of residence, according to a citizenship-pathways guide checked on Saturday, December 19. Holding a sub-Saharan African nationality may exclude an applicant, the guide warns \u2014 a detail that matters in Houston, where many families hold exactly that second passport.",
+    "The same map separates real doors from painted ones. Ghana's Right of Abode is permanent residence for people of African descent, with the right to work without a separate permit, but it is not citizenship, and Ghana's diaspora citizenship route has been paused since February 2026. Ethiopia's Yellow Card lets people with an Ethiopian parent, grandparent or great-grandparent live, work and own property for five years, without dual nationality. For Congo, nationality remains one and exclusive: citizenship runs through a parent, a special diaspora status endorsed in January 2026 is not law and has no open portal, and the guide's advice is blunt \u2014 do not pay anyone for it.",
+    "The warnings extend to Guinea-Bissau's paused Decade of Return, Sierra Leone's discretionary DNA route with no published fee, and Botswana economic citizenship, which is not in force. The guide's order of operations is the practical lesson for diaspora families weighing a move: status first, then the job, then the shipping. A visitor visa is for looking, not working, and every route should be confirmed with the official source before money changes hands."
+   ],
+   "src": "Reporting summarized from Move Back to Africa's citizenship-pathways guide, checked Dec. 19, 2026, citing official sources including benin.bj.",
+   "url": "https://movebacktoafrica.com/guides/citizenship-pathways-africa.html",
+   "audio": "https://audio.yeepost.com/beninafrodescendant100.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/beninafrodescendant100.mp3"
+  },
+  "malawipassportbacklog2023": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lilongwe",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 PASSPORTS",
+   "title": "Files From 2023, First Come First Served: Malawi Works Through Its Passport Backlog",
+   "dek": "Processing now runs daily under a strict queue, officers in Johannesburg are dispatching finished books to the diaspora, and London and Washington are next in line for the same service.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/MALAWI_ENTRY_STAMP.JPG/960px-MALAWI_ENTRY_STAMP.JPG",
+   "alt": "A Malawi entry stamp in a passport (file photograph)",
+   "cap": "A Malawi entry stamp (file photograph). Photo: FinedonRes, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LILONGWE \u2014 Malawi's Department of Immigration and Citizenship Services is working through a backlog of passport applications from 2023, 2024 and 2025, national spokesperson Pasqually Zulu told Malawi24 on Thursday, in reporting published Saturday, December 19. Processing runs daily after Homeland Security Minister Ken Zikhale Ng'oma ordered a strict first-come, first-served queue at every regional passport office.",
+    "For the diaspora, the operational change is in Johannesburg: officers at the Malawi Consulate there are sending out finished passports and clearing outstanding diaspora files, a Standard Bank payment gateway for the pilot is complete, and biometrics are planned once it goes live, so applicants in South Africa should be able to complete the steps without sending relatives home just to pay fees or travelling to Lilongwe. London is next for similar services, with Washington and Harare also earmarked. At home, new centres are planned for Karonga, a VIP service in Blantyre, and offices in Salima, Thyolo, Mzimba and Kasungu.",
+    "The department repeated that gazetted fees must be paid through the FDH Bank facility inside immigration offices, and that offering or paying bribes is an offence under the Corrupt Practices Act. For Malawian families in Houston waiting on documents that decide travel, work and funerals at home, the queue discipline is the news: three years of files, one order, and a Washington service now named in the plan rather than wished for."
+   ],
+   "src": "Reporting summarized from Zaku Malawi, Dec. 19, 2026, citing Malawi24.",
+   "url": "https://www.zakumalawi.com/news/immigration-passport-backlog-fifo-johannesburg-19-december-2026/",
+   "audio": "https://audio.yeepost.com/malawipassportbacklog2023.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/malawipassportbacklog2023.mp3"
+  },
+  "ghanachildid2027": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 GHANA",
+   "title": "A Number From Birth: Ghana Prepares Ghana Card Registration for Children Under Six",
+   "dek": "More than 200 newborns were registered in this month's test linking birth registration to the national identity system, ahead of a nationwide rollout planned for 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/A%26B_Cluster_Schools_Accra_opening_children_B002.jpg/960px-A%26B_Cluster_Schools_Accra_opening_children_B002.jpg",
+   "alt": "Children at a school opening in Accra, Ghana (file photograph)",
+   "cap": "Children at a school opening in Accra (file photograph). Photo: official photographer of USAID in Africa/Ghana, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana plans to register children from birth to age five for Ghana Card identification numbers in 2027, CrispNG reported on Saturday, December 19, in its Africa evening wrap, citing MyJoyOnline. The National Identification Authority wants to connect birth registration with the national identity system so children can receive numbers from birth.",
+    "Technical problems disrupted an earlier pilot in 2024. This month, officials worked with the Births and Deaths Registry in the North-East Region to test a birth notification feature on the Ghana Health Service's electronic platform, and the authority said officials registered more than 200 newborns during testing ahead of the nationwide exercise.",
+    "For Ghanaian families in Houston, a number from birth is paperwork that travels: it is the identity record a child born in Accra will carry into school, health care, a passport application and, one day, the consulate queue abroad. The test's 200 newborns are small against a national rollout, but they are the proof the link between the maternity ward and the identity system can hold before 2027 asks it to hold everywhere."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening wrap, Dec. 19, 2026, citing MyJoyOnline.",
+   "url": "https://crispng.com/africa-evening-wrap-december-19-2026/",
+   "audio": "https://audio.yeepost.com/ghanachildid2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanachildid2027.mp3"
+  },
+  "hainanvisafreeafrica": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Haikou",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TRAVEL",
+   "title": "Thirty Days Without a Visa: China Opens Hainan to Tanzania, Tunisia and Zambia",
+   "dek": "The expanded entry scheme took effect Friday and now covers 81 countries \u2014 but the exemption stops at Hainan's shore and does not authorise onward travel in China.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/A330-243_of_Hainan_Airlines_at_Haikou_Meilan_Airport_20220620.jpg/960px-A330-243_of_Hainan_Airlines_at_Haikou_Meilan_Airport_20220620.jpg",
+   "alt": "A Hainan Airlines aircraft at Haikou Meilan Airport (file photograph)",
+   "cap": "A Hainan Airlines aircraft at Haikou Meilan Airport (file photograph). Photo: Tyg728, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HAIKOU \u2014 Travellers from Tanzania, Tunisia and Zambia can now visit China's Hainan province for up to 30 days without a visa under an expanded entry scheme that took effect on Friday, December 18, CrispNG reported on Saturday, December 19, citing The EastAfrican. China's National Immigration Administration added 20 countries to the Hainan programme, bringing the total to 81; for Tanzanians, the change covers holders of ordinary passports.",
+    "The geographical limit matters for anyone planning a longer itinerary: the exemption applies to Hainan and does not in itself authorise onward travel elsewhere in China. Hainan is an island province in the South China Sea, marketed for tourism and medical travel, and the visa-free entry is a door to the island, not to the mainland's factory cities and trade fairs.",
+    "For African traders and families who route business through China, the distinction is the whole story: three more African passports gained a 30-day island, in the same December when routes west demand more money and more salary. Read the fine print before booking \u2014 the stamp that admits you to Haikou is not a ticket to Guangzhou."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening wrap, Dec. 19, 2026, citing The EastAfrican.",
+   "url": "https://crispng.com/africa-evening-wrap-december-19-2026/",
+   "audio": "https://audio.yeepost.com/hainanvisafreeafrica.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/hainanvisafreeafrica.mp3"
+  },
+  "davidobig3tourpeace": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Back to Square One': Davido on Why Peace With Wizkid Keeps Breaking \u2014 and the Big 3 Tour That Exists Only as an Idea",
+   "dek": "On the Off Air Show, Davido said truces collapse when people around the artists stir things up, then imagined a joint tour with Wizkid and Burna Boy that no one has announced.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Davido_Performance_in_Tanzania.jpg/960px-Davido_Performance_in_Tanzania.jpg",
+   "alt": "Davido performing in Tanzania (file photograph)",
+   "cap": "Davido performing in Tanzania (file photograph). Photo: Rasheedhrasheed, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAGOS \u2014 Davido has explained why lasting peace with Wizkid keeps falling apart: the two reconcile, stay cordial for a while, and then a provocative remark from someone around them takes everything back to square one, Trend Naija and other Nigerian outlets reported on Saturday, December 19, from his appearance on the Off Air Show. He urged musicians to be careful about fuelling unnecessary rivalries, warning that when everybody has money and popularity, the situation can become dangerous.",
+    "The same conversation produced the week's biggest Afrobeats what-if. If the Big 3 \u2014 Davido, Wizkid and Burna Boy \u2014 ever did a joint tour, he said, it would make a lot of money, create jobs, and stand as a legacy moment no tour in history would touch. No tour has been announced, and no reply from Wizkid or Burna Boy was reported; the idea answers veteran singer 2Baba's recent suggestion that the three put their differences aside.",
+    "The comments land in the middle of Davido's Oriad\u00e9 residency in Lagos, with Tanzanian stars Diamond Platnumz and Zuchu in town as his guests. For Houston's Nigerian listeners, the interview names the machinery behind every December headline: the artists make peace in private, the entourages and fan armies reopen the war in public, and the tour that would settle the argument by selling out stadiums together remains exactly what Davido called it \u2014 an if."
+   ],
+   "src": "Reporting summarized from Trend Naija, Dec. 19, 2026, and Nigerian reporting of the Off Air Show episode.",
+   "url": "https://trendnaija.com/gist/davido-explains-why-rivalries-resurface/",
+   "audio": "https://audio.yeepost.com/davidobig3tourpeace.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidobig3tourpeace.mp3"
+  },
+  "houstonrailcrossingcrash": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "local",
+   "kicker": "HOUSTON & TEXAS",
+   "title": "A Rollover on the Tracks: Multi-Car Crash Closes the Spring Cypress Railroad Crossing",
+   "dek": "One person was taken to hospital after the Saturday crash at Spring Cypress and Old Louetta Roads, east of SH-249; Union Pacific has been notified and drivers are asked to reroute.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bay_Line_Business_84_crossing_in_Dothan.jpg/960px-Bay_Line_Business_84_crossing_in_Dothan.jpg",
+   "alt": "A railroad crossing (file photograph)",
+   "cap": "A railroad crossing (file photograph, not the Houston scene). Photo: The Bushranger, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 A railroad crossing in northwest Harris County was blocked off on Saturday, December 19, after a reported multi-car crash sent one person to hospital, FOX 26 Houston reported. The crash was reported at the crossing on Spring Cypress and Old Louetta Roads, just east of SH-249.",
+    "The Klein Fire Department said the crash involved multiple vehicles and a rollover on the crossing itself. Union Pacific has been notified about the scene, and drivers in the area are asked to find another route until the crossing reopens. There was no update on the hospitalized person's condition and no details on what led up to the crash or when the crossing would reopen.",
+    "For northwest Houston families running Saturday errands in the last full weekend before Christmas, the practical instruction is simple: avoid Spring Cypress at Old Louetta and expect the detour to hold until the vehicles are cleared from the tracks. YEE Post will update this story when officials release the condition of the person taken to hospital."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 19, 2026.",
+   "url": "https://fox26houston.com/news/spring-cypress-louetta-traffic-crash-december-2026",
+   "audio": "https://audio.yeepost.com/houstonrailcrossingcrash.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonrailcrossingcrash.mp3"
+  },
+  "franceprotests73000": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Paris",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 FRANCE",
+   "title": "73,000 in the Streets, 370 Arrested: Bans and Police Lines Thin France's Saturday Protests",
+   "dek": "CNN reports low turnout under gathering bans a day after the government forced through its 2027 budget \u2014 the last of Macron's presidency before the 2027 elections.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/GJ_%2832170206268%29.jpg/960px-GJ_%2832170206268%29.jpg",
+   "alt": "Yellow Vest protesters in France (file photograph)",
+   "cap": "Yellow Vest protesters in France (file photograph). Photo: LNicollet, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "PARIS \u2014 Protests across France began on Saturday, December 19, with low turnout amid a heavy police presence and widespread restrictions on gathering in city centers, CNN reported. Law enforcement answered unplanned gatherings with tear gas and water cannon, retailers in Paris boarded up shops on one of the busiest weekends of the year, and the interior ministry said police arrested 370 people, including 44 in Paris, by Saturday afternoon \u2014 far fewer than during the October rioting.",
+    "About 73,000 people protested nationwide by early Saturday evening, the ministry said, against hundreds of thousands in late October and early November. The Yellow Vests, rallying against the cost of living under the slogan No\u00ebl pour tous et toutes, said around 1,500 gatherings including more than 500 protests were planned; unions demanded higher wages and pensions, and student groups pressed for university places and education funding. Around 70,000 police and gendarmes were set to be deployed through Sunday, Interior Minister Laurent Nu\u00f1ez said.",
+    "The demonstrations came a day after the government passed its 2027 budget by using a constitutional tool to force legislation through parliament, surviving no-confidence votes to enact the last budget of Emmanuel Macron's presidency before the 2027 elections. For Congolese and African families in France \u2014 and in Houston, watching relatives there \u2014 the argument is the household one: wages, pensions, school places and the price of Christmas, now policed street by street."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 19, 2026.",
+   "url": "https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/franceprotests73000.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/franceprotests73000.mp3"
+  },
+  "wilsonadebayobaby": {
+   "time": "2:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 2:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Las Vegas",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 SPORT",
+   "title": "'I Can Create Life and Still Dominate': A'ja Wilson and Bam Adebayo Are Expecting Their First Child",
+   "dek": "The five-time WNBA MVP and the Miami Heat star, together since the Tokyo Olympics and engaged this year, announced the pregnancy Saturday; the baby is due early next year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/A%27ja_Wilson.jpg/960px-A%27ja_Wilson.jpg",
+   "alt": "A'ja Wilson (file photograph)",
+   "cap": "A'ja Wilson (file photograph). Photo: Lorie Shaull, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAS VEGAS \u2014 A'ja Wilson and Bam Adebayo are expecting their first child, CNN reported on Saturday, December 19. The five-time WNBA Most Valuable Player from the Las Vegas Aces and the Miami Heat star have been together since becoming close at the Tokyo Olympics in 2021 and got engaged earlier this year; the baby is due early next year, and the couple have not revealed a precise timetable or whether they are having a boy or a girl.",
+    "Wilson told Vogue, which published the announcement, that the journey has been uneventful and blessed, adding that as a woman she can create life and still be herself and dominate in her field. Adebayo told the Associated Press he is worried, nervous, scared and excited in the best possible way as he prepares to become a first-time father, and that he just needs everyone healthy.",
+    "Both are two-time Olympic gold medalists and six-time All-Defensive selections; she is an eight-time WNBA All-Star and three-time league champion, he a three-time NBA All-Star. Wilson has not said when she plans to return to the court, with the WNBA season beginning in May. For Houston's basketball families, the announcement is a December gift with a familiar lesson inside it: the most dominant player in her sport, insisting motherhood and mastery are not a choice."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 19, 2026, citing Vogue and the Associated Press.",
+   "url": "https://www.cnn.com/2026/12/19/sport/wilson-adebayo-first-child-nba-wnba?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/wilsonadebayobaby.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/wilsonadebayobaby.mp3"
+  },
   "monusco2845year": {
    "time": "1:00 PM CST",
    "stamp": "Dec 19, 2026 \u00b7 1:00 PM CST",
@@ -53411,6 +53611,14 @@
  },
  "lists": {
   "top": [
+   "beninafrodescendant100",
+   "malawipassportbacklog2023",
+   "ghanachildid2027",
+   "hainanvisafreeafrica",
+   "davidobig3tourpeace",
+   "houstonrailcrossingcrash",
+   "franceprotests73000",
+   "wilsonadebayobaby",
    "monusco2845year",
    "somalirefugees4400",
    "sanantonioabolishice",
@@ -56461,6 +56669,11 @@
    "foofighters"
   ],
   "world": [
+   "franceprotests73000",
+   "hainanvisafreeafrica",
+   "ghanachildid2027",
+   "malawipassportbacklog2023",
+   "beninafrodescendant100",
    "ecowasidmobility2027",
    "monusco2845year",
    "ghanaevisaonlysite",
@@ -57235,6 +57448,8 @@
    "rtxspark"
   ],
   "culture": [
+   "wilsonadebayobaby",
+   "davidobig3tourpeace",
    "dunesday380m",
    "kizzdecemberbacklash",
    "toyemokoleomahlay",
@@ -57481,6 +57696,7 @@
    "dilleygiftboxes"
   ],
   "local": [
+   "houstonrailcrossingcrash",
    "sanantonioabolishice"
   ]
  },
@@ -59501,6 +59717,14 @@
   "ecowasidmobility2027": 1,
   "cashappsong964m": 1,
   "kizzdecemberbacklash": 1,
-  "dunesday380m": 1
+  "dunesday380m": 1,
+  "beninafrodescendant100": 1,
+  "malawipassportbacklog2023": 1,
+  "ghanachildid2027": 1,
+  "hainanvisafreeafrica": 1,
+  "davidobig3tourpeace": 1,
+  "houstonrailcrossingcrash": 1,
+  "franceprotests73000": 1,
+  "wilsonadebayobaby": 1
  }
 }
