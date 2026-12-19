@@ -1,5 +1,155 @@
 {
  "articles": {
+  "kalamuescapeholiday": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA",
+   "title": "After the Kalamu Escape, Three Officers Face a Military Judge \u2014 and Kinshasa Promises Holiday Security",
+   "dek": "The Interior Ministry told the Council of Ministers a crisis meeting followed the escape from the Kalamu prosecutor's cell, three Funa officers will be tried in flagrance, and police deployments are being reinforced for the year-end festivities.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Local_Police_Station_on_the_Side_Walks_of_Ave_Wagenia%2C_KInshasa-_DRC.jpg/960px-Local_Police_Station_on_the_Side_Walks_of_Ave_Wagenia%2C_KInshasa-_DRC.jpg",
+   "alt": "A local police station on Avenue Wagenia in Kinshasa (file photograph)",
+   "cap": "A local police station on Avenue Wagenia in Kinshasa (file photograph). Photo: Rahul Tilak, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 The Congolese government is tightening security after detainees escaped from the cell of the Kalamu prosecutor's office in Kinshasa, Le Potentiel reported on Saturday, December 19, summarising the Interior Ministry's presentation to the Council of Ministers. The Vice-Prime Minister for the Interior said a crisis meeting was convened with senior officials of the Congolese National Police (PNC) to shed light on the incident and establish responsibilities.",
+    "Three officers from the Funa urban commissariat will be brought in flagrance proceedings before the senior military auditor at the Kinshasa-Gombe Military Court, the ministry said. It also announced reinforced police arrangements to secure the year-end festivities across the whole national territory \u2014 the season when Kinshasa's streets, markets and churches fill and when families in Houston call home most. The same presentation noted the launch of the population-identification file: the National Office for Population Identification (ONIP), after a December 17 working session with the electoral commission CENI, will pilot registration in five Kinshasa communes \u2014 Ngiri-Ngiri, Masina, Lemba, Ngaliema and Gombe \u2014 before extending it across the capital.",
+    "The ministry's account also carried the disasters behind the headlines: a five-storey building collapse in Bukavu that killed 22 people and injured 15, a tanker fire on the Matadi road in Kinshasa, and rain damage in Kwilu and Tanganyika. For Congolese abroad, Saturday's report is the state describing itself in one sitting \u2014 a cell that could not hold its detainees, officers sent before a judge, an identity file finally starting, and a promise that the holidays will be policed. YEE Post will watch whether the flagrance trial happens and whether the five-commune pilot actually registers anyone."
+   ],
+   "src": "Reporting summarized from Le Potentiel, Dec. 19, 2026, on the Interior Ministry's Council of Ministers presentation.",
+   "url": "https://lepotentiel.cd/2026/12/19/rdc-le-gouvernement-renforce-les-mesures-securitaires-apres-les-evasions-de-kalamu/",
+   "audio": "https://audio.yeepost.com/kalamuescapeholiday.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kalamuescapeholiday.mp3"
+  },
+  "franceyellowvests70k": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Paris",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 FRANCE",
+   "title": "70,000 Police for the Saturday Before Christmas: France Braces for Yellow Vest Protests",
+   "dek": "The Yellow Vests say about 1,500 gatherings, including more than 500 protests, are planned nationwide Saturday under the slogan 'Christmas for everyone'; retailers fear disruption on one of the busiest shopping weekends of the year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/All_ages_are_joining_the_yellow_vest_protest.jpg/960px-All_ages_are_joining_the_yellow_vest_protest.jpg",
+   "alt": "People of all ages joining a Yellow Vest protest in France (file photograph)",
+   "cap": "People of all ages joining a Yellow Vest protest in France (file photograph). Photo: Lisa Bryant/VOA, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "PARIS \u2014 France is preparing for another round of nationwide protests on Saturday, December 19, with thousands of police deployed amid fears the unrest could hit one of the busiest shopping weekends of the year, CNN reported. The Yellow Vests, the grassroots movement rallying against high living costs under the slogan 'No\u00ebl pour tous et toutes' \u2014 Christmas for everyone \u2014 said around 1,500 gatherings, including more than 500 protests, are planned nationwide on Saturday.",
+    "About 70,000 police officers and French military personnel known as gendarmes are set to be deployed, Interior Minister Laurent Nu\u00f1ez said on Thursday, with armored vehicles, water cannons, drones and helicopters among the assets, and deployments expected to stretch into Sunday. Retailers are anticipating disruption on what Commerce Minister Serge Papin called the most important day of the year for many shop owners, the weekend before the Christmas holiday.",
+    "For the Congolese and African diaspora in France \u2014 and the families in Houston watching them \u2014 a Saturday of protests is not an abstraction: it is the RER not running, the shop shuttered, the shift cancelled, and the same cost-of-living argument that put the Yellow Vests on the roundabouts in the first place. CNN reported the preparations, not the outcome. YEE Post will report what actually happens on the streets today, and will not call a planned protest a riot before it is one."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 19, 2026.",
+   "url": "https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/franceyellowvests70k.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/franceyellowvests70k.mp3"
+  },
+  "ghanabudget421bn": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "DIASPORA HUB \u00b7 BUSINESS",
+   "title": "GH\u00a2421.18 Billion for 2027: Ghana's Parliament Passes the Appropriation Bill by Voice Vote",
+   "dek": "Finance Minister Cassiel Ato Forson put primary expenditure at GH\u00a2314 billion against projected revenue of GH\u00a2323.4 billion; the bill, passed Friday evening without amendments, takes effect January 1 after presidential assent.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ghana_Job_600.jpg/960px-Ghana_Job_600.jpg",
+   "alt": "The Job 600 building, offices of Ghana's Parliament in Accra (file photograph)",
+   "cap": "The Job 600 building, offices of Ghana's Parliament in Accra (file photograph). Photo: Fkoku, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's Parliament has approved GH\u00a2421.18 billion in public funding for government operations in the 2027 financial year, the Ghana News Agency reported on Saturday, December 19, after the Appropriation Bill, 2026 passed on Friday evening. The bill permits withdrawal of GH\u00a2421,177,508,984 from the Consolidated Fund and other public funds for the year ending December 31, 2027. It passed by voice vote, with all five clauses and four schedules adopted without amendments, and becomes the Appropriation Act after presidential assent, taking effect January 1, 2027.",
+    "Moving the motion, Finance Minister Dr. Cassiel Ato Forson said primary expenditure for 2027 is expected to reach GH\u00a2314 billion, excluding interest payments, against projected revenue and grants of GH\u00a2323.4 billion \u2014 enough, he said, for a primary surplus of 0.5 percent of GDP. The approved total is about GH\u00a264.07 billion, or 17.9 percent, higher than the GH\u00a2357.11 billion authorised for 2026. The 2027 budget, presented November 12, is titled 'The New Economy: New Ghana, Jobs and Prosperity.'",
+    "For Ghanaians in Houston sending money home, the appropriation is the ceiling under everything they argue about: salaries, roads, hospitals and debt service all draw from the same GH\u00a2421.18 billion. The vote authorises spending; it does not prove the revenue will arrive or that a cedi reaches a clinic in Tamale. YEE Post will judge this budget the way families do \u2014 by what is built and paid in 2027, not by what was authorised on a Friday night in December."
+   ],
+   "src": "Reporting summarized from Ghana News Agency via Ghana Guardian, Dec. 19, 2026.",
+   "url": "https://ghanaguardian.com/ghana-parliament-approves-ghs421-18bn-budget-for-2027-2/",
+   "audio": "https://audio.yeepost.com/ghanabudget421bn.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghanabudget421bn.mp3"
+  },
+  "equity25million": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 BANKING",
+   "title": "25,008,232 Customers, 17 Days Early: Equity Group Crosses Its 2026 Target Across Six Countries",
+   "dek": "Kenya holds 14.63 million of the customers, Uganda 2.48 million, and the rest are in Tanzania, Rwanda, DR Congo and South Sudan; deposits stand at KSh1.65 trillion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Downtown_Nairobi_by_night.jpg/960px-Downtown_Nairobi_by_night.jpg",
+   "alt": "Downtown Nairobi, Kenya, at night (file photograph)",
+   "cap": "Downtown Nairobi, Kenya, at night (file photograph). Photo: Egotieno, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "NAIROBI \u2014 Equity Group Holdings has surpassed 25 million customers, reaching its 2026 target 17 days ahead of schedule, the Kenyan banking group announced on December 18. It counted 25,008,232 customers as of December 14, 2026. Kenya accounts for 14,633,145 of them, or 58.5 percent; Uganda holds 2,484,839, about one in ten; and the rest are spread across Tanzania, Rwanda, the Democratic Republic of Congo and South Sudan.",
+    "The group reported total deposits of KSh1.650 trillion and gross advances of KSh1.083 trillion. Its new Equity Mobile Money Africa service, EMMA, launched in Rwanda, attracted 81,000 accounts within two weeks. Managing Director and CEO Dr. James Mwangi called the milestone 'a powerful demonstration of the trust and confidence that our customers continue to place in us,' and the group has set a longer ambition of 100 million customers by 2030.",
+    "For the diaspora, the number that matters in this story is the map: a Kenyan bank now holds accounts for families in Kinshasa's country as well as Nairobi's, and the growth is coming through phones, not branches. Remittances, school fees and business payments across East and Central Africa increasingly move on rails like these. Twenty-five million customers is a bank's milestone; whether the Congolese customer in that count gets a cheaper transfer home is the test YEE Post cares about."
+   ],
+   "src": "Reporting summarized from Equity Group Holdings announcement, Dec. 18, 2026, via Pan African News Media, Dec. 19, 2026.",
+   "url": "https://www.panafricanewsmedia.com/news/equity-group-passes-25-million-customers-in-six-african-countries-998db7/",
+   "audio": "https://audio.yeepost.com/equity25million.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/equity25million.mp3"
+  },
+  "sanbs3daysblood": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Johannesburg",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 HEALTH",
+   "title": "Three Days of Blood Left: South Africa's Blood Service Asks Donors to Give Before They Travel",
+   "dek": "Hospitals are using about 4,000 units a day while collections fall short of the 3,500-unit daily target; KwaZulu-Natal, the Eastern Cape, Limpopo, North West and northern Gauteng are hardest hit, and group O is most needed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/2024-02-20_Blood_donation_in_Stadthalle_Tauberbischofsheim_01.jpg/960px-2024-02-20_Blood_donation_in_Stadthalle_Tauberbischofsheim_01.jpg",
+   "alt": "A blood donation session (file photograph)",
+   "cap": "A blood donation session in Tauberbischofsheim, Germany (file photograph). Photo: Triplec85, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "JOHANNESBURG \u2014 The South African National Blood Service (SANBS) has warned of a critical shortage as hospital demand rises ahead of the festive season, Channel Africa reported on Saturday, December 19. The country currently has only three days' blood supply, well below the required eight days. Spokesperson Sifiso Khoza said the service is issuing about 4,000 units a day to public and private hospitals while collecting fewer than its daily target of 3,500 units.",
+    "'We aim to collect 3,500 units of blood every single day. But unfortunately, that has not been happening,' Khoza said. 'As things stand, we are on three days cover, which means that if no one had to come forward and donate within the next three days, we would be out of stock.' KwaZulu-Natal, the Eastern Cape, Limpopo, North West and northern Gauteng are among the most affected areas, and the service made a particular appeal to people with blood group O to donate before travelling for the holidays.",
+    "December is when South Africans go home \u2014 and when donations fall while road crashes and hospital demand rise. For diaspora families with relatives driving the N3 or the N1 this week, the appeal is personal: the blood that saves a stranger in Durban may be needed by your own family in Polokwane. Three days of cover is not a statistic. It is a countdown, and the only way it stops is people walking into a donor centre before they pack the car."
+   ],
+   "src": "Reporting summarized from Channel Africa (SABC), Dec. 19, 2026.",
+   "url": "https://www.channelafrica.co.za/channelafrica/news/sanbs-issues-urgent-appeal-as-blood-stocks-fall-below-target/",
+   "audio": "https://audio.yeepost.com/sanbs3daysblood.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/sanbs3daysblood.mp3"
+  },
+  "bolgatangaairport24": {
+   "time": "9:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Bolgatanga",
+   "cat": "business",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TRAVEL",
+   "title": "24 Months, a 2,200-Metre Runway, 100,000 Passengers a Year: Mahama Breaks Ground at Bolgatanga",
+   "dek": "The Upper East Regional Airport at Sumbrungu is to be built by Ghanaian contractor Mawums for Ghana Airports Company; Mahama also gave a taskforce 24 months to revive Ghana Airways alongside it.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Assistant_Secretary_Thomas-Greenfield_Poses_for_a_Photo_With_Ghana%27s_President_Dramani_Mahama.jpg/960px-Assistant_Secretary_Thomas-Greenfield_Poses_for_a_Photo_With_Ghana%27s_President_Dramani_Mahama.jpg",
+   "alt": "Ghana's President John Dramani Mahama with U.S. Assistant Secretary Linda Thomas-Greenfield (file photograph)",
+   "cap": "Ghana's President John Dramani Mahama with U.S. Assistant Secretary Linda Thomas-Greenfield (file photograph). Photo: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "BOLGATANGA, Ghana \u2014 President John Dramani Mahama broke ground on December 16 for the Upper East Regional Airport at Sumbrungu, near Bolgatanga, setting a 24-month completion target, Ghana's Information Services Department and MyJoyOnline reported. The design carries a 2,200-metre runway able to take jet aircraft, runway lighting for night operations, a control tower and navigation systems, a 1,500-square-metre terminal, and initial capacity for 100,000 passengers a year, with room to expand.",
+    "Ghanaian contractor Mawums Limited is building the airport for Ghana Airports Company Limited, which Mahama said is carrying the regional airport projects on its own balance sheet; the contract cost has not been disclosed. Traditional authorities at Sumbrungu-Kulbia gave the land. Mahama also revealed that a dedicated taskforce has 24 months to revive the defunct national carrier Ghana Airways, aiming to resume commercial operations alongside the airport's completion \u2014 Ghana has had no national carrier since Ghana Airways folded in 2004, and the 2027 budget set aside GH\u00a269 million for preparatory work.",
+    "Bolgatanga is the second of three planned regional airports to reach groundbreaking, after the Bono Regional Airport at Nsoatre on December 4, with Wa still to come. For Upper East families in Houston, the promise is a journey home that no longer ends with the long road from Tamale \u2014 and cargo space to fly Pwalugu produce to southern markets. A sod-cutting is not a runway. YEE Post will count this project when the first scheduled flight lands at Sumbrungu, and will keep asking what it cost until Accra says."
+   ],
+   "src": "Reporting summarized from Ghana Information Services Department and MyJoyOnline via Okay News, Dec. 16-19, 2026.",
+   "url": "https://www.okaynews.com/ghana-bolgatanga-airport-groundbreaking-24-months/",
+   "audio": "https://audio.yeepost.com/bolgatangaairport24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bolgatangaairport24.mp3"
+  },
   "houstonblackhome11300": {
    "time": "8:00 AM CST",
    "stamp": "Dec 19, 2026 \u00b7 8:00 AM CST",
@@ -52636,6 +52786,12 @@
  },
  "lists": {
   "top": [
+   "kalamuescapeholiday",
+   "franceyellowvests70k",
+   "ghanabudget421bn",
+   "equity25million",
+   "sanbs3daysblood",
+   "bolgatangaairport24",
    "houstonblackhome11300",
    "lampedusa18bodies",
    "congoamfrdcbourse",
@@ -54988,6 +55144,9 @@
    "envoys"
   ],
   "business": [
+   "bolgatangaairport24",
+   "equity25million",
+   "ghanabudget421bn",
    "congoamfrdcbourse",
    "lagostech900",
    "suminwa13500mw",
@@ -55644,6 +55803,9 @@
    "foofighters"
   ],
   "world": [
+   "sanbs3daysblood",
+   "franceyellowvests70k",
+   "kalamuescapeholiday",
    "afrobarometer45emigrate",
    "lampedusa18bodies",
    "kenyancoins58m",
@@ -58631,6 +58793,12 @@
   "congoamfrdcbourse": 1,
   "afrobarometer45emigrate": 1,
   "galvestonsalazardies": 1,
-  "toyemokoleomahlay": 1
+  "toyemokoleomahlay": 1,
+  "kalamuescapeholiday": 1,
+  "franceyellowvests70k": 1,
+  "ghanabudget421bn": 1,
+  "equity25million": 1,
+  "sanbs3daysblood": 1,
+  "bolgatangaairport24": 1
  }
 }
