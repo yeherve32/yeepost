@@ -1,5 +1,155 @@
 {
  "articles": {
+  "paxtonhoustonicevenue": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 DIASPORA PRACTICAL",
+   "title": "Paxton's Fight to Force Houston Police to Work With ICE Looks Dead After a Judge Moves the Case Home",
+   "dek": "A Fort Bend County judge transferred the attorney general's lawsuit against Houston to Harris County, the transfer certificate was filed Friday, and a Democratic attorney general takes over in two weeks.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/AmericaFest_2025_-_Ken_Paxton_01.jpg/960px-AmericaFest_2025_-_Ken_Paxton_01.jpg",
+   "alt": "Texas Attorney General Ken Paxton speaking",
+   "cap": "Texas Attorney General Ken Paxton (file photograph, 2025). Photo: Xuthoria, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "HOUSTON \u2014 Texas Attorney General Ken Paxton's effort to force the Houston Police Department to cooperate with federal immigration agents appeared dead this week after a Fort Bend County judge transferred the state's lawsuit against Houston to Harris County, Houston Public Media reported Friday, December 18. Judge Mark Hanna granted the city's motion to change venue; the order was signed December 15 and the transfer certificate was filed Friday, with the Fort Bend docket now showing the case disposed there and a summary-judgment hearing set for December 18 canceled.",
+    "Paxton first sued in April, after city officials briefly curtailed HPD's cooperation with Immigration and Customs Enforcement before reversing course under pressure from state leaders. He argued the city's ordinance \u2014 barring officers from arresting or detaining anyone in the field solely on an ICE administrative warrant \u2014 violates Senate Bill 4, the 2017 state law against local policies that materially limit federal immigration enforcement. The transfer is a procedural ruling about place, not a ruling for either side on that law.",
+    "What makes the move look fatal is the calendar: Paxton leaves office on January 1, two weeks from now, and will be replaced by a Democrat, Houston Public Media noted. The state case is separate from the Justice Department's federal lawsuit against Houston, filed Wednesday over Mayor John Whitmire's November executive order limiting when officers may contact ICE \u2014 that case continues. For Houston's immigrant families, the practical picture this Friday is two lawsuits, one fading with its author and one just beginning, and a police department whose current orders still limit field cooperation with ICE."
+   ],
+   "src": "Reporting summarized from Houston Public Media, Dec. 18, 2026, and Fort Bend County court records reported the same day.",
+   "url": "https://houston-stories.com/ken-paxton-houston-ice-lawsuit-moves-harris-county/",
+   "audio": "https://audio.yeepost.com/paxtonhoustonicevenue.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/paxtonhoustonicevenue.mp3"
+  },
+  "congo2027budget58722": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 BUSINESS",
+   "title": "58,722.69 Billion Francs: Congo's Parliament Adopts a 2027 Budget Up 15.4 Percent",
+   "dek": "The finance law, adopted definitively on December 16, exceeds both the revised 2026 budget and the government's own draft \u2014 more than $25 billion to run the state next year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Immeuble_du_Gouvernement.jpg/960px-Immeuble_du_Gouvernement.jpg",
+   "alt": "The government building in Kinshasa",
+   "cap": "The government building in Kinshasa (file photograph). Photo: Kitangaza.1953, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 The Congolese Parliament adopted the 2027 state budget definitively on December 16, setting it at 58,722.69 billion Congolese francs \u2014 more than $25 billion \u2014 as the two chambers closed their September ordinary session, LePoint.cd and Tribune du Parlement reported. The figure is 15.4 percent above the revised 2026 budget and 3.2 percent above the draft the government itself had submitted.",
+    "The Senate had adopted the finance bill on December 14 with 32 recommendations to the executive, and the two chambers harmonized their positions in a joint committee before the final vote. The same session adopted the 2025 accounts, the law framing the Grand Inga hydroelectric complex, reform of the national road maintenance fund, and the harmonized military programming law for 2027\u20132030, alongside four financing agreements with the International Development Association totaling $625 million. The Senate's closing report counted 28 bills and proposals examined and adopted.",
+    "The budget fixes the state's revenue forecasts and spending ceiling for 2027 in a context the reporting names plainly: persistent insecurity in the east, infrastructure needs and the population's social expectations. For Congolese in Houston sending money home, a budget 15 percent larger is a promise whose value will be decided the usual way \u2014 not in the vote, but in whether salaries, roads and clinics in the provinces actually see it."
+   ],
+   "src": "Reporting summarized from LePoint.cd and Tribune du Parlement, Dec. 17\u201318, 2026.",
+   "url": "https://tribuneduparlement.net/2026/12/17/le-parlement-cloture-sa-session-de-septembre-marquee-par-ladoption-du-budget-2027-et-plusieurs-textes-majeurs/",
+   "audio": "https://audio.yeepost.com/congo2027budget58722.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congo2027budget58722.mp3"
+  },
+  "kinshasafuelholidays": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING",
+   "title": "Fuel Lines Before the Holidays: Kinshasa's Pumps Stutter as the Government Orders Night Deliveries and No Hoarding",
+   "dek": "Distribution disruptions were reported across the capital this week, days before the year-end celebrations \u2014 under exceptional measures running from December 14 to January 31.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Antalya%2C_Turkey_9_March_2022_-_Shel_Petrol_Station_Deli2Go.jpg/960px-Antalya%2C_Turkey_9_March_2022_-_Shel_Petrol_Station_Deli2Go.jpg",
+   "alt": "A petrol station forecourt",
+   "cap": "A petrol station forecourt (file photograph). Photo: Sharon Hahn Darlin, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "KINSHASA \u2014 Fuel distribution is being disrupted at several service stations in Kinshasa days before the year-end celebrations, Tribune Media Congo reported Friday, December 18, with supply problems signaled in the capital since December 16. The disruptions land in the most sensitive weeks of the Congolese calendar, when families travel, generators run and every queue at a pump becomes a rumor.",
+    "The government had moved before the lines formed. At a technical meeting on December 7, the Minister of State for Hydrocarbons gathered operators of the western zone's supply chain to secure availability through the critical end-of-year period and January 2027, and to fight the illicit practices blamed for tensions and queues. Exceptional measures in force from December 14 to January 31 require the SEP company to reinforce night delivery rotations, distribution companies to extend opening hours, and station managers are formally forbidden from retaining stock \u2014 with pump-level controls meant to stop fuel being drained toward the black market and cross-border trafficking. The ministry urged the population not to panic.",
+    "Whether the measures hold is now the test: the same reporting that describes the disruptions describes a system the authorities already knew was fragile. For Houston families wiring holiday money to Kinshasa this weekend, the fuel queue is part of the arithmetic \u2014 transport fares in the capital move with the pumps, and a Christmas transfer may be asked to cover a more expensive ride home."
+   ],
+   "src": "Reporting summarized from Tribune Media Congo and LePoint.cd, Dec. 17\u201318, 2026.",
+   "url": "https://lepoint.cd/hydrocarbures-mesures-exceptionnelles-carburant-zone-ouest-fetes-2026/",
+   "audio": "https://audio.yeepost.com/kinshasafuelholidays.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasafuelholidays.mp3"
+  },
+  "mali18chineserescued": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Bamako",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Mali",
+   "title": "Eighteen Chinese Miners Freed: Mali's Army Says a Special Operation Ended a Two-Day Kidnapping in the South",
+   "dek": "The workers were seized in simultaneous attacks on two Chinese-owned mining sites at B\u00e9r\u00e9ko and Zamana and rescued unharmed on Sunday, the military says \u2014 an account not independently verified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/10th_SFG_with_Mali_soldiers.jpg/960px-10th_SFG_with_Mali_soldiers.jpg",
+   "alt": "Malian soldiers during training",
+   "cap": "Malian soldiers during training (file photograph). Photo: Staff Sgt. Edward Braly, USAF, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "BAMAKO \u2014 Mali's military said it rescued 18 Chinese mining workers unharmed after they were abducted by an armed group in the country's south, the Associated Press reported. Military spokesperson Senior Colonel Bakary Bocar Ma\u00efga told the AP troops freed the workers on Sunday, two days after they were kidnapped in simultaneous attacks on two Chinese-owned mining sites in the southern Bougouni region; Colonel-Major Didier Demb\u00e9l\u00e9, commanding operations in the south, said on state television Wednesday night the attackers struck sites in B\u00e9r\u00e9ko and Zamana on Friday, December 11.",
+    "Demb\u00e9l\u00e9 said troops were mobilized to hit the kidnappers' position after investigations by special services and neighboring units, rescued all 18 workers, and recovered two Toyota Hilux trucks and semi-automatic weapons. The freed group was in good health after assessment by the army medical unit, the military said, and would be handed to the competent authorities for an inquiry. Ma\u00efga blamed 'terrorists' for the attacks; no group has claimed responsibility, and the army's account has not been independently confirmed.",
+    "Yanfolila district, in Mali's gold-producing south, has seen repeated attacks on mining sites and foreign workers. The rescue closes one kidnapping; it does not establish that the routes and mining areas around B\u00e9r\u00e9ko and Zamana are now secure \u2014 the question every operator, and every worker's family, will ask next."
+   ],
+   "src": "Reporting summarized from the Associated Press and AFP reporting of the Malian military's statements, Dec. 17\u201318, 2026.",
+   "url": "https://abc-news.co.uk/amp/International/wireStory/malian-army-rescued-18-chinese-mining-workers-abducted-139018080",
+   "audio": "https://audio.yeepost.com/mali18chineserescued.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mali18chineserescued.mp3"
+  },
+  "mozambiquecholera150": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Maputo",
+   "cat": "world",
+   "kicker": "World \u00b7 Africa \u00b7 Mozambique",
+   "title": "150 Cholera Patients Still in Hospital in Manica: Mozambique Counts 222 Cases in Three Months",
+   "dek": "Health official Fl\u00e1vio Roque links the infections in Sussundenga and Mossurize to contaminated water and food \u2014 and says no new cases have been reported since Tuesday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Close_to_Machipanda%2C_border_Mozambique_Zimbabwe.jpg/960px-Close_to_Machipanda%2C_border_Mozambique_Zimbabwe.jpg",
+   "alt": "Landscape near Machipanda, in Mozambique's Manica province",
+   "cap": "Near Machipanda, in Mozambique's Manica province (file photograph). Photo: Senorhorst Jahnsen, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "MAPUTO \u2014 Mozambique officials say 150 cholera patients remain in hospital in Manica province, CrispNG reported in its Africa evening wrap for Friday, December 18. Health official Fl\u00e1vio Roque told the Associated Press that 222 cases were confirmed over three months, identifying Sussundenga and Mossurize as the affected districts and linking infections to contaminated water and food.",
+    "No new cases had been reported since Tuesday, Roque said. The World Health Organization rates Africa's cholera risk as high, and the response in Manica includes water treatment, improved latrines and hygiene measures \u2014 the unglamorous infrastructure on which cholera outbreaks turn.",
+    "For a province that borders Zimbabwe and lives by road trade, the number to watch is not only the 150 still in hospital beds a week before Christmas, but whether the quiet since Tuesday holds through the holiday travel season, when movement between districts is at its busiest."
+   ],
+   "src": "Reporting summarized from CrispNG's Africa evening wrap, Dec. 18, 2026, reporting Associated Press statements by Mozambican health officials.",
+   "url": "https://crispng.com/africa-evening-wrap-december-18-2026/",
+   "audio": "https://audio.yeepost.com/mozambiquecholera150.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mozambiquecholera150.mp3"
+  },
+  "omahlaytiakolatake": {
+   "time": "6:00 PM CST",
+   "stamp": "Dec 18, 2026 \u00b7 6:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "'Take': Omah Lay Links With Franco-Congolese Star Tiakola on a New Cross-Border Single",
+   "dek": "The Nigerian Afrobeats singer and the French-Congolese melodic rapper released the collaboration Friday \u2014 Lagos and the Congolese diaspora in Paris on one track.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Omah_Lay.jpg/960px-Omah_Lay.jpg",
+   "alt": "Nigerian singer Omah Lay",
+   "cap": "Nigerian singer Omah Lay (file photograph). Photo: BACHELOR45, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 18, 2026",
+   "body": [
+    "LAGOS \u2014 Nigerian Afrobeats star Omah Lay has teamed up with French-Congolese artist Tiakola on a new song titled 'Take', released Friday, December 18, Sxrip reported. The collaboration brings together two artists from different musical backgrounds in an international African music release, on the last big New Music Friday before Christmas.",
+    "Omah Lay is known for his distinctive vocals and his contribution to contemporary Afrobeats, while Tiakola, the French-Congolese artist formed in the French rap scene, has gained recognition through a melodic style that moves between rap and song. The pairing is the week's clearest example of the traffic YEE Post tracks every December: a Lagos voice and a Congolese-diaspora voice meeting on one record, aimed at playlists on three continents at once.",
+    "For Houston's Congolese and Nigerian listeners, 'Take' lands in a crowded December \u2014 KeBlack and Didi B's 'Fin D\u00e9cembre' the same day, Fally Ipupa holding Congo's rumba chart \u2014 and it will be tested the way these records always are: on dance floors and in car rides home this weekend."
+   ],
+   "src": "Reporting summarized from Sxrip, Dec. 18, 2026.",
+   "url": "https://sxrip.com/2026/12/18/omah-lay-take-ft-tiakola/",
+   "audio": "https://audio.yeepost.com/omahlaytiakolatake.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/omahlaytiakolatake.mp3"
+  },
   "euebola34mcongo": {
    "time": "5:00 PM CST",
    "stamp": "Dec 18, 2026 \u00b7 5:00 PM CST",
@@ -50421,6 +50571,12 @@
  },
  "lists": {
   "top": [
+   "paxtonhoustonicevenue",
+   "congo2027budget58722",
+   "kinshasafuelholidays",
+   "mali18chineserescued",
+   "mozambiquecholera150",
+   "omahlaytiakolatake",
    "euebola34mcongo",
    "texaschildcare62bn",
    "openaitb77capetown",
@@ -52674,6 +52830,7 @@
    "envoys"
   ],
   "business": [
+   "congo2027budget58722",
    "wallstreetrallydec18",
    "afdbegypt500m",
    "texasjobs19500nov",
@@ -52978,6 +53135,7 @@
    "ford"
   ],
   "houston": [
+   "paxtonhoustonicevenue",
    "texaschildcare62bn",
    "sunnysidebasins204",
    "sterlingshireeasthouston",
@@ -53296,6 +53454,9 @@
    "foofighters"
   ],
   "world": [
+   "mozambiquecholera150",
+   "mali18chineserescued",
+   "kinshasafuelholidays",
    "daressalaamfloods8",
    "openaitb77capetown",
    "euebola34mcongo",
@@ -54015,6 +54176,7 @@
    "rtxspark"
   ],
   "culture": [
+   "omahlaytiakolatake",
    "keblackdidibfindecembre",
    "anacletwamba66",
    "lousyakuzalonely",
@@ -56149,6 +56311,12 @@
   "openaitb77capetown": 1,
   "daressalaamfloods8": 1,
   "afdbegypt500m": 1,
-  "wallstreetrallydec18": 1
+  "wallstreetrallydec18": 1,
+  "paxtonhoustonicevenue": 1,
+  "congo2027budget58722": 1,
+  "kinshasafuelholidays": 1,
+  "mali18chineserescued": 1,
+  "mozambiquecholera150": 1,
+  "omahlaytiakolatake": 1
  }
 }
