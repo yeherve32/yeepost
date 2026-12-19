@@ -1,5 +1,155 @@
 {
  "articles": {
+  "mpety10civilians": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Mpety",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 NORTH KIVU",
+   "title": "From Six to Ten: The Toll Rises in Mpety, Mera and Katobi, and Kinshasa Still Has No Answer",
+   "dek": "Actualit\u00e9.cd now counts ten civilians killed in the three North Kivu villages, up from the six reported Thursday; the shelling is attributed to the FRN, which has not responded.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Culture_des_choux_dans_le_village_de_Buhumba_dans_le_territoire_de_Nyiragongo_au_Nord-Kivu.jpg/960px-Culture_des_choux_dans_le_village_de_Buhumba_dans_le_territoire_de_Nyiragongo_au_Nord-Kivu.jpg",
+   "alt": "Cabbage farming in Buhumba village, Nyiragongo territory, North Kivu (file photograph)",
+   "cap": "Cabbage farming in Buhumba village, Nyiragongo territory, North Kivu (file photograph). Photo: Merci Kahubangwa, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "MPETY, North Kivu \u2014 The death toll from the bombing attributed to the FRN in Mpety, Mera and Katobi has risen from six to ten civilians, Actualit\u00e9.cd reported on Saturday, December 19. YEE Post reported Thursday's first count \u2014 three men, two women and a child killed by bombs dropped on the three villages, according to local sources \u2014 and rights defenders asking whether the strikes amounted to a war crime. Saturday's higher number arrived with no new official account and no response from the armed movement blamed for the fire.",
+    "The rise matters because it is the only thing that has changed. No independent investigation has been announced, no army communiqu\u00e9 has named the dead, and the villages sit in the same North Kivu theatre where, the same Saturday morning, the FRN was accusing Kinshasa's coalition of drone strikes at Minembwe in South Kivu. Each side counts the other's civilians; neither publishes a list of names its own families can check.",
+    "For Congolese families in Houston with roots in the Kivus, ten is not a revision \u2014 it is four more funerals than Thursday's news carried. YEE Post will keep the toll at what Actualit\u00e9.cd reported, attributed and provisional, and will update it only when a source names who died or an investigator reaches the three villages."
+   ],
+   "src": "Reporting summarized from Actualit\u00e9.cd via CongoJournal, Dec. 19, 2026; toll attributed and provisional.",
+   "url": "https://www.congojournal.com/articles/18502/fizi-plusieurs-morts-dans-les-bombardements-par-drone-a-minembwe",
+   "audio": "https://audio.yeepost.com/mpety10civilians.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/mpety10civilians.mp3"
+  },
+  "ruziziuvirstopped": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU",
+   "title": "'The Advance Was Stopped' \u2014 but Kinshasa Names No Place Retaken on the Road to Uvira",
+   "dek": "The Defence Ministry told Friday's Council of Ministers that FARDC defensive actions abruptly interrupted the enemy progression in the Ruzizi Plain; the government published no localities and no toll.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Burundi_Tanganyika_barques_sur_le_lac.jpg/960px-Burundi_Tanganyika_barques_sur_le_lac.jpg",
+   "alt": "Boats on Lake Tanganyika (file photograph)",
+   "cap": "Boats on Lake Tanganyika, on whose northern shore Uvira sits (file photograph). Photo: Gilbert Ndihokubwayo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 Congo's government says the advance on Uvira has been stopped. At the 105th Council of Ministers on Friday, December 18, the Deputy Prime Minister for Defence told the government that defensive actions by the FARDC in the Ruzizi Plain had abruptly interrupted the enemy progression toward Uvira and made it possible to reconquer certain localities, spokesperson Patrick Muyaya read on national television, Beto.cd reported on Saturday morning. The government did not name the reconquered localities. It did not publish a toll from the fighting.",
+    "The army general staff separately says Sange remains under government and Wazalendo control, and accuses Kigali of deploying about 3,000 men from Bugarama before the December 16 fighting at Mutarule, 7sur7.cd reported. That accusation YEE Post has already carried; what is new on Saturday is the claim of a result \u2014 a front stopped, ground retaken \u2014 offered without the evidence that would let a citizen place it on a map.",
+    "Uvira families in Houston have heard both versions of this war for a year: the city falls, the city holds, the road is cut, the road is open. A stopped advance is good news only when the places have names. Until Kinshasa names them, YEE Post reports the claim as a claim \u2014 attributed to the Defence Ministry, unaccompanied by a toll, and waiting on the map."
+   ],
+   "src": "Reporting summarized from Beto.cd and 7sur7.cd via Congo Embouteillage, Dec. 19, 2026, on the Dec. 18 Council of Ministers.",
+   "url": "https://congoembouteillage.substack.com/p/ruzizi-plain-south-kivu-kinshasa",
+   "audio": "https://audio.yeepost.com/ruziziuvirstopped.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ruziziuvirstopped.mp3"
+  },
+  "festacgas42": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 LAGOS",
+   "title": "42 Cars, Three Tricycles and a Gas Tanker: The Festac Explosion Nobody Died In \u2014 and Three Firefighters in Hospital",
+   "dek": "A suspected overnight leak ignited at the NIPCO refilling plant near First Gate on Saturday morning; LASEMA counted the damage in the adjoining car lot, and no member of the public was killed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Festac_Town.jpg/960px-Festac_Town.jpg",
+   "alt": "Festac Town, Lagos (file photograph)",
+   "cap": "Festac Town, Lagos (file photograph). Photo: Atibrarian, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAGOS \u2014 Three people sustained burn injuries after an explosion triggered a fire at a NIPCO gas refilling plant near First Gate, Festac Town, in Amuwo Odofin on Saturday, ThisDay reported. The Lagos State Fire and Rescue Service said preliminary findings indicated gas leaked from the facility overnight and ignited, causing the fire and intermittent explosions; firefighters arrived to find the plant already engulfed, although it had yet to begin its daily operations. Firefighters from Okota, Ajegunle and Ijegun-Egba responded alongside the police and the Lagos Neighbourhood Safety Corps.",
+    "The Lagos State Emergency Management Agency, in a statement signed by Permanent Secretary Olufemi Oke-Osanyintolu, counted what the fire took from the adjoining car lot where about 50 vehicles were parked: 42 cars, three tricycles, a gas tanker and a stationary gas tank damaged. LASEMA said three firefighters sustained injuries battling the inferno and were taken to hospital, and that no member of the public died. Responders from the state and federal fire services, NIPCO's own team, the Neighbourhood Safety Corps, the Civil Defence Corps and the police contained the fire before it spread to nearby buildings, homes and businesses.",
+    "Festac is one of the addresses Houston's Nigerian families name first when they talk about home. Saturday's arithmetic could have been far worse \u2014 a gas plant, a full car lot, a residential town on a December weekend \u2014 and the reason it was not is a leak that ignited before operations began and crews who kept it inside the fence. The cause remains preliminary. YEE Post will watch for the completed investigation, and for whether the owners of 42 cars are compensated or simply counted."
+   ],
+   "src": "Reporting summarized from ThisDay, Dec. 19, 2026, citing the Lagos State Fire and Rescue Service and LASEMA.",
+   "url": "https://thisday.com.ng/gas-explosion-injures-three-damages-42-cars-in-lagos/",
+   "audio": "https://audio.yeepost.com/festacgas42.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/festacgas42.mp3"
+  },
+  "zambiasupremestay": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lusaka",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 ZAMBIA",
+   "title": "Bail Granted Friday, Suspended Saturday: Zambia's Supreme Court Freezes the Opposition Leaders' Release",
+   "dek": "The State secured a stay of the High Court's constitutional bail for Brian Mundubile, Makebi Zulu and others; both sides will be heard on Tuesday, December 29, and the men remain in custody.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zambia_Supreme_Court.JPG/960px-Zambia_Supreme_Court.JPG",
+   "alt": "The Supreme Court of Zambia building in Lusaka (file photograph)",
+   "cap": "The Supreme Court of Zambia in Lusaka (file photograph). Photo: Brian Dell, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LUSAKA \u2014 Zambia's Supreme Court has suspended the constitutional bail granted to opposition leader Brian Mundubile, his running mate Makebi Zulu and others in the treason case while the State appeals, the Zambian Observer reported on Saturday, December 19. The National Prosecution Authority said the State secured a stay of execution of the Lusaka High Court ruling that granted the bail on Friday; the ex parte order, dated Saturday, says the bail ruling is stayed pending the hearing and determination of the appeal to the Supreme Court.",
+    "The State has filed a notice of appeal arguing the High Court erred in law in granting constitutional bail, and wants the decision set aside. Both sides will be heard on Tuesday, December 29. The High Court had set bail at K50,000 cash each with two sureties, after finding the accused had been detained an unreasonable period without being brought before a court; Mundubile and Zulu were already still in custody because a magistrate refused them bail on December 15 in a separate sedition case. The accused have not been convicted of any offence and are presumed innocent, and the stay is not a ruling on the appeal itself.",
+    "YEE Post reported Friday's bail as a ruling won and a cell kept. Saturday adds the third lock: even the paper freedom is now frozen until after Christmas. For Zambians abroad watching the August election dispute move through the courts, December 29 is the next date that decides whether constitutional bail in a treason case is a precedent or an error to be corrected."
+   ],
+   "src": "Reporting summarized from the Zambian Observer, Dec. 19, 2026, citing the National Prosecution Authority.",
+   "url": "https://zambianobserver.com/supreme-court-suspends-constitutional-bail-for-mundubile-and-makebi/",
+   "audio": "https://audio.yeepost.com/zambiasupremestay.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zambiasupremestay.mp3"
+  },
+  "ghananewborn200": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "world",
+   "kicker": "DIASPORA PRACTICAL \u00b7 GHANA",
+   "title": "200 Newborns Registered in the Test: Ghana Will Give Children Under Five a Ghana Card Number From 2027",
+   "dek": "The National Identification Authority linked birth registration to national identification in a North East Region trial, after technical problems killed the 2024 pilot before any child got a number.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/National_identification_Authority_Ghana.jpg/960px-National_identification_Authority_Ghana.jpg",
+   "alt": "Ghana's National Identification Authority (file photograph)",
+   "cap": "Ghana's National Identification Authority (file photograph). Photo: Amuzujoe, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's National Identification Authority is preparing to begin registering Ghana Card Personal Identification Numbers for children aged zero to five in 2027, the authority announced in a statement dated Saturday, December 19, signed by Williams Ampomah Emmanuel Darlas, head of its Corporate Affairs Directorate. The planned nationwide exercise follows a 2024 pilot disrupted by significant technical challenges that prevented the successful registration of children and the issuance of any Ghana Card PINs at the time.",
+    "The preparation ran through a three-day training in the North East Region from December 9 to 11, where the NIA and the Births and Deaths Registry worked on the Ghana Health Service E-Tracker system \u2014 its Population Register, Child Health Registry and a new Birth Notification feature. During system testing, officials successfully registered more than 200 newborns in the region, which the authority presents as progress toward resolving the technical difficulties that stalled the 2024 pilot. The design links the facility where a baby is delivered, the official record of the birth, and the national identity register, so a child enters the system from birth rather than at school age.",
+    "For Ghanaian parents in Houston, the practical question is the one the statement does not yet answer: how a child born abroad, or registered late, enters the same register, and what the number will be required for \u2014 school, health insurance, a passport. A test of 200 newborns is a beginning, not a rollout. YEE Post will report the 2027 start when the first district outside the trial registers a child, and will keep asking what the PIN unlocks and what it demands."
+   ],
+   "src": "Reporting summarized from Ghana's National Identification Authority statement via AfricaNewsGH and MyJoyOnline, Dec. 19, 2026.",
+   "url": "https://www.africanewsgh.net/2026/12/nia-prepares-for-2027-ghana-card-pin.html",
+   "audio": "https://audio.yeepost.com/ghananewborn200.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ghananewborn200.mp3"
+  },
+  "franceprotest3600": {
+   "time": "10:00 AM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Paris",
+   "cat": "world",
+   "kicker": "DIASPORA HUB \u00b7 FRANCE",
+   "title": "3,600 People and 70,000 Police: Bans and a Heavy Presence Stifle France's Saturday Protests",
+   "dek": "CNN reports low turnout nationwide as unions refused the government's Paris route and the Yellow Vests refused the authorized gathering; the 2027 budget passed Friday by constitutional force.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Gilets_jaunes%2C_Paris_-_20_Apr_2019_-_Cam%C3%A9lia_01.jpg/960px-Gilets_jaunes%2C_Paris_-_20_Apr_2019_-_Cam%C3%A9lia_01.jpg",
+   "alt": "Yellow Vest protesters in Paris in April 2019 (file photograph)",
+   "cap": "Yellow Vest protesters in Paris, April 20, 2019 (file photograph). Photo: Tyseria, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "PARIS \u2014 Protests in France on Saturday began with low turnout amid a heavy police presence and widespread restrictions on demonstrations in city centers, CNN reported on December 19. The Yellow Vests, rallying against high living costs under the slogan 'No\u00ebl pour tous et toutes' \u2014 Christmas for everyone \u2014 said around 1,500 gatherings, including more than 500 protests, were planned nationwide. By Saturday afternoon the interior ministry counted around 3,600 people nationwide, far fewer than on other weekends, and police dispersed some groups under the restrictions in place.",
+    "The small number was partly a refusal. Ahead of Saturday, unions said they would no longer call for people to protest in Paris after the government rejected the original protest route in the capital and proposed a substitute through the eastern neighborhoods; the Yellow Vests also said they would not show up to the government-authorized gathering. Around 70,000 police and gendarmes were set to be deployed, Interior Minister Laurent Nu\u00f1ez had said \u2014 the deployment YEE Post reported Saturday morning, now measured against the crowd it faced. The demonstrations came a day after the government passed its 2027 budget on Friday using a constitutional tool that forces legislation through parliament.",
+    "For the Congolese and African diaspora in France \u2014 and the families in Houston who follow Paris as closely as Kinshasa \u2014 Saturday's lesson is about method, not mood: a state that cannot win the argument over living costs can still win the street by choosing the route, banning the center, and counting the few who come. Whether 3,600 is a movement pausing for Christmas or a movement contained is the question January will answer."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 19, 2026.",
+   "url": "https://www.cnn.com/2026/12/19/europe/france-protests-holiday-intl?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/franceprotest3600.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/franceprotest3600.mp3"
+  },
   "kalamuescapeholiday": {
    "time": "9:00 AM CST",
    "stamp": "Dec 19, 2026 \u00b7 9:00 AM CST",
@@ -52786,6 +52936,12 @@
  },
  "lists": {
   "top": [
+   "mpety10civilians",
+   "ruziziuvirstopped",
+   "festacgas42",
+   "zambiasupremestay",
+   "ghananewborn200",
+   "franceprotest3600",
    "kalamuescapeholiday",
    "franceyellowvests70k",
    "ghanabudget421bn",
@@ -55803,6 +55959,12 @@
    "foofighters"
   ],
   "world": [
+   "franceprotest3600",
+   "ghananewborn200",
+   "zambiasupremestay",
+   "festacgas42",
+   "ruziziuvirstopped",
+   "mpety10civilians",
    "sanbs3daysblood",
    "franceyellowvests70k",
    "kalamuescapeholiday",
@@ -58799,6 +58961,12 @@
   "ghanabudget421bn": 1,
   "equity25million": 1,
   "sanbs3daysblood": 1,
-  "bolgatangaairport24": 1
+  "bolgatangaairport24": 1,
+  "mpety10civilians": 1,
+  "ruziziuvirstopped": 1,
+  "festacgas42": 1,
+  "zambiasupremestay": 1,
+  "ghananewborn200": 1,
+  "franceprotest3600": 1
  }
 }
