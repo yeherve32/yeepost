@@ -1,5 +1,211 @@
 {
  "articles": {
+  "southsudanfaminemarch": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Nairobi",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 SOUTH SUDAN \u00b7 FAMINE",
+   "title": "Famine Could Begin This Month in Jonglei: UN-Backed Experts Worsen the South Sudan Forecast",
+   "dek": "Four sources told Reuters on Sunday that the Famine Review Committee expects famine in Nyirol, Uror and Akobo West between December and the end of March \u2014 before the lean season even starts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/An_elevated_view_of_the_IDP_camp_%2812328018145%29.jpg/960px-An_elevated_view_of_the_IDP_camp_%2812328018145%29.jpg",
+   "alt": "An elevated view of a displacement camp in Juba, South Sudan (file photograph)",
+   "cap": "An elevated view of a displacement camp in Juba, South Sudan (file photograph). Photo: USAID in Africa, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "NAIROBI \u2014 Famine is projected to hit parts of South Sudan as soon as this month, Reuters reported on Sunday, citing four sources familiar with a review by UN-backed food security experts. The forecast is bleaker than the one published less than two weeks ago, and the findings are due to be made public on Monday.",
+    "The Famine Review Committee, which examines the most severe findings for the Integrated Food Security Phase Classification, found famine likely in three opposition strongholds in Jonglei State \u2014 Nyirol, Uror and Akobo West \u2014 between December and the end of March. Months of fighting between government troops and pro-opposition fighters have forced thousands from their homes, aid groups say, with limited humanitarian access and aid cuts compounding the crisis. South Sudan's government, which humanitarian officials said had previously threatened not to recognise a famine declaration, has endorsed the experts' findings, the sources said; the government, the IPC and the committee did not respond to Reuters' requests for comment.",
+    "The numbers behind the warning are already severe. A December 10 IPC analysis forecast 8.7 million people facing crisis levels of hunger or worse between April and July 2027, including 111,000 facing catastrophic hunger, up from 73,000 a year earlier, with famine risk in eight areas across five counties if fighting intensified. In Nyirol County in early December, Reuters reporters met people eating acrid plant roots to survive. The US-funded FEWS NET warned on December 15 that expected escalation could force families to flee again, that aid deliveries would be sporadic at best in December and January and minimal in February, and that acute malnutrition was already above the famine threshold in Uror.",
+    "There have been six famines worldwide in the past 15 years, the IPC counts, including two in South Sudan itself, in 2017 and 2020. For South Sudanese families in Houston sending money home, Sunday's report carries a hard timing lesson: the experts now expect the worst before the April-to-July lean season, which means help that arrives in spring may arrive after the famine it was meant to prevent."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 20, 2026.",
+   "url": "https://krro.com/2026/12/20/exclusive-parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say/",
+   "audio": "https://audio.yeepost.com/southsudanfaminemarch.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/southsudanfaminemarch.mp3"
+  },
+  "nyaladronethirteen": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Khartoum",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 SUDAN \u00b7 DARFUR",
+   "title": "Thirteen Dead on a Football Pitch in Nyala: Rights Group Blames an Army Drone",
+   "dek": "The Emergency Lawyers group said Sunday that a Sudanese army drone struck the Dreij neighbourhood of Nyala on Saturday evening, killing 13 civilians including four children, AFP reported \u2014 an initial toll, not yet independently confirmed.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Nyala-_in_summer_by_Bisha_X_Abdallah.jpg/960px-Nyala-_in_summer_by_Bisha_X_Abdallah.jpg",
+   "alt": "Nyala, South Darfur, in summer (file photograph)",
+   "cap": "Nyala, South Darfur, in summer (file photograph). Photo: Albashir4Muhktar, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KHARTOUM \u2014 A drone strike by Sudan's army on a refugee camp killed 13 people, including children, near Nyala, the capital of South Darfur state, the Emergency Lawyers rights group said on Sunday, AFP reported.",
+    "The group said a drone belonging to the Sudanese army struck a football pitch in the Dreij neighbourhood of Nyala on Saturday evening, killing 13 civilians, including four children, according to the initial toll. The attribution and the toll come from the rights group; AFP's report carried no army response, and the figures should be read as preliminary until they are independently confirmed.",
+    "Nyala is one of the great cities of Darfur, and a football pitch on a Saturday evening is where a neighbourhood gathers. That is the detail that makes Sunday's report land the way it does: the dead were not at a front line but at a game, in a camp of people who had already fled one danger for what they hoped was safety.",
+    "For Sudanese families in Houston \u2014 some of them watching Washington end Temporary Protected Status for Sudan in February even as the war continues \u2014 each report from Darfur arrives with two questions attached: who is still alive at home, and what country, exactly, officials believe people can safely be sent back to."
+   ],
+   "src": "Reporting summarized from AFP via NAMPA, Dec. 20, 2026.",
+   "url": "https://www.nampa.org/text/23094922",
+   "audio": "https://audio.yeepost.com/nyaladronethirteen.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nyaladronethirteen.mp3"
+  },
+  "tanzaniaugandalocomotives": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Mwanza",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 EAST AFRICA \u00b7 RAIL",
+   "title": "Two Locomotives Across the Lake: Tanzania Hands Uganda Freight Power for the Central Corridor",
+   "dek": "Each metre-gauge engine can pull 20 wagons carrying 1,200 tonnes, CrispNG reported Sunday, giving Ugandan freight another route beyond Mombasa.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2010-09-12_13-18-08_Tanzania_Mwanza_Mwanza.jpg/960px-2010-09-12_13-18-08_Tanzania_Mwanza_Mwanza.jpg",
+   "alt": "Mwanza, Tanzania, on Lake Victoria (file photograph, 2010)",
+   "cap": "Mwanza, Tanzania, on Lake Victoria (file photograph, 2010). Photo: Hansueli Krapf, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "MWANZA \u2014 Tanzania handed over two locomotives to Uganda on Saturday to increase the volume of freight moving along East Africa's Central Corridor, CrispNG reported on Sunday. Transport officials from both countries attended the handover in Mwanza, on the southern shore of Lake Victoria.",
+    "Each metre-gauge locomotive can pull up to 20 wagons carrying a combined 1,200 tonnes of cargo, and the two engines came from a Tanzanian fleet of 24. Tanzanian Transport Minister Makame Mbarawa said the handover followed a request from Uganda.",
+    "Uganda has long relied heavily on Kenya's port of Mombasa for overseas trade. The extra rail capacity gives freight operators another option for moving goods through Tanzania \u2014 the same weekend Ugandan crude was due to reach Tanga through the EACOP pipeline, a reminder that East Africa's trade map is being redrawn by rail and pipe at once.",
+    "For Ugandan and Tanzanian families in Houston shipping goods home, corridor competition is not abstract: a second working route is leverage on price and delay. Two locomotives will not transform regional freight by themselves, but every wagon that moves through Mwanza instead of queuing at Mombasa is the integration speeches made visible."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 20, 2026, citing The EastAfrican.",
+   "url": "https://crispng.com/africa-morning-wrap-december-20-2026/",
+   "audio": "https://audio.yeepost.com/tanzaniaugandalocomotives.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tanzaniaugandalocomotives.mp3"
+  },
+  "boziboziana75museum": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 RUMBA \u00b7 KINSHASA",
+   "title": "Seventy-Five Years Old, Fifty-Five on Stage: Kinshasa Honours Bozi Boziana at the National Museum",
+   "dek": "Anti-Choc musicians flew in from Paris to join the tribute on Saturday night, E-Journal Kinshasa reported Sunday, in a hall that also held F\u00e9lix Wazekwa, Nyoka Longo and a Brazzaville delegation.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bakolo_Miziki_1_groupe_Renapec_Kinshasa_1977.jpg/960px-Bakolo_Miziki_1_groupe_Renapec_Kinshasa_1977.jpg",
+   "alt": "A Kinshasa orchestra in 1977, from Bozi Boziana's early era (file photograph, not Bozi Boziana)",
+   "cap": "A Kinshasa orchestra in 1977, from Bozi Boziana's early era (file photograph, not Bozi Boziana). Photo: Fifichoux, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KINSHASA \u2014 The National Museum of the Democratic Republic of Congo hosted a tribute evening on Saturday, December 19 for Bozi Boziana, celebrating his 75 years of age and 55 years of musical career, E-Journal Kinshasa reported on Sunday. Artists, political figures, religious authorities and people from his home province of Ma\u00ef-Ndombe filled the hall.",
+    "The career being honoured began in 1971 with Papa No\u00ebl's Bamboula orchestra and passed through Stukas, Minzoto Wella Wella, Za\u00efko Langa Langa, Isifi Lokole, Yoka Lokole and Langa Langa Stars before Bozi founded his own orchestra, Anti-Choc, in 1986. The songs named in the hall \u2014 Mandolina, La Reine de Saba, Sisina, Doucoure, Mon Mari Est Gabonais, Tutu, Tshala, Sandu Koti \u2014 are the anthology a generation of Congolese households grew up inside.",
+    "The evening opened with the Banunu Bobangi folk group and former Anti-Choc singer Mukangi D\u00e9esse. F\u00e9lix Wazekwa, Stino, As de la Chorale and Desy Mbwese took the stage, along with former Victoria Eleison musicians, and old colleagues Nyoka Longo and Gina Wa performed Ando and Aim\u00e9. The high point, the report says, was Anti-Choc itself: former members D\u00e9esse Mukangi, Betty Bis, Skola Miel and Deo Brando came from Paris to rejoin Kinshasa companions Koffi Ali Baba, Djo Lili and Sadiko, with new singers Meta Kady and Pam's Ngoma on the orchestra's hits, and Papa Wemba's former drummer Simolo, also in from Paris, sharing the stage. Robinho Mundibu and Manda Chante answered the call too.",
+    "Ma\u00ef-Ndombe turned out in force \u2014 its bishop, Senator Jean-Marie Lukulasi, national deputy S\u00e9verin Bamani, ministers and provincial deputies \u2014 and a large delegation crossed from Brazzaville, a reminder that rumba belongs to both banks of the river. Bozi received cash gifts, trophies and paintings, and thanked the hall. For Houston's Congolese families, the museum setting is the point: the music their parents danced to is now being honoured, while its makers can still hear it, as national heritage."
+   ],
+   "src": "Reporting summarized from E-Journal Kinshasa, Dec. 20, 2026.",
+   "url": "https://e-journal.info/2026/12/bozi-boziana-75-ans-carriere-et-55-ans-ans-de-carriere-celebres-au-musee-national-de-la-rdc/",
+   "audio": "https://audio.yeepost.com/boziboziana75museum.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/boziboziana75museum.mp3"
+  },
+  "zaiko57kinshasaparis": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 RUMBA \u00b7 ZA\u00cfKO",
+   "title": "Fifty-Seven Years of Za\u00efko: Jossart, Evoloko and Bozi on One Stage in Kinshasa on December 27, Then Paris",
+   "dek": "The VIP anniversary concert at Galerie La Fontaine reunites three generations of the orchestra founded on December 24, 1969, with an Adidas Arena date in Paris on April 24, 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Za%C3%AFko_Langa_Langa_live_%C3%A0_La_Madeleine_2024.jpg/960px-Za%C3%AFko_Langa_Langa_live_%C3%A0_La_Madeleine_2024.jpg",
+   "alt": "Za\u00efko Langa Langa live at La Madeleine, Paris, in 2024 (file photograph)",
+   "cap": "Za\u00efko Langa Langa live at La Madeleine, Paris, in 2024 (file photograph). Photo: Kongo96, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KINSHASA \u2014 Za\u00efko Langa Langa will mark its 57th anniversary on December 27 with a VIP concert at Galerie La Fontaine in Kinshasa, where Evoloko Lay Lay and Bozi Boziana will take the stage alongside president Jossart N'Yoka Longo, the orchestra announced on its official Facebook page, in an announcement the Congolese Press Agency consulted on December 19.",
+    "'Fifty-seven years of existence is worth celebrating. See you on December 27, 2026 for a VIP concert at Galerie La Fontaine, with Evoloko Lay Lay and Grand-P\u00e8re Bozi Boziana as special guests,' Jossart declared. Za\u00efko expert Georges Kinga Diyinda, known as King Georges, called the three men sharing one stage 'a moment of living history that revives the golden age of our music' and their generation's decisive contribution to modernising Congolese rumba. The VIP format promises a retrospective across the emblematic repertoire that shaped rumba's third generation since the orchestra's creation on December 24, 1969.",
+    "The celebration continues in Paris: a concert at the Adidas Arena on April 24, 2027, exactly a year after the orchestra's Z\u00e9nith reunion, with the return of lead guitarist Beniko Popolipo after several years away, according to sources close to the orchestra. Za\u00efko was a nursery of talent \u2014 Papa Wemba and F\u00e9lix Manuaku Waku passed through it \u2014 and its livelier rhythmic formula, putting guitars and modern drums forward, modernised the Congolese sound from the 1970s on.",
+    "The timing gives Houston's rumba faithful a December to savour: Bozi honoured at the National Museum on Saturday, Fally Ipupa in Yaound\u00e9 on Sunday, Koffi Olomid\u00e9 launching La Vie En Rose in Lubumbashi on Christmas Eve, and Za\u00efko closing the year at La Fontaine. The elders are not being remembered. They are being booked."
+   ],
+   "src": "Reporting summarized from Rumba & Soukous Actu, Dec. 20, 2026, citing ACP (acp.cd).",
+   "url": "https://rumba-soukous-blog.pages.dev/posts/2026-12-20-zaiko-langa-langa-fete-ses-57-ans-a-kinshasa-puis-a-paris/",
+   "audio": "https://audio.yeepost.com/zaiko57kinshasaparis.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/zaiko57kinshasaparis.mp3"
+  },
+  "ecowaseco2030notes": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Abuja",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 WEST AFRICA \u00b7 CURRENCY",
+   "title": "No ECO in Your Wallet in January: ECOWAS Puts the First Notes and Coins Around 2030",
+   "dek": "The commission clarified after the Abuja summit that the ECO project's first phase begins in 2027, CrispNG reported Sunday, with physical currency envisaged around 2030.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Drapeaux_des_pays_membres_de_la_CEDEAO_03.jpg/960px-Drapeaux_des_pays_membres_de_la_CEDEAO_03.jpg",
+   "alt": "Flags of ECOWAS member countries (file photograph)",
+   "cap": "Flags of ECOWAS member countries (file photograph). Photo: Barke11, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "ABUJA \u2014 West Africans expecting a new currency in their wallets in January will have to wait longer. ECOWAS says the first phase of its ECO project is due to begin in 2027, with physical notes and coins envisaged around 2030, CrispNG reported on Sunday.",
+    "The commission issued the clarification after regional leaders met in Abuja for their 70th ordinary session. The plan runs from 2027 to 2030 and gives technical bodies time to work through the arrangements for a common currency, and leaders asked the commission to continue consultations on institutional questions member countries have yet to settle.",
+    "For traders who accept several national currencies across borders, the timetable gives no January deadline for exchanging cash or changing the currency in which they quote prices. The naira, the cedi, the CFA franc and their neighbours keep their jobs for now.",
+    "For Houston's West African families, the practical meaning sits in the remittance line: the money sent home for Christmas still lands in the same currencies, at the same exchange counters, as last year. The ECO remains a date on a summit communiqu\u00e9 \u2014 2027 for the work, around 2030 for the notes \u2014 and families should plan around the currencies that exist, not the one announced."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 20, 2026, citing The Guardian (Nigeria).",
+   "url": "https://crispng.com/africa-morning-wrap-december-20-2026/",
+   "audio": "https://audio.yeepost.com/ecowaseco2030notes.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ecowaseco2030notes.mp3"
+  },
+  "egyptsquashdoublesweep": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Cheongju",
+   "cat": "sports",
+   "kicker": "SPORTS \u00b7 EGYPT \u00b7 SQUASH",
+   "title": "Five Straight Doubles: Egypt Sweeps Both World Squash Team Titles Again in South Korea",
+   "dek": "The men beat France and the women finished ahead of Malaysia on Saturday, CrispNG reported Sunday, taking Egypt to eight men's and seven women's world team titles.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hania_El_Hammamy_and_Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-01.jpg/960px-Hania_El_Hammamy_and_Nour_El_Sherbini_at_the_2023-24_PSA_World_Tour_Finals-01.jpg",
+   "alt": "Hania El Hammamy and Nour El Sherbini at the 2023-24 PSA World Tour Finals (file photograph)",
+   "cap": "Hania El Hammamy and Nour El Sherbini at the 2023-24 PSA World Tour Finals (file photograph). Photo: Nettrom, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "CHEONGJU \u2014 Egypt won the men's and women's finals at the World Squash Team Championships in Cheongju, South Korea, on Saturday, completing a fifth consecutive sweep of the two titles, CrispNG reported on Sunday.",
+    "The men beat France, while Malaysia finished runners-up in the women's competition, according to the championship results reported by DNE Africa. Mostafa Asal and Youssef Ibrahim played for Egypt in the men's final; Amina Orfi and Nour El Sherbini represented the women's side.",
+    "The victory took Egypt to eight men's world team titles, drawing level with Australia's record. The women now have seven titles. The two wins made Egypt the first country to put together five successive championship doubles \u2014 a dynasty measured not in one star but in depth, squad after squad, year after year.",
+    "For Egyptian families in Houston, squash is one of the sports where home does not hope but expects. Saturday in Cheongju was another line in that ledger: both trophies, again, on the same flight back to Cairo."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 20, 2026, citing DNE Africa.",
+   "url": "https://crispng.com/africa-morning-wrap-december-20-2026/"
+  },
+  "algeriacashlimitmillion": {
+   "time": "8:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 8:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Algiers",
+   "cat": "business",
+   "kicker": "BUSINESS \u00b7 ALGERIA \u00b7 CASH",
+   "title": "One Million Dinars, Then the Bank: Algeria Caps Cash for Jewellery, Art and Auction Buys",
+   "dek": "A December 7 decree requires banking channels for covered purchases at or above the threshold, CrispNG reported Sunday, implementing a provision of Algeria's 2025 finance law.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/20180417_101819_HDRKasbah_Of_Algiers.jpg/960px-20180417_101819_HDRKasbah_Of_Algiers.jpg",
+   "alt": "The Kasbah of Algiers (file photograph, 2018)",
+   "cap": "The Kasbah of Algiers (file photograph, 2018). Photo: Fayeqalnatour, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "ALGIERS \u2014 Algeria has introduced a one-million-dinar threshold for cash payments on specified purchases, including precious metals and works of art, CrispNG reported on Sunday.",
+    "Under the new decree, buyers must use banking or other financial channels for covered transactions worth one million dinars or more \u2014 a purchase at exactly the threshold falls within the rule. The measure covers valuables sold by dealers in precious stones and metals, as well as antiques and artworks, and furniture and other movable goods also come within it when buyers acquire them at public auctions.",
+    "The December 7 decree amends payment rules dating from 2015 and implements a provision of Algeria's 2025 finance law. It is the latest step in a familiar direction across the continent: pulling large cash transactions into the banking system, where they can be traced, taxed and, officials argue, kept honest.",
+    "For Algerian families in the diaspora buying jewellery or art back home \u2014 the wedding gold, the family piece at auction \u2014 the rule changes the errand. Above a million dinars, the envelope of cash no longer settles the bill; the bank transfer does, with the paperwork that comes with it."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 20, 2026, citing DNE Africa.",
+   "url": "https://crispng.com/africa-morning-wrap-december-20-2026/",
+   "audio": "https://audio.yeepost.com/algeriacashlimitmillion.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/algeriacashlimitmillion.mp3"
+  },
   "tedrosbuniatruceebola": {
    "time": "7:00 AM CST",
    "stamp": "Dec 20, 2026 \u00b7 7:00 AM CST",
@@ -56582,6 +56788,14 @@
  },
  "lists": {
   "top": [
+   "southsudanfaminemarch",
+   "nyaladronethirteen",
+   "tanzaniaugandalocomotives",
+   "boziboziana75museum",
+   "zaiko57kinshasaparis",
+   "ecowaseco2030notes",
+   "egyptsquashdoublesweep",
+   "algeriacashlimitmillion",
    "tedrosbuniatruceebola",
    "dangote68bnsevencountries",
    "ugandacrudetangaeacop",
@@ -59102,6 +59316,9 @@
    "envoys"
   ],
   "business": [
+   "algeriacashlimitmillion",
+   "ecowaseco2030notes",
+   "tanzaniaugandalocomotives",
    "woolworthscyberhackchristmas",
    "lagoseightpowerlicences",
    "ugandacrudetangaeacop",
@@ -59811,6 +60028,8 @@
    "foofighters"
   ],
   "world": [
+   "nyaladronethirteen",
+   "southsudanfaminemarch",
    "serbiablastrussiaassessment",
    "kisumutrainfromkibera",
    "tedrosbuniatruceebola",
@@ -60552,6 +60771,7 @@
    "world1"
   ],
   "sports": [
+   "egyptsquashdoublesweep",
    "bakoletshisekedikinshasa",
    "sudanfifa2030berth",
    "rutoantidopingdec22",
@@ -60636,6 +60856,8 @@
    "rtxspark"
   ],
   "culture": [
+   "zaiko57kinshasaparis",
+   "boziboziana75museum",
    "fallyyaoundepalaiscongres",
    "koffilavieenroselubumbashi",
    "davidoburnavein",
@@ -63047,6 +63269,14 @@
   "kisumutrainfromkibera": 1,
   "serbiablastrussiaassessment": 1,
   "senatendaafails60years": 1,
-  "woolworthscyberhackchristmas": 1
+  "woolworthscyberhackchristmas": 1,
+  "southsudanfaminemarch": 1,
+  "nyaladronethirteen": 1,
+  "tanzaniaugandalocomotives": 1,
+  "boziboziana75museum": 1,
+  "zaiko57kinshasaparis": 1,
+  "ecowaseco2030notes": 1,
+  "egyptsquashdoublesweep": 1,
+  "algeriacashlimitmillion": 1
  }
 }
