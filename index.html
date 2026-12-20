@@ -177,7 +177,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .overlay.open{display:flex}
 .reader{background:var(--paper);max-width:760px;width:100%;padding:28px 26px 36px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.3)}
 .reader,.src{overflow-wrap:break-word}
-.reader img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.reader img{width:100%;height:auto;max-height:88vh;object-fit:contain;background:#111}
 .reader h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(28px,5vw,40px);line-height:1.05;margin:10px 0}
 .reader .body{font-size:18px;line-height:1.65;color:var(--ink2);max-width:680px}
 .reader .body p{margin:0 0 16px}
@@ -511,7 +511,7 @@ footer a{display:block;padding:3px 0;min-height:28px}
 /* RF4 — second photograph, rendered only where a story carries a real
    second photo (img2) with its own caption/credit (cap2). */
 .r-img2{margin:26px 0}
-.r-img2 img{width:100%;display:block}
+.r-img2 img{width:100%;height:auto;object-fit:contain;display:block;background:#111}
 .r-img2 figcaption{font-family:"Playfair Display",Georgia,serif;font-size:12px;color:var(--muted);margin-top:8px;line-height:1.5}
 /* RF4 — desk page article rows inside the info overlay */
 .info-body .desk-row{border-top:1px solid var(--line);padding:14px 0;cursor:pointer}
@@ -893,7 +893,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Sunday, December 20, 2026</b> &nbsp;·&nbsp; 11:00 AM CST</span>
+    <span class="date-line"><b>Sunday, December 20, 2026</b> &nbsp;·&nbsp; 12:00 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1241,7 +1241,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Sunday, December 20, 2026 · 11:00 AM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Sunday, December 20, 2026 · 12:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
