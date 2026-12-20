@@ -1,5 +1,212 @@
 {
  "articles": {
+  "francemonuscosupport": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 MONUSCO",
+   "title": "'Additional Support' for a Political Settlement: France, Penholder of Resolution 2845, Calls for Concrete Progress on the Ground",
+   "dek": "Paris presented Friday's unanimous MONUSCO renewal as backing for a political settlement in eastern Congo, Congo24 reported Sunday, while the AFC/M23 \u2014 now FRN \u2014 opposed the renewal and demanded the mission continue its withdrawal.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/J%C3%A9r%C3%B4me_Bonnafont_-_2014_%2812925961883%29_%28cropped%29.jpg",
+   "alt": "J\u00e9r\u00f4me Bonnafont, France's ambassador to the United Nations (file photograph)",
+   "cap": "J\u00e9r\u00f4me Bonnafont, France's ambassador to the United Nations (file photograph). Photo: Junta de Andaluc\u00eda, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "NEW YORK \u2014 France considers the renewal of MONUSCO's mandate additional support for a political settlement of the conflict in eastern DR Congo and calls for concrete progress on the ground, Congo24 reported on Sunday. Resolution 2845, presented by France as penholder, was adopted unanimously by the UN Security Council on Friday, December 18, extending the mission for one year, until December 20, 2027, in a session held under Liberia's presidency of the Council for December.",
+    "The renewal came days before the previous mandate, set by Resolution 2808, expired on December 20. France's ambassador and permanent representative to the United Nations, J\u00e9r\u00f4me Bonnafont, presented the decision as additional support for efforts toward a political settlement of the conflict.",
+    "The other side rejected it. The AFC/M23 rebellion, now FRN, led by Joseph Kabila and supported by Rwanda, opposed the decision, arguing that after more than two decades the mission's record is a failure and that it should continue the withdrawal already begun elsewhere in the country. The movement defended that position at a November 3 meeting in Goma between Kabila, his collaborators and a UN delegation led by MONUSCO chief James Swan, and it still occupies vast parts of North and South Kivu.",
+    "The renewal lands in a deteriorating security and humanitarian situation in the east, marked by clashes on several fronts between government forces and the rebellion and by mutual accusations between the parties. For the diaspora reading from Houston, Paris's phrase is the test: additional support is only as real as the concrete progress that follows it."
+   ],
+   "src": "Reporting summarized from Congo24, Dec. 20, 2026.",
+   "url": "https://congo24.info/articles/01a292e5-081f-72fc-a186-bd7be5265a7f",
+   "audio": "https://audio.yeepost.com/francemonuscosupport.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/francemonuscosupport.mp3"
+  },
+  "congoelectricity60days": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "business",
+   "kicker": "CONGO BRIEFING \u00b7 ELECTRICITY",
+   "title": "Sixty Days to Sell the Light: Tshisekedi Orders a National Scheme to Draw Investors Into Congo's Electricity Sector",
+   "dek": "At the 105th Council of Ministers on Friday, the president instructed the government to build incentives for power investment \u2014 tax and customs breaks, legal security, predictable tariffs \u2014 and report back within 60 days, Actualite.cd reported Sunday.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/09.08.2023_-_Reuni%C3%A3o_bilateral_com_o_Presidente_da_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo%2C_F%C3%A9lix_Tshisekedi_-_53105377176.jpg/960px-09.08.2023_-_Reuni%C3%A3o_bilateral_com_o_Presidente_da_Rep%C3%BAblica_Democr%C3%A1tica_do_Congo%2C_F%C3%A9lix_Tshisekedi_-_53105377176.jpg",
+   "alt": "F\u00e9lix Tshisekedi (file photograph)",
+   "cap": "F\u00e9lix Tshisekedi (file photograph). Photo: Lula Oficial, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KINSHASA \u2014 President F\u00e9lix Tshisekedi has instructed the government to set up a national scheme of incentive measures to attract more investment in the electricity sector, Actualite.cd reported on Sunday. He made the instruction in his communication at the 105th meeting of the Council of Ministers, held Friday at the Cit\u00e9 de l'Union africaine in Kinshasa, according to the report read by government spokesman Patrick Muyaya.",
+    "The aim, the report says, is to strengthen the country's energy capacity and support its industrialisation ambition, notably through local processing of mineral resources \u2014 the argument Kinshasa has made for years: Congo's cobalt and copper should be transformed at home, and that takes power the grid does not yet reliably supply.",
+    "Leadership was entrusted to the minister of Water Resources and Electricity, under the coordination of the prime minister and with the Business Climate unit, working with the ministers of Budget, National Economy, Industry, Finance, Mines and Portfolio. The measures envisaged cover tax and customs incentives, legal and contractual security, simplified procedures, tariff predictability, partnerships between electricity producers and mining and industrial companies, shared infrastructure and a national electrical equipment industry.",
+    "Within 60 days, the government must submit a report with a diagnosis of investment obstacles, the draft incentive scheme, security mechanisms, priority energy projects and an operational roadmap. For Congolese families in Houston sending money home for generators and solar kits, the test is simple: whether the next scheme produces current in the wire, not only paper in the council room."
+   ],
+   "src": "Reporting summarized from Actualite.cd, Dec. 20, 2026.",
+   "url": "https://news.xdigitex.com/article/rdc-tshisekedi-donne-60-jours-au-gouvernement-pour-des-mesures-incitatives-dans-l-electricite?lang=en",
+   "audio": "https://audio.yeepost.com/congoelectricity60days.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congoelectricity60days.mp3"
+  },
+  "koffilavieenroselubumbashi": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lubumbashi",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 CONGOLESE MUSIC",
+   "title": "Christmas Eve in Lubumbashi: Koffi Olomid\u00e9 Confirms 'La Vie En Rose' for December 24, With Two Launch Shows",
+   "dek": "The Quartier Latin album lands December 24 after months of teasing, Koffi announced Sunday morning \u2014 a $100 VIP concert at the Hypnose building that night, then a popular-price show at the UNILU Amphitheatre on Christmas Day.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Koffi_Olomd%C3%A9_%C3%A0_la_c%C3%A9l%C3%A9bration_du_Vodoun_Days_2024_a_Ouidah_au_B%C3%A9nin35.png/960px-Koffi_Olomd%C3%A9_%C3%A0_la_c%C3%A9l%C3%A9bration_du_Vodoun_Days_2024_a_Ouidah_au_B%C3%A9nin35.png",
+   "alt": "Koffi Olomid\u00e9 at the Vodoun Days 2024 celebration in Ouidah, Benin (file photograph)",
+   "cap": "Koffi Olomid\u00e9 at the Vodoun Days 2024 celebration in Ouidah, Benin (file photograph). Photo: Romario COFFI, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "LUBUMBASHI \u2014 Koffi Olomid\u00e9 has confirmed that La Vie En Rose, the new album by his Quartier Latin orchestra, will be officially released on December 24, 2026 \u2014 and Lubumbashi will host the first shows. 'Koffiphiles, Koffiettes, 24 December 2026 will mark the official release of La Vie En Rose, the new album of Quartier Latin,' the rumba legend wrote on his official Facebook page on Sunday morning. 'Lubumbashi will host the first shows: on 24 December at the Hypnose building and on 25 December at the UNILU Amphitheatre.'",
+    "The official poster, presented by Le Klub Lubumbashi, lists a VIP concert at Hypnose on Thursday, December 24, from 8 p.m., priced at $100, followed by a popular concert at the UNILU Amphitheatre on Friday, December 25, from 4 p.m., priced at 10,000 Congolese francs. The Christmas timing is deliberate: a Christmas Eve VIP launch for the album, then a Christmas Day show at a popular price for the wider public.",
+    "La Vie En Rose has been teased for months. Congolese press agency ACP reported earlier this year that the album's release had been postponed, with Koffi's team citing the need to finalise the project before putting it out. At 70, Koffi remains one of the most recognisable figures in Congolese music, and Quartier Latin remains his flagship orchestra.",
+    "For Houston's Congolese dance floors, the date lands in the middle of the season's chart race \u2014 Fally Ipupa holding the top of Congo's rumba and Wire charts, Ferr\u00e9 Gola's 32-track album due January 8 \u2014 and now the elder statesman of the genre answering on Christmas Eve, from Lubumbashi rather than Kinshasa or Paris."
+   ],
+   "src": "Reporting summarized from Camer360, Dec. 20, 2026, citing Koffi Olomid\u00e9's official Facebook page and ACP.",
+   "url": "https://www.camer360.com/music/koffi-olomide-la-vie-en-rose-lubumbashi",
+   "audio": "https://audio.yeepost.com/koffilavieenroselubumbashi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/koffilavieenroselubumbashi.mp3"
+  },
+  "tshisekedichaddeby": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "N'Djamena",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 DIPLOMACY",
+   "title": "A Night in N'Djamena: Tshisekedi Meets D\u00e9by Behind Closed Doors to Push Congo\u2013Chad Cooperation",
+   "dek": "The Congolese president arrived in the Chadian capital Saturday evening, was welcomed by Prime Minister Allah Maye Halina, then received by Mahamat Idriss D\u00e9by at the Palais Touma\u00ef, Digitalcongo reported Sunday.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Mahamat_D%C3%A9by.jpg",
+   "alt": "Mahamat Idriss D\u00e9by (file photograph)",
+   "cap": "Mahamat Idriss D\u00e9by (file photograph). Photo: U.S. Department of State, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "N'DJAMENA \u2014 Congolese President F\u00e9lix-Antoine Tshisekedi Tshilombo arrived in N'Djamena, the Chadian capital, on Saturday evening, December 19, for a working visit aimed at strengthening bilateral relations between the DR Congo and Chad, Digitalcongo reported on Sunday.",
+    "At Hassan-Djamous International Airport, the Congolese head of state was welcomed by Chadian Prime Minister Allah Maye Halina, in the presence of several members of the Chadian government, including Minister of State for Foreign Affairs Ahmed Kogri, as well as the DR Congo's ambassador to Chad and representatives of the Presidency and the Prime Minister's offices.",
+    "F\u00e9lix Tshisekedi was then received by Chadian President Mahamat Idriss D\u00e9by at the Palais Touma\u00ef for a closed-door one-on-one meeting. According to Chadian television, the visit is meant to advance the cooperation agreements signed between the two countries, as Kinshasa and N'Djamena seek to consolidate their diplomatic ties and their cooperation.",
+    "The trip comes two days after the UN Security Council renewed MONUSCO's mandate and demanded an end to the M23 offensive and the withdrawal of Rwandan forces \u2014 a week in which Kinshasa's diplomacy has run on several tracks at once: New York on Friday, N'Djamena on Saturday night."
+   ],
+   "src": "Reporting summarized from Digitalcongo, Dec. 20, 2026.",
+   "url": "https://www.digitalcongo.org/detail19014-tchad-felix-tshisekedi-s-entretient-en-tete-a-tete-avec-mahamat-idriss-deby-pour-faire-avancer-les-accords-de-cooperation",
+   "audio": "https://audio.yeepost.com/tshisekedichaddeby.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/tshisekedichaddeby.mp3"
+  },
+  "kinshasastkbuses": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA",
+   "title": "Free Buses After 11 P.M.: Kinshasa Launches the STK and Orders 67 Junctions Reorganised Before the Holidays",
+   "dek": "Governor Daniel Bumba presented the first STK buses at the Palais du Peuple on Saturday \u2014 four routes, free night rides in December, free school transport from 2027\u201328, and a target of 3,190 vehicles by 2033.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Traffic_robot.jpg/960px-Traffic_robot.jpg",
+   "alt": "A traffic robot directing traffic in Kinshasa (file photograph)",
+   "cap": "A traffic robot in Kinshasa (file photograph, not the STK launch). Photo: David Lienemann, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KINSHASA \u2014 Governor Daniel Bumba launched the Soci\u00e9t\u00e9 des transports de Kinshasa (STK) on Saturday, December 19, at the Palais du Peuple, where the first batch of buses was presented, CGDC reported on Sunday. The governor's office announced four routes: Kingasani\u2013Mama Yemo, Matete\u2013Lemba\u2013Royal, Mbudi\u2013Centre culturel and UPN\u2013Royal.",
+    "The announced scheme provides free rides between 11 p.m. and 5 a.m. in December and on Sundays and public holidays. The governor's office also announced free transport for school pupils from the start of the 2027\u201328 school year and a target of 3,190 vehicles by 2033.",
+    "Ahead of the holidays, Bumba also ordered the reorganisation of 67 junctions and the relocation of bus stops to ease congestion. Implementation on the ground remains to be tracked \u2014 the honest caveat in a city where announcements about traffic have a long history and the junctions have a longer one.",
+    "For Houston's Congolese families, the STK is the kind of news that travels by phone call: a relative in Kingasani or Matete who can ride free at night in December, and schoolchildren promised free transport the year after next. Whether the buses keep their routes after the launch photographs is the story YEE Post will keep watching."
+   ],
+   "src": "Reporting summarized from CGDC \u2013 La Voix de la Diaspora, Dec. 20, 2026, citing the Kinshasa Governor's Office.",
+   "url": "https://cgdc-rdc.com/articles/d3cffb2b-8a47-4fff-82e2-785b1b5eccbb?lang=en",
+   "audio": "https://audio.yeepost.com/kinshasastkbuses.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasastkbuses.mp3"
+  },
+  "rwandamigrantsfiveeurope": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kigali",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 MIGRATION",
+   "title": "A 'Return Platform' in Kigali: Rwanda Prepares to Receive Migrants Refused Asylum in Five European Countries",
+   "dek": "Kigali frames the new arrangement as a deterrent to dangerous journeys and a lever for economic development; critics warn it shifts the burden of Europe's border policies onto African soil.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/A_few_buildings_in_Kigali%2C_Rwanda.jpg/960px-A_few_buildings_in_Kigali%2C_Rwanda.jpg",
+   "alt": "Buildings in Kigali, Rwanda (file photograph)",
+   "cap": "Buildings in Kigali, Rwanda (file photograph). Photo: Schlawgclart, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KIGALI \u2014 Rwanda is preparing to receive migrants whose asylum claims have been rejected in Europe, under a new arrangement with five European countries, Africa Policy reported on Sunday. The deal marks a new stage in the country's long involvement in migration agreements, and Kigali is framing the project as a 'return platform' intended to discourage dangerous irregular journeys.",
+    "The idea, according to Rwandan officials, is to show would-be migrants that taking perilous routes towards Europe no longer leads anywhere, since those who fail in their asylum claims can be sent back to Africa. Rwanda hopes to turn the arrangement into more than a migration management tool, positioning it as a lever for its own economic development.",
+    "That ambition rests on a track record: Rwanda has hosted refugees and asylum seekers relocated from other parts of the world under arrangements with foreign governments. The new agreement extends that role into the sensitive area of returns of people who have exhausted their legal options in Europe.",
+    "For African readers, the arrangement raises the continent's place in European migration policy. As European governments tighten asylum rules, African countries are being asked to host returnees in exchange for partnerships and investment. Supporters argue such schemes can bring skills, funding and development; critics warn that outsourcing migration controls risks shifting the burden of Europe's border policies onto African soil, with limited safeguards for the people concerned."
+   ],
+   "src": "Reporting summarized from Africa Policy, Dec. 20, 2026.",
+   "url": "https://africapolicy.newsdesk.press/article/rwanda-to-take-in-migrants-denied-asylum-in-five-european-countries",
+   "audio": "https://audio.yeepost.com/rwandamigrantsfiveeurope.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/rwandamigrantsfiveeurope.mp3"
+  },
+  "houstonshowerscoldfront": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 WEATHER",
+   "title": "Showers South of I-10 on Sunday, Storms Possible Tuesday, Then a Strong Cold Front Into Christmas",
+   "dek": "ABC13 Houston's Travis Herzog puts Sunday's rain mainly south of the interstate, with storms before a big temperature drop heading into Christmas week.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/101%C2%BA_Thunderstorm_Brewing_%28121208301%29.jpeg/960px-101%C2%BA_Thunderstorm_Brewing_%28121208301%29.jpeg",
+   "alt": "A thunderstorm brewing (file photograph)",
+   "cap": "A thunderstorm brewing (file photograph, not Houston on Sunday). Photo: Terry Lucas, CC BY 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "HOUSTON \u2014 Rain showers are back on Sunday, but mainly south of I-10, ABC13 Houston meteorologist Travis Herzog reported. Then Houston will see some storms before a big temperature drop heading into Christmas, with severe storms possible on Tuesday ahead of a strong cold front.",
+    "The sequence matters for the week's plans: a wet Sunday for the south side, a storm risk midweek, and then the kind of cold Houston rarely plans its Christmas around \u2014 coats for church services, care with pipes and plants, and a check on elderly relatives before the front arrives.",
+    "YEE Post will update the forecast as the front's timing firms up. For now, the practical line from ABC13 is simple: showers Sunday, watch Tuesday, and dress for a different season by Christmas."
+   ],
+   "src": "Reporting summarized from ABC13 Houston, Dec. 20, 2026.",
+   "url": "https://woodlandsnews.org/news/showers-return-sunday-severe-storms-possible-tuesday-ahead-of-strong-cold-front",
+   "audio": "https://audio.yeepost.com/houstonshowerscoldfront.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonshowerscoldfront.mp3"
+  },
+  "democratscongressrules": {
+   "time": "5:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 5:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "U.S. POLITICS \u00b7 CONGRESS",
+   "title": "No Betting on the House: Democrats' New Rules Ban Prediction-Market Wagers, Restore Diversity Office, Let New Parents Vote Remotely",
+   "dek": "CNN reports the January 3 rules package also bans lawmaker\u2013staff relationships, bars expelled members from the floor, and strips expedited votes from presidential rescission cuts.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/2025-03-26_Hakeem_Jeffries_Washington_DC_10-29-35_1.jpg/960px-2025-03-26_Hakeem_Jeffries_Washington_DC_10-29-35_1.jpg",
+   "alt": "House Democratic leader Hakeem Jeffries in Washington (file photograph)",
+   "cap": "House Democratic leader Hakeem Jeffries in Washington (file photograph). Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "WASHINGTON \u2014 After four years out of power, House Democrats are gearing up to reshape Congress, CNN reported on Sunday. On January 3, the first day of the new Congress, the House will vote to adopt rules governing the chamber for the next two years \u2014 including, for the first time, a ban on lawmakers and their employees betting in prediction markets.",
+    "The rules also crack down on sexual misconduct, banning relationships between lawmakers and any staff \u2014 current rules cover only a member's own employees \u2014 with new sanctions for harassment or misconduct. Lawmakers expelled from Congress will no longer be able to access the House floor. And new parents will be allowed to vote remotely, a longtime goal of members who want time away from Washington to care for an infant without missing votes.",
+    "Procedurally, the package empowers Democrats against the Trump administration: presidential budget cuts known as rescissions lose the special powers that guaranteed expedited floor votes, and the rules seek to preserve Congress's power to enforce subpoenas, according to Rep. Jim McGovern, who will chair the Rules Committee. The text of the package has not yet been released.",
+    "The rules will also restore the Office of Diversity and Inclusion, which Republicans defunded and later eliminated \u2014 a victory for the caucuses representing Black, Hispanic and Asian Pacific American members. 'This is not a place that was built with young people, women, parents, in mind,' Rep. Brittany Pettersen, who led the bipartisan push for new-parent proxy voting, told CNN."
+   ],
+   "src": "Reporting summarized from CNN, Dec. 20, 2026.",
+   "url": "https://www.cnn.com/2026/12/20/politics/democrats-plans-congress-rules?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/democratscongressrules.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/democratscongressrules.mp3"
+  },
   "icechristmastexashouston": {
    "time": "4:00 AM CST",
    "stamp": "Dec 20, 2026 \u00b7 4:00 AM CST",
@@ -55959,6 +56166,14 @@
  },
  "lists": {
   "top": [
+   "francemonuscosupport",
+   "congoelectricity60days",
+   "koffilavieenroselubumbashi",
+   "tshisekedichaddeby",
+   "kinshasastkbuses",
+   "rwandamigrantsfiveeurope",
+   "houstonshowerscoldfront",
+   "democratscongressrules",
    "icechristmastexashouston",
    "katumbimonuscoactive",
    "dejathomasbrother",
@@ -58059,6 +58274,7 @@
    "scotus"
   ],
   "politics": [
+   "democratscongressrules",
    "senatecollegesportsfisa",
    "homanice2027",
    "melaniamassieapology",
@@ -58453,6 +58669,7 @@
    "envoys"
   ],
   "business": [
+   "congoelectricity60days",
    "nigeriafuelreserve",
    "rutoruiruhomes",
    "gomacrocherrypits",
@@ -58793,6 +59010,7 @@
    "ford"
   ],
   "houston": [
+   "houstonshowerscoldfront",
    "houstonchickfilametal",
    "houstonurbanleague58",
    "eckhardthubaudit",
@@ -59151,6 +59369,10 @@
    "foofighters"
   ],
   "world": [
+   "francemonuscosupport",
+   "rwandamigrantsfiveeurope",
+   "kinshasastkbuses",
+   "tshisekedichaddeby",
    "katumbimonuscoactive",
    "kenyaiebcomerikwa",
    "zambiabailstayed",
@@ -59967,6 +60189,7 @@
    "rtxspark"
   ],
   "culture": [
+   "koffilavieenroselubumbashi",
    "davidoburnavein",
    "mamansducongowasangi",
    "kalambaydunamis",
@@ -62352,6 +62575,14 @@
   "davidoburnavein": 1,
   "houstonurbanleague58": 1,
   "nigeriafuelreserve": 1,
-  "houstonchickfilametal": 1
+  "houstonchickfilametal": 1,
+  "congoelectricity60days": 1,
+  "koffilavieenroselubumbashi": 1,
+  "tshisekedichaddeby": 1,
+  "kinshasastkbuses": 1,
+  "rwandamigrantsfiveeurope": 1,
+  "houstonshowerscoldfront": 1,
+  "democratscongressrules": 1,
+  "francemonuscosupport": 1
  }
 }
