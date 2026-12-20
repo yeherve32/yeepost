@@ -1,5 +1,155 @@
 {
  "articles": {
+  "bukavu28buriedruzizi": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Bukavu",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 SOUTH KIVU",
+   "title": "Twenty-Eight Coffins in Bukavu: The Building-Collapse Victims Are Buried at Ruzizi Cemetery",
+   "dek": "Six days after a five-storey building under construction collapsed in Ibanda, families collected the bodies after a mass at Bukavu's provincial hospital on Saturday and buried the 28 victims \u2014 18 people survived, and the cause is still not officially established.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Bukavu_at_Sunrise.jpg/960px-Bukavu_at_Sunrise.jpg",
+   "alt": "Bukavu at sunrise (file photograph)",
+   "cap": "Bukavu at sunrise (file photograph, not the collapse site). Photo: Kimmyfari, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "BUKAVU \u2014 Twenty-eight people killed in the collapse of a five-storey building under construction in Bukavu were buried on Saturday, December 19 at Ruzizi cemetery, Actualite.cd reported. Families collected the bodies after a mass at the Bukavu provincial general referral hospital, where relatives paid their last respects before the coffins were taken to the cemetery, a day after a provincial day of mourning on Friday.",
+    "The building came down on Sunday, December 13 on avenue Tanganyika in the Ibanda commune, while concrete slab work was under way, burying about fifty people. Seven died at the scene; after days of searching, the South Kivu governorate put the final toll at 28 dead and 18 survivors pulled from the rubble, among the injured several teenagers aged 15 to 17 who had come to the site for the concrete pour. The provincial government said the funerals would be paid for by the FRN, the movement that controls Bukavu.",
+    "What brought the building down is still not officially established, and no inquiry timetable has been published. A Bukavu civil-society representative said this week the cause would be poor construction, with foundation standards not respected \u2014 an allegation, not a finding. For Congolese families in Houston watching South Kivu from far away, Saturday closed the burial; it did not answer why a building still being built could kill 28 of the people building it."
+   ],
+   "src": "Reporting summarized from Actualite.cd and La Gazette du Continent, Dec. 19, 2026.",
+   "url": "https://gazetteducontinent.cd/sud-kivu-bukavu-rend-un-dernier-hommage-aux-28-victimes-de-leffondrement-dun-immeuble-a-ibanda/",
+   "audio": "https://audio.yeepost.com/bukavu28buriedruzizi.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/bukavu28buriedruzizi.mp3"
+  },
+  "matadi19summonedbilolo": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Matadi",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 KONGO CENTRAL",
+   "title": "Summoned to Kinshasa: 19 Petitioners and the Bureau Called In as 13 Deputies Move Against Governor Bilolo",
+   "dek": "Kongo Central now carries two crises at once \u2014 petitions against four assembly bureau members and a censure motion against Governor Gr\u00e2ce Bilolo's government \u2014 and Kinshasa has answered with consultations, not a vote.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Couch%C3%A9_du_soleil_%C3%A0_Matadi.jpg/960px-Couch%C3%A9_du_soleil_%C3%A0_Matadi.jpg",
+   "alt": "Sunset over Matadi (file photograph)",
+   "cap": "Sunset over Matadi (file photograph). Photo: NGAMPUTU SAGE, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "MATADI \u2014 The Kongo Central provincial assembly's crisis moved toward Kinshasa on Saturday, December 19: Interior Vice-Prime Minister Jacquemain Shabani has summoned the assembly president, the bureau members and 19 petitioning deputies to the capital urgently for consultations, Kongo M\u00e9dia and Reporter.cd reported. The official message, signed December 17, was presented to deputies at Friday's plenary, where Assembly President Papy Mantezolo said it had been received at 11:33 a.m. and 23 of the 40 deputies sat.",
+    "The petitions began on December 16 against Vice-President Pierre Kabangu Nsalambi and Quaestor Rachelle Diazanguka Nsona, each reportedly carrying 19 signatures, with two more then aimed at the rapporteur and deputy rapporteur. On December 17 the crisis reached the executive: 13 deputies filed a censure motion against the government of Governor Gr\u00e2ce Nkuanga Masuangi Bilolo, citing failure to respect Court of Auditors recommendations, alleged embezzlement they say is documented in finance-inspectorate reports, unsanctioned revenue and tolls officials, and persistent insecurity on National Road 1. Those are the signatories' grievances, not established findings.",
+    "At Friday's 105th Council of Ministers, Shabani told the government his ministry had begun consultations after a reported attempt to destabilise the provincial assembly, to remind the protagonists to preserve institutional stability. The summoned deputies are expected in Kinshasa next week, as the ordinary September session nears its close. For Kongo Central families abroad, the question is procedural and plain: if the audit documents exist, they should be tabled and voted on in public \u2014 consultation in the capital is not a verdict either way."
+   ],
+   "src": "Reporting summarized from Kongo M\u00e9dia and Reporter.cd, Dec. 19, 2026.",
+   "url": "https://kongomedia.cd/2026/12/19/kinshasa-informe-dune-tentative-de-destabilisation-au-sein-de-lassemblee-provinciale-du-kongo-central/",
+   "audio": "https://audio.yeepost.com/matadi19summonedbilolo.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/matadi19summonedbilolo.mp3"
+  },
+  "lampedusa19toll": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Lampedusa",
+   "cat": "world",
+   "kicker": "DIASPORA \u00b7 MEDITERRANEAN",
+   "title": "Nineteen Dead, Nine of Them Children: Four More Bodies Recovered off Lampedusa",
+   "dek": "Rescuers recovered a woman, a man and two children on Saturday, raising Friday's dinghy wreck toll to 19; 32 people survived, and the coast guard was still determining whether anyone else is missing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cala_Uccello_Lampedusa.jpg/960px-Cala_Uccello_Lampedusa.jpg",
+   "alt": "Cala Uccello, Lampedusa (file photograph)",
+   "cap": "Cala Uccello, Lampedusa (file photograph, not the wreck site). Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAMPEDUSA \u2014 The death toll from Friday's migrant shipwreck off Lampedusa rose to 19, including nine children, after rescuers recovered four more bodies on Saturday, December 19, the Italian coast guard said, the Associated Press and Reuters reported. The latest victims were a woman, a man and two children; firefighters found two children and a teenager off Cala Maluk on the island's southeastern coast, and the coast guard retrieved one more victim.",
+    "The eight-metre rubber dinghy left Zuwara, Libya, on Wednesday and struck rocks near Cala Maluk shortly after midnight on Friday \u2014 International Migrants Day \u2014 metres from safety, in Save the Children's words. Thirty-two people survived, including four who were hospitalized. Survivors first reported 49 people aboard, but 19 dead and 32 survivors already make 51, so that estimate is being revised; three people were still unaccounted for in some counts, one reportedly fallen overboard during the crossing. Those aboard came from Ethiopia, Ghana, Nigeria, Sudan and Somalia, and survivors told the Red Cross they had paid smugglers between 700 and 6,000 euros depending on nationality.",
+    "Friday's wreck was the deadliest off Lampedusa since April, when 19 bodies were recovered from a boat that had broken down at sea, and the International Organization for Migration counts more than 1,200 people dead or missing on the Mediterranean route this year. For African families in Houston, the arithmetic is the story: fewer arrivals, more deaths, and a toll that was still rising on Saturday night. YEE Post will update this story when the coast guard confirms whether anyone remains missing."
+   ],
+   "src": "Reporting summarized from the Associated Press and Reuters, Dec. 19, 2026.",
+   "url": "https://www.csi.com/news/world/story/0001/20261219/5b3e5547f3d5e8538276685fca181c6f",
+   "audio": "https://audio.yeepost.com/lampedusa19toll.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/lampedusa19toll.mp3"
+  },
+  "houstoncaseyforgery": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 COURTS",
+   "title": "Two Years After the Burial Fight: A Houston Pastor's Ex-Wife Is Charged With Forgery",
+   "dek": "Teresa Casey, now pastor of her father Will Casey Jr.'s church, says she spent two years seeking justice after a claimed remarriage kept him from burial for months; Joanna Love Casey is charged with forgery to defraud or harm and had no comment through her attorney.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/StJohnBaptistThirdWardHouston.JPG/960px-StJohnBaptistThirdWardHouston.JPG",
+   "alt": "A Baptist church in Houston's Third Ward (file photograph, not the Casey church)",
+   "cap": "A Baptist church in Houston's Third Ward (file photograph, not the Casey family's church). Photo: WhisperToMe, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 The ex-wife of longtime Houston pastor Will Casey Jr. has been charged with forgery to defraud or harm, two years after a legal battle over his body delayed his burial for months, FOX 26 Houston reported on Saturday, December 19. His daughter Teresa Casey, now pastor at her father's church, says she has spent the two years seeking justice for him: he did not deserve, in her words, to miss his own funeral service.",
+    "The timeline in the reporting: Joanna Love Casey filed for divorce from Will Casey in January 2024; in April 2024 the 93-year-old pastor became extremely ill, and he died on September 25. Police say Joanna Casey claimed in court documents that she and Will remarried on September 9. Teresa Casey showed FOX 26 video she took at her father's bedside that day, which she says is concrete proof he had neither the mental nor the physical capacity to marry anyone then. The civil battle between ex-wife and daughter kept him unburied for several months.",
+    "Teresa Casey says it took two years to get law enforcement to review the documentation and file criminal charges; through her attorney, Joanna Casey had no comment. A charge is an allegation, not a conviction. For Houston's church families \u2014 including diaspora congregations where a pastor's funeral is a community's own rite of passage \u2014 the case is a warning written in court paper: who is legally a spouse at the end decides who can bury the dead, and the documents had better be true."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 19, 2026.",
+   "url": "https://fox26houston.com/news/houston-pastors-ex-wife-charged-forgery-2-years-after-legal-battle-delayed-his-burial",
+   "audio": "https://audio.yeepost.com/houstoncaseyforgery.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstoncaseyforgery.mp3"
+  },
+  "texasregistrationid2027": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "DIASPORA PRACTICAL \u00b7 TEXAS",
+   "title": "From January 1, Texas Registration Renewals Need Photo ID Showing Legal Presence",
+   "dek": "The TxDMV board did not repeal the rule at its December 10 meeting: most renewals \u2014 in person, by mail and online \u2014 will require acceptable identification, while a renewal filed by December 31 still follows the old procedures.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Texas_Passenger_Car_License_Plate_2020.png/960px-Texas_Passenger_Car_License_Plate_2020.png",
+   "alt": "A Texas passenger license plate design (illustration)",
+   "cap": "A Texas passenger license plate design (illustration, not a real vehicle's plate). Image: Zcarstvnz, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 From January 1, 2027, most Texas vehicle registration renewals will require acceptable photo identification showing legal presence \u2014 in person, by mail and online \u2014 under Texas Department of Motor Vehicles rules adopted in February 2026. The ID requirement already applies to first registrations since March 5, 2026; renewals were held back to New Year's Day, and the board's December 10 agenda carried no item to repeal or change the ID rules, despite a state senator's request that it do so.",
+    "TxDMV's bulletin tells counties to process renewals under the pre-November 2025 procedures until January 1, so a renewal filed by December 31, 2026 still follows the old process. Accepted documents include a REAL ID driver license or state ID not marked limited-term or temporary, a U.S. passport, and other listed forms; the department's ID page had not yet set out exactly how identification is provided online or by mail, so January renewers should check their renewal notice and county tax office first.",
+    "For Houston's immigrant drivers \u2014 including diaspora families whose papers are in process \u2014 the date matters more than the debate: renewing in December avoids the new step entirely, and renewing in January without the right document risks a refused transaction at the counter. Keep the accepted ID with the renewal notice, and do not let the sticker expire while sorting it out."
+   ],
+   "src": "Reporting summarized from TxDMV bulletin RTB 001-26 and Texas registration reporting checked Dec. 11\u201319, 2026.",
+   "url": "https://www.txdmv.gov/sites/default/files/body-files/RTB_001-26_ID_Requirements_for_Vehicle_Registration_Transaction.pdf",
+   "audio": "https://audio.yeepost.com/texasregistrationid2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/texasregistrationid2027.mp3"
+  },
+  "ferregolagospelalbum": {
+   "time": "10:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 10:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "After 'Code 16', a Gospel Album: Ferr\u00e9 Gola Plans Ten Songs for the Faithful",
+   "dek": "With 'Amour Amor' out and the 32-song 'Code 16' due January 8, La Boussole reported Saturday that Ferr\u00e9 Gola is preparing a full gospel album of about ten tracks \u2014 no date yet \u2014 ahead of the March 27 Plenitude Arena concert in Nanterre.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ferr%C3%A9_Gola_2024_performance.jpg/960px-Ferr%C3%A9_Gola_2024_performance.jpg",
+   "alt": "Ferr\u00e9 Gola performing in 2024 (file photograph)",
+   "cap": "Ferr\u00e9 Gola performing in 2024 (file photograph). Photo: DejiJJ, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 Ferr\u00e9 Gola is preparing an entire album of gospel music, about ten tracks intended notably for the faithful and Christian communities, La Boussole reported on Saturday, December 19. The singer presents the direction as a spiritual approach, with no precise timetable announced yet \u2014 a second front opened in the same week 'Amour Amor', the first extract from 'Code 16', reached listeners.",
+    "The calendar around it is already full: 'Code 16' arrives January 8, 2027, and Ferr\u00e9 Gola is announced at the Plenitude Arena in Nanterre on March 27, 2027 to present it, in a configuration the artist has evoked at up to 45,000 seats. December's Congolese charts have belonged to Fally Ipupa; Ferr\u00e9, the other pole of the modern rumba argument, is answering with volume and range \u2014 a rumba album in January, a Paris arena in March, and now a gospel record behind them.",
+    "For Houston's Congolese churches and dance floors alike, the announcement lands on familiar ground: the same voice that carries a Saturday night rumba carries a Sunday morning choir, and many families live in both rooms. No date, no track list, no first single yet \u2014 when the gospel album gets one, YEE Post will report it."
+   ],
+   "src": "Reporting summarized from La Boussole, Dec. 19, 2026.",
+   "url": "https://laboussole5.wordpress.com/2026/12/19/ferre-gola-amour-amor-code-16-premier-extrait/",
+   "audio": "https://audio.yeepost.com/ferregolagospelalbum.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ferregolagospelalbum.mp3"
+  },
   "minembweburundidrone": {
    "time": "9:00 PM CST",
    "stamp": "Dec 19, 2026 \u00b7 9:00 PM CST",
@@ -54741,6 +54891,12 @@
  },
  "lists": {
   "top": [
+   "bukavu28buriedruzizi",
+   "matadi19summonedbilolo",
+   "lampedusa19toll",
+   "houstoncaseyforgery",
+   "texasregistrationid2027",
+   "ferregolagospelalbum",
    "minembweburundidrone",
    "houstonfurniturebank",
    "congodiplomats1978",
@@ -57519,6 +57675,8 @@
    "ford"
   ],
   "houston": [
+   "texasregistrationid2027",
+   "houstoncaseyforgery",
    "houstonfurniturebank",
    "houstongriffingas",
    "houstongulfgate",
@@ -57860,6 +58018,9 @@
    "foofighters"
   ],
   "world": [
+   "lampedusa19toll",
+   "matadi19summonedbilolo",
+   "bukavu28buriedruzizi",
    "kenyawidowsbill",
    "congodiplomats1978",
    "minembweburundidrone",
@@ -58659,6 +58820,7 @@
    "rtxspark"
   ],
   "culture": [
+   "ferregolagospelalbum",
    "keblacksentimentmoko",
    "afrofuturefutureclub",
    "burnaboytaser",
@@ -60990,6 +61152,12 @@
   "congodiplomats1978": 1,
   "kenyawidowsbill": 1,
   "keblacksentimentmoko": 1,
-  "apple95deadline": 1
+  "apple95deadline": 1,
+  "bukavu28buriedruzizi": 1,
+  "matadi19summonedbilolo": 1,
+  "lampedusa19toll": 1,
+  "houstoncaseyforgery": 1,
+  "texasregistrationid2027": 1,
+  "ferregolagospelalbum": 1
  }
 }
