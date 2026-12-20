@@ -1,5 +1,155 @@
 {
  "articles": {
+  "kinshasanightgridlock": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 KINSHASA",
+   "title": "Home at 4 A.M.: After a Night of Gridlock, Kinshasa Reorganises 67 Intersections for the Holidays",
+   "dek": "Thousands of Kinois spent Friday night on the road, some leaving work at 8 p.m. and reaching home at 4 a.m.; Governor Daniel Bumba answered Saturday with rotating police teams, moved bus stops and a ban on long truck parking.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Early_Morning_Traffic_at_Ave_Wagenia%2C_Kinshasa%2C_DRC.jpg",
+   "alt": "Early morning traffic on Avenue Wagenia in Kinshasa, Democratic Republic of Congo (file photograph)",
+   "cap": "Traffic on Avenue Wagenia, Kinshasa (file photograph). Photo: Rahul Tilak, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 The Congolese capital lived through a night of ordeal from Friday, December 18 into Saturday, December 19, when a monster traffic jam paralysed several major arteries, notably around Sendwe, forcing thousands of Kinois to spend the night on the road, Congo Num\u00e9rique reported on Saturday. Some commuters who left their workplaces around 8 p.m. did not reach home until 4 a.m., in the heavy mobility of the year-end festivities.",
+    "Governor Daniel Bumba Lubaki chaired a special meeting of the provincial security committee on Saturday and ordered emergency measures. The management of 67 sensitive intersections is being reorganised, with mixed teams of the Congolese National Police working in rotations for permanent traffic regulation. Bus stops and pirate markets clogging the arteries are to be relocated, the road-regulation support brigade redeployed, and prolonged parking of heavy trucks along the roadways banned.",
+    "Provincial Transport Minister J\u00e9sus-No\u00ebl Sheke said the Kinshasa impound and vehicle-inspection authority, the RFCK, has been ordered to clear abandoned vehicles and wrecks from public rights-of-way without delay, with rigorous sanctions for offenders. The same Saturday, Bumba launched the Soci\u00e9t\u00e9 de Transport de Kinshasa at the Palais du Peuple, and President F\u00e9lix Tshisekedi had said on December 14 that road-building alone would not solve the jams, pointing to indiscipline on public roads and a shortage of regulation officers. On the ground, users remain sceptical: announcements succeed one another, and the jams persist. For Houston families calling home this Christmas, the question is whether a parent leaving work in Kinshasa now gets home before dawn."
+   ],
+   "src": "Reporting summarized from Congo Num\u00e9rique, Dec. 19, 2026.",
+   "url": "https://www.congo-numerique.net/2026/12/kinshasa-embouteillage-monstre-daniel.html",
+   "audio": "https://audio.yeepost.com/kinshasanightgridlock.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasanightgridlock.mp3"
+  },
+  "houstongulfgate": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 SOUTHEAST",
+   "title": "A Taser, a Gunshot and No One Hit: Police Take a Man Into Custody Outside Gulfgate Center",
+   "dek": "Houston police answered a 3 p.m. call about a pedestrian in a moving lane near I-610 and I-45 on Saturday; officers found a man holding a sharp object to his neck, and neither weapon struck him, Assistant Chief Yasar Bashir said.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Gulfgate-_Pine_Valley%2C_Houston%2C_TX%2C_USA_-_panoramio.jpg/960px-Gulfgate-_Pine_Valley%2C_Houston%2C_TX%2C_USA_-_panoramio.jpg",
+   "alt": "The Gulfgate\u2013Pine Valley area of Houston, Texas (file photograph)",
+   "cap": "The Gulfgate\u2013Pine Valley area of southeast Houston (file photograph, not the scene). Photo: Jana Taylor, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 A person was taken into custody just outside the Gulfgate Center Mall in southeast Houston on Saturday, December 19, after a traffic call led police to fire both a taser and a gun, FOX 26 Houston reported. Assistant Chief Yasar Bashir said the incident began with a call around 3 p.m. near I-610 and I-45, reporting a pedestrian in a moving lane of traffic.",
+    "When officers arrived, they reportedly found the man with a sharp object held to his own neck. Police gave verbal commands and he did not comply, Bashir said; at some point one officer used a taser and another fired a gun at him, but he was hit by neither weapon. Officers eventually took him into custody and took the sharp object from him. No injuries were reported.",
+    "Police said they will speak with the Harris County District Attorney's Office on next steps, and bodycam footage is expected to be released in 30 days. No one involved has been identified; one officer has served two years with Houston Police and the second three years, and it was not clear Saturday night whether the man will be charged. Gulfgate's shopping corridors draw families from across the southeast side on the last Saturday before Christmas \u2014 many of them immigrant families \u2014 and a police shooting that hits no one still leaves the same question for them: what happened in the minutes before the weapons were fired, and the bodycam will have to answer it."
+   ],
+   "src": "Reporting summarized from FOX 26 Houston, Dec. 19, 2026.",
+   "url": "https://fox26houston.com/news/houston-gulfgate-center-shooting-2026-december",
+   "audio": "https://audio.yeepost.com/houstongulfgate.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstongulfgate.mp3"
+  },
+  "merlinvuvusoins": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 JUSTICE",
+   "title": "Care for One Detainee, a Closed Door for Another: Merlin Vuvu to Hospital, Onokomba's Release Refused a Hearing",
+   "dek": "The Kinshasa/Gombe prosecutor authorised examinations and treatment for Merlin Vuvu at the referral hospital, ex-Maman Yemo, while the Court of Appeal declined to examine Nathana\u00ebl Onokomba's provisional release, citing the absence of a hierarchy opinion.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/2013_Gombe_Kinshasa_8756714289.jpg/960px-2013_Gombe_Kinshasa_8756714289.jpg",
+   "alt": "The Gombe commune of Kinshasa, Democratic Republic of Congo, in 2013 (file photograph)",
+   "cap": "Gombe, Kinshasa, in 2013 (file photograph). Photo: Antoine Moens de Hase, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "KINSHASA \u2014 The prosecutor's office at the Kinshasa/Gombe high court has issued a medical requisition allowing detained opposition figure Merlin Vuvu to undergo examinations and receive appropriate care at Kinshasa's referral hospital, formerly Maman Yemo, his lawyers confirmed on Friday, December 18, in reporting published Saturday. Counsel Cl\u00e9ment Muza welcomed what he called progress on respect for the right to health, while the defence awaits a decision on the provisional-release request filed on Thursday, December 17.",
+    "Vuvu, coordinator of the Mouvement des r\u00e9volutionnaires congolais and a member of the C64 coalition, was arrested in October in Kongo-Central, taken to the National Cyber Defense Council, and transferred to the Gombe prosecutor on November 4; he is accused of insulting the head of state, according to the reporting. A medical evacuation from the Gombe prosecutor's office to the hospital was announced for Friday.",
+    "The same weekend brought the opposite answer for another detained figure. The Kinshasa-Gombe Court of Appeal rejected a request to open a council chamber to examine the provisional release of Nathana\u00ebl Onokomba, whose health his family and defence say is deteriorating and who was evacuated in emergency to the Eyano medical centre the day before after a crisis in detention; the judges cited the absence of an opinion from the hierarchy, Focus Infos reported. Onokomba has been detained since January 5, 2026, after arrest by National Cyber Defense Council agents. Two sick detainees, two doors: one opened to a hospital, the other closed for want of a signature from above \u2014 and for Congolese families in Houston following these cases from afar, that difference is the state of justice in one weekend."
+   ],
+   "src": "Reporting summarized from Le Potentiel, Digital Congo and Focus Infos, Dec. 19, 2026.",
+   "url": "https://lepotentiel.cd/2026/12/19/rdc-merlin-vuvu-obtient-une-requisition-medicale-pour-des-soins-specialises-la-defense-attend-sa-liberation-provisoire/",
+   "audio": "https://audio.yeepost.com/merlinvuvusoins.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/merlinvuvusoins.mp3"
+  },
+  "burnaboytaser": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "It Was a Taser, Not a Gun: Lagos Police Recover the Device From Burna Boy and Hunt His Alleged Attackers",
+   "dek": "The singer appeared Saturday before detectives at the State Criminal Investigation Department in Panti; police say the object he took from an aide in the viral video is now an exhibit, and the alleged leader of the group that attacked his convoy has been identified.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Untold_2024_-Burna_Boy_%2853926047587%29.jpg/960px-Untold_2024_-Burna_Boy_%2853926047587%29.jpg",
+   "alt": "Burna Boy performing at Untold festival in 2024 (file photograph)",
+   "cap": "Burna Boy performing in 2024 (file photograph). Photo: Nu\u021b\u0103 Lucian, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "LAGOS \u2014 Lagos police say the object Burna Boy took from a security aide in a viral street-confrontation video was a taser gun, not a firearm, and that the device has been recovered and taken in as an exhibit, the Lagos State Police Command announced on Saturday, December 19. The singer, Damini Ogulu, honoured a police invitation and appeared before investigators at the State Criminal Investigation Department in Panti, where he was also presented to Commissioner of Police Tijani Fatai.",
+    "Police said preliminary investigations established what the object was, answering the central question raised by footage that showed the shirtless singer stepping out of his car, chasing a group of men and demanding the object from an aide. Reports say his convoy was blocked by men described as agberos after a night out, vehicles were attacked, the windscreen of his black Ferrari SF90 was damaged, and a security aide was reportedly hit on the head with a bottle \u2014 allegations, not established findings. The command said the alleged leader of the attacking group has been identified and a manhunt launched for his arrest.",
+    "No charge against Burna Boy was announced, and police have not said whether the taser was activated, directed at anyone, or licensed. The distinction still matters: a firearm in the video would have been one kind of case, and a recovered taser, held as an exhibit while detectives hunt the other side of the confrontation, is another. For the diaspora audience that made the clip viral from Houston to London, Saturday's update settles the object \u2014 and leaves the street fight itself, and who answers for it, open."
+   ],
+   "src": "Reporting summarized from ThisDay and the Lagos State Police Command statement, Dec. 19, 2026.",
+   "url": "https://thisday.com.ng/police-recover-taser-from-burna-boy-as-manhunt-begins-for-attackers/",
+   "audio": "https://audio.yeepost.com/burnaboytaser.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/burnaboytaser.mp3"
+  },
+  "houstongriffingas": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 WEST SIDE",
+   "title": "$50 at a Time: Shaquill Griffin and Council Member Pollard Give Away $12,000 in Gas on Westheimer",
+   "dek": "More than 50 cars lined up Saturday at Kroozin Plus, 10146 Westheimer, for free fuel capped at $50 per driver, alongside a toy drive and a Christmas tree giveaway the organisers hope to grow to 1,500 trees next year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2024_Edward_Pollard_%28cropped%29.jpg/960px-2024_Edward_Pollard_%28cropped%29.jpg",
+   "alt": "Houston City Council Member Edward Pollard in 2024 (file photograph)",
+   "cap": "Houston City Council Member Edward Pollard in 2024 (file photograph). Photo: Ed Uthman, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "HOUSTON \u2014 Shaquill Griffin, his wife Shauntrell Griffin and Houston City Council Member Edward Pollard hosted a free gasoline giveaway on Saturday, December 19, at Kroozin Plus Gas Station, 10146 Westheimer, offering about $12,000 worth of gas to drivers in west Houston, We Are Houston reported, drawing on Houston Chronicle reporting. Drivers could receive up to $50 worth of free gas, first come, first served, and more than 50 cars lined up along Westheimer Road.",
+    "Organisers said the giveaway was meant to ease the financial burden families face during the holiday season, when everyday expenses keep rising; Pollard, who represents District J, said the initiative grew out of conversations with the Griffin family about affordability among residents. Houston gas prices rose 6.3 percent in October from a year earlier, against a 1.3 percent rise in overall consumer prices, according to the U.S. Bureau of Labor Statistics.",
+    "The event also included a toy drive and a Christmas tree giveaway, coordinated with Houston attorney Adrian Thomas Rogers, and organisers hope to expand the tree giveaway next year to as many as 1,500 trees. Kroozin manager Azim Makanojiya said the station has been Houston-based since 2013 and plans to make the gas giveaway an annual tradition; residents Erika Amaya and Mildred Crump were among those who received free gas. Westheimer's corridor is home to many of Houston's African immigrant families, for whom $50 of fuel in Christmas week is not a gesture but a budget line \u2014 groceries, a shift across town, a drive to church \u2014 and the queue along the road said so."
+   ],
+   "src": "Reporting summarized from We Are Houston and the Houston Chronicle, Dec. 19, 2026.",
+   "url": "https://wehouston.org/news/2026/12/19/griffin-pollard-gas-giveaway-west-houston",
+   "audio": "https://audio.yeepost.com/houstongriffingas.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstongriffingas.mp3"
+  },
+  "afrofuturefutureclub": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 19, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 MUSIC",
+   "title": "No Stadium This December: AfroFuture Moves Into a Permanent Home in Accra, and Sunday Brings Amapiano",
+   "dek": "Future Club, a 1.5-acre compound at 1 Shiashie in East Legon, opened December 16 and runs the AfroFuture Residency through New Year's Eve \u2014 Rcee on Tuesday, Victony on December 28, Young Jonn on December 29 \u2014 with the stadium festival returning in December 2027.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Concert_Goers_in_Accra.jpg/960px-Concert_Goers_in_Accra.jpg",
+   "alt": "Concert-goers in Accra, Ghana (file photograph)",
+   "cap": "Concert-goers in Accra (file photograph, not Future Club). Photo: Owula kpakpo, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 19, 2026",
+   "body": [
+    "ACCRA \u2014 AfroFuture, the festival formerly known as Afrochella, has skipped the stadium this Detty December and moved into a permanent home: Future Club, a roughly 1.5-acre creative compound at 1 Shiashie in East Legon, which opened on Wednesday, December 16, and hosts the AfroFuture Residency through New Year's Eve. The organisers describe it as a year-round third place for the city and the diaspora \u2014 a main stage, bars, a kitchen, a market, rotating art and fashion, and a Diaspora Den for those returning or arriving for the first time.",
+    "The residency's remaining nights are the practical part for anyone landing in Accra this week: Amapiano and Brunch with Jazzwrld and Thukuthela on Sunday, December 20; Rcee and Friends on Tuesday, December 22; Victony: The Bonfire Experience on Monday, December 28; Young Jonn Live on Tuesday, December 29; and a New Year's Eve party on Thursday, December 31, alongside live podcasts, film screenings and poetry slams. A founding membership costs GH\u20b54,100, about $350, covering every December night and Future Club through 2027, with founding members' names etched in stone at the venue; single tickets are also listed for the headline nights, and all events are 18 and over with valid ID.",
+    "The stadium festival is not gone: AfroFuture says it returns to El Wak in December 2027, the centrepiece of its tenth-anniversary year. That makes this December a different kind of homecoming \u2014 smaller, resident, built to stay open after the diaspora flies back. For Houston families with one foot in Accra every December, the address to know is no longer a stadium gate but 1 Shiashie, and Sunday's amapiano brunch is the first test of whether the permanent home feels like one."
+   ],
+   "src": "Reporting summarized from AfroFuture and Inside Success Ghana, Dec. 2026.",
+   "url": "https://www.afrofuture.com/futureclub",
+   "audio": "https://audio.yeepost.com/afrofuturefutureclub.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/afrofuturefutureclub.mp3"
+  },
   "kinshasastk3190free": {
    "time": "7:00 PM CST",
    "stamp": "Dec 19, 2026 \u00b7 7:00 PM CST",
@@ -54436,6 +54586,12 @@
  },
  "lists": {
   "top": [
+   "kinshasanightgridlock",
+   "houstongulfgate",
+   "merlinvuvusoins",
+   "burnaboytaser",
+   "houstongriffingas",
+   "afrofuturefutureclub",
    "kinshasastk3190free",
    "houstonwalterswoman",
    "sowore500kmanifesto",
@@ -57201,6 +57357,8 @@
    "ford"
   ],
   "houston": [
+   "houstongriffingas",
+   "houstongulfgate",
    "houstonpitnerchest",
    "houstonchristmasfront",
    "houstonwalterswoman",
@@ -57539,6 +57697,8 @@
    "foofighters"
   ],
   "world": [
+   "merlinvuvusoins",
+   "kinshasanightgridlock",
    "sowore500kmanifesto",
    "kinshasastk3190free",
    "sudanwfp700to200",
@@ -58333,6 +58493,8 @@
    "rtxspark"
   ],
   "culture": [
+   "afrofuturefutureclub",
+   "burnaboytaser",
    "davido60kblackmail",
    "fallyassocienumero1",
    "samarinolibelluleclip",
@@ -60649,6 +60811,12 @@
   "sowore500kmanifesto": 1,
   "davido60kblackmail": 1,
   "houstonchristmasfront": 1,
-  "houstonpitnerchest": 1
+  "houstonpitnerchest": 1,
+  "kinshasanightgridlock": 1,
+  "houstongulfgate": 1,
+  "merlinvuvusoins": 1,
+  "burnaboytaser": 1,
+  "houstongriffingas": 1,
+  "afrofuturefutureclub": 1
  }
 }
