@@ -1,5 +1,155 @@
 {
  "articles": {
+  "ituri5000monusco": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Djugu",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 ITURI",
+   "title": "Five Thousand People Behind the Peacekeepers' Wire: Ituri Families Shelter at Drodro and Rhoo After the Largu Attack",
+   "dek": "About 2,000 people sought protection at the MONUSCO base in Drodro and some 3,000 more at Rhoo after Friday's CODECO-attributed attacks in Djugu territory, where at least nine civilians were killed at Largu.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rhoe%2C_Bunia%2C_Bintou_Keita_in_PHOTO_DU_JOUR_DU_MARDI_14_DECEMBRE_2021.jpg/960px-Rhoe%2C_Bunia%2C_Bintou_Keita_in_PHOTO_DU_JOUR_DU_MARDI_14_DECEMBRE_2021.jpg",
+   "alt": "MONUSCO at Rhoo, near Bunia, in December 2021 (file photograph)",
+   "cap": "MONUSCO at Rhoo, near Bunia, in December 2021 (file photograph, not this week's sheltering families). Photo: MONUSCO Photos, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "DJUGU \u2014 About 5,000 civilians placed themselves under the protection of United Nations peacekeepers in Djugu territory, Ituri, after a series of attacks attributed to CODECO militia on Friday, December 18, KivuMedia and Grace Voice FM reported on Saturday night, citing MONUSCO. Roughly 2,000 people, including displaced families from Djangi and residents of Largu, sought refuge at the base in Drodro; about 3,000 more gathered at the base in Rhoo as armed men were reported nearby.",
+    "Bangladeshi peacekeepers were put on maximum alert, fired warning shots to halt the attackers' advance and sent two reinforced patrols into the Largu market sector, the reporting said. Largu's trading centre was attacked before dawn on Friday: Djugu administrator Ruphin Mapela put the toll at nine civilians killed, while Bahema-Nord civil society counted eleven, including two elderly women and a minor. Humanitarian and health organisations were stranded in Largu and suspended work, and the wounded were taken to Drodro's general referral hospital.",
+    "The sheltering comes in the same week the Security Council renewed MONUSCO's mandate for a year, and while Ituri carries the largest share of Congo's Ebola outbreak, where insecurity already restricts surveillance and care. For Congolese families in Houston with people in Djugu, the number to hold is not only the dead at Largu but the 5,000 living who judged a peacekeeper's fence safer than their own homes on Friday night."
+   ],
+   "src": "Reporting summarized from KivuMedia and Grace Voice FM, Dec. 19-20, 2026.",
+   "url": "https://www.gracevoicefm.com/article.php?slug=ituri-plus-de-5-000-civils-proteges-par-les-casques-bleus-de-la-monusco-apres-des-attaques-armees-a-djugu",
+   "audio": "https://audio.yeepost.com/ituri5000monusco.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ituri5000monusco.mp3"
+  },
+  "houstonlopezhome": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Conroe",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 CONROE",
+   "title": "Shot Multiple Times Saving a Family, Home for Christmas: Deputy Lopez Leaves the Hospital in Conroe",
+   "dek": "Montgomery County SWAT Deputy C. Lopez, one of five deputies hit by gunfire during the December 4 Artavia hostage rescue, left HCA Houston Healthcare Conroe on Saturday night to a line of fellow deputies and a procession home.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Conroe_City_Hall.jpg/960px-Conroe_City_Hall.jpg",
+   "alt": "Conroe City Hall (file photograph)",
+   "cap": "Conroe City Hall (file photograph). Photo: Stedil, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "CONROE \u2014 Montgomery County SWAT Deputy C. Lopez left the hospital on Saturday night, December 19, more than two weeks after he was shot multiple times during the December 4 hostage rescue in the Artavia community, KHOU and the Montgomery County Police Reporter reported. Fellow deputies lined his path as he left HCA Houston Healthcare Conroe, and a procession of law-enforcement vehicles escorted him home.",
+    "Lopez was one of five deputies hit by gunfire that morning, when a SWAT-led team entered a home on Galileo Gates Drive to free a 34-year-old woman and three young people, ages 9, 11 and 18, held at gunpoint. The suspect, identified by the sheriff as 45-year-old Buck Caples, was killed; the hostages were rescued, with an 18-year-old struck by shrapnel. Two deputies were seriously wounded and underwent surgery, and Sheriff Wesley Doolittle credited their armour and equipment with keeping them alive.",
+    "Congress honoured the wounded deputies this week, and the sheriff's office has asked the community to keep them in its thoughts. Saturday night's procession was the county's own answer: a deputy who went into a house for somebody else's children, carried out by gunfire, walking out of a hospital six days before Christmas with his colleagues standing in a line to see him home."
+   ],
+   "src": "Reporting summarized from KHOU and the Montgomery County Police Reporter, Dec. 19-20, 2026.",
+   "url": "https://www.theactualnews.com/story/montgomery-county-swat-deputy-shot-multiple-times-during-artavia-hostage-ff90f967",
+   "audio": "https://audio.yeepost.com/houstonlopezhome.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonlopezhome.mp3"
+  },
+  "congofloodrains2027": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO \u00b7 WEATHER",
+   "title": "Three Months of Heavy Rain Ahead: Congo Is Warned of Floods From December to February, Kinshasa First",
+   "dek": "METTELSAT's seasonal forecast, carried again by the Congolese Press Agency on Saturday night, puts much of the country under above-normal rainfall through February 2027, with flood and landslide risk in Kinshasa, Bukavu, Goma and other named cities.",
+   "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/2010_flooding_Kinshasa_4581137584.jpg",
+   "alt": "Flooding in Kinshasa in 2010 (file photograph)",
+   "cap": "Flooding in Kinshasa in 2010 (file photograph, not this season). Photo: Radio Okapi, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "KINSHASA \u2014 The Democratic Republic of Congo faces three months of above-normal rainfall between December 2026 and February 2027, with a risk of flooding and landslides in vulnerable areas, the national meteorology agency METTELSAT has warned in a seasonal forecast the Congolese Press Agency carried again on Saturday night, December 19. Kinshasa, Bukavu, Kisangani, Goma, Bunia, Kananga, Mbuji-Mayi, Matadi, Boma, Mbandaka, Kindu and Gemena are among the cities named; near-normal rainfall is expected in parts of the south, including Kolwezi and Lubumbashi.",
+    "The warning coincides with a strong El Ni\u00f1o expected to hold through February. In the National Assembly on December 11, deputy Eric Tshikuma turned the forecast into a motion, telling colleagues a weather alert is not a news bulletin but a countdown, and asking the government for a costed national contingency plan for December to February \u2014 prevention and response, with funding sources, named officials and a timetable \u2014 before the 2027 budget takes effect on January 1.",
+    "Regional forecasters also see excess rainfall around Kinshasa-Brazzaville between January and March, with possible urban flooding and a rise in the Congo River. For diaspora families who fund rent, school fees and repairs back home, this is practical news, not weather small talk: the same households that flooded in past seasons should hear, before the water, which neighbourhoods are exposed and what the state says it will do. YEE Post will follow the contingency plan, if one is published."
+   ],
+   "src": "Reporting summarized from ACP, Mining & Business and Actualite en Bref, Dec. 9-19, 2026.",
+   "url": "https://miningandbusiness.com/rainy-season-2026-2027-the-drc-under-the-threat-of-flooding-en/",
+   "audio": "https://audio.yeepost.com/congofloodrains2027.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/congofloodrains2027.mp3"
+  },
+  "houstonprecinct4patrols": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 HOLIDAYS",
+   "title": "Drones Over the Parking Lots: Precinct 4 Puts Its Largest Holiday Patrol on Houston's Shopping Centres",
+   "dek": "Constable Mark Herman's office says deputies are watching retail parking lots from the air and handing out crime-prevention report cards, in what it calls its largest holiday patrol and DWI initiative of the year.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/JC_Penney%2C_Galleria_Mall.jpg/960px-JC_Penney%2C_Galleria_Mall.jpg",
+   "alt": "A department store at Houston's Galleria (file photograph)",
+   "cap": "A department store at Houston's Galleria (file photograph). Photo: Michael Rivera, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "HOUSTON \u2014 Harris County Precinct 4 has stepped up patrols at retail centres across northwest Houston for the final shopping days before Christmas, KHOU reported on Saturday, December 19. Deputies are using drones to monitor parking lots and handing out crime-prevention materials to shoppers. Constable Mark Herman's office announced the push on Friday as its largest holiday patrol and driving-while-intoxicated initiative of the year, with increased presence at shopping centres, businesses and parking lots and a crackdown on impaired drivers.",
+    "Deputies will also distribute holiday safety tips and conduct vehicle burglary-prevention report cards, checking whether cars are left with valuables in view. The office's standing advice is plain: park in well-lit areas, lock vehicles, keep purchases out of sight, never leave a car running unattended, track deliveries, and beware fraudulent package-delivery texts. Hundreds of contract deputies continue their regular neighbourhood patrols alongside the retail push.",
+    "For Houston's diaspora families \u2014 many shopping this weekend for children here and parcels for family abroad \u2014 the practical meaning is twofold: more marked cars and eyes over the lots where break-ins spike in December, and more impaired-driving enforcement on the roads home. The constable's office did not say how long the initiative will run; its 24-hour dispatch line is 281-376-3472."
+   ],
+   "src": "Reporting summarized from KHOU and Cypress News Review, Dec. 18-19, 2026.",
+   "url": "https://www.cypressnewsreview.com/cypress-police-roundup-holiday-patrol-and-dwi-initiative-copper-theft-on-northwest-freeway/",
+   "audio": "https://audio.yeepost.com/houstonprecinct4patrols.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonprecinct4patrols.mp3"
+  },
+  "springjeremiahteixeira": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Spring",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 SPRING",
+   "title": "'One Hour at a Time': Spring Holds a Vigil for Jeremiah Teixeira, 11, After Brain Surgery",
+   "dek": "The Cox Intermediate student was struck in a Rayford Road crosswalk on his way to school on Wednesday; his mother says he survived emergency brain surgery, and the family is asking for prayer while the investigation continues.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%22Respect_the_Crosswalk%22_-_Flickr_-_Diego3336.jpg/960px-%22Respect_the_Crosswalk%22_-_Flickr_-_Diego3336.jpg",
+   "alt": "A pedestrian crosswalk (file photograph)",
+   "cap": "A pedestrian crosswalk (file photograph, not Rayford Road). Photo: Diego Torres Silvestre, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "SPRING \u2014 Jeremiah Teixeira, 11, remains in critical condition in a Houston hospital after emergency brain surgery, and his Spring community gathered for a vigil urging him to keep fighting, KHOU reported on Saturday, December 19. Jeremiah, a Cox Intermediate School student in Conroe ISD, was riding to school with a friend at about 7 a.m. on Wednesday, December 16, when he was struck in the crosswalk at Rayford Road and Waterbend Cove, near the Harmony neighbourhood. The Texas Department of Public Safety said a southbound Ford F-250 pulling a trailer hit him; the driver stayed at the scene and is cooperating, and no charges have been announced.",
+    "Jeremiah was taken first to Memorial Hermann in The Woodlands, then flown to Memorial Hermann in the Texas Medical Center, where surgeons operated to remove skull fragments and relieve pressure from bleeding in his brain. His uncle Ethan Crane wrote that the collision left him with a shattered skull; his mother, Katie Teixeira, said on Thursday that he survived the night and the family is taking things one hour at a time, with the first 48 hours after surgery the most critical. A fundraiser for his medical care, rehabilitation and time off work for his mother had passed $106,000 by Wednesday night.",
+    "The crash investigation, led by DPS with the Montgomery County Precinct 3 Constable's Office, is still active. For Houston-area parents \u2014 diaspora families included, whose children walk and ride the same arterial crossings to school \u2014 Jeremiah's case is the December fear made specific: a green arrow, a crosswalk, sun in a driver's eyes, and a family measuring recovery in hours. YEE Post will update his condition as the family releases it."
+   ],
+   "src": "Reporting summarized from KHOU, People and Click2Houston, Dec. 17-19, 2026.",
+   "url": "https://people.com/ebike-crash-11-year-old-boy-critical-condition-emergency-brain-surgery-12397431",
+   "audio": "https://audio.yeepost.com/springjeremiahteixeira.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/springjeremiahteixeira.mp3"
+  },
+  "davidooriadefinale": {
+   "time": "12:00 AM CST",
+   "stamp": "Dec 20, 2026 \u00b7 12:00 AM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "culture",
+   "kicker": "CULTURE \u00b7 AFROBEATS",
+   "title": "Three Nights, Three Sell-Outs: Davido Closes Oriad\u00e9 in Lagos With Adekunle Gold, Fave, Peruzzi \u2014 and Chioma Dancing to 'Assurance'",
+   "dek": "The Friend Night finale of Davido's 15-year residency at the National Theatre ran past midnight on Saturday, opening with 'FIA' and closing with 'I Know Who I Be', after Diamond Platnumz and Zuchu lit up night two.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg/960px-2009_National_Arts_Theatre_Lagos_Nigeria_6350723082.jpg",
+   "alt": "The National Arts Theatre in Lagos in 2009 (file photograph)",
+   "cap": "The National Arts Theatre in Lagos in 2009 (file photograph; the venue is now the Wole Soyinka Centre for Culture and Creative Arts). Photo: crashdburnd, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 20, 2026",
+   "body": [
+    "LAGOS \u2014 Davido closed his Oriad\u00e9 residency at the National Theatre in Lagos late on Saturday night, December 19, completing three sold-out nights marking fifteen years in music, TalkGlitz reported from fan clips inside the hall. The Friend Night finale opened with 'FIA', pyrotechnics and the whole hall singing, and ran through 'Aye' and 'No Competition' before Davido thanked fans, family and friends and closed with 'I Know Who I Be'.",
+    "Adekunle Gold joined him for their 2018 hit 'High'; after midnight Fave came out for 'Kante', their 2023 collaboration from Timeless, and Peruzzi followed, with one fan clip claiming he almost stole the show. A guest brought out for 'Awuke' was identified by fan pages as YG Marley himself, but the footage is too dark to confirm and neither artist had posted about it. Chioma was filmed dancing as Davido performed 'Assurance', the 2018 love song he wrote for her, and his uncle, Osun State governor Ademola Adeleke, showed off his dance moves in the crowd. Davido also paused to congratulate a couple who had married that day and come to the show to celebrate.",
+    "Night two had brought out Diamond Platnumz \u2014 with his wife Zuchu backstage alongside Davido and Chioma \u2014 plus Zlatan, Shoday, Mayorkun and FOLA, after a Legend Night opening with Naeto C, Runtown, Patoranking and CKay. The choice of venue was the statement: the National Theatre in Iganmu, now the Wole Soyinka Centre, reopened in 2025 after years of closure, and Davido filled it three nights running at prices reported from 80,000 to 2 million naira. For Houston's Afrobeats diaspora, who followed the clips from another time zone, Oriad\u00e9 ends as it was billed: a homecoming, sold out, on home ground."
+   ],
+   "src": "Reporting summarized from TalkGlitz, Dec. 20, 2026.",
+   "url": "https://talkglitz.media/news/davido-oriade-finale-adekunle-gold-yg-marley-chioma-d7ffd8",
+   "audio": "https://audio.yeepost.com/davidooriadefinale.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/davidooriadefinale.mp3"
+  },
   "butembo70000bazaiba": {
    "time": "11:00 PM CST",
    "stamp": "Dec 19, 2026 \u00b7 11:00 PM CST",
@@ -55041,6 +55191,12 @@
  },
  "lists": {
   "top": [
+   "ituri5000monusco",
+   "houstonlopezhome",
+   "congofloodrains2027",
+   "houstonprecinct4patrols",
+   "springjeremiahteixeira",
+   "davidooriadefinale",
    "butembo70000bazaiba",
    "houstoncharlesstewart77",
    "bakoletshisekedikinshasa",
@@ -57831,6 +57987,9 @@
    "ford"
   ],
   "houston": [
+   "springjeremiahteixeira",
+   "houstonprecinct4patrols",
+   "houstonlopezhome",
    "houstoncharlesstewart77",
    "texasregistrationid2027",
    "houstoncaseyforgery",
@@ -58175,6 +58334,8 @@
    "foofighters"
   ],
   "world": [
+   "congofloodrains2027",
+   "ituri5000monusco",
    "kinshasarfcksuspend",
    "ghanascholarship32m",
    "pleiademaisondialogue",
@@ -58982,6 +59143,7 @@
    "rtxspark"
   ],
   "culture": [
+   "davidooriadefinale",
    "ferregolagospelalbum",
    "keblacksentimentmoko",
    "afrofuturefutureclub",
@@ -61326,6 +61488,12 @@
   "bakoletshisekedikinshasa": 1,
   "pleiademaisondialogue": 1,
   "ghanascholarship32m": 1,
-  "kinshasarfcksuspend": 1
+  "kinshasarfcksuspend": 1,
+  "ituri5000monusco": 1,
+  "houstonlopezhome": 1,
+  "congofloodrains2027": 1,
+  "houstonprecinct4patrols": 1,
+  "springjeremiahteixeira": 1,
+  "davidooriadefinale": 1
  }
 }
