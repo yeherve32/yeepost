@@ -47,6 +47,28 @@ if (window.__ypFrontPromise) window.__ypFrontPromise.catch(function(){});</scrip
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
 <script>/* Stage 1: theme before first paint — stored choice, else system preference, default light */
 try{var _t=localStorage.getItem('yp-theme');if(!_t)_t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';document.documentElement.setAttribute('data-theme',_t);}catch(e){document.documentElement.setAttribute('data-theme','light');}</script>
+<script>/* Geo-language default (owner approved Dec 25, 2026): country decides the
+   first visit, the reader's manual choice always wins. Country only, via
+   Cloudflare's same-origin trace; no city or precise location is collected
+   or stored. This only STARTS the fetch early (fail-open, 1.5s timeout);
+   the language switcher code below applies the result. No fetch at all
+   when a manual choice, a geo flag, or a pre-feature googtrans language
+   cookie already exists. */
+/* YP_GEO_EARLY_START */
+(function(){
+  try{
+    if(localStorage.getItem('yp-lang-manual') || localStorage.getItem('yp-lang-geo')) return;
+    if(/(?:^|;\s*)googtrans=\/en\/[a-zA-Z-]+/.test(document.cookie || '')) return;
+    if(!window.fetch) return;
+    var ctl = ('AbortController' in window) ? new AbortController() : null;
+    var to = ctl ? setTimeout(function(){ try{ ctl.abort(); }catch(e){} }, 1500) : null;
+    window.__ypGeoTrace = fetch('/cdn-cgi/trace', {cache:'no-store', signal: ctl ? ctl.signal : undefined})
+      .then(function(r){ if(to) clearTimeout(to); return r.ok ? r.text() : ''; })
+      .catch(function(){ if(to) clearTimeout(to); return ''; });
+  }catch(e){}
+})();
+/* YP_GEO_EARLY_END */
+</script>
 <style>
 :root{
   --paper:#F5F2EA; --paper2:#EFE9DC; --ink:#171717; --ink2:#333333; --muted:#6E6960;
@@ -897,7 +919,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Friday, December 25, 2026</b> &nbsp;·&nbsp; 1:33 PM CST</span>
+    <span class="date-line"><b>Friday, December 25, 2026</b> &nbsp;·&nbsp; 2:20 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1245,7 +1267,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Friday, December 25, 2026 · 1:33 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Friday, December 25, 2026 · 2:20 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -3905,7 +3927,104 @@ openArticle = function(id){
     if(tr) document.getElementById("rTitle").textContent = tr;
   }
 };
-document.getElementById("langSelect").addEventListener("change", function(){ applyLanguage(this.value); });
+/* ---- Geo-language default (owner approved Dec 25, 2026) ----
+   Country decides the FIRST visit; a manual choice always wins forever.
+   Pure country mapping (owner's choice — no browser-language tiebreak).
+   Only languages in the selector above; unmapped country = English.
+   Multilingual states, one deliberate choice each: BE=fr (owner example),
+   CA=en, CH=de, CM=fr, MA/DZ/TN=ar, KE/UG=en, IN=hi, ET=am, MU/SC/VU=fr,
+   GQ=es, PR=es. ln/yo/ha have no country default (manual only): CD stays
+   fr and NG stays en per the owner. Flags: yp-lang-manual (reader chose;
+   permanent, geo never reapplies) vs yp-lang-geo (country default was
+   applied; returning visitor needs no new trace fetch). A pre-feature
+   googtrans cookie is adopted as a manual choice, untouched. */
+/* YP_GEO_INIT_START */
+var YP_GEO_LANG = {
+  CD:'fr',CG:'fr',FR:'fr',BE:'fr',LU:'fr',MC:'fr',SN:'fr',CI:'fr',CM:'fr',ML:'fr',BF:'fr',NE:'fr',TD:'fr',GA:'fr',BJ:'fr',TG:'fr',GN:'fr',MG:'fr',HT:'fr',CF:'fr',DJ:'fr',KM:'fr',BI:'fr',RW:'fr',MU:'fr',SC:'fr',VU:'fr',
+  US:'en',GB:'en',NG:'en',GH:'en',KE:'en',ZA:'en',CA:'en',AU:'en',NZ:'en',IE:'en',JM:'en',TT:'en',BB:'en',BS:'en',BZ:'en',GY:'en',LR:'en',SL:'en',GM:'en',ZW:'en',ZM:'en',MW:'en',UG:'en',BW:'en',NA:'en',SG:'en',PH:'en',PK:'en',BD:'en',LK:'en',NP:'en',MT:'en',FJ:'en',PG:'en',SB:'en',TO:'en',WS:'en',AG:'en',DM:'en',GD:'en',KN:'en',LC:'en',VC:'en',
+  AO:'pt',MZ:'pt',PT:'pt',BR:'pt',CV:'pt',GW:'pt',ST:'pt',TL:'pt',
+  TZ:'sw',
+  ES:'es',MX:'es',CO:'es',AR:'es',PE:'es',VE:'es',CL:'es',EC:'es',GT:'es',CU:'es',DO:'es',BO:'es',PY:'es',HN:'es',SV:'es',NI:'es',CR:'es',PA:'es',UY:'es',PR:'es',GQ:'es',
+  EG:'ar',SA:'ar',AE:'ar',QA:'ar',KW:'ar',OM:'ar',JO:'ar',LB:'ar',SY:'ar',IQ:'ar',YE:'ar',LY:'ar',TN:'ar',DZ:'ar',MA:'ar',SD:'ar',PS:'ar',BH:'ar',MR:'ar',
+  DE:'de',AT:'de',CH:'de',LI:'de',
+  IT:'it',SM:'it',VA:'it',
+  NL:'nl',SR:'nl',
+  TR:'tr', PL:'pl', UA:'uk',
+  RU:'ru',BY:'ru',
+  JP:'ja', KR:'ko',
+  CN:'zh-CN',TW:'zh-CN',HK:'zh-CN',MO:'zh-CN',
+  IN:'hi', ET:'am'
+};
+var YP_LANG_CODES = ['en','fr','ln','sw','de','it','es','pt','ar','zh-CN','hi','ru','ja','ko','nl','tr','pl','uk','yo','ha','am'];
+function ypLangValid(l){ return YP_LANG_CODES.indexOf(l) >= 0; }
+function ypStoredLang(k){ try{ var v = localStorage.getItem(k); return ypLangValid(v) ? v : null; }catch(e){ return null; } }
+function ypSetStoredLang(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+function ypGoogtransLang(){ var m = (document.cookie || '').match(/(?:^|;\s*)googtrans=\/en\/([a-zA-Z-]+)/); return (m && ypLangValid(m[1])) ? m[1] : null; }
+function ypClearGoogtrans(){
+  try{
+    document.cookie = 'googtrans=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    document.cookie = 'googtrans=; path=/; domain=.yeepost.com; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+  }catch(e){}
+}
+function ypApplyStoredLanguage(lang){
+  var sel = document.getElementById('langSelect');
+  if(sel) sel.value = lang;
+  applyLanguage(lang);
+}
+var ypManualTouched = false;
+document.getElementById("langSelect").addEventListener("change", function(){
+  ypManualTouched = true;
+  var lang = this.value;
+  ypSetStoredLang('yp-lang-manual', lang);
+  try{ localStorage.removeItem('yp-lang-geo'); }catch(e){}
+  if(lang === 'en'){
+    var wasTranslated = !!window.__ypWasTranslated;
+    ypClearGoogtrans();
+    applyLanguage('en');
+    window.__ypWasTranslated = false;
+    /* Google Translate has already rewritten the DOM; only a reload
+       restores the original English. The manual flag above makes the
+       reload land in English with no geo fetch. URL (incl. ?story=)
+       is preserved. */
+    if(wasTranslated) location.reload();
+    return;
+  }
+  window.__ypWasTranslated = true;
+  applyLanguage(lang);
+});
+(function ypInitLanguage(){
+  var manual = ypStoredLang('yp-lang-manual');
+  if(manual){
+    if(manual === 'en'){ ypClearGoogtrans(); var s = document.getElementById('langSelect'); if(s) s.value = 'en'; }
+    else { window.__ypWasTranslated = true; ypApplyStoredLanguage(manual); }
+    return;
+  }
+  var geo = ypStoredLang('yp-lang-geo');
+  if(geo){
+    if(geo === 'en'){ ypClearGoogtrans(); }
+    else { window.__ypWasTranslated = true; ypApplyStoredLanguage(geo); }
+    return;
+  }
+  var pre = ypGoogtransLang();
+  if(pre){
+    /* Pre-feature manual choice: adopt it as manual, never override. */
+    ypSetStoredLang('yp-lang-manual', pre);
+    if(pre === 'en'){ ypClearGoogtrans(); }
+    else { window.__ypWasTranslated = true; ypApplyStoredLanguage(pre); }
+    return;
+  }
+  if(window.__ypGeoTrace){
+    window.__ypGeoTrace.then(function(text){
+      if(ypManualTouched || ypStoredLang('yp-lang-manual')) return;
+      var m = String(text || '').match(/(?:^|\n)loc=([A-Za-z]{2})/);
+      if(!m) return; /* trace failed/timed out: fail open to English, retry next visit */
+      var lang = YP_GEO_LANG[m[1].toUpperCase()] || 'en';
+      ypSetStoredLang('yp-lang-geo', lang);
+      if(lang !== 'en'){ window.__ypWasTranslated = true; ypApplyStoredLanguage(lang); }
+    }).catch(function(){});
+  }
+})();
+/* YP_GEO_INIT_END */
 
 /* ---- E7: Listen landing + photo gallery ---- */
 // Photo gallery groups: the 7 E4 topics in order (a story in two
@@ -4151,7 +4270,7 @@ function googleTranslateElementInit(){ try{ new google.translate.TranslateElemen
 <!-- COOKIE CONSENT BAR — Dec 6, 2026 (owner approved Dec 6, 2026 ~11:39 PM CST). Functional language cookie always on; Cloudflare Web Analytics is cookieless; Google Analytics (GA4) and Google advertising (AdSense) load ONLY after the visitor accepts. Both IDs are placeholders until the owner supplies them — see COOKIE-AND-ADS-TODO.md. -->
 <div class="cookiebar" id="cookieBar" role="region" aria-label="Cookie consent">
   <div class="inner">
-    <p><b>Cookies at YEE Post:</b> We use cookies to run the site and, with your permission, to measure readership and show ads. Always on: one functional cookie (<b>googtrans</b>) that remembers your language choice, and small on-site flags that remember you have seen this notice. Cloudflare Web Analytics counts visits without using cookies. Optional, only if you accept: Google Analytics cookies, which tell us which stories are read, and Google advertising cookies (AdSense), which Google and its partners use to show ads based on this page's content and on your interests. We never load Google Analytics or ads until you accept. Choose below, or read our <a href="#" data-page="privacy">Privacy Policy</a>.</p>
+    <p><b>Cookies at YEE Post:</b> We use cookies to run the site and, with your permission, to measure readership and show ads. Always on: one functional cookie (<b>googtrans</b>) that remembers your language, and small on-site flags that remember your language choice and that you have seen this notice. On a first visit we ask Cloudflare only which country you are reading from, so the site can open in that country's language; your own language choice always overrides it, and no precise location is collected. Cloudflare Web Analytics counts visits without using cookies. Optional, only if you accept: Google Analytics cookies, which tell us which stories are read, and Google advertising cookies (AdSense), which Google and its partners use to show ads based on this page's content and on your interests. We never load Google Analytics or ads until you accept. Choose below, or read our <a href="#" data-page="privacy">Privacy Policy</a>.</p>
     <div class="cookie-actions">
       <button id="cookieAcceptAll" type="button">Accept all</button>
       <button id="cookieRejectAll" type="button" class="ghost">Reject non-essential</button>
@@ -4243,7 +4362,8 @@ function ypSaveSignup(name, email, type, source) {
    newsletter signup (newsForm / pop-up), never on a failed one. */
 
 /* ---- Cookie consent — Dec 6, 2026 (owner approved Dec 6, 2026 ~11:39 PM CST) ----
-   Functional cookies (googtrans language choice + small on-site flags) are
+   Functional cookies (googtrans language + small on-site language/notice flags;
+   first-visit country-level language default via Cloudflare trace) are
    always on. Cloudflare Web Analytics is cookieless and needs no consent
    (enabled in the Cloudflare dashboard Dec 6, 2026; it takes effect on the
    next deploy — no code ships it). Google Analytics (GA4) and Google
@@ -4604,7 +4724,7 @@ var YP_PAGES = {
       "<h3>Cookies</h3>" +
       "<p>YEE Post uses cookies in three groups. You choose the optional ones in the cookie banner when you first visit, and you can change your choices anytime from the “Cookie choices” link in the footer.</p>" +
       "<ul>" +
-      "<li><b>Strictly necessary — always on.</b> If you choose to read YEE Post in a language other than English, the translation tool sets a single functional cookie named <b>googtrans</b> that remembers your language choice so the site stays translated as you move around it. If you read in English, it is never set. Two small on-site flags also remember that you have already seen the cookie notice and the signup pop-up, so they do not keep reappearing. They contain no personal information and never leave your browser.</li>" +
+      "<li><b>Strictly necessary — always on.</b> When you read YEE Post in a language other than English — chosen by you, or opened for you on a first visit from the country Cloudflare reports for your connection — the translation tool sets a single functional cookie named <b>googtrans</b> so the site stays translated as you move around it. Small on-site flags remember your language choice (which always overrides the country default), that the country default has already been applied, and that you have seen the cookie notice and the signup pop-up. The country is used only to pick the starting language; we do not collect or store your city or precise location. The flags contain no personal information and never leave your browser.</li>" +
       "<li><b>Cloudflare Web Analytics — no cookies.</b> YEE Post counts visits with Cloudflare Web Analytics, which does not use cookies and does not track you across the web. It tells us only, in aggregate, that the site was visited.</li>" +
       "<li><b>Google Analytics — only if you accept.</b> If you accept analytics cookies, Google Analytics (GA4) sets cookies (such as _ga and _gid) that show us, in aggregate, which stories are read and how the site is used. We do not load Google Analytics at all until you accept. You can opt out of Google Analytics in your browser at any time with the Google Analytics opt-out add-on: <a href='https://tools.google.com/dlpage/gaoptout' target='_blank' rel='noopener'>tools.google.com/dlpage/gaoptout</a>, and you can read how Google uses cookies at <a href='https://policies.google.com/technologies/cookies' target='_blank' rel='noopener'>policies.google.com/technologies/cookies</a>.</li>" +
       "<li><b>Google advertising (AdSense) — only if you accept.</b> If you accept advertising cookies, YEE Post shows ads served by Google (AdSense). Google and its partners may use cookies to show you ads based on the content of the page you are reading and on your interests, including ads personalised to you. We do not load any advertising scripts at all until you accept. You can control the ads Google shows you, including turning off personalised ads, in your Google ad settings: <a href='https://adssettings.google.com' target='_blank' rel='noopener'>adssettings.google.com</a>, and you can read how Google uses advertising cookies at <a href='https://policies.google.com/technologies/ads' target='_blank' rel='noopener'>policies.google.com/technologies/ads</a>.</li>" +
