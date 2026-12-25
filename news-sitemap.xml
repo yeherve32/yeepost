@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/story/the-queen-of-afsana-is-back-jeny-bsg-returns-to-fally-ipupas-stage-in-jenybsgafsanaabidjandec25/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T11:38:00-06:00</news:publication_date>
+      <news:title>The Queen of “Afsana” Is Back: Jeny BSG Returns to Fally Ipupa’s Stage in Abidjan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/story/christmas-behind-the-wall-at-nsawam-bawumia-visits-wontumi-serving-20-bawumiansawamwontumidec25/</loc>
     <news:news>
       <news:publication>
@@ -3156,17 +3167,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:00:00-06:00</news:publication_date>
       <news:title>A Newborn 15 Days Old, Then Her Father Was Gone: Three Suspects Wanted in the Spring Hit-and-Run That Killed Braeden Jacob</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/texas-dps-goes-virtual-jan-10-renew-your-license-by-video-if-you-texasdpsvirtuallicensejan10dec23/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T11:18:00-06:00</news:publication_date>
-      <news:title>Texas DPS Goes Virtual Jan. 10: Renew Your License by Video — If You Qualify</news:title>
     </news:news>
   </url>
 </urlset>
