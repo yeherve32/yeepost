@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/story/not-simply-an-artist-a-phenomenon-backstage-with-fally-ipupas-guests-fallyabidjanbackstagedec25/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:21:00-06:00</news:publication_date>
+      <news:title>“Not Simply an Artist, a Phenomenon”: Backstage With Fally Ipupa’s Guests on Night One in Abidjan</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/story/the-opposition-adopts-the-government-s-men-abia-pdp-and-apga-take-apc-abiakalutinubusoledec25/</loc>
     <news:news>
       <news:publication>
