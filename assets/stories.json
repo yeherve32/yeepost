@@ -1,5 +1,161 @@
 {
  "articles": {
+  "iomdeporteescongopanamadec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Washington",
+   "cat": "politics",
+   "kicker": "DIASPORA PRACTICAL \u00b7 THIRD-COUNTRY DEPORTATIONS \u00b7 CONGO",
+   "title": "\u201cVoluntary,\u201d on Paper: Deportees Sent to Congo and Panama Say the U.N. Migration Agency Pressed Them to Go Home",
+   "dek": "The International Organization for Migration received tens of millions of dollars from the U.S. State Department to help carry out third-country deportations, The New York Times reported on Thursday, Dec. 24, and deportees in Panama and the Democratic Republic of Congo told the paper agency staff pressured them to return to the countries they had fled. The IOM says it repatriates people only with consent, after counselling and screening. In Panama, 179 of 299 deportees were sent home within about a month, every return classified as voluntary.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Avenida_Cuba_en_Ciudad_de_Panam%C3%A1.jpg/960px-Avenida_Cuba_en_Ciudad_de_Panam%C3%A1.jpg",
+   "alt": "Avenida Cuba in Panama City, in a file photograph",
+   "cap": "Avenida Cuba in Panama City, in a file photograph. Panama was an early test of the third-country deportation programme in February 2025; deportees there and in the Democratic Republic of Congo told The New York Times that U.N. migration agency staff pressed them to accept repatriation, an allegation the agency disputes. Photo: Virpana, CC0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "WASHINGTON \u2014 The word on the paperwork is \u201cvoluntary.\u201d The word deportees used to The New York Times is pressure. In an investigation published Thursday, Dec. 24, the Times reported that the Trump administration awarded tens of millions of dollars to the International Organization for Migration, a United Nations agency, to help carry out third-country deportations \u2014 removals to nations where the people sent hold no citizenship and often have no ties. Based on documents, audio recordings and interviews with officials, lawyers and more than a dozen deportees in several countries, the paper found agency staff pushing people back toward the very countries they had fled, some of them despite court orders barring their return there over fears of torture or abuse.",
+    "The accounts are specific, and they differ by country. In Panama, where the programme was tested in February 2025, deportees said they were told that if they did not volunteer to go home, Panamanian authorities would send them back by force, in chains; within about a month, 179 of the 299 people sent there had been repatriated, and every one of those returns was classified as voluntary. In the Democratic Republic of Congo, a group of 15 deportees said they were given two choices: return home with expenses covered, or stay after the agency stopped paying for their housing, in a country where they had no passport, visa or right to work. The IOM's own policy documents, submitted to the State Department, say the agency may help return migrants only when they choose to go voluntarily.",
+    "The agency disputes the characterisation. In a statement to the Times, the IOM said it repatriates people only with their consent and only after counselling and screening, and that anyone who fears return is referred to the U.N. refugee agency or national authorities; stepping back, it argued, would not stop the removals. The underlying policy is already before the Supreme Court, which heard arguments in early December and has allowed third-country removals to continue while it decides, with a ruling expected in the spring. For Houston families with a relative in removal proceedings, Thursday's reporting changes no one's legal status tonight \u2014 but it puts on the record, from the deportees themselves, what \u201cvoluntary return\u201d has meant in practice in Congo and Panama. YEE Post will report the court's decision when it lands."
+   ],
+   "src": "Reporting summarized from The New York Times investigation by Megha Rajagopalan, Edward Wong and Emiliano Rodr\u00edguez Mega, Dec. 24, 2026, as carried and summarized by Newsmax and other outlets Dec. 24, 2026 (tens of millions of dollars to the IOM; Panama 179 of 299 repatriated within about a month, all classified voluntary; 15 deportees in DR Congo told housing support would end; IOM statement that returns require consent after counselling and screening; Supreme Court heard arguments in early December, removals continue pending a spring ruling). The Times article itself is paywalled and was not read in full; figures are as reported in the summaries.",
+   "url": "https://www.newsmax.com/politics/trump-administration-un-deportations/2026/12/24/id/1280630",
+   "audio": "https://audio.yeepost.com/iomdeporteescongopanamadec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/iomdeporteescongopanamadec24.mp3",
+   "share_img": "assets/share/iomdeporteescongopanamadec24.jpg"
+  },
+  "chadexilescongomediandec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "N'Djamena",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 CHAD \u00b7 MEDIATION",
+   "title": "Come Home, Kinshasa Says. Chad's Exiles Want Guarantees First",
+   "dek": "Exiled Chadian opposition leaders told Reuters on Thursday, Dec. 24, that they are reluctant to join a Congolese mediation meant to bring them home unless they receive proper security guarantees. Chad asked Congolese Tourism Minister Didier Mazenga Mukanzu to hold a new round of consultations with political and military exiles, the mediation mission said on Dec. 18. Congo has mediated since 2022, at the request of the Economic Community of Central African States.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Avenue_Alifa_Zezerty.jpg/960px-Avenue_Alifa_Zezerty.jpg",
+   "alt": "Avenue Alifa Zezerty in N'Djamena, Chad, in a file photograph",
+   "cap": "Avenue Alifa Zezerty in N'Djamena, in a file photograph. Exiled Chadian opposition figures told Reuters on Dec. 24, 2026, they want security guarantees before joining a Congolese mediation aimed at bringing them home. Photo: Korom10, CC BY 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "N'DJAMENA \u2014 Congo is again being asked to talk Chad's exiles home, and again the exiles are asking what happens to them at the airport. Exiled Chadian opposition leaders say they are reluctant to join mediation by the Democratic Republic of Congo to facilitate their voluntary return unless they are given proper security guarantees, Reuters reported on Thursday, Dec. 24. Chad has asked Congolese Tourism Minister Didier Mazenga Mukanzu to hold a new round of consultations with political and military exiles, the mediation mission said on Dec. 18. Three opposition figures contacted by Reuters this week said they needed clear guarantees before agreeing to any consultations with Congolese mediators.",
+    "The caution has a history both sides can recite. Congo has mediated since 2022, when the Economic Community of Central African States asked President F\u00e9lix Tshisekedi to assist a political transition in Chad following the battlefield death of longtime ruler Idriss D\u00e9by and the takeover by his son, current president Mahamat Idriss D\u00e9by. Dozens were killed during protests against Mahamat D\u00e9by's unelected assumption of power, and many political opponents fled. The former head of Chad's independent anti-corruption authority, now living in France, told Reuters the mediation effort lacked credibility, citing the arrest last year of former prime minister Succ\u00e8s Masra \u2014 who had returned in 2023 partly as a result of the same mediation process, was sentenced to 20 years in prison after being convicted of inciting violence and complicity in murder, and was pardoned by D\u00e9by in August.",
+    "Not everyone in N'Djamena frames the offer as a trap. Ibrahim Goudja Ahmat, spokesperson for the rebel Military Command Council for the Salvation of the Republic, which has fought Chadian forces, said it was crucial for the mediators to define their mandate, the mechanisms for monitoring agreements, and security guarantees \u2014 conditions, not a refusal. Abdallah Chidi Djorkodei, secretary general of Chad's Senate, described the mediation in a statement as an open, generous hand extended to others. For Kinshasa, the file is a measure of the regional role Tshisekedi has claimed since 2022; for the exiles, Masra's prison cell is the precedent that any guarantee has to answer. No date for consultations was reported Thursday."
+   ],
+   "src": "Reporting summarized from Reuters, Dec. 24, 2026 (exiled Chadian opposition figures reluctant to join Congolese mediation without security guarantees; Didier Mazenga Mukanzu asked to hold consultations, mission statement Dec. 18; Congo mediating since 2022 at ECCAS request; Succ\u00e8s Masra arrest, 20-year sentence and August pardon; Ibrahim Goudja Ahmat and Abdallah Chidi Djorkodei statements).",
+   "url": "https://985theriver.com/2026/12/24/chads-exiled-opposition-figures-wary-of-congo-mediation-push/",
+   "audio": "https://audio.yeepost.com/chadexilescongomediandec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/chadexilescongomediandec24.mp3",
+   "share_img": "assets/share/chadexilescongomediandec24.jpg"
+  },
+  "ethiopiasudanborderrsfdec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Addis Ababa",
+   "cat": "world",
+   "kicker": "AFRICA \u00b7 ETHIOPIA \u00b7 SUDAN WAR",
+   "title": "Rockets Across the Border, an Offer on the Table: Ethiopia Warns the RSF Off Its Frontier and Renews Its Sudan Talks Bid",
+   "dek": "Ethiopia said on Thursday, Dec. 24, that Rapid Support Forces elements along the frontier with Sudan had been told to stay clear of its borders and that no attacks would be launched from Ethiopian territory, renewing an offer to host inclusive Sudanese dialogue that Khartoum's army-aligned government rejected in November. Sudan's army the same day accused convoys crossing from Ethiopia of firing rockets at Basenda on Dec. 22 and at Doka on Dec. 23 \u2014 claims Addis Ababa's statement did not address directly.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Meskal_Square_%2811237676556%29.jpg/960px-Meskal_Square_%2811237676556%29.jpg",
+   "alt": "Meskal Square in Addis Ababa, Ethiopia, in a file photograph",
+   "cap": "Meskal Square in Addis Ababa, in a file photograph. Ethiopia said on Dec. 24, 2026, that Sudan's Rapid Support Forces had been told to stay clear of its border, while Sudan's army accused convoys crossing from Ethiopia of rocket fire on Dec. 22 and 23. Photo: David Stanley, CC BY 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "ADDIS ABABA \u2014 Two governments described the same border on Thursday, Dec. 24, and produced two different frontiers. Ethiopia's government said Rapid Support Forces elements along the frontier with Sudan had been told to stay clear of Ethiopia's borders and that no attacks against Sudan would be launched from Ethiopian territory. The statement from Prime Minister Abiy Ahmed's office renewed Ethiopia's offer to host an inclusive Sudanese dialogue and restated its commitment to neutrality in the war, arguing that Sudan's sovereignty, unity and territorial integrity required a political settlement no outside party could impose. The official translation did not say when the directive to the RSF was issued, and named no deadline for dialogue to begin.",
+    "Sudan's Armed Forces told the story from the receiving end. In their own Dec. 24 statement, the army said a hostile convoy crossed the international border from Ethiopia on Dec. 22 and fired four rockets at military and civilian targets in the border town of Basenda, and that a second convoy crossed on Dec. 23 and fired three rockets at civilian sites in the Doka border area. Khartoum has taken the accusations to the United Nations Security Council and the African Union's Peace and Security Council, invoked the right of self-defence under Article 51 of the U.N. Charter, and asked regional bodies to press Addis Ababa to halt what it describes as support for RSF operations. A day earlier, on Dec. 23, Sudan's army said it had completed closing a 265-kilometre stretch of its eastern border with Ethiopia in Gedaref state, deploying additional ground forces and intensifying aerial surveillance after renewed reports of RSF drone attacks.",
+    "The exchange matters beyond the two capitals because Ethiopia's dialogue offer is not new and has already been refused once: Addis Ababa first proposed hosting an inclusive Sudanese dialogue on Nov. 24, and Khartoum's army-aligned government rejected it in November. Thursday's statement pairs that same offer with a public warning to the RSF \u2014 the paramilitary force fighting Sudan's army \u2014 which reads as an attempt to answer the rocket accusations without naming them. What neither statement supplied was verification: no independent account of the Basenda and Doka rocket fire was reported Thursday, and Ethiopia did not say how it would enforce the stay-clear order along a long, porous frontier. For Sudanese families in Houston watching a war now in its fourth year, the practical fact is narrower than the diplomacy: the border is closing, the accusations are going to the Security Council, and no talks date exists."
+   ],
+   "src": "Reporting summarized from the Ethiopian prime minister's office statement and Sudan Armed Forces General Command statement, both Dec. 24, 2026, as reported Dec. 24 (RSF told to stay clear; no attacks from Ethiopian territory; dialogue offer first made Nov. 24 and rejected; Sudanese accusations of four rockets at Basenda Dec. 22 and three at Doka Dec. 23; 265-km border closure in Gedaref completed Dec. 23; referral to the U.N. Security Council and AU Peace and Security Council). Rocket claims are Sudanese army allegations; no independent verification was reported.",
+   "url": "https://sagire.online/ethiopia-rsf-border-talks-offer/",
+   "audio": "https://audio.yeepost.com/ethiopiasudanborderrsfdec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/ethiopiasudanborderrsfdec24.mp3",
+   "share_img": "assets/share/ethiopiasudanborderrsfdec24.jpg"
+  },
+  "houstonsinghelderfrauddec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON \u00b7 FEDERAL COURT \u00b7 ELDER FRAUD",
+   "title": "He Ran the Scam From Inside Federal Prison. A Houston Judge Added 54 Months",
+   "dek": "Sumit Kumar Singh, a former Houston resident already serving a federal sentence for defrauding elderly Americans, was sentenced on Wednesday, Dec. 23, to 54 more months in federal prison for helping run a new elder-fraud scheme with a contraband cellphone in 2025, the U.S. Attorney's Office for the Southern District of Texas said. One victim, a 93-year-old North Dakota woman, mailed a $45,000 check after being falsely told the attorney general would help recover her money. The National Elder Fraud Hotline is 1-833-372-8311.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Houston_Skyline_-_Flickr_-_pinemikey.jpg/960px-Houston_Skyline_-_Flickr_-_pinemikey.jpg",
+   "alt": "The Houston skyline, in a file photograph",
+   "cap": "The Houston skyline, in a file photograph. A federal judge in Houston on Dec. 23, 2026, sentenced former Houston resident Sumit Kumar Singh to 54 additional months for an elder-fraud scheme prosecutors said he helped run from inside federal prison. Photo: Michael Martin, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "HOUSTON \u2014 The first sentence was supposed to end it. Sumit Kumar Singh, an Indian national who formerly lived in Houston, was already serving a 78-month federal prison sentence for an elder-fraud scheme when, prosecutors say, he obtained a contraband cellphone behind bars in 2025 and went back to work on the same kind of victims. On Wednesday, Dec. 23, U.S. District Judge George C. Hanks Jr. sentenced Singh to an additional 54 months in federal prison, followed by three years of supervised release \u2014 an upward departure from the advisory guidelines, the U.S. Attorney's Office for the Southern District of Texas said in reporting published Thursday, Dec. 24. Singh had pleaded guilty on Oct. 13 to conspiracy to commit mail fraud.",
+    "The method, according to prosecutors, was impersonation with a promise of rescue. Fraudsters posed as PayPal representatives or federal officials and told victims to send money that would supposedly be returned. One victim, a 93-year-old woman in North Dakota, was instructed to mail a $45,000 check after being falsely told Attorney General Pam Bondi would help her obtain a new identification card and return her money. Singh used the contraband phone to communicate with others in the mail-fraud and money-laundering conspiracy, including sending messages to a phone number in India with a photo of a bank receipt showing the victim's check deposited in Edinburg, Texas. The U.S. Postal Inspection Service investigated; Assistant U.S. Attorney Belinda Beek prosecuted.",
+    "Singh's file explains why the judge went above the guidelines. He entered the United States on a student visa, overstayed it, and is subject to a final order of removal, prosecutors said. In September 2021 he pleaded guilty in a fake tech-support-refund scheme run through call centres in India that targeted elderly people across the United States in 2019 and 2020 and claimed nearly 200 victims; in September 2023 he was sentenced to 78 months in that case. At Wednesday's hearing the court heard evidence of his pattern of targeting elderly victims through India-based call centres, and Judge Hanks noted that America's elderly should be cherished rather than exploited. Singh remains in custody pending transfer to a federal prison facility to be determined. For Houston families with older parents, the practical line from this case is the hotline prosecutors keep repeating: anyone who suspects elder fraud can call the National Elder Fraud Hotline at 1-833-372-8311, free and confidential \u2014 and no federal official will ever ask a grandparent to mail a check to get their own money back."
+   ],
+   "src": "Reporting summarized from the U.S. Attorney's Office for the Southern District of Texas release on the Dec. 23, 2026 sentencing, as reported by FOX 26 Houston and other outlets Dec. 24, 2026 (54 months plus three years supervised release, upward departure, Judge George C. Hanks Jr.; Oct. 13 guilty plea; contraband cellphone in 2025; 93-year-old North Dakota victim's $45,000 check; 2021 plea and 2023 78-month sentence in the earlier scheme; student-visa overstay and final removal order; National Elder Fraud Hotline 1-833-372-8311).",
+   "url": "https://fox26houston.com/news/former-texas-man-sentenced-again-running-elder-fraud-scam-from-federal-prison",
+   "audio": "https://audio.yeepost.com/houstonsinghelderfrauddec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonsinghelderfrauddec24.mp3",
+   "share_img": "assets/share/houstonsinghelderfrauddec24.jpg"
+  },
+  "kinshasafikinfoodflooddec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "Kinshasa",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 KINSHASA FLOODS \u00b7 FIKIN",
+   "title": "Tens of Tonnes of Chicken, Rice and Sugar, Ruined in the Warehouse: The Flood Reached the Finance Ministry's Christmas Food",
+   "dek": "Food stored at the Kinshasa International Fair (FIKIN) for Finance Ministry staff \u2014 several tens of tonnes of chicken, plus sacks of rice and sugar \u2014 was reportedly damaged by rainwater infiltrating the warehouse during Wednesday's downpour, Digital Congo and Enqu\u00eate.cd reported on Thursday, Dec. 24. The exact quantity lost had not been established, and the reports use conditional language; no ministry confirmation was carried. The loss lands in a week when Kinshasa's flood toll stands at 115 dead and 12 missing.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Central_Market%2C_Kinshasa%2C_ZNTO.jpg/960px-Central_Market%2C_Kinshasa%2C_ZNTO.jpg",
+   "alt": "The central market in Kinshasa, in a file photograph",
+   "cap": "Kinshasa's central market, in a file photograph. Food stored at the Kinshasa International Fair (FIKIN) for Finance Ministry staff was reportedly damaged by rainwater during the Dec. 23, 2026 downpour, Congolese outlets reported on Dec. 24; the quantity lost was not established. Photo: Zaire National Tourism Office, public domain, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "KINSHASA \u2014 The water did not only enter homes this week. It entered the warehouse where the state had stored Christmas. Food intended for Finance Ministry staff \u2014 several tens of tonnes of chicken, and sacks of rice and sugar \u2014 was reportedly damaged by rainwater infiltrating a warehouse at the Foire internationale de Kinshasa, the FIKIN fairgrounds, Digital Congo reported on Thursday, Dec. 24, citing observations made on site: the infiltrations invaded part of the warehouse, compromising the conservation of a large quantity of foodstuffs, which in the end could not be distributed to the beneficiaries. Enqu\u00eate.cd, reporting the same day, said the food had been stored at FIKIN ahead of distribution to the staff concerned and was hit by flooding from Wednesday, Dec. 23's heavy rain \u2014 and was careful to add that the scale of the losses and the exact quantity damaged or carried away had not yet been established.",
+    "The conditional verbs matter, and YEE Post is keeping them. Both reports describe what the food \u201cwould have\u201d suffered; neither carried a confirmation, an inventory, or a statement from the Finance Ministry, and no figure for the loss \u2014 in tonnes beyond \u201cseveral tens\u201d of chicken, or in francs \u2014 was published Thursday. What is documented is the programme the warehouse belonged to: at the 105th Council of Ministers meeting on Dec. 18, Prime Minister Judith Suminwa indicated that about half of the planned deliveries of year-end food for state staff had already reached the various distribution sites. The FIKIN stock was part of the other half's journey, in the same week the government promised every public agent would be paid by Dec. 30.",
+    "For the families concerned, the distinction between damaged and destroyed is not academic: a ministry food parcel at Christmas is rice, sugar and chicken that does not have to be bought at market prices that rose this week for exactly those goods. The flood that reached the warehouse is the same one whose human toll Governor Daniel Bumba put at 115 dead and 12 missing on Thursday, with more than 5,600 households affected and at least 10 health facilities damaged. Whether the ministry will replace the FIKIN stock, distribute what survived, or write the loss off is the question staff will ask after Christmas; no answer was reported Thursday. YEE Post will update this story if the ministry publishes an inventory or a replacement plan."
+   ],
+   "src": "Reporting summarized from Digital Congo, Dec. 24, 2026, and Enqu\u00eate.cd, Dec. 24, 2026 (food for Finance Ministry staff at FIKIN reportedly damaged by rainwater infiltration; several tens of tonnes of chicken, sacks of rice and sugar; quantity not established; conditional reporting, no ministry confirmation carried; Dec. 18 Council of Ministers, about half of planned deliveries already at distribution sites), with the Dec. 24 flood toll of 115 dead and 12 missing as previously reported by YEE Post from Reuters and Governor Daniel Bumba.",
+   "url": "https://digitalcongo.org/detail19079-kinshasa-des-vivres-destines-aux-agents-du-ministere-des-finances-endommages-par-la-pluie-a-la-fikin",
+   "audio": "https://audio.yeepost.com/kinshasafikinfoodflooddec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kinshasafikinfoodflooddec24.mp3",
+   "share_img": "assets/share/kinshasafikinfoodflooddec24.jpg"
+  },
+  "christmasstorm700flightsdec24": {
+   "time": "8:00 PM CST",
+   "stamp": "Dec 24, 2026 \u00b7 8:00 PM CST",
+   "breaking": false,
+   "status": "developing",
+   "kind": "news-summary",
+   "loc": "New York",
+   "cat": "politics",
+   "kicker": "UNITED STATES \u00b7 CHRISTMAS STORM \u00b7 TRAVEL",
+   "title": "Nearly 700 Flights Cancelled, 6,400 Delayed, 200,000 in the Dark: The Christmas Storm's Evening Count",
+   "dek": "By Thursday evening, Dec. 24, nearly 700 Christmas Eve flights into, out of or within the United States had been cancelled and more than 6,400 delayed, CNN reported, with just over 200,000 homes and businesses without power and up to two feet of snow possible around Buffalo by Christmas morning. New York's LaGuardia had the most cancellations. The numbers update the afternoon count YEE Post reported earlier Thursday; they were still moving Thursday night.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/LaGuardia_Airport_Terminal_C_%28October_2023%29_01.jpg/960px-LaGuardia_Airport_Terminal_C_%28October_2023%29_01.jpg",
+   "alt": "Terminal C at New York's LaGuardia Airport, in a file photograph",
+   "cap": "Terminal C at LaGuardia Airport in New York, in a file photograph. LaGuardia had the most cancellations in the United States on Christmas Eve, Dec. 24, 2026, as a cross-country storm cancelled nearly 700 flights nationwide by Thursday evening, CNN reported. Photo: DiscoA340, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 24, 2026",
+   "body": [
+    "NEW YORK \u2014 The storm that buried Seattle in snow, spun up a tornado in Texas and caused hundreds of crashes in Minnesota snow spent Christmas Eve battering the Northeast, and by Thursday evening its travel count had climbed past the afternoon figures. Nearly 700 Christmas Eve flights had been cancelled and more than 6,400 flights into, out of or within the United States delayed, CNN reported Thursday evening, Dec. 24, citing FlightAware. Just over 200,000 U.S. homes, businesses and other electricity customers had no power Thursday evening, according to PowerOutage.us, a number that fluctuated through the day. YEE Post reported the afternoon count earlier Thursday \u2014 600 cancellations and 250,000 customers in the dark; the evening update is more cancelled flights and somewhat fewer outages, and both numbers were still moving.",
+    "The map of the disruption runs through the airports Houston families connect through. New York's LaGuardia saw the most cancellations, with 99 inbound and 91 outbound flights cancelled; Boston Logan had a combined 96 cancellations and Newark Liberty 82 and counting. A Delta Air Lines plane that veered off the taxiway at Minneapolis\u2013Saint Paul International Airport was delaying flights headed to that hub by about an hour, the Federal Aviation Administration said. On the ground, areas of heavy rain were to keep moving through the Mid-Atlantic and Northeast Thursday night, worsening flooding, with the Weather Prediction Center warning of significant flash flooding and locally catastrophic river flooding possible in parts of New England; Hartford, Providence and Portland, Maine, sat in a Level 3 of 4 flood-risk area. A powerful cold front behind the rain was to change some of it to snow as temperatures tumbled.",
+    "Christmas morning's picture, as forecast Thursday evening, is an extremely white one in the snow belt \u2014 up to two feet around Buffalo, New York, by Friday morning \u2014 and a cold, clearing one further south, with snowflakes possible in Washington, Philadelphia, New York City and Boston before precipitation ends on Christmas Day. For Houston travellers, the practical read is about connections, not local weather: Houston's own Christmas arrives with a freeze warning, as YEE Post has reported, but anyone routed through LaGuardia, Boston, Newark or Minneapolis on Friday should expect the cancellations to cascade into Christmas Day schedules and check their flight before leaving for Bush or Hobby. The counts in this story are Thursday evening's; airlines will publish Friday's by morning."
+   ],
+   "src": "Reporting summarized from CNN's Christmas winter-storm live coverage, updated Thursday evening, Dec. 24, 2026 (nearly 700 flights cancelled and over 6,400 delayed per FlightAware; just over 200,000 customers without power per PowerOutage.us; LaGuardia 99 inbound and 91 outbound cancellations, Boston Logan 96 combined, Newark 82; Delta taxiway incident at Minneapolis\u2013Saint Paul; Weather Prediction Center flood-risk warning; up to two feet of snow near Buffalo by Friday morning). Evening counts update YEE Post's earlier Dec. 24 afternoon storm story.",
+   "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm?cid=external-feeds_iluminar_meta",
+   "audio": "https://audio.yeepost.com/christmasstorm700flightsdec24.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/christmasstorm700flightsdec24.mp3",
+   "share_img": "assets/share/christmasstorm700flightsdec24.jpg"
+  },
   "icelocatorburroughsdec24": {
    "time": "7:00 PM CST",
    "stamp": "Dec 24, 2026 \u00b7 7:00 PM CST",
@@ -75628,6 +75784,12 @@
  },
  "lists": {
   "top": [
+   "iomdeporteescongopanamadec24",
+   "chadexilescongomediandec24",
+   "ethiopiasudanborderrsfdec24",
+   "houstonsinghelderfrauddec24",
+   "kinshasafikinfoodflooddec24",
+   "christmasstorm700flightsdec24",
    "icelocatorburroughsdec24",
    "congostateofsiegedec27dec24",
    "houstonsuperfeast150ktoysdec24",
@@ -78445,6 +78607,8 @@
    "scotus"
   ],
   "politics": [
+   "christmasstorm700flightsdec24",
+   "iomdeporteescongopanamadec24",
    "icelocatorburroughsdec24",
    "northeastchristmasstormdec24",
    "unturkappalledsomalirefugeesdec24",
@@ -79387,6 +79551,7 @@
    "ford"
   ],
   "houston": [
+   "houstonsinghelderfrauddec24",
    "houstonkirkwoodfathersondec24",
    "houstonsuperfeast150ktoysdec24",
    "houstonairportschristmasevedec24",
@@ -79867,6 +80032,9 @@
    "foofighters"
   ],
   "world": [
+   "kinshasafikinfoodflooddec24",
+   "ethiopiasudanborderrsfdec24",
+   "chadexilescongomediandec24",
    "darfurdronetwotollsdec24",
    "congostateofsiegedec27dec24",
    "nsfas2027shortfalldec24",
@@ -84172,6 +84340,12 @@
   "houstonsuperfeast150ktoysdec24": 1,
   "darfurdronetwotollsdec24": 1,
   "tanzaniaepaymentdec31dec24": 1,
-  "houstonkirkwoodfathersondec24": 1
+  "houstonkirkwoodfathersondec24": 1,
+  "iomdeporteescongopanamadec24": 1,
+  "chadexilescongomediandec24": 1,
+  "ethiopiasudanborderrsfdec24": 1,
+  "houstonsinghelderfrauddec24": 1,
+  "kinshasafikinfoodflooddec24": 1,
+  "christmasstorm700flightsdec24": 1
  }
 }
