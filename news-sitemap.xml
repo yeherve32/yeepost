@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/story/fally-ipupa-doit-se-reposer-la-chronique-tiktok-qui-dit-qu-il-manque-rumbadeuxpiliersnathydec25/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T13:33:00-06:00</news:publication_date>
+      <news:title>« Fally Ipupa doit se reposer » : la chronique TikTok qui dit qu&#x27;il manque deux piliers à la rumba</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/story/the-leadership-is-gone-the-candidate-was-never-decided-what-the-adcatikunotdecideddec25/</loc>
     <news:news>
       <news:publication>
@@ -3167,17 +3178,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T13:38:00-06:00</news:publication_date>
       <news:title>2027 Is 2021 All Over Again: Every Date Falls on the Same Weekday — and It Won&#x27;t Repeat Until 2038</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://yeepost.com/story/two-diplomas-at-once-katy-students-can-earn-an-hcc-associate-degree-katyisdhccassociatedegreedec23/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>YEE Post</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T13:20:00-06:00</news:publication_date>
-      <news:title>Two Diplomas at Once: Katy Students Can Earn an HCC Associate Degree Starting Fall 2027</news:title>
     </news:news>
   </url>
 </urlset>
