@@ -32,13 +32,16 @@
 <title>YEE Post | Houston's Paper for the African Diaspora</title>
 <link rel="preconnect" href="https://thumb.wikimedia.org">
 <link rel="preconnect" href="https://upload.wikimedia.org">
-<script>/* [09 SEO & Site Health] Dec 14, 2026 speed: start the stories.json
-   fetch in <head> so it downloads in parallel with HTML parsing instead
-   of waiting for the inline scripts below. cache:'no-cache' revalidates
-   with the ETag (304, zero bytes, when unchanged) yet always picks up a
+<script>/* Speed (Dec 14, 2026; two-tier Dec 24, 2026): start the front.json
+   fetch in <head> so it downloads in parallel with HTML parsing.
+   front.json is the lean front-page payload (latest 420 stories +
+   breaking, no article bodies, ~216 KB gzip vs ~2.7 MB for the full
+   stories.json); the homepage renders from it, then the full
+   stories.json loads in the background for search/sections/articles.
+   cache:'no-cache' revalidates with the ETag yet always picks up a
    fresh edition. loadLiveStories reuses this promise. */
-window.__ypStoriesPromise = window.fetch ? fetch('assets/stories.json', {cache:'no-cache'}) : null;
-if (window.__ypStoriesPromise) window.__ypStoriesPromise.catch(function(){});</script>
+window.__ypFrontPromise = window.fetch ? fetch('assets/front.json', {cache:'no-cache'}) : null;
+if (window.__ypFrontPromise) window.__ypFrontPromise.catch(function(){});</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700;1,900&display=swap" rel="stylesheet">
@@ -230,7 +233,8 @@ footer a{display:block;padding:3px 0;min-height:28px}
 .section-head,.tophead,#frontGrid,#subscribe{scroll-margin-top:76px}
 @media(max-width:700px){ nav.main .wrap{flex-wrap:wrap;overflow-x:visible} .searchbox{margin-left:0;width:100%;padding-bottom:10px} .searchbox input{flex:1;width:auto} .wx{flex-wrap:wrap;gap:10px} }
 /* cookie notice bar */
-.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);color:var(--paper);font-family:"Playfair Display",Georgia,serif;font-size:13px;line-height:1.55;padding:12px 16px;display:none;box-shadow:0 -2px 14px rgba(0,0,0,.25)}
+.cookiebar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);color:var(--paper);font-family:"Playfair Display",Georgia,serif;font-size:13px;line-height:1.55;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:none;box-shadow:0 -2px 14px rgba(0,0,0,.25);max-height:38vh;overflow-y:auto}
+@media(max-width:700px){.cookiebar{font-size:12px;line-height:1.45;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))}.cookiebar .inner{gap:8px}.cookiebar p{min-width:0;flex:1 1 100%}.cookiebar .cookie-actions{flex:1 1 100%}.cookiebar button{flex:1 1 auto;padding:10px 8px}}
 .cookiebar.show{display:block}
 .cookiebar .inner{max-width:1240px;margin:0 auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .cookiebar p{margin:0;flex:1;min-width:240px}
@@ -893,7 +897,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <div class="daterow"><div class="wrap daterow-in">
   <div class="date-left">
-    <span class="date-line"><b>Sunday, December 20, 2026</b> &nbsp;·&nbsp; 12:00 PM CST</span>
+    <span class="date-line"><b>Thursday, December 24, 2026</b> &nbsp;·&nbsp; 7:00 PM CST</span>
     <a class="todays-paper" href="#" id="todaysPaper">Today&rsquo;s Paper</a>
     <span class="date-sub">Vol. 1 — No. 1 · Houston, Texas · Houston 78° · Storms Thu</span>
   </div>
@@ -1034,7 +1038,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
 <main class="wrap" id="frontMain">
   <!-- TOP: GENERAL NEWS HEADLINES -->
-  <div class="tophead" id="sec-top" style="margin-top:20px"><h2>Top Headlines — The Diaspora Hub</h2><span class="sans tophead-note">The stories that matter to Houston's African diaspora, up top · <span id="topheadDate">Saturday, Dec. 5, 2026</span></span></div>
+  <div class="tophead" id="sec-top" style="margin-top:20px"><h2>Top Headlines — The Diaspora Hub</h2><span class="sans tophead-note">The stories that matter to Houston's African diaspora, up top · <span id="topheadDate">today’s edition</span></span></div>
   <figure class="front-hero" id="frontHero" aria-label="The latest news in pictures — a rotating gallery of the newest stories; tap a photograph to read the story">
     <div id="fhSlides"><img class="fh-slide on" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Caracas_desde_el_%C3%A1vila.jpg/960px-Caracas_desde_el_%C3%A1vila.jpg" alt="Caracas seen from Mount Ávila" data-id="venezuela"></div>
     <figcaption class="fh-shade">
@@ -1224,7 +1228,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
 
   <div class="cta">
     <h3>The YEE Post — Live on yeepost.com</h3>
-    <p>Welcome to <b>yeepost.com</b> — YEE Post is Houston's paper for the African diaspora: local Houston news, Congo and Africa news that affects life in America, and the music and culture that connects them. This edition is <span id="ctaEditionDate">Sunday, December 6, 2026</span>. Sign up below for the free Morning Briefing.</p>
+    <p>Welcome to <b>yeepost.com</b> — YEE Post is Houston's paper for the African diaspora: local Houston news, Congo and Africa news that affects life in America, and the music and culture that connects them. This edition is <span id="ctaEditionDate">today’s edition</span>. Sign up below for the free Morning Briefing.</p>
     <form id="newsForm"><input type="email" required placeholder="Your email for the morning briefing" aria-label="Email for newsletter"><button type="submit">Get the Briefing</button></form>
     <p id="newsMsg" class="sans" style="font-size:13px;margin:12px 0 0;color:var(--muted)"></p>
   </div>
@@ -1241,7 +1245,7 @@ footer .cols{grid-template-columns:repeat(6,1fr);gap:20px}
     <div><b>Transparency</b><a href="#" data-page="standards">Editorial Standards</a><a href="#" data-page="corrections">Corrections Policy</a><a href="#" data-page="factcheck">Fact-Checking Policy</a><a href="#" data-page="aitransparency">AI Transparency</a><a href="#" data-page="ownership">Ownership &amp; Funding</a><a href="#" id="footCookieChoices">Cookie choices</a></div>
     <div><b>Subscribe</b><a href="#" id="footSubscribe">Subscribe</a><a href="#" data-page="subscribe">Subscription plans</a><a href="#" id="footBriefing">The Morning Briefing</a><a href="#" data-page="privacy">Privacy Policy</a><a href="#" data-page="terms">Terms of Service</a></div>
   </div>
-  <p class="fineprint">Sunday, December 20, 2026 · 12:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
+  <p class="fineprint">Thursday, December 24, 2026 · 7:00 PM CST edition. Headlines in this edition summarize reporting from the Associated Press, The Washington Post, The New York Times, CNN, USA Today and other outlets on Dec 9, 2026, with source links inside each story. Market and weather figures are as reported that day.</p>
   <hr class="rule">
   <div>© 2026 YEE Post · Houston, Texas · yeepost.com — Registered Dec 2, 2026, active through Dec 3, 2027. All rights reserved.</div>
 </div></footer>
@@ -1827,21 +1831,25 @@ function ypRebuildFrontLists(){
 function renderStoryLists(){
   /* Dec 6 redesign — the lead appears once: the story list skips the lead
      story (LIST_ORDER[0]); it already has the hero slot. */
-  document.getElementById('storyList').innerHTML = LIST_ORDER.filter(function(id){ return id !== LIST_ORDER[0]; }).map(storyHTML).join('');
+  /* Dec 24, 2026 speed fix: cap initial DOM. This list used to render
+     every story in LIST_ORDER (2,700+ rows) plus every section card —
+     the phone jank. Front page shows the top 30; See-all/section views
+     and search reach the rest from the full data. */
+  document.getElementById('storyList').innerHTML = LIST_ORDER.filter(function(id){ return id !== LIST_ORDER[0]; }).slice(0, 30).map(storyHTML).join('');
   /* Dec 6 Diaspora Hub — Politics, World, Sports and Tech have no front-page
      block any more (Latest feed + section views only), so their card slots
      may not exist; guard every front-page write. */
   function ypSetCards(id, html){ var el = document.getElementById(id); if(el) el.innerHTML = html; }
-  ypSetCards('polCards', POL.map(cardHTML).join(''));
-  ypSetCards('bizCards', BIZ.map(cardHTML).join(''));
-  ypSetCards('houCards', HOU.map(cardHTML).join(''));
-  ypSetCards('worldCards', WORLD.map(cardHTML).join(''));
-  ypSetCards('africaCards', ypAfricaIds().map(cardHTML).join(''));
-  ypSetCards('congoCards', ((typeof ypCongoBriefingIds === 'function') ? ypCongoBriefingIds() : []).map(cardHTML).join(''));
-  ypSetCards('sportsCards', SPORTS.map(cardHTML).join(''));
-  ypSetCards('techCards', TECH.map(cardHTML).join(''));
-  ypSetCards('cultureCards', ((typeof ypCultureIds === 'function') ? ypCultureIds() : CULTURE).map(cardHTML).join(''));
-  document.getElementById('storyCards').innerHTML = STORIES.map(storyCardHTML).join('');
+  ypSetCards('polCards', POL.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('bizCards', BIZ.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('houCards', HOU.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('worldCards', WORLD.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('africaCards', ypAfricaIds().slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('congoCards', ((typeof ypCongoBriefingIds === 'function') ? ypCongoBriefingIds() : []).slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('sportsCards', SPORTS.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('techCards', TECH.slice(0, 12).map(cardHTML).join(''));
+  ypSetCards('cultureCards', ((typeof ypCultureIds === 'function') ? ypCultureIds() : CULTURE).slice(0, 12).map(cardHTML).join(''));
+  document.getElementById('storyCards').innerHTML = STORIES.slice(0, 12).map(storyCardHTML).join('');
 }
 /* Dec 8, 2026 rebuild: the first render no longer happens here — ARTICLES
    starts empty and the front page renders from the stories.json fetch in
@@ -1858,6 +1866,9 @@ function renderStoryLists(){
 // fails, the page shows a plain error with a retry link instead of an
 // empty front page.
 var ypDataLoaded = false;
+var ypFullLoaded = false;   /* full stories.json (with bodies) arrived */
+var ypFullPromise = null;
+var ypFrontRendered = false;
 function ypRenderAll(){
   if(typeof ypApplyHubLead === 'function') ypApplyHubLead();
   ypRebuildFrontLists();
@@ -1876,30 +1887,108 @@ function ypShowDataError(){
   var el = document.getElementById('storyList');
   if(el) el.innerHTML = '<p class="sans" style="padding:18px 4px;line-height:1.6">The latest stories could not be loaded. Please check your connection and <a href="#" onclick="location.reload();return false;" style="color:var(--red)">try again</a> — or open <a href="https://yeepost.com/" style="color:var(--red)">yeepost.com</a> directly.</p>';
 }
-(function loadLiveStories(){
-  if(!window.fetch){ ypShowDataError(); return; }
-  (window.__ypStoriesPromise || fetch('assets/stories.json', {cache:'no-cache'}))
+/* Two-tier loading (Dec 24, 2026): render the front page from the lean
+   assets/front.json (latest 420 + breaking, no bodies), then fetch the
+   full assets/stories.json in the background. Search, section views,
+   archive and article bodies wait for the full data via ypFetchFull()
+   instead of answering from the subset. If front.json fails, fall back
+   to the full file; if the full file fails after the front rendered,
+   keep the front page and let the next tap retry. */
+function ypApplyStoryData(data, isFull){
+  if(!data || typeof data !== 'object') throw new Error('stories data');
+  var arts = data.articles;
+  if(!arts || typeof arts !== 'object' || !Object.keys(arts).length) throw new Error('stories empty');
+  var lists = data.lists || {};
+  var keys = ['top','politics','business','houston','world','sports','tech','culture','stories'];
+  var ok = true;
+  keys.forEach(function(k){
+    var list = lists[k];
+    if(!list) return;
+    for(var i = 0; i < list.length; i++){ if(!arts[list[i]]){ ok = false; break; } }
+  });
+  if(!ok) throw new Error('stories lists reference missing articles');
+  ARTICLES = arts;
+  if(lists.top) LIST_ORDER = lists.top;
+  ypDataLoaded = true;
+  if(isFull) ypFullLoaded = true;
+}
+function ypFetchFull(){
+  if(ypFullLoaded) return Promise.resolve(true);
+  if(ypFullPromise) return ypFullPromise;
+  if(!window.fetch) return Promise.resolve(false);
+  ypFullPromise = fetch('assets/stories.json', {cache:'no-cache'})
     .then(function(r){ if(!r.ok) throw new Error('stories fetch'); return r.json(); })
     .then(function(data){
-      if(!data || typeof data !== 'object') throw new Error('stories data');
-      var arts = data.articles;
-      if(!arts || typeof arts !== 'object' || !Object.keys(arts).length) throw new Error('stories empty');
-      var lists = data.lists || {};
-      var keys = ['top','politics','business','houston','world','sports','tech','culture','stories'];
-      var ok = true;
-      keys.forEach(function(k){
-        var list = lists[k];
-        if(!list) return;
-        for(var i = 0; i < list.length; i++){ if(!arts[list[i]]){ ok = false; break; } }
-      });
-      if(!ok) throw new Error('stories lists reference missing articles');
-      ARTICLES = arts;
-      if(lists.top) LIST_ORDER = lists.top;
-      ypDataLoaded = true;
+      ypApplyStoryData(data, true);
+      var ov = document.getElementById('overlay');
+      var io = document.getElementById('infoOverlay');
+      var busy = (ov && ov.classList.contains('open')) || (io && io.classList.contains('open'));
+      var onFront = (typeof currentFilter === 'undefined' || currentFilter === 'all');
+      if(!busy && onFront && (window.scrollY || window.pageYOffset || 0) < 600){
+        ypRenderAll();
+      } else {
+        /* Never yank content from under a reading/scrolled visitor:
+           refresh only the small widgets; full data is now available
+           for search, sections and the next article tap. */
+        if(window.renderEditorsPicks) window.renderEditorsPicks();
+        if(typeof renderTicker === 'function') renderTicker();
+        if(typeof ypApplyBreaking === 'function') ypApplyBreaking();
+      }
+      return true;
+    })
+    .catch(function(){ ypFullPromise = null; return false; });
+  return ypFullPromise;
+}
+function ypShowArticleLoading(a){
+  var ov = document.getElementById('overlay');
+  if(!ov) return;
+  if(!ov.classList.contains('open')){ try{ ypReturnScrollY = window.scrollY || window.pageYOffset || 0; }catch(e){} }
+  var k = document.getElementById('rKicker'); if(k) k.innerHTML = a ? a.kicker : 'YEE Post';
+  var t = document.getElementById('rTitle'); if(t) t.textContent = a ? a.title : 'Loading story…';
+  var b = document.getElementById('rBody'); if(b) b.innerHTML = '<p class="dek">Loading the full story…</p>';
+  var img = document.getElementById('rImg'); if(img) img.style.display = 'none';
+  var cap = document.getElementById('rCap'); if(cap) cap.textContent = '';
+  var fm = document.getElementById('frontMain'); if(fm) fm.classList.add('hidden');
+  document.body.classList.add('reading');
+  ov.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  ov.scrollTop = 0;
+}
+function ypArticleLoadFailed(a, id){
+  ypShowArticleLoading(a);
+  var b = document.getElementById('rBody');
+  if(!b) return;
+  var link = (a && typeof ypStorySlug === 'function')
+    ? 'https://yeepost.com/story/' + ypStorySlug(a.title, id) + '/'
+    : 'https://yeepost.com/?story=' + encodeURIComponent(id);
+  b.innerHTML = '<p class="dek">The full story could not be loaded on this connection.</p>'
+    + '<p><a href="' + link + '">Open this story directly \u2192</a> or '
+    + '<a href="#" onclick="location.reload();return false;">try again</a>.</p>';
+}
+(function loadLiveStories(){
+  if(!window.fetch){ ypShowDataError(); return; }
+  (window.__ypFrontPromise || fetch('assets/front.json', {cache:'no-cache'}))
+    .then(function(r){ if(!r.ok) throw new Error('front fetch'); return r.json(); })
+    .then(function(data){
+      ypApplyStoryData(data, false);
+      ypFrontRendered = true;
       ypRenderAll();
       if(typeof ypLandOnStory === 'function') ypLandOnStory();
+      var kick = function(){ ypFetchFull(); };
+      if(window.requestIdleCallback) requestIdleCallback(kick, {timeout: 2500});
+      else setTimeout(kick, 1500);
     })
-    .catch(function(){ ypShowDataError(); });
+    .catch(function(){
+      /* front.json unavailable — old single-file path */
+      ypFetchFull().then(function(ok){
+        if(ok){
+          ypRenderAll();
+          if(typeof ypLandOnStory === 'function') ypLandOnStory();
+        } else if(!ypFrontRendered){
+          ypShowDataError();
+        }
+      });
+    });
 })();
 
 // ticker
@@ -2050,7 +2139,9 @@ document.getElementById('shareFacebookStory').addEventListener('click', function
 // YEE Post story card, in the site's own brand: ivory #F5F2EA card, an ink
 // #171717 banner box at the top with the wordmark in white and a gold
 // #D4AF37 Y (the logo mark), then a masthead-style double rule, the
-// article photo (cropped to cover), the section label in small caps in
+// article photo CONTAINED WHOLE over a blurred extension of itself
+// (owner standing rule Dec 24, 2026: share pictures always fit the
+// frame, never cut out, face always visible), the section label in
 // editorial red, the headline in large bold Playfair Display and the dek
 // in smaller Playfair Display. Fonts are loaded (document.fonts.load)
 // in buildStoryCardBlob before this draws, so the canvas never falls
@@ -2096,16 +2187,73 @@ function drawStoryCard(a, img){
   ctx.fillRect(M, 288, CW, 5);
   ctx.fillStyle = '#171717';
   ctx.fillRect(M, 302, CW, 2);
-  var y = 364;
-  if(img && img.naturalWidth && img.naturalHeight){
-    var ph = 690;
-    var scale = Math.max(CW / img.naturalWidth, ph / img.naturalHeight);
-    var dw = img.naturalWidth * scale, dh = img.naturalHeight * scale;
+  var y = 340;
+  var hasImg = !!(img && img.naturalWidth && img.naturalHeight);
+  var photoH = 0;
+  if(hasImg){
+    // Box height follows the photo: portrait gets a tall box (up to 980),
+    // landscape a shallower one. The photo itself is then CONTAINED whole
+    // inside the box over a blurred extension — never cover-cropped, so
+    // the face (and every edge of the picture) is always visible.
+    var aspect = img.naturalWidth / img.naturalHeight;
+    photoH = Math.round(Math.min(980, Math.max(440, CW / aspect)));
+  }
+  // Fit kicker + headline + dek into the space above the fixed footer,
+  // shrinking type first and the photo box only if type alone cannot fit.
+  var footerTop = 1788;
+  var combos = [[74, 42], [68, 40], [62, 38], [56, 36], [52, 34], [46, 30]];
+  var chosen = null;
+  for(var ci = 0; ci < combos.length; ci++){
+    var hs = combos[ci][0], ds = combos[ci][1];
+    var headLH = Math.round(hs * 1.27), dekLH = Math.round(ds * 1.38);
+    ctx.font = '700 ' + hs + 'px "Playfair Display", Georgia, serif';
+    var headLines = wrapCardText(ctx, a.title, CW, 4);
+    ctx.font = '400 ' + ds + 'px "Playfair Display", Georgia, serif';
+    var dekLines = wrapCardText(ctx, a.dek, CW, 3);
+    var textH = 66 + headLines.length * headLH + 18 + dekLines.length * dekLH;
+    var avail = footerTop - 24 - (y + (hasImg ? photoH + 36 : 84));
+    chosen = {hs: hs, ds: ds, headLH: headLH, dekLH: dekLH,
+              headLines: headLines, dekLines: dekLines, textH: textH};
+    if(textH <= avail) break;
+    if(ci === combos.length - 1 && hasImg && textH > avail){
+      photoH = Math.max(380, photoH - (textH - avail));
+    }
+  }
+  if(hasImg){
     ctx.save();
-    ctx.beginPath(); ctx.rect(M, y, CW, ph); ctx.clip();
-    ctx.drawImage(img, M + (CW - dw) / 2, y + (ph - dh) / 2, dw, dh);
+    ctx.beginPath(); ctx.rect(M, y, CW, photoH); ctx.clip();
+    // Blurred extension matte: draw the photo cover-cropped into a tiny
+    // offscreen canvas, then scale it up smoothed (works on iOS Safari,
+    // which long lacked ctx.filter), darkened under the real photo.
+    try{
+      var tiny = document.createElement('canvas');
+      tiny.width = 64;
+      tiny.height = Math.max(24, Math.round(64 * photoH / CW));
+      var tctx = tiny.getContext('2d');
+      var bs = Math.max(tiny.width / img.naturalWidth,
+                        tiny.height / img.naturalHeight);
+      var bw = img.naturalWidth * bs, bh = img.naturalHeight * bs;
+      tctx.drawImage(img, (tiny.width - bw) / 2, (tiny.height - bh) / 2, bw, bh);
+      ctx.imageSmoothingEnabled = true;
+      try{ ctx.imageSmoothingQuality = 'high'; }catch(e){}
+      ctx.drawImage(tiny, M, y, CW, photoH);
+    }catch(e){
+      ctx.fillStyle = '#171717'; ctx.fillRect(M, y, CW, photoH);
+    }
+    ctx.fillStyle = 'rgba(23,23,23,0.34)';
+    ctx.fillRect(M, y, CW, photoH);
+    // The whole photo, contained — this draw can never crop it.
+    var fs = Math.min(CW / img.naturalWidth, photoH / img.naturalHeight);
+    var fw = img.naturalWidth * fs, fh = img.naturalHeight * fs;
+    ctx.shadowColor = 'rgba(0,0,0,0.45)';
+    ctx.shadowBlur = 24; ctx.shadowOffsetY = 8;
+    ctx.drawImage(img, M + (CW - fw) / 2, y + (photoH - fh) / 2, fw, fh);
+    ctx.shadowColor = 'transparent'; ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
     ctx.restore();
-    y += ph + 58;
+    // gold hairline frame around the photo box
+    ctx.strokeStyle = '#D4AF37'; ctx.lineWidth = 3;
+    ctx.strokeRect(M + 1.5, y + 1.5, CW - 3, photoH - 3);
+    y += photoH + 36;
   } else {
     y += 84;
   }
@@ -2113,26 +2261,25 @@ function drawStoryCard(a, img){
   ctx.textAlign = 'left';
   try{ ctx.letterSpacing = '6px'; }catch(e){}
   ctx.fillStyle = '#8C2424';
-  ctx.font = '700 34px "Playfair Display", Georgia, serif';
-  ctx.fillText(String(a.kicker || '').toUpperCase(), M, y + 34);
+  ctx.font = '700 32px "Playfair Display", Georgia, serif';
+  ctx.fillText(String(a.kicker || '').toUpperCase(), M, y + 32);
   try{ ctx.letterSpacing = '0px'; }catch(e){}
-  y += 88;
-  // headline — large bold serif, up to about 4 lines
+  y += 66;
+  // headline — large bold serif, up to 4 lines (size fitted above)
   ctx.fillStyle = '#171717';
-  ctx.font = '700 74px "Playfair Display", Georgia, serif';
-  wrapCardText(ctx, a.title, CW, 4).forEach(function(ln){
-    ctx.fillText(ln, M, y + 74); y += 94;
+  ctx.font = '700 ' + chosen.hs + 'px "Playfair Display", Georgia, serif';
+  chosen.headLines.forEach(function(ln){
+    ctx.fillText(ln, M, y + chosen.hs * 0.95); y += chosen.headLH;
   });
-  y += 26;
-  // dek — smaller serif, up to about 3 lines
-  ctx.fillStyle = '#171717';
-  ctx.font = '400 42px "Playfair Display", Georgia, serif';
-  wrapCardText(ctx, a.dek, CW, 3).forEach(function(ln){
-    ctx.fillText(ln, M, y + 42); y += 58;
+  y += 18;
+  // dek — smaller serif, up to 3 lines (size fitted above)
+  ctx.font = '400 ' + chosen.ds + 'px "Playfair Display", Georgia, serif';
+  chosen.dekLines.forEach(function(ln){
+    ctx.fillText(ln, M, y + chosen.ds * 0.95); y += chosen.dekLH;
   });
   // footer inside the border: gold rule segment, tagline, domain.
-  // Fixed near the bottom; worst case (photo + 4 headline lines + 3 dek
-  // lines) ends the dek at baseline ~1760, clear of the rule at 1788.
+  // Fixed near the bottom; the fit loop above guarantees the dek ends
+  // clear of the rule at 1788 for every photo shape and headline length.
   ctx.textAlign = 'center';
   ctx.fillStyle = '#D4AF37';
   ctx.fillRect((W - 180) / 2, 1788, 180, 4);
@@ -2643,7 +2790,32 @@ function ypRenderSecondPhoto(a){
 }
 function openArticle(id){
   var a = ypArticle(id);
+  if(a && !a.body && typeof ypFullLoaded !== 'undefined' && !ypFullLoaded){
+    /* Front-page subset carries headline data only: fetch the full
+       stories file, show a loading reader, then open with the body. */
+    ypShowArticleLoading(a);
+    ypFetchFull().then(function(ok){
+      var full = ypArticle(id);
+      if(ok && full && full.body) openArticle(id);
+      else ypArticleLoadFailed(a, id);
+    });
+    return;
+  }
   if(!a){
+    if(typeof ypFullLoaded !== 'undefined' && !ypFullLoaded){
+      /* Not in the front subset: could be an older live story or an
+         archived one. Full data first, then archives. */
+      ypShowArticleLoading(null);
+      ypFetchFull().then(function(){
+        var full = ypArticle(id);
+        if(full && full.body){ openArticle(id); return; }
+        ypLoadArchives(function(){
+          if(ARCHIVED[id]) openArticle(id);
+          else ypArticleLoadFailed(null, id);
+        });
+      });
+      return;
+    }
     // Archived story not loaded yet: fetch the archives, then open it.
     ypLoadArchives(function(){ if(ARCHIVED[id]) openArticle(id); });
     return;
@@ -3109,8 +3281,26 @@ function ypSvFeatureHTML(cat, id){
 function renderSectionView(cat){
   var sv = document.getElementById('sectionView');
   if(!sv) return;
+  if(cat !== 'podcast' && typeof ypFullLoaded !== 'undefined' && !ypFullLoaded
+     && typeof ypFetchFull === 'function'){
+    /* Counts and rows must come from the full data, never the front
+       subset: show a loading note and re-render when it lands. */
+    var meta0 = YP_SECTION_META[cat] || {title: cat, dek: ''};
+    sv.innerHTML = '<div class="sv-top"><button type="button" class="sv-back" data-sv-home>\u2190 Front Page</button>'
+      + '<div class="sv-eyebrow">Section</div><h1 class="sv-title">' + meta0.title + '</h1>'
+      + '<p class="sv-dek">Loading every story in this section…</p></div>';
+    ypFetchFull().then(function(){
+      if(typeof currentFilter !== 'undefined' && currentFilter === cat) renderSectionView(cat);
+    });
+    return;
+  }
   var meta = YP_SECTION_META[cat] || {title: cat, dek: ''}; sv.setAttribute('aria-label', meta.title + ' section');
   var ids = ypSectionIds(cat);
+  var ypSvTotal = ids.length;
+  var ypSvCapped = false;
+  if(cat !== 'archive' && cat !== 'topics' && cat !== 'podcast' && ids.length > 150){
+    ids = ids.slice(0, 150); ypSvCapped = true;
+  }
   var countTxt = (cat === 'topics') ? (Object.keys(YP_TOPICS).length + ' topics') : (cat === 'gallery') ? (ids.length + ' photographs') : (cat === 'podcast') ? (ids.length + ' episode' + (ids.length === 1 ? '' : 's')) : (ids.length + ' stor' + (ids.length === 1 ? 'y' : 'ies'));
   /* RF2 — breadcrumb trail (R1): Home / Section. The ← Front Page button
      stays as the prominent way back. */
@@ -3327,6 +3517,7 @@ function renderSectionView(cat){
     body += ypSvFeatureHTML(cat, ids[0]);
     body += ypSvGroupsHTML(cat, ids.slice(1));
   }
+  if(ypSvCapped) body += '<p class="sans" style="font-size:13px;color:var(--muted);margin:18px 0 0">Showing the newest 150 of ' + ypSvTotal + ' stories — use search or the <a href="#" data-filter-link="archive" style="color:var(--red)">archive</a> for older coverage.</p>';
   document.getElementById('svBody').innerHTML = body;
   if(cat === 'listen') ypWireListenView();
   if(cat === 'podcast') ypWirePodcastView();
@@ -3455,6 +3646,12 @@ document.getElementById('searchInput').addEventListener('input', applyFilter);
     // same query, so the filter the user just picked survives.
     if(q !== lastQ){ fCat = 'all'; fDate = 'all'; lastQ = q; }
     var hits = ypSearchHits(q);
+    // Dec 24, 2026: until the full stories file lands, hits cover only
+    // the front subset — load it and re-run; never answer "no stories"
+    // from partial data.
+    var fullPending = (typeof ypFullLoaded !== 'undefined' && !ypFullLoaded);
+    if(fullPending && typeof ypFetchFull === 'function')
+      ypFetchFull().then(function(){ if(input.value.trim().toLowerCase() === q) render(); });
     // Dec 8, 2026 rebuild: search covers archived stories too. If the
     // archives have not loaded yet, load them and re-run this search for
     // the same query when they arrive.
@@ -3498,10 +3695,12 @@ document.getElementById('searchInput').addEventListener('input', applyFilter);
       }).join('');
       if(shown.length > 12) html += '<p class="sr-count">' + (shown.length - 12) + ' more — refine your search or pick a filter to see them.</p>';
     }
-    if(!hits.length){
+    if(!hits.length && fullPending){
+      panel.innerHTML = '<p class="sr-none">Searching every story…</p>';
+    } else if(!hits.length){
       panel.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
     } else {
-      panel.innerHTML = html;
+      panel.innerHTML = html + (fullPending ? '<p class="sr-count">Still loading older stories…</p>' : '');
     }
     panel.hidden = false; input.setAttribute('aria-expanded','true'); position();
   }
@@ -4135,17 +4334,17 @@ function ypReadConsent(){
   });
 })();
 
-/* ---- Pop-ups: Morning Briefing on arrival + timed newsletter ----
-   Owner's rules: (a) the Morning Briefing pop-up shows once on arrival.
-   (b) The newsletter pop-up shows at ~90 seconds, only if it has not
-   been shown yet this visit. (c) At 5 minutes, if the visitor is still
-   here and has not signed up, the newsletter pop-up shows once more,
-   and the briefing pop-up shows again only if it was never closed
-   this visit. (d) Caps: each pop-up shows at most twice per visit,
-   never less than 2 minutes after the previous pop-up, and never again
-   in a visit once it has been closed twice. (e) Joining the newsletter
-   sets a persistent localStorage flag
-   that stops both pop-ups for good, on every later visit too. */
+/* ---- Pop-ups: Morning Briefing + newsletter (revised Dec 24, 2026) ----
+   Owner report Dec 24: the pop-up stacked over the cookie banner and
+   covered the masthead on phones, and came back on every reload.
+   Rules now: (a) NEVER while the cookie banner is undecided/visible.
+   (b) Only after real engagement: 45+ seconds on the page or a
+   substantial scroll. (c) Closing either pop-up (X, backdrop, Esc)
+   is remembered for 30 days (localStorage yp_popup_dismissed_until).
+   (d) Each pop-up at most once per visit, never less than 2 minutes
+   after the previous one. (e) Joining the newsletter sets a persistent
+   flag that stops both pop-ups for good. The ?signup link still opens
+   the briefing pop-up immediately, on purpose. */
 var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq7LLtDZkl3oocJDiqiwTugo4MQd-wnNMrqgm4yyPYrnMdnQEhyC6DHjSFX/exec"; /* RF6: deployed Apps Script web app URL (see hidden_files/rf6-endpoint/DEPLOY.md). Live since Dec 5, 2026 — sign-ups POST to the subscriber Sheet; verified end to end Dec 5, 2026. */
 (function () {
   var SUPPRESS_KEY = "yp_popups_done";
@@ -4171,9 +4370,33 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
     var i = document.getElementById("infoOverlay");
     return (r && r.classList.contains("open")) || (i && i.classList.contains("open"));
   }
+  var DISMISS_KEY = "yp_popup_dismissed_until";
+  function dismissedRecently() {
+    try { return Date.now() < (+localStorage.getItem(DISMISS_KEY) || 0); }
+    catch (e) { return false; }
+  }
+  function rememberDismissal() {
+    try { localStorage.setItem(DISMISS_KEY, String(Date.now() + 30 * 24 * 60 * 60 * 1000)); }
+    catch (e) {}
+  }
+  var pageArrivedAt = Date.now();
+  var scrolledDeep = false;
+  window.addEventListener("scroll", function () {
+    if ((window.scrollY || window.pageYOffset || 0) > 900) scrolledDeep = true;
+  }, { passive: true });
+  function consentDecided() {
+    var bar = document.getElementById("cookieBar");
+    if (bar && bar.classList.contains("show")) return false;
+    try { return !!localStorage.getItem("yp-consent"); } catch (e) { return true; }
+  }
+  function engaged() {
+    return scrolledDeep || (Date.now() - pageArrivedAt >= 45000);
+  }
   function canShow(kind) {
     var s = state[kind];
-    return !!s.el && !suppressed() && s.shown < 2 && s.closed < 2;
+    return !!s.el && !suppressed() && !dismissedRecently()
+      && s.shown < 1 && s.closed < 1
+      && consentDecided() && engaged();
   }
   function doShow(kind) {
     var s = state[kind];
@@ -4181,7 +4404,17 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
     s.shown++; state.openKind = kind; state.lastShownAt = Date.now();
   }
   function requestShow(kind) {
-    if (!canShow(kind)) return;
+    if (!canShow(kind)) {
+      /* Consent/engagement gate not met yet: re-check shortly instead
+         of dropping the request, but never nag a dismissed/subscribed
+         visitor and never queue past ~10 minutes. */
+      var s0 = state[kind];
+      if (s0.el && !suppressed() && !dismissedRecently() && s0.shown < 1 && s0.closed < 1
+          && Date.now() - pageArrivedAt < 600000) {
+        setTimeout(function () { requestShow(kind); }, 15000);
+      }
+      return;
+    }
     if (state.openKind) { if (state.queue.indexOf(kind) === -1) state.queue.push(kind); return; }
     if (readerBusy()) { setTimeout(function () { requestShow(kind); }, 15000); return; }
     var gap = Date.now() - state.lastShownAt;
@@ -4200,6 +4433,8 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
     if (s.el) s.el.classList.remove("open");
     if (state.openKind === kind) state.openKind = null;
     s.closed++;
+    rememberDismissal(); /* 30 days, across reloads (Dec 24, 2026) */
+    state.queue = [];
     setTimeout(drainQueue, 400);
   }
   function wire(kind, closeId) {
@@ -4223,8 +4458,8 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
   document.addEventListener("keydown", function (e) {
     if (e.key !== "Escape") return;
     if (state.openKind) { closePopup(state.openKind); return; }
-    if (subOverlay && subOverlay.classList.contains("open")) { subOverlay.classList.remove("open"); state.sub.closed++; }
-    if (newsOverlay && newsOverlay.classList.contains("open")) { newsOverlay.classList.remove("open"); state.news.closed++; }
+    if (subOverlay && subOverlay.classList.contains("open")) { closePopup("sub"); }
+    if (newsOverlay && newsOverlay.classList.contains("open")) { closePopup("news"); }
   });
   /* Tier buttons: open that plan's Stripe checkout (openStripeCheckout
      sets the stop flag) and dismiss the pop-up. */
@@ -4280,16 +4515,15 @@ var YP_NEWSLETTER_ENDPOINT = "https://script.google.com/macros/s/AKfycbyq5sPJLBq
       }, 1800);
     });
   });
-  if (suppressed()) return;
-  /* (a) Morning Briefing pop-up on arrival */
-  setTimeout(function () { requestShow("sub"); }, 1400);
-  /* (b) newsletter pop-up at ~90 seconds, first show only */
-  setTimeout(function () { if (state.news.shown === 0) requestShow("news"); }, 90000);
-  /* (c) 5 minutes: newsletter again; briefing pop-up again only if never closed this visit */
-  setTimeout(function () {
-    requestShow("news");
-    if (state.sub.closed === 0) requestShow("sub");
-  }, 300000);
+  if (suppressed() || dismissedRecently()) return;
+  /* (a) Morning Briefing: first eligibility check at 45 seconds;
+     requestShow re-checks until consent is decided and the visitor
+     has engaged (45s or deep scroll), so it can never cover the
+     masthead on arrival or stack over the cookie banner. */
+  setTimeout(function () { requestShow("sub"); }, 45000);
+  /* (b) newsletter pop-up at 150 seconds, only if the briefing
+     pop-up was never shown this visit */
+  setTimeout(function () { if (state.sub.shown === 0) requestShow("news"); }, 150000);
 })();
 
 /* =====================================================================
@@ -4896,6 +5130,9 @@ document.querySelectorAll(".seclabel[data-secp]").forEach(function (el) {
       if(q.length < 2){ hideMResults(); return; }
       if(q !== mlastQ){ mfCat = 'all'; mfDate = 'all'; mlastQ = q; }
       var hits = ypSearchHits(q);
+      var fullPending = (typeof ypFullLoaded !== 'undefined' && !ypFullLoaded);
+      if(fullPending && typeof ypFetchFull === 'function')
+        ypFetchFull().then(function(){ if(input.value.trim().toLowerCase() === q) render(); });
     // Dec 8, 2026 rebuild: search covers archived stories too. If the
     // archives have not loaded yet, load them and re-run this search for
     // the same query when they arrive.
@@ -4938,10 +5175,12 @@ document.querySelectorAll(".seclabel[data-secp]").forEach(function (el) {
           return '<button type="button" class="sr-item" role="option" data-msr="' + id + '"><span class="sr-kicker">' + a.kicker + '</span><span class="sr-title">' + a.title + '</span></button>';
         }).join('');
       }
-      if(!hits.length){
+      if(!hits.length && fullPending){
+        results.innerHTML = '<p class="sr-none">Searching every story…</p>';
+      } else if(!hits.length){
         results.innerHTML = '<p class="sr-none">No stories match &ldquo;' + input.value.trim().replace(/</g,'&lt;') + '&rdquo;. Try another name, topic or keyword.</p>';
       } else {
-        results.innerHTML = html;
+        results.innerHTML = html + (fullPending ? '<p class="sr-count">Still loading older stories…</p>' : '');
       }
       results.hidden = false; input.setAttribute('aria-expanded','true');
     }
