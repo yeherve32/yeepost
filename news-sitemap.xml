@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://yeepost.com/story/congo-first-in-2070-pew-projects-299-million-christians-and-a-500-congofirstchristians2070dec25/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>YEE Post</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T14:20:00-06:00</news:publication_date>
+      <news:title>Congo First in 2070: Pew Projects 299 Million Christians — and a 500-Year Story Behind the Number</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://yeepost.com/story/at-least-30-dead-some-survivors-say-more-than-50-and-no-one-can-yet-burkinamadeni30dec25/</loc>
     <news:news>
       <news:publication>
