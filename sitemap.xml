@@ -2,9 +2,33 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://yeepost.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/four-full-pardons-on-christmas-eve-abbott-restores-the-civil-rights-abbottpardonsdec25/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/2027-is-the-pollution-year-ghana-puts-its-air-on-a-live-map-and-tells-ghanaepaairhubdec25/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/the-coup-convictions-stand-the-prison-doors-open-guinea-bissau-s-guineabissaupardondec25/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yeepost.com/story/parliament-voted-them-out-the-court-annulled-the-vote-sao-tome-ends-saotomejudgesdec25/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yeepost.com/story/a-6-p-m-curfew-for-christmas-gunfire-and-arson-in-bunkpurugu-leave-bunkpurugucurfewdec24/</loc>
