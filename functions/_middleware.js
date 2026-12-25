@@ -152,7 +152,7 @@ export async function onRequest(context) {
 
   const title = article.title || 'YEE Post';
   const desc = article.dek || article.title || '';
-  const image = absImage(article.img);
+  const image = absImage(article.share_img || article.img); // whole-frame 1200x630 share image when present (Dec 24, 2026 rule: picture fits frame, face visible)
   let canonical = 'https://yeepost.com/?story=' + encodeURIComponent(storyId);
   try {
     const slugs = await loadSlugs(request);
