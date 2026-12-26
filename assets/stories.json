@@ -1,5 +1,188 @@
 {
  "articles": {
+  "malimbaclaimnightdec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Uvira",
+   "cat": "world",
+   "kicker": "CONGO BRIEFING \u00b7 SOUTH KIVU",
+   "title": "A Claim at Malimba, No Verifier: Christmas Night Ends in the Uvira Highlands With the FRN Saying It Holds the Village \u2014 and No One Able to Confirm It",
+   "dek": "A Dec. 25 statement from FRN spokesperson Lawrence Kanyuka accused Kinshasa-aligned forces of attacks across Kalehe and Bunyakiri and of bombing Sange, while local sources in the same report said the FRN had taken Malimba. The report itself says none of it could be independently verified, and no toll or provincial account had appeared by nightfall.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cassava_Production_In_Katogota.jpg/960px-Cassava_Production_In_Katogota.jpg",
+   "alt": "Cassava production at Katogota in the Ruzizi Plain, file photograph",
+   "cap": "Cassava production at Katogota in the Ruzizi Plain, in a file photograph \u2014 not Malimba and not this week. Photo: EdwinAlden.1995, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "UVIRA \u2014 Christmas Day in South Kivu ended the way it began: with fighting reported on two axes around Uvira and no independent verifier able to say who holds what. In a statement dated Friday, FRN spokesperson Lawrence Kanyuka accused coalition forces aligned with Kinshasa of attacks at Kadasomwa, Kiduveri, Kalongi and Kitazungura in Kalehe Territory and at Bitale in the Bunyakiri sector, with artillery fire toward Kabunambo in the Ruzizi Plain, The Lens reported on Friday evening.",
+    "Local sources in the same report said FRN forces had taken control of Malimba village in the Uvira highlands, where fighting with Masango was already reported on Christmas morning on ground the army had regained in September. The report is plain about its limit: the development and the territorial claims could not be independently verified. Kanyuka also accused government-aligned forces of bombing Sange, alleging several people, including children, were killed; those casualties have not been independently confirmed, and YEE Post prints both as claims, not as a toll.",
+    "The ground underneath the claims is not in dispute. About 200,000 people are displaced toward Lemera and the Ruzizi Plain and nearly 2,500 have fled to Burundi, MSF said citing OCHA; at least seven civilians have been killed since Dec. 19 in Uvira, Fizi and Kalehe, according to the U.N. humanitarian office; and Sange, about 30 kilometres north of Uvira, was said by MSF on Thursday to be under FRN control, disputed by provincial authorities, with fighting toward Kiliba about 20 kilometres north.",
+    "For Congolese families in Houston deciding which road relatives should take, the missing pieces are the story: no published toll from Malimba, no provincial official account, no start date for the proposed one-month humanitarian pause and no named corridors. Until an authority or an independent source names who holds Malimba and Masango \u2014 and who was killed at Sange, if anyone \u2014 Christmas night's claim stays exactly that."
+   ],
+   "src": "Reporting summarized from Congo Embouteillage night recap, Dec. 25, 2026, citing The Lens report published Dec. 25 evening Eastern time and an FRN statement dated Dec. 25, 2026 by spokesperson Lawrence Kanyuka (attacks alleged at Kadasomwa, Kiduveri, Kalongi and Kitazungura in Kalehe Territory and Bitale in Bunyakiri sector, artillery toward Kabunambo; local sources reporting FRN control of Malimba not independently verified; bombing of Sange alleged with several people including children said killed, not independently confirmed), with MSF and OCHA figures cited there (about 200,000 displaced toward Lemera and the Ruzizi Plain, nearly 2,500 to Burundi; at least seven civilians killed since Dec. 19 in Uvira, Fizi and Kalehe per the U.N. humanitarian office).",
+   "url": "https://congoembouteillage.substack.com/p/uvira-and-kinshasa-christmas-ends",
+   "audio": "https://audio.yeepost.com/malimbaclaimnightdec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/malimbaclaimnightdec25.mp3",
+   "share_img": "assets/share/malimbaclaimnightdec25.jpg"
+  },
+  "houstonskyviewbulletdec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Houston",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 SOUTHEAST HOUSTON",
+   "title": "Watching Television Upstairs, Killed by a Bullet Through the Window: Christmas Night in Skyview Park, and Police Eye Celebratory Gunfire",
+   "dek": "A man sitting in an upstairs game room in the 12400 block of Skyview Crescent was struck and killed on Christmas Day by a bullet that came through the window, Houston police said. Family members were home and found him; investigators said celebratory gunfire was a possibility, unconfirmed, and the victim's name had not been released.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Along_the_AK-3_in_Houston%2C_approaching_intersection_with_Cheri_Lake_Road.jpg/960px-Along_the_AK-3_in_Houston%2C_approaching_intersection_with_Cheri_Lake_Road.jpg",
+   "alt": "A Houston road approaching an intersection, file photograph",
+   "cap": "A Houston road in a file photograph \u2014 not Skyview Crescent and not the scene. Photo: Haydn Blackey, CC BY-SA 2.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "HOUSTON \u2014 He was upstairs, in a game room, watching television, with family in the house. On Christmas Day, a bullet came through the upstairs window of a home in the Skyview Park subdivision of southeast Houston, near Skyview Crescent Court and Skyview Moon Drive, and killed him, FOX 26 reported, citing the Houston Police Department. The incident happened at about 5 p.m.; several family members heard the noise, then found him shot.",
+    "Homicide investigators were at the residence on Friday evening. What caused the shooting remained unclear, and police stressed the limit of what they know: celebratory gunfire was being considered as a possibility, not established as the cause. Lt. Larry Crowson said the department was searching for those responsible and urged people not to fire guns into the air, calling the practice dangerous \u2014 a warning Houston hears every holiday, and one this family now hears differently.",
+    "The victim's name had not been released on Friday night, pending notification of family. Anyone with information is asked to contact the Houston Police Department's homicide division at 713-308-3600 or Crime Stoppers. For diaspora families across southeast Houston who gathered at home on Christmas night, the practical fact is the one police repeated: a bullet fired into the air comes down somewhere, and on Friday it came through a window."
+   ],
+   "src": "Reporting summarized from Genius Eye News, Dec. 25, 2026, 8:36 PM, reporting FOX 26 Houston and the Houston Police Department (incident about 5 p.m. in the Skyview Park subdivision near Skyview Crescent Court and Skyview Moon Drive; man in an upstairs game room watching television struck by a bullet through the window; family members home heard the noise and found him; homicide investigators at the scene Friday evening; celebratory gunfire considered, cause unclear; Lt. Larry Crowson said police were searching for those responsible and urged people not to fire guns into the air; victim's name not released; HPD homicide 713-308-3600 or Crime Stoppers).",
+   "url": "https://geniuseyenews.com/story/man-killed-by-stray-bullet-through-southeast-houston-home-on-christmas-tpnt",
+   "audio": "https://audio.yeepost.com/houstonskyviewbulletdec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/houstonskyviewbulletdec25.mp3",
+   "share_img": "assets/share/houstonskyviewbulletdec25.jpg"
+  },
+  "gse6037ghana270dec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 GHANA MARKETS",
+   "title": "60.37 Percent in Cedis, About 40 in Dollars: Ghana's Stock Exchange Ends Christmas Eve Ahead of Nigeria, Kenya and South Africa \u2014 With the Currency Caveat Printed Beside It",
+   "dek": "SIC Brokerage figures put the Ghana Stock Exchange Composite Index up 60.37 percent for 2026 to Dec. 24, closing at 14,064.90 with market capitalisation of GH\u00a2270.85 billion, ahead of Nigeria's 50.32 percent among seven selected African exchanges. The same report notes the cedi fell 12.41 percent against the dollar, cutting the dollar return to roughly 40.47 percent before dividends, costs and taxes.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/The_Cedi_House.JPG/960px-The_Cedi_House.JPG",
+   "alt": "The Cedi House in Accra, file photograph",
+   "cap": "The Cedi House in Accra, in a file photograph. Photo: Dieu-Donn\u00e9 Gameli, CC BY-SA 3.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's stock market went into Christmas as the strongest of seven selected African exchanges in local-currency terms. SIC Brokerage's weekly report puts the Ghana Stock Exchange Composite Index up 60.37 percent for 2026 to Dec. 24, closing at 14,064.90 after a 282.94-point, 2.05 percent Christmas Eve gain, with market capitalisation at GH\u00a2270.85 billion and the Financial Stocks Index up 50.26 percent for the year.",
+    "The ranking behind it is the diaspora comparison in one line: Nigeria second at 50.32 percent, the BRVM regional exchange at 37.66 percent, Kenya 25.87 percent, Egypt 21.35 percent, Botswana 3.51 percent, and South Africa's Johannesburg exchange the only decliner, down 3.56 percent. MTN Ghana closed Christmas Eve at GH\u00a26.74, up 3.22 percent on the day and 60.48 percent for the year, and November trading volume rose 35.57 percent from a year earlier to about 52.35 million shares.",
+    "YEE Post ranks on one stated metric, so the second metric belongs in the same story. The cedi strengthened on the week to GH\u00a211.93 per dollar but is down 12.41 percent for 2026, which on a simplified basis cuts Ghana's 60.37 percent cedi return to about 40.47 percent in dollars, before dividends, transaction costs and taxes. That is still a strong year, set against 5.40 percent inflation and 6.90 percent third-quarter growth \u2014 but it is not the same number a Houston investor sending dollars home would have earned, and the report says so itself."
+   ],
+   "src": "Reporting summarized from NorvanReports, Dec. 25, 2026, citing SIC Brokerage's Weekly Market Report (GSE Composite up 60.37% year to date to Dec. 24, 2026, closing 14,064.90, up 282.94 points or 2.05% on Christmas Eve; market capitalisation GH\u00a2270.85 billion; Financial Stocks Index 6,982.67, up 50.26%; Nigeria 50.32%, BRVM 37.66%, Kenya 25.87%, Egypt 21.35%, Botswana 3.51%, South Africa down 3.56% among seven selected exchanges; MTN Ghana GH\u00a26.74, up 3.22% on the day and 60.48% for the year; November volume 52.35 million shares, value GH\u00a2308.86 million; inflation 5.40%, third-quarter growth 6.90%, policy rate 11.00%; cedi GH\u00a211.93, down 12.41% for the year, simplified dollar return about 40.47%).",
+   "url": "https://norvanreports.com/gse-outperforms-nigeria-kenya-and-south-africa-as-market-capitalisation-hits-gh%c2%a2270-85-billion/",
+   "audio": "https://audio.yeepost.com/gse6037ghana270dec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/gse6037ghana270dec25.mp3",
+   "share_img": "assets/share/gse6037ghana270dec25.jpg"
+  },
+  "nigeriadollar571dec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Lagos",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 NIGERIA",
+   "title": "57.1 Percent in Dollars and the Only Currency Up: Nigeria's 2026 Scoreboard, From a Naira at \u20a61,396.96 to a $96 Billion Larger Economy on Paper",
+   "dek": "BusinessDay's year-end analysis, using Mansa Markets rankings to Dec. 24, puts Nigeria's stock market up 57.1 percent in dollar terms \u2014 ahead of Ghana's 45.9 percent on that metric \u2014 with the naira the only one of 12 tracked African currencies to gain against the dollar between Jan. 2 and Dec. 25, up 3.33 percent. Inflation, 23 percent benchmark rates and late-year currency pressure are printed in the same analysis.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lagos-Island-skyline-Heliconia-Park-aug-2026-IMG_2125.jpg/960px-Lagos-Island-skyline-Heliconia-Park-aug-2026-IMG_2125.jpg",
+   "alt": "Lagos Island skyline in August 2026",
+   "cap": "The Lagos Island skyline in August 2026. Photo: FrankvEck, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "LAGOS \u2014 Change the metric and the winner changes, which is why both numbers belong on the record. On Mansa Markets' dollar-terms ranking to Dec. 24, Nigeria's stock market gained 57.1 percent in 2026, ahead of Ghana at 45.9 percent, Rwanda at 45.7 percent, Tanzania at 45.2 percent and Uganda at 31.6 percent, BusinessDay reported on Christmas Day. Nigeria's All-Share Index rose 50.3 percent in naira; the currency did the rest. Zimbabwe's 90.3 percent local-currency gain was not directly comparable in dollar terms.",
+    "The naira is the second line of the scoreboard. Between Jan. 2 and Dec. 25 it was the only appreciating currency among 12 African currencies with matching observations, gaining 3.33 percent against the dollar, from \u20a61,445.05 to \u20a61,396.96 per dollar in Mansa Markets' Dec. 25 reading. Business activity followed: the Stanbic IBTC and S&P Global purchasing managers' index rose 7.2 points to 56.9 in November, the biggest improvement among eight economies tracked, and the IMF's October outlook put nominal GDP at $386.67 billion, up $96.17 billion \u2014 the largest increase in Africa, and a figure the analysis warns reflects prices and the exchange rate as well as production.",
+    "The caveats are in the same report, not underneath it. The naira remained near its weakest level since March despite a Dec. 24 gain to \u20a61,398, inflation stayed a major challenge, and the benchmark rate, cut 400 basis points during the year, still stands at 23 percent, with manufacturers seeking further cuts in 2027. For Houston's Nigerian families weighing remittances against investment at home, 2026's honest summary is both halves: the strongest dollar returns on the continent, bought at borrowing costs no small business would call cheap."
+   ],
+   "src": "Reporting summarized from MyStreet News, Dec. 25, 2026, reporting BusinessDay analysis (Mansa Markets: Nigeria up 57.1% in dollar terms year to date to Dec. 24, 2026, Ghana 45.9%, Rwanda 45.7%, Tanzania 45.2%, Uganda 31.6%; ASI up 50.3% in naira; Zimbabwe up 90.3% in local currency, not directly comparable; naira the only appreciating currency among 12 with matching observations Jan. 2 to Dec. 25, up 3.33%, from \u20a61,445.05 to \u20a61,396.96 per dollar at 10:07 UTC Dec. 25; PMI up 7.2 points to 56.9 in November; IMF nominal GDP $386.67 billion, up $96.17 billion; third-quarter real growth 4.99%; benchmark rate cut 400 basis points to 23%).",
+   "url": "https://mystreet.news/ng/story/four-ways-nigeria-outperformed-african-economies-in-2026-tpxl1t",
+   "audio": "https://audio.yeepost.com/nigeriadollar571dec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/nigeriadollar571dec25.mp3",
+   "share_img": "assets/share/nigeriadollar571dec25.jpg"
+  },
+  "grandparkwaybond500kdec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Montgomery County",
+   "cat": "houston",
+   "kicker": "HOUSTON & TEXAS \u00b7 GRAND PARKWAY UPDATE",
+   "title": "$500,000 Bond and a Saturday Magistrate: The Grand Parkway Christmas Case Gets Its First Court Date, and the Woman's Name Is Still Withheld",
+   "dek": "Fox News reported Friday evening that Darian Ozan, 29, the man who called 911 after a woman was found fatally shot beside a vehicle on Grand Parkway East on Christmas morning, is booked on a first-degree felony murder charge with bond set at $500,000 and a magistrate hearing scheduled Saturday morning. Officials still had not disclosed a motive, a relationship, or the victim's identity.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Entrance_to_northbound_MCTRA_242_Tollway.jpg/960px-Entrance_to_northbound_MCTRA_242_Tollway.jpg",
+   "alt": "Entrance to a Montgomery County tollway, file photograph",
+   "cap": "The entrance to a Montgomery County tollway, in a file photograph \u2014 not the Grand Parkway scene. Photo: FreewayDan, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "MONTGOMERY COUNTY \u2014 The Christmas morning case on the Grand Parkway now has a bond figure and a court date. Darian Ozan, 29, the man who called 911 at about 7 a.m. on Friday to report a shooting in the 6700 block of Grand Parkway East, is booked into the Montgomery County Jail on a first-degree felony murder charge, with bond currently set at $500,000 and a formal bond hearing before a magistrate scheduled for Saturday morning, the sheriff's office told Fox News Digital on Friday evening.",
+    "Deputies found an adult woman with multiple gunshot wounds outside a vehicle, where Montgomery County Hospital District medics pronounced her dead. A charge is an allegation to be tested in court, not a finding of guilt, and officials still had not disclosed a motive, the relationship between Ozan and the victim, or the victim's identity, pending notification of her family. A booking photo will be released on social media once it is completed, the sheriff's office said.",
+    "Investigators are still asking for information about a black Volkswagen Tiguan seen in the 6700 block of SH 99 at about 7 a.m. Witnesses can call the Major Crimes Division at 936-760-5876 and reference case number 26A431982, or tip anonymously through Multi-County Crime Stoppers at 1-800-392-7867 or the P3 app. YEE Post reported the shooting on Friday afternoon; Saturday's hearing is the next fact on the record, and the woman's name, when her family has been told, is the one that matters most."
+   ],
+   "src": "Reporting summarized from Fox News, Dec. 25, 2026, citing the Montgomery County Sheriff's Office (911 call about 7 a.m. Dec. 25, 6700 block of Grand Parkway East, SH 99; woman with multiple gunshot wounds outside a vehicle pronounced dead; caller Darian Ozan, 29, detained and booked into Montgomery County Jail on a first-degree felony murder charge; bond currently $500,000, magistrate bond hearing scheduled Saturday morning, booking photo to be released on social media once completed; motive, relationship and victim identity not disclosed pending next-of-kin notification; black Volkswagen Tiguan sought; Major Crimes 936-760-5876, case 26A431982; Multi-County Crime Stoppers 1-800-392-7867 or P3 app).",
+   "url": "https://foxnews.com/us/911-caller-detained-woman-found-shot-dead-texas-highway-christmas-morning",
+   "audio": "https://audio.yeepost.com/grandparkwaybond500kdec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/grandparkwaybond500kdec25.mp3",
+   "share_img": "assets/share/grandparkwaybond500kdec25.jpg"
+  },
+  "cairodust82xdec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Cairo",
+   "cat": "world",
+   "kicker": "WORLD \u00b7 EGYPT",
+   "title": "82 Times the Guideline: Cairo Tops the World's Pollution Ranking a Second Day, and the Ministry Tells Children and Older People to Stay In",
+   "dek": "IQAir readings on Thursday morning put fine-particle concentrations in Cairo above 82 times the World Health Organization's annual guideline, after about 63 times the previous evening, making the Egyptian capital the most polluted major city in the Swiss monitor's ranking for a second consecutive day. Egypt's environment ministry blamed southerly winds and trapped air.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cairo-skyline.jpg/960px-Cairo-skyline.jpg",
+   "alt": "The Cairo skyline, file photograph",
+   "cap": "The Cairo skyline, in a file photograph \u2014 not Thursday's dust. Photo: Ahmed Atef (El-Mosawer), CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "CAIRO \u2014 For a second consecutive day on Thursday, Egypt's capital topped IQAir's ranking of major cities for air pollution, Africanews reported. The Swiss monitoring company's readings put fine-particle concentrations above 82 times the World Health Organization's annual guideline on Thursday morning, after about 63 times that benchmark the previous evening. Both measurements reflect short periods rather than annual exposure, and YEE Post prints them with that limit attached.",
+    "Egypt's environment ministry said southerly winds and limited air circulation had trapped pollution close to the ground. It urged people to avoid strenuous outdoor activity, particularly children, older residents and people with breathing difficulties \u2014 practical advice in a city where Christmas-week family visits, church trips and airport runs do not stop for dust.",
+    "For Egyptian and wider African families in Houston calling home this weekend, the number to hold is the comparison, not a diagnosis: 82 times an annual guideline in a morning reading is an episode, measured in hours, and the ministry's own guidance is about exertion outdoors while it lasts. Whether Friday brought relief was not in the reporting reviewed on Friday night."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 25, 2026, citing Africanews and IQAir (Cairo topped IQAir's major-city air pollution ranking for a second consecutive day on Thursday; fine particles above 82 times the WHO annual guideline on Thursday morning, about 63 times the previous evening; both short-period readings; Egypt's environment ministry cited southerly winds and limited air circulation trapping pollution near the ground and urged avoiding strenuous outdoor activity, particularly children, older residents and people with breathing difficulties).",
+   "url": "https://crispng.com/africa-morning-wrap-december-25-2026/",
+   "audio": "https://audio.yeepost.com/cairodust82xdec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/cairodust82xdec25.mp3",
+   "share_img": "assets/share/cairodust82xdec25.jpg"
+  },
+  "kgllotteryunsigneddec25": {
+   "time": "9:00 PM CST",
+   "stamp": "Dec 25, 2026 \u00b7 9:00 PM CST",
+   "breaking": false,
+   "status": "complete",
+   "kind": "news-summary",
+   "loc": "Accra",
+   "cat": "business",
+   "kicker": "BUSINESS & ECONOMY \u00b7 GHANA",
+   "title": "No Agreement, No Term Sheet: KGL Answers Ghana's Lottery Announcement and Says the Digital Rights Deal Is Not Done",
+   "dek": "KGL Technology said on Thursday it has signed neither a new agreement nor a term sheet with Ghana's National Lottery Authority, challenging the impression left by Attorney General Dominic Ayine's announcement of revised terms a day earlier. The company acknowledged substantial progress in renegotiations ordered by President John Dramani Mahama, but said work remains.",
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lotto_stand%2C_Korle-Klottey_%28P1090890%29.jpg/960px-Lotto_stand%2C_Korle-Klottey_%28P1090890%29.jpg",
+   "alt": "A lotto stand in Korle-Klottey, Accra, file photograph",
+   "cap": "A lotto stand in Korle-Klottey, Accra, in a file photograph. Photo: Matti Blume, CC BY-SA 4.0, via Wikimedia Commons.",
+   "byline": "YEE POST STAFF \u00b7 Dec 25, 2026",
+   "body": [
+    "ACCRA \u2014 Ghana's digital lottery deal was announced on Wednesday and un-announced, in part, on Thursday. KGL Technology said it has signed neither a new agreement nor a term sheet with the National Lottery Authority, challenging the impression that negotiations over digital lottery rights had concluded, MyJoyOnline reported.",
+    "Attorney General Dominic Ayine had announced revised terms on Wednesday, after President John Dramani Mahama directed the parties to renegotiate the contract. KGL acknowledged substantial progress in the talks but said the parties still had work to do. The distinction is not paperwork for its own sake: operators seeking rights to new draws are planning against terms the company says remain unsettled, and a government announcement is not a signed contract until both sides sign it.",
+    "For Ghanaian readers in Houston who follow the lottery file as a test of how the Mahama administration renegotiates inherited deals, the record on Christmas night is precise and limited: revised terms announced by the Attorney General, progress acknowledged by the company, and no agreement or term sheet signed. YEE Post will report the signature when there is one."
+   ],
+   "src": "Reporting summarized from CrispNG Africa morning wrap, Dec. 25, 2026, citing MyJoyOnline (KGL Technology statement Thursday: neither a new agreement nor a term sheet signed with Ghana's National Lottery Authority; Attorney General Dominic Ayine announced revised terms Wednesday after President John Dramani Mahama directed renegotiation of the digital lottery contract; KGL acknowledged substantial progress but said the parties still had work to do; terms announced by the government remain unsettled for operators seeking rights to new draws).",
+   "url": "https://crispng.com/africa-morning-wrap-december-25-2026/",
+   "audio": "https://audio.yeepost.com/kgllotteryunsigneddec25.mp3",
+   "audio_fr": "https://audio.yeepost.com/fr/kgllotteryunsigneddec25.mp3",
+   "share_img": "assets/share/kgllotteryunsigneddec25.jpg"
+  },
   "iom617voluntarydec25": {
    "time": "8:00 PM CST",
    "stamp": "Dec 25, 2026 \u00b7 8:00 PM CST",
@@ -80024,6 +80207,13 @@
  },
  "lists": {
   "top": [
+   "malimbaclaimnightdec25",
+   "houstonskyviewbulletdec25",
+   "gse6037ghana270dec25",
+   "nigeriadollar571dec25",
+   "grandparkwaybond500kdec25",
+   "cairodust82xdec25",
+   "kgllotteryunsigneddec25",
    "iom617voluntarydec25",
    "doudoucopaaffairepoukoudec25",
    "katamanso120kdec25",
@@ -83487,6 +83677,9 @@
    "envoys"
   ],
   "business": [
+   "kgllotteryunsigneddec25",
+   "nigeriadollar571dec25",
+   "gse6037ghana270dec25",
    "anthracite100tariffdec25",
    "katamanso120kdec25",
    "temarefinerycopecdec25",
@@ -83972,6 +84165,8 @@
    "ford"
   ],
   "houston": [
+   "grandparkwaybond500kdec25",
+   "houstonskyviewbulletdec25",
    "annieallenreunionconfirmeddec25",
    "houstonkirkwoodsoncustodydec25",
    "braysbayouchristmasbodydec25",
@@ -84468,6 +84663,8 @@
    "foofighters"
   ],
   "world": [
+   "cairodust82xdec25",
+   "malimbaclaimnightdec25",
    "maldivesisraelibanidec25",
    "putin286kdraftdec25",
    "winterstorm420flightsdec25",
@@ -89030,6 +89227,13 @@
   "winterstorm420flightsdec25": 1,
   "putin286kdraftdec25": 1,
   "maldivesisraelibanidec25": 1,
-  "anthracite100tariffdec25": 1
+  "anthracite100tariffdec25": 1,
+  "malimbaclaimnightdec25": 1,
+  "houstonskyviewbulletdec25": 1,
+  "gse6037ghana270dec25": 1,
+  "nigeriadollar571dec25": 1,
+  "grandparkwaybond500kdec25": 1,
+  "cairodust82xdec25": 1,
+  "kgllotteryunsigneddec25": 1
  }
 }
